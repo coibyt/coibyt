@@ -1,0 +1,1471 @@
+[
+  {
+    "id": "the-hair-and-beauty-lounge-norwich",
+    "name": "The Hair and Beauty Lounge",
+    "area": "norwich",
+    "address": "20 Highland Road, Norwich NR2 3NN",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.hairandbeautyloungenorwich.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1603 452320",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cuts",
+        "amount": 20,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut and finish",
+        "amount": 36,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Above shoulder length blow dry",
+        "amount": 22,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel manicure",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hairandbeautyloungenorwich.co.uk/",
+    "sourceUrls": [
+      "https://www.hairandbeautyloungenorwich.co.uk/",
+      "https://www.instagram.com/thehairbeautylounge"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.622215,
+    "lng": 1.268112,
+    "facebook": "https://www.facebook.com/511081965644666"
+  },
+  {
+    "id": "the-cottage-hair-beauty-norwich",
+    "name": "The Cottage Hair & Beauty",
+    "area": "norwich",
+    "address": "12 All Saints Green, Norwich NR1 3NA",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://cottagesalon.book.app/",
+    "bookingUrl": "https://www.ovatu.com?source=bookapp-site&business=the-cottage-hair-beauty",
+    "bookingPlatform": "ovatu",
+    "phone": "+44 1603 763009",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://cottagesalon.book.app/",
+      "https://www.instagram.com/cottagenorwich"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.625599,
+    "lng": 1.295463,
+    "facebook": "https://www.facebook.com/cottagenorwich",
+    "embed": true
+  },
+  {
+    "id": "sapphireblu-hair-and-beauty-norwich",
+    "name": "SapphireBlu Hair and Beauty",
+    "area": "norwich",
+    "address": "3 Low Road, Norwich NR8 6AA",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.sapphireblu.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/sapphireblu-rssxzz2y/all-offer?pId=43074",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1603 865865",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sapphireblu.uk/",
+      "https://www.instagram.com/sapphireblu_hairandbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.675205,
+    "lng": 1.224674,
+    "facebook": "https://www.facebook.com/sapphirebluhairandbeautyltd",
+    "embed": false
+  },
+  {
+    "id": "hair-sanctuary-norwich",
+    "name": "Hair Sanctuary",
+    "area": "norwich",
+    "address": "61 Havelock Road, Norwich NR2 3HQ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.hairsanctuary.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1603 666170",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies cut & finish",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies wet cut",
+        "amount": 28,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies blow dry",
+        "amount": 22,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.hairsanctuary.co.uk/prices",
+    "sourceUrls": [
+      "https://www.hairsanctuary.co.uk/",
+      "https://www.instagram.com/thehairsanctuary1992"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.628342,
+    "lng": 1.274591,
+    "facebook": "https://www.facebook.com/The-Hair-Sanctuary-513387318714328"
+  },
+  {
+    "id": "aspire-hair-salon-norwich",
+    "name": "Aspire Hair Salon",
+    "area": "norwich",
+    "address": "39 Cannerby Lane, Norwich NR7 8NG",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://www.aspirehairsprowston.co.uk/",
+    "bookingUrl": "https://www.treatwell.co.uk/place/aspire-hair/",
+    "bookingPlatform": "treatwell",
+    "phone": "+44 1603 426744",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash, Cut & Finish",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle, Cut & Finish",
+        "amount": 52,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Roots",
+        "amount": 41,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.aspirehairsprowston.co.uk/",
+    "sourceUrls": [
+      "https://www.aspirehairsprowston.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.654388,
+    "lng": 1.323589,
+    "facebook": "https://www.facebook.com/140885143513376",
+    "embed": false
+  },
+  {
+    "id": "flint-hair-norwich",
+    "name": "Flint Hair",
+    "area": "norwich",
+    "address": "6 Upper Goat Lane, Norwich NR2 1EW",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://www.flinthair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1603 616117",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and Blow Dry / Finish",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow dry & finish",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry / Finish",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Gents / Non-Gender Short",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://flinthair.co.uk/prices/",
+    "sourceUrls": [
+      "https://flinthair.co.uk/",
+      "https://www.instagram.com/flint_hair_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.629494,
+    "lng": 1.291342,
+    "facebook": "https://www.facebook.com/1039133119435610"
+  },
+  {
+    "id": "trends-hair-salon-norwich",
+    "name": "Trends Hair Salon",
+    "area": "norwich",
+    "address": "21 St Augustines Street, Norwich NR3 3BY",
+    "services": [
+      "hairdressers",
+      "nail-salons"
+    ],
+    "website": "https://trendshairsalonnorwich.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1603 626445",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://trendshairsalonnorwich.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.637615,
+    "lng": 1.292648,
+    "facebook": "https://www.facebook.com/TrendsHairSalon21"
+  },
+  {
+    "id": "invidia-hair-beauty-norwich",
+    "name": "Invidia Hair & Beauty",
+    "area": "norwich",
+    "address": "77b Vincent Road, Norwich NR1 4HQ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.invidia.salon/",
+    "bookingUrl": "https://www.fresha.com/book-now/invidia-hair-beauty-mkxp9yd3/services?lid=155340&pId=144690",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1603 300777",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash Cut & Blow Dry",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 29,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full Highlights & Cut",
+        "amount": 95,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.invidia.salon/",
+    "sourceUrls": [
+      "https://www.invidia.salon/",
+      "https://www.instagram.com/invidia_hairstylistandbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.635487,
+    "lng": 1.315916,
+    "facebook": "https://www.facebook.com/InvidiaNorwich",
+    "embed": false
+  },
+  {
+    "id": "the-grange-hair-beauty-rooms-norwich",
+    "name": "The Grange Hair & Beauty Rooms",
+    "area": "norwich",
+    "address": "62A Spixworth Road, Norwich NR6 7NF",
+    "services": [
+      "hairdressers",
+      "beauty-salons"
+    ],
+    "website": "https://www.thegrangenorwich.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1603 418811",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thegrangenorwich.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.656761,
+    "lng": 1.301512,
+    "facebook": "https://www.facebook.com/139492172762957"
+  },
+  {
+    "id": "da-vinci-norwich",
+    "name": "Da Vinci",
+    "area": "norwich",
+    "address": "56 King Street, Norwich NR1 1PG",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://davincihaircutters.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1603 768959",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and blowdry",
+        "amount": 31.5,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 42.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.davincihaircutters.co.uk/price-list",
+    "sourceUrls": [
+      "https://www.davincihaircutters.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.627857,
+    "lng": 1.299331,
+    "facebook": "https://www.facebook.com/davincihaircutters"
+  },
+  {
+    "id": "flawless-professional-aesthetics-norwich",
+    "name": "Flawless Professional Aesthetics",
+    "area": "norwich",
+    "address": "8 Aylsham Road, Norwich NR3 3HQ",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.flawless.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1603 394100",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "SkinPen Microneedling",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Chemical Peel",
+        "amount": 85,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.flawless.uk/price-list/",
+    "sourceUrls": [
+      "https://www.flawless.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.638996,
+    "lng": 1.290476
+  },
+  {
+    "id": "vip-beauty-clinic-norwich",
+    "name": "Vip Beauty Clinic",
+    "area": "norwich",
+    "address": "101 The Street, Norwich NR14 7RQ",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://vipbeautyclinics.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7920 064431",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.vipbeautyclinics.com/",
+      "https://www.instagram.com/vip.beauty.salon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.567928,
+    "lng": 1.34695,
+    "facebook": "https://www.facebook.com/vipbeautyclinic.co.uk"
+  },
+  {
+    "id": "natalias-beauty-norwich",
+    "name": "Natalia's Beauty",
+    "area": "norwich",
+    "address": "33 Norwich Road, Norwich NR15 1AB",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "https://nataliasbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Chemical Peels",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microneedling",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Signature Glow Facial",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Manicure",
+        "amount": 33,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB Overlay",
+        "amount": 38,
+        "from": true
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Individual Lash Extensions",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Hybrid Lash Extensions",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Light Volume Lash Extensions",
+        "amount": 75,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://nataliasbeauty.com/beauty-treatments-norwich/",
+    "sourceUrls": [
+      "https://nataliasbeauty.com/",
+      "https://www.instagram.com/natalias.beauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.543934,
+    "lng": 1.367338,
+    "facebook": "https://www.facebook.com/NataliaasBeauty"
+  },
+  {
+    "id": "infinite-beauty-norwich",
+    "name": "Infinite Beauty",
+    "area": "norwich",
+    "address": "69 Borrowdale Drive, Norwich NR1 4NS",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://www.infinite-beauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1603 439673",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Microneedling",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.infinite-beauty.co.uk/services/facials/microneedling-150179643",
+    "sourceUrls": [
+      "https://www.infinite-beauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.639858,
+    "lng": 1.322688,
+    "facebook": "https://www.facebook.com/settings"
+  },
+  {
+    "id": "bodyworks-norwich",
+    "name": "Bodyworks",
+    "area": "norwich",
+    "address": "19-23 Drayton Wood Road, Norwich NR6 5BY",
+    "services": [
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.bodyworkshairandbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1603 789423",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bodyworkshairandbeauty.co.uk/",
+      "https://www.instagram.com/bodyworks_xx"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.666302,
+    "lng": 1.248299,
+    "facebook": "https://www.facebook.com/Bodyworksnorwich"
+  },
+  {
+    "id": "2s-company-norwich",
+    "name": "2's Company Norwich",
+    "area": "norwich",
+    "address": "22 Cannerby Lane, Norwich NR7 8NG",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.2scompany.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1603 408373",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://2scompany.co.uk/",
+      "https://www.instagram.com/2scompanyhairsalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.654545,
+    "lng": 1.323103,
+    "facebook": "https://www.facebook.com/pages/category/Hair-Salon/2s-Company-Hair-Salon-494185973953537"
+  },
+  {
+    "id": "mistique-beauty-and-holistic-salon-norwich",
+    "name": "Mistique beauty and holistic salon",
+    "area": "norwich",
+    "address": "95 Colindeep Lane, Norwich NR7 8EQ",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.mistiquebeauty.co.uk/",
+    "bookingUrl": "https://www.fresha.com/en-GB/a/mistique-beauty-and-holistic-salon-norwich-95-97-colindeep-lane-dz3n5xsz",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1603 789955",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Wild rose facial 1 hour",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Luxury facial 1 hour",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "OPI gel polish 1 hour",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Back massage 30 mins",
+        "amount": 31,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.mistiquebeauty.co.uk/mistique-pricelist",
+    "sourceUrls": [
+      "https://www.mistiquebeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.659676,
+    "lng": 1.313378,
+    "facebook": "https://www.facebook.com/mistiquebeauty",
+    "embed": false
+  },
+  {
+    "id": "kas-beauty-norwich",
+    "name": "Ka's Beauty",
+    "area": "norwich",
+    "address": "85 Upper St Giles Street, Norwich NR2 1AB",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.ka-s.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1603 621574",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Full Body Massage 1hr",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ka-s.co.uk/massages.html",
+    "sourceUrls": [
+      "https://www.ka-s.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.629372,
+    "lng": 1.286178,
+    "facebook": "https://www.facebook.com/pages/KAs-Beauty/410873825651307"
+  },
+  {
+    "id": "totally-you-norwich",
+    "name": "Totally You",
+    "area": "norwich",
+    "address": "37 Cannerby Lane, Norwich NR7 8NG",
+    "services": [
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "http://www.totallyyounorwich.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1603 788999",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 24,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermalogica Pro Microneedling",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Signature Microneedling",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Signature Microneedling 1 Hour",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Full Body Massage 1 hour",
+        "amount": 49,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.totallyyounorwich.co.uk/page/treatments",
+    "sourceUrls": [
+      "http://www.totallyyounorwich.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.654423,
+    "lng": 1.323467,
+    "facebook": "https://www.facebook.com/people/Totally-you/100063788911134"
+  },
+  {
+    "id": "glambox-norwich",
+    "name": "Glambox",
+    "area": "norwich",
+    "address": "80 St Benedicts Street, Norwich NR2 4AB",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "https://www.glambox.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/glambox-sq83ptmt/all-offer?share=true&pId=122538",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1603 219991",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.glambox.co.uk/",
+      "https://www.instagram.com/glamboxnorwich",
+      "https://www.tiktok.com/@glamboxnorwich"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.631386,
+    "lng": 1.287124,
+    "facebook": "https://www.facebook.com/Glamboxnorwich",
+    "embed": false
+  },
+  {
+    "id": "brian-anthony-barbers-hair-salon-norwich",
+    "name": "Brian Anthony Barbers & Hair Salon",
+    "area": "norwich",
+    "address": "80 School Lane, Norwich NR7 8TQ",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.briananthony.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1603 410599",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://briananthony.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.652676,
+    "lng": 1.309213,
+    "facebook": "https://www.facebook.com/profile.php?id=100063781312602"
+  },
+  {
+    "id": "enzo-hair-barbers-norwich",
+    "name": "Enzo Hair Barbers",
+    "area": "norwich",
+    "address": "286 Aylsham Road, Norwich NR3 2RG",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.enzohair.com/",
+    "bookingUrl": "https://www.fresha.com/286-salon-ltd-ri5ua5gr/booking?menu=true",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1603 788886",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://enzohair.com/",
+      "https://www.instagram.com/enzohairbarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.649273,
+    "lng": 1.280733,
+    "facebook": "https://www.facebook.com/1645325072412850",
+    "embed": false
+  },
+  {
+    "id": "clockwork-barbers-norwich",
+    "name": "Clockwork Barbers",
+    "area": "norwich",
+    "address": "11 St Gregorys Alley, Norwich NR2 1ER",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.clockworkbarbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Gentlemen’s Haircut",
+        "amount": 24,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Gentleman’s cut",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.clockworkbarbers.co.uk/",
+    "sourceUrls": [
+      "https://www.clockworkbarbers.co.uk/",
+      "https://www.instagram.com/clockworkbarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.630604,
+    "lng": 1.291113,
+    "facebook": "https://www.facebook.com/1013126995388337"
+  },
+  {
+    "id": "house-of-handsome-norwich",
+    "name": "House of Handsome Norwich",
+    "area": "norwich",
+    "address": "17 Gloucester Street, Norwich NR2 2DX",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.houseofhandsomenorwich.co.uk/",
+    "bookingUrl": "https://booksy.com/en-gb/32357_house-of-handsome-norwich_barber_252914_norwich",
+    "bookingPlatform": "booksy",
+    "phone": null,
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Men's cut",
+        "amount": 25,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.houseofhandsomenorwich.co.uk/services",
+    "sourceUrls": [
+      "https://www.houseofhandsomenorwich.co.uk/",
+      "https://www.instagram.com/houseofhandsomenorwich"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.623047,
+    "lng": 1.277656,
+    "facebook": "https://www.facebook.com/houseofhandsomenorwich",
+    "embed": false
+  },
+  {
+    "id": "blades-of-norwich",
+    "name": "Blades of Norwich",
+    "area": "norwich",
+    "address": "14 Pottergate, Norwich NR2 1DS",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.bladesofnorwich.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1603 630736",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Wet Cut",
+        "amount": 19,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.bladesofnorwich.com/",
+    "sourceUrls": [
+      "https://www.bladesofnorwich.com/",
+      "https://www.instagram.com/bladesofnorwich"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.629871,
+    "lng": 1.292037,
+    "facebook": "https://www.facebook.com/bladesofnorwich"
+  },
+  {
+    "id": "lower-goat-barbers-norwich",
+    "name": "Lower Goat Barbers",
+    "area": "norwich",
+    "address": "2a Lower Goat Lane, Norwich NR2 1EL",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://lowergoatbarbers.co.uk/",
+    "bookingUrl": "https://nearcut.com/features",
+    "bookingPlatform": "nearcut",
+    "phone": "+44 1603 624746",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lowergoatbarbers.co.uk/",
+      "https://www.instagram.com/lowergoatbarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.62933,
+    "lng": 1.291693,
+    "facebook": "https://www.facebook.com/225557221226091",
+    "embed": false
+  },
+  {
+    "id": "the-attic-barbershop-norwich",
+    "name": "The Attic Barbershop",
+    "area": "norwich",
+    "address": "the attic barbershop, 40 Exchange Street, Norwich NR2 1AX",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.theatticbarbershop.co.uk/",
+    "bookingUrl": "https://app.shedul.com/online_bookings/79533/link",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7930 341355",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.theatticbarbershop.co.uk/",
+      "https://www.instagram.com/theattic_barbershop"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.630516,
+    "lng": 1.293754,
+    "facebook": "https://www.facebook.com/665710459",
+    "embed": false
+  },
+  {
+    "id": "ingenious-scissors-norwich",
+    "name": "Ingenious scissors Norwich",
+    "area": "norwich",
+    "address": "363 Aylsham Road, Norwich NR3 2RX",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.ingeniousscissors.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1603 528262",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ingeniousscissors.co.uk/",
+      "https://www.instagram.com/ingenousscisors"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.656265,
+    "lng": 1.277675,
+    "facebook": "https://www.facebook.com/ibraTHEbossman"
+  },
+  {
+    "id": "empire-barbers-norwich",
+    "name": "Empire Barbers",
+    "area": "norwich",
+    "address": "113B Reepham Road, Norwich NR6 5AB",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.empirebarbersnorwich.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1603 932625",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://empirebarbersnorwich.co.uk/",
+      "https://www.instagram.com/_empirebarbers",
+      "https://www.tiktok.com/@empirebarbersnorwich"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.660873,
+    "lng": 1.26956,
+    "facebook": "https://www.facebook.com/bobiemorlandbarber"
+  },
+  {
+    "id": "stringfellas-barber-shop-norwich",
+    "name": "Stringfellas Barber Shop",
+    "area": "norwich",
+    "address": "7 Heigham Street, Norwich NR2 4TE",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.stringfellasbarbershop.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1603 570527",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "All-over clipper cut. 15 minutes",
+        "amount": 10,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.stringfellasbarbershop.com/",
+    "sourceUrls": [
+      "https://www.stringfellasbarbershop.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.634232,
+    "lng": 1.286062,
+    "facebook": "https://www.facebook.com/458700960914427"
+  },
+  {
+    "id": "the-barbers-house-norwich",
+    "name": "The Barbers House",
+    "area": "norwich",
+    "address": "76 Silver Road, Norwich NR3 4TD",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://timetobook.co.uk/book/the-barbers-house",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Gents Haircut 30m",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Gents Skin-fade 45m",
+        "amount": 17,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://timetobook.co.uk/book/the-barbers-house",
+    "sourceUrls": [
+      "https://timetobook.co.uk/book/the-barbers-house"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.638855,
+    "lng": 1.302737,
+    "facebook": "https://www.facebook.com/176447085737816"
+  },
+  {
+    "id": "darcys-beauty-nail-salon-norwich",
+    "name": "Darcy's Beauty & Nail Salon",
+    "area": "norwich",
+    "address": "168 Yarmouth Road, Norwich NR7 0AD",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.darcysnorwich.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1603 436273",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.darcysnorwich.co.uk/",
+      "https://www.instagram.com/darcysnorwich"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.628323,
+    "lng": 1.358587,
+    "facebook": "https://www.facebook.com/285829994881155"
+  },
+  {
+    "id": "therapeutic-thai-massage-and-nails-norwich",
+    "name": "Therapeutic Thai Massage And Nails",
+    "area": "norwich",
+    "address": "126 Magdalen Street, Norwich NR3 1JD",
+    "services": [
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "http://www.therapeuticthaimassageandnails.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7951 961646",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish for Hands25 min",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai Oil Massage 60 min",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai Solution Massage 60 min",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai Oil Massage60 min",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://therapeuticthaimassageandnails.co.uk/",
+    "sourceUrls": [
+      "http://therapeuticthaimassageandnails.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.643257,
+    "lng": 1.296876,
+    "facebook": "https://www.facebook.com/Therapeuticthaimassageandnails"
+  },
+  {
+    "id": "titch-nails-norwich",
+    "name": "Titch Nails",
+    "area": "norwich",
+    "address": "62 St Augustines Street, Norwich NR3 3AD",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://titchnails.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel POlish",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder Gel",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Extensions",
+        "amount": 58,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://titchnails.com/",
+    "sourceUrls": [
+      "https://titchnails.com/",
+      "https://www.instagram.com/titchnails"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.638348,
+    "lng": 1.291488,
+    "facebook": "https://www.facebook.com/731421023895498"
+  },
+  {
+    "id": "suzannes-sanctuary-norwich",
+    "name": "Suzanne's Sanctuary",
+    "area": "norwich",
+    "address": "Sapphire House, Norwich NR7 8SQ",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://thesolestudionorwich.book.app/",
+    "bookingUrl": "https://www.ovatu.com?source=bookapp-site&business=the-sole-studio-norwich",
+    "bookingPlatform": "ovatu",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thesolestudionorwich.book.app/",
+      "https://www.instagram.com/thesolestudionorwich"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.64967,
+    "lng": 1.327887,
+    "facebook": "https://www.facebook.com/946093112198635",
+    "embed": true
+  },
+  {
+    "id": "jj-nails-norwich",
+    "name": "JJ nails Norwich",
+    "area": "norwich",
+    "address": "155 Magdalen Street, Norwich NR3 1NF",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.jjnailsbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel polish",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://jjnailsbeauty.com/",
+    "sourceUrls": [
+      "https://jjnailsbeauty.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.638329,
+    "lng": 1.29698,
+    "facebook": "https://www.facebook.com/102977318720208"
+  },
+  {
+    "id": "lotus-thai-massage-norwich",
+    "name": "Lotus Thai Massage",
+    "area": "norwich",
+    "address": "14 Wroxham Road, Norwich NR12 7EA",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.lotusthaimassage.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7392 833555",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lotusthaimassage.co.uk/",
+      "https://www.instagram.com/lotusthaimassage"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.728188,
+    "lng": 1.369392,
+    "facebook": "https://www.facebook.com/lotusthaimassage2016"
+  },
+  {
+    "id": "oriental-massage-norwich",
+    "name": "Oriental Massage Norwich",
+    "area": "norwich",
+    "address": "Flat 1, 35 St. Augustines Street, Norwich NR3 3BY",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.orchid-massage.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7378 106363",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.orchid-massage.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.637161,
+    "lng": 1.293224,
+    "facebook": "https://www.facebook.com/Oriental-Therapy-Chinese-Massage-Norwich-726168467456009"
+  },
+  {
+    "id": "norwich-thai-massage-spa-norwich",
+    "name": "Norwich Thai Massage & Spa",
+    "area": "norwich",
+    "address": "6 Cromer Road, Norwich NR6 6ND",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.norwichthaimassage.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7933 738018",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Deep tissue massage 60 Min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Relaxing Massage 60 Min",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.norwichthaimassage.com/treatments",
+    "sourceUrls": [
+      "https://www.norwichthaimassage.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.657108,
+    "lng": 1.277294,
+    "facebook": "https://www.facebook.com/115782898251494"
+  },
+  {
+    "id": "chantara-thai-massage-norwich",
+    "name": "Chantara Thai Massage",
+    "area": "norwich",
+    "address": "Clarence House, 6 Clarence Road, Norwich NR1 1HH",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.chantara.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7925 617207",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Chantara Signature Relax Massage 60 mins",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.chantara.co.uk/",
+    "sourceUrls": [
+      "https://www.chantara.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.624954,
+    "lng": 1.313308,
+    "facebook": "https://www.facebook.com/profile.php?id=61559075205185"
+  },
+  {
+    "id": "bodyreset-norwich",
+    "name": "BodyReset Norwich",
+    "area": "norwich",
+    "address": "Unit 6, Court De Padel, Whiffler Road, Norwich NR3 2AG",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.bodyresetnorwich.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7867 022701",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bodyresetnorwich.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.650063,
+    "lng": 1.265696,
+    "facebook": "https://www.facebook.com/463848483475168"
+  },
+  {
+    "id": "laura-mti-holistic-massage-therapy-norwich",
+    "name": "L'aura MTI Holistic Massage Therapy",
+    "area": "norwich",
+    "address": "7 St Johns Alley, Norwich NR2 1DR",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.thelanesclinic.co.uk/",
+    "bookingUrl": "https://www.fresha.com/the-lanes-clinic-ovbh0lq5/booking?menu=true",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1603 660022",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thelanesclinic.co.uk/",
+      "https://www.instagram.com/TheLanesClinic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.630432,
+    "lng": 1.292834,
+    "facebook": "https://www.facebook.com/TheLanesClinic",
+    "embed": false
+  },
+  {
+    "id": "norwich-massage-company-norwich",
+    "name": "Norwich Massage Company",
+    "area": "norwich",
+    "address": "159 Holt Road, Norwich NR10 3DN",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.norwichmassagecompany.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7795 071606",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.norwichmassagecompany.com/",
+      "https://www.instagram.com/norwichmassagecompany"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.698421,
+    "lng": 1.243729,
+    "facebook": "https://www.facebook.com/norwichmassagecompany"
+  },
+  {
+    "id": "the-lux-thai-massage-norwich",
+    "name": "The Lux Thai Massage",
+    "area": "norwich",
+    "address": "16 Timberhill, Norwich NR1 3LB",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.theluxthaimassage.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7428 201038",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Thai Oil Massage 60 minutes",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai Deep Tissue massage 60 minutes",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Traditional Thai massage 60 minutes",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.theluxthaimassage.co.uk/services",
+    "sourceUrls": [
+      "https://www.theluxthaimassage.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.626709,
+    "lng": 1.295903
+  },
+  {
+    "id": "kd-soft-tissue-therapy-norwich",
+    "name": "Kd Soft Tissue Therapy",
+    "area": "norwich",
+    "address": "8 Heathside Road, Norwich NR1 1TH",
+    "services": [
+      "massage"
+    ],
+    "website": "https://kdsofttissuetherapy.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7879 268924",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kdsofttissuetherapy.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.62566,
+    "lng": 1.318327,
+    "facebook": "https://www.facebook.com/kdsofttissuetherapy"
+  }
+]

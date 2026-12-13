@@ -1,0 +1,1067 @@
+[
+  {
+    "id": "beautinity-bedford",
+    "name": "Beautinity",
+    "area": "bedford",
+    "address": "5 Bedford Street, Bedford MK45 2LU",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.beautinity.com/",
+    "bookingUrl": "https://phorest.com/book/salons/beautinity",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1525 403212",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautinity.com/",
+      "https://www.instagram.com/beautinity_salon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.032154,
+    "lng": -0.493046,
+    "facebook": "https://www.facebook.com/93590383860",
+    "embed": true
+  },
+  {
+    "id": "instyle-beauty-studio-bedford",
+    "name": "Instyle Beauty-Studio",
+    "area": "bedford",
+    "address": "63 Midland Road, Bedford MK40 1PW",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "https://www.instylebeauty-beds.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1234 340331",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning with Standard Facial - 30 Mins",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning with Deluxe Facial - 60 Mins",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Hydra Facial - 60 Mins",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB Nails",
+        "amount": 27,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish with Express Manicure",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish with Protein Base",
+        "amount": 27,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Swedish Full Body - 60 Mins",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.instylebeauty-beds.com/services",
+    "sourceUrls": [
+      "https://www.instylebeauty-beds.com/",
+      "https://www.instagram.com/zarahealthandbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.136276,
+    "lng": -0.471283,
+    "facebook": "https://www.facebook.com/317529325013329"
+  },
+  {
+    "id": "salon-7-bedford",
+    "name": "Salon 7",
+    "area": "bedford",
+    "address": "18A Bunyan Road, Bedford MK42 8HL",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.salon7.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1234 840255",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Hair colour services",
+        "amount": 79,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.salon7.co.uk/",
+    "sourceUrls": [
+      "https://www.salon7.co.uk/",
+      "https://www.instagram.com/salon7bedford"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.117966,
+    "lng": -0.494424,
+    "facebook": "https://www.facebook.com/Salon7bedford"
+  },
+  {
+    "id": "beauty-breeze-bedford",
+    "name": "Beauty Breeze",
+    "area": "bedford",
+    "address": "101 Tavistock Street, Bedford MK40 2RR",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "hairdressers",
+      "massage"
+    ],
+    "website": "https://www.mybeautybreeze.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1234 300839",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Deep cleansing facial 40 min",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Neal's yard organic facial 60 min",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "OPI Gel Nails",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel extensions full set",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Classic lash extensions",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash cut & blow dry",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Dry cut only/trim",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash & blow dry",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Full Body massage 60 min",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Swedish Massage 60 min",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.mybeautybreeze.com/pricing.php",
+    "sourceUrls": [
+      "https://www.mybeautybreeze.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.141296,
+    "lng": -0.472257,
+    "facebook": "https://www.facebook.com/Beauty-Breeze-Hair-Beauty-Salon-525969237581955"
+  },
+  {
+    "id": "vis-a-vis-skin-clinic-bedford",
+    "name": "Vis A Vis Skin Clinic",
+    "area": "bedford",
+    "address": "6 Elmsdale Road, Bedford MK43 9JN",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.visavisskinclinic.com/",
+    "bookingUrl": "https://www.fresha.com/en-GB/a/vis-a-vis-skin-clinic-wootton-bedford-wootton-6-elmsdale-road-ysytaiba",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7904 301391",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.visavisskinclinic.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.100765,
+    "lng": -0.525004,
+    "embed": false
+  },
+  {
+    "id": "body-and-soul-bedford",
+    "name": "Body and Soul",
+    "area": "bedford",
+    "address": "Field Farm, Bedford MK44 2EE",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://www.bodyandsoulbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7894 807653",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.bodyandsoulbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.214432,
+    "lng": -0.437913,
+    "facebook": "https://www.facebook.com/bodyandsoul.86"
+  },
+  {
+    "id": "beauty-lodge-bedford",
+    "name": "Beauty Lodge Bedford",
+    "area": "bedford",
+    "address": "1 Maple Grove, Bedford MK41 9BA",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "http://www.beauty-lodge.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7511 429378",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beauty-lodge.co.uk:443/",
+      "https://www.instagram.com/beautylodgebedford"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.153812,
+    "lng": -0.446889,
+    "facebook": "https://www.facebook.com/beautylodgebedford"
+  },
+  {
+    "id": "reenas-beauty-salon-bedford",
+    "name": "Reena's Beauty Salon",
+    "area": "bedford",
+    "address": "12 Ampthill Road, Bedford MK42 9HE",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "hairdressers",
+      "massage"
+    ],
+    "website": "https://reenasbeautysalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1234 342605",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Fruit facial - 30 minutes",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Fruit facial - 60 minutes",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermalogica facial - 30 minutes",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express Manicure",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Biab Gel Manicure",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Classic lashes - medium look",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Classic lashes - fuller look",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Russian lashes - medium look",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Straight Cut",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Bob Cut",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Curtain Bang Cut",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.reenasbeautysalon.co.uk/price-list",
+    "sourceUrls": [
+      "https://www.reenasbeautysalon.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.127655,
+    "lng": -0.46999,
+    "facebook": "https://www.facebook.com/103549311984484"
+  },
+  {
+    "id": "nakemiin-bedford",
+    "name": "Näkemiin",
+    "area": "bedford",
+    "address": "72 High Street, Bedford MK43 7BH",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.nakemiin.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7572 730948",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nakemiin.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.20142,
+    "lng": -0.610073
+  },
+  {
+    "id": "the-hair-exchange-bedford",
+    "name": "The Hair Exchange",
+    "area": "bedford",
+    "address": "6 Station Road, Bedford MK44 3NZ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.thehairexchange.co.uk/",
+    "bookingUrl": "https://www.fresha.com/a/the-hair-exchange-blunham-6-station-road-w155anqe/booking?menu=true&utm_source=facebook",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7949 925375",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thehairexchange.co.uk/",
+      "https://www.instagram.com/thehairexchange_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.146484,
+    "lng": -0.321993,
+    "facebook": "https://www.facebook.com/theHairExchangeBlunham",
+    "embed": false
+  },
+  {
+    "id": "hc-hair-room-bedford",
+    "name": "Hc Hair Room",
+    "area": "bedford",
+    "address": "20 Victoria Drive, Bedford MK45 3LY",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://hchairroom.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7887 532385",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut and Blow Dry",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle, Cut and Blow Dry",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.hchairroom.com/services",
+    "sourceUrls": [
+      "http://www.hchairroom.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.063553,
+    "lng": -0.47708,
+    "facebook": "https://www.facebook.com/191479484578184"
+  },
+  {
+    "id": "brambles-studios-bedford",
+    "name": "Brambles Studios",
+    "area": "bedford",
+    "address": "5a Station Road, Bedford MK43 0PH",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://bramblesstudios.co.uk/",
+    "bookingUrl": "https://v2-book.getslick.com/salon/6242",
+    "bookingPlatform": "slick",
+    "phone": "+44 1234 768554",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry (Short)",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry (Mid)",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry (Long)",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Gents Cut",
+        "amount": 20,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 24,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Wet Cut (Mid)",
+        "amount": 32,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://bramblesstudios.co.uk/pricelist/",
+    "sourceUrls": [
+      "https://bramblesstudios.co.uk/",
+      "https://www.instagram.com/bramblesstudios",
+      "https://www.tiktok.com/@bramblesstudios"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.063034,
+    "lng": -0.547783,
+    "facebook": "https://www.facebook.com/bramblesstudios",
+    "embed": true
+  },
+  {
+    "id": "europa-hair-bedford",
+    "name": "Europa Hair",
+    "area": "bedford",
+    "address": "29a Tavistock Street, Bedford MK40 2RB",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.europahair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1234 358431",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.europahair.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.14019,
+    "lng": -0.468998,
+    "facebook": "https://www.facebook.com/EuropaBedford"
+  },
+  {
+    "id": "studiozen-hairdressers-bedford",
+    "name": "Studiozen Hairdressers",
+    "area": "bedford",
+    "address": "27 Chiltern Avenue, Bedford MK41 9EQ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://studiozen.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1234 350422",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry (above shoulder)",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry (below shoulder)",
+        "amount": 44,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://studiozen.uk/",
+    "sourceUrls": [
+      "https://studiozen.uk/",
+      "https://www.instagram.com/studiozen_hairsalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.148865,
+    "lng": -0.451652,
+    "facebook": "https://www.facebook.com/wwwstudiozen.uk"
+  },
+  {
+    "id": "brooks-hair-beauty-bedford",
+    "name": "Brooks Hair & Beauty",
+    "area": "bedford",
+    "address": "85 High Street, Bedford MK40 1NE",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.brooksspa.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1234 291309",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.brooksspa.com/",
+      "https://www.instagram.com/brooks_bedfordcollege"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.137478,
+    "lng": -0.466674,
+    "facebook": "https://www.facebook.com/brooksspa"
+  },
+  {
+    "id": "oktober-hair-and-beauty-bedford",
+    "name": "Oktober Hair and Beauty",
+    "area": "bedford",
+    "address": "92 High Street, Bedford MK41 6BW",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.oktoberhairandbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1234 325999",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.oktoberhairandbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.160748,
+    "lng": -0.494704,
+    "facebook": "https://www.facebook.com/Oktober-Hair-Beauty-146726398849970"
+  },
+  {
+    "id": "looks-hair-beauty-bedford",
+    "name": "Looks Hair & Beauty",
+    "area": "bedford",
+    "address": "35 Ford End Road, Bedford MK40 4JD",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://lookshairandbeautybedford.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1234 308123",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lookshairandbeautybedford.co.uk/",
+      "https://www.instagram.com/looksbedford"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.133255,
+    "lng": -0.48147,
+    "facebook": "https://www.facebook.com/Bedfordlookshairandbeauty"
+  },
+  {
+    "id": "aspects-hair-design-bedford",
+    "name": "Aspects Hair Design",
+    "area": "bedford",
+    "address": "Newbury Court, Newbury Lane, Bedford MK45 4ET",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://www.aspectshairdesign.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Shampoo, Cut & Finish",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Shampoo & Cut",
+        "amount": 21,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Shampoo, Cut & Finish (Long Hair)",
+        "amount": 43,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.aspectshairdesign.co.uk/price.html",
+    "sourceUrls": [
+      "http://www.aspectshairdesign.co.uk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.014816,
+    "lng": -0.427707,
+    "facebook": "https://www.facebook.com/221862161510540"
+  },
+  {
+    "id": "lucia-hair-art-bedford",
+    "name": "Lucia Hair Art",
+    "area": "bedford",
+    "address": "102 Dunstable Street, Bedford MK45 2JP",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://luciahairart.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=2fa51262-02b3-4467-afab-4ca60febcfce&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1525 841301",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://luciahairart.co.uk/",
+      "https://www.instagram.com/luciahairart"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.031288,
+    "lng": -0.493462,
+    "facebook": "https://www.facebook.com/profile.php?id=61552402710956",
+    "embed": false
+  },
+  {
+    "id": "jeeves-gentlemans-hair-grooming-salon-bedford",
+    "name": "Jeeves Gentleman's Hair & Grooming Salon",
+    "area": "bedford",
+    "address": "80 High Street, Bedford MK40 1NN",
+    "services": [
+      "barbers",
+      "hairdressers"
+    ],
+    "website": "https://www.jeevesbarber.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1234 215050",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.jeevesbarber.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.137859,
+    "lng": -0.466828,
+    "facebook": "https://www.facebook.com/350597808446556"
+  },
+  {
+    "id": "fade-fx-barber-shop-bedford",
+    "name": "Fade Fx Barber shop",
+    "area": "bedford",
+    "address": "195 Bedford Road, Bedford MK42 8DD",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.fadefxbarbers.com/",
+    "bookingUrl": "https://www.fresha.com/book-now/fade-fx-barbers-u6yrgi96/all-offer?pId=1050867",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1234 856333",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircuts",
+        "amount": 17,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 20,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Taper fade",
+        "amount": 20,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://fadefxbarbers.com/",
+    "sourceUrls": [
+      "https://fadefxbarbers.com/",
+      "https://www.instagram.com/fadefxbarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.120384,
+    "lng": -0.491918,
+    "facebook": "https://www.facebook.com/Fadefx",
+    "embed": false
+  },
+  {
+    "id": "dannys-barber-shop-bedford",
+    "name": "Danny's Barber Shop",
+    "area": "bedford",
+    "address": "100A Dunstable Street, Bedford MK45 2JP",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.dannysbarbershop.co.uk/",
+    "bookingUrl": "https://iframe-832.nearcut.com/book/shops/ATSY0O/services?source_domain=https%3A%2F%2Fwww.dannysbarbershop.co.uk%2F",
+    "bookingPlatform": "nearcut",
+    "phone": "+44 1525 404324",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Skin fade",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.dannysbarbershop.co.uk/barber-pricelist",
+    "sourceUrls": [
+      "https://www.dannysbarbershop.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.031174,
+    "lng": -0.493313,
+    "facebook": "https://www.facebook.com/Dannys-Barber-Shop-280706775372424",
+    "embed": false
+  },
+  {
+    "id": "vintage-thai-spa-bedford",
+    "name": "Vintage Thai Spa",
+    "area": "bedford",
+    "address": "136 Bedford Road, Bedford MK42 8BH",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.vintagethaispa.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1234 840888",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Vintage Signature Massage 60 min",
+        "amount": 53,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Traditional Thai Massage 60 min",
+        "amount": 63,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep Tissue & Sports Massage 60 min",
+        "amount": 63,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.vintagethaispa.co.uk/massage-treatments",
+    "sourceUrls": [
+      "https://www.vintagethaispa.co.uk/",
+      "https://www.instagram.com/vintagethaispa"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.120068,
+    "lng": -0.492092,
+    "facebook": "https://www.facebook.com/VintageThaiSpa"
+  },
+  {
+    "id": "relaxing-massage-in-bedford",
+    "name": "Relaxing Massage In BEDFORD",
+    "area": "bedford",
+    "address": "135 A Midland Road, Bedford MK40 1DN",
+    "services": [
+      "massage"
+    ],
+    "website": "https://massage-therapist-bedford.ueniweb.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7483 865624",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://massage-therapist-bedford.ueniweb.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.135174,
+    "lng": -0.475561,
+    "facebook": "https://www.facebook.com/settings"
+  },
+  {
+    "id": "thai-modern-massage-therapy-bedford",
+    "name": "Thai Modern Massage & Therapy",
+    "area": "bedford",
+    "address": "100 Bedford Road, Bedford MK42 8BG",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.thai-modernmassage.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7516 568945",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thai-modernmassage.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.121132,
+    "lng": -0.488758,
+    "facebook": "https://www.facebook.com/Thai-Modern-Massage-109043327565429"
+  },
+  {
+    "id": "remedy-sports-massage-bedford",
+    "name": "Remedy Sports Massage",
+    "area": "bedford",
+    "address": "8, Mile Radius, Bedford MK43 8LJ",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.remedysportsmassage.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7814 007049",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.remedysportsmassage.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.150574,
+    "lng": -0.526002,
+    "facebook": "https://www.facebook.com/Remedy-Sports-Massage-1785329268461084"
+  },
+  {
+    "id": "lelawadee-thai-massage-bedford",
+    "name": "Lelawadee Thai Massage",
+    "area": "bedford",
+    "address": "14 Risborough Road, Bedford MK41 9QL",
+    "services": [
+      "massage"
+    ],
+    "website": "https://lelawadeethaimassage.com/",
+    "bookingUrl": "https://book.squareup.com/appointments/g5vyili42pjdh6/location/LKC0S0J7DSTH0/services",
+    "bookingPlatform": "square",
+    "phone": "+44 7745 308946",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lelawadeethaimassage.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.139687,
+    "lng": -0.441898,
+    "embed": true
+  },
+  {
+    "id": "aarya-nails-beauty-bedford",
+    "name": "Aarya Nails & Beauty",
+    "area": "bedford",
+    "address": "Unit 5, Howard Centre, Horne Lane, Bedford MK40 1UH",
+    "services": [
+      "nail-salons",
+      "eyelash-extensions",
+      "hairdressers",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.aaryasalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1234 910056",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 17,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish -On Hand",
+        "amount": 21,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full Set BIAB Extension",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Russian/Hybrid Lashes Natural Look",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Russian/Hybrid Lashes Medium Look",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Russian/Hybrid Lashes Fuller Look",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Full Body Massage 60 min",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://aaryasalon.co.uk/pricing/",
+    "sourceUrls": [
+      "https://aaryasalon.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.13522,
+    "lng": -0.469727,
+    "facebook": "https://www.facebook.com/342604939983177"
+  },
+  {
+    "id": "glow-glam-gs-bedford",
+    "name": "Glow&glam Gs",
+    "area": "bedford",
+    "address": "31 Rowallan Drive, Bedford MK41 8AR",
+    "services": [
+      "makeup-artists",
+      "eyelash-extensions",
+      "beauty-salons"
+    ],
+    "website": "https://glowglamgs.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/glow-glam-gs-lbqzmnsw/all-offer?share&pId=1454543",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7882 056625",
+    "prices": [
+      {
+        "service": "makeup-artists",
+        "label": "Wedding Day Bridal Makeup",
+        "amount": 180,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://glowglamgs.co.uk/services/",
+    "sourceUrls": [
+      "https://glowglamgs.co.uk/",
+      "https://www.instagram.com/glow_glam_gs"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.156837,
+    "lng": -0.450118,
+    "facebook": "https://www.facebook.com/beautyshadesbygreta",
+    "embed": false
+  }
+]

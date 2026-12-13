@@ -1,0 +1,672 @@
+[
+  {
+    "id": "the-beauty-bar-wigan",
+    "name": "The Beauty Bar",
+    "area": "wigan",
+    "address": "27 Rectory Road, Wigan WN4 0QD",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.thebeautybaracademy.co.uk/",
+    "bookingUrl": "https://bookings.gettimely.com/thebeautybar38/bb/book",
+    "bookingPlatform": "timely",
+    "phone": "+44 1942 375530",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thebeautybaracademy.co.uk/",
+      "https://www.instagram.com/beautybarsalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.496483,
+    "lng": -2.666119,
+    "facebook": "https://www.facebook.com/renailbar",
+    "embed": true
+  },
+  {
+    "id": "sf-aesthetics-wigan",
+    "name": "Sf Aesthetics",
+    "area": "wigan",
+    "address": "91 Spencer Road, Wigan WN1 2QR",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.sfaesthetics.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7887 986983",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Alumier MD Chemical Peel Acne/Rosacea/Pigmentation",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microneedling",
+        "amount": 200,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.sfaesthetics.co.uk/prices/",
+    "sourceUrls": [
+      "https://www.sfaesthetics.co.uk/",
+      "https://www.instagram.com/sf_medical_aesthetics",
+      "https://www.tiktok.com/@sfaesthetics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.560081,
+    "lng": -2.638752,
+    "facebook": "https://www.facebook.com/SFAestheticsltd"
+  },
+  {
+    "id": "nicola-jayne-beauty-aesthetics-wigan",
+    "name": "Nicola Jayne Beauty & Aesthetics",
+    "area": "wigan",
+    "address": "52 Whelley, Wigan WN1 3PQ",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.nicolajaynebeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure - OPI Enamel Polish",
+        "amount": 10,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure - OPI Infinite Shine",
+        "amount": 12,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure - OPI Gel Color",
+        "amount": 20,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nicolajaynebeauty.co.uk/nails.php",
+    "sourceUrls": [
+      "https://www.nicolajaynebeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.551399,
+    "lng": -2.617471
+  },
+  {
+    "id": "salon-rouge-aesthetics-wigan",
+    "name": "Salon Rouge Aesthetics",
+    "area": "wigan",
+    "address": "47 Mesnes Street, Wigan WN1 1QX",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "hairdressers",
+      "massage"
+    ],
+    "website": "http://www.salonrougewigan.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1942 396373",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Refresher Facial",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Deep Cleansing Facial",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Anti Bacterial Facial Treatment",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shallac Nails With Manicure",
+        "amount": 27,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Full Set",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Creative Re-Style",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.salonrougewigan.co.uk/services-pricing.html",
+    "sourceUrls": [
+      "http://www.salonrougewigan.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.549114,
+    "lng": -2.63168,
+    "facebook": "https://www.facebook.com/939638456114204"
+  },
+  {
+    "id": "natural-nurse-aesthetics-wigan",
+    "name": "Natural Nurse Aesthetics",
+    "area": "wigan",
+    "address": "4 High Street, Wigan WN6 0HL",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://naturalnurseaesthetics.com/",
+    "bookingUrl": "https://bookings.gettimely.com/natutalnurseaesthetics/",
+    "bookingPlatform": "timely",
+    "phone": "+44 7712 205926",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://naturalnurseaesthetics.com/",
+      "https://www.instagram.com/natural.nurse.aesthetics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.586388,
+    "lng": -2.663671,
+    "facebook": "https://www.facebook.com/natural.nurse.aesthetics",
+    "embed": true
+  },
+  {
+    "id": "beautyweave-wigan",
+    "name": "Beautyweave",
+    "area": "wigan",
+    "address": "265 Woodhouse Lane, Wigan WN6 7NR",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://www.beautyweave.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7954 689356",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.beautyweave.co.uk/",
+      "https://www.instagram.com/beautyweave_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.554413,
+    "lng": -2.65635,
+    "facebook": "https://www.facebook.com/BeautyWeave"
+  },
+  {
+    "id": "bella-aesthetics-wigan",
+    "name": "Bella Aesthetics",
+    "area": "wigan",
+    "address": "31 Wigan Lane, Wigan WN1 1XR",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://bellaaestheticsclinic.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7868 899823",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bellaaestheticsclinic.co.uk",
+      "https://www.instagram.com/bellaaestheticswigan"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.552414,
+    "lng": -2.627601,
+    "facebook": "https://www.facebook.com/BelindaAesthetics"
+  },
+  {
+    "id": "petite-soleil-wigan",
+    "name": "Petite Soleil",
+    "area": "wigan",
+    "address": "9-11 Church Lane, Wigan WN6 8BD",
+    "services": [
+      "nail-salons",
+      "eyelash-extensions",
+      "beauty-salons",
+      "makeup-artists"
+    ],
+    "website": "https://www.petitesoleil.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1257 253240",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish with Manicure",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Bottle Hard Gel Tips with Gel Polish",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Bottle BIAB Overlay with Gel Polish",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "makeup-artists",
+        "label": "Full Face Makeup",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "makeup-artists",
+        "label": "Bridal Makeup (wedding day)",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://petitesoleil.co.uk/beauty-treatments",
+    "sourceUrls": [
+      "https://petitesoleil.co.uk/",
+      "https://www.instagram.com/petite_soleilxox"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.572594,
+    "lng": -2.691675,
+    "facebook": "https://www.facebook.com/petitesoleilxox"
+  },
+  {
+    "id": "springs-hair-wigan",
+    "name": "Springs Hair",
+    "area": "wigan",
+    "address": "258 Wigan Road, Wigan WN4 0AR",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.springshair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1942 727373",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.springshair.co.uk/",
+      "https://www.instagram.com/springshairmakeup"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.501041,
+    "lng": -2.647724,
+    "facebook": "https://www.facebook.com/springshairlimited"
+  },
+  {
+    "id": "hair-beauty-and-laser-company-wigan",
+    "name": "Hair Beauty and Laser Company",
+    "area": "wigan",
+    "address": "21-23 Wigan Road, Wigan WN2 1DH",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.hairandbeautywigan.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1942 826699",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Balayage",
+        "amount": 79.95,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Balayage with Roots",
+        "amount": 94.95,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "1/2 Head Highlights",
+        "amount": 52.95,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full Set",
+        "amount": 28.95,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB Nails (Naked)",
+        "amount": 34.95,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB with Gel Polish Finish",
+        "amount": 36.95,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "MICRODERMABRASION 30min",
+        "amount": 34.95,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "MICRODERMABRASION 60min",
+        "amount": 54.95,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Carbon facial",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hairandbeautywigan.co.uk/our-services",
+    "sourceUrls": [
+      "https://www.hairandbeautywigan.co.uk/",
+      "https://www.instagram.com/hairandbeautycowigan"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.558125,
+    "lng": -2.605438,
+    "facebook": "https://www.facebook.com/thehairbeautyandlasercompany"
+  },
+  {
+    "id": "leah-marie-hair-beauty-wigan",
+    "name": "Leah Marie Hair & Beauty",
+    "area": "wigan",
+    "address": "40 Market Street, Wigan WN2 3AN",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://leah-marie.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1942 254922",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://leah-marie.co.uk/",
+      "https://www.instagram.com/leah_marie_hair_and_beauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.536682,
+    "lng": -2.577035,
+    "facebook": "https://www.facebook.com/693694467381842"
+  },
+  {
+    "id": "the-cutting-crew-hair-salon-wigan",
+    "name": "The Cutting Crew Hair Salon",
+    "area": "wigan",
+    "address": "217 Ince Green Lane, Wigan WN3 4RP",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://www.thecuttingcrewwigan.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1942 230410",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash, Dry & Cut",
+        "amount": 17,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cap Highlights",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "All Over Colour",
+        "amount": 50,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.thecuttingcrewwigan.co.uk/hair-services/",
+    "sourceUrls": [
+      "http://www.thecuttingcrewwigan.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.537609,
+    "lng": -2.615537,
+    "facebook": "https://www.facebook.com/thecuttingcrewsalonwigan"
+  },
+  {
+    "id": "from-the-root-wigan",
+    "name": "From the root",
+    "area": "wigan",
+    "address": "751 Atherton Road, Wigan WN2 4SB",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://book.thesalon.app/salon/962b521d-25f6-4c9c-9654-aa7330d838db/booking/new",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1942 258333",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://book.frively.com/salons/962b521d-25f6-4c9c-9654-aa7330d838db/book",
+      "https://www.instagram.com/Fromtheroot.salon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.523857,
+    "lng": -2.547187,
+    "facebook": "https://www.facebook.com/124695961019053"
+  },
+  {
+    "id": "head-salon-and-cafe-wigan",
+    "name": "Head Salon and Cafe",
+    "area": "wigan",
+    "address": "734 Ormskirk Road, Wigan WN5 8BB",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.headsalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1942 221719",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and blow (long)",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut and blow (short)",
+        "amount": 26,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut and restyle",
+        "amount": 37,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.headsalon.co.uk/services-1",
+    "sourceUrls": [
+      "https://www.headsalon.co.uk/",
+      "https://www.instagram.com/headsalonwigan"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.535782,
+    "lng": -2.679722,
+    "facebook": "https://www.facebook.com/Head-Salon-114776776985516"
+  },
+  {
+    "id": "barber-bottega-wigan",
+    "name": "Barber bottega",
+    "area": "wigan",
+    "address": "35 Larch Avenue, Wigan WN5 9QN",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://rsrvd.co.uk/b/barber-bottega",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7932 916578",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircut (30 min)",
+        "amount": 25,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://rsrvd.co.uk/b/barber-bottega",
+    "sourceUrls": [
+      "https://rsrvd.co.uk/b/barber-bottega"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.536987,
+    "lng": -2.66777,
+    "facebook": "https://www.facebook.com/692065364242592"
+  },
+  {
+    "id": "sunshine-thai-massage-wigan",
+    "name": "Sunshine Thai Massage",
+    "area": "wigan",
+    "address": "58 Bryn Street, Wigan WN4 9AU",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.sunshine-thaimassage.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7568 463596",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sunshine-thaimassage.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.487686,
+    "lng": -2.638747
+  },
+  {
+    "id": "mb-sports-massage-wigan",
+    "name": "MB Sports Massage",
+    "area": "wigan",
+    "address": "18 Broad O'TH'Lane, Wigan WN6 8EA",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.physioandfootsurgery.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1257 368685",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Sports Massage 30 Minutes",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Sports Massage 45 Minutes",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.physioandfootsurgery.co.uk/prices",
+    "sourceUrls": [
+      "https://www.physioandfootsurgery.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.572803,
+    "lng": -2.692899,
+    "facebook": "https://www.facebook.com/465926096818864"
+  },
+  {
+    "id": "rela-thai-massage-wigan",
+    "name": "Rela Thai Massage",
+    "area": "wigan",
+    "address": "Unit 132, Bradley Hall Trading Estate, Wigan WN6 0YS",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.rela-thaimassage.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7391 247151",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Traditional Thai Massage 60 minutes",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai Oil Massage 60 minutes",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Swedish Massage 60 minutes",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.rela-thaimassage.co.uk/Massages.html",
+    "sourceUrls": [
+      "https://www.rela-thaimassage.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.592831,
+    "lng": -2.648791,
+    "facebook": "https://www.facebook.com/103848159120377"
+  }
+]

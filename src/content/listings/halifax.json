@@ -1,0 +1,418 @@
+[
+  {
+    "id": "monroes-hair-halifax",
+    "name": "Monroes Hair",
+    "area": "halifax",
+    "address": "6 Powell Street, Halifax HX1 1LN",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://www.monroes-hair.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1422 330139",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and Finish",
+        "amount": 34,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.monroes-hair.co.uk/salon-price-list",
+    "sourceUrls": [
+      "http://www.monroes-hair.co.uk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.721703,
+    "lng": -1.862297
+  },
+  {
+    "id": "haley-joanne-hair-and-beauty-halifax",
+    "name": "Haley Joanne Hair And Beauty",
+    "area": "halifax",
+    "address": "349 Skircoat Green Road, Halifax HX3 0LX",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://haleyjoannehairandbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1422 403349",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash, Cut and Style",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Curly Blow Dry",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://haleyjoannehairandbeauty.co.uk/treatment-list/hair-price-list/",
+    "sourceUrls": [
+      "https://haleyjoannehairandbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.703358,
+    "lng": -1.863153,
+    "facebook": "https://www.facebook.com/haleyjoannehairandbeauty"
+  },
+  {
+    "id": "the-green-house-hair-beauty-halifax",
+    "name": "The Green House Hair & Beauty",
+    "area": "halifax",
+    "address": "1 Ivy Terrace, Halifax HX3 8BD",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://thegreenhousehairandbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7917 006506",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thegreenhousehairandbeauty.co.uk/",
+      "https://www.instagram.com/thegreenhousehairandbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.723694,
+    "lng": -1.802554,
+    "facebook": "https://www.facebook.com/432343016821269"
+  },
+  {
+    "id": "gleam-hair-studio-halifax",
+    "name": "Gleam Hair Studio",
+    "area": "halifax",
+    "address": "46 Wakefield Road, Halifax HX3 8AQ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://book.thesalon.app/salon/1e9ddd44-36a2-45de-9d32-dff70d3a028a/booking/new",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7983 305539",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Curly Blow-dry 60 minutes",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://book.frively.com/salons/1e9ddd44-36a2-45de-9d32-dff70d3a028a",
+    "sourceUrls": [
+      "https://book.frively.com/salons/1e9ddd44-36a2-45de-9d32-dff70d3a028a/book"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.725346,
+    "lng": -1.80801,
+    "facebook": "https://www.facebook.com/112458505080738"
+  },
+  {
+    "id": "hair-by-kizzy-halifax",
+    "name": "Hair By Kizzy",
+    "area": "halifax",
+    "address": "Cordelia Jones Hairdressing, 7 Leeds Road, Halifax HX3 8ND",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://www.hairbykizzy.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blowdry",
+        "amount": 15,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Signature Brush Blowdry",
+        "amount": 20,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.hairbykizzy.co.uk/price-list",
+    "sourceUrls": [
+      "http://www.hairbykizzy.co.uk/",
+      "https://www.instagram.com/hair_by_kizzy"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.725658,
+    "lng": -1.81154,
+    "facebook": "https://www.facebook.com/hairbykizzy"
+  },
+  {
+    "id": "color-bar-halifax",
+    "name": "Color Bar",
+    "area": "halifax",
+    "address": "The Old Bakery, Cain Lane, Halifax HX3 9SA",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.halifaxpeople.com/Color-Bar.html",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1422 385375",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.halifaxpeople.com/Color-Bar.html",
+      "https://www.instagram.com/halifaxpeople"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.709579,
+    "lng": -1.831321,
+    "facebook": "https://www.facebook.com/halifaxpeople"
+  },
+  {
+    "id": "the-hairloom-halifax",
+    "name": "The Hairloom",
+    "area": "halifax",
+    "address": "328 Dean Clough, Halifax HX3 5AX",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://www.thehairloom.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1422 380339",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Shampoo, Cut & Finish",
+        "amount": 30.5,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Shampoo & Blowdry",
+        "amount": 19.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://thehairloom.co.uk/prices/",
+    "sourceUrls": [
+      "http://thehairloom.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.726238,
+    "lng": -1.861564,
+    "facebook": "https://www.facebook.com/pages/The-Hairloom/203076233201707"
+  },
+  {
+    "id": "spata-health-beauty-halifax",
+    "name": "Spata Health & Beauty",
+    "area": "halifax",
+    "address": "Lees Bldg, 6A Lees Buildings, Halifax Road, Halifax HX3 8EW",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "http://www.spatahealthandbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1422 200111",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://spatahealthandbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.725544,
+    "lng": -1.813334,
+    "facebook": "https://www.facebook.com/spatahealthandbeauty"
+  },
+  {
+    "id": "nees-aesthetics-halifax",
+    "name": "Nee's Aesthetics",
+    "area": "halifax",
+    "address": "Lash’D, 14 Clare Road, Halifax HX1 2HX",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://nees-aesthetics.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7909 442503",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nees-aesthetics.co.uk/",
+      "https://www.instagram.com/nees_aesthetics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.720226,
+    "lng": -1.859463,
+    "facebook": "https://www.facebook.com/profile.php?id=100063491621504"
+  },
+  {
+    "id": "creative-beauty-halifax",
+    "name": "Creative Beauty",
+    "area": "halifax",
+    "address": "1 Kiln Croft, Halifax HX4 9PD",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "http://www.creativebeauty-halifax.co.uk/",
+    "bookingUrl": "https://phorest.com/book/salons/creativebeauty",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1422 310983",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://creativebeautyhalifax.co.uk/",
+      "https://www.instagram.com/creativebeauty_yorkshire"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.671135,
+    "lng": -1.883813,
+    "facebook": "https://www.facebook.com/creativebeautystainland",
+    "embed": true
+  },
+  {
+    "id": "christys-beauty-halifax",
+    "name": "Christys-Beauty Halifax",
+    "area": "halifax",
+    "address": "46 Cote Hill Burnley Road, Halifax HX2 7LZ",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.christysbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1422 839222",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Facial",
+        "amount": 36,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 18,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.christysbeauty.co.uk/",
+    "sourceUrls": [
+      "https://www.christysbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.719967,
+    "lng": -1.902924,
+    "facebook": "https://www.facebook.com/christysbeauty.halifax"
+  },
+  {
+    "id": "haven-house-halifax",
+    "name": "Haven House",
+    "area": "halifax",
+    "address": "10 Fall Spring Green, Halifax HX4 9QN",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.havenhousehalifax.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7901 958761",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://havenhousehalifax.co.uk/",
+      "https://www.instagram.com/havenhouseholistics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.671597,
+    "lng": -1.887154,
+    "facebook": "https://www.facebook.com/HavenHouseHalifax"
+  },
+  {
+    "id": "beautyspecialists-dean-clough-halifax",
+    "name": "BeautySpecialists Dean clough",
+    "area": "halifax",
+    "address": "Unit 4 F mill, the court yard, dean clough, Halifax HX3 5AX",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.beautyspecialisthalifax.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Elemis Expert Touch Renew Facial 30 Mins",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Elemis Expert Touch Nourish Facial 30 Mins",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Elemis Expert Touch Reveal Facial 30Mins",
+        "amount": 30,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://beautyspecialisthalifax.co.uk/biotec-facials/",
+    "sourceUrls": [
+      "https://beautyspecialisthalifax.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.729103,
+    "lng": -1.867059,
+    "facebook": "https://www.facebook.com/beautyspecialists.deanclough"
+  }
+]

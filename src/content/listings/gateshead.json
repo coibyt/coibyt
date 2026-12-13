@@ -1,0 +1,320 @@
+[
+  {
+    "id": "gemini-hair-beauty-gateshead",
+    "name": "Gemini Hair & Beauty",
+    "area": "gateshead",
+    "address": "115 Southend Road, Gateshead NE9 6XS",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.geminihairbeautygateshead.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 191 482 5796",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.geminihairbeautygateshead.co.uk/",
+      "https://www.instagram.com/geminihair.beauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.932568,
+    "lng": -1.588515,
+    "facebook": "https://www.facebook.com/Geminibeautyhair"
+  },
+  {
+    "id": "brow-wow-gateshead",
+    "name": "Brow Wow",
+    "area": "gateshead",
+    "address": "520 Durham Road, Gateshead NE9 6HU",
+    "services": [
+      "beauty-salons",
+      "eyelash-extensions"
+    ],
+    "website": "https://www.browwowbar.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 191 447 9394",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning Facial",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microneedling",
+        "amount": 62,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://browwowbar.co.uk/pricing/",
+    "sourceUrls": [
+      "https://browwowbar.co.uk/",
+      "https://www.instagram.com/browwowbar"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.936172,
+    "lng": -1.599757,
+    "facebook": "https://www.facebook.com/browwowbar"
+  },
+  {
+    "id": "newcastle-skin-clinic-gateshead",
+    "name": "Newcastle Skin Clinic",
+    "area": "gateshead",
+    "address": "Newcastle Skin Clinic, Unit 15, Maingate, Gateshead NE11 0BE",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.newcastleskinclinic.co.uk",
+    "bookingUrl": "https://newcastleskin.eu.zenoti.com/webstoreNew/services/2b86914c-c579-4550-ba09-a4fcd8a2215b",
+    "bookingPlatform": "other",
+    "phone": "+44 191 500 0330",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.newcastleskinclinic.co.uk",
+      "https://www.tiktok.com/@newcastleskinclinic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.942879,
+    "lng": -1.623506,
+    "facebook": "https://www.facebook.com/newcastleskinclinic",
+    "embed": false
+  },
+  {
+    "id": "skin-solutions-gateshead",
+    "name": "Skin Solutions",
+    "area": "gateshead",
+    "address": "291 Old Durham Road, Gateshead NE8 3TS",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://myskinsolutions.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7866 044748",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Ultrasound Mesotherapy Facial (no needles)",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://myskinsolutions.co.uk/treatments/facials/",
+    "sourceUrls": [
+      "https://myskinsolutions.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.950184,
+    "lng": -1.594552,
+    "facebook": "https://www.facebook.com/471460629922126"
+  },
+  {
+    "id": "cover-beauty-gateshead",
+    "name": "Cover Beauty",
+    "area": "gateshead",
+    "address": "Unit F11, St. Michaels Way, Gateshead NE11 9YG",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.coverbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 191 460 3821",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.coverbeauty.co.uk/",
+      "https://www.instagram.com/coverbeautyne"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.956848,
+    "lng": -1.666914,
+    "facebook": "https://www.facebook.com/coverbeautysalon"
+  },
+  {
+    "id": "sparkle-beauty-gateshead",
+    "name": "Sparkle Beauty",
+    "area": "gateshead",
+    "address": "486 Durham Road, Gateshead NE9 6HU",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://sparkle-beauty.uk/",
+    "bookingUrl": "https://bookings.gettimely.com/sparklebeauty2/bb/book",
+    "bookingPlatform": "timely",
+    "phone": "+44 7921 928546",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "60 Minute Bespoke Facial",
+        "amount": 67,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "90 Minute Bespoke Facial",
+        "amount": 97,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://sparkle-beauty.uk/sparkle-bespoke/",
+    "sourceUrls": [
+      "https://sparkle-beauty.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.936741,
+    "lng": -1.599963,
+    "facebook": "https://www.facebook.com/325890720827",
+    "embed": true
+  },
+  {
+    "id": "the-dream-beauty-gateshead",
+    "name": "The Dream Beauty",
+    "area": "gateshead",
+    "address": "Tower, 541-543, Gateshead NE9 5EY",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.thedreambeauty.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7440 451694",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thedreambeauty.uk/",
+      "https://www.instagram.com/thedreambeautyuk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.935135,
+    "lng": -1.599173
+  },
+  {
+    "id": "stephs-barber-shop-gateshead",
+    "name": "Steph's Barber Shop",
+    "area": "gateshead",
+    "address": "535 Durham Road, Gateshead NE9 5EY",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://www.stephsbarbershop.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7581 373989",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Men's cut",
+        "amount": 14,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Skin fade",
+        "amount": 16,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.stephsbarbershop.co.uk",
+    "sourceUrls": [
+      "http://www.stephsbarbershop.co.uk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.935249,
+    "lng": -1.599264,
+    "facebook": "https://www.facebook.com/stephsbarbershop"
+  },
+  {
+    "id": "boz-barber-gateshead",
+    "name": "Boz barber",
+    "area": "gateshead",
+    "address": "159 Bensham Road, Gateshead NE8 1UR",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.bozbarbers.co.uk/",
+    "bookingUrl": "https://nearcut.com",
+    "bookingPlatform": "nearcut",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.bozbarbers.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.957195,
+    "lng": -1.611794,
+    "facebook": "https://www.facebook.com/142457382579884",
+    "embed": false
+  },
+  {
+    "id": "kamo-barbers-gateshead",
+    "name": "Kamo Barbers Gateshead",
+    "area": "gateshead",
+    "address": "92 Glebe Terrace, Gateshead NE11 9NQ",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.kamogateshead.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 191 670 3510",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircut",
+        "amount": 18.5,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 20.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kamogateshead.co.uk/",
+    "sourceUrls": [
+      "https://www.kamogateshead.co.uk/",
+      "https://www.instagram.com/kamo.barbersgateshead"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.948841,
+    "lng": -1.650278,
+    "facebook": "https://www.facebook.com/p/Kamo-Barbers-Gateshead-100092278336455"
+  },
+  {
+    "id": "chroma-nails-spa-gateshead",
+    "name": "Chroma Nails & Spa",
+    "area": "gateshead",
+    "address": "417 Durham Road, Gateshead NE9 5AN",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://chromabeauty.co.uk/",
+    "bookingUrl": "https://chroma.setmore.com",
+    "bookingPlatform": "setmore",
+    "phone": "+44 7713 695146",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://chromabeauty.co.uk/",
+      "https://www.instagram.com/chroma_nails_spa"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.937382,
+    "lng": -1.599564,
+    "facebook": "https://www.facebook.com/chroma.nails.spa",
+    "embed": true
+  }
+]

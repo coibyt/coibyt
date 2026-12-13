@@ -1,0 +1,969 @@
+[
+  {
+    "id": "aquarius-day-spa-and-beauty-hull",
+    "name": "Aquarius Day Spa And Beauty",
+    "area": "hull",
+    "address": "29 Princes Avenue, Hull HU5 3RX",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.aquariusdayspa.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=1befd3f2-ced2-46cd-a794-27acba30d79d&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 7577 296068",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Million Dollar Facial",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Million Dollar Micro-needling (Facial Protocol)",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Million Dollar Super Facial Super Glow",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Manicure Gel Polish",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express Manicure",
+        "amount": 27,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.aquariusdayspa.co.uk/",
+    "sourceUrls": [
+      "https://www.aquariusdayspa.co.uk/",
+      "https://www.instagram.com/aquarius_dayspa",
+      "https://www.tiktok.com/@nessaskincareandbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.752499,
+    "lng": -0.36104,
+    "embed": false
+  },
+  {
+    "id": "angels-beauty-lounge-spa-hull",
+    "name": "Angels Beauty Lounge & Spa",
+    "area": "hull",
+    "address": "8 Souttergate, Hull HU12 8JS",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.angelsbeautylounge.co.uk/",
+    "bookingUrl": "https://phorest.com/book/salons/angelsbeautyloungespa",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1482 898888",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.angelsbeautylounge.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.741947,
+    "lng": -0.19864,
+    "embed": true
+  },
+  {
+    "id": "the-salon-hull",
+    "name": "The Salon",
+    "area": "hull",
+    "address": "58 Chanterlands Avenue, Hull HU5 3TT",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://www.thesalonhull.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1482 342652",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & blow dry",
+        "amount": 44.99,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 49.99,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow-dry · long",
+        "amount": 33.99,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Wet cut",
+        "amount": 24.99,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thesalonhull.co.uk/unisexsalonhullprices.html",
+    "sourceUrls": [
+      "https://www.thesalonhull.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.754047,
+    "lng": -0.373562,
+    "facebook": "https://www.facebook.com/318940748145117"
+  },
+  {
+    "id": "elements-hull",
+    "name": "Elements Hull",
+    "area": "hull",
+    "address": "733 Holderness Road, Hull HU8 9AR",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.elementshull.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7547 419575",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.elementshull.com/",
+      "https://www.instagram.com/elements_hull"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.766006,
+    "lng": -0.29012,
+    "facebook": "https://www.facebook.com/elementshull"
+  },
+  {
+    "id": "the-sanctuary-hull",
+    "name": "The Sanctuary",
+    "area": "hull",
+    "address": "149 Newland Avenue, Hull HU5 2ER",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.thesanctuaryhull.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1482 442203",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thesanctuaryhull.com/",
+      "https://www.instagram.com/thesanctuaryhull"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.765125,
+    "lng": -0.358894,
+    "facebook": "https://www.facebook.com/thesanctuaryhull"
+  },
+  {
+    "id": "the-powder-room-hull",
+    "name": "The Powder Room",
+    "area": "hull",
+    "address": "56 Chanterlands Avenue, Hull HU5 3TT",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.thepowderroomhull.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7457 402657",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 28,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.thepowderroomhull.co.uk/",
+    "sourceUrls": [
+      "https://www.thepowderroomhull.co.uk/",
+      "https://www.instagram.com/thepowderroomhull"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.753979,
+    "lng": -0.37343,
+    "facebook": "https://www.facebook.com/thepowderroomhull"
+  },
+  {
+    "id": "sculpt-skin-clinic-hull",
+    "name": "Sculpt Skin Clinic",
+    "area": "hull",
+    "address": "960a Anlaby Road, Hull HU4 6AH",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://sculptskinclinic.book.app/",
+    "bookingUrl": "https://www.ovatu.com?source=bookapp-site&business=sculpt-skin-clinic",
+    "bookingPlatform": "ovatu",
+    "phone": "+44 7853 194266",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sculptskinclinic.book.app/",
+      "https://www.instagram.com/sculpt_skin_clinic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.74461,
+    "lng": -0.403877,
+    "facebook": "https://www.facebook.com/sculptskinclinic",
+    "embed": true
+  },
+  {
+    "id": "angel-beauty-hull",
+    "name": "ANGEL Beauty",
+    "area": "hull",
+    "address": "Yorkshire, 223B Kingston Road, Hull HU10 6AN",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "http://www.angelbeautybysarah.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7760 663670",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Microdermasion",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Chemical Peel Facial",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Chill Out Pamper Facial",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://angelbeautybysarah.co.uk/price-list",
+    "sourceUrls": [
+      "http://angelbeautybysarah.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.754105,
+    "lng": -0.432294,
+    "facebook": "https://www.facebook.com/718094604895157"
+  },
+  {
+    "id": "beleza-beauty-hull",
+    "name": "Beleza Beauty",
+    "area": "hull",
+    "address": "4a Packman Lane, Hull HU10 7TL",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "https://www.beleza-beauty.co.uk/",
+    "bookingUrl": "https://phorest.com/book/salons/belezabeauty",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1482 655345",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Microneedling Treatment",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "CBD Luxury Facial",
+        "amount": 63,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "CND Shellac Hands 45min",
+        "amount": 34,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beleza-beauty.co.uk/treatments",
+    "sourceUrls": [
+      "https://www.beleza-beauty.co.uk/",
+      "https://www.instagram.com/belezabeautyuk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.75407,
+    "lng": -0.455347,
+    "facebook": "https://www.facebook.com/belezabeautyuk",
+    "embed": true
+  },
+  {
+    "id": "art-of-spa-hull",
+    "name": "Art Of Spa",
+    "area": "hull",
+    "address": "326 Southcoates Lane, Hull HU9 3TN",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.artofspa.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7734 957032",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Traditional thai massage 60minutes",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai Oil Massage 60minutes",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai Deep Tissue Massage 60minutes",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://artofspa.co.uk/treatments/",
+    "sourceUrls": [
+      "https://artofspa.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.757404,
+    "lng": -0.294141,
+    "facebook": "https://www.facebook.com/wanphenmassage"
+  },
+  {
+    "id": "1a-above-beauty-hull",
+    "name": "1A Above Beauty",
+    "area": "hull",
+    "address": "1 The Square, Hull HU10 7UA",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.1aabovebeauty.co.uk/",
+    "bookingUrl": "https://www.fresha.com/providers/above-beauty-mv5sskkv?pId=322047",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1482 770996",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "50 Min Facial",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder Gel",
+        "amount": 32,
+        "from": true
+      },
+      {
+        "service": "massage",
+        "label": "50-minute massage",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "50 Min Full Body Massage",
+        "amount": 49,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.1aabovebeauty.co.uk/beauty-treatments",
+    "sourceUrls": [
+      "https://www.1aabovebeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.757122,
+    "lng": -0.446524,
+    "facebook": "https://www.facebook.com/Abovebeauty1a",
+    "embed": false
+  },
+  {
+    "id": "beaute-21-hull",
+    "name": "Beaute 21",
+    "area": "hull",
+    "address": "9 Weeton Way, Hull HU10 6QH",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.beaute21.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "60 minute bespoke facial",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "90 minute bespoke facial",
+        "amount": 135,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "TCA Cool Peel facial (45-90 mins)",
+        "amount": 110,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Mii Indulge Manicure (55mins)",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express Mii Manicure (40mins)",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Mii manicure",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Full body massage (60mins)",
+        "amount": 76,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Myofascial Release (gentle deep tissue) 60mins",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beaute21.co.uk/pages/treatments",
+    "sourceUrls": [
+      "https://www.beaute21.co.uk/",
+      "https://www.instagram.com/beaute21.salon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.748001,
+    "lng": -0.432554,
+    "facebook": "https://www.facebook.com/Beaute21Salon"
+  },
+  {
+    "id": "beauty-8-hull",
+    "name": "Beauty 8",
+    "area": "hull",
+    "address": "17 Hull Road, Hull HU10 6SP",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://www.beauty8.co.uk/",
+    "bookingUrl": "https://www.fresha.com/en-GB/a/beauty-8-anlaby-within-the-salon-lux-hair-beauty-aesthetics-uk-17-hull-road-w4jt96y1",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7967 547031",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beauty8.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.745384,
+    "lng": -0.43143,
+    "facebook": "https://www.facebook.com/beauty8hull",
+    "embed": false
+  },
+  {
+    "id": "jasmine-health-beauty-hull",
+    "name": "Jasmine Health & Beauty",
+    "area": "hull",
+    "address": "956 Anlaby Road, Hull HU4 6AH",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.jasminehealthandbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1482 502997",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Traditional Thai Massage – 60mins",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai Oil Massage – 60mins",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Sport Massage – 60mins",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.jasminehealthandbeauty.co.uk/massage/",
+    "sourceUrls": [
+      "https://www.jasminehealthandbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.744583,
+    "lng": -0.403701,
+    "facebook": "https://www.facebook.com/Jasmine-Health-Beauty-469698253177129"
+  },
+  {
+    "id": "esquire-hull",
+    "name": "Esquire Hull",
+    "area": "hull",
+    "address": "900 Spring Bank W, Hull HU5 5BL",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.esquiresalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1482 449624",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://esquiresalon.co.uk/",
+      "https://www.instagram.com/esquirehairhull"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.750237,
+    "lng": -0.39388,
+    "facebook": "https://www.facebook.com/esquire.hair"
+  },
+  {
+    "id": "bows-hair-hull",
+    "name": "Bows Hair",
+    "area": "hull",
+    "address": "231 Hull Road, Hull HU4 7RY",
+    "services": [
+      "hairdressers",
+      "beauty-salons",
+      "makeup-artists"
+    ],
+    "website": "https://www.bows-hair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1482 353202",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://Www.bows-hair.co.uk/",
+      "https://www.instagram.com/bowshairandmakeup"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.744846,
+    "lng": -0.415294,
+    "facebook": "https://www.facebook.com/bowshairdressing"
+  },
+  {
+    "id": "ruby-hair-beauty-hull",
+    "name": "Ruby Hair & Beauty",
+    "area": "hull",
+    "address": "208 Willerby Road, Hull HU5 5JW",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.rubyhair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1482 352059",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and finish",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "CUT AND FINISH (Long Hair)",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet cut",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.rubyhair.co.uk/prices.html",
+    "sourceUrls": [
+      "https://www.rubyhair.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.752766,
+    "lng": -0.408637,
+    "facebook": "https://www.facebook.com/RubyhairHull"
+  },
+  {
+    "id": "wise-guys-barbershop-hull",
+    "name": "WISE GUYS Barbershop",
+    "area": "hull",
+    "address": "420 Cottingham Road, Hull HU6 8QE",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://hullbarbers.co.uk/",
+    "bookingUrl": "http://wiseguys.setmore.com",
+    "bookingPlatform": "setmore",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hullbarbers.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.770329,
+    "lng": -0.383459,
+    "facebook": "https://www.facebook.com/WISE-GUYS-Barbershop-631258053590927",
+    "embed": true
+  },
+  {
+    "id": "barbershop-hull",
+    "name": "Barbershop",
+    "area": "hull",
+    "address": "149 Newland Avenue, Hull HU5 2ER",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.barbershop-hull.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7999 198480",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Standard Haircut",
+        "amount": 18,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.barbershop-hull.co.uk/",
+    "sourceUrls": [
+      "https://www.barbershop-hull.co.uk/",
+      "https://www.instagram.com/barbershophull"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.765137,
+    "lng": -0.358746,
+    "facebook": "https://www.facebook.com/NewlandBarbershop"
+  },
+  {
+    "id": "house-of-lashes-and-brows-hull",
+    "name": "House of Lashes and Brows",
+    "area": "hull",
+    "address": "8 Dock Street, Hull HU1 3DL",
+    "services": [
+      "eyelash-extensions",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.houseoflashesandbrows.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/house-of-lashes-brows-ltd-hpqcl8ug/all-offer?lid=97647&pId=90607",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7908 314906",
+    "prices": [
+      {
+        "service": "eyelash-extensions",
+        "label": "Hybrid new set",
+        "amount": 74,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Classic new set",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Heavy Russian volume new set",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish",
+        "amount": 29,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB Overlay with Gel Polish",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB Overlay (nude)",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning",
+        "amount": 51,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Caci Ultrasonic peel facial",
+        "amount": 54,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Caci Synergy Microdermabrasion",
+        "amount": 54,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://houseoflashesandbrows.co.uk/prices/",
+    "sourceUrls": [
+      "https://houseoflashesandbrows.co.uk/",
+      "https://www.instagram.com/house_of_lashes_and_brows"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.745342,
+    "lng": -0.337921,
+    "facebook": "https://www.facebook.com/lashextensionshull",
+    "embed": false
+  },
+  {
+    "id": "illusions-nails-and-beauty-hull",
+    "name": "Illusions nails and beauty",
+    "area": "hull",
+    "address": "11a Galfrid Road, Hull HU11 4EJ",
+    "services": [
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://illusionsbeautysalonhull.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1482 814914",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://illusionsbeautysalonhull.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.780807,
+    "lng": -0.243719,
+    "facebook": "https://www.facebook.com/374614482611002"
+  },
+  {
+    "id": "tlux-nails-hull",
+    "name": "Tlux Nails",
+    "area": "hull",
+    "address": "24 Whitefriargate, Hull HU1 2EX",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://tluxnails.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7578 024900",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "New Set of Acrylic",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "New Set of Builder Gel",
+        "amount": 42,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://tluxnails.co.uk/",
+    "sourceUrls": [
+      "http://tluxnails.co.uk/",
+      "https://www.instagram.com/tachill2908"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.743073,
+    "lng": -0.336863,
+    "facebook": "https://www.facebook.com/profile.php?id=61583799938365"
+  },
+  {
+    "id": "bamboo-nails-spa-hull",
+    "name": "Bamboo Nails&Spa",
+    "area": "hull",
+    "address": "611 Anlaby Road, Hull HU3 6SU",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.bamboonailshull.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7926 607979",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.bamboonailshull.com/",
+      "https://www.instagram.com/bamboo_nails_spa"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.743477,
+    "lng": -0.383916,
+    "facebook": "https://www.facebook.com/profile.php?id=100079967333261"
+  },
+  {
+    "id": "remedies-thai-massage-hull",
+    "name": "Remedies Thai Massage",
+    "area": "hull",
+    "address": "159a Kingston Road, Hull HU10 6AL",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.remedies-thai-massage.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7508 119389",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Thai Massage 60 mins",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai traditional Massage 60 mins",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai oil Massage 60 mins",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.remedies-thai-massage.com/services-7",
+    "sourceUrls": [
+      "https://www.remedies-thai-massage.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.754688,
+    "lng": -0.435701,
+    "facebook": "https://www.facebook.com/remedies.thai"
+  },
+  {
+    "id": "siam-laai-thai-hull",
+    "name": "Siam Laai Thai",
+    "area": "hull",
+    "address": "18 Newland Avenue, Hull HU5 3AF",
+    "services": [
+      "massage"
+    ],
+    "website": "https://siamlaaithai.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1482 345086",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://siamlaaithai.co.uk/",
+      "https://www.instagram.com/siamlaaithai"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.760643,
+    "lng": -0.358822,
+    "facebook": "https://www.facebook.com/SiamLaaiThai"
+  },
+  {
+    "id": "jemila-b-massage-and-facials-hull",
+    "name": "Jemila B Massage And Facials",
+    "area": "hull",
+    "address": "269 Chanterlands Avenue, Hull HU5 4DL",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.jemilab.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7983 022117",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Eve Taylor Signature Facial 1 hour",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Facial 1 hour",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Eve Taylor Skin Cryogenic Facial 1 hour",
+        "amount": 52,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.jemilab.com/facials",
+    "sourceUrls": [
+      "https://www.jemilab.com/",
+      "https://www.instagram.com/jemilabmassage"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.759537,
+    "lng": -0.375155,
+    "facebook": "https://www.facebook.com/jemilabmassageandfacials"
+  }
+]

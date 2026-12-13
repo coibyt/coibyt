@@ -1,0 +1,1219 @@
+[
+  {
+    "id": "renowned-salon-exeter",
+    "name": "Renowned Salon",
+    "area": "exeter",
+    "address": "134 Fore Street, Exeter EX4 3AN",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.renownedsalon.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/renowned-hair-pr55gm4v/all-offer?id=1409727&pId=1338731",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7862 235100",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.renownedsalon.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.720413,
+    "lng": -3.535844,
+    "facebook": "https://www.facebook.com/257251154320464",
+    "embed": false
+  },
+  {
+    "id": "the-lost-hair-company-exeter",
+    "name": "The Lost Hair Company",
+    "area": "exeter",
+    "address": "28a Gandy Street, Exeter EX4 3LS",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://losthaircompanyexeter.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1392 757739",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.losthaircompanyexeter.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.724747,
+    "lng": -3.531215,
+    "facebook": "https://www.facebook.com/824666071036119"
+  },
+  {
+    "id": "longbrook-salon-exeter",
+    "name": "Longbrook Salon",
+    "area": "exeter",
+    "address": "58-64 Longbrook Street, Exeter EX4 6AL",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.longbrooksalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1392 272252",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle, Cut & Blow Dry",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.longbrooksalon.co.uk/index.php/prices",
+    "sourceUrls": [
+      "https://www.longbrooksalon.co.uk/",
+      "https://www.instagram.com/longbrooksalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.727058,
+    "lng": -3.526769,
+    "facebook": "https://www.facebook.com/Longbrooksalon"
+  },
+  {
+    "id": "the-hair-boutique-exeter",
+    "name": "The Hair Boutique",
+    "area": "exeter",
+    "address": "Musgrave House, Musgrave Row, Exeter EX4 3JR",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://hairboutique.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1392 499162",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle/Long Hair",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Gent's Style Cut",
+        "amount": 39,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hairboutique.co.uk/hair-salon-prices/",
+    "sourceUrls": [
+      "https://hairboutique.co.uk/",
+      "https://www.instagram.com/hairboutiqueexeter"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.724663,
+    "lng": -3.530667,
+    "facebook": "https://www.facebook.com/hairboutiqueexeter"
+  },
+  {
+    "id": "headstart-exeter",
+    "name": "Headstart Exeter",
+    "area": "exeter",
+    "address": "1 Upper Paul Street, Exeter EX4 3NB",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.headstartexeter.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1392 255277",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 62,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.headstartexeter.co.uk/exeter-salon-prices/",
+    "sourceUrls": [
+      "https://www.headstartexeter.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.725025,
+    "lng": -3.53179,
+    "facebook": "https://www.facebook.com/Headstart-Exeter-492864424058877"
+  },
+  {
+    "id": "nuyu-hair-salon-exeter",
+    "name": "NuYu Hair Salon Exeter",
+    "area": "exeter",
+    "address": "3A Pinhoe Road, Exeter EX4 7HR",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.nuyuhairsalon.com/",
+    "bookingUrl": "https://www.fresha.com/book-now/nu-yu-hair-salon-og27myyu/all-offer?pld=363540",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1392 439595",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blowdry",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & finish with curls/ bouncy blo",
+        "amount": 52,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle Cut & Finish",
+        "amount": 55,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nuyuhairsalon.com/price-list/",
+    "sourceUrls": [
+      "https://www.nuyuhairsalon.com/",
+      "https://www.instagram.com/nuyuhairsalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.730251,
+    "lng": -3.51311,
+    "facebook": "https://www.facebook.com/nuyuhairsalonexeter",
+    "embed": false
+  },
+  {
+    "id": "jodi-locks-exeter",
+    "name": "Jodi Locks",
+    "area": "exeter",
+    "address": "Central Station Buildings, 3a Queen Street, Exeter EX4 3SB",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.jodilocks.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1392 274400",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & finish",
+        "amount": 63,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow dry",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow dry with curls",
+        "amount": 48,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.jodilocks.co.uk/pricelist/",
+    "sourceUrls": [
+      "https://www.jodilocks.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.725838,
+    "lng": -3.533254,
+    "facebook": "https://www.facebook.com/107015196663110"
+  },
+  {
+    "id": "recognition-hair-exeter",
+    "name": "Recognition Hair",
+    "area": "exeter",
+    "address": "1 Deanery Place, Exeter EX1 1HU",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.recognitionhair.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1392 670689",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Full head highlights / lowlights",
+        "amount": 118,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Half head highlights / lowlights",
+        "amount": 84,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "T-section",
+        "amount": 70.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.recognitionhair.com/colours",
+    "sourceUrls": [
+      "https://www.recognitionhair.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.721973,
+    "lng": -3.530714,
+    "facebook": "https://www.facebook.com/222146801920849"
+  },
+  {
+    "id": "viva-hair-exeter",
+    "name": "Viva Hair",
+    "area": "exeter",
+    "address": "134 Fore Street, Exeter EX4 3AN",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://www.vivahair134.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1392 411119",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Full head of highlights, cut & blow-dry",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 37,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow-dry",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Wet / Dry Cut",
+        "amount": 32,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://vivahair134.co.uk/",
+    "sourceUrls": [
+      "https://vivahair134.co.uk/",
+      "https://www.instagram.com/vivahairexeter"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.720364,
+    "lng": -3.535491,
+    "facebook": "https://www.facebook.com/vivahair134"
+  },
+  {
+    "id": "head-hair-and-beauty-exeter",
+    "name": "Head Hair And Beauty",
+    "area": "exeter",
+    "address": "24A Gandy Street, Exeter EX4 3LS",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.headhairexeter.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/head-hair-beauty-ppevcbkg/all-offer?pId=94218",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1392 435566",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.headhairexeter.co.uk/",
+      "https://www.instagram.com/headhairandbeauty",
+      "https://www.tiktok.com/@wix"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.72477,
+    "lng": -3.53132,
+    "facebook": "https://www.facebook.com/headhairandbeauty",
+    "embed": false
+  },
+  {
+    "id": "marsh-hair-exeter",
+    "name": "Marsh Hair",
+    "area": "exeter",
+    "address": "Unit 5, The Space Place, Alphin Brook Road, Exeter EX2 8RG",
+    "services": [
+      "hairdressers",
+      "barbers",
+      "beauty-salons"
+    ],
+    "website": "https://marshhair.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1392 256257",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash & cut",
+        "amount": 15,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Dry cut",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow dry",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Gents cut",
+        "amount": 13.5,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Skin fade",
+        "amount": 15,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Dry cut",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://marshhair.uk/services",
+    "sourceUrls": [
+      "https://marshhair.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.703335,
+    "lng": -3.526828,
+    "facebook": "https://www.facebook.com/marshhairsalon"
+  },
+  {
+    "id": "deluxe-nails-exeter",
+    "name": "Deluxe Nails",
+    "area": "exeter",
+    "address": "14 North Street, Exeter EX4 3QS",
+    "services": [
+      "nail-salons",
+      "hairdressers",
+      "beauty-salons"
+    ],
+    "website": "https://www.deluxenails.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1392 499613",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel Colour",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB",
+        "amount": 27,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.deluxenails.uk/",
+    "sourceUrls": [
+      "https://www.deluxenails.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.723003,
+    "lng": -3.533619
+  },
+  {
+    "id": "princess-nails-spa-exeter",
+    "name": "Princess Nails & Spa Exeter",
+    "area": "exeter",
+    "address": "95 Fore Street, Exeter EX4 3HY",
+    "services": [
+      "nail-salons",
+      "hairdressers",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://princess-nails-exeter.web.app/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1392 431988",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "BIAB buider gel Fullset 35 mins",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Icedancer Manicure with gel polish 35 mins",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Firewalker Manicure with gel polish 40 mins",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://princess-nails-exeter.web.app/services/",
+    "sourceUrls": [
+      "https://princess-nails-exeter.web.app/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.721691,
+    "lng": -3.533629,
+    "facebook": "https://www.facebook.com/1611346732505139"
+  },
+  {
+    "id": "top-nails-exeter",
+    "name": "Top Nails Exeter",
+    "area": "exeter",
+    "address": "91 South Street, Exeter EX1 1EN",
+    "services": [
+      "nail-salons",
+      "hairdressers",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://top-nails-exeter.web.app/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7300 838888",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Full Set with Shellac 1 hr",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Full Set with Shellac 45 mins",
+        "amount": 27,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://top-nails-exeter.web.app/services/",
+    "sourceUrls": [
+      "https://top-nails-exeter.web.app/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.721893,
+    "lng": -3.531964,
+    "facebook": "https://www.facebook.com/108661814660534"
+  },
+  {
+    "id": "mariana-nails-and-beauty-exeter",
+    "name": "Mariana nails and beauty",
+    "area": "exeter",
+    "address": "2 Pitt Park, Exeter EX5 7BQ",
+    "services": [
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://elitebeautyexeter.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7478 861351",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://elitebeautyexeter.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.747463,
+    "lng": -3.411228,
+    "facebook": "https://www.facebook.com/1555994541386669"
+  },
+  {
+    "id": "the-nail-room-exeter",
+    "name": "The Nail Room",
+    "area": "exeter",
+    "address": "1 Southernhay W, Exeter EX1 1JG",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://thenailroomexeter.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7775 913123",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full set",
+        "amount": 33,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://thenailroomexeter.com/",
+    "sourceUrls": [
+      "http://thenailroomexeter.com/",
+      "https://www.instagram.com/the_nail_room_exeter"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.721802,
+    "lng": -3.527524,
+    "facebook": "https://www.facebook.com/thenailroomexeter"
+  },
+  {
+    "id": "amber-nailed-it-exeter",
+    "name": "Amber Nailed It",
+    "area": "exeter",
+    "address": "13 West Street, Exeter EX1 1BB",
+    "services": [
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.georgieglow.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1392 949116",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.georgieglow.co.uk",
+      "https://www.instagram.com/georgieglow"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.719631,
+    "lng": -3.53406
+  },
+  {
+    "id": "the-beauty-lounge-exeter",
+    "name": "The Beauty Lounge",
+    "area": "exeter",
+    "address": "8 Fore Street, Exeter EX3 0HF",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.thebeautyloungetopsham.co.uk/",
+    "bookingUrl": "https://www.fresha.com/providers/the-beauty-lounge-h0tx2g5p?pId=167735",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1392 873413",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Standard manicure",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel manicure",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full set of extensions",
+        "amount": 58,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thebeautyloungetopsham.co.uk/nails",
+    "sourceUrls": [
+      "https://www.thebeautyloungetopsham.co.uk/",
+      "https://www.instagram.com/thebeautyloungetopsham"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.68404,
+    "lng": -3.465889,
+    "facebook": "https://www.facebook.com/thebeautyloungetopsham",
+    "embed": false
+  },
+  {
+    "id": "tma2-exeter",
+    "name": "Tma2",
+    "area": "exeter",
+    "address": "40 New Bridge Street, Exeter EX4 3AH",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.tma2hair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1392 422700",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.tma2hair.co.uk/",
+      "https://www.instagram.com/tma2hair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.720253,
+    "lng": -3.535587,
+    "facebook": "https://www.facebook.com/tma2hair"
+  },
+  {
+    "id": "highbrows-exeter",
+    "name": "HighBrows",
+    "area": "exeter",
+    "address": "High Brows, 11 Lilac Road, Exeter EX2 6AX",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.highbrowsbeautyandaesthetics.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7527 357420",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.highbrowsbeautyandaesthetics.com/",
+      "https://www.instagram.com/highbrowsbeautyandaesthetics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.710949,
+    "lng": -3.503014,
+    "facebook": "https://www.facebook.com/HighBrowsBeauty"
+  },
+  {
+    "id": "zamora-natural-health-beauty-exeter",
+    "name": "Zamora Natural Health & Beauty",
+    "area": "exeter",
+    "address": "37 Magdalen Road, Exeter EX2 4TA",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.zamoraonline.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1392 273040",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.zamoraonline.co.uk/",
+      "https://www.instagram.com/zamora_exeter"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.721031,
+    "lng": -3.521221,
+    "facebook": "https://www.facebook.com/Zamora-Natural-Health-Beauty-1478314972385693"
+  },
+  {
+    "id": "changing-faces-studio-exeter",
+    "name": "Changing Faces Studio",
+    "area": "exeter",
+    "address": "134 Fore Street, Exeter EX4 3AN",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "makeup-artists"
+    ],
+    "website": "https://www.changingfaces.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7860 510727",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.changingfaces.net/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.720425,
+    "lng": -3.5356,
+    "facebook": "https://www.facebook.com/125050707545541"
+  },
+  {
+    "id": "forget-me-not-beauty-exeter",
+    "name": "Forget Me Not Beauty",
+    "area": "exeter",
+    "address": "34a South Street, Exeter EX1 1ED",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.forgetmenotbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1392 430351",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Shellac Manicure 1 hour",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Gel Nails",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.forgetmenotbeauty.co.uk/price-list.html",
+    "sourceUrls": [
+      "https://www.forgetmenotbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.720829,
+    "lng": -3.530439,
+    "facebook": "https://www.facebook.com/forgetmenotbeautyexeter"
+  },
+  {
+    "id": "the-darts-farm-wellness-spa-exeter",
+    "name": "The Darts Farm Wellness Spa",
+    "area": "exeter",
+    "address": "Darts Farm Shopping Village, Exeter EX3 0QH",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.dartsfarm.co.uk/wellness-spa",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1392 878295",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.dartsfarm.co.uk/wellness-spa",
+      "https://www.instagram.com/dartsfarm"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.686203,
+    "lng": -3.447921,
+    "facebook": "https://www.facebook.com/dartsfarm"
+  },
+  {
+    "id": "the-loft-barbers-lounge-exeter",
+    "name": "The Loft Barbers Lounge",
+    "area": "exeter",
+    "address": "1 Okehampton Street, Exeter EX4 1DW",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.theloftbarbers.com/",
+    "bookingUrl": "https://app.acuityscheduling.com/schedule.php?owner=15819698",
+    "bookingPlatform": "acuity",
+    "phone": "+44 7828 653199",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://theloftbarbers.com/",
+      "https://www.instagram.com/theloftbarberslounge"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.718189,
+    "lng": -3.538402,
+    "facebook": "https://www.facebook.com/theloftbarberslounge",
+    "embed": true
+  },
+  {
+    "id": "forbes-barber-shop-exeter",
+    "name": "Forbes Barber Shop",
+    "area": "exeter",
+    "address": "30 Glasshouse Lane, Exeter EX2 7BR",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://forbesbarbershop.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7851 481071",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Styled cut",
+        "amount": 19,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.forbesbarbershop.co.uk/",
+    "sourceUrls": [
+      "https://www.forbesbarbershop.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.696991,
+    "lng": -3.491485,
+    "facebook": "https://www.facebook.com/220137194785289"
+  },
+  {
+    "id": "the-exeter-barber-shop-exeter",
+    "name": "The Exeter Barber Shop",
+    "area": "exeter",
+    "address": "16 North Street, Exeter EX4 3QS",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.exeterbarbershop.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1392 255838",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 18,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.exeterbarbershop.co.uk/the-service/our-prices/",
+    "sourceUrls": [
+      "https://www.exeterbarbershop.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.723106,
+    "lng": -3.533709,
+    "facebook": "https://www.facebook.com/ExeterBarberShop"
+  },
+  {
+    "id": "mr-freds-exeter",
+    "name": "Mr Fred's",
+    "area": "exeter",
+    "address": "52 South Street, Exeter EX1 1EE",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://mrfredsbarbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircut",
+        "amount": 14,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://mrfredsbarbers.co.uk/prices/",
+    "sourceUrls": [
+      "http://mrfredsbarbers.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.720158,
+    "lng": -3.530033,
+    "facebook": "https://www.facebook.com/128177063898901"
+  },
+  {
+    "id": "lukas-barbers-exeter",
+    "name": "Luka's Barbers",
+    "area": "exeter",
+    "address": "89 South Street, Exeter EX1 1EQ",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://lukasbarbers.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1752 240828",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://signaturebarbershop.co.uk/",
+      "https://www.instagram.com/signaturebarbers_uk",
+      "https://www.tiktok.com/@signaturebarbers_uk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.721794,
+    "lng": -3.531876,
+    "facebook": "https://www.facebook.com/SignatureBarbersUK"
+  },
+  {
+    "id": "barber-53-exeter",
+    "name": "Barber 53",
+    "area": "exeter",
+    "address": "Bridge Motorcycles, Alphington Road, Exeter EX2 8RG",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.bridgemotorcycles.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1392 260200",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.bridgemotorcycles.com/",
+      "https://www.instagram.com/bridge_motorcycles",
+      "https://www.tiktok.com/@bridge_motorcycles"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.702431,
+    "lng": -3.533571
+  },
+  {
+    "id": "eyelash-extensions-exeter",
+    "name": "Eyelash Extensions Exeter",
+    "area": "exeter",
+    "address": "14 Brooks Warren, Exeter EX5 7AJ",
+    "services": [
+      "eyelash-extensions"
+    ],
+    "website": "https://www.sleekandbeautiful.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7523 312141",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sleekandbeautiful.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.748348,
+    "lng": -3.409606,
+    "facebook": "https://www.facebook.com/sleekandbeautiful"
+  },
+  {
+    "id": "lashxtend-exeter",
+    "name": "LashXtend",
+    "area": "exeter",
+    "address": "Jessica Rose Aesthetics, Gandy Street, Exeter EX4 3LS",
+    "services": [
+      "eyelash-extensions"
+    ],
+    "website": "https://lashxtend.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7771 600654",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lashxtend.co.uk/",
+      "https://www.instagram.com/lashxtend.co.uk",
+      "https://www.tiktok.com/@lashxtend.co.uk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.724712,
+    "lng": -3.531311,
+    "facebook": "https://www.facebook.com/lashxtend.co.uk"
+  },
+  {
+    "id": "mayas-massage-exeter",
+    "name": "Maya's Massage",
+    "area": "exeter",
+    "address": "14 Gandy Street, Exeter EX4 3LS",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.mayasmassageandbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7723 673218",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mayasmassageandbeauty.co.uk/",
+      "https://www.instagram.com/mayas_massage_exeter"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.724838,
+    "lng": -3.531547,
+    "facebook": "https://www.facebook.com/Mayas-Massage-Beauty-112508500929625"
+  },
+  {
+    "id": "sawasdee-exeter-wellbeing-thai-massage-exeter",
+    "name": "Sawasdee Exeter Wellbeing Thai Massage",
+    "area": "exeter",
+    "address": "Unit 1, Harrington Lane, Exeter EX4 8NS",
+    "services": [
+      "massage"
+    ],
+    "website": "https://sawasdeeexeterthaimassage.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7788 855319",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Thai Oil Massage 60 Minutes",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep Tissue Massage 60 Minutes",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Swedish Massage 60 Minutes",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://sawasdeeexeterthaimassage.com/services/",
+    "sourceUrls": [
+      "https://sawasdeeexeterthaimassage.com/",
+      "https://www.instagram.com/sawasdee_exeter_wellbeing"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.741013,
+    "lng": -3.472751,
+    "facebook": "https://www.facebook.com/people/Sawasdee-Exeter-Well-Being/100095207450709"
+  },
+  {
+    "id": "gm-massage-studio-exeter",
+    "name": "GM Massage Studio",
+    "area": "exeter",
+    "address": "18 Fore Street, Exeter EX3 0HE",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.gmmassagestudio.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7783 599536",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Full Body Massage 60 mins",
+        "amount": 50,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.gmmassagestudio.com/services-4",
+    "sourceUrls": [
+      "https://www.gmmassagestudio.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.68335,
+    "lng": -3.465321,
+    "facebook": "https://www.facebook.com/896570530435522"
+  },
+  {
+    "id": "viola-wellness-exeter",
+    "name": "Viola Wellness",
+    "area": "exeter",
+    "address": "20 North Street, Exeter EX4 3QS",
+    "services": [
+      "eyelash-extensions",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.violawellness-studio.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7577 064585",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.violawellness-studio.co.uk/",
+      "https://www.instagram.com/violawellnessstudio.co.uk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.723179,
+    "lng": -3.534007,
+    "facebook": "https://www.facebook.com/253586714507100"
+  },
+  {
+    "id": "indulgence-hair-beauty-permanent-make-up-exeter",
+    "name": "Indulgence Hair, Beauty & Permanent Make Up",
+    "area": "exeter",
+    "address": "Unit 5, Pinbrook Estate, Chancel Lane, Exeter EX4 8JU",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.indulgenceexeter.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7929 095547",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Skin Peel",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.indulgenceexeter.com/facials",
+    "sourceUrls": [
+      "https://www.indulgenceexeter.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.737968,
+    "lng": -3.479738,
+    "facebook": "https://www.facebook.com/IndulgenceExeter"
+  },
+  {
+    "id": "marika-permanent-makeup-exeter",
+    "name": "Marika Permanent Makeup",
+    "area": "exeter",
+    "address": "Business Centre, Unit 4B King Street, Exeter EX1 1BH",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://marikapermanentmakeup.co.uk/",
+    "bookingUrl": "https://www.fresha.com/a/m-e-microblading-beauty-exeter-6a-blackboy-road-g62odcvj/booking",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7432 687929",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://marikapermanentmakeup.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.720501,
+    "lng": -3.533563,
+    "facebook": "https://www.facebook.com/marikaeasterbrookbeauty",
+    "embed": false
+  }
+]

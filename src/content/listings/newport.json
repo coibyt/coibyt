@@ -1,0 +1,659 @@
+[
+  {
+    "id": "no-1-barbers-newport",
+    "name": "No.1 Barbers",
+    "area": "newport",
+    "address": "35 Commercial Road, Newport NP20 2PB",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.no1barbers.com/",
+    "bookingUrl": "https://www.fresha.com/book-now/commercial-2020-ltd-t-as-no-1-barbers-j073oil1/all-offer?pId=137557",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1633 253094",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Classic Haircut with Triple Fade",
+        "amount": 18,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Simple Close Cut",
+        "amount": 16,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Classic Dry Haircut",
+        "amount": 16,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.no1barbers.com/services",
+    "sourceUrls": [
+      "https://www.no1barbers.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.580334,
+    "lng": -2.990639,
+    "facebook": "https://www.facebook.com/no1barbersnewport",
+    "embed": false
+  },
+  {
+    "id": "gaters-barber-shop-newport",
+    "name": "Gaters' Barber Shop",
+    "area": "newport",
+    "address": "54 Tredegar Street, Newport NP11 6BW",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://www.gatersbarbers.com/",
+    "bookingUrl": "http://gatersbarbers.booksy.com/a/",
+    "bookingPlatform": "booksy",
+    "phone": "+44 7585 558051",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Adults Haircut",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Gents Haircut",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Adult skin Fade",
+        "amount": 21,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.gatersbarbers.com/prices-.html",
+    "sourceUrls": [
+      "http://www.gatersbarbers.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.607536,
+    "lng": -3.100872,
+    "embed": false
+  },
+  {
+    "id": "rogue-barber-co-newport",
+    "name": "Rogue Barber Co",
+    "area": "newport",
+    "address": "59 Tredegar Street, Newport NP11 6BW",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.roguehair.co.uk/",
+    "bookingUrl": "https://nearcut.com/features",
+    "bookingPlatform": "nearcut",
+    "phone": "+44 1633 614475",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.roguehair.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.607281,
+    "lng": -3.100721,
+    "facebook": "https://www.facebook.com/242588439965914",
+    "embed": false
+  },
+  {
+    "id": "one-touch-health-and-beauty-newport",
+    "name": "One Touch Health And Beauty",
+    "area": "newport",
+    "address": "117 Caerleon Road, Newport NP19 7BZ",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.beautyonetouch.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1633 549864",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "SWEDISH MASSAGE 60 mins",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautyonetouch.com/massages",
+    "sourceUrls": [
+      "https://www.beautyonetouch.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.595055,
+    "lng": -2.983955,
+    "facebook": "https://www.facebook.com/pages/One-Touch-Health-and-Beauty/332405363467013"
+  },
+  {
+    "id": "the-beauty-studio-newport",
+    "name": "The Beauty Studio",
+    "area": "newport",
+    "address": "1b Ridgeway Avenue, Newport NP20 5AJ",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage",
+      "makeup-artists"
+    ],
+    "website": "https://www.thebeauty-studio.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1633 215405",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thebeauty-studio.com/",
+      "https://www.instagram.com/beautystudionewport"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.586349,
+    "lng": -3.016995,
+    "facebook": "https://www.facebook.com/TheBeautyStudioClassyCutz"
+  },
+  {
+    "id": "danikas-newport",
+    "name": "Danikas",
+    "area": "newport",
+    "address": "279 Corporation Road, Newport NP19 0FD",
+    "services": [
+      "nail-salons",
+      "eyelash-extensions",
+      "hairdressers",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://danikas.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7711 997019",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel Extensions",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Classic Lashes",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Wispy Lashes",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Full Volume Lashes",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut and Blow-Dry",
+        "amount": 27,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies Dry Cut",
+        "amount": 17,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microdermabrasion",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microneedling",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Alumier Chemical peels",
+        "amount": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://danikas.co.uk/prices/",
+    "sourceUrls": [
+      "https://danikas.co.uk/",
+      "https://www.instagram.com/danikas_beauty_aesthetics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.584324,
+    "lng": -2.976951,
+    "facebook": "https://www.facebook.com/778874745567303"
+  },
+  {
+    "id": "revive-esthetics-newport",
+    "name": "Revive Esthetics",
+    "area": "newport",
+    "address": "3 Linden Road, Newport NP19 8LB",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.reviveesthetics.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7778 883738",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.reviveesthetics.co.uk/",
+      "https://www.instagram.com/reviveestheticsuk",
+      "https://www.tiktok.com/@reviveestheticsuk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.587669,
+    "lng": -2.961898,
+    "facebook": "https://www.facebook.com/ReviveEstheticsUK"
+  },
+  {
+    "id": "singar-beauty-newport",
+    "name": "Singar Beauty",
+    "area": "newport",
+    "address": "11, John Frost Square, Newport NP20 1DR",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "http://www.singarbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1633 549696",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Skin Hydrating Collagen Facial 60 minutes",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Diamond Luxury Facial 60 minutes",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Ayurvedic Facial 60 minutes",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.Singarbeauty.com/facial.html",
+    "sourceUrls": [
+      "http://www.Singarbeauty.com/",
+      "https://www.instagram.com/SingarBeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.587023,
+    "lng": -2.993611,
+    "approx": true,
+    "facebook": "https://www.facebook.com/BeautySingar"
+  },
+  {
+    "id": "youthful-botanics-newport",
+    "name": "Youthful Botanics",
+    "area": "newport",
+    "address": "21 St. Johns Crescent, Newport NP10 9FL",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://youthfulbotanics.org/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Carboxytherapy Facial",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Micro-needling",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://youthfulbotanics.org/",
+    "sourceUrls": [
+      "https://youthfulbotanics.org/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.591324,
+    "lng": -3.05996,
+    "facebook": "https://www.facebook.com/youthfulbotanics.co.uk"
+  },
+  {
+    "id": "solo-hair-co-newport",
+    "name": "Solo Hair Co",
+    "area": "newport",
+    "address": "34 Tredegar Street, Newport NP11 6BU",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.solohaircompany.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1633 614959",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Semi T-Section",
+        "amount": 38,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "T-Section",
+        "amount": 43,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Half Head (Short/Long)",
+        "amount": 48,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.solohaircompany.com/hair-styling/",
+    "sourceUrls": [
+      "https://www.solohaircompany.com",
+      "https://www.instagram.com/solohaircompany_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.608677,
+    "lng": -3.100846,
+    "facebook": "https://www.facebook.com/354898528771"
+  },
+  {
+    "id": "inca-hair-and-beauty-newport",
+    "name": "Inca Hair and Beauty",
+    "area": "newport",
+    "address": "242 Stow Hill, Newport NP20 4HA",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.incahairandbeauty.co.uk/",
+    "bookingUrl": "https://phorest.com/book/salons/incahairandbeauty",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1633 255055",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies cut and blowdry",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies dry cut",
+        "amount": 27.5,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies wet cut",
+        "amount": 39.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://incahairandbeauty.co.uk/services-pricelist/",
+    "sourceUrls": [
+      "https://incahairandbeauty.co.uk/",
+      "https://www.instagram.com/incahairandbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.583332,
+    "lng": -3.00974,
+    "facebook": "https://www.facebook.com/Inca-Hair-and-Beauty-118563378489",
+    "embed": true
+  },
+  {
+    "id": "adorn-hair-studio-newport",
+    "name": "Adorn Hair Studio",
+    "area": "newport",
+    "address": "185 Cromwell Road, Newport NP19 0HS",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.adornhairstudio.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7982 662591",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Long Cut & Blow Dry",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://adornhairstudio.co.uk/",
+    "sourceUrls": [
+      "https://adornhairstudio.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.582886,
+    "lng": -2.965219,
+    "facebook": "https://www.facebook.com/179599532075925"
+  },
+  {
+    "id": "hairplay-hairdressing-newport",
+    "name": "Hairplay Hairdressing",
+    "area": "newport",
+    "address": "19 Baneswell Road, Newport NP20 4BP",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.hairplayhairdressing.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1633 220550",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairplayhairdressing.com/",
+      "https://www.instagram.com/hairplayhairdressing"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.587326,
+    "lng": -2.998703,
+    "facebook": "https://www.facebook.com/hairplaynewport"
+  },
+  {
+    "id": "the-hair-lounge-newport",
+    "name": "The Hair Lounge",
+    "area": "newport",
+    "address": "5 Caerleon Road, Newport NP19 7BU",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.thehairloungenewport.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1633 243240",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish Short",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish Medium",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish Long",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thehairloungenewport.co.uk/prices",
+    "sourceUrls": [
+      "https://thehairloungenewport.co.uk/",
+      "https://www.instagram.com/thehairlounge_newport_x"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.591488,
+    "lng": -2.989877,
+    "facebook": "https://www.facebook.com/214620982745141"
+  },
+  {
+    "id": "enchanted-nails-and-beauty-newport",
+    "name": "Enchanted Nails And Beauty",
+    "area": "newport",
+    "address": "13b Clifton Road, Newport NP20 4EW",
+    "services": [
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.enchantednailsandbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1633 253521",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.enchantednailsandbeauty.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.582973,
+    "lng": -3.00061
+  },
+  {
+    "id": "jandee-thai-massage-newport",
+    "name": "Jandee Thai Massage",
+    "area": "newport",
+    "address": "24 Cardiff Road, Newport NP20 2ED",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.jandeethaimassage.co.uk/",
+    "bookingUrl": "https://appbooking.vdit.co.uk/Beauty/FindService?cid=20220128170754081142",
+    "bookingPlatform": "other",
+    "phone": "+44 7593 544640",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Traditional Thai Massage (Thai Yoga Massage) 60 minutes",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Trigger Point Massage 60 minutes",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai Herbal Massage 60 minutes",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Luxury Facial 60 minutes",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.jandeethaimassage.co.uk/pricelist/",
+    "sourceUrls": [
+      "https://www.jandeethaimassage.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.581924,
+    "lng": -2.99331,
+    "facebook": "https://www.facebook.com/jandeethaimassage",
+    "embed": true
+  },
+  {
+    "id": "sky-thai-massage-newport",
+    "name": "Sky Thai Massage",
+    "area": "newport",
+    "address": "2-4 Chepstow Road, Newport NP19 8EA",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.skymassage.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7709 480487",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.skymassage.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.590794,
+    "lng": -2.989533,
+    "facebook": "https://www.facebook.com/329417984265225"
+  }
+]

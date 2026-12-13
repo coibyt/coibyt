@@ -1,0 +1,889 @@
+[
+  {
+    "id": "studio-d-hair-beauty-salon-crawley",
+    "name": "Studio D Hair & Beauty Salon",
+    "area": "crawley",
+    "address": "26 Broadwalk, Crawley RH10 1HQ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.studiodsalon.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/studio-d-unisex-hair-and-beauty-salon-n6wqool2/all-offer?share=true&pId=2804831",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1293 541311",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiodsalon.co.uk/",
+      "https://www.tiktok.com/@studiodhair2"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.115288,
+    "lng": -0.188667,
+    "facebook": "https://www.facebook.com/profile.php?id=100063808974127",
+    "embed": false
+  },
+  {
+    "id": "allure-hair-salon-crawley",
+    "name": "Allure Hair Salon Crawley",
+    "area": "crawley",
+    "address": "60 Ewhurst Road, Crawley RH11 7HE",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.allurehairsalon.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=a2a4b5d5-4fbe-4cb1-b43e-9a0edb5ddb1f&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1293 450178",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Full Head Highlights – 1 hour 15",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Half Head Highlights – 45 minutes",
+        "amount": 76,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Balayage – First Visit – 1 hour 15",
+        "amount": 135,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.allurehairsalon.co.uk/pricelist",
+    "sourceUrls": [
+      "https://www.allurehairsalon.co.uk/",
+      "https://www.instagram.com/alluresalon_crawley"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.119102,
+    "lng": -0.19943,
+    "facebook": "https://www.facebook.com/alluresaloncrawley",
+    "embed": false
+  },
+  {
+    "id": "salontwelve-crawley",
+    "name": "Salontwelve",
+    "area": "crawley",
+    "address": "94a County Mall, Crawley RH10 1FP",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.salontwelve.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=05d08efe-30ed-4378-b383-9493305e30bc&tab=book&showSalons=1",
+    "bookingPlatform": "other",
+    "phone": "+44 1293 511660",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash & Cut",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow-Dry, Short Hair",
+        "amount": 22,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow-Dry",
+        "amount": 48,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://salontwelve.co.uk/treatment-list/",
+    "sourceUrls": [
+      "https://salontwelve.co.uk/",
+      "https://www.instagram.com/mankindbarbershop"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.113422,
+    "lng": -0.185923,
+    "facebook": "https://www.facebook.com/Mankind.barbershop.county.mall",
+    "embed": false
+  },
+  {
+    "id": "jimmy-chop-chop-crawley",
+    "name": "Jimmy Chop Chop",
+    "area": "crawley",
+    "address": "64 The Boulevard, Crawley RH10 1XH",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://jimmychopchop.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1293 530690",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Balayage Expand",
+        "amount": 225,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://jimmychopchop.co.uk/price-list/",
+    "sourceUrls": [
+      "https://jimmychopchop.co.uk/",
+      "https://www.instagram.com/jimmychopchop"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.116173,
+    "lng": -0.185482,
+    "facebook": "https://www.facebook.com/chopchopjimmy"
+  },
+  {
+    "id": "beyond-hair-and-beauty-crawley",
+    "name": "Beyond Hair and Beauty",
+    "area": "crawley",
+    "address": "196 Ifield Drive, Crawley RH11 0DQ",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "eyelash-extensions",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.beyondhairandbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1293 525027",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Colour",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder Gel Overlay",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder Gel Extensions",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Full Set of Classic Lashes",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Full Set of Volume Lashes",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Eve Taylor Deluxe Facial",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Deluxe Microdermabrasion Facial",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Hydro Deluxe Facial",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "1 hour 15 minute massage using essential oils",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "30 minute massage using essential oils",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "45 minute massage using essential oils",
+        "amount": 47,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beyondhairandbeauty.com/beauty",
+    "sourceUrls": [
+      "https://www.beyondhairandbeauty.com/",
+      "https://www.instagram.com/beyondhairbeautyltd"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.122051,
+    "lng": -0.212896,
+    "facebook": "https://www.facebook.com/1beyond.beauty1"
+  },
+  {
+    "id": "head-turners-hair-salon-crawley",
+    "name": "Head Turners Hair Salon",
+    "area": "crawley",
+    "address": "1 Providence Terrace, Lion Lane, Crawley RH10 4NX",
+    "services": [
+      "hairdressers",
+      "nail-salons"
+    ],
+    "website": "https://head-turners.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1342 718821",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Shampoo & Set or Blow Dry",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut shampoo & Set or Blow Dry",
+        "amount": 43,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Dry Cut",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://head-turners.co.uk/price-list/",
+    "sourceUrls": [
+      "https://head-turners.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.104126,
+    "lng": -0.085313,
+    "facebook": "https://www.facebook.com/headturnersturnershill"
+  },
+  {
+    "id": "topknotts-crawley",
+    "name": "Topknotts",
+    "area": "crawley",
+    "address": "8 Gossops Green Lane, Crawley RH11 8HH",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.topknotts.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1293 526200",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Shellac Manicure",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Fusion/Builder with Gel",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Lava Full Body Massage - 60min",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://topknotts.com/beauty/prices/",
+    "sourceUrls": [
+      "https://topknotts.com/",
+      "https://www.instagram.com/topknottscrawley"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.110958,
+    "lng": -0.216443,
+    "facebook": "https://www.facebook.com/TopknottsCrawley"
+  },
+  {
+    "id": "nou-u-crawley",
+    "name": "Nou:u",
+    "area": "crawley",
+    "address": "3 East Park, Crawley RH10 6AG",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.nou-u.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1293 278533",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Tropic facials Deluxe Tropic Anti – Aging Facial",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "CACI Signature Non-Surgical Facial – 60 minutes",
+        "amount": 64,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://nou-u.co.uk/treatments/",
+    "sourceUrls": [
+      "https://nou-u.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.112064,
+    "lng": -0.189553,
+    "facebook": "https://www.facebook.com/nouubeauty"
+  },
+  {
+    "id": "sussex-aesthetics-crawley",
+    "name": "Sussex Aesthetics",
+    "area": "crawley",
+    "address": "6 Haslett Ave W, Crawley RH10 1HS",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.sussexaesthetics.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7843 204150",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sussexaesthetics.co.uk/",
+      "https://www.instagram.com/sussexaesthetics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.113621,
+    "lng": -0.189653,
+    "facebook": "https://www.facebook.com/SussexAesthetics"
+  },
+  {
+    "id": "pinks-beauty-therapy-crawley",
+    "name": "Pinks Beauty Therapy",
+    "area": "crawley",
+    "address": "11 Stopham Road, Crawley RH10 7JF",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "http://www.pinksbeautytherapy.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7980 929081",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Temple Spa Tailored Facial 60 mins",
+        "amount": 53,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Glow Facial 60 mins",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Truffle Facial 70 mins",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Nail Polish",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac with Manicure",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Full Body Massage 60 mins",
+        "amount": 53,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.pinksbeautytherapy.co.uk/prices.php",
+    "sourceUrls": [
+      "http://www.pinksbeautytherapy.co.uk/",
+      "https://www.instagram.com/pinksbeauty.therapy"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.101627,
+    "lng": -0.155657,
+    "facebook": "https://www.facebook.com/Pinks-Beauty-Therapy-205426119522257"
+  },
+  {
+    "id": "rosewood-beauty-therapy-crawley",
+    "name": "Rosewood Beauty Therapy",
+    "area": "crawley",
+    "address": "3a Station Road, Crawley RH10 4HZ",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.rosewoodbeautytherapy.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7526 706458",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Aromatherapy 55 Minute Massage",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://rosewoodbeautytherapy.co.uk/massage",
+    "sourceUrls": [
+      "https://rosewoodbeautytherapy.co.uk/",
+      "https://www.instagram.com/rosewoodbeautytherapy"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.12088,
+    "lng": -0.077527,
+    "facebook": "https://www.facebook.com/103747379220225"
+  },
+  {
+    "id": "simply-bliss-beauty-salon-crawley",
+    "name": "Simply Bliss Beauty Salon",
+    "area": "crawley",
+    "address": "Worth Corner Business Centre, Turners Hill Road, Pound Hill, Crawley RH10 7SL",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.simplybliss.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1293 886214",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.simplybliss.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.116936,
+    "lng": -0.147454,
+    "approx": true,
+    "facebook": "https://www.facebook.com/SimplyBlissBeautySalon"
+  },
+  {
+    "id": "perfect-beauty-crawley",
+    "name": "Perfect Beauty",
+    "area": "crawley",
+    "address": "64 The Boulevard, Crawley RH10 1XH",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.weareperfectbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1293 539294",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://weareperfectbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.116188,
+    "lng": -0.185483,
+    "facebook": "https://www.facebook.com/Perfect-beauty-276083335751190"
+  },
+  {
+    "id": "definition-aesthetics-crawley",
+    "name": "Definition Aesthetics",
+    "area": "crawley",
+    "address": "Faye Russell Tanning, Shire Parade, Crawley RH10 7XR",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.definitionaesthetics.com/",
+    "bookingUrl": "https://www.fresha.com/providers/definition-semi-permanent-make-up-vrtlzc9j",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7710 254625",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.definitionaesthetics.com/",
+      "https://www.instagram.com/definitionaesthetic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.120068,
+    "lng": -0.144757,
+    "facebook": "https://www.facebook.com/411081829238945",
+    "embed": false
+  },
+  {
+    "id": "jk-one-beauty-salon-crawley",
+    "name": "JK One Beauty Salon",
+    "area": "crawley",
+    "address": "C6, Worth Corner Business Centre, Turners Hill Road, Crawley RH10 7SL",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.jkone.co.uk/",
+    "bookingUrl": "https://jkonebeautysalon.phorest.me/book",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1293 519020",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.jkone.co.uk/",
+      "https://www.instagram.com/jkone_beauty_salon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.116863,
+    "lng": -0.147027,
+    "facebook": "https://www.facebook.com/jkonebeauty",
+    "embed": true
+  },
+  {
+    "id": "u-b-beauty-crawley",
+    "name": "U.B. Beauty",
+    "area": "crawley",
+    "address": "1 Brighton Road, Crawley RH10 6AD",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.ubbeautycrawley.co.uk/",
+    "bookingUrl": "https://www.treatwell.co.uk/place/u-b-beauty-1/",
+    "bookingPlatform": "treatwell",
+    "phone": "+44 7896 706221",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Microdermabrasion 25min",
+        "amount": 49.5,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Luxury Microdermabrasion 60min",
+        "amount": 81,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ubbeautycrawley.co.uk/facials-price-list/",
+    "sourceUrls": [
+      "https://www.ubbeautycrawley.co.uk/",
+      "https://www.instagram.com/ubbeautycrawley"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.112385,
+    "lng": -0.191217,
+    "facebook": "https://www.facebook.com/u.b.beautycrawley",
+    "embed": false
+  },
+  {
+    "id": "beauty-by-nailistics-crawley",
+    "name": "Beauty By Nailistics",
+    "area": "crawley",
+    "address": "172 Three Bridges Road, Crawley RH10 1LE",
+    "services": [
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.nailistics.co.uk/",
+    "bookingUrl": "https://beautybynailistics.phorest.me/book",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1293 401450",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nailistics.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.11657,
+    "lng": -0.167147,
+    "embed": true
+  },
+  {
+    "id": "perfect-10-nails-beauty-copthorne-crawley",
+    "name": "Perfect 10 Nails & Beauty Copthorne",
+    "area": "crawley",
+    "address": "Borers Arms Road, Crawley RH10 3LH",
+    "services": [
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.perfect10nailsbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1342 716956",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Tranquillity™ Pro-Sleep Massage · 60 mins",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Relaxing Full Body Massage · 60 mins",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://perfect10nailsbeauty.com/project/body-massage/",
+    "sourceUrls": [
+      "https://perfect10nailsbeauty.com/",
+      "https://www.instagram.com/perfect10.sussex"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.138748,
+    "lng": -0.107901,
+    "facebook": "https://www.facebook.com/profile.php?id=61567103069820"
+  },
+  {
+    "id": "beautiful-nails-body-salon-crawley",
+    "name": "Beautiful Nails & Body Salon",
+    "area": "crawley",
+    "address": "Worth Park Avenue, Crawley RH10 3DE",
+    "services": [
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.beautifulnailsandbodysalon.co.uk/",
+    "bookingUrl": "https://www.phorest.com/salon/beautifulnailsbodysalon",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1293 530995",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautifulnailsandbodysalon.co.uk/",
+      "https://www.instagram.com/beautifulnailsandbodysalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.118763,
+    "lng": -0.157274,
+    "facebook": "https://www.facebook.com/bnbsalon",
+    "embed": true
+  },
+  {
+    "id": "polished-crawley",
+    "name": "Polished",
+    "area": "crawley",
+    "address": "Gatwick Road Bowthorpe House, Crawley RH10 9RZ",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.polishednailsalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1293 547647",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Basic Manicure",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Polished' Manicure",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.jessicamarks.co.uk/treatmentmenu.html",
+    "sourceUrls": [
+      "http://www.jessicamarks.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.137833,
+    "lng": -0.164197,
+    "facebook": "https://www.facebook.com/pages/Crawley-United-Kingdom/Polished/33811661204"
+  },
+  {
+    "id": "my-angelic-therapies-crawley",
+    "name": "My Angelic Therapies",
+    "area": "crawley",
+    "address": "11 Mead Road, Crawley RH10 8DE",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.myangelictherapies.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7952 679378",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.myangelictherapies.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.120449,
+    "lng": -0.179356
+  },
+  {
+    "id": "chana-thai-massage-therapy-crawley",
+    "name": "Chana Thai Massage Therapy",
+    "area": "crawley",
+    "address": "41 Gatwick Road, Manor Royal, Crawley RH10 9RD",
+    "services": [
+      "massage"
+    ],
+    "website": "https://chanathaimassagetherapy.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7555 994236",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Thai Traditional Massage 1 hour",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Swedish Massage 1 hour",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://chanathaimassagetherapy.co.uk/treatments",
+    "sourceUrls": [
+      "https://chanathaimassagetherapy.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.13673,
+    "lng": -0.165485,
+    "facebook": "https://www.facebook.com/114484644978526"
+  },
+  {
+    "id": "mankind-barbershop-crawley-down-crawley",
+    "name": "Mankind Barbershop Crawley Down",
+    "area": "crawley",
+    "address": "3C Station Road, Crawley RH10 4HZ",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://mankindbarbershop.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=05d08efe-30ed-4378-b383-9493305e30bc&tab=book&showSalons=1",
+    "bookingPlatform": "other",
+    "phone": "+44 1342 718111",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mankindbarbershop.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.120838,
+    "lng": -0.077442,
+    "facebook": "https://www.facebook.com/1543367089300760",
+    "embed": false
+  },
+  {
+    "id": "the-barbers-crawley",
+    "name": "The Barbers",
+    "area": "crawley",
+    "address": "14 London Road, Crawley RH10 8JQ",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://www.thebarberscrawley.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1293 522930",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.thebarberscrawley.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.121948,
+    "lng": -0.188161,
+    "facebook": "https://www.facebook.com/TheBarbersCrawley"
+  },
+  {
+    "id": "paris-russell-crawley",
+    "name": "Paris Russell",
+    "area": "crawley",
+    "address": "3 Shire Parade, Worth, Crawley RH10 7XR",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.aaron-russell.net/salons/paris-russell",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1293 885882",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies Cut & Blow Dry",
+        "amount": 37,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle Cut & Blow Dry",
+        "amount": 38,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry for Short Hair",
+        "amount": 25,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.parisrussell.com/pricing",
+    "sourceUrls": [
+      "https://www.parisrussell.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.120083,
+    "lng": -0.144676
+  }
+]

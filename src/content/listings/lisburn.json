@@ -1,0 +1,255 @@
+[
+  {
+    "id": "hair-parlour-lisburn",
+    "name": "Hair Parlour",
+    "area": "lisburn",
+    "address": "1c Glenavy Road, Lisburn BT28 2EU",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://hairparlour.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 28 9265 2330",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairparlour.co.uk/",
+      "https://www.instagram.com/hairparlour"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.543335,
+    "lng": -6.201739,
+    "facebook": "https://www.facebook.com/hairparlour"
+  },
+  {
+    "id": "bow-lane-hairdressing-lisburn",
+    "name": "Bow Lane Hairdressing",
+    "area": "lisburn",
+    "address": "86 Antrim Street, Lisburn BT28 1AU",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.bowlanehairdressing.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7739 490151",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bowlanehairdressing.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.513351,
+    "lng": -6.049087
+  },
+  {
+    "id": "beauty-beat-lisburn",
+    "name": "Beauty Beat",
+    "area": "lisburn",
+    "address": "69 Bachelors Walk, Lisburn BT28 1XN",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://beautybeatclinic.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7476 470619",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautybeatclinic.co.uk/",
+      "https://www.instagram.com/beauty_beat_clinic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.512676,
+    "lng": -6.047857,
+    "facebook": "https://www.facebook.com/beautybeatclinic"
+  },
+  {
+    "id": "beauty-boulevard-lisburn",
+    "name": "Beauty Boulevard",
+    "area": "lisburn",
+    "address": "Unit 21 Lisburn Square, Lisburn BT28 1TS",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "https://www.beautyboulevardlisburn.com/",
+    "bookingUrl": "https://phorest.com/book/salons/beautyboulevard",
+    "bookingPlatform": "phorest",
+    "phone": "+44 28 9260 2777",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautyboulevardlisburn.com/",
+      "https://www.instagram.com/beautyboulevardlisburn"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.509785,
+    "lng": -6.047394,
+    "facebook": "https://www.facebook.com/beautyboulevardlisburn",
+    "embed": true
+  },
+  {
+    "id": "eden-beauty-lisburn",
+    "name": "Eden Beauty",
+    "area": "lisburn",
+    "address": "67 Bachelors Walk, Lisburn BT28 1XN",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.edenbeautylisburn.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 28 9267 8667",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.edenbeautylisburn.co.uk/",
+      "https://www.instagram.com/edenbeautylisburn"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.512787,
+    "lng": -6.047853,
+    "facebook": "https://www.facebook.com/196496193713107"
+  },
+  {
+    "id": "metro-lisburn",
+    "name": "Metro Lisburn",
+    "area": "lisburn",
+    "address": "5 Bentrim Road, Lisburn BT28 2GB",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.metrolimited.co.uk/",
+    "bookingUrl": "https://booksy.com/en-gb/100297_metro-lisburn_hair-salon_1539515_lisburn",
+    "bookingPlatform": "booksy",
+    "phone": "+44 28 9267 4055",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Hair colour with a Blow Dry",
+        "amount": 77,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Half Head with a Blow Dry",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full Head Highlights with a Blow Dry",
+        "amount": 105,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.metrolimited.co.uk/",
+    "sourceUrls": [
+      "https://www.metrolimited.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.514629,
+    "lng": -6.055514,
+    "facebook": "https://www.facebook.com/113186248778981",
+    "embed": false
+  },
+  {
+    "id": "berkeley-aesthetics-lisburn",
+    "name": "Berkeley Aesthetics",
+    "area": "lisburn",
+    "address": "9 Berkeley Hall Mews East, Lisburn BT27 5TQ",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.berkeleyaesthetics.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7921 002241",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://berkeleyaesthetics.co.uk/",
+      "https://www.instagram.com/berkeley_aesthetics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.501156,
+    "lng": -6.023106,
+    "facebook": "https://www.facebook.com/berkeleyaesthetics"
+  },
+  {
+    "id": "dk-aesthetics-lisburn",
+    "name": "Dk Aesthetics Lisburn",
+    "area": "lisburn",
+    "address": "44 The Brambles, Lisburn BT28 2XY",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://dk-aesthetics.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7858 655599",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://dk-aesthetics.co.uk/",
+      "https://www.instagram.com/keiramcp"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.519238,
+    "lng": -6.085309,
+    "facebook": "https://www.facebook.com/dkstudiosbelfast"
+  },
+  {
+    "id": "wellness-recovery-lisburn",
+    "name": "Wellness & Recovery",
+    "area": "lisburn",
+    "address": "15 Ballinderry Road, Lisburn BT28 2SA",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.warehouse15.group/",
+    "bookingUrl": "http://fresha.com/b/VUpUw",
+    "bookingPlatform": "fresha",
+    "phone": "+44 28 9279 1460",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.warehouse15.group/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.51141,
+    "lng": -6.07519,
+    "facebook": "https://www.facebook.com/102526422248585",
+    "embed": false
+  },
+  {
+    "id": "beauty-lane-lisburn",
+    "name": "Beauty Lane Lisburn",
+    "area": "lisburn",
+    "address": "53 Glen Road, Lisburn BT27 5JR",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://beautylanelisburn.book.app/",
+    "bookingUrl": "https://www.ovatu.com?source=bookapp-site&business=beauty-lane-lisburn",
+    "bookingPlatform": "ovatu",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautylanelisburn.book.app/",
+      "https://www.instagram.com/nailavenue"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.511471,
+    "lng": -5.975898,
+    "facebook": "https://www.facebook.com/https",
+    "embed": true
+  }
+]

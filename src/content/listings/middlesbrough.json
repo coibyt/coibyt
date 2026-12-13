@@ -1,0 +1,561 @@
+[
+  {
+    "id": "skins-and-needles-barbers-middlesbrough",
+    "name": "Skins and Needles Barbers",
+    "area": "middlesbrough",
+    "address": "170 Linthorpe Road, Middlesbrough TS1 3RB",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://skinsandneedlesbarbers.co.uk/",
+    "bookingUrl": "https://www.fresha.com/a/skins-needles-barbers-middlesbrough-174-linthorpe-road-z6zgfnid",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1642 913632",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://skinsandneedlesbarbers.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.571762,
+    "lng": -1.238073,
+    "facebook": "https://www.facebook.com/271114116399942",
+    "embed": false
+  },
+  {
+    "id": "afrokingsbarbershop-middlesbrough",
+    "name": "Afrokingsbarbershop",
+    "area": "middlesbrough",
+    "address": "92 Newport Road, Middlesbrough TS1 5JD",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.afrokingsbarbershop.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7380 122730",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.afrokingsbarbershop.com/",
+      "https://www.instagram.com/afrokingsbarbershop",
+      "https://www.tiktok.com/@afrokingsbarbershop"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.575333,
+    "lng": -1.242746,
+    "facebook": "https://www.facebook.com/afrokingsbarber"
+  },
+  {
+    "id": "guidos-middlesbrough",
+    "name": "Guido's",
+    "area": "middlesbrough",
+    "address": "13 Princes Road, Middlesbrough TS1 4BE",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://www.guidos-salon.co.uk",
+    "bookingUrl": "https://guidoshair.nearcut.com/book/shops/V0FQA2/services",
+    "bookingPlatform": "nearcut",
+    "phone": "+44 1642 242440",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://guidos-salon.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.570915,
+    "lng": -1.240008,
+    "facebook": "https://www.facebook.com/p/Guidos-Hair-100063551172314",
+    "embed": false
+  },
+  {
+    "id": "ayton-barber-shop-middlesbrough",
+    "name": "Ayton Barber Shop",
+    "area": "middlesbrough",
+    "address": "3, The Arcade, High Street, Middlesbrough TS9 6BW",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.visitgreatayton.com/what-to-do-in-great-ayton/pampering/ayton-barber-shop-great-ayton",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1642 723333",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.visitgreatayton.com/what-to-do-in-great-ayton/pampering/ayton-barber-shop-great-ayton",
+      "https://www.instagram.com/visitgreatayton"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.488499,
+    "lng": -1.133609,
+    "facebook": "https://www.facebook.com/252797788472587"
+  },
+  {
+    "id": "head-quarters-middlesbrough",
+    "name": "Head Quarters Middlesbrough",
+    "area": "middlesbrough",
+    "address": "Unit 3, Park Parade Ormesby Road, Middlesbrough TS3 7PA",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://head-quarters.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1642 039333",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Clipper cut",
+        "amount": 21,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Skin fade",
+        "amount": 23,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Scissor cut",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://head-quarters.co.uk/pages/pricing",
+    "sourceUrls": [
+      "https://head-quarters.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.562561,
+    "lng": -1.206229
+  },
+  {
+    "id": "luciderm-aesthetics-middlesbrough",
+    "name": "Luciderm Aesthetics",
+    "area": "middlesbrough",
+    "address": "25 College Square, Middlesbrough TS9 5DN",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.luciderm.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1642 386010",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.luciderm.co.uk/",
+      "https://www.instagram.com/Luciderm_aesthetics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.470833,
+    "lng": -1.191014,
+    "facebook": "https://www.facebook.com/lucidermaesthetics"
+  },
+  {
+    "id": "amethyst-health-beauty-middlesbrough",
+    "name": "Amethyst Health & Beauty",
+    "area": "middlesbrough",
+    "address": "16 High Street, Middlesbrough TS9 6NJ",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.amethysthealth.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1642 909334",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "BODY INDULGENCE MASSAGE 60 minutes",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.amethysthealth.co.uk/massage/",
+    "sourceUrls": [
+      "https://www.amethysthealth.co.uk/",
+      "https://www.instagram.com/amethysthealthandbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.488884,
+    "lng": -1.139041,
+    "facebook": "https://www.facebook.com/healthandbeautyamethyst"
+  },
+  {
+    "id": "the-therapy-centre-middlesbrough",
+    "name": "The Therapy Centre",
+    "area": "middlesbrough",
+    "address": "3B, Marton Estate Square, Marton Shops, Middlesbrough TS7 8DU",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.thetherapycentremarton.co.uk/",
+    "bookingUrl": "https://phorest.com/book/salons/thetherapycentremartonltd",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1642 327490",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thetherapycentremarton.co.uk/",
+      "https://www.instagram.com/thetherapycentre"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.531052,
+    "lng": -1.198956,
+    "facebook": "https://www.facebook.com/TheTherapyCentre.Marton",
+    "embed": true
+  },
+  {
+    "id": "inner-glow-collective-middlesbrough",
+    "name": "Inner Glow Collective",
+    "area": "middlesbrough",
+    "address": "First Floor, 27 College Square, Middlesbrough TS9 5DN",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.innerglowcollective.com/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=47feda6e-d5da-48e8-a47e-de8c68d802cd&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1642 713324",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://innerglowcollective.com/",
+      "https://www.instagram.com/innerglowcollectivestokesley"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.470676,
+    "lng": -1.190842,
+    "facebook": "https://www.facebook.com/innerglowcollective",
+    "embed": false
+  },
+  {
+    "id": "emy-beauty-middlesbrough",
+    "name": "Emy Beauty",
+    "area": "middlesbrough",
+    "address": "2 Three Tuns Wynd, Middlesbrough TS9 5DQ",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "makeup-artists"
+    ],
+    "website": "http://www.emybeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7919 387812",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel nails (plain)",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express manicure",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Individual semi-permanent synthetic mink lashes",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "makeup-artists",
+        "label": "Bridal makeup",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.emybeauty.co.uk/",
+    "sourceUrls": [
+      "http://www.emybeauty.co.uk/",
+      "https://www.instagram.com/emy.beauty.ne"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.470261,
+    "lng": -1.193855,
+    "facebook": "https://www.facebook.com/emy.beauty.ne"
+  },
+  {
+    "id": "house-of-beauty-stokesley-middlesbrough",
+    "name": "House of Beauty Stokesley",
+    "area": "middlesbrough",
+    "address": "7 East End, Middlesbrough TS9 5DP",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.houseofbeautystokesley.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1642 713621",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.houseofbeautystokesley.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.4706,
+    "lng": -1.18949,
+    "facebook": "https://www.facebook.com/HOBstokesley"
+  },
+  {
+    "id": "lilyann-beauty-room-middlesbrough",
+    "name": "Lilyann Beauty Room",
+    "area": "middlesbrough",
+    "address": "39 Bentinck Avenue, Middlesbrough TS5 6RX",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.lilyannbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7508 933225",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lilyannbeauty.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.553497,
+    "lng": -1.236785
+  },
+  {
+    "id": "freckles-beauty-clinic-middlesbrough",
+    "name": "Freckles Beauty Clinic",
+    "area": "middlesbrough",
+    "address": "308 Linthorpe Road, Middlesbrough TS1 3QX",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://frecklesbeautyclinic.co.uk/",
+    "bookingUrl": "https://www.phorest.com/salon/frecklesbeautyclinic/book/service-selection",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1642 890111",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Synergy Non-Surgical Facial Toning",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Signature Non-Surgical Facial Toning",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Radiance Facial",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://frecklesbeautyclinic.co.uk/caci",
+    "sourceUrls": [
+      "https://frecklesbeautyclinic.co.uk/",
+      "https://www.instagram.com/frecklesbeauty.middlesbrough"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.567341,
+    "lng": -1.239729,
+    "facebook": "https://www.facebook.com/106228885185429",
+    "embed": true
+  },
+  {
+    "id": "nunthorpe-aesthetics-middlesbrough",
+    "name": "Nunthorpe Aesthetics",
+    "area": "middlesbrough",
+    "address": "7 Tibthorpe, Middlesbrough TS7 0PX",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.nunthorpeaesthetics.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7891 298682",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nunthorpeaesthetics.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.528427,
+    "lng": -1.186054,
+    "facebook": "https://www.facebook.com/nunthorpeaesthetics"
+  },
+  {
+    "id": "minty-ii-middlesbrough",
+    "name": "Minty Ii",
+    "area": "middlesbrough",
+    "address": "129 Hollowfield, Middlesbrough TS8 0RS",
+    "services": [
+      "hairdressers",
+      "nail-salons"
+    ],
+    "website": "https://minty2hairsalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1642 599428",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wet / Dry Cut",
+        "amount": 29,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Re-Style",
+        "amount": 29,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow dry",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.minty2hairsalon.co.uk/hair-price-list/",
+    "sourceUrls": [
+      "https://www.minty2hairsalon.co.uk/",
+      "https://www.instagram.com/minty2hairsalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.527348,
+    "lng": -1.22532,
+    "facebook": "https://www.facebook.com/mintytwohairsalon"
+  },
+  {
+    "id": "two-moons-hairdressing-middlesbrough",
+    "name": "Two Moons Hairdressing",
+    "area": "middlesbrough",
+    "address": "96 The Avenue, Middlesbrough TS7 0AP",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://www.two-moons.co.uk",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=0de7a2e1-6b12-40a8-8caa-84e43e14d80c&tab=contact&showSalons=1",
+    "bookingPlatform": "other",
+    "phone": "+44 1642 298339",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://two-moons.co.uk/",
+      "https://www.instagram.com/twomoonshair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.529747,
+    "lng": -1.178925,
+    "facebook": "https://www.facebook.com/twomoonshair",
+    "embed": false
+  },
+  {
+    "id": "rise-hair-beauty-middlesbrough",
+    "name": "Rise Hair & Beauty",
+    "area": "middlesbrough",
+    "address": "3 Park Rise, Middlesbrough TS9 6ND",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://risehair.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/1-ddgn6zla/all-offer?id=763127&pId=717195",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7510 125869",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry (Short Hair) - 60mins",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut Only - 40mins",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry (Long Hair) - 45mins",
+        "amount": 26,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://risehair.co.uk/pricelist",
+    "sourceUrls": [
+      "https://risehair.co.uk/",
+      "https://www.instagram.com/risehairbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.488815,
+    "lng": -1.134038,
+    "facebook": "https://www.facebook.com/profile.php?id=100085324226580",
+    "embed": false
+  },
+  {
+    "id": "teesside-cupping-injury-treatments-middlesbrough",
+    "name": "Teesside Cupping & Injury Treatments",
+    "area": "middlesbrough",
+    "address": "1st Floor, Next to Frackels Skin Care Clinic, 308 Linthorpe Road, Middlesbrough TS1 3QX",
+    "services": [
+      "massage"
+    ],
+    "website": "https://teessidecuppingservices.com/",
+    "bookingUrl": "http://teessidecupping.gettimely.com/",
+    "bookingPlatform": "timely",
+    "phone": "+44 7596 696690",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://teessidecuppingservices.com/",
+      "https://www.instagram.com/teessidecupping"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.567318,
+    "lng": -1.239784,
+    "facebook": "https://www.facebook.com/305697899863181",
+    "embed": true
+  },
+  {
+    "id": "flow-motion-sports-massage-middlesbrough",
+    "name": "Flow Motion Sports Massage",
+    "area": "middlesbrough",
+    "address": "Crossfit Teesside, 60E Lord Avenue, Teesside Industrial Estate, Middlesbrough TS17 9JX",
+    "services": [
+      "massage"
+    ],
+    "website": "https://flowmotionsportsmassage.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7709 498137",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://flowmotionsportsmassage.co.uk/",
+      "https://www.instagram.com/flow_motion_sports_massage"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.525355,
+    "lng": -1.292224,
+    "approx": true,
+    "facebook": "https://www.facebook.com/vhthynne"
+  }
+]

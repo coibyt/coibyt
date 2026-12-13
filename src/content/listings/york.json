@@ -1,0 +1,1289 @@
+[
+  {
+    "id": "lanamiche-york",
+    "name": "Lanamiche",
+    "area": "york",
+    "address": "46 Bishopthorpe Road, York YO23 1JL",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://www.lanamiche.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=5312753d-d4e1-41a3-8d5d-19bad01a0dc7&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1904 659965",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lanamiche.co.uk/",
+      "https://www.instagram.com/lanamichebeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.950871,
+    "lng": -1.084968,
+    "facebook": "https://www.facebook.com/Lanamiche",
+    "embed": false
+  },
+  {
+    "id": "sprays-york",
+    "name": "Sprays",
+    "area": "york",
+    "address": "75 Heworth Road, York YO31 0AA",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://sprayshairandbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1904 422819",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 20,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow",
+        "amount": 38,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & finish included",
+        "amount": 70,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://sprayshairandbeauty.co.uk/hair-beauty-services/hair/",
+    "sourceUrls": [
+      "https://sprayshairandbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.966637,
+    "lng": -1.059721,
+    "facebook": "https://www.facebook.com/profile.php?id=100063748831085"
+  },
+  {
+    "id": "belleza-spa-york",
+    "name": "Belleza Spa",
+    "area": "york",
+    "address": "2A Coney Street, York YO1 9NA",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "http://www.bellezayork.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1904 620050",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Glycopeel Facial (1 hour)",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Glycopeel Facial (30 minutes)",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full Set Extension",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Full Body Swedish (1 hour)",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Full Body deep Tissue (1 hour)",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Full Body Aromatherapy (1 hour)",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.bellezayork.co.uk/price-list.html",
+    "sourceUrls": [
+      "http://www.bellezayork.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.959843,
+    "lng": -1.084472,
+    "facebook": "https://www.facebook.com/bellezayork"
+  },
+  {
+    "id": "simply-beauty-york",
+    "name": "Simply Beauty York",
+    "area": "york",
+    "address": "2A Church Street, York YO19 5PW",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://www.simplybeautyyork.co.uk/",
+    "bookingUrl": "https://www.fresha.com/en-GB/a/simply-beauty-dunnington-2a-church-street-g9ilqn1n",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1904 488594",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "CACI Signature Non- Surgical Facial Toning (1 Hour)",
+        "amount": 66,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Ultimate Non-Surgical Facial Toning (1 Hour 30 Minutes)",
+        "amount": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.simplybeautyyork.co.uk/caci-anti-ageing-treatments/",
+    "sourceUrls": [
+      "https://www.simplybeautyyork.co.uk/",
+      "https://www.instagram.com/simplybeautyaroma"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.965164,
+    "lng": -0.979982,
+    "facebook": "https://www.facebook.com/134037870121648",
+    "embed": false
+  },
+  {
+    "id": "the-haven-york",
+    "name": "The Haven York",
+    "area": "york",
+    "address": "26 Hopgrove Lane South, York YO32 9TG",
+    "services": [
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://thehavenbeautysalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1904 413331",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Haven Manicure",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Manicure",
+        "amount": 33,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thehavenbeautysalon.co.uk/treatments/nails/",
+    "sourceUrls": [
+      "https://www.thehavenbeautysalon.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.987919,
+    "lng": -1.028673,
+    "facebook": "https://www.facebook.com/pages/The-Haven-York/327560517346602"
+  },
+  {
+    "id": "broadway-50-50-york",
+    "name": "Broadway 50 50",
+    "area": "york",
+    "address": "Flat, 52 Broadway, York YO10 4JX",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.broadway5050.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1904 643604",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut Finish",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies Restyle",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Roots Finish",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.broadway5050.co.uk/",
+    "sourceUrls": [
+      "https://www.broadway5050.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.940899,
+    "lng": -1.06933,
+    "facebook": "https://www.facebook.com/broadway5050"
+  },
+  {
+    "id": "mytime-therapies-york",
+    "name": "Mytime Therapies",
+    "area": "york",
+    "address": "4 Wilton Rise, York YO24 4BW",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.mytimetherapies.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7751 936231",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "MyTime massage - 60 mins",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mytimetherapies.co.uk/massage-therapy-1",
+    "sourceUrls": [
+      "https://mytimetherapies.co.uk/",
+      "https://www.instagram.com/mytime_therapies"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.956627,
+    "lng": -1.100482,
+    "facebook": "https://www.facebook.com/MyTimeTherapies"
+  },
+  {
+    "id": "beautiful-york",
+    "name": "Beautiful",
+    "area": "york",
+    "address": "65 E Parade, York YO31 7YB",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://beautiful-beauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7584 431100",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Signature Facial",
+        "amount": 51,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full Set Acrylic Extensions",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish",
+        "amount": 28.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautiful-beauty.co.uk/treatments",
+    "sourceUrls": [
+      "https://www.beautiful-beauty.co.uk/",
+      "https://www.instagram.com/beautiful_beauty_york"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.965473,
+    "lng": -1.064346,
+    "facebook": "https://www.facebook.com/BeautifulBeautyYork"
+  },
+  {
+    "id": "loves-hair-and-beauty-york",
+    "name": "Loves Hair And Beauty",
+    "area": "york",
+    "address": "24 Tadcaster Road, York YO24 1LQ",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.loveshairandbeauty.co.uk/",
+    "bookingUrl": "https://phorest.com/book/salons/loveshairandbeauty",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1904 708200",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.loveshairandbeauty.co.uk/",
+      "https://www.instagram.com/lovesaestheticsandbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.940933,
+    "lng": -1.106316,
+    "facebook": "https://www.facebook.com/LovesHairAndBeauty",
+    "embed": true
+  },
+  {
+    "id": "trilogy-york-hair-salon-york",
+    "name": "Trilogy York Hair Salon",
+    "area": "york",
+    "address": "27 George Hudson Street, York YO1 6JL",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.hairsalonyork.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1904 460962",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full Head Highlight",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hairsalonyork.co.uk/our-services-prices",
+    "sourceUrls": [
+      "https://www.hairsalonyork.co.uk/",
+      "https://www.instagram.com/trilogy_york"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.960526,
+    "lng": -1.08441,
+    "facebook": "https://www.facebook.com/TrilogyHairYork"
+  },
+  {
+    "id": "haze-hair-beauty-york",
+    "name": "Haze Hair & Beauty",
+    "area": "york",
+    "address": "150 Holgate Road, York YO24 4DQ",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.hazehair.co.uk/",
+    "bookingUrl": "https://www.fresha.com/a/haze-hair-beauty-york-holgate-road-yqpezf9x/booking?menu=true&pId=483242",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1904 633660",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Delux Cut & Finish",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Color WOW Glass Cut & Finish",
+        "amount": 56,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microneedling with Dermaplaning",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Facials",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Swedish Massage 30mins",
+        "amount": 28,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hazehair.co.uk/",
+    "sourceUrls": [
+      "https://www.hazehair.co.uk/",
+      "https://www.instagram.com/haze_hair_beauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.9547,
+    "lng": -1.1045,
+    "facebook": "https://www.facebook.com/Haze-Hair-1280544845295425",
+    "embed": false
+  },
+  {
+    "id": "crew-hairdressing-york",
+    "name": "Crew Hairdressing",
+    "area": "york",
+    "address": "63 Gillygate, York YO31 7EA",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.crewhairdressing.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1904 270749",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.crewhairdressing.com/",
+    "sourceUrls": [
+      "https://www.crewhairdressing.com/",
+      "https://www.instagram.com/crew_hairdressing"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.964561,
+    "lng": -1.083735,
+    "facebook": "https://www.facebook.com/CrewHairdressingforMenYork"
+  },
+  {
+    "id": "3d-hair-and-beauty-york",
+    "name": "3D Hair and Beauty",
+    "area": "york",
+    "address": "Ste 1, 15-19 Shambles, York YO1 7LZ",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "barbers",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.3d-hairandbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7714 702748",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash Cut and Blow Dry",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Basic Manicure",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish",
+        "amount": 22,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.3d-hairandbeauty.co.uk/price-list/",
+    "sourceUrls": [
+      "https://www.3d-hairandbeauty.co.uk/",
+      "https://www.instagram.com/3dhairbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.959412,
+    "lng": -1.080038,
+    "facebook": "https://www.facebook.com/3dHairAndBeauty"
+  },
+  {
+    "id": "the-colour-works-hair-salon-york",
+    "name": "The Colour Works Hair Salon",
+    "area": "york",
+    "address": "Unit 4 Derwent Walk, York YO32 9QW",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.thecolourworks.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1904 849600",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow",
+        "amount": 38,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow (Long)",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Restyle",
+        "amount": 45,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://thecolourworks.co.uk/hair-cutting-york/",
+    "sourceUrls": [
+      "https://thecolourworks.co.uk/",
+      "https://www.instagram.com/thecolourworks_hair_salon",
+      "https://www.tiktok.com/@tcw175"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.997601,
+    "lng": -1.058305,
+    "facebook": "https://www.facebook.com/thecolourworks175"
+  },
+  {
+    "id": "kudos-york",
+    "name": "Kudos",
+    "area": "york",
+    "address": "19 Goodramgate, York YO1 7LW",
+    "services": [
+      "hairdressers",
+      "beauty-salons"
+    ],
+    "website": "https://www.kudoshairsalon.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1904 673900",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Heaven Bee Sting Facial",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "CACI Hydratone Facial",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kudoshairsalon.com/",
+    "sourceUrls": [
+      "https://www.kudoshairsalon.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.96209,
+    "lng": -1.079132,
+    "facebook": "https://www.facebook.com/kudoshairsalon"
+  },
+  {
+    "id": "niche-hair-beauty-york",
+    "name": "Niche Hair & Beauty",
+    "area": "york",
+    "address": "50 Fossgate, York YO1 9TF",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://nichehairandbeauty.com/",
+    "bookingUrl": "https://phorest.com/book/salons/nichehairbeautylimited",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1904 621199",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and finish",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow dry",
+        "amount": 31,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Long Hair Blow dry",
+        "amount": 36,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.nichehairandbeauty.com/prices/",
+    "sourceUrls": [
+      "https://www.nichehairandbeauty.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.958595,
+    "lng": -1.078912,
+    "facebook": "https://www.facebook.com/1585002438402418",
+    "embed": true
+  },
+  {
+    "id": "top-to-toe-york",
+    "name": "Top to Toe",
+    "area": "york",
+    "address": "2 Church Street, York YO19 5PW",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.toptotoedunnington.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1904 481378",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Shampoo, Cut & Blow-dry",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Re-Style",
+        "amount": 46,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.toptotoedunnington.co.uk/treatments/",
+    "sourceUrls": [
+      "https://www.toptotoedunnington.co.uk/",
+      "https://www.instagram.com/toptotoedunnington"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.965191,
+    "lng": -0.980024,
+    "facebook": "https://www.facebook.com/Toptotoeyork"
+  },
+  {
+    "id": "rock-the-barnet-york",
+    "name": "Rock the Barnet",
+    "area": "york",
+    "address": "16a Boroughbridge Road, York YO26 5RU",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.rockthebarnet.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1904 798705",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 20,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Permanent Full Head Colour",
+        "amount": 85,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.rockthebarnet.com/prices/",
+    "sourceUrls": [
+      "https://www.rockthebarnet.com/",
+      "https://www.instagram.com/rockthebarnet"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.963619,
+    "lng": -1.117116,
+    "facebook": "https://www.facebook.com/1543625939098478"
+  },
+  {
+    "id": "revive-hair-design-and-beauty-york",
+    "name": "Revive Hair Design and Beauty",
+    "area": "york",
+    "address": "3a Heworth Village, York YO31 1AE",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.revivehairdesign.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1904 430612",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 29,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut Restyle",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://revivehairdesign.co.uk/treatments/",
+    "sourceUrls": [
+      "https://revivehairdesign.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.966469,
+    "lng": -1.058952,
+    "facebook": "https://www.facebook.com/180693565278707"
+  },
+  {
+    "id": "axis-york",
+    "name": "Axis",
+    "area": "york",
+    "address": "19 New Street, York YO1 8RA",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.axisbarbershop.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1904 635086",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Wet Cut",
+        "amount": 23,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.axisbarbershop.co.uk/price-list/",
+    "sourceUrls": [
+      "https://www.axisbarbershop.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.959293,
+    "lng": -1.083944,
+    "facebook": "https://www.facebook.com/AxisBarbershopYork"
+  },
+  {
+    "id": "mo-the-barber-york",
+    "name": "Mo The Barber",
+    "area": "york",
+    "address": "2 Coppergate, York YO1 9NR",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://mothebarber.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1904 330676",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mothebarber.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.957535,
+    "lng": -1.081419
+  },
+  {
+    "id": "blak-bear-york",
+    "name": "Blak Bear York",
+    "area": "york",
+    "address": "20b Walmgate, York YO1 9TJ",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.blakbear.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1904 733652",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.blakbear.co.uk/",
+      "https://www.instagram.com/blak_bear_barbering"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.957371,
+    "lng": -1.077084,
+    "facebook": "https://www.facebook.com/blakbearbarbering"
+  },
+  {
+    "id": "cads-of-micklegate-york",
+    "name": "Cads of Micklegate",
+    "area": "york",
+    "address": "102 Micklegate, York YO1 6JX",
+    "services": [
+      "barbers",
+      "hairdressers"
+    ],
+    "website": "http://www.cadsofmicklegate.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1904 627923",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.cadsofmicklegate.com/",
+      "https://www.instagram.com/barber_cadsofmicklegate"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.956745,
+    "lng": -1.089705,
+    "facebook": "https://www.facebook.com/143850219010433"
+  },
+  {
+    "id": "cads-york",
+    "name": "Cads",
+    "area": "york",
+    "address": "35 Fossgate, York YO1 9TF",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://cadsformen.biz/",
+    "bookingUrl": "https://getsquire.com/booking/brands/cads-for-men",
+    "bookingPlatform": "other",
+    "phone": "+44 1904 635883",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Wet Cut",
+        "amount": 24.9,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 28.9,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Re-style Cut",
+        "amount": 28.9,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://cadsformen.biz/mens-hairdressing/",
+    "sourceUrls": [
+      "https://cadsformen.biz/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.957985,
+    "lng": -1.078298,
+    "facebook": "https://www.facebook.com/Cadsformen",
+    "embed": false
+  },
+  {
+    "id": "teds-barber-york",
+    "name": "Teds Barber",
+    "area": "york",
+    "address": "1A Jubilee Terrace, York YO26 4YZ",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://tedsbarber.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1904 863140",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Skin fade",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.tedsbarber.co.uk/",
+    "sourceUrls": [
+      "https://www.tedsbarber.co.uk/",
+      "https://www.instagram.com/tedsbarber",
+      "https://www.tiktok.com/@tedsbarber"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.964062,
+    "lng": -1.104431,
+    "facebook": "https://www.facebook.com/tedsbarberyork"
+  },
+  {
+    "id": "yfb-hq-york-barbers-york",
+    "name": "Yfb Hq York Barbers",
+    "area": "york",
+    "address": "8 Tower Street, York YO1 9SA",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.yfbhq.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7985 743628",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.yfbhq.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.955784,
+    "lng": -1.081106,
+    "facebook": "https://www.facebook.com/206173712568313"
+  },
+  {
+    "id": "york-nails-and-spa-york",
+    "name": "York Nails and Spa",
+    "area": "york",
+    "address": "7a Acomb court, York YO24 3BJ",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://yorknails.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1904 914225",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Acrylic",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://yorknails.co.uk/",
+    "sourceUrls": [
+      "https://yorknails.co.uk/",
+      "https://www.instagram.com/yorknails"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.955555,
+    "lng": -1.124797,
+    "facebook": "https://www.facebook.com/Yorknailsandspa"
+  },
+  {
+    "id": "christines-nail-and-beauty-salon-york",
+    "name": "Christines Nail and Beauty Salon",
+    "area": "york",
+    "address": "2A Green Lane, York YO24 3DB",
+    "services": [
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.christinesnails.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1904 798400",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Biab gel on",
+        "amount": 26,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Million Dollar Facial",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Micro-Needling 1h",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.christinesnails.co.uk/copy-of-treatments",
+    "sourceUrls": [
+      "https://www.christinesnails.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.954567,
+    "lng": -1.12451,
+    "facebook": "https://www.facebook.com/114671615257478"
+  },
+  {
+    "id": "usa-nails-york",
+    "name": "USA Nails",
+    "area": "york",
+    "address": "70 Gillygate, York YO31 7EQ",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.usanailsyork.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1904 289839",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Shellac/Gel on Nails",
+        "amount": 22,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://Www.usanailsyork.co.uk/",
+    "sourceUrls": [
+      "http://Www.usanailsyork.co.uk/",
+      "https://www.instagram.com/usanails"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.964497,
+    "lng": -1.083428,
+    "facebook": "https://www.facebook.com/usnailspauk"
+  },
+  {
+    "id": "boon-ruk-sa-thai-therapy-york",
+    "name": "Boon Ruk Sa Thai Therapy",
+    "area": "york",
+    "address": "75 East Parade, York YO31 7YB",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.boonruksa.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7435 952732",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.boonruksa.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.965645,
+    "lng": -1.064021
+  },
+  {
+    "id": "intuitive-massage-york",
+    "name": "Intuitive Massage York",
+    "area": "york",
+    "address": "20 Hambleton Terrace, York YO31 8JJ",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.rakeshaggarwal.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7946 419151",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Massage 60 minutes",
+        "amount": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.rakeshaggarwal.co.uk/massage-therapy-prices/",
+    "sourceUrls": [
+      "https://www.rakeshaggarwal.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.973305,
+    "lng": -1.079232,
+    "facebook": "https://www.facebook.com/1395412830689646"
+  },
+  {
+    "id": "chakra-therapy-rooms-york",
+    "name": "Chakra Therapy Rooms",
+    "area": "york",
+    "address": "31A Bishopthorpe Road, York YO23 1NA",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.chakratherapyrooms.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1904 238100",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.chakratherapyrooms.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.951405,
+    "lng": -1.085075,
+    "facebook": "https://www.facebook.com/391638494251605"
+  },
+  {
+    "id": "blue-frog-therapies-york",
+    "name": "Blue Frog Therapies",
+    "area": "york",
+    "address": "38 Bootham, York YO30 7BL",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.bluefrogtherapies.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7584 550448",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Tailored Massage Therapy 60 Min",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Facials 45 min",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Facials 60 min",
+        "amount": 70,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.bluefrogtherapies.co.uk/treatments/",
+    "sourceUrls": [
+      "https://www.bluefrogtherapies.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.963615,
+    "lng": -1.086889,
+    "facebook": "https://www.facebook.com/bluefrogtherapies"
+  },
+  {
+    "id": "the-thai-house-york",
+    "name": "The Thai house",
+    "area": "york",
+    "address": "15 Micklegate, York YO1 6JH",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.thethaihouseyork.co.uk/",
+    "bookingUrl": "https://thethaihouse.setmore.com/book",
+    "bookingPlatform": "setmore",
+    "phone": "+44 7304 369588",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thethaihouseyork.co.uk/",
+      "https://www.instagram.com/thethaihouseyork",
+      "https://www.tiktok.com/@thethaihouseyork"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.957207,
+    "lng": -1.085814,
+    "facebook": "https://www.facebook.com/profile.php?id=61575237676297",
+    "embed": true
+  },
+  {
+    "id": "lamoone-york",
+    "name": "Lamoone",
+    "area": "york",
+    "address": "Suite 105, Phenix, 1 Micklegate, York YO1 6JG",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.lamoone.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7856 144641",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lamoone.co.uk/",
+      "https://www.instagram.com/lamoone.york"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.957451,
+    "lng": -1.086278,
+    "facebook": "https://www.facebook.com/La.moone.york"
+  },
+  {
+    "id": "lash-vanity-york",
+    "name": "Lash Vanity York",
+    "area": "york",
+    "address": "40 Boltby Road, York YO30 4UW",
+    "services": [
+      "eyelash-extensions",
+      "beauty-salons"
+    ],
+    "website": "https://www.lashvanityyork.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7935 155821",
+    "prices": [
+      {
+        "service": "eyelash-extensions",
+        "label": "Hybrid Lashes",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Russian Volume",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.lashvanityyork.co.uk/services/",
+    "sourceUrls": [
+      "https://Www.lashvanityyork.co.uk/",
+      "https://www.instagram.com/lashvanityyork"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.986122,
+    "lng": -1.108517,
+    "facebook": "https://www.facebook.com/lashvanityyork"
+  }
+]

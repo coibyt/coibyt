@@ -1,0 +1,1120 @@
+[
+  {
+    "id": "mr-b-next-barber-shop-gloucester",
+    "name": "Mr B Next Barber Shop",
+    "area": "gloucester",
+    "address": "138 Barton Street, Gloucester GL1 4EN",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://mrbnext.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7424 773023",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mrbnext.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.86039,
+    "lng": -2.23672
+  },
+  {
+    "id": "whitson-barbers-gloucester",
+    "name": "Whitson Barbers",
+    "area": "gloucester",
+    "address": "30 Slimbridge Road, Gloucester GL4 0NB",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://www.gloucesterbarbershop.co.uk/",
+    "bookingUrl": "https://whitson-barbers.nearcut.com/r/CZ536UES",
+    "bookingPlatform": "nearcut",
+    "phone": "+44 1452 330834",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.gloucesterbarbershop.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.835285,
+    "lng": -2.252707,
+    "facebook": "https://www.facebook.com/WhitsonBarbers",
+    "embed": false
+  },
+  {
+    "id": "ice-hair-and-barbers-gloucester",
+    "name": "Ice Hair And Barbers",
+    "area": "gloucester",
+    "address": "Unit 14, Kingsway Local Centre, Thatcham Avenue, Gloucester GL2 2GT",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.icecuts.co.uk/",
+    "bookingUrl": "https://www.fresha.com/a/ice-hair-and-barbers-quedgeley-kingsway-local-centre-thatcham-avenue-z0mi3u1w/booking?menu=true&dppub=true",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1452 722751",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Dry cut",
+        "amount": 21.5,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Wet cut",
+        "amount": 23.5,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 21.5,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://icecuts.co.uk/pricelist/",
+    "sourceUrls": [
+      "https://icecuts.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.820564,
+    "lng": -2.26813,
+    "facebook": "https://www.facebook.com/IceCuts",
+    "embed": false
+  },
+  {
+    "id": "trs-barbershop-gloucester",
+    "name": "TR's BarberShop",
+    "area": "gloucester",
+    "address": "151 Bristol Road, Gloucester GL1 5SY",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://trsbarbershop.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1452 309922",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://trsbarbershop.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.851978,
+    "lng": -2.255885,
+    "facebook": "https://www.facebook.com/TRsBarberShop"
+  },
+  {
+    "id": "mode-mens-barber-shop-gloucester",
+    "name": "Mode Men's Barber Shop",
+    "area": "gloucester",
+    "address": "Weighbridge House, Gloucester Dock's, Gloucester GL1 2EH",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.modemensbarbershop.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7723 078645",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Skin fade",
+        "amount": 22,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.modemensbarbershop.co.uk/",
+    "sourceUrls": [
+      "https://www.modemensbarbershop.co.uk/",
+      "https://www.instagram.com/modemensbarbershop"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.861855,
+    "lng": -2.250205,
+    "facebook": "https://www.facebook.com/ModeMensBarberShop"
+  },
+  {
+    "id": "motivate-barbershop-gloucester",
+    "name": "Motivate Barbershop",
+    "area": "gloucester",
+    "address": "73 Matson Avenue, Gloucester GL4 6LL",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.motivatebarbers.com/",
+    "bookingUrl": "https://booksy.com/en-gb/181158_motivate-barbers_barber_1134775_matson",
+    "bookingPlatform": "booksy",
+    "phone": null,
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Adults Cut",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.motivatebarbers.com/services",
+    "sourceUrls": [
+      "https://www.motivatebarbers.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.834656,
+    "lng": -2.214114,
+    "embed": false
+  },
+  {
+    "id": "river-kwai-thai-spa-gloucester",
+    "name": "River Kwai Thai Spa",
+    "area": "gloucester",
+    "address": "95 Northgate Street, Gloucester GL1 2AA",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.riverkwaithaispa.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1452 424110",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.riverkwaithaispa.com/",
+      "https://www.instagram.com/river_kwai_hai_spa"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.867134,
+    "lng": -2.242611
+  },
+  {
+    "id": "gail-thai-massage-gloucester",
+    "name": "Gail Thai Massage",
+    "area": "gloucester",
+    "address": "4 Moorhen Court, Gloucester GL2 4LE",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.gailthaimassage.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Deep Tissue massage 1 hour",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Traditional Thai Full Body Massage 1 hour",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai Oil Massage 1 hour",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.gailthaimassage.com/prices",
+    "sourceUrls": [
+      "https://www.gailthaimassage.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.827862,
+    "lng": -2.296575
+  },
+  {
+    "id": "druspa-gloucester",
+    "name": "Druspa",
+    "area": "gloucester",
+    "address": "26 Sapphire Way, Gloucester GL3 4FB",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.druspa.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7913 060835",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.druspa.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.841396,
+    "lng": -2.182693,
+    "facebook": "https://www.facebook.com/coopersedgeglos"
+  },
+  {
+    "id": "the-rackham-effect-gloucester",
+    "name": "The Rackham Effect",
+    "area": "gloucester",
+    "address": "248 Innsworth Lane, Gloucester GL3 1EB",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.therackhameffect.com/",
+    "bookingUrl": "https://booksy.com/en-gb/dl/show-business/66338",
+    "bookingPlatform": "booksy",
+    "phone": "+44 7939 808664",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://therackhameffect.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.888531,
+    "lng": -2.205553,
+    "facebook": "https://www.facebook.com/TheRackhamEffect",
+    "embed": false
+  },
+  {
+    "id": "pleroma-hair-and-beauty-gloucester",
+    "name": "Pleroma Hair and Beauty",
+    "area": "gloucester",
+    "address": "8B Blacksmith Lane, Gloucester GL3 2EU",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "http://www.pleromahnb.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7856 024944",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Express Manicure",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish Manicure",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish Nails",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microdermabrasion (60mins)",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "MONU Collagen Facial (60mins)",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microneedling",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.pleromahnb.co.uk/beauty-therapy/",
+    "sourceUrls": [
+      "http://www.pleromahnb.co.uk",
+      "https://www.instagram.com/pleromahairbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.876537,
+    "lng": -2.16719,
+    "facebook": "https://www.facebook.com/pleromahnb"
+  },
+  {
+    "id": "headkandy-hairdressing-gloucester",
+    "name": "HeadKandy Hairdressing",
+    "area": "gloucester",
+    "address": "Unit F, The Barge Arm East, Gloucester GL1 2DQ",
+    "services": [
+      "hairdressers",
+      "eyelash-extensions",
+      "beauty-salons"
+    ],
+    "website": "https://headkandyhairdressing.com/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=2e08811b-06fd-438d-a858-70471b7e8240&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1452 422262",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies Cut & Blow Dry",
+        "amount": 39.5,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies Restyle",
+        "amount": 42.5,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies Signature Blow Dry",
+        "amount": 29.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://headkandyhairdressing.com/hair/blowdry-bar/",
+    "sourceUrls": [
+      "https://headkandyhairdressing.com/",
+      "https://www.instagram.com/headkandyhairdressing"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.861252,
+    "lng": -2.251726,
+    "facebook": "https://www.facebook.com/348281065209353",
+    "embed": false
+  },
+  {
+    "id": "traceys-hairdressers-gloucester",
+    "name": "Traceys hairdressers",
+    "area": "gloucester",
+    "address": "46 St Johns Avenue, Gloucester GL3 2BX",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.traceyshair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1452 714252",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Dry Cut",
+        "amount": 20,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 27,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish",
+        "amount": 36,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://traceyshair.co.uk/hair-services",
+    "sourceUrls": [
+      "https://traceyshair.co.uk/",
+      "https://www.instagram.com/traceyshairdressersltd"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.885342,
+    "lng": -2.185388,
+    "facebook": "https://www.facebook.com/431439520251848"
+  },
+  {
+    "id": "plush-hair-beauty-gloucester",
+    "name": "Plush Hair & Beauty",
+    "area": "gloucester",
+    "address": "Plush Hair & Beauty, 10-12 Ermin Park, Gloucester GL3 4DD",
+    "services": [
+      "hairdressers",
+      "nail-salons"
+    ],
+    "website": "https://www.plushhairandbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1452 612666",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Dry Cut",
+        "amount": 20,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Dry Restyle",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 27,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://plushhairandbeauty.co.uk/hair-services",
+    "sourceUrls": [
+      "https://plushhairandbeauty.co.uk/",
+      "https://www.instagram.com/plushbrockworth",
+      "https://www.tiktok.com/@plushbrockworth"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.849499,
+    "lng": -2.163037,
+    "facebook": "https://www.facebook.com/PlushBrockworth"
+  },
+  {
+    "id": "cocktails-unisex-hair-salon-gloucester",
+    "name": "Cocktails Unisex Hair Salon",
+    "area": "gloucester",
+    "address": "5 Glenville Parade, Gloucester GL3 3ES",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://cocktailshairsalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1452 616977",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Dry cut",
+        "amount": 15.5,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut and blow dry",
+        "amount": 24,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full Head Semi Colour",
+        "amount": 90,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://cocktailshairsalon.co.uk/colouring/",
+    "sourceUrls": [
+      "https://cocktailshairsalon.co.uk/",
+      "https://www.instagram.com/cocktailshairsalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.855419,
+    "lng": -2.188096,
+    "facebook": "https://www.facebook.com/cocktailshairsalon"
+  },
+  {
+    "id": "pazazz-hair-studio-gloucester",
+    "name": "Pazazz Hair Studio",
+    "area": "gloucester",
+    "address": "Kestrel Court, Waterwells Business Park, Waterwells Drive, Gloucester GL2 2AT",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://pazazzhairstudio.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1452 886262",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://pazazzhairstudio.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.812336,
+    "lng": -2.270927,
+    "facebook": "https://www.facebook.com/540050356011041"
+  },
+  {
+    "id": "level-one-hair-design-and-beauty-salon-gloucester",
+    "name": "Level One Hair Design and Beauty Salon",
+    "area": "gloucester",
+    "address": "Abbeymead Shopping Centre, 3 Mead Road, Gloucester GL4 5GL",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "eyelash-extensions"
+    ],
+    "website": "https://www.levelonehairdesign.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1452 614433",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies dry cut",
+        "amount": 26.5,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies cut & blow dry",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Creative colouring",
+        "amount": 140,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel polish",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Volume lashes",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.levelonehairdesign.com/",
+    "sourceUrls": [
+      "https://www.levelonehairdesign.com/",
+      "https://www.instagram.com/levelonehairandbeautyltd"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.846745,
+    "lng": -2.19957,
+    "facebook": "https://www.facebook.com/levelonehairandbeautyltd"
+  },
+  {
+    "id": "the-doll-house-hair-and-beauty-gloucester",
+    "name": "The Doll House Hair And Beauty",
+    "area": "gloucester",
+    "address": "78 Seymour Road, Gloucester GL1 5HH",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "eyelash-extensions",
+      "barbers",
+      "massage"
+    ],
+    "website": "https://thedollhousehairandbeauty.co.uk/",
+    "bookingUrl": "https://www.fresha.com/store/the-doll-house-store-xxp6rs5f",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7939 653880",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies Cut & Blow Dry",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies Colour, Cut & Blow Dry",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies Dry Cut",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Men’s Dry Cut",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fades",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thedollhousehairandbeauty.co.uk/hair-treatments/",
+    "sourceUrls": [
+      "https://thedollhousehairandbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.85033,
+    "lng": -2.25248,
+    "embed": false
+  },
+  {
+    "id": "beau-hair-studio-gloucester",
+    "name": "Beau Hair Studio",
+    "area": "gloucester",
+    "address": "Robinswood hill social club, Fox Elms Road, Gloucester GL4 0BS",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://www.beauhairstudio.co.uk/",
+    "bookingUrl": "https://bookings.gettimely.com/beauhairstudio1/bb/book",
+    "bookingPlatform": "timely",
+    "phone": "+44 1452 306255",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash, Cut & Blowdry",
+        "amount": 46,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash & Cut",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Dry Cut (trim)",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade/Taper",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Dry Cut",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Clipper Cut",
+        "amount": 15,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beauhairstudio.co.uk/pricing.php",
+    "sourceUrls": [
+      "https://www.beauhairstudio.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.831184,
+    "lng": -2.243061,
+    "facebook": "https://www.facebook.com/beau.hair.96",
+    "embed": true
+  },
+  {
+    "id": "rainbow-nails-gloucester",
+    "name": "Rainbow Nails",
+    "area": "gloucester",
+    "address": "39C Bristol Road, Gloucester GL1 5SA",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://rainbownailsgloucester.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1452 548832",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel Colour",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full Set",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://rainbownailsgloucester.com/",
+    "sourceUrls": [
+      "https://rainbownailsgloucester.com/",
+      "https://www.instagram.com/rainbownailsgloucester"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.855724,
+    "lng": -2.252235,
+    "facebook": "https://www.facebook.com/rainbownailsgloucester"
+  },
+  {
+    "id": "dazzling-digits-nail-studio-gloucester",
+    "name": "Dazzling Digits Nail Studio",
+    "area": "gloucester",
+    "address": "Wainbridge House, Shepherd Road, Gloucester GL2 5EL",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.dazzling-digits.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7932 045717",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel Extensions",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Overlays",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Dazzling Digits Manicure",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.dazzling-digits.co.uk/home/prices",
+    "sourceUrls": [
+      "http://www.dazzling-digits.co.uk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.83532,
+    "lng": -2.268137,
+    "facebook": "https://www.facebook.com/dazzlingdigitsgloucester"
+  },
+  {
+    "id": "kara-gloucester",
+    "name": "Kara Gloucester",
+    "area": "gloucester",
+    "address": "32 Southgate Street, Gloucester GL1 2DR",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "barbers",
+      "beauty-salons"
+    ],
+    "website": "https://www.kara.uk.com/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=bf907bca-348a-4067-a1ff-6e4fe0ab1e7e&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1452 526940",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Prescription Facial",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kara.uk.com/beauty-salon/beauty-price-list/",
+    "sourceUrls": [
+      "https://www.kara.uk.com/",
+      "https://www.instagram.com/kara_body_piercing"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.864578,
+    "lng": -2.247091,
+    "facebook": "https://www.facebook.com/KaraHairBeauty",
+    "embed": false
+  },
+  {
+    "id": "fringe-benefits-la-bella-beauty-gloucester",
+    "name": "Fringe Benefits & La Bella Beauty",
+    "area": "gloucester",
+    "address": "Fringe Benefits & La Bella Beauty, 47 Southgate Street, Gloucester GL1 1TX",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "hairdressers",
+      "massage"
+    ],
+    "website": "https://www.fringe-benefits.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=60fd67dc-6397-4ef1-a81e-307ae702f5cb",
+    "bookingPlatform": "other",
+    "phone": "+44 1452 311606",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Rosacea Facial 30 minutes",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel manicure",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "American Volume Full Set",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Classic Full Set",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Therapeutic body massage 55 mins",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.fringe-benefits.co.uk/beauty-salon-price-list/",
+    "sourceUrls": [
+      "https://www.fringe-benefits.co.uk/",
+      "https://www.instagram.com/fringebenefitsgloucester"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.863693,
+    "lng": -2.247898,
+    "facebook": "https://www.facebook.com/fringebenefitsgloucester",
+    "embed": false
+  },
+  {
+    "id": "cotswold-sports-beauty-therapy-gloucester",
+    "name": "Cotswold Sports & Beauty Therapy",
+    "area": "gloucester",
+    "address": "Rear Ground Floor, 36 Brunswick Road, Gloucester GL1 1JJ",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.cotswoldsportsandbeautytherapy.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7540 552270",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Gua Sha Facial",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.cotswoldsportsandbeautytherapy.co.uk/gua-sha-facial-gloucester",
+    "sourceUrls": [
+      "https://www.cotswoldsportsandbeautytherapy.co.uk/",
+      "https://www.instagram.com/cotswold_sports_and_beauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.861462,
+    "lng": -2.246445,
+    "facebook": "https://www.facebook.com/laurascottsportstherapy"
+  },
+  {
+    "id": "butterflies-beauty-therapy-gloucester",
+    "name": "Butterflies Beauty Therapy",
+    "area": "gloucester",
+    "address": "Pazazz Hair Studio Unit 1 Pure Offices, Kestrel Court, Waterwells Drive, Gloucester GL2 2AT",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.butterfliesbeautytherapygloucester.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7845 536001",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.butterfliesbeautytherapygloucester.co.uk/",
+      "https://www.instagram.com/butterflies_beauty07"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.812164,
+    "lng": -2.27026,
+    "facebook": "https://www.facebook.com/Butterfliesb07"
+  },
+  {
+    "id": "holistic-beauty-by-julianna-gloucester",
+    "name": "Holistic Beauty by Julianna",
+    "area": "gloucester",
+    "address": "38 London Road, Gloucester GL1 3NU",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.holisticbeauty-julianna.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7576 789594",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Focused Elemis Facial 30 mins",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Focused Elemis Facial 60 mins",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Targeted Casmara facial 60 mins",
+        "amount": 52,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.holisticbeauty-julianna.com/facials",
+    "sourceUrls": [
+      "https://www.holisticbeauty-julianna.com/",
+      "https://www.instagram.com/holisticbeauty_julianna"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.867561,
+    "lng": -2.237483,
+    "facebook": "https://www.facebook.com/Holistic-Beauty-by-Julianna-1539648113014352"
+  },
+  {
+    "id": "nk-advanced-beauty-and-aesthetics-gloucester",
+    "name": "NK Advanced Beauty and Aesthetics",
+    "area": "gloucester",
+    "address": "79 Barnwood Road, Gloucester GL2 0SF",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://www.beautybox-glos.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7738 432703",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Active collagen facial",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Medicated deep cleansing facial",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Faith lift facial",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautybox-glos.co.uk/facials",
+    "sourceUrls": [
+      "https://www.beautybox-glos.co.uk/",
+      "https://www.instagram.com/beautyboxglos"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.865414,
+    "lng": -2.21613,
+    "facebook": "https://www.facebook.com/BeautyBoxGlos"
+  },
+  {
+    "id": "beauty-cabin-gloucester",
+    "name": "Beauty Cabin",
+    "area": "gloucester",
+    "address": "9 Wells Road, Gloucester GL4 3AN",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://lucybeautycabin.weebly.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7766 493999",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Skin radiance facial (35 mins)",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Luxury Facial (approx. 50 mins)",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microdermabrasion",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express Manicure",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Cnd shellac",
+        "amount": 26,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Swedish full body massage (1hour)",
+        "amount": 37,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://lucybeautycabin.weebly.com/price-list.html",
+    "sourceUrls": [
+      "https://lucybeautycabin.weebly.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.860794,
+    "lng": -2.213486,
+    "facebook": "https://www.facebook.com/lucybeautycabin"
+  },
+  {
+    "id": "beauty-by-anja-a-k-beauty-pmu-gloucester",
+    "name": "Beauty by Anja A.K Beauty & PMU",
+    "area": "gloucester",
+    "address": "Unit 19.7, Highnam Business Centre, Gloucester GL2 8DN",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://www.akbeautyandpmu.co.uk/",
+    "bookingUrl": "https://www.fresha.com/a/beauty-by-anja-a-k-beauty-pmu-highnam-19-7-highnam-business-centre-gyg8g5pg",
+    "bookingPlatform": "fresha",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure 45 mins",
+        "amount": 32,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.akbeautyandpmu.co.uk/",
+    "sourceUrls": [
+      "https://www.akbeautyandpmu.co.uk/",
+      "https://www.instagram.com/beautybyanja"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.878471,
+    "lng": -2.306186,
+    "facebook": "https://www.facebook.com/BeautyByAnja",
+    "embed": false
+  }
+]

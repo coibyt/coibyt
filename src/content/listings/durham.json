@@ -1,0 +1,577 @@
+[
+  {
+    "id": "kamo-barbers-durham",
+    "name": "Kamo Barbers Durham",
+    "area": "durham",
+    "address": "3a OLD Elvet, Durham DH1 3HL",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.kamodurham.co.uk/",
+    "bookingUrl": "https://booksy.com/en-gb/87281_kamo-barbers-durham_barber_542395_durham",
+    "bookingPlatform": "booksy",
+    "phone": "+44 191 682 0275",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Gents Cut",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 21,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kamodurham.co.uk/",
+    "sourceUrls": [
+      "https://www.kamodurham.co.uk/",
+      "https://www.instagram.com/kamo.barbersdurham"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.775387,
+    "lng": -1.571579,
+    "facebook": "https://www.facebook.com/King-Koby-Durham-100263969464251",
+    "embed": false
+  },
+  {
+    "id": "the-village-barber-durham",
+    "name": "The Village Barber",
+    "area": "durham",
+    "address": "Front Street, Langley Park, Durham DH7 9XB",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.villagebarber.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 191 373 9572",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.villagebarber.com/",
+      "https://www.instagram.com/villagebarberuk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.799114,
+    "lng": -1.670333,
+    "facebook": "https://www.facebook.com/villagebarberuk"
+  },
+  {
+    "id": "auton-style-hair-beauty-and-barbering-durham",
+    "name": "Auton Style Hair, Beauty and Barbering",
+    "area": "durham",
+    "address": "Business Centre, 1 Auton Stile, Durham DH7 7AA",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.autonstyle.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 191 373 6056",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.autonstyle.co.uk/",
+      "https://www.instagram.com/autonstyle"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.782314,
+    "lng": -1.630199,
+    "facebook": "https://www.facebook.com/autonstyle"
+  },
+  {
+    "id": "rum-razor-barbershop-durham",
+    "name": "Rum Razor Barbershop",
+    "area": "durham",
+    "address": "Trafford place, High Street, Durham DH1 1BE",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.rumrazorbarbershop.co.uk",
+    "bookingUrl": "https://nearcut.com",
+    "bookingPlatform": "nearcut",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.rumrazorbarbershop.co.uk/",
+      "https://www.instagram.com/rumrazorbarbershop"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.791889,
+    "lng": -1.524197,
+    "facebook": "https://www.facebook.com/rumrazorbarbershop",
+    "embed": false
+  },
+  {
+    "id": "the-wellbeing-salon-durham",
+    "name": "The Wellbeing Salon",
+    "area": "durham",
+    "address": "100 High Street, Durham DH1 1BQ",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.thewellbeingsalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 191 386 8299",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thewellbeingsalon.co.uk/",
+      "https://www.instagram.com/thewellbeingsalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.790421,
+    "lng": -1.525837,
+    "facebook": "https://www.facebook.com/The-Wellbeing-Salon-729602553795811"
+  },
+  {
+    "id": "durham-beauty-studio-durham",
+    "name": "Durham Beauty Studio",
+    "area": "durham",
+    "address": "6 Wilkinson Walk, Durham DH1 3UX",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "https://www.durhambeautystudio.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7807 987859",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Deep Hydration Facial",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Classic Eyelash Extensions 2hrs",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Hybrid Eyelash Extensions 2-3hrs",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Volume Eyelash Extensions 2-3 hrs",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Back Massage 30 mins",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.durhambeautystudio.co.uk/treatments",
+    "sourceUrls": [
+      "https://www.durhambeautystudio.co.uk/",
+      "https://www.instagram.com/durhambeautystudio"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.757595,
+    "lng": -1.5897
+  },
+  {
+    "id": "asylum-hair-and-beauty-durham",
+    "name": "Asylum Hair and Beauty",
+    "area": "durham",
+    "address": "4 Station Avenue, Durham DH7 9HW",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "barbers",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://asylumhairandbeauty.co.uk/",
+    "bookingUrl": "https://bookings.gettimely.com/asylumhairandbeauty/book",
+    "bookingPlatform": "timely",
+    "phone": "+44 191 373 4337",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://asylumhairandbeauty.co.uk/",
+      "https://www.instagram.com/asylumhairandbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.769535,
+    "lng": -1.704154,
+    "facebook": "https://www.facebook.com/1382783618468677",
+    "embed": true
+  },
+  {
+    "id": "miracles-hair-and-beauty-lounge-durham",
+    "name": "Miracles Hair and Beauty Lounge",
+    "area": "durham",
+    "address": "Upper Floor, 8 Saddler Street, Durham DH1 3NP",
+    "services": [
+      "hairdressers",
+      "beauty-salons"
+    ],
+    "website": "https://www.miracleshairandbeauty.com/",
+    "bookingUrl": "https://www.fresha.com/providers/miracles-hair-and-beauty-lounge-ltd-y3mkrysh/",
+    "bookingPlatform": "fresha",
+    "phone": "+44 191 374 9168",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash and Cut (No blow dry)",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.miracleshairandbeauty.com/hair.html",
+    "sourceUrls": [
+      "https://www.miracleshairandbeauty.com/",
+      "https://www.instagram.com/miracleshairandbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.776402,
+    "lng": -1.574999,
+    "facebook": "https://www.facebook.com/www.miracleshairandbeautylounge",
+    "embed": false
+  },
+  {
+    "id": "twentythree-durham",
+    "name": "TwentyThree",
+    "area": "durham",
+    "address": "23 Marshall Terrace, Durham DH1 2HX",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.salon-23.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=affb5f63-fd8e-4ff7-ba45-bd7dad98fa8d&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 191 383 1734",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salon-23.co.uk/",
+      "https://www.instagram.com/twentythree_hairandbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.780869,
+    "lng": -1.543791,
+    "facebook": "https://www.facebook.com/Hairat23",
+    "embed": false
+  },
+  {
+    "id": "reef-salons-durham",
+    "name": "Reef Salons",
+    "area": "durham",
+    "address": "Ramside Hall Spa, Durham DH1 1TD",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.reefsalons.co.uk/index.asp",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=f6da65de-79ec-4053-bc8c-5ed45dde0b7b&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 191 386 3055",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.reefsalons.co.uk/",
+      "https://www.instagram.com/ReefSalons"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.793915,
+    "lng": -1.515164,
+    "facebook": "https://www.facebook.com/ReefSalons",
+    "embed": false
+  },
+  {
+    "id": "unique-creative-hair-beauty-durham",
+    "name": "Unique Creative Hair & Beauty",
+    "area": "durham",
+    "address": "10 Quebec Street, Durham DH7 9XA",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "eyelash-extensions"
+    ],
+    "website": "https://www.uniquecreativehairandbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 191 373 1959",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Builder Gel Extentions",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Classic Lash Extensions",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Hybrid Lash Extensions",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Russian Lash Extensions",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.uniquecreativehairandbeauty.co.uk/beauty-treatments",
+    "sourceUrls": [
+      "https://www.uniquecreativehairandbeauty.co.uk/",
+      "https://www.instagram.com/uniquecreativehairandbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.79924,
+    "lng": -1.671595,
+    "facebook": "https://www.facebook.com/pg/uniquecreativehair/about"
+  },
+  {
+    "id": "twilight-hair-studio-durham",
+    "name": "Twilight Hair Studio",
+    "area": "durham",
+    "address": "37 High St N, Durham DH7 8JG",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "eyelash-extensions",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.twilighthairstudio.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 191 378 3890",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Dry Cut",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash & Cut",
+        "amount": 17,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry",
+        "amount": 29,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.twilighthairstudio.com/pricing.html",
+    "sourceUrls": [
+      "https://www.twilighthairstudio.com/",
+      "https://www.instagram.com/twilighthairstudio"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.758888,
+    "lng": -1.609516,
+    "facebook": "https://www.facebook.com/349805271704820"
+  },
+  {
+    "id": "the-salon-durham",
+    "name": "The Salon",
+    "area": "durham",
+    "address": "35 Front Street, Langley Park, Durham DH7 9SD",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.thesalon-langleypark.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=fb7ca127-5197-4a6f-a689-36947b4aec10&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 191 373 3366",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wet cut",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & blow",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & blow long",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thesalon-langleypark.co.uk/pricelist/",
+    "sourceUrls": [
+      "https://www.thesalon-langleypark.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.800137,
+    "lng": -1.670316,
+    "embed": false
+  },
+  {
+    "id": "bombshells-hair-and-beauty-durham",
+    "name": "Bombshells Hair And Beauty",
+    "area": "durham",
+    "address": "7 Front Street, Durham DH6 4PD",
+    "services": [
+      "hairdressers",
+      "beauty-salons"
+    ],
+    "website": "https://www.bombshellshairandbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 191 377 8882",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bombshellshairandbeauty.com/",
+      "https://www.instagram.com/bombshellshairandbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.718975,
+    "lng": -1.474916,
+    "facebook": "https://www.facebook.com/bombshellshairandbeauty1"
+  },
+  {
+    "id": "nails-by-aneta-durham",
+    "name": "Nails by Aneta",
+    "area": "durham",
+    "address": "Trafford Place, High Street Carrville, Durham DH1 1BE",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailsbyanetaxx.bookinbeautiful.com/r/60YCGF",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7397 964789",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nailsbyanetaxx.bookinbeautiful.com/",
+      "https://www.instagram.com/nails_by_aneta_xx"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.791801,
+    "lng": -1.524323,
+    "facebook": "https://www.facebook.com/profile.php?id=61559776273621"
+  },
+  {
+    "id": "riverwalk-nail-and-beauty-durham",
+    "name": "Riverwalk Nail And Beauty",
+    "area": "durham",
+    "address": "34b THE Riverwalk, Durham DH1 4SL",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://ambernailsspa.co.uk/",
+    "bookingUrl": "https://appbooking.vdit.co.uk/Beauty/ConfirmBooking?cid=20260313155543992423",
+    "bookingPlatform": "other",
+    "phone": "+44 191 384 9167",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ambernailsspa.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.776808,
+    "lng": -1.578695,
+    "approx": true,
+    "facebook": "https://www.facebook.com/profile.php?id=61587066879575",
+    "embed": true
+  },
+  {
+    "id": "jindamai-thai-massage-and-spa-durham",
+    "name": "Jindamai Thai Massage and Spa",
+    "area": "durham",
+    "address": "51 North Road, Durham DH1 4SF",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.jindamaithaimassageandspa.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7446 423623",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.jindamaithaimassageandspa.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.777897,
+    "lng": -1.582456,
+    "facebook": "https://www.facebook.com/112104135017378"
+  },
+  {
+    "id": "recover-tec-durham",
+    "name": "Recover Tec",
+    "area": "durham",
+    "address": "Elvet Farm, Darlington Road, Durham DH1 3SY",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.recovertecmassage.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "massage",
+        "label": "SPORTS MASSAGE 60 mins",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.recovertecmassage.com/prices",
+    "sourceUrls": [
+      "https://www.recovertecmassage.com/",
+      "https://www.instagram.com/recovertec"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.759239,
+    "lng": -1.592325,
+    "facebook": "https://www.facebook.com/kim.recovertec"
+  }
+]

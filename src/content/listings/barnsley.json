@@ -1,0 +1,514 @@
+[
+  {
+    "id": "roberts-mccarron-skin-clinic-barnsley",
+    "name": "Roberts Mccarron Skin Clinic",
+    "area": "barnsley",
+    "address": "51 Sackville Street, Barnsley S70 2BZ",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://rmclinic.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1226 491144",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.rmclinic.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.556087,
+    "lng": -1.488051,
+    "facebook": "https://www.facebook.com/Roberts-McCarron-1075980802425534"
+  },
+  {
+    "id": "sweet-chanice-beauty-salon-barnsley",
+    "name": "Sweet Chanice Beauty Salon",
+    "area": "barnsley",
+    "address": "22 The Arcade, Barnsley S70 2QN",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.sweetchanice.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1226 247137",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sweetchanice.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.553421,
+    "lng": -1.480969,
+    "facebook": "https://www.facebook.com/SweetChanice"
+  },
+  {
+    "id": "house-of-beauty-barnsley",
+    "name": "House of Beauty Barnsley",
+    "area": "barnsley",
+    "address": "20 Pitt Street, Barnsley S70 1AW",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.houseofbeauty.org.uk/",
+    "bookingUrl": "https://www.phorest.com/salon/houseofbeautybarnsley",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1226 296646",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.houseofbeauty.org.uk/",
+      "https://www.instagram.com/houseofbeautybarnsley"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.551323,
+    "lng": -1.484143,
+    "facebook": "https://www.facebook.com/hobbarnsley",
+    "embed": true
+  },
+  {
+    "id": "unique-laser-barnsley",
+    "name": "Unique Laser",
+    "area": "barnsley",
+    "address": "5 Clarendon Street, Barnsley S70 6AH",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "http://www.uniquenailsbarnsley.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7711 186437",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Diamond Tome Microdermabrasion",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplane facial(30 mins)",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.uniquenailsbarnsley.co.uk/price-list.asp",
+    "sourceUrls": [
+      "http://www.uniquenailsbarnsley.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.549767,
+    "lng": -1.489006,
+    "facebook": "https://www.facebook.com/uniquenailsbarnsley"
+  },
+  {
+    "id": "dimensions-salons-barnsley",
+    "name": "Dimensions Salons",
+    "area": "barnsley",
+    "address": "3 Peel Street, Barnsley S70 2RA",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.barnsley.org.uk/listing/129340-Dimensions-Hairdressers",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1226 284431",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.barnsley.org.uk/listing/129340-Dimensions-Hairdressers/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.552647,
+    "lng": -1.483972,
+    "facebook": "https://www.facebook.com/735378026603133"
+  },
+  {
+    "id": "indulgence-barnsley",
+    "name": "Indulgence Barnsley",
+    "area": "barnsley",
+    "address": "323 Burton Road, Barnsley S71 2QF",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://indulgencehairbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1226 716788",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish Short 30m",
+        "amount": 32,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish Above Shoulder 45m",
+        "amount": 36,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish Long (Below Shoulder) 45m",
+        "amount": 39,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://indulgencehairbeauty.com/hair",
+    "sourceUrls": [
+      "https://indulgencehairbeauty.com/",
+      "https://www.instagram.com/indulgence_hair_beauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.569401,
+    "lng": -1.441785,
+    "facebook": "https://www.facebook.com/indulgence.barnsley"
+  },
+  {
+    "id": "mm-beauty-boutique-barnsley",
+    "name": "MM Beauty & Boutique",
+    "area": "barnsley",
+    "address": "3 Fountain Parade, Barnsley S75 6FW",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://www.mmbeautyboutique.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7791 038111",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Clinicare Luxury Facial",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "VIP Facial",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.mmbeautyboutique.com/facials",
+    "sourceUrls": [
+      "https://www.mmbeautyboutique.com/",
+      "https://www.instagram.com/mmbeauty_boutique"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.585785,
+    "lng": -1.502232,
+    "facebook": "https://www.facebook.com/mmbeautyboutiqu"
+  },
+  {
+    "id": "elluscious-beauty-barnsley",
+    "name": "Elluscious Beauty",
+    "area": "barnsley",
+    "address": "18 Towngate, Barnsley S75 6AT",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://elluscious-beauty.book.app/",
+    "bookingUrl": "https://www.ovatu.com?source=bookapp-site&business=elluscious-beauty",
+    "bookingPlatform": "ovatu",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://elluscious-beauty.book.app/",
+      "https://www.instagram.com/elluscious_beauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.586029,
+    "lng": -1.503766,
+    "facebook": "https://www.facebook.com/ellusciousbeauty",
+    "embed": true
+  },
+  {
+    "id": "aurora-beauty-aesthetics-barnsley",
+    "name": "Aurora Beauty Aesthetics",
+    "area": "barnsley",
+    "address": "18 Cross Street, Barnsley S72 0EH",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://aurorabeautyaesthetics.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1226 899765",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.aurorabeautyaesthetics.co.uk/",
+      "https://www.instagram.com/aurorabeautyaesthetics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.552143,
+    "lng": -1.34911,
+    "facebook": "https://www.facebook.com/aurorabeautyaesthetics"
+  },
+  {
+    "id": "in-your-element-barnsley",
+    "name": "In Your Element",
+    "area": "barnsley",
+    "address": "4 Tivy Dl, Barnsley S75 4EY",
+    "services": [
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.inyourelement4.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Express Manicure",
+        "amount": 13,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pure Indulgence Manicure",
+        "amount": 16,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Polygel extensions",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Pure Indulgence Facial",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microdermabrasion Facial",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Skin Peels",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.inyourelement4.com/treatments",
+    "sourceUrls": [
+      "https://www.inyourelement4.com/",
+      "https://www.instagram.com/inyourelement4"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.566998,
+    "lng": -1.574882,
+    "facebook": "https://www.facebook.com/tivydale4"
+  },
+  {
+    "id": "mane-hairdressing-barnsley",
+    "name": "Mane Hairdressing",
+    "area": "barnsley",
+    "address": "20 Shambles Street, Barnsley S70 2SW",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.mane-hairdressing.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1226 298800",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies Hair Cleanse, Cut and Finish",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cleanse, Blow-dry and Finish",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full Head Colour",
+        "amount": 45,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.mane-hairdressing.com/services/",
+    "sourceUrls": [
+      "https://www.mane-hairdressing.com/",
+      "https://www.instagram.com/mane_hairdressing"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.553436,
+    "lng": -1.483049,
+    "facebook": "https://www.facebook.com/manehairbarnsley"
+  },
+  {
+    "id": "moodyhair-barnsley",
+    "name": "Moodyhair",
+    "area": "barnsley",
+    "address": "22 Garden Street, Barnsley S73 9AA",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.moodyhair.com/",
+    "bookingUrl": "https://phorest.com/book/salons/moodyhair",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1226 752098",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Root Re touch",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Demi Colour",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full Head Change",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.moodyhair.com/pricesandbooking",
+    "sourceUrls": [
+      "https://www.moodyhair.com/",
+      "https://www.instagram.com/moodyhairsalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.534241,
+    "lng": -1.375414,
+    "facebook": "https://www.facebook.com/Moodyhair",
+    "embed": true
+  },
+  {
+    "id": "co-occasions-hairdressing-barnsley",
+    "name": "Co-Occasions Hairdressing",
+    "area": "barnsley",
+    "address": "212 Pontefract Road, Barnsley S72 8AE",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.cooccasions.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1226 712921",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry and Curl",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish",
+        "amount": 46,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 23,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://cooccasions.co.uk/hairdressing-prices",
+    "sourceUrls": [
+      "https://cooccasions.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.585335,
+    "lng": -1.410746,
+    "facebook": "https://www.facebook.com/cooccasions.hairdressing"
+  },
+  {
+    "id": "activ-health-sports-therapy-barnsley",
+    "name": "Activ-Health Sports Therapy",
+    "area": "barnsley",
+    "address": "5 Mill Lane, Barnsley S75 5HE",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.activ-health.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1226 391918",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.activ-health.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.586609,
+    "lng": -1.52927,
+    "facebook": "https://www.facebook.com/Activ-Health-SportsRemedial-Massage-945311138829083"
+  },
+  {
+    "id": "healing-hands-massage-barnsley",
+    "name": "Healing Hands Massage",
+    "area": "barnsley",
+    "address": "38 White Cross Road, Barnsley S72 8ED",
+    "services": [
+      "massage"
+    ],
+    "website": "https://healinghandsmassagebarnsley.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7852 830012",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://healinghandsmassagebarnsley.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.571396,
+    "lng": -1.414561,
+    "facebook": "https://www.facebook.com/healinghandsmassagebarnsley"
+  },
+  {
+    "id": "taylored-therapy-barnsley",
+    "name": "Taylored Therapy",
+    "area": "barnsley",
+    "address": "3A Beech Road, Barnsley S72 8QG",
+    "services": [
+      "massage"
+    ],
+    "website": "https://tayloredtherapybyjordantaylor.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7941 053178",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://tayloredtherapybyjordantaylor.co.uk/",
+      "https://www.instagram.com/taylored_therapy",
+      "https://www.tiktok.com/@taylored.therapy0"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.591526,
+    "lng": -1.401846,
+    "facebook": "https://www.facebook.com/profile.php?id=61573873321784"
+  }
+]

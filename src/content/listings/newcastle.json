@@ -1,0 +1,1975 @@
+[
+  {
+    "id": "beauty-revealed-newcastle",
+    "name": "Beauty Revealed",
+    "area": "newcastle",
+    "address": "209 High Street, Newcastle upon Tyne NE3 1HQ",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "hairdressers",
+      "massage"
+    ],
+    "website": "https://www.beautyrevealed.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 191 285 2020",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Jessica Prescriptive Manicure - 45 mins",
+        "amount": 26,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Colour - 1 hour 30 mins",
+        "amount": 40,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.beautyrevealed.co.uk/nails",
+    "sourceUrls": [
+      "https://www.beautyrevealed.co.uk/",
+      "https://www.instagram.com/beautyrevealed_newcastle"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.007759,
+    "lng": -1.62014,
+    "facebook": "https://www.facebook.com/beautyrevealednewcastle"
+  },
+  {
+    "id": "aruba-beauty-clinic-newcastle",
+    "name": "Aruba Beauty Clinic",
+    "area": "newcastle",
+    "address": "64 Northumberland Street, Newcastle upon Tyne NE1 7DF",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.arubabeautyclinic.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7735 897085",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Nails",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic with Go-Time Gel",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express Manicure",
+        "amount": 23,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Full Body Massage (1 hour)",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://arubabeautyclinic.co.uk/price-list/",
+    "sourceUrls": [
+      "https://arubabeautyclinic.co.uk/",
+      "https://www.instagram.com/arubabeautyclinic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.975948,
+    "lng": -1.61259,
+    "facebook": "https://www.facebook.com/Aruba-Beauty-Clinic-197342453613958"
+  },
+  {
+    "id": "beauty-at-28-newcastle",
+    "name": "Beauty at 28",
+    "area": "newcastle",
+    "address": "28 Brentwood Avenue, Newcastle upon Tyne NE2 3DH",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage",
+      "makeup-artists"
+    ],
+    "website": "https://beauty28.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 191 281 6333",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Guinot Hydradermie² Facial - 1hr 15mins",
+        "amount": 56.5,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "CACI Ultra Deluxe Non-Surgical Facial - 1hr 30mins",
+        "amount": 87,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beauty28.co.uk/pages/men",
+    "sourceUrls": [
+      "https://beauty28.co.uk/",
+      "https://www.instagram.com/beautyat28"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.991955,
+    "lng": -1.60933,
+    "facebook": "https://www.facebook.com/beautyat28"
+  },
+  {
+    "id": "the-retreat-whickham-newcastle",
+    "name": "The Retreat Whickham",
+    "area": "newcastle",
+    "address": "Knowles Cottage, The Knowles, Newcastle upon Tyne NE16 4SN",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.theretreatwhickham.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 191 488 1534",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "90-Minute Facial",
+        "amount": 78,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "60-Minute Facial",
+        "amount": 63,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "30-Minute Facial",
+        "amount": 47,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.theretreatwhickham.com/facials",
+    "sourceUrls": [
+      "https://www.theretreatwhickham.com/",
+      "https://www.instagram.com/theretreatwhickham"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.945908,
+    "lng": -1.67302,
+    "facebook": "https://www.facebook.com/theretreatwhickham"
+  },
+  {
+    "id": "inspirit-beauty-studio-newcastle",
+    "name": "Inspirit Beauty Studio",
+    "area": "newcastle",
+    "address": "357 Denton Road, Newcastle upon Tyne NE15 7HL",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://inspirit-beauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7969 653324",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "CLASSIC FACIALS Luxury Eve Taylor Facial",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Luxury Microdermabrasion",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Hydra Facial",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "HANDS Acrylic Extensions",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Hard Gel Extensions",
+        "amount": 37,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish",
+        "amount": 22,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://inspirit-beauty.com/",
+    "sourceUrls": [
+      "https://inspirit-beauty.com/",
+      "https://www.instagram.com/inspiritbeautystudio"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.982368,
+    "lng": -1.685098,
+    "facebook": "https://www.facebook.com/inspiritbeautystudio"
+  },
+  {
+    "id": "beauty-and-the-spa-newcastle",
+    "name": "Beauty And The Spa",
+    "area": "newcastle",
+    "address": "6 Saville Place, Newcastle upon Tyne NE1 8DQ",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.beautyandthespa.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7772 990727",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Classic Facial 50 minutes",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Deluxe Facial 1 hour",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep Tissue Massage 1 hour",
+        "amount": 49,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautyandthespa.co.uk/full-treatment-menu",
+    "sourceUrls": [
+      "https://beautyandthespa.co.uk/",
+      "https://www.instagram.com/beautyandthespa"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.976093,
+    "lng": -1.60961,
+    "facebook": "https://www.facebook.com/1160745753785616"
+  },
+  {
+    "id": "gosforth-beauty-newcastle",
+    "name": "Gosforth Beauty",
+    "area": "newcastle",
+    "address": "167 High Street, Newcastle upon Tyne NE3 1HE",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.gosforthbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 191 340 0420",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Facial Treatment - 45 mins",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Facial Treatment - 60 mins",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Facial Treatment - 90 mins",
+        "amount": 86,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.gosforthbeauty.co.uk/facials-and-skin-treatments",
+    "sourceUrls": [
+      "https://www.gosforthbeauty.co.uk/",
+      "https://www.instagram.com/gosforthbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.006035,
+    "lng": -1.619987,
+    "facebook": "https://www.facebook.com/gosforthbeauty"
+  },
+  {
+    "id": "black-door-beauty-newcastle",
+    "name": "Black Door Beauty",
+    "area": "newcastle",
+    "address": "6 Crawley Gardens, Newcastle upon Tyne NE16 4HA",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.blackdoorbeautywhickham.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7717 636139",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Eve Taylor Essential Prescriptive Facial",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Eve Taylor Seasonal Facial",
+        "amount": 48,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.blackdoorbeautywhickham.co.uk/facials",
+    "sourceUrls": [
+      "https://www.blackdoorbeautywhickham.co.uk/",
+      "https://www.instagram.com/blackdoorbeauty06"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.946163,
+    "lng": -1.667521,
+    "facebook": "https://www.facebook.com/Blackdoorbeauty.whickham"
+  },
+  {
+    "id": "lemongrass-and-ginger-newcastle",
+    "name": "Lemongrass And Ginger",
+    "area": "newcastle",
+    "address": "1 Forest Hall Road, Newcastle upon Tyne NE12 7AU",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.lemongrassandginger.co.uk/",
+    "bookingUrl": "https://book.squareup.com/appointments/i2uslr5tzg6ej4/location/BF5R9DMCSF9Q2/services",
+    "bookingPlatform": "square",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lemongrassandginger.co.uk/",
+      "https://www.instagram.com/heatherlemongrassandginger"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.022141,
+    "lng": -1.562144,
+    "facebook": "https://www.facebook.com/lemongrassandgingerfh",
+    "embed": true
+  },
+  {
+    "id": "city-retreat-newcastle",
+    "name": "City Retreat",
+    "area": "newcastle",
+    "address": "48 Osborne Road, Newcastle upon Tyne NE2 2AL",
+    "services": [
+      "massage",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.city-retreat.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 191 281 9222",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "HydraFacial® Signature Skin Health Treatment (40 Minutes)",
+        "amount": 139,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "HydraFacial® De-Luxe (55 Minutes)",
+        "amount": 179,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "HydraFacial® Platinum (65 minutes)",
+        "amount": 199,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.city-retreat.com/hydrafacial/",
+    "sourceUrls": [
+      "https://www.city-retreat.com/",
+      "https://www.instagram.com/city_retreat"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.990395,
+    "lng": -1.604256,
+    "facebook": "https://www.facebook.com/cityretreat"
+  },
+  {
+    "id": "beauty-at-gosforth-park-newcastle",
+    "name": "Beauty At Gosforth Park",
+    "area": "newcastle",
+    "address": "Grand Hotel, Beauty at, Newcastle upon Tyne NE3 5HN",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.beautyatgosforthpark.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 191 217 1363",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Medical grade glass facial",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Bespoke anti-aging tightening facial",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "7 step Hydrofacial",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautyatgosforthpark.co.uk/pages/facials-gosforth-park-hotel",
+    "sourceUrls": [
+      "https://beautyatgosforthpark.co.uk/",
+      "https://www.instagram.com/beauty_at_gosforth_park"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.036026,
+    "lng": -1.622047,
+    "facebook": "https://www.facebook.com/pg/BeautyAtGosforthPark"
+  },
+  {
+    "id": "oh-darlin-studio-newcastle",
+    "name": "Oh Darlin Studio",
+    "area": "newcastle",
+    "address": "66 Whitley Road, Newcastle upon Tyne NE27 0DB",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://thabhncl.book.app/",
+    "bookingUrl": "https://www.ovatu.com?source=bookapp-site&business=oh-darlin-studio",
+    "bookingPlatform": "ovatu",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thabhncl.book.app/",
+      "https://www.instagram.com/ohdarlinstudio"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.025688,
+    "lng": -1.52998,
+    "facebook": "https://www.facebook.com/ohdarlinstudio",
+    "embed": true
+  },
+  {
+    "id": "naturally-heaven-therapy-newcastle",
+    "name": "Naturally Heaven Therapy",
+    "area": "newcastle",
+    "address": "Unit 3 & 4 Four Lane Ends Bus & Metro Interchange, Newcastle upon Tyne NE7 7UJ",
+    "services": [
+      "massage",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.naturallyheaventherapy.co.uk/book-appointment-online",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 191 266 2634",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Aromatherapy Full Body Massage 60 mins",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "CBD Massage 60 mins",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep Tissue Massage 60 mins",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Hydra Oxygen Facial 90 mins",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermalogica ProSkin60 – Results Driven Facial 60 mins",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermalogica LED Light Therapy Super Facial 60 mins",
+        "amount": 48,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.naturallyheaventherapy.co.uk/prices/",
+    "sourceUrls": [
+      "https://www.naturallyheaventherapy.co.uk/book-appointment-online/",
+      "https://www.instagram.com/naturallyheaventherapy"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.01001,
+    "lng": -1.578117,
+    "facebook": "https://www.facebook.com/naturallyheaventherapy"
+  },
+  {
+    "id": "totally-polished-newcastle",
+    "name": "Totally Polished",
+    "area": "newcastle",
+    "address": "16 Tyne View, Newcastle upon Tyne NE15 8RA",
+    "services": [
+      "nail-salons",
+      "eyelash-extensions",
+      "beauty-salons"
+    ],
+    "website": "https://www.totallypolishednails.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7761 309720",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Basic Manicure with Polish (45mins)",
+        "amount": 24.5,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Basic Manicure with Gel Polish (45mins)",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Classic Lashes – Full Set (1hour 30mins)",
+        "amount": 46,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Hybrid Lashes Mix of Classic & Russian (2hours)",
+        "amount": 56,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Russian Lashes (2 hours 15mins)",
+        "amount": 66,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Carbon Oxy Facial 45mins",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Essential Facial (30mins)",
+        "amount": 26,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Luxury Facial (1hour)",
+        "amount": 36,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.totallypolishednails.co.uk/price-list/",
+    "sourceUrls": [
+      "https://www.totallypolishednails.co.uk/",
+      "https://www.instagram.com/totallypolishedwesterhope"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.976723,
+    "lng": -1.713048,
+    "facebook": "https://www.facebook.com/totallypolish"
+  },
+  {
+    "id": "georgiasbeauty-room-newcastle",
+    "name": "GeorgiasBeauty Room",
+    "area": "newcastle",
+    "address": "Far Community Centre, 40 Acanthus Avenue, Newcastle upon Tyne NE4 9YD",
+    "services": [
+      "beauty-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "https://www.georgiasbeautyroom.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Complete Facial",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "BB Glow Facial",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://georgiasbeautyroom.co.uk/facials",
+    "sourceUrls": [
+      "https://georgiasbeautyroom.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.979923,
+    "lng": -1.661908,
+    "facebook": "https://www.facebook.com/1454926318144155"
+  },
+  {
+    "id": "elevate-facial-bar-newcastle",
+    "name": "Elevate Facial Bar",
+    "area": "newcastle",
+    "address": "120 Heaton Road, Newcastle upon Tyne NE6 5HN",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://elevatefacialbar.book.app/",
+    "bookingUrl": "https://www.ovatu.com?source=bookapp-site&business=elevate-facial-bar",
+    "bookingPlatform": "ovatu",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://elevatefacialbar.book.app/",
+      "https://www.instagram.com/instagram.com"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.981709,
+    "lng": -1.581301,
+    "facebook": "https://www.facebook.com/105395157735262",
+    "embed": true
+  },
+  {
+    "id": "assure-aesthetics-newcastle",
+    "name": "Assure Aesthetics",
+    "area": "newcastle",
+    "address": "79 Front Street, Newcastle upon Tyne NE16 4JQ",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.assureaesthetics.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7845 592076",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Medical Grade Skin Regeneration Facials",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.assureaesthetics.co.uk/treatments-and-pricing.html",
+    "sourceUrls": [
+      "https://www.assureaesthetics.co.uk/",
+      "https://www.instagram.com/assureaesthetics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.945518,
+    "lng": -1.681458,
+    "facebook": "https://www.facebook.com/assureaesthetics"
+  },
+  {
+    "id": "brow-spa-by-kemmy-newcastle",
+    "name": "Brow Spa by Kemmy",
+    "area": "newcastle",
+    "address": "9 Coast Road, Newcastle upon Tyne NE7 7RN",
+    "services": [
+      "beauty-salons",
+      "makeup-artists"
+    ],
+    "website": "https://www.browspa.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 191 209 2185",
+    "prices": [
+      {
+        "service": "makeup-artists",
+        "label": "Bridal Makeup",
+        "amount": 125,
+        "from": true
+      },
+      {
+        "service": "makeup-artists",
+        "label": "Reception/ Engagement/ Pre Party Makeup for bride",
+        "amount": 85,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.browspa.co.uk/price-list/",
+    "sourceUrls": [
+      "https://www.browspa.co.uk/",
+      "https://www.instagram.com/browspabykemmy"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.993053,
+    "lng": -1.579204,
+    "facebook": "https://www.facebook.com/browspabykemmy"
+  },
+  {
+    "id": "reflection-newcastle",
+    "name": "Reflection",
+    "area": "newcastle",
+    "address": "684 West Road, Newcastle upon Tyne NE5 2UR",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.reflection-salon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 191 274 7669",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut And Blow Dry",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut And Blast",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Dry Cut",
+        "amount": 12.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.reflection-salon.co.uk/hair-at-reflection.php",
+    "sourceUrls": [
+      "https://www.reflection-salon.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.983662,
+    "lng": -1.68793,
+    "facebook": "https://www.facebook.com/346888008685284"
+  },
+  {
+    "id": "nicholas-mark-hairdressing-newcastle",
+    "name": "Nicholas Mark Hairdressing",
+    "area": "newcastle",
+    "address": "5 Saville Place, Newcastle upon Tyne NE1 8DQ",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://www.nicholasmark.co.uk/",
+    "bookingUrl": "https://www.fresha.com/a/hair-by-dalton-at-nicholas-mark-hairdressing-newcastle-upon-tyne-5-saville-place-nicolas-mark-hairdressing-newcastle-upon-tyne-5-saville-place-ffji3qiu?pId=2714680",
+    "bookingPlatform": "fresha",
+    "phone": "+44 191 261 9651",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut with Wash & Blow-dry",
+        "amount": 52.5,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Colour",
+        "amount": 80.5,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cap or painted on hair Highlights with Cut",
+        "amount": 80.5,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Gents Wet Cuts",
+        "amount": 32.5,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Gents Wet Cut",
+        "amount": 32.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.nicholasmark.co.uk/mens-hairdressers.html",
+    "sourceUrls": [
+      "https://www.nicholasmark.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.97604,
+    "lng": -1.60982,
+    "embed": false
+  },
+  {
+    "id": "mojo-hair-design-newcastle",
+    "name": "Mojo Hair Design",
+    "area": "newcastle",
+    "address": "69 Heaton Road, Newcastle upon Tyne NE6 5HH",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://mojo-hairdesign.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 191 240 0426",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and Finish",
+        "amount": 54,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle and Finish",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash and Cut",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Gents haircut",
+        "amount": 22,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.mojo-hairdesign.co.uk/hair-dressing-price-list/",
+    "sourceUrls": [
+      "https://www.mojo-hairdesign.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.981838,
+    "lng": -1.58175
+  },
+  {
+    "id": "gabriel-of-gosforth-newcastle",
+    "name": "Gabriel Of Gosforth",
+    "area": "newcastle",
+    "address": "2 Lansdowne Place, Newcastle upon Tyne NE3 1HR",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.gabrielofgosforth.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7763 848578",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and blow dry",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow dry long",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow dry",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.gabrielofgosforth.com/pricelist",
+    "sourceUrls": [
+      "https://www.gabrielofgosforth.com/",
+      "https://www.instagram.com/gabrielofgosforth"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.007866,
+    "lng": -1.620551,
+    "facebook": "https://www.facebook.com/gabrielofgosforth"
+  },
+  {
+    "id": "green-ginger-hairdressing-newcastle",
+    "name": "Green Ginger Hairdressing",
+    "area": "newcastle",
+    "address": "1, Higham House, Newcastle upon Tyne NE1 8AF",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.greenginger-newcastle.co.uk/",
+    "bookingUrl": "https://www.phorest.com/salon/greenginger",
+    "bookingPlatform": "phorest",
+    "phone": "+44 191 230 3059",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.greenginger-newcastle.co.uk/",
+      "https://www.instagram.com/greengingerhair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.975182,
+    "lng": -1.608958,
+    "facebook": "https://www.facebook.com/pages/Green-Ginger-Hairdressing/169746223046573",
+    "embed": true
+  },
+  {
+    "id": "house-of-savannah-art-of-hair-spa-newcastle",
+    "name": "House of Savannah Art of Hair & Spa",
+    "area": "newcastle",
+    "address": "Leazes Arcade, 12-14 Leazes Park Road, Newcastle upon Tyne NE1 4PF",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "barbers",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.savannah-salonspa.com/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=267f33db-298f-4f3c-b98e-bf69ca442f07&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 191 230 1919",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.savannah-salonspa.com/",
+      "https://www.instagram.com/houseofsavannahnewcastle"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.975208,
+    "lng": -1.617906,
+    "facebook": "https://www.facebook.com/SavannahSalonSpa",
+    "embed": false
+  },
+  {
+    "id": "bliss-hair-and-beauty-newcastle",
+    "name": "Bliss Hair and Beauty",
+    "area": "newcastle",
+    "address": "122 Northumberland Street, Newcastle upon Tyne NE1 7DG",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.blissnewcastle.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 191 260 2226",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and Finish",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet / dry cut",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Dry cut",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Discovery Facial (20 Mins)",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Radiance Facial (45 Mins)",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.blissnewcastle.co.uk/?p=prices",
+    "sourceUrls": [
+      "https://www.blissnewcastle.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.976845,
+    "lng": -1.613078,
+    "facebook": "https://www.facebook.com/131439773536254"
+  },
+  {
+    "id": "evan-hair-newcastle",
+    "name": "E'van Hair",
+    "area": "newcastle",
+    "address": "23 Blackett Street, Newcastle upon Tyne NE1 5BS",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.evanhair.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 191 261 7776",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Blow-Dry",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow-Dry, curls and waves",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Regrowth Colour",
+        "amount": 41,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://evanhair.co.uk/price-list/",
+    "sourceUrls": [
+      "https://evanhair.co.uk/",
+      "https://www.instagram.com/evanhair_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.974045,
+    "lng": -1.612429,
+    "facebook": "https://www.facebook.com/evanhairnewcastle"
+  },
+  {
+    "id": "skullduggeri-hair-and-beauty-newcastle",
+    "name": "Skullduggeri Hair and Beauty",
+    "area": "newcastle",
+    "address": "14 - 16 Grey Street, Newcastle upon Tyne NE1 6AE",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://skullduggeri.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 191 233 1029",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and Style",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blowdrys",
+        "amount": 39,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blowdry with Curls",
+        "amount": 44,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://skullduggeri.co.uk/",
+    "sourceUrls": [
+      "https://skullduggeri.co.uk/",
+      "https://www.instagram.com/skullduggeri3"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.971336,
+    "lng": -1.610875,
+    "facebook": "https://www.facebook.com/skullduggeri.newcastle"
+  },
+  {
+    "id": "harry-bs-newcastle",
+    "name": "Harry B's",
+    "area": "newcastle",
+    "address": "5 Kenton Lane, Newcastle upon Tyne NE3 3BQ",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://www.harrybs.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 191 285 5276",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash & Restyle",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash, Cut & Blowdry",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 18,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Wet Cut",
+        "amount": 18,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.harrybs.co.uk/ladies-price-list",
+    "sourceUrls": [
+      "https://www.harrybs.co.uk/",
+      "https://www.instagram.com/hbsnewcastle"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.004185,
+    "lng": -1.640586,
+    "facebook": "https://www.facebook.com/harrybsnewcastle"
+  },
+  {
+    "id": "sassine-jesmond-newcastle",
+    "name": "Sassine Jesmond",
+    "area": "newcastle",
+    "address": "269 Jesmond Road, Newcastle upon Tyne NE2 1LB",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.sassine.co.uk/",
+    "bookingUrl": "https://phorest.com/book/salons/sassine",
+    "bookingPlatform": "phorest",
+    "phone": "+44 191 239 9060",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sassine.co.uk/",
+      "https://www.instagram.com/sassineuk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.987877,
+    "lng": -1.593844,
+    "facebook": "https://www.facebook.com/sassineuk",
+    "embed": true
+  },
+  {
+    "id": "valencia-salon-newcastle",
+    "name": "Valencia Salon",
+    "area": "newcastle",
+    "address": "6 Station Road, Newcastle upon Tyne NE3 1QD",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://www.valenciasalon.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/valencia-salon-xtzlns7i/all-offer?share=true&pId=2598015",
+    "bookingPlatform": "fresha",
+    "phone": "+44 191 213 1733",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Full head tint",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Gun highlights",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Zero Roots Regrowth",
+        "amount": 59,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.valenciasalon.co.uk/price-list.html",
+    "sourceUrls": [
+      "http://www.valenciasalon.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.007023,
+    "lng": -1.605473,
+    "facebook": "https://www.facebook.com/Valencia-Salon-206708729346254",
+    "embed": false
+  },
+  {
+    "id": "hair-by-vasari-newcastle",
+    "name": "Hair By Vasari",
+    "area": "newcastle",
+    "address": "Red House Farm, 41 Belsay Gardens, Newcastle upon Tyne NE3 2AU",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "barbers"
+    ],
+    "website": "https://www.hairbyvasari.co.uk/",
+    "bookingUrl": "https://www.phorest.com/salon/hairbyvasari/book/service-selection?showSpecialOffers=false",
+    "bookingPlatform": "phorest",
+    "phone": "+44 191 284 0109",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blowdry",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blowdrys",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Nails",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder Gels",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder Gels with Tips",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Gents Cuts",
+        "amount": 32,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://hairbyvasari.co.uk/hair-prices/",
+    "sourceUrls": [
+      "https://hairbyvasari.co.uk/",
+      "https://www.instagram.com/hairbyvasari",
+      "https://www.tiktok.com/@hairbyvasari"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.019848,
+    "lng": -1.645741,
+    "facebook": "https://www.facebook.com/hairbyvasari",
+    "embed": true
+  },
+  {
+    "id": "glamaholic-newcastle",
+    "name": "Glamaholic",
+    "area": "newcastle",
+    "address": "70 Dilston Road, Newcastle upon Tyne NE4 5AA",
+    "services": [
+      "hairdressers",
+      "eyelash-extensions",
+      "beauty-salons"
+    ],
+    "website": "https://www.glamaholicsalon.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=00e0cb71-f622-4aa9-8150-b78cae50cd9e&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 7438 613279",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash and Bouncy Blow Dry50 mins",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash, Cut and Blow Dry (Shoulder Length)1 hr",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash, Cut and Blow Dry (Long Hair)1 hr",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Classic Lashes30 mins",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Hybrid Lashes30 mins",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Volume Lashes40 mins",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Active Acne Medical Facial with Microneedling40 mins",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Hyperpigmentation Medical Facial with Microneedling40 mins",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Skin Brightening Medical Facial with Microneedling40 mins",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://glamaholicsalon.co.uk/prices/",
+    "sourceUrls": [
+      "https://glamaholicsalon.co.uk/",
+      "https://www.instagram.com/glamaholicwadad"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.97551,
+    "lng": -1.640232,
+    "facebook": "https://www.facebook.com/glamaholic.wr",
+    "embed": false
+  },
+  {
+    "id": "dluxe-hair-and-beauty-newcastle",
+    "name": "D'Luxe Hair and Beauty",
+    "area": "newcastle",
+    "address": "Unit 4, old co op building, Church Road, Newcastle upon Tyne NE27 0JE",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://dluxehairandbeauty.book.app/",
+    "bookingUrl": "https://www.ovatu.com?source=bookapp-site&business=d-luxe-hair-and-beauty",
+    "bookingPlatform": "ovatu",
+    "phone": "+44 7342 617151",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://dluxehairandbeauty.book.app/",
+      "https://www.instagram.com/dluxehairandbeauty",
+      "https://www.tiktok.com/@dluxehairandbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.044083,
+    "lng": -1.526544,
+    "facebook": "https://www.facebook.com/dluxehairandbeauty24",
+    "embed": true
+  },
+  {
+    "id": "no-1-thai-massage-newcastle",
+    "name": "No.1 Thai Massage",
+    "area": "newcastle",
+    "address": "20-22 Pink Lane, Newcastle upon Tyne NE1 5DW",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://number1thaimassage.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Joseon/ren facial",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "JOSEON/Ren Facial (30 minutes)",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "JOSEON/Ren Facial (60 minutes)",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://number1thaimassage.co.uk/services/",
+    "sourceUrls": [
+      "https://number1thaimassage.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.969856,
+    "lng": -1.619168,
+    "facebook": "https://www.facebook.com/No.1massage"
+  },
+  {
+    "id": "the-therapy-rooms-newcastle",
+    "name": "The Therapy Rooms",
+    "area": "newcastle",
+    "address": "10 Newlands Road, Newcastle upon Tyne NE2 3NT",
+    "services": [
+      "massage"
+    ],
+    "website": "https://thetherapyroomsnewcastle.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 191 213 6232",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Remedial Massage Treatment – Tracy 55 minutes",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Sports Massage Treatment – Tracy 55 minutes",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thetherapyroomsnewcastle.co.uk/prices/",
+    "sourceUrls": [
+      "https://www.thetherapyroomsnewcastle.co.uk/",
+      "https://www.instagram.com/therapyroomsncl"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.999447,
+    "lng": -1.612181,
+    "facebook": "https://www.facebook.com/TheTherapyRoomsNewcastle"
+  },
+  {
+    "id": "therapy-at-hand-newcastle",
+    "name": "Therapy at Hand",
+    "area": "newcastle",
+    "address": "Polished Nails, 8 Front Street, Newcastle upon Tyne NE16 3DW",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.therapyathand.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7903 741995",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Tissue massage. 55 minutes",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.therapyathand.co.uk/massage-therapy",
+    "sourceUrls": [
+      "https://www.therapyathand.co.uk/",
+      "https://www.instagram.com/therapyathand"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.953812,
+    "lng": -1.685464,
+    "facebook": "https://www.facebook.com/www.therapyathand.co.uk"
+  },
+  {
+    "id": "lais-massage-newcastle",
+    "name": "Lai's Massage",
+    "area": "newcastle",
+    "address": "28 Pink Lane, Newcastle upon Tyne NE1 5DY",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.laismassage.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 191 260 2958",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "1 Hr Swedish Oil",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "1 Hr Deep Tissue Massage",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://laismassage.com/",
+    "sourceUrls": [
+      "https://laismassage.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.97023,
+    "lng": -1.619649,
+    "facebook": "https://www.facebook.com/LaisMassage28PinkLane"
+  },
+  {
+    "id": "wellness-therapies-newcastle",
+    "name": "Wellness Therapies",
+    "area": "newcastle",
+    "address": "25 Main Street, Newcastle upon Tyne NE20 9NH",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.wellness-therapies.com/",
+    "bookingUrl": "https://app.squareup.com/appointments/book/8itno59r42ez7x/LBQAEY8BZ9243/start",
+    "bookingPlatform": "square",
+    "phone": "+44 7713 275609",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "SPORTS MASSAGE & REMEDIAL MASSAGE 1 hour",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.wellness-therapies.com/",
+    "sourceUrls": [
+      "https://www.wellness-therapies.com/",
+      "https://www.instagram.com/wellnesstherapies_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.0494,
+    "lng": -1.743174,
+    "facebook": "https://www.facebook.com/wellness.therapies.newcastle",
+    "embed": true
+  },
+  {
+    "id": "banfi-barbers-newcastle",
+    "name": "Banfi Barbers",
+    "area": "newcastle",
+    "address": "Unit 1, 6 Salters Road, Newcastle upon Tyne NE3 1DJ",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://banfibarbers.co.uk/",
+    "bookingUrl": "https://booksy.com/en-gb/53424_banfi-barbers_barber_545224_newcastle-upon-tyne",
+    "bookingPlatform": "booksy",
+    "phone": "+44 7734 081417",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 22,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.banfibarbers.co.uk/pricing",
+    "sourceUrls": [
+      "https://www.banfibarbers.co.uk/",
+      "https://www.instagram.com/banfibarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.007355,
+    "lng": -1.62101,
+    "facebook": "https://www.facebook.com/112034523595562",
+    "embed": false
+  },
+  {
+    "id": "comptons-barber-shop-newcastle",
+    "name": "Compton's Barber Shop",
+    "area": "newcastle",
+    "address": "197 Shields Road, Newcastle upon Tyne NE6 1DP",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.comptonsbarbershop.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7720 893635",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Standard Haircut",
+        "amount": 12,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.comptonsbarbershop.co.uk/",
+    "sourceUrls": [
+      "https://www.comptonsbarbershop.co.uk/",
+      "https://www.instagram.com/comptonsbarbershop"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.977554,
+    "lng": -1.578191,
+    "facebook": "https://www.facebook.com/Comptonsbarbershop"
+  },
+  {
+    "id": "top-barber-newcastle",
+    "name": "Top Barber",
+    "area": "newcastle",
+    "address": "2 Waterloo Street, Newcastle upon Tyne NE1 4DF",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.topbarbernewcastle.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Classic Haircut 30 min",
+        "amount": 16,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.topbarbernewcastle.com/",
+    "sourceUrls": [
+      "https://www.topbarbernewcastle.com/",
+      "https://www.instagram.com/topbarbernewcastle"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.968563,
+    "lng": -1.621686,
+    "facebook": "https://www.facebook.com/topbarberncle"
+  },
+  {
+    "id": "uni-barbers-newcastle",
+    "name": "Uni Barbers",
+    "area": "newcastle",
+    "address": "61 - 63 Percy Street, Newcastle upon Tyne NE1 7RN",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://www.gallowgatebarbers.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7340 705841",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Gentlemen's Haircut",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Shampoo Cut",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.unibarbersncl.com/",
+    "sourceUrls": [
+      "https://www.unibarbersncl.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.975929,
+    "lng": -1.615463,
+    "facebook": "https://www.facebook.com/ForthStreetBarberShop"
+  },
+  {
+    "id": "harkers-barbers-newcastle",
+    "name": "Harkers Barbers",
+    "area": "newcastle",
+    "address": "2 Morden Street, Newcastle upon Tyne NE1 7RQ",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://harkersbarbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7884 060811",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Dry Cut",
+        "amount": 16,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "All Skin Fades",
+        "amount": 18,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://harkersbarbers.co.uk/",
+    "sourceUrls": [
+      "https://harkersbarbers.co.uk/",
+      "https://www.instagram.com/harkers__barbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.976109,
+    "lng": -1.616135,
+    "facebook": "https://www.facebook.com/www.harkersbarbers.co.uk"
+  },
+  {
+    "id": "culture-newcastle",
+    "name": "Culture",
+    "area": "newcastle",
+    "address": "18C, Osborne Road, Newcastle upon Tyne NE2 2AD",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://culturenewcastle.co.uk/",
+    "bookingUrl": "https://booksy.com/en-gb/72697_culture-barbershop_barber_545224_newcastle-upon-tyne",
+    "bookingPlatform": "booksy",
+    "phone": "+44 7881 306103",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.culturenewcastle.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.987392,
+    "lng": -1.60558,
+    "embed": false
+  },
+  {
+    "id": "webster-and-carr-newcastle",
+    "name": "Webster and Carr",
+    "area": "newcastle",
+    "address": "Unit 11 A, The Gosforth Centre, Newcastle upon Tyne NE3 1JZ",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.websterandcarr.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/webster-carr-yxi8d7i5/all-offer?share=true&pId=2595071",
+    "bookingPlatform": "fresha",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.websterandcarr.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.005394,
+    "lng": -1.619911,
+    "facebook": "https://www.facebook.com/113149157102413",
+    "embed": false
+  },
+  {
+    "id": "ultimate-crown-forest-hall-barber-newcastle",
+    "name": "Ultimate Crown (Forest Hall Barber)",
+    "area": "newcastle",
+    "address": "33a Station Rd N, Newcastle upon Tyne NE12 7AR",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.foresthallbarber.com/",
+    "bookingUrl": "http://foresthallbarbershop.booksy.com/f/",
+    "bookingPlatform": "booksy",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ultimatecrown.co.uk/",
+      "https://www.instagram.com/foresthall_barber"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.021744,
+    "lng": -1.565657,
+    "facebook": "https://www.facebook.com/profile.php?id=61565899561321",
+    "embed": false
+  },
+  {
+    "id": "kings-barbers-and-male-grooming-newcastle",
+    "name": "Kings Barbers and Male Grooming",
+    "area": "newcastle",
+    "address": "4 Cherwell Square, Newcastle upon Tyne NE12 7PR",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.kingsbarbersne.co.uk/",
+    "bookingUrl": "https://nearcut.com",
+    "bookingPlatform": "nearcut",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kingsbarbersne.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.026043,
+    "lng": -1.572335,
+    "facebook": "https://www.facebook.com/130170347393043",
+    "embed": false
+  },
+  {
+    "id": "thorns-nails-beauty-newcastle",
+    "name": "Thorns Nails & Beauty Newcastle",
+    "area": "newcastle",
+    "address": "22 Saville Row, Newcastle upon Tyne NE1 8JE",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://thornsnailsandbeauty.co.uk/",
+    "bookingUrl": "https://appbooking.vdit.co.uk/Beauty/ConfirmBooking?cid=20221117121927884328",
+    "bookingPlatform": "other",
+    "phone": "+44 191 233 1765",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://thornsnailsandbeauty.co.uk/",
+      "https://www.instagram.com/thorns.beauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.975597,
+    "lng": -1.610788,
+    "facebook": "https://www.facebook.com/Thorns.NEWCASTLE.BOOKINGS",
+    "embed": true
+  },
+  {
+    "id": "nail-it-newcastle",
+    "name": "Nail It Newcastle",
+    "area": "newcastle",
+    "address": "39 Northumberland Street, Newcastle upon Tyne NE1 7AF",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailitnewcastle.book.app/",
+    "bookingUrl": "https://www.ovatu.com?source=bookapp-site&business=nail-it-newcastle",
+    "bookingPlatform": "ovatu",
+    "phone": "+44 191 260 3365",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://Nailitnewcastle.book.app/",
+      "https://www.instagram.com/nailitnewcastle"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.975384,
+    "lng": -1.612759,
+    "approx": true,
+    "embed": true
+  },
+  {
+    "id": "lashloft-eyelash-extension-specialist-newcastle",
+    "name": "Lashloft eyelash extension specialist",
+    "area": "newcastle",
+    "address": "31 Featherstone Grove, Newcastle upon Tyne NE3 5RF",
+    "services": [
+      "eyelash-extensions",
+      "beauty-salons"
+    ],
+    "website": "https://www.thelashloft.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/lashloft-evq6j7a2/services?lid=52976&pId=49287",
+    "bookingPlatform": "fresha",
+    "phone": "+44 191 236 6187",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thelashloft.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.0271,
+    "lng": -1.635486,
+    "facebook": "https://www.facebook.com/268340016899875",
+    "embed": false
+  },
+  {
+    "id": "dollicious-newcastle",
+    "name": "Dollicious Newcastle",
+    "area": "newcastle",
+    "address": "Central, 201 HiveTree, 9 Bigg Market, Newcastle upon Tyne NE1 1UN",
+    "services": [
+      "makeup-artists"
+    ],
+    "website": "https://www.iamdollicious.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "makeup-artists",
+        "label": "Full makeup application",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "makeup-artists",
+        "label": "Themed makeup",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://iamdollicious.com/",
+    "sourceUrls": [
+      "https://iamdollicious.com/",
+      "https://www.instagram.com/dollicious_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.971184,
+    "lng": -1.614353,
+    "facebook": "https://www.facebook.com/dolliciousstudio"
+  }
+]

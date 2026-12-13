@@ -1,0 +1,517 @@
+[
+  {
+    "id": "no1-nails-beauty-canterbury",
+    "name": "No1 Nails & Beauty",
+    "area": "canterbury",
+    "address": "1-2 The Friars, Canterbury CT1 2AS",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.no1nailsandbeauty.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1227 781465",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Nails with Gel Polish",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Nails with Cat Eyes Gel Polish",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB Builder Gel Overlay",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://no1nailsandbeauty.uk/prices/",
+    "sourceUrls": [
+      "https://no1nailsandbeauty.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.28054,
+    "lng": 1.07788,
+    "facebook": "https://www.facebook.com/No1NailsandBeautyCanterbury"
+  },
+  {
+    "id": "canterbury-nails-and-beauty-canterbury",
+    "name": "Canterbury Nails and Beauty",
+    "area": "canterbury",
+    "address": "Bagham Cross, bagham barn, Canterbury CT4 8DU",
+    "services": [
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.beautyandbronze.co.uk/",
+    "bookingUrl": "https://beautyandbronze2892.setmore.com",
+    "bookingPlatform": "setmore",
+    "phone": "+44 7824 706053",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautyandbronze.co.uk/",
+      "https://www.instagram.com/beautyandbronze24"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.244217,
+    "lng": 0.974568,
+    "facebook": "https://www.facebook.com/people/Beauty-Bronze/61565694040839",
+    "embed": true
+  },
+  {
+    "id": "the-common-gentleman-barbershop-canterbury",
+    "name": "The Common Gentleman Barbershop",
+    "area": "canterbury",
+    "address": "4 St. Margarets Street, Canterbury CT1 2TP",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.commongentleman.co.uk/",
+    "bookingUrl": "https://commongentleman.simplybook.it/v2/",
+    "bookingPlatform": "other",
+    "phone": "+44 7926 068568",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircut",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.commongentleman.co.uk/",
+    "sourceUrls": [
+      "https://www.commongentleman.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.277569,
+    "lng": 1.07893,
+    "embed": true
+  },
+  {
+    "id": "rowan-retreat-canterbury",
+    "name": "Rowan Retreat",
+    "area": "canterbury",
+    "address": "1, Cockering Road, Canterbury CT4 7LG",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.rowanretreat.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7773 044414",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.rowanretreat.co.uk/",
+      "https://www.instagram.com/rowanretreatbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.256672,
+    "lng": 1.029627,
+    "approx": true
+  },
+  {
+    "id": "bodywell-group-canterbury",
+    "name": "BodyWell Group",
+    "area": "canterbury",
+    "address": "30 Whitstable Road, Canterbury CT2 9EB",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.bodywellgroup.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1227 789977",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bodywellgroup.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.297489,
+    "lng": 1.051691,
+    "facebook": "https://www.facebook.com/214758638592102"
+  },
+  {
+    "id": "koko-beauty-and-footcare-canterbury",
+    "name": "Koko Beauty And Footcare",
+    "area": "canterbury",
+    "address": "4 St. Margarets Street, Canterbury CT1 2TP",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://kokocanterbury.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7784 223287",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Stay Young-Intense Anti-Aging Facial (60mins)",
+        "amount": 68,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Problem Solving Facial (60mins)",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Problem Solvers Brightening Facial (60mins)",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kokocanterbury.co.uk/facials",
+    "sourceUrls": [
+      "https://www.kokocanterbury.co.uk/",
+      "https://www.instagram.com/kokocanterbury"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.277569,
+    "lng": 1.07893,
+    "facebook": "https://www.facebook.com/kokocanterbury"
+  },
+  {
+    "id": "camomile-rooms-canterbury",
+    "name": "Camomile Rooms",
+    "area": "canterbury",
+    "address": "5-6 St Margaret's Street, Canterbury CT1 2TP",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.camomilerooms.co.uk/",
+    "bookingUrl": "https://www.phorest.com/salon/camomilerooms",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1227 784847",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "CACI Ultimate Non-Surgical Facial Toning 85 mins",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "CACI Synergy Purifying Facial 45 mins",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.camomilerooms.co.uk/caci-facials-canterbury/",
+    "sourceUrls": [
+      "https://www.camomilerooms.co.uk/",
+      "https://www.instagram.com/camomile_rooms"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.277596,
+    "lng": 1.078827,
+    "facebook": "https://www.facebook.com/CamomileRooms",
+    "embed": true
+  },
+  {
+    "id": "ss-brow-beauty-canterbury",
+    "name": "SS Brow & Beauty",
+    "area": "canterbury",
+    "address": "Mala, formally SS Brow & Beauty, 11A St Peter's Street, Canterbury CT1 2AT",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://ssbrowandbeauty.com",
+    "bookingUrl": "https://bookings.gettimely.com/malabeautylounge/book",
+    "bookingPlatform": "timely",
+    "phone": "+44 1227 464603",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ssbrowandbeauty.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.280754,
+    "lng": 1.077644,
+    "facebook": "https://www.facebook.com/SSBrowandBeauty",
+    "embed": true
+  },
+  {
+    "id": "vk-beauty-studio-canterbury",
+    "name": "VK Beauty Studio",
+    "area": "canterbury",
+    "address": "21 St Peter's Street, Canterbury CT1 2BQ",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.vkbeautystudio.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1227 678089",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.vkbeautystudio.co.uk/",
+      "https://www.tiktok.com/@vkbeautystudio"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.281017,
+    "lng": 1.077013,
+    "facebook": "https://www.facebook.com/vkbeautystudio19"
+  },
+  {
+    "id": "five-elements-beauty-canterbury",
+    "name": "Five Elements Beauty",
+    "area": "canterbury",
+    "address": "Lombard House, 12-17 Upper Bridge Street, Canterbury CT1 2NF",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "http://fiveelementsbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1227 636626",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Swedish massage 1 hour",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aromatherapy massage 1 hour, 30 minutes",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://fiveelementsbeauty.co.uk/treatments/massage/",
+    "sourceUrls": [
+      "https://fiveelementsbeauty.co.uk/",
+      "https://www.instagram.com/fiveelementsbeautycanterbury"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.276119,
+    "lng": 1.082566,
+    "facebook": "https://www.facebook.com/fiveelementsbeauty"
+  },
+  {
+    "id": "caraccios-hair-and-beauty-canterbury",
+    "name": "Caraccio's Hair and Beauty",
+    "area": "canterbury",
+    "address": "83 St. Dunstans Street, Canterbury CT2 8AD",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.caraccioshairandbeauty.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1227 455422",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.caraccioshairandbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.282082,
+    "lng": 1.074493,
+    "facebook": "https://www.facebook.com/Caraccios-Hair-and-Beauty-149753915121316"
+  },
+  {
+    "id": "oliveira-hair-canterbury",
+    "name": "Oliveira Hair",
+    "area": "canterbury",
+    "address": "83 Northgate, Canterbury CT1 1BA",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://oliveira-hair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1227 785566",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://oliveira-hair.co.uk/",
+      "https://www.instagram.com/oliveirahair_uk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.282604,
+    "lng": 1.084046,
+    "facebook": "https://www.facebook.com/oliveirahaircanterbury"
+  },
+  {
+    "id": "blakes-hair-beauty-canterbury",
+    "name": "Blakes Hair & Beauty",
+    "area": "canterbury",
+    "address": "13 Dover Street, Canterbury CT1 3HD",
+    "services": [
+      "hairdressers",
+      "eyelash-extensions",
+      "barbers",
+      "beauty-salons"
+    ],
+    "website": "https://www.blakeshairandbeauty.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=cf80eadf-3748-4116-b597-7869cabee8c5&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1227 768418",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and Style",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Express Cut",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full Head Tint",
+        "amount": 57,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Express Cut",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Gents Cut",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.blakeshairandbeauty.co.uk/hair-prices/",
+    "sourceUrls": [
+      "https://www.blakeshairandbeauty.co.uk/",
+      "https://www.instagram.com/b_you_salon__atblakes",
+      "https://www.tiktok.com/@byousalonatblakes"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.27589,
+    "lng": 1.084055,
+    "facebook": "https://www.facebook.com/blakeshair",
+    "embed": false
+  },
+  {
+    "id": "taylors-hairdressing-canterbury",
+    "name": "Taylors Hairdressing",
+    "area": "canterbury",
+    "address": "42 Stour Street, Canterbury CT1 2PH",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.taylorshairdressing.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7779 110264",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies cut & finish",
+        "amount": 63,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blowdry",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full highlights",
+        "amount": 105,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.taylorshairdressing.com/",
+    "sourceUrls": [
+      "https://www.taylorshairdressing.com/",
+      "https://www.instagram.com/taylorshairdressing"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.277504,
+    "lng": 1.075997,
+    "facebook": "https://www.facebook.com/260483704048964"
+  },
+  {
+    "id": "fella-canterbury",
+    "name": "Fella",
+    "area": "canterbury",
+    "address": "19, The Borough, Canterbury CT1 2DR",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.fellahair.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1227 780382",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.fellahair.com/",
+      "https://www.instagram.com/fellahair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.281601,
+    "lng": 1.082246,
+    "facebook": "https://www.facebook.com/fellahair"
+  },
+  {
+    "id": "doo-das-canterbury",
+    "name": "Doo-Das",
+    "area": "canterbury",
+    "address": "37 St Peter's Street, Canterbury CT1 2BG",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.doo-das.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1227 781346",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Permanent colour",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Balayage",
+        "amount": 124,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://doo-das.com/hair/",
+    "sourceUrls": [
+      "https://doo-das.com/",
+      "https://www.instagram.com/doodashair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.281082,
+    "lng": 1.076475,
+    "facebook": "https://www.facebook.com/doodashairgroup"
+  }
+]

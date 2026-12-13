@@ -1,0 +1,342 @@
+[
+  {
+    "id": "queen-bee-beauty-stirling",
+    "name": "Queen Bee Beauty",
+    "area": "stirling",
+    "address": "16 Henderson Street, Stirling FK9 4HP",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.queenbee-beautysalon.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7470 776047",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Hydr02 brightening facial",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Elemis expert Touch define facial",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Elemis expert touch reveal facial",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Manicure",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB gel manicure",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Traditional manicure",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://queenbee-beautysalon.com/treatments",
+    "sourceUrls": [
+      "https://queenbee-beautysalon.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.15543,
+    "lng": -3.94969,
+    "facebook": "https://www.facebook.com/107304474065747"
+  },
+  {
+    "id": "estheva-stirling",
+    "name": "Estheva",
+    "area": "stirling",
+    "address": "13-15 Craigleith Road, Stirling FK7 7LQ",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.estheva.co.uk/",
+    "bookingUrl": "https://www.phorest.com/salon/esthevamedicalaestheticsclinic",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1786 657888",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning with Obagi facial",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning with Hydrafacial",
+        "amount": 170,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://estheva.co.uk/price-list/",
+    "sourceUrls": [
+      "https://estheva.co.uk/",
+      "https://www.instagram.com/estheva_clinic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.109341,
+    "lng": -3.922759,
+    "facebook": "https://www.facebook.com/Esthevaclinic",
+    "embed": true
+  },
+  {
+    "id": "black-lotus-barbers-stirling",
+    "name": "Black Lotus Barbers",
+    "area": "stirling",
+    "address": "38 Upper Craigs, Stirling FK8 2DW",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://blacklotusbarbers.com/",
+    "bookingUrl": "https://www.fresha.com/providers/black-lotus-barbers-w1tiol9e",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1786 479333",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://blacklotusbarbers.com/",
+      "https://www.instagram.com/blacklotusbarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.115814,
+    "lng": -3.935269,
+    "facebook": "https://www.facebook.com/blacklotusbarbers",
+    "embed": false
+  },
+  {
+    "id": "lechelle-boutique-stirling",
+    "name": "Le'chelle Boutique",
+    "area": "stirling",
+    "address": "17 Melville Terrace, Stirling FK8 2NQ",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.lechelle.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1786 449511",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Aromatic Facial",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Collagen Facial",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.lechelle.co.uk/index.php/treatment-guide-prices",
+    "sourceUrls": [
+      "https://www.lechelle.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.111649,
+    "lng": -3.93903,
+    "facebook": "https://www.facebook.com/LeChelleBoutique"
+  },
+  {
+    "id": "mandarin-hair-stirling",
+    "name": "Mandarin Hair",
+    "area": "stirling",
+    "address": "35 Forth Crescent, Stirling FK8 1LG",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.mandarinhair.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1786 473557",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and blow dry",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet cut",
+        "amount": 23,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Dry cut",
+        "amount": 16,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.mandarinhair.com/services",
+    "sourceUrls": [
+      "https://www.mandarinhair.com/",
+      "https://www.instagram.com/mandarinhair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.124001,
+    "lng": -3.929595
+  },
+  {
+    "id": "simpson-co-stirling",
+    "name": "Simpson & Co",
+    "area": "stirling",
+    "address": "6 King Street, Stirling FK8 1AY",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.simpsonandcohair.com/",
+    "bookingUrl": "https://www.fresha.com/a/simpson-and-co-stirling-uk-6-king-street-t294pay2",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7497 877387",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Root Tint",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full Head Tint",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.simpsonandcohair.com/colour",
+    "sourceUrls": [
+      "https://www.simpsonandcohair.com/",
+      "https://www.instagram.com/simpsonandcohair",
+      "https://www.tiktok.com/@simpsonandcohair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.117893,
+    "lng": -3.937143,
+    "facebook": "https://www.facebook.com/simpsonandcohair",
+    "embed": false
+  },
+  {
+    "id": "jayla-co-stirling",
+    "name": "Jayla & Co",
+    "area": "stirling",
+    "address": "33 Baker Street, Stirling FK8 1BJ",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.jaylaandco.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1786 643649",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.jaylaandco.co.uk/",
+      "https://www.instagram.com/jayla.and.co"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.119167,
+    "lng": -3.939605,
+    "facebook": "https://www.facebook.com/profile.php?id=100083307522236"
+  },
+  {
+    "id": "sawadee-thai-spa-stirling",
+    "name": "Sawadee Thai Spa",
+    "area": "stirling",
+    "address": "52 Baker Street, Stirling FK8 1BJ",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.sawadeethaispa.info/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1786 446220",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sawadeethaispa.info/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.119617,
+    "lng": -3.940124
+  },
+  {
+    "id": "knead-to-relax-massage-stirling",
+    "name": "Knead to Relax Massage",
+    "area": "stirling",
+    "address": "Enterprise House, Springkerse Business Park, Springkerse Roundabout, Stirling FK7 7UF",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.kneadtorelax.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1786 897260",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Massage: 1 hour",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kneadtorelax.co.uk/",
+    "sourceUrls": [
+      "https://kneadtorelax.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.1194,
+    "lng": -3.908356,
+    "facebook": "https://www.facebook.com/143558722330811"
+  },
+  {
+    "id": "ar-nails-stirling",
+    "name": "Ar Nails",
+    "area": "stirling",
+    "address": "17 Melville Terrace, Stirling FK8 2NQ",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://arnails.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7460 355000",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://arnails.co.uk/",
+      "https://www.instagram.com/arnailsx"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.111649,
+    "lng": -3.93903,
+    "facebook": "https://www.facebook.com/109850660766870"
+  }
+]

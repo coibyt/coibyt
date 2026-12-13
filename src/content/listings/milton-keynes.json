@@ -1,0 +1,1355 @@
+[
+  {
+    "id": "mk-nails-milton-keynes",
+    "name": "Mk Nails",
+    "area": "milton-keynes",
+    "address": "40 Church Street, Milton Keynes MK12 5JN",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.mknails.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1908 221095",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full Set Acrylics/ Overlay with Gel Polish",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure with Gel Polish",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.mknails.co.uk/milton-keynes-price-list",
+    "sourceUrls": [
+      "https://www.mknails.co.uk/",
+      "https://www.instagram.com/mknailsmiltonkeynes"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.062519,
+    "lng": -0.809561
+  },
+  {
+    "id": "lanhs-nail-salon-milton-keynes",
+    "name": "Lanh's Nail Salon",
+    "area": "milton-keynes",
+    "address": "95 High Street, Milton Keynes MK11 1DT",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailsalonmiltonkeynes.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1908 567796",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full Set",
+        "amount": 31,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full Set With Shellac",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://nailsalonmiltonkeynes.co.uk/services/",
+    "sourceUrls": [
+      "https://nailsalonmiltonkeynes.co.uk/",
+      "https://www.instagram.com/lanhs_nail_salon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.058193,
+    "lng": -0.855465,
+    "facebook": "https://www.facebook.com/LanhsNailSalon"
+  },
+  {
+    "id": "ellegance-nails-milton-keynes",
+    "name": "Ellegance Nails",
+    "area": "milton-keynes",
+    "address": "16 Halswell Place, Milton Keynes MK10 9BL",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nailtechnicianmiltonkeynes.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7912 415282",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel polish",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://nailtechnicianmiltonkeynes.co.uk/prices/",
+    "sourceUrls": [
+      "https://nailtechnicianmiltonkeynes.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.042686,
+    "lng": -0.697042,
+    "facebook": "https://www.facebook.com/334684386547582"
+  },
+  {
+    "id": "one-salon-hairdressing-group-milton-keynes",
+    "name": "One Salon Hairdressing Group",
+    "area": "milton-keynes",
+    "address": "93 High Street, Milton Keynes MK11 1AT",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.onesalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1908 569656",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.onesalon.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.058086,
+    "lng": -0.855463
+  },
+  {
+    "id": "hairlines-milton-keynes",
+    "name": "Hairlines",
+    "area": "milton-keynes",
+    "address": "136 Queensway, Milton Keynes MK2 2RS",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.hairlines.org.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1908 274628",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 31,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Colour",
+        "amount": 42,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hairlines.org.uk/price-list",
+    "sourceUrls": [
+      "https://www.hairlines.org.uk/",
+      "https://www.instagram.com/hairlinesbletchley"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.994453,
+    "lng": -0.729668,
+    "facebook": "https://www.facebook.com/hairlinesbletchley"
+  },
+  {
+    "id": "evoke-hair-beauty-and-aesthetics-milton-keynes",
+    "name": "Evoke Hair Beauty and Aesthetics",
+    "area": "milton-keynes",
+    "address": "27 Stratford Road, Milton Keynes MK12 5LW",
+    "services": [
+      "eyelash-extensions",
+      "beauty-salons"
+    ],
+    "website": "https://www.evokemk.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1908 311808",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.evokemk.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.062901,
+    "lng": -0.811231,
+    "facebook": "https://www.facebook.com/247561899061250"
+  },
+  {
+    "id": "golson-milton-keynes",
+    "name": "Golson",
+    "area": "milton-keynes",
+    "address": "66 Redgrave Drive, Milton Keynes MK4 4TB",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://golsongroup.com/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=a341ded4-f658-421f-a7ce-82a54eaf85b3&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1908 904499",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.golsongroup.com/",
+      "https://www.instagram.com/golsonsalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.00742,
+    "lng": -0.804738,
+    "facebook": "https://www.facebook.com/golsonsalon",
+    "embed": false
+  },
+  {
+    "id": "hayden-hair-studio-milton-keynes",
+    "name": "Hayden Hair Studio",
+    "area": "milton-keynes",
+    "address": "57A Aylesbury Street, Milton Keynes MK2 2BH",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.haydenhairstudio.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1908 856823",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://haydenhairstudio.com/",
+      "https://www.instagram.com/hayden.hair.studio"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.997768,
+    "lng": -0.716743,
+    "facebook": "https://www.facebook.com/ghmobilehairdresser"
+  },
+  {
+    "id": "decesare-hair-salon-milton-keynes",
+    "name": "Decesare Hair Salon",
+    "area": "milton-keynes",
+    "address": "1 Aspley Hill, Milton Keynes MK17 8NH",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.decesare.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=05cec0e4-b86b-4b20-851a-017a3f52a3a4&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1908 281218",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies Cut Blowdry",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies Blow Dry Long hair",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies Blow Dry Short Hair",
+        "amount": 32,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.decesare.co.uk/hair-prices/",
+    "sourceUrls": [
+      "https://www.decesare.co.uk/",
+      "https://www.instagram.com/decesarehairsalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.010292,
+    "lng": -0.645965,
+    "facebook": "https://www.facebook.com/decesarehairsalon",
+    "embed": false
+  },
+  {
+    "id": "eclipz-hair-milton-keynes",
+    "name": "Eclipz Hair",
+    "area": "milton-keynes",
+    "address": "35 High Street, Milton Keynes MK17 8RB",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://eclipzhairmiltonkeynes.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1908 585857",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Full Head Highlights",
+        "amount": 88,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Half Head Highlights",
+        "amount": 70,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "T-Section Highlights",
+        "amount": 60,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://eclipzhairmiltonkeynes.co.uk/pricelist/",
+    "sourceUrls": [
+      "https://eclipzhairmiltonkeynes.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.011673,
+    "lng": -0.647022,
+    "facebook": "https://www.facebook.com/lisaeclipzhair"
+  },
+  {
+    "id": "mirror-mirror-hair-beauty-milton-keynes",
+    "name": "Mirror Mirror Hair & Beauty",
+    "area": "milton-keynes",
+    "address": "10 White Horse Drive, Milton Keynes MK4 2AS",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.mirror-mirror.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1908 507099",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mirror-mirror.co.uk/",
+      "https://www.instagram.com/mirror_mirror_emerson_valley"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.001816,
+    "lng": -0.767368,
+    "facebook": "https://www.facebook.com/people/Mirror-Mirror-Hair-Beauty/100065484999657"
+  },
+  {
+    "id": "excelsior-hair-beauty-milton-keynes",
+    "name": "Excelsior Hair & Beauty",
+    "area": "milton-keynes",
+    "address": "2 Folly Road, Milton Keynes MK19 6HZ",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.excelsiorhairandbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1908 564717",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry",
+        "amount": 48,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle Cut & Finish",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry Short",
+        "amount": 29.5,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Manicure",
+        "amount": 35.5,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish",
+        "amount": 26.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.excelsiorhairandbeauty.co.uk/treatments/",
+    "sourceUrls": [
+      "https://www.excelsiorhairandbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.052433,
+    "lng": -0.893395,
+    "facebook": "https://www.facebook.com/excelsiorhairandbeauty"
+  },
+  {
+    "id": "hensmans-salons-milton-keynes",
+    "name": "Hensmans Salons",
+    "area": "milton-keynes",
+    "address": "406 Midsummer Boulevard, Milton Keynes MK9 2EA",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "http://www.hensmansmk.co.uk/",
+    "bookingUrl": "https://phorest.com/book/salons/hensmansmk",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1908 677336",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hensmans.com/MK_index.asp"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.039242,
+    "lng": -0.761084,
+    "facebook": "https://www.facebook.com/Hensmansmiltonkeynes",
+    "embed": true
+  },
+  {
+    "id": "crawford-hair-milton-keynes",
+    "name": "Crawford Hair",
+    "area": "milton-keynes",
+    "address": "Buckinghamshire, 54A High Street, Milton Keynes MK11 1AQ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.crawfordhair.co.uk/",
+    "bookingUrl": "https://www.phorest.com/salon/crawford?md=ewogICJjbGllbnRJZCIgOiAiUW1kbTdGMUQtRUtVenAzWkg5anhBZyIsCiAgImNyZWF0ZWQiIDogMTYxNzIzNTIxOAp9",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1908 562428",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies Cut & Finish (from)",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies Restyle (from)",
+        "amount": 51,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies Express Cut (from)",
+        "amount": 32,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.crawfordhair.co.uk/price-list",
+    "sourceUrls": [
+      "https://www.crawfordhair.co.uk/",
+      "https://www.instagram.com/crawfordhair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.057178,
+    "lng": -0.852928,
+    "facebook": "https://www.facebook.com/Crawfordhair",
+    "embed": true
+  },
+  {
+    "id": "seckingtons-milton-keynes",
+    "name": "Seckingtons Milton Keynes",
+    "area": "milton-keynes",
+    "address": "3, The Courtyard, Newport Road, Milton Keynes MK16 0HU",
+    "services": [
+      "barbers",
+      "hairdressers"
+    ],
+    "website": "https://seckingtons.co.uk/",
+    "bookingUrl": "https://seckingtonsltd.phorest.me/locations/",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1908 670407",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Mens cut (30 minutes)",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Men cut (45 minutes)",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Roots",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full Head – Short",
+        "amount": 66,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full Head – Long",
+        "amount": 77,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://seckingtons.co.uk/hair-salon-prices/",
+    "sourceUrls": [
+      "https://seckingtons.co.uk/",
+      "https://www.instagram.com/seckingtonsnorthampton"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.05061,
+    "lng": -0.693019,
+    "facebook": "https://www.facebook.com/seckingtonsnorthampton",
+    "embed": false
+  },
+  {
+    "id": "cisorium-hair-salon-milton-keynes",
+    "name": "Cisorium Hair Salon",
+    "area": "milton-keynes",
+    "address": "12 Tower Crescent, Milton Keynes MK14 6JY",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.cisoriumhairsalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1908 663767",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wet cut",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut and blow dry",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle cut and blow dry",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.cisoriumhairsalon.co.uk/services",
+    "sourceUrls": [
+      "https://www.cisoriumhairsalon.co.uk/",
+      "https://www.instagram.com/cisoriumhairsalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.060341,
+    "lng": -0.747852,
+    "facebook": "https://www.facebook.com/cisoriumhairsalon"
+  },
+  {
+    "id": "capa-hair-studio-milton-keynes",
+    "name": "Capa Hair Studio",
+    "area": "milton-keynes",
+    "address": "44 Aylesbury Street, Milton Keynes MK2 2BA",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.capahairstudio.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1908 372095",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.capahairstudio.co.uk/",
+      "https://www.instagram.com/capahairstudioltd"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.997112,
+    "lng": -0.71694,
+    "facebook": "https://www.facebook.com/365022157018249"
+  },
+  {
+    "id": "elanele-beauty-center-milton-keynes",
+    "name": "Elanele Beauty Center",
+    "area": "milton-keynes",
+    "address": "10 Market Square, Milton Keynes MK11 1BE",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.elanele.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1908 566565",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.elanele.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.055809,
+    "lng": -0.854071,
+    "facebook": "https://www.facebook.com/838619006196174"
+  },
+  {
+    "id": "the-dollshouse-collective-milton-keynes",
+    "name": "The Dollshouse Collective",
+    "area": "milton-keynes",
+    "address": "212 Upper Fifth Street, Milton Keynes MK9 2HR",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.thedollshousecollective.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1908 969714",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thedollshousecollective.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.03968,
+    "lng": -0.764221
+  },
+  {
+    "id": "beauty-lodge-spa-milton-keynes",
+    "name": "Beauty Lodge Spa",
+    "area": "milton-keynes",
+    "address": "Gatcombe, Milton Keynes MK8 9ET",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://beautylodgespa.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7770 916215",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Facial 60 mins",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautylodgespa.co.uk/treatments/facials/",
+    "sourceUrls": [
+      "https://beautylodgespa.co.uk/",
+      "https://www.instagram.com/beautylodgespa"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.036407,
+    "lng": -0.791629,
+    "facebook": "https://www.facebook.com/beautylodgespa"
+  },
+  {
+    "id": "the-beauty-bar-mk-milton-keynes",
+    "name": "The Beauty Bar MK",
+    "area": "milton-keynes",
+    "address": "4 Odell’s Yard, Milton Keynes MK11 1FA",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "http://www.thebeautybarmk.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7956 865369",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning Facial",
+        "amount": 46,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Resurfacing Chemical Peel",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "MicroDermabrasion",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Classic Manicure",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Rehab Manicure",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Manicure",
+        "amount": 28,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thebeautybarmk.com/treatment-price-list",
+    "sourceUrls": [
+      "https://thebeautybarmk.com/",
+      "https://www.instagram.com/thebeautybarmk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.057571,
+    "lng": -0.852718,
+    "facebook": "https://www.facebook.com/217559245594610"
+  },
+  {
+    "id": "luxe-beauty-house-milton-keynes",
+    "name": "Luxe Beauty House",
+    "area": "milton-keynes",
+    "address": "146 Holden Avenue, Milton Keynes MK4 4HT",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage",
+      "makeup-artists"
+    ],
+    "website": "https://www.luxebeautyhouse.co.uk/",
+    "bookingUrl": "https://www.fresha.com/those-of-beauty-z15liel2/booking?menu=true",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7545 872944",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.luxebeautyhouse.co.uk/",
+      "https://www.instagram.com/luxe_beauty_house"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.010509,
+    "lng": -0.804919,
+    "facebook": "https://www.facebook.com/luxebeauythouse",
+    "embed": false
+  },
+  {
+    "id": "mk-waxing-studio-milton-keynes",
+    "name": "Mk Waxing Studio",
+    "area": "milton-keynes",
+    "address": "69 Hindemith Gardens, Milton Keynes MK7 8PW",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "http://www.mkwaxingstudio.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7747 823188",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.mkwaxingstudio.co.uk/",
+      "https://www.instagram.com/mkwaxingstudio"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.01664,
+    "lng": -0.680654,
+    "facebook": "https://www.facebook.com/pages/MK-Waxing-Studio/317495261711"
+  },
+  {
+    "id": "mccarthy-skin-clinic-milton-keynes",
+    "name": "McCarthy Skin Clinic",
+    "area": "milton-keynes",
+    "address": "4 White Horse Yard, Milton Keynes MK11 1FB",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://www.mccarthyskinclinic.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1908 024321",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full Set",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Evo Gel Manicure",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BioGel Manicure",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mccarthyskinclinic.co.uk/beauty/",
+    "sourceUrls": [
+      "https://mccarthyskinclinic.co.uk/",
+      "https://www.instagram.com/mccarthyskinclinic",
+      "https://www.tiktok.com/@mccarthyskinclinic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.056599,
+    "lng": -0.853381,
+    "facebook": "https://www.facebook.com/mccarthyskinclinic"
+  },
+  {
+    "id": "tan-and-beauty-hub-milton-keynes",
+    "name": "Tan and Beauty Hub",
+    "area": "milton-keynes",
+    "address": "Unit 33, Stanier Centre, Queensway, Milton Keynes MK2 2FY",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://tanandbeautyhub.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7301 131999",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://tanandbeautyhub.co.uk/",
+      "https://www.instagram.com/tanandbeautyhubltd"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.994514,
+    "lng": -0.732736,
+    "facebook": "https://www.facebook.com/106196925314258"
+  },
+  {
+    "id": "yankee-beauty-salon-milton-keynes",
+    "name": "Yankee Beauty Salon",
+    "area": "milton-keynes",
+    "address": "Unit 1B, Stephenson House, Wetherburn Court, Milton Keynes MK2 2AF",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://www.yankeebs.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7940 701941",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.yankeebs.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.992828,
+    "lng": -0.734367,
+    "facebook": "https://www.facebook.com/pages/Yankee-Beauty-Salon/394096283961124"
+  },
+  {
+    "id": "beauty-lounge-mk-milton-keynes",
+    "name": "Beauty Lounge MK",
+    "area": "milton-keynes",
+    "address": "Oxley Retail Park, 54B Redgrave Drive, Milton Keynes MK4 4TB",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "http://www.beautyloungemk.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/beauty-lounge-mk-ltd-btc4nwvf/all-offer?share=true&pId=280979",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7888 399059",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure - no colour",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Overlay with gel polish",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full Set Acrylics Nails with gel polish",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautyloungemk.uk/salon-menu",
+    "sourceUrls": [
+      "https://beautyloungemk.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.007435,
+    "lng": -0.804662,
+    "facebook": "https://www.facebook.com/2350074915225345",
+    "embed": false
+  },
+  {
+    "id": "the-cutting-corner-milton-keynes",
+    "name": "The Cutting Corner",
+    "area": "milton-keynes",
+    "address": "140 Buckingham Road, Milton Keynes MK3 5JA",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.cutting-corner.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1908 375987",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Zero/Foil Skin Fade",
+        "amount": 18.5,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Foil/Skin Fade",
+        "amount": 22,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://cutting-corner.co.uk/",
+    "sourceUrls": [
+      "https://cutting-corner.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.991344,
+    "lng": -0.753828,
+    "facebook": "https://www.facebook.com/thecuttingcornerbarbershop"
+  },
+  {
+    "id": "hairmasters-barbers-milton-keynes",
+    "name": "Hairmasters Barbers",
+    "area": "milton-keynes",
+    "address": "97 High Street, Milton Keynes MK11 1AT",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://www.hairmasters-stonystratford.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1908 260996",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Taper fade",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hairmastersbarbers.co.uk/",
+    "sourceUrls": [
+      "https://www.hairmastersbarbers.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.058273,
+    "lng": -0.85557,
+    "facebook": "https://www.facebook.com/236567539813076"
+  },
+  {
+    "id": "no-1-barbers-milton-keynes",
+    "name": "No.1 Barbers",
+    "area": "milton-keynes",
+    "address": "24 Watling Street, Milton Keynes MK2 2BL",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.no1barbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1908 271857",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircut",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Haircut By Max/Dave",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Zero Fade",
+        "amount": 25.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.no1barbers.co.uk/",
+    "sourceUrls": [
+      "https://www.no1barbers.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.998375,
+    "lng": -0.715347,
+    "facebook": "https://www.facebook.com/279126642098330"
+  },
+  {
+    "id": "braid-barbers-milton-keynes",
+    "name": "Braid Barbers",
+    "area": "milton-keynes",
+    "address": "769 Midsummer Boulevard, Milton Keynes MK9 3BG",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.braidbarbers.co.uk/",
+    "bookingUrl": "https://online.getsquire.com/book/braid-barbers-milton-keynes-milton-keynes/barber",
+    "bookingPlatform": "other",
+    "phone": "+44 1908 604551",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.braidbarbers.co.uk/",
+      "https://www.instagram.com/braidbarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.044277,
+    "lng": -0.752199,
+    "facebook": "https://www.facebook.com/braidbarbersuk",
+    "embed": false
+  },
+  {
+    "id": "ali-barber-woburn-sands-milton-keynes",
+    "name": "Ali barber Woburn sands",
+    "area": "milton-keynes",
+    "address": "92 Station Road, Milton Keynes MK17 8SB",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.ali-barber.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1908 083789",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Standard Haircut (adults)",
+        "amount": 19,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Scissor Cut",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ali-barber.co.uk/",
+    "sourceUrls": [
+      "https://www.ali-barber.co.uk/",
+      "https://www.instagram.com/alibarberflitwick"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.016403,
+    "lng": -0.650213,
+    "facebook": "https://www.facebook.com/alibarberflitwick"
+  },
+  {
+    "id": "modern-barber-milton-keynes",
+    "name": "Modern Barber",
+    "area": "milton-keynes",
+    "address": "111 Church Street, Milton Keynes MK12 5LB",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://modern-barbers.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7403 189068",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircuts",
+        "amount": 10,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Men’s Haircut",
+        "amount": 10,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Haircut",
+        "amount": 10,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://modern-barbers.com/",
+    "sourceUrls": [
+      "https://modern-barbers.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.061893,
+    "lng": -0.813287,
+    "facebook": "https://www.facebook.com/109850245337098"
+  },
+  {
+    "id": "istanbul-barber-milton-keynes",
+    "name": "Istanbul barber milton keynes",
+    "area": "milton-keynes",
+    "address": "6 Stratford Road, Milton Keynes MK12 5LJ",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://istanbulbarbersmk.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1908 313600",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Skinfade",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Taper Fade",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Crew Cut",
+        "amount": 17,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.istanbulbarbersmk.co.uk/",
+    "sourceUrls": [
+      "https://www.istanbulbarbersmk.co.uk/",
+      "https://www.instagram.com/istanbulbarbermiltonkeynes"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.063259,
+    "lng": -0.80906,
+    "facebook": "https://www.facebook.com/pages/category/Barber-Shop/Istanbul-barber-milton-keynes-1644986118907373"
+  },
+  {
+    "id": "ruen-thai-spa-milton-keynes",
+    "name": "Ruen Thai Spa",
+    "area": "milton-keynes",
+    "address": "Fortuna House, 651 S Fifth Street, Milton Keynes MK9 2PQ",
+    "services": [
+      "massage"
+    ],
+    "website": "https://ruenthaispamk.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/ruen-thai-spa-miltonkeynes-an3gikqq/all-offer?lid=740289&pId=695598&hl=en-GB&gei=5QMJZ5b3H7mkhbIPvq6wgQI&rwg_token=AJKvS9VLiJc_1Bzn0R5kdE-PLttZKSdN04ojtXgIozn-xypjPwjPYMoSchrKKrGyuVAIP-2hSIppobKYNANafqlRtectVpefkQ%3D%3D",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1908 242778",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ruenthaispamk.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.036804,
+    "lng": -0.760315,
+    "facebook": "https://www.facebook.com/RuenThaiSpaMiltonKeynes",
+    "embed": false
+  },
+  {
+    "id": "zenjai-thai-massage-milton-keynes",
+    "name": "Zenjai Thai Massage",
+    "area": "milton-keynes",
+    "address": "51 Potters Lane, Milton Keynes MK11 3HQ",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.zenjaithaimassage.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7931 873218",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.zenjaithaimassage.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.04752,
+    "lng": -0.819974
+  },
+  {
+    "id": "re-leaf-pro-sport-massage-milton-keynes",
+    "name": "Re-Leaf Pro Sport Massage",
+    "area": "milton-keynes",
+    "address": "3 Lufford Park, Milton Keynes MK14 5ET",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.re-leafmk.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7896 583297",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://campbellnoon67-vgyrc.wordpress.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.069832,
+    "lng": -0.752793,
+    "facebook": "https://www.facebook.com/campbell.noon"
+  },
+  {
+    "id": "sabai-massage-milton-keynes",
+    "name": "Sabai Massage",
+    "area": "milton-keynes",
+    "address": "651, Fortuna House, S Fifth Street, Milton Keynes MK9 2PQ",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.sabai-massage.co.uk/",
+    "bookingUrl": "https://bookings.gettimely.com/sabaimassage/bb/purchase",
+    "bookingPlatform": "timely",
+    "phone": "+44 7986 996982",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sabai-massage.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.036812,
+    "lng": -0.760249,
+    "facebook": "https://www.facebook.com/Sabai-Massage-241857156497823",
+    "embed": true
+  },
+  {
+    "id": "clinical-massage-mk-milton-keynes",
+    "name": "Clinical Massage Mk",
+    "area": "milton-keynes",
+    "address": "651 South Fifth Street, Milton Keynes MK9 2PQ",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.clinicalmassagemk.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7522 504724",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.clinicalmassagemk.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.0369,
+    "lng": -0.760153
+  },
+  {
+    "id": "sukhothai-milton-keynes",
+    "name": "Sukhothai",
+    "area": "milton-keynes",
+    "address": "49 Church Street, Milton Keynes MK2 2NY",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://sukhothaimassageandspa.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/boom-yjhloe44/all-offer?pId=815807",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7783 939754",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Traditional Thai Massage 60 mins",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Sports Massage 60 mins",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.sukhothaimassageandspa.co.uk/",
+    "sourceUrls": [
+      "https://www.sukhothaimassageandspa.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.9981,
+    "lng": -0.716578,
+    "embed": false
+  },
+  {
+    "id": "lashes-by-lana-milton-keynes",
+    "name": "Lashes by Lana",
+    "area": "milton-keynes",
+    "address": "30 Sullivan Crescent, Milton Keynes MK7 8DN",
+    "services": [
+      "eyelash-extensions"
+    ],
+    "website": "https://www.lashesbylana.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7872 317302",
+    "prices": [
+      {
+        "service": "eyelash-extensions",
+        "label": "Classic Set",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Hybrid Set",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Russian Volume Set",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.lashesbylana.co.uk/treatments.html",
+    "sourceUrls": [
+      "https://www.lashesbylana.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.016052,
+    "lng": -0.683685,
+    "facebook": "https://www.facebook.com/337723349716031"
+  }
+]

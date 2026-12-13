@@ -1,0 +1,2277 @@
+[
+  {
+    "id": "vox-hairdressing-manchester",
+    "name": "Vox Hairdressing",
+    "area": "manchester",
+    "address": "50 Port Street, Manchester M1 2EQ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://voxhairdressing.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 161 637 4077",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Restyle (a big change)",
+        "amount": 66,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash & Blow Dry",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full Head Tint",
+        "amount": 67,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.voxhairdressing.com/prices-1",
+    "sourceUrls": [
+      "https://www.voxhairdressing.com/",
+      "https://www.instagram.com/voxhairdressing"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.48177,
+    "lng": -2.232056,
+    "facebook": "https://www.facebook.com/VoxHairdressing"
+  },
+  {
+    "id": "sassoon-salon-manchester",
+    "name": "Sassoon Salon",
+    "area": "manchester",
+    "address": "1 Marsden Street, Manchester M2 1HW",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://salon.sassoon-global.com/locations/manchester.html",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 161 524 1500",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Colour change",
+        "amount": 171,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Colour regrowth",
+        "amount": 106,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Balayage",
+        "amount": 291,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salon.sassoon-global.com/locations/manchester.html",
+    "sourceUrls": [
+      "https://salon.sassoon-global.com/locations/manchester.html"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.481583,
+    "lng": -2.243132,
+    "facebook": "https://www.facebook.com/163945244125321"
+  },
+  {
+    "id": "elegance-hair-and-beauty-manchester",
+    "name": "Elegance Hair And Beauty",
+    "area": "manchester",
+    "address": "106 Barlow Moor Road, Manchester M20 2PN",
+    "services": [
+      "hairdressers",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.elegancehairnbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7863 254513",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Smal Hair Wash Cut and Blow Dry",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Medium Hair Wash Cut and Blow Dry",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Long Hair Wash Cut and Blow Dry",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Facial Treatments",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Hydra Facial",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://elegancehairnbeauty.com/",
+    "sourceUrls": [
+      "https://elegancehairnbeauty.com/",
+      "https://www.instagram.com/elegance.beautyuk",
+      "https://www.tiktok.com/@elegancebeautyuk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.421341,
+    "lng": -2.242756
+  },
+  {
+    "id": "ziba-salon-monton-manchester",
+    "name": "Ziba salon Monton",
+    "area": "manchester",
+    "address": "5 Monton Green, Manchester M30 9LE",
+    "services": [
+      "hairdressers",
+      "massage"
+    ],
+    "website": "https://zibasalonmonton.co.uk/",
+    "bookingUrl": "https://v2-book.getslick.com/salon/6642",
+    "bookingPlatform": "slick",
+    "phone": "+44 161 566 0045",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://zibasalonmonton.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.491718,
+    "lng": -2.355101,
+    "facebook": "https://www.facebook.com/261993891140109",
+    "embed": true
+  },
+  {
+    "id": "new-image-hair-extension-centre-manchester",
+    "name": "New Image Hair Extension Centre",
+    "area": "manchester",
+    "address": "York House, 246 Middleton Road, Manchester M8 4WA",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.newimagehairextensions.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 161 795 1718",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Full Head Highlights including Cut & Finish",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full Head Colour including Cut & Finish",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Half Head Highlights including Cut & Finish",
+        "amount": 55,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.newimagehairextensions.co.uk/hair-extension-prices-manchester",
+    "sourceUrls": [
+      "https://www.newimagehairextensions.co.uk/",
+      "https://www.instagram.com/newimagehairextensions"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.527798,
+    "lng": -2.246893,
+    "facebook": "https://www.facebook.com/458621057489251"
+  },
+  {
+    "id": "pretty-woman-hair-beauty-salon-manchester",
+    "name": "Pretty Woman Hair & Beauty Salon",
+    "area": "manchester",
+    "address": "39 Slade Lane, Manchester M13 0QJ",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "makeup-artists"
+    ],
+    "website": "https://www.prettywomansalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7979 260597",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Balayage",
+        "amount": 120,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full head colour",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Root retouch",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Facial",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.prettywomansalon.co.uk/prices/",
+    "sourceUrls": [
+      "https://www.prettywomansalon.co.uk/",
+      "https://www.instagram.com/prettywomanmcr"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.452015,
+    "lng": -2.19651,
+    "facebook": "https://www.facebook.com/PrettyWomanHairSalon"
+  },
+  {
+    "id": "amour-hair-manchester",
+    "name": "Amour Hair",
+    "area": "manchester",
+    "address": "189 Langworthy Road, Manchester M6 5PW",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "barbers"
+    ],
+    "website": "https://www.amourhair.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=0c2f4f14-594b-4c9a-9089-898c5e06e011&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 161 736 3300",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.amourhair.co.uk/",
+      "https://www.instagram.com/ginarogershair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.486332,
+    "lng": -2.294636,
+    "facebook": "https://www.facebook.com/AmourHair",
+    "embed": false
+  },
+  {
+    "id": "cutting-crew-manchester",
+    "name": "Cutting Crew",
+    "area": "manchester",
+    "address": "848 Chester Road, Manchester M32 0QJ",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://www.cutting-crew.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 161 864 3245",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Long Hair Cut & Blow",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Short Hair Cut & Blow",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow with Curls",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Dry Cut",
+        "amount": 16,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Wet Cut",
+        "amount": 19,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Dry Clipper Cut",
+        "amount": 12,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://Www.cutting-crew.co.uk/price-list.php",
+    "sourceUrls": [
+      "https://Www.cutting-crew.co.uk/",
+      "https://www.instagram.com/cutting_crew848"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.455685,
+    "lng": -2.297524,
+    "facebook": "https://www.facebook.com/cutting.crew.79"
+  },
+  {
+    "id": "blown-away-manchester",
+    "name": "Blown Away",
+    "area": "manchester",
+    "address": "19 Bowland Road, Manchester M23 1JP",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.blownawaysalon.co.uk/",
+    "bookingUrl": "https://www.fresha.com/providers/45896",
+    "bookingPlatform": "fresha",
+    "phone": "+44 161 998 6978",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and Blow",
+        "amount": 29,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Dry/Wet cut",
+        "amount": 18,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Dry Cut",
+        "amount": 12,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.blownawaysalon.co.uk/hair-services/",
+    "sourceUrls": [
+      "https://www.blownawaysalon.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.395164,
+    "lng": -2.288795,
+    "facebook": "https://www.facebook.com/134063156655023",
+    "embed": false
+  },
+  {
+    "id": "crown-hair-studio-manchester",
+    "name": "Crown Hair Studio",
+    "area": "manchester",
+    "address": "481 Barlow Moor Road, Manchester M21 8AG",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.crownhairstudio.co.uk/",
+    "bookingUrl": "https://chs.as.me/consultation-skin-patch-test",
+    "bookingPlatform": "acuity",
+    "phone": "+44 161 861 9199",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.crownhairstudio.co.uk/",
+      "https://www.tiktok.com/@crownhairstudio"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.438347,
+    "lng": -2.274705,
+    "facebook": "https://www.facebook.com/1363290027018332",
+    "embed": true
+  },
+  {
+    "id": "francisco-hair-chorlton-manchester",
+    "name": "Francisco Hair Chorlton",
+    "area": "manchester",
+    "address": "402 Barlow Moor Road, Manchester M21 8AD",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.franciscohair.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=f69c2e1f-c808-4af5-a4a3-51544ab22095&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 161 881 0207",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry - Medium hair length",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry - Long hair length",
+        "amount": 41,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Colour Regrowth - Short hair length",
+        "amount": 42,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.franciscohair.co.uk/pricing.html",
+    "sourceUrls": [
+      "https://www.franciscohair.co.uk/",
+      "https://www.instagram.com/francisco_hair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.441418,
+    "lng": -2.275933,
+    "facebook": "https://www.facebook.com/franciscohairchorlton",
+    "embed": false
+  },
+  {
+    "id": "cham-cham-hair-salon-manchester",
+    "name": "Cham Cham Hair Salon",
+    "area": "manchester",
+    "address": "7 Regent Street, Manchester M30 0BP",
+    "services": [
+      "hairdressers",
+      "beauty-salons"
+    ],
+    "website": "https://cham-cham-beauty.ueniweb.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7424 762384",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Dry Cut",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microdermabrasion Facial 60 Minutes",
+        "amount": 42,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://cham-cham-beauty.ueniweb.com/",
+    "sourceUrls": [
+      "https://cham-cham-beauty.ueniweb.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.483238,
+    "lng": -2.334907,
+    "facebook": "https://www.facebook.com/settings"
+  },
+  {
+    "id": "joanas-hair-elite-manchester",
+    "name": "Joana's Hair Elite",
+    "area": "manchester",
+    "address": "470 Cheetham Hill Road, Manchester M8 9JW",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.joanashairelite.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 161 795 4778",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Dry cut trim",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Dry cut/restyle",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash/cut",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://joanashairelite.co.uk/prices/",
+    "sourceUrls": [
+      "https://joanashairelite.co.uk/",
+      "https://www.instagram.com/joanashairelite"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.51046,
+    "lng": -2.243878,
+    "facebook": "https://www.facebook.com/joanashairelite"
+  },
+  {
+    "id": "mccrory-hair-manchester",
+    "name": "McCrory Hair",
+    "area": "manchester",
+    "address": "340 Oxford Road, Manchester M13 9NG",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://mccroryhair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 161 273 3330",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies Cut & Finish",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies Cut & Finish - for Longer Hair",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Complete Restyle",
+        "amount": 63,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Curly Cut - Dry Hair",
+        "amount": 50,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://mccroryhair.co.uk/price-list",
+    "sourceUrls": [
+      "https://mccroryhair.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.461529,
+    "lng": -2.229213,
+    "facebook": "https://www.facebook.com/1405322993051674"
+  },
+  {
+    "id": "the-norah-hair-and-beauty-salon-manchester",
+    "name": "The Norah Hair and Beauty Salon",
+    "area": "manchester",
+    "address": "336 Slade Lane, Manchester M19 2BL",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "makeup-artists"
+    ],
+    "website": "https://theenorah.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 161 225 4901",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut And Finish - Adult",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Colour - Root",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Colour - Full Head",
+        "amount": 75,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Deep Cleansing Facial",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "HydraFacial",
+        "amount": 70,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Brightening Facial",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "makeup-artists",
+        "label": "Party Makeup",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "makeup-artists",
+        "label": "Bridal Makeup",
+        "amount": 250,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://theenorah.com/hair-services/",
+    "sourceUrls": [
+      "https://theenorah.com/",
+      "https://www.instagram.com/thee.norah.salon",
+      "https://www.tiktok.com/@thee.norah.salon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.44273,
+    "lng": -2.199423,
+    "facebook": "https://www.facebook.com/thee.norah.salon"
+  },
+  {
+    "id": "monton-hair-beauty-manchester",
+    "name": "Monton Hair & Beauty",
+    "area": "manchester",
+    "address": "224 Monton Road, Manchester M30 9LJ",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "makeup-artists"
+    ],
+    "website": "http://www.montonhairandbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 161 789 2511",
+    "prices": [
+      {
+        "service": "makeup-artists",
+        "label": "Wedding Makeup",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "makeup-artists",
+        "label": "Bride Makeup",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "makeup-artists",
+        "label": "Evening Makeup",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.montonhairandbeauty.co.uk/make-up/",
+    "sourceUrls": [
+      "http://www.montonhairandbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.491882,
+    "lng": -2.353185,
+    "facebook": "https://www.facebook.com/Monton-HairBeauty-148577525184272"
+  },
+  {
+    "id": "d-n-hair-design-manchester",
+    "name": "D N Hair Design",
+    "area": "manchester",
+    "address": "92 Oldham Road, Manchester M4 5EB",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.dnhairdesign.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 161 228 0809",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Colour Root Re-growth",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full Head Highlights",
+        "amount": 120,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Half Head Highlights",
+        "amount": 90,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://dnhairdesign.co.uk/",
+    "sourceUrls": [
+      "https://dnhairdesign.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.486286,
+    "lng": -2.228874,
+    "facebook": "https://www.facebook.com/217505151694880"
+  },
+  {
+    "id": "salon-vert-beauty-hairdressing-manchester",
+    "name": "Salon Vert Beauty & Hairdressing",
+    "area": "manchester",
+    "address": "161 Greenleach Lane, Manchester M28 2RS",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "http://salonvert.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 161 799 7651",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & blow dry",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & curly blow dry",
+        "amount": 43,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash, haircut & finish",
+        "amount": 24,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Discovery Facial - 30 mins",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "3 Algae Facial - 60 mins",
+        "amount": 57,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Hydratone Facial - 15 mins",
+        "amount": 33,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://salonvert.co.uk/page/treatments-menu",
+    "sourceUrls": [
+      "http://salonvert.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.510193,
+    "lng": -2.375829,
+    "facebook": "https://www.facebook.com/SalonVertBeautyTherapy"
+  },
+  {
+    "id": "salon-sienna-manchester",
+    "name": "Salon Sienna",
+    "area": "manchester",
+    "address": "213 Kirkway, Manchester M24 1LW",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.salonsienna.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=0758f6f9-1eca-4aff-80a3-1776eceb9d22",
+    "bookingPlatform": "other",
+    "phone": "+44 161 654 0626",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salonsienna.co.uk/",
+      "https://www.instagram.com/salonsienna",
+      "https://www.tiktok.com/@salonsienna"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.537136,
+    "lng": -2.193277,
+    "facebook": "https://www.facebook.com/salonsiennatrainingacademy",
+    "embed": false
+  },
+  {
+    "id": "swoon-hair-manchester",
+    "name": "Swoon Hair",
+    "area": "manchester",
+    "address": "85 Bridge Street, Manchester M3 2RE",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://www.swoonhair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 161 832 6324",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full Head Highlights",
+        "amount": 145,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Half Head Highlights",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.swoonhair.co.uk/prices/",
+    "sourceUrls": [
+      "http://www.swoonhair.co.uk/",
+      "https://www.instagram.com/swoonhairmanchester"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.480999,
+    "lng": -2.248919,
+    "facebook": "https://www.facebook.com/swoon.hair"
+  },
+  {
+    "id": "chrome-hair-design-manchester",
+    "name": "Chrome Hair Design",
+    "area": "manchester",
+    "address": "170 Market Street, Manchester M43 7FG",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://chromehairdesign.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 161 371 7868",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Balayage touch up",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ombre",
+        "amount": 53,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash, Cut & Blowdry",
+        "amount": 18,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://chromehairdesign.co.uk/chrome-hair-design-pricing.html",
+    "sourceUrls": [
+      "http://chromehairdesign.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.480999,
+    "lng": -2.144293,
+    "facebook": "https://www.facebook.com/pages/Chrome-Hair-Design/161353180557939"
+  },
+  {
+    "id": "dimage-manchester",
+    "name": "D'Image",
+    "area": "manchester",
+    "address": "41 S King Street, Manchester M2 6DE",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://www.dimagehairboutique.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 161 637 3232",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Shampoo & Blow Dry",
+        "amount": 47,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full Head Highlights",
+        "amount": 165,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://dimagehairboutique.co.uk/services.html",
+    "sourceUrls": [
+      "http://dimagehairboutique.co.uk/index.html"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.480915,
+    "lng": -2.245678,
+    "facebook": "https://www.facebook.com/dimagehairboutique"
+  },
+  {
+    "id": "avesta-hair-manchester",
+    "name": "Avesta Hair",
+    "area": "manchester",
+    "address": "112 Phoebe Street, Manchester M5 3PH",
+    "services": [
+      "hairdressers",
+      "beauty-salons"
+    ],
+    "website": "https://www.avestahair.co.uk/get-app",
+    "bookingUrl": "https://avesta.eu.zenoti.com/webstoreNew/services",
+    "bookingPlatform": "other",
+    "phone": "+44 161 873 8962",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.avestahair.co.uk/get-app",
+      "https://www.instagram.com/avesta_hair_ltd",
+      "https://www.tiktok.com/@avestahairltd"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.473694,
+    "lng": -2.278687,
+    "facebook": "https://www.facebook.com/1617188061914550",
+    "embed": false
+  },
+  {
+    "id": "brandon-may-hair-manchester",
+    "name": "Brandon May Hair",
+    "area": "manchester",
+    "address": "100 Barlow Moor Road, Manchester M20 2PN",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.brandonmayhair.com",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=b70edda6-397e-479f-bc18-34ffdc18372f&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 161 637 9438",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Long Thick Hair Cut & Blow Dry",
+        "amount": 84,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish",
+        "amount": 62,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.brandonmayhair.com/haircut-manchester/",
+    "sourceUrls": [
+      "https://www.brandonmayhair.com/",
+      "https://www.instagram.com/brandonmayhair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.421215,
+    "lng": -2.242646,
+    "facebook": "https://www.facebook.com/526026444094137",
+    "embed": false
+  },
+  {
+    "id": "house-of-vanity-manchester",
+    "name": "House Of Vanity",
+    "area": "manchester",
+    "address": "7 John Dalton Street, Manchester M2 6FW",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "massage",
+      "makeup-artists"
+    ],
+    "website": "https://www.houseofvanity.com/",
+    "bookingUrl": "https://www.phorest.com/salon/houseofvanity-5431",
+    "bookingPlatform": "phorest",
+    "phone": "+44 161 834 6622",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Straight blow dry",
+        "amount": 46,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Curly blow dry",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Root Colour",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Manicure",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full Set – Plain BIAB with Tips",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "makeup-artists",
+        "label": "Prom Make Up",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.houseofvanity.com/pages/prices",
+    "sourceUrls": [
+      "https://www.houseofvanity.com/",
+      "https://www.instagram.com/houseofvanityuk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.480824,
+    "lng": -2.247468,
+    "facebook": "https://www.facebook.com/houseofvanityuk",
+    "embed": true
+  },
+  {
+    "id": "clarity-beauty-manchester",
+    "name": "Clarity Beauty",
+    "area": "manchester",
+    "address": "253 Bury New Road, Manchester M25 9PB",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.claritybeautysalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 161 773 4141",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Clarity Ritual Spa Facial 1hr",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Bespoke Full Body Massage Ritual 1hr",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://claritybeautysalon.co.uk/treatments/mum-to-be/",
+    "sourceUrls": [
+      "https://claritybeautysalon.co.uk/",
+      "https://www.instagram.com/clarity.beauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.527718,
+    "lng": -2.280459,
+    "facebook": "https://www.facebook.com/ClarityBeautySalon"
+  },
+  {
+    "id": "brow-life-manchester",
+    "name": "Brow Life",
+    "area": "manchester",
+    "address": "813 Manchester Old Road, Manchester M24 4RE",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://browlife.book.app/",
+    "bookingUrl": "https://www.ovatu.com?source=bookapp-site&business=brow-life",
+    "bookingPlatform": "ovatu",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://browlife.book.app/",
+      "https://www.instagram.com/https"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.541855,
+    "lng": -2.234049,
+    "facebook": "https://www.facebook.com/https",
+    "embed": true
+  },
+  {
+    "id": "scissorz-manchester",
+    "name": "Scissorz",
+    "area": "manchester",
+    "address": "31 Hazelhurst Road, Manchester M28 2SX",
+    "services": [
+      "hairdressers",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://scissorz.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 161 637 3142",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Blow-dry",
+        "amount": 19,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Curly blow-dry",
+        "amount": 22,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Highlights",
+        "amount": 49,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Facials",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microneedling",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai, deep tissue, aromatherapy or Swedish, 60 mins",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://scissorz.co.uk/",
+    "sourceUrls": [
+      "https://scissorz.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.507984,
+    "lng": -2.359246,
+    "facebook": "https://www.facebook.com/scissorzhair"
+  },
+  {
+    "id": "the-dermavital-skin-clinic-manchester",
+    "name": "The Dermavital Skin Clinic",
+    "area": "manchester",
+    "address": "11 Church Street, Manchester M30 0DF",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.dermavitalskinclinic.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 161 883 2301",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Microdermabrasion (40 mins)",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microdermabrasion (60 mins)",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermafusion galvanic facial (1 hour)",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.dermavitalskinclinic.co.uk/face-treatments/",
+    "sourceUrls": [
+      "https://www.dermavitalskinclinic.co.uk/",
+      "https://www.instagram.com/dermavitalclinic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.48494,
+    "lng": -2.33464,
+    "facebook": "https://www.facebook.com/thedermavitalskin.clinic"
+  },
+  {
+    "id": "the-cosmetic-suite-manchester",
+    "name": "The Cosmetic Suite",
+    "area": "manchester",
+    "address": "5d Wood Street, Manchester M24 4DH",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://klccosmetics.book.app/",
+    "bookingUrl": "https://www.ovatu.com?source=bookapp-site&business=klc-cosmetics",
+    "bookingPlatform": "ovatu",
+    "phone": "+44 161 643 1575",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thecosmeticsuite.book.app/",
+      "https://www.instagram.com/klccosmetics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.549953,
+    "lng": -2.199556,
+    "facebook": "https://www.facebook.com/klccosmetics",
+    "embed": true
+  },
+  {
+    "id": "salon-pierre-beauty-and-aesthetics-salon-mancheste-manchester",
+    "name": "Salon Pierre Beauty and Aesthetics Salon Manchester",
+    "area": "manchester",
+    "address": "179A Moorside Road, Manchester M41 5SJ",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://salonpierre.co.uk/",
+    "bookingUrl": "https://phorest.com/book/salons/salonpierre",
+    "bookingPlatform": "phorest",
+    "phone": "+44 161 748 1213",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Facial - Elemis Skin Solutions Superfood Pro-Radiance",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Facial - Elemis Skin Solutions Sensitive Skin Soother",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Facial - Elemis Skin Solutions Skin Specific",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salonpierre.co.uk/beauty/the-face/",
+    "sourceUrls": [
+      "https://salonpierre.co.uk/",
+      "https://www.instagram.com/salonpierre_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.452171,
+    "lng": -2.369924,
+    "facebook": "https://www.facebook.com/salonpierrebeauty",
+    "embed": true
+  },
+  {
+    "id": "la-bonita-beauty-manchester",
+    "name": "La Bonita Beauty",
+    "area": "manchester",
+    "address": "154 Walkden Road, Manchester M28 7DP",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.labonitabeauty.co.uk/",
+    "bookingUrl": "https://www.treatwell.co.uk/place/la-bonita-beauty/",
+    "bookingPlatform": "treatwell",
+    "phone": "+44 7768 590673",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Purifying Prescriptive Facial 60 minutes",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning Facial 30 minutes",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.labonitabeauty.co.uk/facials",
+    "sourceUrls": [
+      "https://www.labonitabeauty.co.uk/",
+      "https://www.instagram.com/bonitabeauty4u"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.518768,
+    "lng": -2.396534,
+    "facebook": "https://www.facebook.com/bonitabeauty4u",
+    "embed": false
+  },
+  {
+    "id": "bu-beauty-rooms-manchester",
+    "name": "BU Beauty Rooms",
+    "area": "manchester",
+    "address": "11 Church Street, Manchester M30 0DF",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://www.bubeautyrooms.co.uk/",
+    "bookingUrl": "https://www.treatwell.co.uk/place/bu-beauty-rooms/",
+    "bookingPlatform": "treatwell",
+    "phone": "+44 161 707 0333",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "BIAB builder gel (no gel polish )",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB builder gel (with gel)",
+        "amount": 34,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://bubeautyrooms.co.uk/",
+    "sourceUrls": [
+      "https://bubeautyrooms.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.4851,
+    "lng": -2.334654,
+    "facebook": "https://www.facebook.com/314187548731304",
+    "embed": false
+  },
+  {
+    "id": "the-retreat-urmston-beauty-skincare-experts-manchester",
+    "name": "The Retreat Urmston Beauty & Skincare Experts",
+    "area": "manchester",
+    "address": "14 Station Road, Manchester M41 9JN",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.theretreaturmston.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 161 637 9495",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Aromatherapy Massage – Body (60mins)",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Tranquility pro sleep massage (60mins)",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.theretreaturmston.co.uk/beauty-body/",
+    "sourceUrls": [
+      "https://www.theretreaturmston.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.447231,
+    "lng": -2.353079,
+    "facebook": "https://www.facebook.com/1587868291430648"
+  },
+  {
+    "id": "tan-inn-manchester",
+    "name": "Tan Inn",
+    "area": "manchester",
+    "address": "5 Chapel Street, Manchester M34 5DE",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.taninnaudenshaw.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Shellac Nails",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Nails",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder Gel",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Facial",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.taninnaudenshaw.co.uk/tanning-and-beauty-spa/",
+    "sourceUrls": [
+      "https://www.taninnaudenshaw.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.468693,
+    "lng": -2.112397,
+    "facebook": "https://www.facebook.com/Tan.inn15"
+  },
+  {
+    "id": "red-moon-thai-massage-manchester",
+    "name": "Red Moon Thai Massage",
+    "area": "manchester",
+    "address": "2nd floor, 93a Princess Street, Manchester M1 4HT",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.redmoonthaimassage.co.uk/",
+    "bookingUrl": "https://app.squareup.com/appointments/book/y7cxykolwj65m3/L5JFQXJ3060WT/start",
+    "bookingPlatform": "square",
+    "phone": "+44 161 228 1999",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.redmoonthaimassage.co.uk/",
+      "https://www.instagram.com/redmoonthaimassage"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.477871,
+    "lng": -2.240454,
+    "facebook": "https://www.facebook.com/redmoonthaimassage",
+    "embed": true
+  },
+  {
+    "id": "siamease-thai-spa-manchester",
+    "name": "Siamease Thai Spa",
+    "area": "manchester",
+    "address": "48 Faulkner Street, Manchester M1 4FH",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.siamease.co.uk/",
+    "bookingUrl": "https://siameasethaispa.setmore.com/",
+    "bookingPlatform": "setmore",
+    "phone": "+44 161 718 5159",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Traditional Thai Massage 60 Min",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai Oil Massage 60 Min",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep Tissue Massage 60 Min",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://siamease.co.uk/pricegallery/",
+    "sourceUrls": [
+      "https://siamease.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.478214,
+    "lng": -2.24037,
+    "facebook": "https://www.facebook.com/SiameaseThaiSPA",
+    "embed": true
+  },
+  {
+    "id": "top-thai-massage-manchester",
+    "name": "Top Thai Massage",
+    "area": "manchester",
+    "address": "84 Portland Street, Manchester M1 4GX",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.topthaimassage.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7386 088870",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Traditional Thai Massage 60 Min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Authentic thai herbal compress 60 min",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Hot Oil Massage (Warm/Relaxing) 60 min",
+        "amount": 57,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://topthaimassage.uk/pricing",
+    "sourceUrls": [
+      "https://topthaimassage.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.477821,
+    "lng": -2.239985
+  },
+  {
+    "id": "a-sports-therapy-manchester",
+    "name": "A+ Sports Therapy",
+    "area": "manchester",
+    "address": "Third Floor, Lloyds House, 18 Lloyd Street, Manchester M2 5WA",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.aplussportstherapy.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Sports Massage 30 Minute Treatment",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Remedial Deep Tissue Massage 30 Minute Treatment",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.aplussportstherapy.co.uk/pricing-service-costs/",
+    "sourceUrls": [
+      "https://www.aplussportstherapy.co.uk/",
+      "https://www.instagram.com/aplussportstherapy",
+      "https://www.tiktok.com/@aplussportstherapy"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.47908,
+    "lng": -2.247269,
+    "facebook": "https://www.facebook.com/aplussportstherapy"
+  },
+  {
+    "id": "raddaran-thai-massage-spa-manchester",
+    "name": "Raddaran Thai Massage & Spa",
+    "area": "manchester",
+    "address": "146 Cheetham Hill Road, Manchester M8 8PZ",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://raddaran.co.uk/",
+    "bookingUrl": "https://www.treatwell.co.uk/place/raddaran-thai-massage-spa/",
+    "bookingPlatform": "treatwell",
+    "phone": "+44 161 460 9765",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://raddaran.co.uk/",
+      "https://www.instagram.com/raddaran146"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.494041,
+    "lng": -2.23923,
+    "facebook": "https://www.facebook.com/Raddaran146",
+    "embed": false
+  },
+  {
+    "id": "the-one-thai-massage-manchester",
+    "name": "The One Thai Massage",
+    "area": "manchester",
+    "address": "75 Bridge Street, Manchester M3 2RH",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.theonethaimassage.co.uk",
+    "bookingUrl": "https://appbooking.vdit.co.uk/Beauty/FindService/?cid=20251127110724521695",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Aromatherapy massage 60 mins",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai poultice massage 60 mins",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Classic facial",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://theonethaimassage.co.uk/our-prices/",
+    "sourceUrls": [
+      "https://theonethaimassage.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.481087,
+    "lng": -2.248873,
+    "facebook": "https://www.facebook.com/156363614408569",
+    "embed": true
+  },
+  {
+    "id": "healing-hands-massage-manchester",
+    "name": "Healing Hands Massage",
+    "area": "manchester",
+    "address": "94 Park Lane, Manchester M45 7PT",
+    "services": [
+      "massage"
+    ],
+    "website": "https://healinghandsmanchester.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7879 337556",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "1 hr full body massage",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://healinghandsmanchester.co.uk/services/",
+    "sourceUrls": [
+      "https://healinghandsmanchester.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.543659,
+    "lng": -2.304934,
+    "facebook": "https://www.facebook.com/MassageWhitefield"
+  },
+  {
+    "id": "urmston-thai-massage-wellness-manchester",
+    "name": "Urmston Thai Massage & Wellness",
+    "area": "manchester",
+    "address": "8 Gloucester Road, Manchester M41 9AE",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.urmstonthaimassage.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7878 084499",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Traditional Thai 30 mins",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "massage",
+        "label": "Traditional Thai 90 mins",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai with hot oil 30 mins",
+        "amount": 35,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://urmstonthaimassage.co.uk/service",
+    "sourceUrls": [
+      "https://urmstonthaimassage.co.uk/",
+      "https://www.instagram.com/urmston.thaimassage"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.445972,
+    "lng": -2.349748,
+    "facebook": "https://www.facebook.com/profile.php?id=61575082645102"
+  },
+  {
+    "id": "the-nail-lounge-prestwich-manchester",
+    "name": "The Nail Lounge Prestwich",
+    "area": "manchester",
+    "address": "29 Whittaker Lane, Manchester M25 1HA",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nailloungeprestwich.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 161 798 6573",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel polish on hands",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Extensions with gel polish",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.nailloungeprestwich.co.uk/independent-nail-salons-in-prestwich/",
+    "sourceUrls": [
+      "https://www.nailloungeprestwich.co.uk/",
+      "https://www.instagram.com/thenail_lounge"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.529869,
+    "lng": -2.267706,
+    "facebook": "https://www.facebook.com/1250724524961268"
+  },
+  {
+    "id": "janea-nails-beauty-manchester",
+    "name": "Janea Nails & Beauty",
+    "area": "manchester",
+    "address": "15-17 Chapel Walks, Manchester M2 1HN",
+    "services": [
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://janea.co.uk/",
+    "bookingUrl": "https://bookings.gettimely.com/janealtd/bb/book",
+    "bookingPlatform": "timely",
+    "phone": "+44 161 376 5648",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Signature Gel Manicure",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Nail Extensions - New Set",
+        "amount": 62,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://janea.co.uk/nail-salon/",
+    "sourceUrls": [
+      "https://janea.co.uk/",
+      "https://www.instagram.com/janeabeauty_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.481705,
+    "lng": -2.24987,
+    "facebook": "https://www.facebook.com/JaneaNailsAndWaxing",
+    "embed": true
+  },
+  {
+    "id": "s-m-barber-shop-manchester",
+    "name": "S M Barber Shop",
+    "area": "manchester",
+    "address": "124 Burton Road, Manchester M20 1JQ",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://smbarbershop.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 161 445 6584",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Hair Cut",
+        "amount": 15,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://smbarbershop.co.uk/s-m-barber/",
+    "sourceUrls": [
+      "https://smbarbershop.co.uk/",
+      "https://www.instagram.com/s_m_barber_shop"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.428776,
+    "lng": -2.240456,
+    "facebook": "https://www.facebook.com/S-M-Barber-Shop-1417610644927790"
+  },
+  {
+    "id": "salvage-barbers-manchester",
+    "name": "Salvage Barbers",
+    "area": "manchester",
+    "address": "249 Oldham Road, Manchester M24 2LA",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.salvagebarbers.com/",
+    "bookingUrl": "https://www.phorest.com/salon/salvagebarbers",
+    "bookingPlatform": "phorest",
+    "phone": "+44 7961 048880",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salvagebarbers.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.550396,
+    "lng": -2.186965,
+    "facebook": "https://www.facebook.com/SalvageBarbers",
+    "embed": true
+  },
+  {
+    "id": "howards-barbershop-manchester",
+    "name": "Howards Barbershop",
+    "area": "manchester",
+    "address": "36 Fountain Street, Manchester M24 1AF",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.howardsbarbershop.co.uk",
+    "bookingUrl": "https://web.getsquire.com/book/howards-barbershop-middleton",
+    "bookingPlatform": "other",
+    "phone": "+44 161 653 8432",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.howardsbarbershop.co.uk/",
+      "https://www.instagram.com/howards_barbershop"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.549358,
+    "lng": -2.198038,
+    "facebook": "https://www.facebook.com/HHowardsBarbershop",
+    "embed": false
+  },
+  {
+    "id": "signori-barbers-manchester",
+    "name": "Signori Barbers",
+    "area": "manchester",
+    "address": "101 Crumpsall Lane, Manchester M8 5SR",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.signoribarbers.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Scissor Cut",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Haircut",
+        "amount": 13,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://signoribarbers.com/",
+    "sourceUrls": [
+      "https://signoribarbers.com/",
+      "https://www.instagram.com/signoribarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.517189,
+    "lng": -2.236638,
+    "facebook": "https://www.facebook.com/signoribarbers"
+  },
+  {
+    "id": "rpb-manchester",
+    "name": "RPB",
+    "area": "manchester",
+    "address": "35 Tib Street, Manchester M4 1LX",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.rpbnq.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 161 835 2828",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircut 40 min",
+        "amount": 37,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Clipper Cut 40 min",
+        "amount": 31,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Haircut",
+        "amount": 37,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.rpbnq.com/services/",
+    "sourceUrls": [
+      "https://www.rpbnq.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.483944,
+    "lng": -2.234607,
+    "facebook": "https://www.facebook.com/rpbnq"
+  },
+  {
+    "id": "sergeant-caesar-manchester",
+    "name": "Sergeant Caesar",
+    "area": "manchester",
+    "address": "100 Corporation Street, Manchester M4 3AJ",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.sergeantcaesar.co.uk/",
+    "bookingUrl": "https://www.phorest.com/salon/sergeantcaesar",
+    "bookingPlatform": "phorest",
+    "phone": "+44 161 834 3299",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sergeantcaesar.co.uk/",
+      "https://www.instagram.com/sergeantcaesar"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.484737,
+    "lng": -2.241937,
+    "facebook": "https://www.facebook.com/sergeantcaesar",
+    "embed": true
+  },
+  {
+    "id": "ak-mee-barbershop-manchester",
+    "name": "Ak-Mee Barbershop",
+    "area": "manchester",
+    "address": "214 Monton Road, Manchester M30 9LJ",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.akmeebarbershop.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 161 707 9800",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircut",
+        "amount": 28,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://akmeebarbershop.com/services",
+    "sourceUrls": [
+      "https://akmeebarbershop.com/",
+      "https://www.instagram.com/akmeebarbershop"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.491722,
+    "lng": -2.352741,
+    "facebook": "https://www.facebook.com/akmeebarbershop"
+  },
+  {
+    "id": "empire-barbers-manchester",
+    "name": "Empire Barbers",
+    "area": "manchester",
+    "address": "24 Higher Road, Manchester M41 9AP",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://empirebarbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7554 444509",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircut",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade/ Taper Fade",
+        "amount": 17,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://Empirebarbers.co.uk/",
+    "sourceUrls": [
+      "http://Empirebarbers.co.uk/",
+      "https://www.instagram.com/empirebarbersurmston"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.448105,
+    "lng": -2.350703,
+    "facebook": "https://www.facebook.com/640577632986884"
+  },
+  {
+    "id": "top-crew-barber-manchester",
+    "name": "Top crew barber",
+    "area": "manchester",
+    "address": "13 Shudehill, Manchester M4 2AF",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.topcrewbarber.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 161 661 8075",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircuts",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "A classic haircut to suit any style required",
+        "amount": 18,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.topcrewbarber.com/services",
+    "sourceUrls": [
+      "https://www.topcrewbarber.com/",
+      "https://www.instagram.com/top_crew_barber"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.4846,
+    "lng": -2.23972,
+    "facebook": "https://www.facebook.com/TopCrewManchester"
+  },
+  {
+    "id": "mtn-barbers-manchester",
+    "name": "MTN Barbers",
+    "area": "manchester",
+    "address": "22 Blackfriars Street, Manchester M3 5BQ",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.mtnbarbers.com/",
+    "bookingUrl": "https://booksy.com/en-gb/34217_mtn-barbers_barber_645891_salford",
+    "bookingPlatform": "booksy",
+    "phone": "+44 7598 660017",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Skin/taper fade",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Classic haircut",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Full tailored haircut",
+        "amount": 33,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.mtnbarbers.com/services",
+    "sourceUrls": [
+      "https://www.mtnbarbers.com/",
+      "https://www.instagram.com/mtnbarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.484303,
+    "lng": -2.248734,
+    "facebook": "https://www.facebook.com/mtnbarbers",
+    "embed": false
+  },
+  {
+    "id": "manchester-barbers-manchester",
+    "name": "Manchester Barbers",
+    "area": "manchester",
+    "address": "65 Bridge Street, Manchester M3 3BQ",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://manchesterbarbers.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 161 819 5189",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Adults Cut",
+        "amount": 19,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 22,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://manchesterbarbers.com/",
+    "sourceUrls": [
+      "https://manchesterbarbers.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.481178,
+    "lng": -2.249523,
+    "facebook": "https://www.facebook.com/Manchester-Barbers-303017636765763"
+  },
+  {
+    "id": "goodheart-barbers-manchester",
+    "name": "Goodheart Barbers",
+    "area": "manchester",
+    "address": "Unit 3, Abbey House, 9A Cooper Street, Manchester M2 2FW",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://goodheartstudio.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 161 459 9346",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircut 30 min",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://goodheartstudio.co.uk/barbers",
+    "sourceUrls": [
+      "https://goodheartstudio.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.479336,
+    "lng": -2.242409,
+    "facebook": "https://www.facebook.com/1283488181520346"
+  },
+  {
+    "id": "london-lash-manchester",
+    "name": "London Lash Manchester",
+    "area": "manchester",
+    "address": "109 Portland Street, Manchester M1 6DN",
+    "services": [
+      "eyelash-extensions",
+      "nail-salons"
+    ],
+    "website": "https://www.london-lash.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7874 909728",
+    "prices": [
+      {
+        "service": "eyelash-extensions",
+        "label": "Hybrid full set (mix of volume & classics)",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Hybrid lashes",
+        "amount": 79,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://london-lash.com/prices/",
+    "sourceUrls": [
+      "https://london-lash.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.476936,
+    "lng": -2.240672
+  }
+]

@@ -1,0 +1,560 @@
+[
+  {
+    "id": "lusan-paisley",
+    "name": "Lusan",
+    "area": "paisley",
+    "address": "9 Potterhill Avenue, Paisley PA2 8BA",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "http://www.lusan.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 141 560 0747",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.luibh.co.uk/",
+      "https://www.instagram.com/luibhskin"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.824638,
+    "lng": -4.422211,
+    "facebook": "https://www.facebook.com/luibhskin"
+  },
+  {
+    "id": "cotton-candy-paisley",
+    "name": "Cotton Candy",
+    "area": "paisley",
+    "address": "7 Ben Vane Avenue, Paisley PA2 7LD",
+    "services": [
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.cottoncandybykellieg.com/pricelist",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7869 424678",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Express Manicure",
+        "amount": 17,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Clear Acrylic with Shellac",
+        "amount": 33,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://cottoncandybykellieg.com/pricelist",
+    "sourceUrls": [
+      "https://cottoncandybykellieg.com/pricelist",
+      "https://www.instagram.com/cotton_candy_by_kellie_g"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.830273,
+    "lng": -4.389157,
+    "facebook": "https://www.facebook.com/CottonCandybyKellieGibson"
+  },
+  {
+    "id": "my-hair-guru-paisley",
+    "name": "My Hair Guru",
+    "area": "paisley",
+    "address": "48 Glasgow Road, Paisley PA1 3PW",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "barbers",
+      "beauty-salons",
+      "makeup-artists"
+    ],
+    "website": "https://www.myhairguru.co.uk",
+    "bookingUrl": "https://www.phorest.com/salon/kudos",
+    "bookingPlatform": "phorest",
+    "phone": "+44 141 589 3803",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.myhairguru.co.uk",
+      "https://www.instagram.com/myhairguru"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.846767,
+    "lng": -4.409255,
+    "facebook": "https://www.facebook.com/myhairgurupaisley",
+    "embed": true
+  },
+  {
+    "id": "silk-hair-and-beauty-salon-paisley",
+    "name": "Silk Hair and Beauty Salon",
+    "area": "paisley",
+    "address": "29 Moss Street, Paisley PA1 1DL",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.silksalon.co.uk/",
+    "bookingUrl": "https://www.phorest.com/salon/silkhairandbeauty",
+    "bookingPlatform": "phorest",
+    "phone": "+44 141 889 0456",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://silksalon.co.uk/",
+      "https://www.instagram.com/silksalon_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.846886,
+    "lng": -4.425604,
+    "facebook": "https://www.facebook.com/silksalonpaisley",
+    "embed": true
+  },
+  {
+    "id": "hiltons-hair-and-beauty-paisley",
+    "name": "Hiltons Hair and Beauty",
+    "area": "paisley",
+    "address": "8A St Mirren Street, Paisley PA1 1UA",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.hiltonhairbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 141 847 1023",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & blowdry",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Deluxe Cut & Design",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Roots Re-Growth",
+        "amount": 36,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.hiltonhairbeauty.co.uk/hairdressing",
+    "sourceUrls": [
+      "https://www.hiltonhairbeauty.co.uk/",
+      "https://www.instagram.com/hiltonshairbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.844856,
+    "lng": -4.423379,
+    "facebook": "https://www.facebook.com/pages/Hiltons-hair-beauty/148842575174791"
+  },
+  {
+    "id": "headlox-uk-paisley",
+    "name": "Headlox UK",
+    "area": "paisley",
+    "address": "71 Neilston Road, Paisley PA2 6NA",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://www.headloxuk.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7725 107168",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Dry cut",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet cut",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & blow",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Dry cut",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Wet cut",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Scissor cut",
+        "amount": 12,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.headloxuk.com/prices/",
+    "sourceUrls": [
+      "https://www.headloxuk.com/",
+      "https://www.instagram.com/headloxuk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.834591,
+    "lng": -4.423031,
+    "facebook": "https://www.facebook.com/HeadLoxUk"
+  },
+  {
+    "id": "oakshaw-hair-and-beauty-rooms-paisley",
+    "name": "Oakshaw Hair and Beauty Rooms",
+    "area": "paisley",
+    "address": "21 School Wynd, Paisley PA1 2DA",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://oakshawhairandbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 141 237 1440",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://oakshawhairandbeauty.com/",
+      "https://www.instagram.com/oakshawhairandbeauty",
+      "https://www.tiktok.com/@francesatoakshaw"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.845604,
+    "lng": -4.426482,
+    "facebook": "https://www.facebook.com/Oakshaw-Hair-and-Beauty-Rooms-849989808394608"
+  },
+  {
+    "id": "funky-doos-paisley",
+    "name": "Funky Doo's",
+    "area": "paisley",
+    "address": "Trident House, 175 Renfrew Road, Paisley PA3 4EF",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://booking.funkydoos.co.uk/client",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Full head colour 95 mins",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blowdry 30 mins",
+        "amount": 26,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut and blowdry 60 mins",
+        "amount": 37,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://booking.funkydoos.co.uk/client/login",
+    "sourceUrls": [
+      "https://booking.funkydoos.co.uk/client/login"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.860901,
+    "lng": -4.413734,
+    "facebook": "https://www.facebook.com/108245608142309"
+  },
+  {
+    "id": "no-9-thai-wellness-paisley",
+    "name": "No.9 Thai Wellness",
+    "area": "paisley",
+    "address": "9c ST. James Street, Paisley PA3 2HL",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.no9thaiwellness.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7512 010351",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.no9thaiwellness.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.84816,
+    "lng": -4.4274,
+    "facebook": "https://www.facebook.com/p/No9-Thai-Wellness-100063764449213"
+  },
+  {
+    "id": "axis-sports-therapy-paisley",
+    "name": "Axis Sports Therapy",
+    "area": "paisley",
+    "address": "Unit 7, Axis Sports Therapy, Nethercommon Industrial Estate, Paisley PA3 2RD",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.axissportstherapy.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7931 066123",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Sports Massage 1hr",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep Tissue Massage 1hr",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Back care Massage 1hr",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.axissportstherapy.co.uk/massagepricelistscotlanduk",
+    "sourceUrls": [
+      "https://www.axissportstherapy.co.uk/",
+      "https://www.instagram.com/123axissportstherapy"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.856186,
+    "lng": -4.425533,
+    "facebook": "https://www.facebook.com/AxisSportsTherapy"
+  },
+  {
+    "id": "sometime-make-some-time-for-you-paisley",
+    "name": "SoMEtime - Make some time for You",
+    "area": "paisley",
+    "address": "40 Wellmeadow Street, Paisley PA1 2EG",
+    "services": [
+      "massage"
+    ],
+    "website": "https://sometime-makesometimeforyou.weebly.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7743 186031",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sometime-makesometimeforyou.weebly.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.844402,
+    "lng": -4.436859,
+    "facebook": "https://www.facebook.com/SoMEtimeMakeSomeTimeForYou"
+  },
+  {
+    "id": "karis-massage-therapies-paisley",
+    "name": "Karis Massage Therapies",
+    "area": "paisley",
+    "address": "25 St James' Street, Paisley PA3 2HQ",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.karistherapies.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7525 761213",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.karistherapies.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.848282,
+    "lng": -4.429137,
+    "facebook": "https://www.facebook.com/karistherapiesvivmoody"
+  },
+  {
+    "id": "just-rite-turkish-barbers-paisley",
+    "name": "Just Rite Turkish Barbers",
+    "area": "paisley",
+    "address": "7 Broomlands Street, Paisley PA1 2LS",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://justritebarbers.blogspot.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1505 367616",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Regular haircut",
+        "amount": 13,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin fade",
+        "amount": 15,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://justritebarbers.blogspot.com/p/services.html",
+    "sourceUrls": [
+      "https://justritebarbers.blogspot.com/",
+      "https://www.tiktok.com/@irksarimurat23"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.843906,
+    "lng": -4.437969,
+    "facebook": "https://www.facebook.com/justritebarbershop"
+  },
+  {
+    "id": "south-barber-paisley",
+    "name": "South Barber",
+    "area": "paisley",
+    "address": "31 Lochfield Road, Paisley PA2 7RG",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.southbarber.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7807 836273",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "South Classic Cut",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://southbarber.co.uk/",
+    "sourceUrls": [
+      "https://southbarber.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.829613,
+    "lng": -4.418349,
+    "facebook": "https://www.facebook.com/689185327770189"
+  },
+  {
+    "id": "magna-cuts-barbershop-paisley",
+    "name": "Magna Cuts Barbershop",
+    "area": "paisley",
+    "address": "98 Causeyside Street, Paisley PA1 1TX",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.magnacutsbarbershop.com/",
+    "bookingUrl": "https://nearcut.com",
+    "bookingPlatform": "nearcut",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.magnacutsbarbershop.com/",
+      "https://www.instagram.com/magnacutsbarbershop"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.839314,
+    "lng": -4.425198,
+    "facebook": "https://www.facebook.com/magnacutsbarbershop",
+    "embed": false
+  },
+  {
+    "id": "nik-makeup-artist-paisley",
+    "name": "Nik Makeup Artist",
+    "area": "paisley",
+    "address": "Unit 2, 4 Orr Square, Paisley PA1 2DJ",
+    "services": [
+      "makeup-artists"
+    ],
+    "website": "https://www.nikmakeupartist.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7470 470070",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nikmakeupartist.com/",
+      "https://www.instagram.com/nikmakeupartist"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.845272,
+    "lng": -4.428499,
+    "facebook": "https://www.facebook.com/224729644276060"
+  },
+  {
+    "id": "karla-teaz-permanent-makeup-and-beauty-clinic-paisley",
+    "name": "Karla Teaz Permanent Makeup And Beauty Clinic",
+    "area": "paisley",
+    "address": "Unit I, 175 Renfrew Road, Paisley PA3 4EF",
+    "services": [
+      "eyelash-extensions",
+      "beauty-salons"
+    ],
+    "website": "http://www.karlateaz.com/",
+    "bookingUrl": "https://booksy.com/en-gb/8416_karla-teaz-permanent-makeup-beauty-clinic_eyebrows-lashes_1683135_paisley",
+    "bookingPlatform": "booksy",
+    "phone": "+44 141 887 0222",
+    "prices": [
+      {
+        "service": "eyelash-extensions",
+        "label": "Semi Permanent Eyelash Extensions",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Facial Treatment",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Image Skin Peel 1",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Image Skin Peel 2",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.karlateaz.com/",
+    "sourceUrls": [
+      "http://www.karlateaz.com/",
+      "https://www.instagram.com/karlateazclinic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.861038,
+    "lng": -4.41305,
+    "facebook": "https://www.facebook.com/karlateaz",
+    "embed": false
+  }
+]

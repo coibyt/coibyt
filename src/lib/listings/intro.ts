@@ -106,9 +106,20 @@ const WORDS: Record<ServiceSlug, Record<Lang, [string, string]>> = {
   },
 };
 
+/** English wording of the pages about the UK. */
+const WORDS_GB: Record<ServiceSlug, [string, string]> = {
+  ripsienpidennykset: ["Book eyelash extensions", "Classic, hybrid or Russian volume lashes, or infills?"],
+  geelikynnet: ["Find a nail salon", "Gel polish, BIAB, acrylics or a manicure?"],
+  hieronta: ["Book a massage", "Swedish, deep tissue, sports or Thai massage?"],
+  kasvohoidot: ["Find a beauty salon", "A facial, waxing, threading or dermaplaning?"],
+  kampaamo: ["Find a hairdresser", "Cut and blow-dry, colour, highlights or balayage?"],
+  parturi: ["Find a barber", "Haircut, skin fade, beard trim or a hot towel shave?"],
+  meikkaus: ["Book a make-up artist", "Bridal, party or occasion make-up, or a trial?"],
+};
+
 /** `lead` is also the page's description on Google; `more` follows it on the page. */
-export function listingIntro(x: { kind: ServiceSlug; lang: Lang; place: string; city: string; name: string; fullName: string; total: number }): { lead: string; more: string } {
-  const [what, kinds] = WORDS[x.kind][x.lang];
+export function listingIntro(x: { kind: ServiceSlug; lang: Lang; place: string; city: string; name: string; fullName: string; total: number; gb?: boolean }): { lead: string; more: string } {
+  const [what, kinds] = x.gb && x.lang === "en" ? WORDS_GB[x.kind] : WORDS[x.kind][x.lang];
   const n = x.total > 1 ? x.total : null;
   if (x.lang === "fi")
     return {

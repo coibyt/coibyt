@@ -1,0 +1,303 @@
+[
+  {
+    "id": "zen-day-spa-newry",
+    "name": "Zen Day Spa",
+    "area": "newry",
+    "address": "5-9 River Street, Newry BT34 2DQ",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.zendayspa.co.uk/",
+    "bookingUrl": "https://www.phorest.com/salon/zendayspa?md=ewogICJjbGllbnRJZCIgOiBudWxsLAogICJjcmVhdGVkIiA6IDE2NDQzNTUzNjMKfQ==",
+    "bookingPlatform": "phorest",
+    "phone": "+44 28 3027 8088",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.zendayspa.co.uk/",
+      "https://www.instagram.com/zen.day.spa",
+      "https://www.tiktok.com/@zendayspa8"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.170807,
+    "lng": -6.337401,
+    "facebook": "https://www.facebook.com/zendayspanewry",
+    "embed": true
+  },
+  {
+    "id": "enhanced-aesthetics-newry",
+    "name": "Enhanced Aesthetics",
+    "area": "newry",
+    "address": "12 Bridge Street, Newry BT35 8AE",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://enhanced-aesthetics.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7393 616882",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Skin Peels",
+        "amount": 85,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Facials",
+        "amount": 60,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.enhanced-aesthetics.com/price-list",
+    "sourceUrls": [
+      "https://www.enhanced-aesthetics.com/",
+      "https://www.instagram.com/enhanced_aestheticsnewry"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.17046,
+    "lng": -6.340403,
+    "facebook": "https://www.facebook.com/EnhancedAestheticsNewry"
+  },
+  {
+    "id": "prestige-skin-clinic-newry",
+    "name": "Prestige Skin Clinic",
+    "area": "newry",
+    "address": "20 Bridge Street, Newry BT35 8AE",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "http://prestigeskinclinic.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 28 3046 3246",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://prestigeskinclinic.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.17028,
+    "lng": -6.340532,
+    "facebook": "https://www.facebook.com/PrestigeSkinClinicNi"
+  },
+  {
+    "id": "the-look-beauty-salon-newry",
+    "name": "The Look Beauty Salon",
+    "area": "newry",
+    "address": "9 Main Street, Newry BT34 5PS",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.thelookbeautysalonrathfriland.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 28 4063 2077",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thelookbeautysalonrathfriland.com/",
+      "https://www.instagram.com/thelookbeautysalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.238079,
+    "lng": -6.160229,
+    "facebook": "https://www.facebook.com/thelookbeautysalonrathfriland"
+  },
+  {
+    "id": "tranquil-waters-day-spa-newry",
+    "name": "Tranquil Waters Day Spa",
+    "area": "newry",
+    "address": "19 Bettyshill rd Ballyholland, Newry BT34 2LZ",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.tranquilwatersdayspa.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7731 461058",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://tranquilwatersdayspa.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.163578,
+    "lng": -6.310156,
+    "facebook": "https://www.facebook.com/tranquil.waters2"
+  },
+  {
+    "id": "gold-dust-newry",
+    "name": "Gold Dust",
+    "area": "newry",
+    "address": "2 Turmore Road, Newry BT34 1PJ",
+    "services": [
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.golddustbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 28 3026 6148",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Back Scratchers acrylic nails",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Thai Aromatic manicure",
+        "amount": 17,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.golddustbeauty.co.uk/pricelist.html",
+    "sourceUrls": [
+      "https://www.golddustbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.212643,
+    "lng": -6.302089,
+    "approx": true
+  },
+  {
+    "id": "cor-cosmetics-newry",
+    "name": "COR Cosmetics",
+    "area": "newry",
+    "address": "76 Forkhill Road, Newry BT35 8QY",
+    "services": [
+      "beauty-salons",
+      "makeup-artists"
+    ],
+    "website": "https://www.corcosmetics.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 28 3084 8848",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Teoxane dermaplaning glow facial",
+        "amount": 85,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://corcosmetics.co.uk/price-list/",
+    "sourceUrls": [
+      "https://corcosmetics.co.uk/",
+      "https://www.instagram.com/corcosmetics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.133415,
+    "lng": -6.37054,
+    "facebook": "https://www.facebook.com/corcosmetics"
+  },
+  {
+    "id": "bella-rosa-cottage-beauty-spa-newry",
+    "name": "Bella Rosa Cottage Beauty & Spa",
+    "area": "newry",
+    "address": "120b Dublin Road, Newry BT35 8QP",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://bellarosacottagebeautyandspa.com/",
+    "bookingUrl": "https://www.fresha.com/a/bella-rosa-cottage-beauty-spa-and-wellness-newry-120b-dublin-road-mgbrz73m",
+    "bookingPlatform": "fresha",
+    "phone": "+44 28 3016 1482",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "BIAB Builder Gel Hands",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://bellarosacottagebeautyandspa.com/beauty-treatments",
+    "sourceUrls": [
+      "https://bellarosacottagebeautyandspa.com/",
+      "https://www.instagram.com/bellarosacottage.beauty.spa"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.153812,
+    "lng": -6.339921,
+    "facebook": "https://www.facebook.com/349342398554350",
+    "embed": false
+  },
+  {
+    "id": "the-house-of-hair-beauty-newry",
+    "name": "The House of Hair & Beauty",
+    "area": "newry",
+    "address": "33-35 St Marys Street, Newry BT34 2AA",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://thehouseofhairandbeauty.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/the-house-of-hair-and-beauty-zjkkyn1t/services?lid=3104804&eid=5408952&share=true&pId=3004468",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7599 708315",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thehouseofhairandbeauty.co.uk/",
+      "https://www.instagram.com/the_house_of_hair_beauty_newry"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.171501,
+    "lng": -6.338384,
+    "facebook": "https://www.facebook.com/thehouseofhairandbeautynewry",
+    "embed": false
+  },
+  {
+    "id": "e-mo-nails-newry",
+    "name": "E-MO Nails",
+    "area": "newry",
+    "address": "11b Monaghan Street, Newry BT35 6BB",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.e-monails.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7714 749309",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.e-monails.com/",
+      "https://www.instagram.com/e_monails"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.177048,
+    "lng": -6.341408,
+    "facebook": "https://www.facebook.com/monikastrainingcentre"
+  },
+  {
+    "id": "glow-therapies-newry",
+    "name": "Glow Therapies",
+    "area": "newry",
+    "address": "50a Hill Street, Newry BT34 1JD",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.glowtherapiesni.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7340 569969",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.glowtherapiesni.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.174896,
+    "lng": -6.338386,
+    "facebook": "https://www.facebook.com/pages/Glow-Therapies/1435704346645008"
+  }
+]

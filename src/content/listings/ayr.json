@@ -1,0 +1,160 @@
+[
+  {
+    "id": "the-skin-clinic-ayr",
+    "name": "The Skin Clinic Ayr",
+    "area": "ayr",
+    "address": "40 Dalblair Road, Ayr KA7 1UL",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://theskinclinicayr.book.app/",
+    "bookingUrl": "https://www.ovatu.com?source=bookapp-site&business=the-skin-clinic-ayr",
+    "bookingPlatform": "ovatu",
+    "phone": "+44 1292 288701",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://theskinclinicayr.book.app/",
+      "https://www.instagram.com/https"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.459034,
+    "lng": -4.631825,
+    "facebook": "https://www.facebook.com/299148743277643",
+    "embed": true
+  },
+  {
+    "id": "the-artistry-ayr",
+    "name": "The Artistry",
+    "area": "ayr",
+    "address": "78 - 80 Sandgate, Ayr KA7 1BX",
+    "services": [
+      "eyelash-extensions",
+      "nail-salons"
+    ],
+    "website": "https://theartistry.book.app/",
+    "bookingUrl": "https://www.ovatu.com?source=bookapp-site&business=the-artistry-by-erin-lawrie-",
+    "bookingPlatform": "ovatu",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "One colour of builder",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "One colour of builder 1 hour",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "One colour of builder 45 minutes",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://theartistry.book.app/book-now",
+    "sourceUrls": [
+      "https://theartistry.book.app/",
+      "https://www.instagram.com/theartistrry",
+      "https://www.tiktok.com/@theartistrry"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.462463,
+    "lng": -4.634241,
+    "facebook": "https://www.facebook.com/pureaestheticsltd",
+    "embed": true
+  },
+  {
+    "id": "the-eternal-edge-ayr",
+    "name": "The Eternal Edge",
+    "area": "ayr",
+    "address": "11 Sandgate, Ayr KA7 1BG",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.loxxhairsalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1292 263018",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://loxxhairsalon.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.463593,
+    "lng": -4.632806,
+    "facebook": "https://www.facebook.com/1623180287801208"
+  },
+  {
+    "id": "mcknight-hair-lounge-ayr",
+    "name": "McKnight Hair Lounge",
+    "area": "ayr",
+    "address": "27b Alloway, Ayr KA7 4PY",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.mcknighthairlounge.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7413 047981",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mcknighthairlounge.co.uk/",
+      "https://www.instagram.com/mcknighthairlounge"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.432968,
+    "lng": -4.632875,
+    "facebook": "https://www.facebook.com/McKnight-Hair-Lounge-1535476646691868"
+  },
+  {
+    "id": "siamthai-land-ayr",
+    "name": "SiamThai.land",
+    "area": "ayr",
+    "address": "137 Main Street, Ayr KA8 8BX",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.siamthai.land/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7583 973532",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.SiamThai.land/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.468464,
+    "lng": -4.629647,
+    "facebook": "https://www.facebook.com/168528363956489"
+  },
+  {
+    "id": "forelocks-chinese-massage-ayr",
+    "name": "Forelocks Chinese Massage",
+    "area": "ayr",
+    "address": "5 Mount Oliphant Crescent, Ayr KA7 3EN",
+    "services": [
+      "massage"
+    ],
+    "website": "https://ayr-oriental-asian-massage.webnode.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7379 082851",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ayr-oriental-asian-massage.webnode.page/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.453758,
+    "lng": -4.618421
+  }
+]

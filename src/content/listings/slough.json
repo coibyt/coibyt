@@ -1,0 +1,530 @@
+[
+  {
+    "id": "nu-hair-barbers-slough",
+    "name": "Nu Hair Barbers",
+    "area": "slough",
+    "address": "47 Chalvey Road East, Slough SL1 2LN",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://www.nuhairbarbers.com/",
+    "bookingUrl": "https://nearcut.com",
+    "bookingPlatform": "nearcut",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://newhairbarbers.com/",
+      "https://www.instagram.com/nuhairbarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.506336,
+    "lng": -0.601978,
+    "facebook": "https://www.facebook.com/Nu-Hair-Barbers-180208715478284",
+    "embed": false
+  },
+  {
+    "id": "gxd-co-slough",
+    "name": "GxD Co",
+    "area": "slough",
+    "address": "2 Milner Road, Slough SL1 7PB",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.gxd-co.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1628 302969",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.gxd-co.com/",
+      "https://www.instagram.com/gxdhair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.526718,
+    "lng": -0.668345,
+    "facebook": "https://www.facebook.com/gxdhair"
+  },
+  {
+    "id": "body-beautiful-slough",
+    "name": "Body Beautiful",
+    "area": "slough",
+    "address": "100 High Street, Slough SL1 7JT",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.bodybeautifulburnham.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1628 666887",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Guinot prescriptive facial 50 min",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Detoxygene facial 50 min",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Hydradermie facial 1 hr",
+        "amount": 74,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel manicure 45 min",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Candel Massage 1 hr",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://bodybeautifulburnham.co.uk/services/",
+    "sourceUrls": [
+      "https://bodybeautifulburnham.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.535793,
+    "lng": -0.658704
+  },
+  {
+    "id": "unico-beauty-slough",
+    "name": "Unico Beauty",
+    "area": "slough",
+    "address": "45 Lewins Way, Slough SL1 5HF",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.unicobeauty.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/unico-beauty-tkrn91li/all-offer?pId=40162",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7988 067213",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.unicobeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.518932,
+    "lng": -0.637605,
+    "embed": false
+  },
+  {
+    "id": "the-cosmetic-skin-clinic-slough",
+    "name": "The Cosmetic Skin Clinic",
+    "area": "slough",
+    "address": "84 Rogers Lane, Slough SL2 4LF",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.cosmeticskinclinic.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 20 3319 3637",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Hydrafacial",
+        "amount": 230,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microneedling",
+        "amount": 155,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Oxygen Facial",
+        "amount": 195,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.cosmeticskinclinic.com/price-list/",
+    "sourceUrls": [
+      "https://www.cosmeticskinclinic.com",
+      "https://www.instagram.com/the_cosmetic_skin_clinic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.54628,
+    "lng": -0.590307,
+    "facebook": "https://www.facebook.com/TheCosmeticSkinClinic"
+  },
+  {
+    "id": "mityme-beauty-therapy-slough",
+    "name": "Mityme Beauty Therapy",
+    "area": "slough",
+    "address": "154 Trelawney Avenue, Slough SL3 8RU",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "http://www.mityme.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7931 418899",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure - No Paint - 30 Mins",
+        "amount": 22,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.mityme.co.uk/services",
+    "sourceUrls": [
+      "http://www.mityme.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.501072,
+    "lng": -0.550355
+  },
+  {
+    "id": "about-moi-slough",
+    "name": "About Moi",
+    "area": "slough",
+    "address": "21 Elmshott Lane, Slough SL1 5QS",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://about-moi.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Intensive Prescriptive Facial",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Ultra-Bright Facial",
+        "amount": 75,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Chemical peel facial",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.about-moi.com/treatments/skin-rejuvenation-treatments/",
+    "sourceUrls": [
+      "https://www.about-moi.com/",
+      "https://www.instagram.com/aboutmoihammam"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.518414,
+    "lng": -0.64492
+  },
+  {
+    "id": "true-beauty-slough",
+    "name": "True Beauty",
+    "area": "slough",
+    "address": "4 Robin parade, Beaconsfield Road, Slough SL2 3QL",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.true-beauty.co.uk/",
+    "bookingUrl": "https://www.fresha.com/a/true-beauty-farnham-common-true-beauty-slough-uk-beaconsfield-road-uu91t3l3",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1753 644222",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://true-beauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.556023,
+    "lng": -0.615144,
+    "facebook": "https://www.facebook.com/145929452245561",
+    "embed": false
+  },
+  {
+    "id": "krupa-aesthetic-slough",
+    "name": "Krupa Aesthetic",
+    "area": "slough",
+    "address": "263 Farnham Road, Slough SL2 1HA",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "http://krupaaesthetic.tilda.ws/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7904 684890",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://krupaaesthetic.tilda.ws/",
+      "https://www.instagram.com/krupa_aesthetic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.52813,
+    "lng": -0.616813,
+    "facebook": "https://www.facebook.com/krupa.aesthetic"
+  },
+  {
+    "id": "beauty-angel-slough",
+    "name": "Beauty Angel",
+    "area": "slough",
+    "address": "344 Farnham Road, Slough SL2 1BT",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://beautyangeluk.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1753 550354",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Thalgo Discovery Facial",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Illuminating Radiance Facial",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Thalgo 3 Algae Facial",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautyangeluk.com/thalgo-treatments/",
+    "sourceUrls": [
+      "https://beautyangeluk.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.52631,
+    "lng": -0.615824,
+    "facebook": "https://www.facebook.com/1778013409130515"
+  },
+  {
+    "id": "rabl-slough",
+    "name": "Rabl",
+    "area": "slough",
+    "address": "8 London Road, Slough SL3 7HG",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.aurmskin.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1753 520121",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.aurmskin.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.504936,
+    "lng": -0.5727
+  },
+  {
+    "id": "freedom-haircutters-slough",
+    "name": "Freedom Haircutters",
+    "area": "slough",
+    "address": "103 High Street, Slough SL1 7JZ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.freedomhaircuts.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1628 661711",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash & Cut",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry Hair Above Shoulder",
+        "amount": 32,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.freedomhaircuts.com/price-list",
+    "sourceUrls": [
+      "https://www.freedomhaircuts.com/",
+      "https://www.instagram.com/freedomhairdressers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.535458,
+    "lng": -0.658997,
+    "facebook": "https://www.facebook.com/freedomhairdressers"
+  },
+  {
+    "id": "siblings-afro-hair-design-slough",
+    "name": "Siblings Afro Hair Design",
+    "area": "slough",
+    "address": "69 Grays Road, Slough SL1 3QG",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.siblingshair.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1753 571711",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash Curl Activate & Cut",
+        "amount": 70,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Colour Re-touch",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Colour Full Head",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://siblingshair.com/pages/new-price-list-june-2025",
+    "sourceUrls": [
+      "https://siblingshair.com/",
+      "https://www.instagram.com/siblingsafrohairsalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.513634,
+    "lng": -0.594786,
+    "facebook": "https://www.facebook.com/Siblings-Afro-Hair-Design-158428964175790"
+  },
+  {
+    "id": "in-touch-hair-and-beauty-slough",
+    "name": "In Touch Hair And Beauty",
+    "area": "slough",
+    "address": "272 High Street, Slough SL1 1NB",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.intouchhairandbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1753 579579",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://intouchhairandbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.50732,
+    "lng": -0.586758,
+    "facebook": "https://www.facebook.com/154128751282810"
+  },
+  {
+    "id": "g-room-slough",
+    "name": "G Room",
+    "area": "slough",
+    "address": "414 Bath Road, Slough SL1 6JA",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "http://www.groomberks.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1628 290690",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://groomberks.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.520054,
+    "lng": -0.644475
+  },
+  {
+    "id": "be-you-hair-and-beauty-slough",
+    "name": "Be You Hair And Beauty",
+    "area": "slough",
+    "address": "49-51 High Street, Slough SL1 7JX",
+    "services": [
+      "hairdressers",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://beyouhairandbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1628 662851",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and styles",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash and Cut",
+        "amount": 32,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beyouhairandbeauty.co.uk/hair",
+    "sourceUrls": [
+      "https://www.beyouhairandbeauty.co.uk/",
+      "https://www.instagram.com/beyou.burnham"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.533474,
+    "lng": -0.658649,
+    "facebook": "https://www.facebook.com/beyou.burnham"
+  }
+]

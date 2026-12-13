@@ -1,0 +1,593 @@
+[
+  {
+    "id": "i-nails-express-darlington",
+    "name": "I Nails Express",
+    "area": "darlington",
+    "address": "7 Bondgate, Darlington DL3 7JA",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.inailsexpress.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1325 380009",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish",
+        "amount": 16,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://inailsexpress.co.uk/",
+    "sourceUrls": [
+      "https://inailsexpress.co.uk/",
+      "https://www.instagram.com/inailsexpress_darlington"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.526016,
+    "lng": -1.555839,
+    "facebook": "https://www.facebook.com/inailsonline"
+  },
+  {
+    "id": "why-not-nails-darlington",
+    "name": "Why Not Nails",
+    "area": "darlington",
+    "address": "14 Bondgate, Darlington DL3 7JE",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.whynotnailsdarlington.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/why-not-nails-limited-u79s0pb2/all-offer?pId=521811",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1325 485476",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.whynotnailsdarlington.co.uk/",
+      "https://www.instagram.com/whynotnailsdarlington"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.526192,
+    "lng": -1.556767,
+    "facebook": "https://www.facebook.com/WhyNotNailsDarlington",
+    "embed": false
+  },
+  {
+    "id": "u-neak-beauty-nails-darlington",
+    "name": "U-Neak Beauty & Nails",
+    "area": "darlington",
+    "address": "16, Flexspace Business Units, Lingfield Way, Darlington DL1 4QZ",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.uneakbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7479 614169",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Classic Nail Extensions",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "VIP Nail Extensions",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.uneakbeauty.com/nails",
+    "sourceUrls": [
+      "https://www.uneakbeauty.com/",
+      "https://www.instagram.com/uneakbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.52235,
+    "lng": -1.507706,
+    "facebook": "https://www.facebook.com/482520208479743"
+  },
+  {
+    "id": "elysian-darlington",
+    "name": "Elysian",
+    "area": "darlington",
+    "address": "36a Duke Street, Darlington DL3 7AQ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.elysianhairdarlington.co.uk",
+    "bookingUrl": "https://booksy.com/en-gb/dl/show-business/?businessId=39164",
+    "bookingPlatform": "booksy",
+    "phone": "+44 1325 487123",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Full Head Tint",
+        "amount": 75,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Half Head Highlights",
+        "amount": 75,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full Head Highlights",
+        "amount": 80,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://elysianhairdarlington.co.uk/prices/",
+    "sourceUrls": [
+      "https://www.elysianhairdarlington.co.uk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.525455,
+    "lng": -1.560453,
+    "facebook": "https://www.facebook.com/elysianhairdarlington",
+    "embed": false
+  },
+  {
+    "id": "morrissey-hair-salon-darlington",
+    "name": "Morrissey hair salon",
+    "area": "darlington",
+    "address": "39 Orchard Road, Darlington DL3 6HR",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://morrisseyhairsalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1325 464042",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.morrisseyhairsalon.co.uk/",
+      "https://www.instagram.com/morrisseyhairsalon",
+      "https://www.tiktok.com/@morrisseyhair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.532684,
+    "lng": -1.568623,
+    "facebook": "https://www.facebook.com/p/Morrissey-hair-salon-100028132017312"
+  },
+  {
+    "id": "xology-studio-darlington",
+    "name": "Xology Studio",
+    "area": "darlington",
+    "address": "89 W Auckland Road, Darlington DL3 0LF",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://xology.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1325 790634",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.xology.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.536785,
+    "lng": -1.578417,
+    "facebook": "https://www.facebook.com/290237374409662"
+  },
+  {
+    "id": "era-21-plus-darlington",
+    "name": "Era 21 Plus",
+    "area": "darlington",
+    "address": "25 Hollyhurst Road, Darlington DL3 6HT",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "barbers",
+      "beauty-salons"
+    ],
+    "website": "https://www.era21plus.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 17,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry",
+        "amount": 27,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Colour",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Wet Cut",
+        "amount": 17,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.era21plus.co.uk/gents-hair/",
+    "sourceUrls": [
+      "https://www.era21plus.co.uk/",
+      "https://www.instagram.com/era21plus",
+      "https://www.tiktok.com/@era21plus"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.53336,
+    "lng": -1.565515,
+    "facebook": "https://www.facebook.com/era.hairdressing"
+  },
+  {
+    "id": "hairtopia-darlington",
+    "name": "Hairtopia",
+    "area": "darlington",
+    "address": "38 Duke Street, Darlington DL3 7AQ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://www.clinic36.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1325 463836",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.clinic36.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.525528,
+    "lng": -1.56044,
+    "facebook": "https://www.facebook.com/430769130611593"
+  },
+  {
+    "id": "eden-skye-aesthetics-darlington",
+    "name": "Eden Skye Aesthetics",
+    "area": "darlington",
+    "address": "7-9 Northumberland Street, Darlington DL3 7HJ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.edenskyeaestheticsltd.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7990 653911",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.edenskyeaestheticsltd.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.52306,
+    "lng": -1.558493,
+    "facebook": "https://www.facebook.com/1794218864159896"
+  },
+  {
+    "id": "beauty-lounge-darlington",
+    "name": "Beauty Lounge",
+    "area": "darlington",
+    "address": "23 Grange Road, Darlington DL1 5NA",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.beautyloungedarlington.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=90941354-e9e7-4dd3-80eb-c5eb4278f401&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1325 469305",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "LED Illumination \"Super Facial\" - 50min",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautyloungedarlington.co.uk/treatments/led/",
+    "sourceUrls": [
+      "https://www.beautyloungedarlington.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.523113,
+    "lng": -1.557927,
+    "facebook": "https://www.facebook.com/beautyloungedarlington",
+    "embed": false
+  },
+  {
+    "id": "sorelle-beauty-darlington",
+    "name": "Sorelle Beauty",
+    "area": "darlington",
+    "address": "32 Duke Street, Darlington DL3 7AQ",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "makeup-artists"
+    ],
+    "website": "https://www.sorelleinbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1325 468000",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sorelleinbeauty.co.uk/",
+      "https://www.instagram.com/sorelleinbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.525444,
+    "lng": -1.560271,
+    "facebook": "https://www.facebook.com/sorelleinbeauty"
+  },
+  {
+    "id": "velluto-aesthetics-darlington",
+    "name": "Velluto Aesthetics",
+    "area": "darlington",
+    "address": "47 Coniscliffe Road, Darlington DL3 7EH",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.vellutoaesthetics.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7828 563944",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.vellutoaesthetics.co.uk/",
+      "https://www.instagram.com/vellutoaesthetics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.522861,
+    "lng": -1.56065,
+    "facebook": "https://www.facebook.com/VellutoAesthetics"
+  },
+  {
+    "id": "the-barn-darlington",
+    "name": "The Barn",
+    "area": "darlington",
+    "address": "2a Heathfield Park, Darlington DL2 1LN",
+    "services": [
+      "beauty-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "https://www.thebarnskinbodysoul.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7508 862106",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thebarnskinbodysoul.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.520634,
+    "lng": -1.472114,
+    "facebook": "https://www.facebook.com/172574259278522"
+  },
+  {
+    "id": "lindas-beauty-room-darlington",
+    "name": "Linda's Beauty Room",
+    "area": "darlington",
+    "address": "55a Bondgate, Darlington DL3 7JJ",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "http://lindasbeautyroom.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 21,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gelicure manicure",
+        "amount": 27,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://lindasbeautyroom.co.uk/price-list/",
+    "sourceUrls": [
+      "http://lindasbeautyroom.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.527164,
+    "lng": -1.559546,
+    "facebook": "https://www.facebook.com/756991834736299"
+  },
+  {
+    "id": "skin-tonic-wellness-spa-darlington",
+    "name": "Skin & Tonic Wellness Spa",
+    "area": "darlington",
+    "address": "37 Cockerton Green, Darlington DL3 9EG",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://skinandtonicspa.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7890 525127",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Advanced Facial 60 mins",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://skinandtonicspa.co.uk/facials/",
+    "sourceUrls": [
+      "https://skinandtonicspa.co.uk/",
+      "https://www.instagram.com/skinandtonicspadarlington"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.533733,
+    "lng": -1.580275,
+    "facebook": "https://www.facebook.com/skinandtonicdarlington"
+  },
+  {
+    "id": "lj-barbers-darlington",
+    "name": "LJ Barbers",
+    "area": "darlington",
+    "address": "26a Duke Street, Darlington DL3 7AQ",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://www.ljbarbers.co.uk/",
+    "bookingUrl": "https://secure.acuityscheduling.com/oauth2/squarespace-attached?website_id=57b5abb86b8f5b0aa6077fe7&analytics_id=275a8af6-d32f-4023-be5c-396db4c8df7c",
+    "bookingPlatform": "acuity",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ljbarbers.co.uk/",
+      "https://www.instagram.com/ljbarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.525433,
+    "lng": -1.560002,
+    "facebook": "https://www.facebook.com/Ljbarbers",
+    "embed": false
+  },
+  {
+    "id": "majors-barber-shop-darlington",
+    "name": "Majors Barber Shop",
+    "area": "darlington",
+    "address": "51 Brinkburn Road, Darlington DL3 6DX",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://www.majorsbarbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1325 352362",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.majorsbarbers.co.uk/",
+      "https://www.instagram.com/majors.barbers2004"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.536594,
+    "lng": -1.565465,
+    "facebook": "https://www.facebook.com/barbersdarlington"
+  },
+  {
+    "id": "head-quarters-darlington",
+    "name": "Head Quarters Darlington",
+    "area": "darlington",
+    "address": "20-22 West Auckland, Darlington DL3 9EP",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://head-quarters.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1325 647333",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Clipper cut",
+        "amount": 21,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Skin fade",
+        "amount": 23,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Scissor cut",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://head-quarters.co.uk/pages/pricing",
+    "sourceUrls": [
+      "https://head-quarters.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.534824,
+    "lng": -1.578417
+  },
+  {
+    "id": "perfect-sense-massage-beauty-darlington",
+    "name": "Perfect Sense Massage & Beauty",
+    "area": "darlington",
+    "address": "181 Coniscliffe Road, Darlington DL3 8DE",
+    "services": [
+      "massage"
+    ],
+    "website": "https://perfectsensemassageandbeauty.book.app/",
+    "bookingUrl": "https://www.ovatu.com?source=bookapp-site&business=perfect-sense-massage-and-beauty",
+    "bookingPlatform": "ovatu",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://perfectsensemassageandbeauty.book.app/",
+      "https://www.instagram.com/perfectsense_darlington"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.518299,
+    "lng": -1.572873,
+    "facebook": "https://www.facebook.com/perfectsensemassageandbeauty",
+    "embed": true
+  },
+  {
+    "id": "darlington-chinese-massage-darlington",
+    "name": "Darlington Chinese Massage",
+    "area": "darlington",
+    "address": "103 Bondgate, Darlington DL3 7LB",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.darlingtonchinesemassage.com/",
+    "bookingUrl": "https://www.treatwell.co.uk/places/treatment-chinese-massage/offer-type-local/in-uk/",
+    "bookingPlatform": "treatwell",
+    "phone": "+44 1325 494020",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "SWEDISH/RELAXING MASSAGE 60 mins",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.darlingtonchinesemassage.com/services-1",
+    "sourceUrls": [
+      "https://www.darlingtonchinesemassage.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.526512,
+    "lng": -1.556149,
+    "facebook": "https://www.facebook.com/103165309212415",
+    "embed": false
+  }
+]

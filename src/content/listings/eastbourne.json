@@ -1,0 +1,832 @@
+[
+  {
+    "id": "the-dolls-house-hair-beauty-boutique-eastbourne",
+    "name": "The Dolls House Hair & Beauty Boutique",
+    "area": "eastbourne",
+    "address": "9 Albert Terrace, Eastbourne BN21 1ST",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "barbers",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.dollshouseboutique.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1323 332422",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ombre",
+        "amount": 78,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Semi Permanent Colour",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Root Tint",
+        "amount": 42,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.dollshouseboutique.co.uk/services/ombre",
+    "sourceUrls": [
+      "https://www.dollshouseboutique.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.777657,
+    "lng": 0.25648
+  },
+  {
+    "id": "the-grove-experience-eastbourne",
+    "name": "The Grove Experience",
+    "area": "eastbourne",
+    "address": "64 Grove Road, Eastbourne BN21 4UH",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.groveexperience.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1323 411852",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.groveexperience.co.uk/",
+      "https://www.instagram.com/thegroveexperience"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.766941,
+    "lng": 0.278501,
+    "facebook": "https://www.facebook.com/groveexperience"
+  },
+  {
+    "id": "escape-hair-eastbourne",
+    "name": "Escape Hair",
+    "area": "eastbourne",
+    "address": "20 West Terrace, Eastbourne BN21 4QX",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.escapeeastbourne.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1323 638639",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.escapeeastbourne.com/",
+      "https://www.instagram.com/escape_eastbourne"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.768566,
+    "lng": 0.28099,
+    "facebook": "https://www.facebook.com/escapeeastbourne"
+  },
+  {
+    "id": "a-js-hair-designs-eastbourne",
+    "name": "A J's Hair Designs",
+    "area": "eastbourne",
+    "address": "8, Kent Court, Avard Crescent, Eastbourne BN20 8UE",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.ajshairdesigns.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1323 649682",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ajshairdesigns.co.uk/",
+      "https://www.instagram.com/ajshairdesigns"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.784813,
+    "lng": 0.253234,
+    "facebook": "https://www.facebook.com/ajshairdesigns"
+  },
+  {
+    "id": "profile-hair-design-eastbourne",
+    "name": "Profile Hair Design",
+    "area": "eastbourne",
+    "address": "26 Grove Road, Eastbourne BN21 4TR",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.profilehaireastbourne.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1323 728084",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.profilehaireastbourne.co.uk/",
+      "https://www.instagram.com/profilehair97"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.768242,
+    "lng": 0.279626,
+    "facebook": "https://www.facebook.com/profilehair26"
+  },
+  {
+    "id": "illicit-hair-eastbourne",
+    "name": "Illicit Hair",
+    "area": "eastbourne",
+    "address": "66 Susans Road, Eastbourne BN21 3TG",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://illicithair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1323 301313",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies Cut & Blow-dry",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow-dry",
+        "amount": 30,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.illicithair.co.uk/priceli",
+    "sourceUrls": [
+      "https://www.illicithair.co.uk/",
+      "https://www.instagram.com/illicit.hair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.770741,
+    "lng": 0.28674,
+    "facebook": "https://www.facebook.com/illicithair"
+  },
+  {
+    "id": "salon-forty-four-eastbourne",
+    "name": "Salon Forty Four",
+    "area": "eastbourne",
+    "address": "44 Seaside, Eastbourne BN22 7QJ",
+    "services": [
+      "hairdressers",
+      "beauty-salons"
+    ],
+    "website": "https://salon44eastbourne.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/cklaserclinic-n31dvoxn/all-offer?share&pId=839009",
+    "bookingPlatform": "fresha",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish 1 hr",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Bouncy Blow-Dry 45 min",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "All Over Tint 2 hr",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microneedling",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salon44eastbourne.co.uk/pricing",
+    "sourceUrls": [
+      "https://www.salon44eastbourne.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.770462,
+    "lng": 0.294398,
+    "facebook": "https://www.facebook.com/people/Salon-44/61570921498638",
+    "embed": false
+  },
+  {
+    "id": "la-vida-eastbourne",
+    "name": "La Vida Eastbourne",
+    "area": "eastbourne",
+    "address": "37 Cornfield Road, Eastbourne BN21 4QG",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.lavidahairandbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1323 727272",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lavidahairandbeauty.com/",
+      "https://www.instagram.com/lavidahairandbeautyeastbourne"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.767174,
+    "lng": 0.284688,
+    "facebook": "https://www.facebook.com/LavidaHairBeautyEastbourne"
+  },
+  {
+    "id": "coco-hair-eastbourne",
+    "name": "CoCo hair",
+    "area": "eastbourne",
+    "address": "16 The Waterfront, Sovereign Harbour, Eastbourne BN23 5UZ",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://www.cocohair.co.uk/",
+    "bookingUrl": "https://phorest.com/book/salons/cocohair",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1323 471147",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "New Guest Curly Cut – 75mins",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Redesign Curly Cut – 60 mins",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Follow Up Curly Cut – 45 mins",
+        "amount": 78,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.cocohair.co.uk/prices/",
+    "sourceUrls": [
+      "https://www.cocohair.co.uk/",
+      "https://www.instagram.com/coco.ag"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.794189,
+    "lng": 0.326699,
+    "facebook": "https://www.facebook.com/CoCoHair333",
+    "embed": true
+  },
+  {
+    "id": "nuts-hair-and-beauty-eastbourne",
+    "name": "Nuts Hair And Beauty",
+    "area": "eastbourne",
+    "address": "47 Grove Road, Eastbourne BN21 4TX",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.nutshairandbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1323 724733",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nutshairandbeauty.co.uk/",
+      "https://www.instagram.com/thebeautyretreateastbourne"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.767666,
+    "lng": 0.2789,
+    "facebook": "https://www.facebook.com/363017141377"
+  },
+  {
+    "id": "precision-eastbourne",
+    "name": "Precision",
+    "area": "eastbourne",
+    "address": "183 Victoria Drive, Eastbourne BN20 8QJ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.precisionhair.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1323 644499",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut, shampoo & set",
+        "amount": 85,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.precisionhair.uk/",
+    "sourceUrls": [
+      "https://www.precisionhair.uk/",
+      "https://www.instagram.com/precision.hair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.779774,
+    "lng": 0.255137,
+    "facebook": "https://www.facebook.com/www.Precisionhair.uk"
+  },
+  {
+    "id": "lara-hair-and-beauty-eastbourne",
+    "name": "Lara Hair and Beauty",
+    "area": "eastbourne",
+    "address": "10 Susans Road, Eastbourne BN21 3HA",
+    "services": [
+      "makeup-artists",
+      "beauty-salons"
+    ],
+    "website": "https://lara-hair-makeup.ueniweb.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7597 008804",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lara-hair-makeup.ueniweb.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.768326,
+    "lng": 0.289666,
+    "facebook": "https://www.facebook.com/settings"
+  },
+  {
+    "id": "the-colourist-eastbourne",
+    "name": "The Colourist",
+    "area": "eastbourne",
+    "address": "15A North Street, Eastbourne BN21 3HG",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.the-colourist.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7548 183062",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.the-colourist.co.uk/",
+      "https://www.instagram.com/thecolourist.studio"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.768482,
+    "lng": 0.289012,
+    "facebook": "https://www.facebook.com/thecolourist.studio"
+  },
+  {
+    "id": "the-hair-hive-eastbourne",
+    "name": "The Hair Hive",
+    "area": "eastbourne",
+    "address": "The Hair Hive, 16 Albert Parade, Eastbourne BN21 1SD",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.thehairhive.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=2c812690-899b-43d1-b165-37da52b356f7&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1323 434981",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thehairhive.co.uk/",
+      "https://www.instagram.com/_thehairhive_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.777218,
+    "lng": 0.25664,
+    "facebook": "https://www.facebook.com/thehairhiveeastbourne",
+    "embed": false
+  },
+  {
+    "id": "jasmines-beauty-salon-spa-eastbourne",
+    "name": "Jasmines Beauty Salon & Spa",
+    "area": "eastbourne",
+    "address": "12 Gildredge Road, Eastbourne BN21 4RL",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.jasminesbeauty.com/",
+    "bookingUrl": "https://www.phorest.com/salon/jasminesbeautysalonandspa",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1323 722313",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://jasminesbeauty.com/",
+      "https://www.instagram.com/jasminesbeautysalonandspa"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.768345,
+    "lng": 0.281559,
+    "facebook": "https://www.facebook.com/jasminesbeautysalonandspa",
+    "embed": true
+  },
+  {
+    "id": "dynamic-beauty-salon-eastbourne",
+    "name": "Dynamic Beauty Salon",
+    "area": "eastbourne",
+    "address": "51 Grove Road, Eastbourne BN21 4TX",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "https://dynamichairandbeautysalon.co.uk/",
+    "bookingUrl": "https://phorest.com/book/salons/dynamicbeauty",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1323 410700",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.dynamichairandbeautysalon.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.767467,
+    "lng": 0.278761,
+    "facebook": "https://www.facebook.com/153915578065651",
+    "embed": true
+  },
+  {
+    "id": "the-retreat-eastbourne",
+    "name": "The Retreat",
+    "area": "eastbourne",
+    "address": "Rockingham Place, Rockingham Place, Eastbourne BN21 1PD",
+    "services": [
+      "beauty-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "https://www.retreatclinic.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1323 722255",
+    "prices": [
+      {
+        "service": "eyelash-extensions",
+        "label": "Full set of individual lashes",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Full set of Russian lashes",
+        "amount": 84,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.retreatclinic.co.uk/eye-treatments",
+    "sourceUrls": [
+      "https://www.retreatclinic.co.uk/",
+      "https://www.instagram.com/theretreat_bn21"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.773567,
+    "lng": 0.267996,
+    "facebook": "https://www.facebook.com/theretreateastbourne"
+  },
+  {
+    "id": "bliss-spa-and-beauty-salon-eastbourne",
+    "name": "Bliss Spa and Beauty salon",
+    "area": "eastbourne",
+    "address": "15 Meads Street, Eastbourne BN20 7QY",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage",
+      "makeup-artists"
+    ],
+    "website": "https://blissspaandbeautysalon.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1323 644099",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://blissspaandbeautysalon.com/",
+      "https://www.instagram.com/blissspaandbeautysalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.756283,
+    "lng": 0.268134,
+    "facebook": "https://www.facebook.com/sheerblissmeads"
+  },
+  {
+    "id": "bodiology-sussex-eastbourne",
+    "name": "Bodiology Sussex",
+    "area": "eastbourne",
+    "address": "16 South Street, Eastbourne BN21 4XF",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.bodiologysussex.co.uk/",
+    "bookingUrl": "https://www.fresha.com/en-GB/a/bodiology-sussex-eastbourne-16-south-street-jfjplz8y/booking?allOffer=true",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1323 871462",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning Facial",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Skinbase Hydrofacial",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Skinbase Microdermabrasion",
+        "amount": 40,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://bodiologysussex.co.uk/facials",
+    "sourceUrls": [
+      "https://bodiologysussex.co.uk/",
+      "https://www.instagram.com/bodiology_sussex"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.766338,
+    "lng": 0.27959,
+    "facebook": "https://www.facebook.com/BodiologySussex",
+    "embed": false
+  },
+  {
+    "id": "anitas-beauty-works-eastbourne",
+    "name": "Anita's Beauty Works",
+    "area": "eastbourne",
+    "address": "27 Church Street, Eastbourne BN20 9HR",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage",
+      "makeup-artists"
+    ],
+    "website": "http://www.anitasbeautyworks.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1323 503530",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Discovery Facial",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Signature Marine Spa Facial",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Source Marine Hydra Strengthening Facial",
+        "amount": 57,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure with polish",
+        "amount": 27,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Full Body Spa massage (60 minutes)",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "makeup-artists",
+        "label": "Make-Up Application (45 minutes)",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.anitasbeautyworks.co.uk/services.html",
+    "sourceUrls": [
+      "http://www.anitasbeautyworks.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.799599,
+    "lng": 0.25272,
+    "facebook": "https://www.facebook.com/pages/Anitas-Beauty-Works/136235826431412"
+  },
+  {
+    "id": "scarlets-beauty-rooms-eastbourne",
+    "name": "Scarlets Beauty Rooms",
+    "area": "eastbourne",
+    "address": "381 Seaside, Eastbourne BN22 7RS",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.scarletsbeautyrooms.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1323 325973",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.scarletsbeautyrooms.com/",
+      "https://www.instagram.com/scarletsbeautyrooms"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.782143,
+    "lng": 0.302872,
+    "facebook": "https://www.facebook.com/ScarletsBeauty"
+  },
+  {
+    "id": "irresistible-skin-clinic-eastbourne",
+    "name": "Irresistible Skin Clinic",
+    "area": "eastbourne",
+    "address": "First Floor, 16 Lushington Road, Eastbourne BN21 4LL",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.irresistibleskinclinic.org/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7411 365302",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.irresistibleskinclinic.org/",
+      "https://www.instagram.com/irresistible_skin_clinic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.767067,
+    "lng": 0.283361,
+    "facebook": "https://www.facebook.com/irresistibleskinclinic"
+  },
+  {
+    "id": "status-barbers-eastbourne",
+    "name": "Status Barbers",
+    "area": "eastbourne",
+    "address": "13 Seaside Road, Eastbourne BN21 3PP",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.statusbarbers.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7427 648207",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircut",
+        "amount": 14,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 17,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Crew Cut",
+        "amount": 11,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://statusbarbers.com/",
+    "sourceUrls": [
+      "https://statusbarbers.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.767719,
+    "lng": 0.289779,
+    "facebook": "https://www.facebook.com/407047539317524"
+  },
+  {
+    "id": "jazz-barbers-eastbourne",
+    "name": "Jazz Barbers",
+    "area": "eastbourne",
+    "address": "6 Albert Parade, Eastbourne BN21 1SD",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.jazzbarbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1323 411173",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.jazzbarbers.co.uk/",
+      "https://www.instagram.com/jazzbarbersot"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.77774,
+    "lng": 0.256247,
+    "facebook": "https://www.facebook.com/profile.php?id=61555757620725"
+  },
+  {
+    "id": "male-concept-eastbourne",
+    "name": "Male Concept",
+    "area": "eastbourne",
+    "address": "Kings Drive, Eastbourne BN21 2YA",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://maleconcept.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7841 634145",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://maleconcept.com/",
+      "https://www.instagram.com/jay_holland_male_concept"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.794518,
+    "lng": 0.258453,
+    "facebook": "https://www.facebook.com/maleconcept1"
+  },
+  {
+    "id": "sunflower-beauty-massage-eastbourne",
+    "name": "Sunflower Beauty & Massage",
+    "area": "eastbourne",
+    "address": "81 Cavendish Place, Eastbourne BN21 3RR",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.sunflowerbeautymassage.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1323 730090",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sunflowerbeautymassage.shop/",
+      "https://www.instagram.com/sunflowerbeautymassage"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.770889,
+    "lng": 0.289231,
+    "facebook": "https://www.facebook.com/SunflowerBeautyMassageEastbourne"
+  },
+  {
+    "id": "mantana-therapy-eastbourne",
+    "name": "Mantana Therapy",
+    "area": "eastbourne",
+    "address": "1 Lushington Road, Eastbourne BN21 4LG",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.mantanatherapy.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7535 738573",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Thai traditional massage 60 minutes",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai deep tissue massage 60 minutes",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai aroma oil massage 60 minutes",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.mantanatherapy.co.uk/massage",
+    "sourceUrls": [
+      "https://www.mantanatherapy.co.uk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.767345,
+    "lng": 0.283745,
+    "facebook": "https://www.facebook.com/mantanatherapy"
+  }
+]

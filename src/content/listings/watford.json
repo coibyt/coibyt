@@ -1,0 +1,1004 @@
+[
+  {
+    "id": "oana-hair-studio-watford",
+    "name": "Oana Hair Studio",
+    "area": "watford",
+    "address": "58 Market Street, Watford WD18 0PY",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.oanahairstudio.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7450 243699",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.oanahairstudio.co.uk/",
+      "https://www.instagram.com/oanahairstudio"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.654167,
+    "lng": -0.399997,
+    "facebook": "https://www.facebook.com/oanahairstudio"
+  },
+  {
+    "id": "dollheads-watford",
+    "name": "Dollheads",
+    "area": "watford",
+    "address": "141a ST. Albans Road, Watford WD17 1RA",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.dollheads.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/dollheads-c6u4hnt4/all-offer?share=true&pId=12850",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1923 729460",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.dollheads.co.uk/",
+      "https://www.instagram.com/dollheadshairextensionswatford",
+      "https://www.tiktok.com/@dollheadshairextensions"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.665543,
+    "lng": -0.399261,
+    "facebook": "https://www.facebook.com/dollheadsuk",
+    "embed": false
+  },
+  {
+    "id": "artisan-watford",
+    "name": "Artisan",
+    "area": "watford",
+    "address": "150 High Street, Watford WD17 2EN",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.artisanhair.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=f759d198-1730-4ced-8e95-6bc23b50dada&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1923 249604",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and finish",
+        "amount": 54,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow dry",
+        "amount": 42,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Colour",
+        "amount": 63,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.artisanhair.co.uk/price-guide-1",
+    "sourceUrls": [
+      "https://www.artisanhair.co.uk/",
+      "https://www.instagram.com/artisanhairwatford"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.653549,
+    "lng": -0.393017,
+    "facebook": "https://www.facebook.com/511995338890393",
+    "embed": false
+  },
+  {
+    "id": "cut-glow-hair-beauty-studio-watford",
+    "name": "Cut & Glow Hair & Beauty Studio",
+    "area": "watford",
+    "address": "14 Station Approach, Watford WD19 7DT",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "eyelash-extensions",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.cutnglow.co.uk/",
+    "bookingUrl": "https://belliata.co.uk/online-booking?vi=66047",
+    "bookingPlatform": "other",
+    "phone": "+44 1923 519062",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure 30 mins",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Russian Volume Lashes 90 mins",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Individual lashes [full set] 90 mins",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Intense facial 60 mins",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Herbal facial 60 mins",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Golden glow facial 60 mins",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Full body massage 60 mins",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.cutnglow.co.uk/price-list",
+    "sourceUrls": [
+      "https://www.cutnglow.co.uk/",
+      "https://www.instagram.com/cutandglowhair_beautystudio"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.628212,
+    "lng": -0.386284,
+    "facebook": "https://www.facebook.com/p/Cut-Glow-Hair-Beauty-Studio-100057226278816",
+    "embed": false
+  },
+  {
+    "id": "lala-hair-salon-watford",
+    "name": "LALA Hair Salon",
+    "area": "watford",
+    "address": "Asda Store, Unit 7, Inside, Watford WD24 7RT",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.lalahairsalon.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=de60d40f-1354-4dc0-ae6c-045c221b3794&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1923 242211",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Regular cut",
+        "amount": 18,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://lalahairsalon.co.uk/services-pricing",
+    "sourceUrls": [
+      "https://lalahairsalon.co.uk/",
+      "https://www.instagram.com/lala_watford"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.679466,
+    "lng": -0.389939,
+    "facebook": "https://www.facebook.com/180977338435000",
+    "embed": false
+  },
+  {
+    "id": "sawasdee-therapy-watford",
+    "name": "Sawasdee Therapy",
+    "area": "watford",
+    "address": "76 Queens Road, Watford WD17 2LA",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.sawasdee-therapy.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7494 294159",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sawasdee-therapy.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.657726,
+    "lng": -0.392403
+  },
+  {
+    "id": "evolve-salon-and-wellbeing-centre-watford",
+    "name": "Evolve Salon and Wellbeing Centre",
+    "area": "watford",
+    "address": "77 Vicarage Road, Watford WD18 0EJ",
+    "services": [
+      "nail-salons",
+      "hairdressers",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "http://www.evolve-salon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1923 803103",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Shellac",
+        "amount": 29,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash, Cut & Finish",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash,Cut & Finish (crop hair)",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash,Cut & Finish",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Deep Cleansing/Firming Facial",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Back Massage – 35 min",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.evolve-salon.co.uk/",
+    "sourceUrls": [
+      "http://www.evolve-salon.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.652279,
+    "lng": -0.399991,
+    "facebook": "https://www.facebook.com/search/top"
+  },
+  {
+    "id": "absolute-health-and-beauty-watford",
+    "name": "Absolute Health and Beauty",
+    "area": "watford",
+    "address": "5 The Parade, Delta Gain, Watford WD19 5BL",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.absolutehealthandbeauty.co.uk/",
+    "bookingUrl": "https://www.fresha.com/providers/absolute-health-beauty-qxpqpxxq?pId=16516",
+    "bookingPlatform": "fresha",
+    "phone": "+44 20 8428 8811",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.absolutehealthandbeauty.co.uk/",
+      "https://www.instagram.com/absolutehealthandbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.628536,
+    "lng": -0.383235,
+    "facebook": "https://www.facebook.com/absolutehealthandbeauty",
+    "embed": false
+  },
+  {
+    "id": "aura-tan-and-beauty-watford",
+    "name": "Aura Tan and Beauty",
+    "area": "watford",
+    "address": "151 High Street, Watford WD17 2ER",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "https://www.auratanandbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1923 250905",
+    "prices": [
+      {
+        "service": "eyelash-extensions",
+        "label": "Individual Lash",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Russian Volume Lashes",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://auratanandbeauty.com/lash-bar/",
+    "sourceUrls": [
+      "https://auratanandbeauty.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.653675,
+    "lng": -0.392738,
+    "facebook": "https://www.facebook.com/100959395504050"
+  },
+  {
+    "id": "rainbows-dreams-beauty-watford",
+    "name": "Rainbows & Dreams Beauty",
+    "area": "watford",
+    "address": "97 North Approach, Watford WD25 0EL",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.rainbowsanddreamsbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1923 330549",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "B - Calm Intensive CareFacial (1 hour)",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Expert Lab AOX Facial (1 hour)",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Skin Zen Rose and Honey Facial (1 hour)",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Hands (1 hr)",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder Gel Hands (1 hr 30 mins)",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Stress Relief Massage (1 hr)",
+        "amount": 56,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://rainbowsanddreamsbeauty.co.uk/services/",
+    "sourceUrls": [
+      "https://rainbowsanddreamsbeauty.co.uk/",
+      "https://www.instagram.com/rainbowsanddreams"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.69104,
+    "lng": -0.401973,
+    "facebook": "https://www.facebook.com/rainbowsanddreamsbeauty"
+  },
+  {
+    "id": "beauty-by-virginia-watford",
+    "name": "Beauty By Virginia",
+    "area": "watford",
+    "address": "93 Coates Way, Watford WD25 9NX",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.beautybyvirginia.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7771 737422",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "BACK MASSAGE 1/2hr",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautybyvirginia.co.uk/",
+    "sourceUrls": [
+      "https://beautybyvirginia.co.uk/",
+      "https://www.instagram.com/virginiaha70"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.695156,
+    "lng": -0.380167,
+    "facebook": "https://www.facebook.com/223736387791497"
+  },
+  {
+    "id": "ud-salon-watford",
+    "name": "UD Salon",
+    "area": "watford",
+    "address": "160 Cassiobury Drive, Watford WD17 3AJ",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.ud-salon.com",
+    "bookingUrl": "https://www.fresha.com/providers/u-d-hair-beauty-lounge-lv56tlhe?pId=396247",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1923 225982",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ud-salon.com/",
+      "https://www.instagram.com/udsalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.666138,
+    "lng": -0.416605,
+    "facebook": "https://www.facebook.com/UDSALON",
+    "embed": false
+  },
+  {
+    "id": "annas-aesthetics-and-beauty-watford",
+    "name": "Anna's Aesthetics and Beauty",
+    "area": "watford",
+    "address": "312 Whippendell Road, Watford WD18 7PD",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.annasaestheticsandbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1923 464596",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Deep Tissue Massage (1 hr)",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://annasaestheticsandbeauty.co.uk/services/massage",
+    "sourceUrls": [
+      "https://annasaestheticsandbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.650616,
+    "lng": -0.412423,
+    "facebook": "https://www.facebook.com/2361536780725517"
+  },
+  {
+    "id": "kohinoor-beauty-watford",
+    "name": "Kohinoor Beauty",
+    "area": "watford",
+    "address": "185 St Albans Road, Watford WD24 5BD",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "http://kohinoorbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1923 372085",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://kohinoorbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.669056,
+    "lng": -0.397919,
+    "facebook": "https://www.facebook.com/kohinoorbeautywatford"
+  },
+  {
+    "id": "splendor-beauty-lounge-watford",
+    "name": "Splendor Beauty Lounge",
+    "area": "watford",
+    "address": "6 Clarendon Road, Watford WD17 1DY",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.splendorbeautylounge.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7472 954939",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://splendorbeautylounge.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.656944,
+    "lng": -0.397629,
+    "facebook": "https://www.facebook.com/179709899416224"
+  },
+  {
+    "id": "cyb-skin-clinic-watford",
+    "name": "Cyb Skin Clinic",
+    "area": "watford",
+    "address": "172 Bushey Mill Lane, Watford WD24 7PB",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "http://createyourbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1923 804445",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://createyourwellness.co.uk/",
+      "https://www.instagram.com/createyourwellness.co.uk",
+      "https://www.tiktok.com/@naturalhealthcoach"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.673679,
+    "lng": -0.386549,
+    "facebook": "https://www.facebook.com/CreateYourWellnessUK"
+  },
+  {
+    "id": "sequoia-spa-at-the-grove-watford",
+    "name": "Sequoia Spa at The Grove",
+    "area": "watford",
+    "address": "Chandler's Cross, Watford WD3 4TG",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.thegrove.co.uk/spa/",
+    "bookingUrl": "https://booking.thegrove.co.uk/en/thegrove/home?currency=GBP",
+    "bookingPlatform": "other",
+    "phone": "+44 1923 294294",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thegrove.co.uk/spa/",
+      "https://www.instagram.com/thegrovehotel",
+      "https://www.tiktok.com/@thegrovehotel"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.677296,
+    "lng": -0.439,
+    "embed": true
+  },
+  {
+    "id": "three-roses-spa-watford",
+    "name": "Three Roses Spa",
+    "area": "watford",
+    "address": "Heron Place, Colnebank Drive, Watford WD18 0LQ",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "hairdressers",
+      "massage"
+    ],
+    "website": "https://www.threerosesspa.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1923 607005",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Rough Dry",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry Short",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.threerosesspa.com/hair",
+    "sourceUrls": [
+      "https://www.threerosesspa.com/",
+      "https://www.instagram.com/threerosesspa",
+      "https://www.tiktok.com/@threerosesspa"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.645958,
+    "lng": -0.404533,
+    "facebook": "https://www.facebook.com/profile.php?id=100091107670249"
+  },
+  {
+    "id": "the-barbers-yard-watford",
+    "name": "The Barbers Yard",
+    "area": "watford",
+    "address": "32 Villiers Road, Watford WD19 4AH",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.thebarbersyard.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Clipper Cut",
+        "amount": 16,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thebarbersyard.com/services",
+    "sourceUrls": [
+      "https://www.thebarbersyard.com/",
+      "https://www.instagram.com/thebarbersyard"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.645222,
+    "lng": -0.381064,
+    "facebook": "https://www.facebook.com/thebarbersyard"
+  },
+  {
+    "id": "mustachios-barber-shop-watford",
+    "name": "Mustachios Barber Shop",
+    "area": "watford",
+    "address": "WD, 4 Market Street, Watford WD18 0PD",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.mustachiosbarbershop.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7749 440548",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mustachiosbarbershop.co.uk/",
+      "https://www.instagram.com/mustachiosbarbershop"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.655334,
+    "lng": -0.397388,
+    "facebook": "https://www.facebook.com/mustachiosbarbershop.uk"
+  },
+  {
+    "id": "headhunters-watford",
+    "name": "Headhunters Watford",
+    "area": "watford",
+    "address": "160 High Street, Watford WD17 2EG",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.headhuntersuk.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Men's Haircut",
+        "amount": 14,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade Haircut",
+        "amount": 16,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.headhuntersuk.com/price-list.html",
+    "sourceUrls": [
+      "https://www.headhuntersuk.com/",
+      "https://www.instagram.com/embed.js"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.653362,
+    "lng": -0.39265,
+    "facebook": "https://www.facebook.com/headhuntersbarbers"
+  },
+  {
+    "id": "majestic-gentlemen-barbers-watford",
+    "name": "Majestic Gentlemen Barbers",
+    "area": "watford",
+    "address": "53 Queen's Road, Watford WD17 2QN",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://majesticgentlemen.com/contact/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1923 597128",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Skin fade or Taper",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Haircut",
+        "amount": 19,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Scissor Cut",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://majesticgentlemen.com/services",
+    "sourceUrls": [
+      "https://majesticgentlemen.com/contact"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.656368,
+    "lng": -0.393094,
+    "facebook": "https://www.facebook.com/103222788819834"
+  },
+  {
+    "id": "mentality-barbershop-watford",
+    "name": "Mentality barbershop",
+    "area": "watford",
+    "address": "Watford House Lane, Watford WD17 1BJ",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.mentalitybarbershop.co.uk/",
+    "bookingUrl": "https://booksy.com/en-gb/24797_mentality-barbershop_barber_240733_watford?do=invite&_branch_match_id=1293249459011993728&utm_medium=merchant_customer_invite&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXT07J0UvKz88urtRLzs%2FV9%2Fcxzo7MSsk0dkoCAJzQDv0iAAAA",
+    "bookingPlatform": "booksy",
+    "phone": "+44 7478 958843",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mentalitybarbershop.co.uk/",
+      "https://www.instagram.com/mentality_barbershop_luca"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.657761,
+    "lng": -0.398134,
+    "facebook": "https://www.facebook.com/mentalitybarbershop",
+    "embed": false
+  },
+  {
+    "id": "watford-sports-massage-and-injury-studio-watford",
+    "name": "Watford Sports Massage And Injury Studio",
+    "area": "watford",
+    "address": "18 Bovingdon Crescent, Watford WD25 9RA",
+    "services": [
+      "massage"
+    ],
+    "website": "https://watfordinjuryclinic.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7749 119688",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://WatfordInjuryClinic.co.uk/",
+      "https://www.instagram.com/WatfordInjuryClinic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.689934,
+    "lng": -0.381352,
+    "facebook": "https://www.facebook.com/WatfordInjuryClinic"
+  },
+  {
+    "id": "seneb-therapies-watford",
+    "name": "Seneb Therapies",
+    "area": "watford",
+    "address": "Eclipse House, 20 Sandown Road, Watford WD24 7AE",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.senebtherapies.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7470 307092",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Massage - 60 mins",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep Tissue Massage - 60 mins",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Akwaterra Massage - 1hr",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Million Dollar Facial - 1hr 10mins",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Million Dollar Dermaplane Treatment - 45 mins",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://senebtherapies.co.uk/",
+    "sourceUrls": [
+      "https://senebtherapies.co.uk/",
+      "https://www.instagram.com/senebtherapies"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.675404,
+    "lng": -0.391112,
+    "facebook": "https://www.facebook.com/senebtherapies"
+  },
+  {
+    "id": "the-massage-company-watford",
+    "name": "The Massage Company",
+    "area": "watford",
+    "address": "Unit 315-317 Harlequin, 15-17 Queen's Road, Watford WD17 2LH",
+    "services": [
+      "massage"
+    ],
+    "website": "https://watford.massagecompany.co.uk/",
+    "bookingUrl": "https://book.massagecompany.co.uk/webstoreNew/services/2f3cf555-f265-400e-88ed-fbf12e1143c8",
+    "bookingPlatform": "other",
+    "phone": "+44 1923 987600",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://watford.massagecompany.co.uk/",
+      "https://www.instagram.com/themassagecompany",
+      "https://www.tiktok.com/@massagecompany.co.uk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.654964,
+    "lng": -0.393557,
+    "facebook": "https://www.facebook.com/themassagecompanywatford",
+    "embed": false
+  },
+  {
+    "id": "thai-time-massage-watford",
+    "name": "Thai Time Massage",
+    "area": "watford",
+    "address": "125 Greenfield Avenue, Watford WD19 5DG",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.thai-time-massage.org/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7444 639654",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thai-time-massage.org/",
+      "https://www.instagram.com/paine_pat"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.63118,
+    "lng": -0.383157,
+    "facebook": "https://www.facebook.com/profile.php?id=61575795766964"
+  },
+  {
+    "id": "magic-nail-bar-watford",
+    "name": "Magic Nail Bar",
+    "area": "watford",
+    "address": "76a High Street, Watford WD17 2BP",
+    "services": [
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.magicnailbar.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1923 545068",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Express / Dry Manicure",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 26,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Dry / Express Manicure with Gel",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://magicnailbar.co.uk/pricelist",
+    "sourceUrls": [
+      "https://magicnailbar.co.uk/",
+      "https://www.instagram.com/skiniqclinic.watford",
+      "https://www.tiktok.com/@skiniqclinic.watford"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.655411,
+    "lng": -0.396444,
+    "facebook": "https://www.facebook.com/Skiniqcinic.watford"
+  },
+  {
+    "id": "gloss-bar-watford",
+    "name": "Gloss Bar",
+    "area": "watford",
+    "address": "24 King Street, Watford WD18 0BP",
+    "services": [
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.glossbar.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1923 804404",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.glossbar.co.uk/",
+      "https://www.instagram.com/glossbar"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.653427,
+    "lng": -0.39528,
+    "facebook": "https://www.facebook.com/GlossBar"
+  },
+  {
+    "id": "makeup-by-leena-watford",
+    "name": "MakeUp by Leena",
+    "area": "watford",
+    "address": "Prestwick Road, Watford WD19 6UJ",
+    "services": [
+      "makeup-artists"
+    ],
+    "website": "https://www.makeupbyleena.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7985 245968",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://makeupbyleena.com/",
+      "https://www.instagram.com/leenamua"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.618419,
+    "lng": -0.397898,
+    "approx": true
+  }
+]

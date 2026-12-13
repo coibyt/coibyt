@@ -1,0 +1,459 @@
+[
+  {
+    "id": "inspire-hair-dunfermline",
+    "name": "Inspire Hair",
+    "area": "dunfermline",
+    "address": "9 Dickson Street, Dunfermline KY12 7SL",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://inspirehair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7731 456861",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://Inspirehair.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.06274,
+    "lng": -3.459519,
+    "facebook": "https://www.facebook.com/InspireHair-by-Claire-Rae-1557947714474305"
+  },
+  {
+    "id": "bespoke-colour-house-dunfermline",
+    "name": "Bespoke Colour House",
+    "area": "dunfermline",
+    "address": "13 New Row, Dunfermline KY12 7EA",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.bespokecolourhouse.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=429112c1-3d3f-4f44-9d75-8d0474ae3992&tab=contact",
+    "bookingPlatform": "other",
+    "phone": "+44 1383 223410",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.bespokecolourhouse.co.uk/",
+      "https://www.instagram.com/bespoke_colour_house",
+      "https://www.tiktok.com/@bespokecolourhouse"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.071064,
+    "lng": -3.458667,
+    "facebook": "https://www.facebook.com/bespokehairsalondunfermline",
+    "embed": false
+  },
+  {
+    "id": "dare-hairdressing-dunfermline",
+    "name": "Dare Hairdressing",
+    "area": "dunfermline",
+    "address": "155 Linburn Road, Dunfermline KY11 4FB",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://dare-hairdressing.vercel.app/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=2962803f-b281-4a0a-9ce0-a8b4cd32aa29&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1383 625515",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://dare-hairdressing.vercel.app/",
+      "https://www.instagram.com/dare_hairdressing"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.069233,
+    "lng": -3.417382,
+    "facebook": "https://www.facebook.com/DareHairdressing",
+    "embed": false
+  },
+  {
+    "id": "kruz-hair-beauty-dunfermline",
+    "name": "Kruz Hair & Beauty",
+    "area": "dunfermline",
+    "address": "10 Bonnar Street, Dunfermline KY12 7JQ",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "makeup-artists"
+    ],
+    "website": "https://www.kruzhairbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1383 722217",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Shellac 14 day gel polish",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB (builder gel)",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB overlay with colour",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "makeup-artists",
+        "label": "Bride makeup",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kruzhairbeauty.co.uk/beauty-services",
+    "sourceUrls": [
+      "https://www.kruzhairbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.0718,
+    "lng": -3.458967,
+    "facebook": "https://www.facebook.com/KruzHair"
+  },
+  {
+    "id": "hair13a-hair-colour-dunfermline",
+    "name": "Hair13a hair colour",
+    "area": "dunfermline",
+    "address": "13a Carnegie Drive, Dunfermline KY12 7AN",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.hair13.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1383 733355",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hair13.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.072845,
+    "lng": -3.463065,
+    "facebook": "https://www.facebook.com/102088205697667"
+  },
+  {
+    "id": "sanctuary-hair-and-beauty-dunfermline",
+    "name": "Sanctuary Hair and Beauty",
+    "area": "dunfermline",
+    "address": "50 Hospital Hill, Dunfermline KY11 3AT",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "http://www.sanctuaryhairandnails.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1383 736868",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies Cut & Blow Dry",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies Restyle",
+        "amount": 53,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Dry Cut",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.sanctuaryhairandnails.com/hair.html",
+    "sourceUrls": [
+      "http://www.sanctuaryhairandnails.com/",
+      "https://www.instagram.com/sanctuaryhairandbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.06229,
+    "lng": -3.447368,
+    "facebook": "https://www.facebook.com/Sanctuaryhairandnails"
+  },
+  {
+    "id": "extended-by-erika-dunfermline",
+    "name": "Extended by Erika",
+    "area": "dunfermline",
+    "address": "Hillend Industrial Estate, 10c Ridge Way, Dunfermline KY11 9JN",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://exendedbyerika.book.app/book-now",
+    "bookingUrl": "https://www.ovatu.com?source=bookapp-site&business=extended-by-erika",
+    "bookingPlatform": "ovatu",
+    "phone": "+44 7896 782602",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://exendedbyerika.book.app/book-now"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.042179,
+    "lng": -3.356674,
+    "facebook": "https://www.facebook.com/393274744817974",
+    "embed": true
+  },
+  {
+    "id": "barber-station-dunfermline",
+    "name": "Barber-Station",
+    "area": "dunfermline",
+    "address": "45 Bruce Street, Dunfermline KY12 7AG",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://barber-station.co.uk/",
+    "bookingUrl": "https://barberstation.setmore.com/",
+    "bookingPlatform": "setmore",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.barber-station.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.072536,
+    "lng": -3.464134,
+    "facebook": "https://www.facebook.com/barberstationdunfermline",
+    "embed": true
+  },
+  {
+    "id": "jasmine-thai-herbal-and-spa-dunfermline",
+    "name": "Jasmine Thai Herbal and Spa",
+    "area": "dunfermline",
+    "address": "First Floor, 35 Queen Anne Street, Dunfermline KY12 7BA",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://jasminethaiherbalspa.co.uk/",
+    "bookingUrl": "https://jasminethaiherbalspa.simplybook.it/v2/",
+    "bookingPlatform": "other",
+    "phone": "+44 1383 747999",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://jasminethaiherbalspa.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.071869,
+    "lng": -3.461645,
+    "facebook": "https://www.facebook.com/JasmineThaiHerbalSpa",
+    "embed": true
+  },
+  {
+    "id": "fitmass-sports-massage-therapy-dunfermline",
+    "name": "Fitmass Sports Massage Therapy",
+    "area": "dunfermline",
+    "address": "34 Gallowhill Road, Dunfermline KY13 8RA",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.fitmasstherapies.co.uk/",
+    "bookingUrl": "https://fitmass-sport-massage-and-remedial-therapies.square.site/",
+    "bookingPlatform": "square",
+    "phone": "+44 7369 265506",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.fitmasstherapies.co.uk/",
+      "https://www.instagram.com/fitmass_sportsmassage"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.214729,
+    "lng": -3.429976,
+    "approx": true,
+    "facebook": "https://www.facebook.com/fitmasstherapies",
+    "embed": true
+  },
+  {
+    "id": "sports-remedial-massage-therapy-spinewell-dunfermline",
+    "name": "Sports & Remedial Massage Therapy Spinewell",
+    "area": "dunfermline",
+    "address": "54 Pilmuir Street, Dunfermline KY12 0QG",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.spinewell.co.uk/",
+    "bookingUrl": "https://www.fresha.com/a/spinewell-remedial-and-sports-massage-therapy-in-dunfermline-dunfermline-54-pilmuir-street-wv6b5ciw?pId=1464187",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7851 861078",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.massage-treatment.co.uk/",
+      "https://www.instagram.com/spinewell_massage_therapy"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.074848,
+    "lng": -3.46117,
+    "facebook": "https://www.facebook.com/spinewellmassage",
+    "embed": false
+  },
+  {
+    "id": "clarity-house-dunfermline",
+    "name": "Clarity House",
+    "area": "dunfermline",
+    "address": "29 Canmore Street, Dunfermline KY12 7NU",
+    "services": [
+      "massage",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.clarityhouse.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1383 735529",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.clarityhouse.co.uk/",
+      "https://www.instagram.com/clarity_house"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.070202,
+    "lng": -3.459116,
+    "facebook": "https://www.facebook.com/317171319850"
+  },
+  {
+    "id": "find-wax-bar-beauty-dunfermline",
+    "name": "Find Wax Bar & Beauty",
+    "area": "dunfermline",
+    "address": "2C, The Linen Quarter, Winterthur Lane, Dunfermline KY12 9FY",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.findwaxbarandbeauty.com/",
+    "bookingUrl": "https://bookings.gettimely.com/findwaxbarandbeauty1/book",
+    "bookingPlatform": "timely",
+    "phone": "+44 1383 607112",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel Fingers 45mins",
+        "amount": 29,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB Builder Gel",
+        "amount": 37,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.findwaxbarandbeauty.com/nails",
+    "sourceUrls": [
+      "https://www.findwaxbarandbeauty.com/",
+      "https://www.instagram.com/findwaxbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.073811,
+    "lng": -3.461976,
+    "facebook": "https://www.facebook.com/profile.php?id=100064049411772",
+    "embed": true
+  },
+  {
+    "id": "kirat-beauty-studio-dunfermline",
+    "name": "Kirat Beauty Studio",
+    "area": "dunfermline",
+    "address": "13B Carnegie Drive, Dunfermline KY12 7AN",
+    "services": [
+      "beauty-salons",
+      "hairdressers",
+      "massage"
+    ],
+    "website": "https://www.kiratbeautystudio.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7859 712938",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kiratbeautystudio.co.uk/",
+      "https://www.instagram.com/kiratbeautystudio"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.072788,
+    "lng": -3.463088,
+    "facebook": "https://www.facebook.com/kiratbeautystudio"
+  },
+  {
+    "id": "moonlight-beauty-dunfermline",
+    "name": "Moonlight Beauty",
+    "area": "dunfermline",
+    "address": "195 Queensferry Road, Dunfermline KY11 2JH",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://moonlightbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Purles - Sushi Ceremony (Facial) 55",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Innoaesthetics XeroSkin Peel 40",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://moonlightbeauty.co.uk/price-list",
+    "sourceUrls": [
+      "https://moonlightbeauty.co.uk/",
+      "https://www.instagram.com/moonlightbeauty.uk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.043156,
+    "lng": -3.424744,
+    "facebook": "https://www.facebook.com/profile.php?id=61575806497610"
+  },
+  {
+    "id": "km-nail-art-dunfermline",
+    "name": "KM Nail Art",
+    "area": "dunfermline",
+    "address": "Unit 21A, Dunfermline Business Centre, Izatt Avenue, Dunfermline KY11 3BZ",
+    "services": [
+      "nail-salons",
+      "eyelash-extensions",
+      "beauty-salons"
+    ],
+    "website": "https://www.jobeautyandacademy.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7736 324103",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.jobeautyandacademy.co.uk/",
+      "https://www.instagram.com/jobeautyandacademy"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.060448,
+    "lng": -3.446695,
+    "facebook": "https://www.facebook.com/Jobeautyandacademy"
+  }
+]

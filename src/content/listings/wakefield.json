@@ -1,0 +1,848 @@
+[
+  {
+    "id": "the-guinot-salon-wakefield",
+    "name": "The Guinot Salon Wakefield",
+    "area": "wakefield",
+    "address": "71 Bradford Road, Wakefield WF3 2JF",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "http://www.guinotwakefield.co.uk/",
+    "bookingUrl": "http://www.phorest.com/salon/guinotwakefield",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1924 872424",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Facials",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express manicure",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 38,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.guinotwakefield.guinot.com/pricing.html",
+    "sourceUrls": [
+      "https://www.guinotwakefield.guinot.com/",
+      "https://www.instagram.com/guinotwakefield"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.721397,
+    "lng": -1.543957,
+    "facebook": "https://www.facebook.com/TheOrangeryBeautySalon",
+    "embed": true
+  },
+  {
+    "id": "the-beauty-rooms-wakefield",
+    "name": "The Beauty Rooms",
+    "area": "wakefield",
+    "address": "22 Gills Yard, Wakefield WF1 3BZ",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.thebeautyrooms-mint.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1924 291547",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Builder gel",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Signature gel manicure",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Nail extensions gelbond",
+        "amount": 46.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thebeautyrooms-mint.co.uk/treatments/mint-nail-menu/",
+    "sourceUrls": [
+      "https://www.thebeautyrooms-mint.co.uk/",
+      "https://www.instagram.com/mintnailandbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.68449,
+    "lng": -1.500476,
+    "facebook": "https://www.facebook.com/508110512683584"
+  },
+  {
+    "id": "1st-aesthetics-wakefield",
+    "name": "1st Aesthetics",
+    "area": "wakefield",
+    "address": "81 Northgate, Wakefield WF1 3BX",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.1staestheticswakefield.co.uk/",
+    "bookingUrl": "https://booksy.com/en-gb/72243_1st-aesthetics_aesthetic-medicine_1494632_wakefield?do=invite&_branch_match_id=1210530003774174355&utm_medium=merchant_customer_invite&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXT07J0UvKz88urtRLzs%2FVN%2FEw94nM9Y9KrkwCAHgnPZ4iAAAA",
+    "bookingPlatform": "booksy",
+    "phone": "+44 1924 682668",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://1staesthetic.co.uk/",
+      "https://www.instagram.com/1staestheticswakefield",
+      "https://www.tiktok.com/@1staesthetics_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.685505,
+    "lng": -1.500538,
+    "facebook": "https://www.facebook.com/1staestheticswakefield",
+    "embed": false
+  },
+  {
+    "id": "the-mulberry-house-beauty-salon-wakefield",
+    "name": "The Mulberry House Beauty Salon",
+    "area": "wakefield",
+    "address": "Stanley, Wakefield WF3 4PN",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.themulberryhouse.co.uk",
+    "bookingUrl": "https://l.fresha.com/3b3fv7bcj",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1924 724004",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "ESPA – Inner Calm Facial – (60 mins)",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Nail Extensions",
+        "amount": 44.5,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Manicure",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure with Polish",
+        "amount": 28,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.themulberryhouse.co.uk/treatment-price-list/",
+    "sourceUrls": [
+      "https://www.themulberryhouse.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.714599,
+    "lng": -1.484259,
+    "approx": true,
+    "facebook": "https://www.facebook.com/1744663342438452",
+    "embed": false
+  },
+  {
+    "id": "beauty-naturale-aesthetics-wakefield",
+    "name": "Beauty Naturale Aesthetics",
+    "area": "wakefield",
+    "address": "136 Westgate, Wakefield WF2 9SR",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.beautynaturaleaesthetics.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 113 873 0095",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautynaturaleaesthetics.com/",
+      "https://www.instagram.com/beautynaturaleaesthetics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.681149,
+    "lng": -1.506077,
+    "facebook": "https://www.facebook.com/beautynaturale.uk"
+  },
+  {
+    "id": "just-beautiful-wakefield",
+    "name": "Just Beautiful",
+    "area": "wakefield",
+    "address": "200 Old Road, Wakefield WF4 4RL",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.justbeautifulyorkshire.com/",
+    "bookingUrl": "https://bookings.gettimely.com/justbeautiful/bb/book",
+    "bookingPlatform": "timely",
+    "phone": "+44 7919 384389",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.justbeautifulyorkshire.com/",
+      "https://www.instagram.com/justbeautifulyorkshire"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.64418,
+    "lng": -1.616455,
+    "facebook": "https://www.facebook.com/justbeautifulyorkshire",
+    "embed": true
+  },
+  {
+    "id": "springfield-beauty-clinic-wakefield",
+    "name": "Springfield Beauty Clinic",
+    "area": "wakefield",
+    "address": "32 Queen Street, Wakefield WF1 1LE",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.beautysalonwakefield.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1924 360958",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Skin Tightening Facial",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Hydra renew facial with LED",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Traditional Facial",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautysalonwakefield.co.uk/treatments/facials/",
+    "sourceUrls": [
+      "https://beautysalonwakefield.co.uk/",
+      "https://www.instagram.com/springfield_beauty_clinic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.681149,
+    "lng": -1.499599,
+    "facebook": "https://www.facebook.com/SpringfieldBeautySalon"
+  },
+  {
+    "id": "embellish-beauty-wakefield",
+    "name": "Embellish Beauty",
+    "area": "wakefield",
+    "address": "40 Rook's Nest Road, Wakefield WF1 3DX",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "http://www.embellishbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7837 833554",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Tropic Lift /hydration Facial",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Hydra Six Step Facial",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Essential Manicure",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Bottle Manicure",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.embellishbeauty.co.uk/pricelist/basicpricelist/",
+    "sourceUrls": [
+      "http://www.embellishbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.708904,
+    "lng": -1.496692,
+    "facebook": "https://www.facebook.com/503280806362460"
+  },
+  {
+    "id": "chill-beauty-wakefield",
+    "name": "Chill Beauty",
+    "area": "wakefield",
+    "address": "The Old Co-op Bldg, Co-Operative Street, Wakefield WF3 3NQ",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.chillbeauty.co.uk/",
+    "bookingUrl": "https://www.fresha.com/store/chill-beauty-online-store-vcensj6y",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1924 873000",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://chillbeauty.co.uk/",
+      "https://www.instagram.com/chillbeautywakefield"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.730019,
+    "lng": -1.497796,
+    "facebook": "https://www.facebook.com/Chillbeautywakefield",
+    "embed": false
+  },
+  {
+    "id": "lasting-beauty-wakefield",
+    "name": "Lasting Beauty Wakefield",
+    "area": "wakefield",
+    "address": "Unit 5, Lakeside Calder Island Way, Wakefield WF2 7AW",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "https://www.lastingbeautyltd.co.uk/",
+    "bookingUrl": "https://phorest.com/book/salons/lastingbeautywakefieldltd",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1924 365758",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel Manicure",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic / Builder Gel Overlay",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://lastingbeautyltd.co.uk/beauty/",
+    "sourceUrls": [
+      "https://lastingbeautyltd.co.uk/",
+      "https://www.instagram.com/lasting_beauty_wakefield"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.663452,
+    "lng": -1.502643,
+    "facebook": "https://www.facebook.com/lastingbeautywakefield",
+    "embed": true
+  },
+  {
+    "id": "silkwood-treatment-rooms-wakefield",
+    "name": "Silkwood Treatment Rooms",
+    "area": "wakefield",
+    "address": "8 Flanshaw Way, Wakefield WF2 9LP",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "http://silkwoodtreatmentrooms.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7921 809316",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://silkwoodtreatmentrooms.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.685955,
+    "lng": -1.5413,
+    "facebook": "https://www.facebook.com/812800005442058"
+  },
+  {
+    "id": "david-charles-hair-and-beauty-wakefield",
+    "name": "David Charles Hair and Beauty",
+    "area": "wakefield",
+    "address": "29 Bradford Road, Wakefield WF3 1RG",
+    "services": [
+      "hairdressers",
+      "nail-salons"
+    ],
+    "website": "https://davidcharlessalons.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 113 252 3588",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies Cut & Finish",
+        "amount": 56.75,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry & Style",
+        "amount": 31.5,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Bouncy Blowdry",
+        "amount": 40,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://davidcharlessalons.co.uk/hair-1",
+    "sourceUrls": [
+      "https://davidcharlessalons.co.uk/",
+      "https://www.instagram.com/davidcharleshb",
+      "https://www.tiktok.com/@davidcharleshb"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.730282,
+    "lng": -1.569306,
+    "facebook": "https://www.facebook.com/DavidCharlesHB"
+  },
+  {
+    "id": "pure-salon-wakefield",
+    "name": "Pure Salon",
+    "area": "wakefield",
+    "address": "1b Painthorpe Lane, Wakefield WF4 3JU",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://www.puresalonwakefield.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7974 089669",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Dry Cut",
+        "amount": 22.5,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 24,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut and Blow Dry",
+        "amount": 35.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://puresalonwakefield.co.uk/hair/",
+    "sourceUrls": [
+      "http://puresalonwakefield.co.uk/",
+      "https://www.instagram.com/creativeteampuresalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.633289,
+    "lng": -1.519964,
+    "facebook": "https://www.facebook.com/creativeteampuresalon"
+  },
+  {
+    "id": "pinx-hairdressing-wakefield",
+    "name": "Pinx Hairdressing",
+    "area": "wakefield",
+    "address": "The Roundhouse, 8 Queen Street, Wakefield WF4 6LP",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://pinxhairdressing.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Colour Melt",
+        "amount": 48,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.pinxhairdressing.com/services",
+    "sourceUrls": [
+      "https://www.pinxhairdressing.com/",
+      "https://www.tiktok.com/@pinxhairdressing"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.659718,
+    "lng": -1.555131,
+    "facebook": "https://www.facebook.com/pinx.hairdressing"
+  },
+  {
+    "id": "philips-hair-salons-wakefield",
+    "name": "Philips Hair Salons",
+    "area": "wakefield",
+    "address": "39 Standbridge Lane, Wakefield WF2 7EE",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.philipshairsalons.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1924 258721",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.philipshairsalons.co.uk/",
+      "https://www.instagram.com/philipshairsalons"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.648899,
+    "lng": -1.497035,
+    "facebook": "https://www.facebook.com/PhilipsHairSalonsLtd"
+  },
+  {
+    "id": "the-boutique-wakefield",
+    "name": "The Boutique Wakefield",
+    "area": "wakefield",
+    "address": "1 Back Lane, Wakefield WF1 2TJ",
+    "services": [
+      "nail-salons",
+      "eyelash-extensions"
+    ],
+    "website": "https://theboutiquewakefeld.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7422 591612",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Extensions",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Overlays",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Eyelash Extension",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://theboutiquewakefeld.net/price-list",
+    "sourceUrls": [
+      "https://theboutiquewakefeld.net/",
+      "https://www.instagram.com/theboutiquewakefield"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.683155,
+    "lng": -1.503023,
+    "facebook": "https://www.facebook.com/917403144981766"
+  },
+  {
+    "id": "star-barber-shop-wakefield",
+    "name": "Star Barber Shop",
+    "area": "wakefield",
+    "address": "13 High Street, Wakefield WF4 5AB",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://starbarbershop.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Gents Hair Cut",
+        "amount": 10,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Re Style Hair Cut",
+        "amount": 15,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://starbarbershop.co.uk/services",
+    "sourceUrls": [
+      "https://starbarbershop.co.uk/",
+      "https://www.instagram.com/starbarbershophorbury"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.659252,
+    "lng": -1.554592,
+    "facebook": "https://www.facebook.com/Starbarbershophorbury"
+  },
+  {
+    "id": "wrenthorpe-barber-wakefield",
+    "name": "Wrenthorpe Barber",
+    "area": "wakefield",
+    "address": "153 Wrenthorpe Road, Wakefield WF2 0JN",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://wrenthorpebarber.netlify.app/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7308 050580",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://wrenthorpebarber.netlify.app/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.69865,
+    "lng": -1.52509,
+    "facebook": "https://www.facebook.com/people/Wrenthope-Barber/61572317234251"
+  },
+  {
+    "id": "dreamworks-massage-therapy-wakefield",
+    "name": "Dreamworks Massage Therapy",
+    "area": "wakefield",
+    "address": "Nostell Priory Holiday Park, Nostell Priory Estate, 9 Chestnut Glade, Wakefield WF4 1QE",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.dreamworksmassagetherapy.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7785 780249",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Swedish Massage 60 minutes",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep Tissue / Sports Massage 60 minutes",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.dreamworksmassagetherapy.co.uk/treatment-prices/",
+    "sourceUrls": [
+      "https://www.dreamworksmassagetherapy.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.652714,
+    "lng": -1.390135,
+    "approx": true
+  },
+  {
+    "id": "olive-massage-wakefield",
+    "name": "Olive Massage",
+    "area": "wakefield",
+    "address": "10 Andrew Street, Wakefield WF1 3QH",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.olivemassage.com/",
+    "bookingUrl": "https://bookings.gettimely.com/olivemassage/book",
+    "bookingPlatform": "timely",
+    "phone": "+44 7711 633512",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://olivemassage.com/",
+      "https://www.instagram.com/olive_massage"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.689362,
+    "lng": -1.504119,
+    "facebook": "https://www.facebook.com/olivemassage",
+    "embed": true
+  },
+  {
+    "id": "the-self-care-sanctuary-wakefield",
+    "name": "The Self Care Sanctuary",
+    "area": "wakefield",
+    "address": "3 Grantham Court, 20 Scampston Drive, East Ardsley, Wakefield WF3 2FZ",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.selfcaresanctuary.co.uk/",
+    "bookingUrl": "https://bookings.gettimely.com/theselfcaresanctuary1/bb/book",
+    "bookingPlatform": "timely",
+    "phone": null,
+    "prices": [
+      {
+        "service": "massage",
+        "label": "SIGNATURE SELF CARE MASSAGE 60 minutes",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://selfcaresanctuary.co.uk/massage/",
+    "sourceUrls": [
+      "https://selfcaresanctuary.co.uk/",
+      "https://www.instagram.com/the.selfcaresanctuary"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.731052,
+    "lng": -1.533353,
+    "embed": true
+  },
+  {
+    "id": "summerhouse-holistics-wakefield",
+    "name": "Summerhouse Holistics",
+    "area": "wakefield",
+    "address": "5 Wynthorpe Road, Wakefield WF4 5BB",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.summerhouseholistics.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7825 568680",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.summerhouseholistics.co.uk/",
+      "https://www.instagram.com/summerhouse_holistics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.658192,
+    "lng": -1.553166,
+    "facebook": "https://www.facebook.com/summerhouseholistics"
+  },
+  {
+    "id": "new-life-butterfly-beauty-massage-wakefield",
+    "name": "New Life Butterfly Beauty & Massage",
+    "area": "wakefield",
+    "address": "69 Doncaster Road, Wakefield WF1 5DX",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.beautymenago.uk/b/nlbutterfly/login",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7404 339953",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Acne Reset Facial",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplane Glow",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Medical Peel Microneedling",
+        "amount": 150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautymenago.uk/b/nlbutterfly/services",
+    "sourceUrls": [
+      "https://www.beautymenago.uk/b/nlbutterfly/login"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.672554,
+    "lng": -1.48389,
+    "facebook": "https://www.facebook.com/226725341160080"
+  },
+  {
+    "id": "rejuvenate-massage-therapy-wakefield",
+    "name": "Rejuvenate Massage Therapy",
+    "area": "wakefield",
+    "address": "3 Brookfields, Netherton, Wakefield WF4 4NJ",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.rejuvenatemassagetherapy.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7854 709204",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.rejuvenatemassagetherapy.co.uk/",
+      "https://www.instagram.com/kmsportsmassage"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.641632,
+    "lng": -1.579826,
+    "facebook": "https://www.facebook.com/kaymassage"
+  },
+  {
+    "id": "divine-permanent-makeup-beauty-clinic-wakefield",
+    "name": "Divine Permanent Makeup & Beauty Clinic",
+    "area": "wakefield",
+    "address": "360 Leeds Road, Wakefield WF1 2JA",
+    "services": [
+      "eyelash-extensions",
+      "beauty-salons"
+    ],
+    "website": "https://www.divine-clinic.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7961 708644",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.divine-clinic.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.704025,
+    "lng": -1.503973,
+    "facebook": "https://www.facebook.com/divinepmumicrobladinglashes"
+  }
+]

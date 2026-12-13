@@ -1,0 +1,2064 @@
+[
+  {
+    "id": "goji-hair-cardiff",
+    "name": "Goji Hair",
+    "area": "cardiff",
+    "address": "175 Kings Road, Cardiff CF11 9DF",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.gojihair.com/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=1ae0a718-d0db-46cd-a5a7-355c0a7a6be6&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 29 2132 1211",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://gojihair.com/",
+      "https://www.instagram.com/gojihair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.485851,
+    "lng": -3.199841,
+    "facebook": "https://www.facebook.com/gojihair",
+    "embed": false
+  },
+  {
+    "id": "salon-nia-cardiff",
+    "name": "Salon Nia",
+    "area": "cardiff",
+    "address": "5 Park Road, Cardiff CF15 8DF",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://www.salonnia.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 29 2084 4716",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Gents Cut",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salonnia.co.uk/salon-pricelist/",
+    "sourceUrls": [
+      "https://www.salonnia.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.518589,
+    "lng": -3.2574
+  },
+  {
+    "id": "errol-willy-cardiff",
+    "name": "Errol Willy",
+    "area": "cardiff",
+    "address": "32 Wellfield Road, Cardiff CF24 3PB",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "barbers",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.errolwilly.co.uk/hairdressing.asp",
+    "bookingUrl": "https://phorest.com/book/salons/errolwillysalons",
+    "bookingPlatform": "phorest",
+    "phone": "+44 29 2049 1800",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel manicure 45 minutes",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full manicure 30 minutes",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Facial treatment 30 minutes",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Facial treatment 60 minutes",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Full body massage 60 minutes",
+        "amount": 63,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://errolwilly.co.uk/price-list",
+    "sourceUrls": [
+      "https://errolwilly.co.uk/hairdressing.asp",
+      "https://www.instagram.com/errolwillysalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.495358,
+    "lng": -3.16527,
+    "facebook": "https://www.facebook.com/errolwillysalon",
+    "embed": true
+  },
+  {
+    "id": "the-doll-house-cardiff",
+    "name": "The Doll House Cardiff",
+    "area": "cardiff",
+    "address": "451 Cowbridge Road East, Cardiff CF5 1JH",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.thedollhousecardiff.com/",
+    "bookingUrl": "https://phorest.com/book/salons/thedollhousehairbeautyboutique",
+    "bookingPlatform": "phorest",
+    "phone": "+44 29 2034 5554",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thedollhousecardiff.com/",
+      "https://www.instagram.com/thedollhousecardiff",
+      "https://www.tiktok.com/@thedollhousecardiff"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.482407,
+    "lng": -3.211696,
+    "facebook": "https://www.facebook.com/thedollhousecardiff",
+    "embed": true
+  },
+  {
+    "id": "the-copper-room-cardiff",
+    "name": "The Copper Room",
+    "area": "cardiff",
+    "address": "65 Whitchurch Road, Cardiff CF14 3JP",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://thecopperroomonline.book.app/",
+    "bookingUrl": "https://www.ovatu.com?source=bookapp-site&business=the-copper-room",
+    "bookingPlatform": "ovatu",
+    "phone": "+44 29 2063 0279",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thecopperroomonline.book.app/",
+      "https://www.instagram.com/thecopperroomhairsalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.502651,
+    "lng": -3.190729,
+    "facebook": "https://www.facebook.com/110526541079710",
+    "embed": true
+  },
+  {
+    "id": "sultans-hair-and-beauty-salon-cardiff",
+    "name": "Sultans hair and beauty salon",
+    "area": "cardiff",
+    "address": "3 St Martin's Row, Albany Road, Cardiff CF24 3RP",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage",
+      "makeup-artists"
+    ],
+    "website": "https://sultanbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 29 2048 4170",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Full Hair Colour",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Root Colour",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full Head Highlight",
+        "amount": 160,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full Hand Acrylic",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Classic Manicure",
+        "amount": 38,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Deep Cleansing Steam Facial",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "makeup-artists",
+        "label": "Party Make Up (Day)",
+        "amount": 85,
+        "from": true
+      },
+      {
+        "service": "makeup-artists",
+        "label": "Party Make Up Professional",
+        "amount": 150,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://sultanbeauty.co.uk/prices",
+    "sourceUrls": [
+      "https://sultanbeauty.co.uk/",
+      "https://www.instagram.com/sultans_beauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.492611,
+    "lng": -3.171015,
+    "facebook": "https://www.facebook.com/sultanshairandbeautysalon"
+  },
+  {
+    "id": "style-hair-and-beauty-cardiff",
+    "name": "Style Hair And Beauty",
+    "area": "cardiff",
+    "address": "7 Crwys Road, Cardiff CF24 4NA",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.stylecardiff.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 29 2048 2214",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Express manicure",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Standard manicure",
+        "amount": 29,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full set extension(inc. gellac)",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://stylecardiff.co.uk/beauty-services",
+    "sourceUrls": [
+      "https://stylecardiff.co.uk/",
+      "https://www.instagram.com/stylecardiff"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.49287,
+    "lng": -3.172868,
+    "facebook": "https://www.facebook.com/stylecardiff"
+  },
+  {
+    "id": "gee-and-hayes-hair-salon-cardiff",
+    "name": "Gee And Hayes Hair Salon",
+    "area": "cardiff",
+    "address": "71 The Philog, Cardiff CF14 1DZ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.geeandhayes.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=bd9625f0-02ce-423d-b632-fa7d11e4f201&tab=contact",
+    "bookingPlatform": "other",
+    "phone": "+44 29 2062 7024",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.geeandhayes.co.uk/",
+      "https://www.instagram.com/geeandhayes"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.509583,
+    "lng": -3.205483,
+    "facebook": "https://www.facebook.com/geeandhayes",
+    "embed": false
+  },
+  {
+    "id": "bauhaus-hair-salon-cardiff",
+    "name": "Bauhaus Hair Salon",
+    "area": "cardiff",
+    "address": "Bakers Row, Cardiff CF10 1AL",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://hairbauhaus.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 29 2023 3005",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "T-section highlights",
+        "amount": 81.5,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "HALF HEAD HIGHLIGHTS",
+        "amount": 95.5,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "FULL HEAD HIGHLIGHTS",
+        "amount": 117.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hairbauhaus.com/price-list/",
+    "sourceUrls": [
+      "https://www.hairbauhaus.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.479294,
+    "lng": -3.177644,
+    "facebook": "https://www.facebook.com/BauhausCardiff"
+  },
+  {
+    "id": "salon-georgiou-cardiff",
+    "name": "Salon Georgiou",
+    "area": "cardiff",
+    "address": "108 Bute Street, Cardiff CF10 5AD",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.salongeorgiou.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 29 2132 0830",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and Blow Dry",
+        "amount": 55.5,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow dry",
+        "amount": 37.5,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Retouch Colour",
+        "amount": 47.5,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.salongeorgiou.com/services/",
+    "sourceUrls": [
+      "https://www.salongeorgiou.com/",
+      "https://www.instagram.com/salongeorgiou"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.465176,
+    "lng": -3.166001,
+    "facebook": "https://www.facebook.com/SalonGeorgiou"
+  },
+  {
+    "id": "slunks-cardiff",
+    "name": "Slunks",
+    "area": "cardiff",
+    "address": "13-15 Morgan Arcade, Cardiff CF10 1AF",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.slunks.com",
+    "bookingUrl": "https://www.fresha.com/book-now/slunks-g9gend19/all-offer?pId=271512",
+    "bookingPlatform": "fresha",
+    "phone": "+44 29 2023 3350",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "45 minute cut and blow-dry",
+        "amount": 43,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "60 minute cut and blow-dry",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "75 minute cut/ restyle",
+        "amount": 53,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.slunks.com/pricelist/",
+    "sourceUrls": [
+      "https://www.slunks.com/",
+      "https://www.instagram.com/slunks"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.478844,
+    "lng": -3.177245,
+    "facebook": "https://www.facebook.com/slunkscardiff",
+    "embed": false
+  },
+  {
+    "id": "kalon-hair-studio-cardiff",
+    "name": "Kalon Hair Studio",
+    "area": "cardiff",
+    "address": "2 Llandaff Road, Cardiff CF11 9NJ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.kalonhairstudiowales.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=e0fa3db2-79ef-4f76-9e20-c419130c31f8",
+    "bookingPlatform": "other",
+    "phone": "+44 29 2023 3062",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kalonhairstudiowales.co.uk/",
+      "https://www.instagram.com/kalon_hair_studio"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.481766,
+    "lng": -3.201825,
+    "facebook": "https://www.facebook.com/kalonhairstudiowales",
+    "embed": false
+  },
+  {
+    "id": "salon-artiste-cardiff",
+    "name": "Salon Artiste",
+    "area": "cardiff",
+    "address": "91 Station Road, Cardiff CF14 2FD",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.salonartiste.co.uk/",
+    "bookingUrl": "https://www.fresha.com/providers/bjbk0m9y?pId=443688",
+    "bookingPlatform": "fresha",
+    "phone": "+44 29 2056 2213",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salonartiste.co.uk/",
+      "https://www.instagram.com/salonartistecardiff"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.505825,
+    "lng": -3.228647,
+    "facebook": "https://www.facebook.com/188565879365749",
+    "embed": false
+  },
+  {
+    "id": "ice-hair-team-cardiff",
+    "name": "Ice Hair Team",
+    "area": "cardiff",
+    "address": "13 Station Road, Cardiff CF14 5LS",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.icehair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 29 2076 1661",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 19,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry",
+        "amount": 26,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full Head Colour",
+        "amount": 68,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://icehair.co.uk/price-guide",
+    "sourceUrls": [
+      "https://icehair.co.uk/",
+      "https://www.instagram.com/icehairteam",
+      "https://www.tiktok.com/@icehairteam13"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.529274,
+    "lng": -3.18811,
+    "facebook": "https://www.facebook.com/icehairgroup"
+  },
+  {
+    "id": "n-d-hair-team-cardiff",
+    "name": "N D Hair Team",
+    "area": "cardiff",
+    "address": "94 Whitchurch Road, Cardiff CF14 3LY",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://www.newdimensionshair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 29 2022 1866",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut Only (wet or dry from)",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish",
+        "amount": 47,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Complete Restyle & Finish",
+        "amount": 52,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://newdimensionssalon.co.uk/prices/",
+    "sourceUrls": [
+      "https://newdimensionssalon.co.uk/",
+      "https://www.instagram.com/ndhairteam"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.500725,
+    "lng": -3.187385,
+    "facebook": "https://www.facebook.com/newdimensions.hairteam"
+  },
+  {
+    "id": "salon-central-17-cardiff",
+    "name": "Salon Central 17",
+    "area": "cardiff",
+    "address": "17 Windsor Place, Cardiff CF10 3BY",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://saloncentral17.co.uk/",
+    "bookingUrl": "https://phorest.com/book/saloncentral17",
+    "bookingPlatform": "phorest",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.saloncentral17.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.483837,
+    "lng": -3.173494,
+    "facebook": "https://www.facebook.com/101384132311737",
+    "embed": true
+  },
+  {
+    "id": "house-of-hinton-cardiff",
+    "name": "House Of Hinton",
+    "area": "cardiff",
+    "address": "426 Cowbridge Rd E, Cardiff CF5 1JN",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.houseofhinton.co.uk/",
+    "bookingUrl": "https://phorest.com/book/salons/houseofhinton",
+    "bookingPlatform": "phorest",
+    "phone": "+44 29 2034 1005",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Global colour",
+        "amount": 56,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Root refresh",
+        "amount": 46,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Colourmelt",
+        "amount": 64,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://houseofhinton.co.uk/colour-club",
+    "sourceUrls": [
+      "https://houseofhinton.co.uk/",
+      "https://www.instagram.com/houseofhintoncf"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.482815,
+    "lng": -3.216599,
+    "facebook": "https://www.facebook.com/houseofhinton",
+    "embed": true
+  },
+  {
+    "id": "limelight-hair-design-cardiff",
+    "name": "Limelight Hair Design",
+    "area": "cardiff",
+    "address": "177 Kings Road, Cardiff CF11 9DF",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.limelighthair.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 29 2297 0444",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies Cut & Blow Dry",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies Cut, Blow Dry & Restyle",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Root Colour",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://limelighthair.co.uk/services/",
+    "sourceUrls": [
+      "https://limelighthair.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.486156,
+    "lng": -3.199929,
+    "facebook": "https://www.facebook.com/109213565850446"
+  },
+  {
+    "id": "river-hair-cardiff",
+    "name": "River Hair",
+    "area": "cardiff",
+    "address": "River Hair, 89 Cardiff Road, Cardiff CF15 7PL",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.riverhair.co.uk/",
+    "bookingUrl": "https://www.phorest.com/salon/riverhaircompany/buy/membership",
+    "bookingPlatform": "phorest",
+    "phone": "+44 29 2081 3832",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.riverhair.co.uk/",
+      "https://www.instagram.com/riverhairco"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.543846,
+    "lng": -3.268755,
+    "facebook": "https://www.facebook.com/riverhair",
+    "embed": true
+  },
+  {
+    "id": "headway-unisex-hairdressers-cardiff",
+    "name": "Headway Unisex Hairdressers",
+    "area": "cardiff",
+    "address": "6A Station Road, Cardiff CF15 8AA",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://headwayhair.weebly.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 29 2084 3625",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and Blow-dry",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Dry Cut",
+        "amount": 16.5,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash and Cut",
+        "amount": 19.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://headwayhair.weebly.com/services-prices--opening-times.html",
+    "sourceUrls": [
+      "https://headwayhair.weebly.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.515472,
+    "lng": -3.251159,
+    "facebook": "https://www.facebook.com/1002042166478711"
+  },
+  {
+    "id": "timba-hair-beauty-cardiff",
+    "name": "Timba Hair & Beauty",
+    "area": "cardiff",
+    "address": "127 Heol Llanishen Fach, Cardiff CF14 6RE",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://www.timbahair.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 29 2062 5825",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow-dry",
+        "amount": 43,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 73,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blowdry",
+        "amount": 37,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Gents Clipper Cut",
+        "amount": 21,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.timbahair.com/pricing",
+    "sourceUrls": [
+      "https://www.timbahair.com/",
+      "https://www.instagram.com/timbahairandbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.529736,
+    "lng": -3.208473,
+    "facebook": "https://www.facebook.com/TimbaHairandBeauty"
+  },
+  {
+    "id": "new-image-cardiff",
+    "name": "New Image",
+    "area": "cardiff",
+    "address": "28 Kimberley Terrace, Cardiff CF14 5EA",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://www.newimagecardiff.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 29 2075 1564",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Dry Cut",
+        "amount": 27,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry",
+        "amount": 41,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.newimagecardiff.co.uk/pricelist.php",
+    "sourceUrls": [
+      "http://www.newimagecardiff.co.uk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.528339,
+    "lng": -3.189053,
+    "facebook": "https://www.facebook.com/NewImageHairCardiff"
+  },
+  {
+    "id": "bouff-cardiff",
+    "name": "Bouff",
+    "area": "cardiff",
+    "address": "206 Whitchurch Road, Cardiff CF14 3NB",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.bouff.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 29 2132 2549",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel Manicure",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB Gel Manicure",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Extensions",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Million Dollar Facial",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning Facial",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microneedling Facial",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.bouff.co.uk/prices",
+    "sourceUrls": [
+      "https://www.bouff.co.uk/",
+      "https://www.instagram.com/bouff"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.502979,
+    "lng": -3.190934,
+    "facebook": "https://www.facebook.com/175872666456270"
+  },
+  {
+    "id": "amadife-salon-cardiff",
+    "name": "Amadife Salon",
+    "area": "cardiff",
+    "address": "Tino Constantinou's, 319 Cowbridge Rd E, Cardiff CF5 1JD",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.amadife.salon/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 29 2063 2765",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Dry Cut",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blowdry",
+        "amount": 155,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.amadife.salon/ladies-cuts",
+    "sourceUrls": [
+      "https://www.amadife.salon/",
+      "https://www.instagram.com/amadife.salon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.481735,
+    "lng": -3.204625,
+    "facebook": "https://www.facebook.com/amadifesalon"
+  },
+  {
+    "id": "the-orangery-pontcanna-cardiff",
+    "name": "The Orangery Pontcanna",
+    "area": "cardiff",
+    "address": "200 Kings Road, Cardiff CF11 9DF",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.theorangerypontcanna.co.uk/",
+    "bookingUrl": "https://bookings.gettimely.com/beautyandnailstudio/bb/book",
+    "bookingPlatform": "timely",
+    "phone": "+44 7516 997053",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "45 min facial",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microdermabrasion 45 minute treatment",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Micro Needling Facial",
+        "amount": 125,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.theorangerypontcanna.co.uk/facials",
+    "sourceUrls": [
+      "https://www.theorangerypontcanna.co.uk/",
+      "https://www.instagram.com/theorangerypontcanna"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.486092,
+    "lng": -3.200695,
+    "facebook": "https://www.facebook.com/profile.php?id=100087439757449",
+    "embed": true
+  },
+  {
+    "id": "cardiff-beauty-clinic-cardiff",
+    "name": "Cardiff Beauty Clinic",
+    "area": "cardiff",
+    "address": "Hillcrest Dental Practice, 866 Newport Road, Cardiff CF3 4LJ",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "http://www.cardiffbeautyclinic.co.uk",
+    "bookingUrl": "https://booksy.com/en-gb/20876_cardiff-beauty-clinic_massage_1728513_rumney?_invite=1",
+    "bookingPlatform": "booksy",
+    "phone": "+44 29 2036 4500",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Medical Microdermabrasion",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "BB Glow Facial",
+        "amount": 150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.cardiffbeautyclinic.co.uk/prices",
+    "sourceUrls": [
+      "http://www.cardiffbeautyclinic.co.uk",
+      "https://www.instagram.com/cardiffbeautyclinic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.510727,
+    "lng": -3.12743,
+    "facebook": "https://www.facebook.com/Cardiff-Beauty-Clinic-224668337916456",
+    "embed": false
+  },
+  {
+    "id": "elle-beauty-wellness-cardiff",
+    "name": "ELLE Beauty & Wellness",
+    "area": "cardiff",
+    "address": "806 Newport Road, Cardiff CF3 4FH",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://ellebeautycardiff.co.uk/",
+    "bookingUrl": "https://www.phorest.com/salon/ellebeautywellness",
+    "bookingPlatform": "phorest",
+    "phone": "+44 29 2221 6480",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Chocolate Facial",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://ellebeautycardiff.co.uk/facial",
+    "sourceUrls": [
+      "https://ellebeautycardiff.co.uk/",
+      "https://www.instagram.com/elle_beauty_and_wellness"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.508976,
+    "lng": -3.131553,
+    "facebook": "https://www.facebook.com/ELLE-Beauty-Holistic-2336535686367657",
+    "embed": true
+  },
+  {
+    "id": "sunhouse-cardiff",
+    "name": "SunHouse",
+    "area": "cardiff",
+    "address": "8 Georgetown, Cardiff CF15 9HF",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.sunhouse.wales/",
+    "bookingUrl": "https://SunhouseBookingLink.as.me/",
+    "bookingPlatform": "acuity",
+    "phone": "+44 7866 974563",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Revitalising Facial Treatment “1 hour for myself”",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Luxurious Facial Treatment 2 hours",
+        "amount": 170,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://sunhouse.wales/treatments/hauschka/",
+    "sourceUrls": [
+      "https://sunhouse.wales/",
+      "https://www.instagram.com/sunhouse.wales"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.539597,
+    "lng": -3.273852,
+    "facebook": "https://www.facebook.com/Sunhouse.wales",
+    "embed": true
+  },
+  {
+    "id": "ridhis-beauty-cardiff",
+    "name": "Ridhi's Beauty",
+    "area": "cardiff",
+    "address": "84 Cowbridge Rd E, Cardiff CF11 9DX",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.ridhisbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 29 2038 8561",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Microdermabrasion",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Hydrating Facial (60 min)",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Calming Facial (60 min)",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ridhisbeauty.com/price-list",
+    "sourceUrls": [
+      "https://www.ridhisbeauty.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.481579,
+    "lng": -3.196995,
+    "facebook": "https://www.facebook.com/ridhisbeauty"
+  },
+  {
+    "id": "e-m-aesthetics-cardiff",
+    "name": "E.M Aesthetics",
+    "area": "cardiff",
+    "address": "Tynewydd, Cardiff CF14 1NP",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.ellamarieaesthetics.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7597 077718",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Chemical Peels/Resurfacers",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microdermabrasion",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Million Dollar Facial",
+        "amount": 120,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.ellamarieaesthetics.co.uk/services-1-3",
+    "sourceUrls": [
+      "https://www.ellamarieaesthetics.co.uk/",
+      "https://www.instagram.com/emaesthetics_rklasers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.508804,
+    "lng": -3.215203,
+    "facebook": "https://www.facebook.com/EMAestheticsCardiff"
+  },
+  {
+    "id": "simply-wellness-cardiff",
+    "name": "Simply Wellness Cardiff",
+    "area": "cardiff",
+    "address": "17 Windsor Place, Cardiff CF10 3BY",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://simplywellnesscardiff.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 29 2022 6900",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Japanese Manicure",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express Manicure",
+        "amount": 48,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.simplywellnesscardiff.co.uk/prices/manicures-and-pedicures/",
+    "sourceUrls": [
+      "https://www.simplywellnesscardiff.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.483963,
+    "lng": -3.173629,
+    "facebook": "https://www.facebook.com/simplywellnesscardiff"
+  },
+  {
+    "id": "white-cat-studio-cardiff",
+    "name": "White Cat Studio",
+    "area": "cardiff",
+    "address": "121 Heol Llanishen Fach, Cardiff CF14 6RE",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://whitecatstudio.co.uk/",
+    "bookingUrl": "https://www.fresha.com/es/a/la-hair-at-white-cat-studio-cardiff-121-heol-llanishen-fach-celk3fnb",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7508 920402",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://whitecatstudio.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.529884,
+    "lng": -3.208515,
+    "facebook": "https://www.facebook.com/profile.php?id=100083080407858",
+    "embed": false
+  },
+  {
+    "id": "revive-at-the-wharf-cardiff",
+    "name": "Revive at the Wharf",
+    "area": "cardiff",
+    "address": "7 Schooner Way, Cardiff CF10 4DU",
+    "services": [
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.reviveatthewharf.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Signature Manicure 30 mins",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Signature Manicure with Gel Polish - 45 mins",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Restore Balance Massage 60 minutes",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Restore Balance Massage - 60 minutes",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.reviveatthewharf.co.uk/services",
+    "sourceUrls": [
+      "https://www.reviveatthewharf.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.475601,
+    "lng": -3.166557,
+    "facebook": "https://www.facebook.com/112975624361889"
+  },
+  {
+    "id": "ener-chi-cardiff",
+    "name": "Ener-Chi",
+    "area": "cardiff",
+    "address": "57 Heol Isaf, Cardiff CF15 8AH",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.ener-chi.co.uk",
+    "bookingUrl": "https://www.fresha.com/providers/ener-chi-organics-lt-q0x1fulf",
+    "bookingPlatform": "fresha",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ener-chi.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.515564,
+    "lng": -3.251537,
+    "facebook": "https://www.facebook.com/263846666972804",
+    "embed": false
+  },
+  {
+    "id": "gelisy-cardiff",
+    "name": "Gelisy",
+    "area": "cardiff",
+    "address": "189 Burnham Avenue, Cardiff CF3 5NZ",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://www.gelisybeauty.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7773 373473",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel Overlays with Gel Polish",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Overlays: Natural",
+        "amount": 33,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.gelisybeauty.com/nails-by-gelisy-beauty/",
+    "sourceUrls": [
+      "https://www.gelisybeauty.com",
+      "https://www.instagram.com/gelisy_beauty_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.526554,
+    "lng": -3.125066,
+    "facebook": "https://www.facebook.com/gelisybeauty123"
+  },
+  {
+    "id": "serendipity-beauty-cardiff",
+    "name": "Serendipity Beauty Cardiff",
+    "area": "cardiff",
+    "address": "Unit 2 Danescourt Way, Cardiff CF5 2SF",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "https://www.serendipitybct.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 29 2056 8822",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Signature facial",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac nails",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Plexi Gel (Builder Gel) nails",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Hybrid lashes",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Volume lashes",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.serendipitybct.com/treatments",
+    "sourceUrls": [
+      "https://www.serendipitybct.com/",
+      "https://www.instagram.com/serendipitybct"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.504097,
+    "lng": -3.240259,
+    "facebook": "https://www.facebook.com/SerendipityBCT"
+  },
+  {
+    "id": "capello-barbershop-cardiff",
+    "name": "Capello Barbershop",
+    "area": "cardiff",
+    "address": "4 Whitchurch Road, Cardiff CF14 3LW",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.capellobarbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 117 214 0259",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Barber haircut",
+        "amount": 20,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.capellobarbers.co.uk/bristol-barbers",
+    "sourceUrls": [
+      "https://www.capellobarbers.co.uk/",
+      "https://www.instagram.com/CAPELLOBARBERS",
+      "https://www.tiktok.com/@capellobarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.499084,
+    "lng": -3.184807,
+    "facebook": "https://www.facebook.com/116881673083454"
+  },
+  {
+    "id": "rume-barbershop-cardiff",
+    "name": "Rume Barbershop",
+    "area": "cardiff",
+    "address": "828 Newport Road, Cardiff CF3 4LH",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.rumebarbershop.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 29 2021 5137",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Adult Skin Fade",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Adult Taper Fade",
+        "amount": 28,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.rumebarbershop.co.uk/",
+    "sourceUrls": [
+      "https://www.rumebarbershop.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.509529,
+    "lng": -3.130209,
+    "facebook": "https://www.facebook.com/228700577664185"
+  },
+  {
+    "id": "morgan-co-barbers-cardiff",
+    "name": "Morgan&Co Barbers",
+    "area": "cardiff",
+    "address": "111 Woodville Road, Cardiff CF24 4DY",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.mandcobarbers.co.uk/",
+    "bookingUrl": "https://booksy.com/en-gb/195591_morgan-co-barbers_barber_1721617_cardiff",
+    "bookingPlatform": "booksy",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mandcobarbers.co.uk/",
+      "https://www.instagram.com/morganandcobarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.493752,
+    "lng": -3.177191,
+    "facebook": "https://www.facebook.com/MorganCo-Barbers-103783861789608",
+    "embed": false
+  },
+  {
+    "id": "gents-of-brooklyn-cardiff",
+    "name": "Gents of Brooklyn",
+    "area": "cardiff",
+    "address": "143 Crwys Road, Cardiff CF24 4NH",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.gentsofbrooklyn.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 29 2023 2008",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircut",
+        "amount": 21,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.gentsofbrooklyn.com/pages/gents-of-brooklyn-cathays",
+    "sourceUrls": [
+      "https://www.gentsofbrooklyn.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.496468,
+    "lng": -3.180896,
+    "facebook": "https://www.facebook.com/1180805951930190"
+  },
+  {
+    "id": "jones-the-barber-cardiff",
+    "name": "Jones The Barber",
+    "area": "cardiff",
+    "address": "45, Castle Arcade, Cardiff CF10 1BW",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.jonesthebarber.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 29 2115 7328",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.jonesthebarber.com/services",
+    "sourceUrls": [
+      "https://www.jonesthebarber.com/",
+      "https://www.instagram.com/jonesthebarber1"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.480984,
+    "lng": -3.181086,
+    "facebook": "https://www.facebook.com/Jones-The-Barber-1551393778453292"
+  },
+  {
+    "id": "acute-barbers-roath-cardiff",
+    "name": "Acute Barbers Roath",
+    "area": "cardiff",
+    "address": "Unit A, Albany Road, Cardiff CF24 3RU",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.acutebarbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7903 360481",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Clipper cut",
+        "amount": 12,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Classic cut",
+        "amount": 16,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "FADE",
+        "amount": 18,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.acutebarbers.co.uk/price-list/",
+    "sourceUrls": [
+      "https://www.acutebarbers.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.494015,
+    "lng": -3.163946
+  },
+  {
+    "id": "the-avenue-barbershop-cardiff",
+    "name": "The Avenue Barbershop Cardiff",
+    "area": "cardiff",
+    "address": "7, Lady Margaret Court, Colchester Avenue, Cardiff CF23 9AW",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://avenuebarbers.co.uk/",
+    "bookingUrl": "https://theavenuebarbers.as.me/",
+    "bookingPlatform": "acuity",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://avenuebarbers.co.uk/",
+      "https://www.instagram.com/the_avenuebarbershop"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.497768,
+    "lng": -3.153818,
+    "facebook": "https://www.facebook.com/190402360812452",
+    "embed": true
+  },
+  {
+    "id": "golden-file-nails-salon-cardiff",
+    "name": "Golden file Nails salon",
+    "area": "cardiff",
+    "address": "3 Frederick Street, Cardiff CF10 2DB",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://goldenfilenails.co.uk/",
+    "bookingUrl": "https://appbooking.vdit.co.uk/Beauty/FindService/?cid=20200805105443344127",
+    "bookingPlatform": "other",
+    "phone": "+44 29 2023 1535",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 19,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB - Builder Gel in A Bottle",
+        "amount": 32,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.goldenfilenails.co.uk/",
+    "sourceUrls": [
+      "https://www.goldenfilenails.co.uk/",
+      "https://www.instagram.com/goldenfile_nails"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.481571,
+    "lng": -3.175699,
+    "facebook": "https://www.facebook.com/Goldenfilenailssalon/photos",
+    "embed": true
+  },
+  {
+    "id": "infinity-nails-and-beauty-salon-cardiff",
+    "name": "Infinity Nails and Beauty Salon",
+    "area": "cardiff",
+    "address": "364-372 Cowbridge Rd W, Cardiff CF5 5BY",
+    "services": [
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.infinitycardiff.com/",
+    "bookingUrl": "https://www.fresha.com/book-now/infinity-nails-pro-rpf3rtd3/services?lid=266819&pId=249144",
+    "bookingPlatform": "fresha",
+    "phone": "+44 29 2019 0232",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://infinitycardiff.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.475491,
+    "lng": -3.250367,
+    "facebook": "https://www.facebook.com/1054945794679501",
+    "embed": false
+  },
+  {
+    "id": "nailcraft-emporium-cardiff",
+    "name": "Nailcraft Emporium",
+    "area": "cardiff",
+    "address": "19 Wyndham Arcade, Cardiff CF10 1FH",
+    "services": [
+      "nail-salons",
+      "eyelash-extensions",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.nailcraftemporium.co.uk/",
+    "bookingUrl": "https://phorest.com/book/salons/nailcraftemporium",
+    "bookingPlatform": "phorest",
+    "phone": "+44 29 2022 2052",
+    "prices": [
+      {
+        "service": "eyelash-extensions",
+        "label": "Classic Lashes",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Russian Volume Lashes 4-6D",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.nailcraftemporium.co.uk/beauty-treatments-menu",
+    "sourceUrls": [
+      "https://www.nailcraftemporium.co.uk/",
+      "https://www.instagram.com/nailcraftemporium"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.477718,
+    "lng": -3.176365,
+    "facebook": "https://www.facebook.com/NailcraftCardiff",
+    "embed": true
+  },
+  {
+    "id": "lamphai-thai-massage-cardiff",
+    "name": "Lamphai Thai Massage",
+    "area": "cardiff",
+    "address": "Flat, 4 Clifton Street, Cardiff CF24 1PW",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.lamphaithai.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7435 323645",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "THAI OIL MASSAGE: One hour",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "DEEP TISSUE MASSAGE: One hour",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "TRADITIONAL THAI MASSAGE: One hour",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.lamphaithai.co.uk/price-list",
+    "sourceUrls": [
+      "https://www.lamphaithai.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.486744,
+    "lng": -3.158853,
+    "facebook": "https://www.facebook.com/LamphaiThaiMassage"
+  },
+  {
+    "id": "marigold-thai-therapy-cardiff",
+    "name": "Marigold Thai Therapy",
+    "area": "cardiff",
+    "address": "35 Salisbury Road, Cardiff CF24 4AA",
+    "services": [
+      "massage"
+    ],
+    "website": "https://marigoldthaitherapy.com/",
+    "bookingUrl": "https://www.fresha.com/book-now/marigold-thai-therapy-gtkv5qhn/services?lid=1038698&pId=984578",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7449 345115",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Thai Yoga 60 min",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep Tissue 60 min",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai Hot Oil 60 min",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.marigoldthaitherapy.com/massage-cardiff-services/",
+    "sourceUrls": [
+      "https://www.marigoldthaitherapy.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.488171,
+    "lng": -3.173752,
+    "facebook": "https://www.facebook.com/105531512445766",
+    "embed": false
+  },
+  {
+    "id": "jantala-traditional-thai-massage-cardiff",
+    "name": "Jantala Traditional Thai Massage",
+    "area": "cardiff",
+    "address": "5A Penlline Road, Cardiff CF14 2AA",
+    "services": [
+      "massage"
+    ],
+    "website": "http://jantala.co.uk/",
+    "bookingUrl": "https://appbooking.vdit.co.uk/Beauty/FindService/?cid=20220105105529315403",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://jantala.co.uk/",
+      "https://www.instagram.com/jantalathaimassage"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.513317,
+    "lng": -3.220384,
+    "facebook": "https://www.facebook.com/jantalathaimassage",
+    "embed": true
+  },
+  {
+    "id": "lanna-thai-traditional-massage-waxing-cardiff",
+    "name": "Lanna Thai Traditional Massage & Waxing",
+    "area": "cardiff",
+    "address": "Wellfield Court, Unit B & C, Cardiff CF24 3PB",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.lannathaiwellness.co.uk/",
+    "bookingUrl": "https://www.fresha.com/a/lanna-thai-massage-waxing-cardiff-unit-b-c-wellfield-court-c36oqjiv",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7711 050313",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lannathaiwellness.co.uk/",
+      "https://www.instagram.com/lannathai_bw"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.495247,
+    "lng": -3.164833,
+    "facebook": "https://www.facebook.com/Lanna-Thai-Beauty-Wellness-101868755519513",
+    "embed": false
+  },
+  {
+    "id": "maple-leaf-massage-cardiff",
+    "name": "Maple Leaf Massage Cardiff",
+    "area": "cardiff",
+    "address": "10 Park Grove, Cardiff CF10 3BN",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://mapleleafmassagecdf.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Holistic Massage 60 minutes",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Holistic Facial - 45 minute",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Luxury Facial - 60 minutes",
+        "amount": 50,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://mapleleafmassagecdf.co.uk/services",
+    "sourceUrls": [
+      "https://mapleleafmassagecdf.co.uk/",
+      "https://www.instagram.com/mapleleafmassagecdf",
+      "https://www.tiktok.com/@mapleleafmassagecdf"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.486118,
+    "lng": -3.17448,
+    "facebook": "https://www.facebook.com/285813677948849"
+  },
+  {
+    "id": "swiss-massage-therapy-cardiff",
+    "name": "Swiss Massage Therapy",
+    "area": "cardiff",
+    "address": "Kingsway, Greyfriars Road, Cardiff CF10 3HH",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.swissmassagetherapy.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7359 403141",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "25-minutes Refreshing Holistic Facial",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "50-minutes Signature Holistic Facial",
+        "amount": 85,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://swissmassagetherapy.co.uk/holistic-facial-cardiff-skincare/",
+    "sourceUrls": [
+      "https://swissmassagetherapy.co.uk/",
+      "https://www.instagram.com/swissmassagetherapy"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.48283,
+    "lng": -3.178284,
+    "facebook": "https://www.facebook.com/profile.php?id=61570368615831"
+  },
+  {
+    "id": "cs-holistic-therapies-cardiff",
+    "name": "CS Holistic Therapies",
+    "area": "cardiff",
+    "address": "128 Newport Road, Cardiff CF24 1DH",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.csholistictherapies.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7473 102136",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "1 hour Swedish massage",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.csholistictherapies.co.uk/swedish-massage.html",
+    "sourceUrls": [
+      "https://www.csholistictherapies.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.488663,
+    "lng": -3.15812,
+    "facebook": "https://www.facebook.com/931450830260424"
+  },
+  {
+    "id": "afon-thai-massage-cardiff",
+    "name": "Afon Thai Massage",
+    "area": "cardiff",
+    "address": "Ste 1, 3rd Floor, 10 Mill Lane, Cardiff CF10 1FL",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.afonthaimassage.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7932 395653",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "MASSAGE 60 Mins",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "DEEP TISSUE MASSAGE 60 Mins",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "TRADITIONAL THAI MASSAGE 60 Mins",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "FACIAL 30 Mins",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.afonthaimassage.com/",
+    "sourceUrls": [
+      "https://www.afonthaimassage.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.477623,
+    "lng": -3.175997,
+    "facebook": "https://www.facebook.com/243504325521750"
+  },
+  {
+    "id": "snug-massage-cardiff",
+    "name": "Snug Massage",
+    "area": "cardiff",
+    "address": "7 Schooner Way, Cardiff CF10 4DU",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.snugmassage.co.uk/",
+    "bookingUrl": "https://app.acuityscheduling.com/schedule.php?owner=21146735",
+    "bookingPlatform": "acuity",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://snugmassage.co.uk/",
+      "https://www.instagram.com/snugmassage"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.475967,
+    "lng": -3.166657,
+    "facebook": "https://www.facebook.com/snugmassage",
+    "embed": true
+  }
+]

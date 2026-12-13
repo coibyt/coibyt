@@ -6,6 +6,7 @@ export const COUNTRY_NAME: Record<Country, Record<Lang, string>> = {
   DE: { fi: "Saksa", en: "Germany", vi: "Đức", de: "Deutschland", pl: "Niemcy", cs: "Německo" },
   PL: { fi: "Puola", en: "Poland", vi: "Ba Lan", de: "Polen", pl: "Polska", cs: "Polsko" },
   CZ: { fi: "Tšekki", en: "Czech Republic", vi: "Cộng hòa Séc", de: "Tschechien", pl: "Czechy", cs: "Česko" },
+  GB: { fi: "Iso-Britannia", en: "United Kingdom", vi: "Vương quốc Anh", de: "Großbritannien", pl: "Wielka Brytania", cs: "Velká Británie" },
 };
 
 // Which province, region or state each directory city belongs to, for the area
@@ -99,6 +100,19 @@ const CITIES: Record<string, string[]> = {
   "Olomoucký kraj": ["olomouc", "prostejov", "prerov", "sumperk"],
   "Zlínský kraj": ["zlin", "kromeriz", "vsetin", "uherske-hradiste", "valasske-mezirici"],
   "Moravskoslezský kraj": ["ostrava", "havirov", "opava", "frydek-mistek", "karvina", "trinec", "novy-jicin", "krnov"],
+  // United Kingdom
+  "Greater London": ["london"],
+  "South East England": ["brighton", "reading", "oxford", "milton-keynes", "southampton", "portsmouth", "slough", "high-wycombe", "guildford", "woking", "maidstone", "canterbury", "crawley", "worthing", "eastbourne", "basingstoke"],
+  "East of England": ["norwich", "cambridge", "ipswich", "peterborough", "luton", "bedford", "colchester", "chelmsford", "southend-on-sea", "watford", "st-albans"],
+  "South West England": ["bristol", "plymouth", "exeter", "bournemouth", "poole", "swindon", "gloucester", "cheltenham", "bath"],
+  "West Midlands": ["birmingham", "coventry", "wolverhampton", "stoke-on-trent", "telford", "shrewsbury", "worcester", "solihull", "walsall"],
+  "East Midlands": ["nottingham", "leicester", "derby", "northampton", "lincoln"],
+  "Yorkshire and the Humber": ["leeds", "sheffield", "bradford", "york", "hull", "huddersfield", "doncaster", "wakefield", "rotherham", "barnsley", "harrogate", "halifax"],
+  "North West England": ["manchester", "liverpool", "bolton", "stockport", "oldham", "rochdale", "wigan", "warrington", "preston", "blackpool", "blackburn", "chester"],
+  "North East England": ["newcastle", "middlesbrough", "sunderland", "darlington", "durham", "gateshead"],
+  Scotland: ["edinburgh", "glasgow", "aberdeen", "dundee", "inverness", "stirling", "perth", "paisley", "falkirk", "dunfermline", "ayr"],
+  Wales: ["cardiff", "swansea", "newport", "wrexham"],
+  "Northern Ireland": ["belfast", "derry", "lisburn", "newry", "bangor"],
 };
 
 /** City slug → region name. */

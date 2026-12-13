@@ -1,0 +1,236 @@
+[
+  {
+    "id": "me-time-hair-beauty-laurieston-falkirk",
+    "name": "Me Time Hair & Beauty Laurieston",
+    "area": "falkirk",
+    "address": "57 Mary Street, Falkirk FK2 9PR",
+    "services": [
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.metimefalkirk.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1324 306296",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 26,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.metimefalkirk.com/new-patients",
+    "sourceUrls": [
+      "https://www.metimefalkirk.com/",
+      "https://www.instagram.com/metimefalkirk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.99604,
+    "lng": -3.75087,
+    "facebook": "https://www.facebook.com/metimelaurieston"
+  },
+  {
+    "id": "the-studio-hair-beauty-falkirk",
+    "name": "The Studio Hair & Beauty",
+    "area": "falkirk",
+    "address": "10 York Arcade, Grangemouth Town Centre, Falkirk FK3 8BA",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.thestudiofalkirk.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1324 472178",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thestudiofalkirk.co.uk/",
+      "https://www.instagram.com/thestudiograngemouth"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.019171,
+    "lng": -3.723648,
+    "approx": true,
+    "facebook": "https://www.facebook.com/TheStudioGrangemouthTownCentre"
+  },
+  {
+    "id": "mj-hair-beauty-falkirk",
+    "name": "MJ Hair & Beauty",
+    "area": "falkirk",
+    "address": "1 Comely Place, Falkirk FK1 1QG",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://mjhairandbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Colour",
+        "amount": 26,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mjhairandbeauty.co.uk/beauty-treatments/",
+    "sourceUrls": [
+      "https://mjhairandbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.996819,
+    "lng": -3.782649,
+    "facebook": "https://www.facebook.com/295087380365693"
+  },
+  {
+    "id": "little-reds-aesthetics-falkirk",
+    "name": "Little Reds Aesthetics",
+    "area": "falkirk",
+    "address": "1 Vicar Street, Falkirk FK1 1LL",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.littleredsaesthetics.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7802 333966",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.littleredsaesthetics.co.uk/",
+      "https://www.instagram.com/littleredsaesthetics",
+      "https://www.tiktok.com/@littleredsaesthetics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.000572,
+    "lng": -3.78434,
+    "facebook": "https://www.facebook.com/433344866876692"
+  },
+  {
+    "id": "skin-geek-falkirk",
+    "name": "Skin Geek",
+    "area": "falkirk",
+    "address": "Fairhaven House, Main Street, Falkirk FK2 0PT",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.skingeek.co.uk/",
+    "bookingUrl": "https://phorest.com/book/salons/skingeek",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1324 306018",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://skingeek.co.uk/",
+      "https://www.instagram.com/skingeekuk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.991135,
+    "lng": -3.710605,
+    "facebook": "https://www.facebook.com/theskingeekuk",
+    "embed": true
+  },
+  {
+    "id": "massagebyalyson-falkirk",
+    "name": "Massagebyalyson",
+    "area": "falkirk",
+    "address": "160 Grahams Road, Falkirk FK2 7BY",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.massagebyalyson.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Stressbuster Massage 60 Minutes",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://massagebyalyson.co.uk/treatment-list",
+    "sourceUrls": [
+      "https://massagebyalyson.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.007446,
+    "lng": -3.78447,
+    "facebook": "https://www.facebook.com/236842793438926"
+  },
+  {
+    "id": "falkirk-thai-massage-falkirk",
+    "name": "Falkirk Thai Massage",
+    "area": "falkirk",
+    "address": "118 Main Street, Falkirk FK2 7PA",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://falkirkthaimassage.co.uk/",
+    "bookingUrl": "https://falkirkthaimassage.setmore.com/",
+    "bookingPlatform": "setmore",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://falkirkthaimassage.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.013512,
+    "lng": -3.789365,
+    "facebook": "https://www.facebook.com/403531589520110",
+    "embed": true
+  },
+  {
+    "id": "walkington-therapies-falkirk",
+    "name": "Walkington Therapies",
+    "area": "falkirk",
+    "address": "9B East Bridge Street, Falkirk FK1 1YD",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.walkingtontherapies.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7967 743846",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.walkingtontherapies.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.99831,
+    "lng": -3.780223,
+    "facebook": "https://www.facebook.com/profile.php?id=100060829345796"
+  },
+  {
+    "id": "unwynd-beauty-massage-studio-falkirk",
+    "name": "UNWYND Beauty & Massage Studio",
+    "area": "falkirk",
+    "address": "Spaces, Brightstone, Williamson Street, Falkirk FK1 1PR",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.unwynd.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7500 187540",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.unwynd.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.997505,
+    "lng": -3.781958,
+    "facebook": "https://www.facebook.com/841584362365996"
+  }
+]

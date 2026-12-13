@@ -1,0 +1,2438 @@
+[
+  {
+    "id": "zen-lifestyle-edinburgh",
+    "name": "Zen Lifestyle",
+    "area": "edinburgh",
+    "address": "25-27 Bruntsfield Place, Edinburgh EH10 4HJ",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.zen-lifestyle.com/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=49ef6856-265c-485d-a1ce-6f83629c587e&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 131 477 3535",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://zen-lifestyle.com/",
+      "https://www.instagram.com/zen_skinandbeautyclinic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.93961,
+    "lng": -3.20477,
+    "facebook": "https://www.facebook.com/ZenLifestyle",
+    "embed": false
+  },
+  {
+    "id": "yuu-beauty-well-being-edinburgh",
+    "name": "Yuu Beauty & Well Being",
+    "area": "edinburgh",
+    "address": "38 Craighall Road, Edinburgh EH6 4RU",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.yuubeauty.co.uk/",
+    "bookingUrl": "https://phorest.com/book/salons/naturaclinicsltdtayuubeautyedi",
+    "bookingPlatform": "phorest",
+    "phone": "+44 131 555 1656",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.yuubeauty.co.uk/",
+      "https://www.instagram.com/yuu_beauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.976727,
+    "lng": -3.197291,
+    "facebook": "https://www.facebook.com/yuubeautyedinburgh",
+    "embed": true
+  },
+  {
+    "id": "medusa-hanover-street-edinburgh",
+    "name": "Medusa Hanover Street",
+    "area": "edinburgh",
+    "address": "113 Hanover Street, Edinburgh EH2 1DJ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.medusahair.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=ce637730-beab-4fdf-b788-8c8ec997b31f&showSalons=1&tab=book",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and finish",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow dry",
+        "amount": 41,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full head tint",
+        "amount": 77,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.medusahair.co.uk/price-list/",
+    "sourceUrls": [
+      "https://www.medusahair.co.uk/",
+      "https://www.instagram.com/medusahairdressing"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.954697,
+    "lng": -3.197768,
+    "facebook": "https://www.facebook.com/medusaedinburgh",
+    "embed": false
+  },
+  {
+    "id": "cheynes-lothian-road-edinburgh",
+    "name": "Cheynes Lothian Road",
+    "area": "edinburgh",
+    "address": "39 Lothian Road, Edinburgh EH1 2DJ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.cheyneshairdressing.com/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=e7d386ed-962f-48f3-a42d-ccdf72d04c1a&tab=book&showSalons=1",
+    "bookingPlatform": "other",
+    "phone": "+44 131 478 3522",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 39.95,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Balayage",
+        "amount": 154.5,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full Head Highlights",
+        "amount": 134.7,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.cheyneshairdressing.com/pricing",
+    "sourceUrls": [
+      "https://www.cheyneshairdressing.com/",
+      "https://www.instagram.com/cheyneshair",
+      "https://www.tiktok.com/@cheyneshairdressing"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.948105,
+    "lng": -3.20618,
+    "facebook": "https://www.facebook.com/cheyneshairdressing",
+    "embed": false
+  },
+  {
+    "id": "the-zone-health-beauty-edinburgh",
+    "name": "The Zone Health & Beauty",
+    "area": "edinburgh",
+    "address": "101 Colinton Road, Edinburgh EH14 1AL",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.thezoneedinburgh.com/",
+    "bookingUrl": "https://phorest.com/book/salons/thezone",
+    "bookingPlatform": "phorest",
+    "phone": "+44 131 443 8181",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Platinum HydraFacial",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Platinum Personalised HydraFacial",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Murad Method Facial (60-min)",
+        "amount": 97,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "CND Plexigel Manicure",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "CND Shellac Manicure",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "CND Vinylux Manicure",
+        "amount": 36,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thezoneedinburgh.com/pricelist",
+    "sourceUrls": [
+      "https://www.thezoneedinburgh.com/",
+      "https://www.instagram.com/thezoneedinburgh"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.928005,
+    "lng": -3.229595,
+    "embed": true
+  },
+  {
+    "id": "siam-therapy-edinburgh",
+    "name": "Siam Therapy",
+    "area": "edinburgh",
+    "address": "93 George Street, Edinburgh EH2 3ES",
+    "services": [
+      "massage"
+    ],
+    "website": "https://siamtherapy.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7564 958065",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Organic aromatherapy oil 60 minutes",
+        "amount": 57,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Traditional Thai back massage (no oil) 60 minutes",
+        "amount": 57,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://siamtherapy.co.uk/services/",
+    "sourceUrls": [
+      "https://siamtherapy.co.uk/",
+      "https://www.instagram.com/siamtherapy"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.952904,
+    "lng": -3.20226,
+    "facebook": "https://www.facebook.com/profile.php?id=100064068542038"
+  },
+  {
+    "id": "fior-health-beauty-edinburgh",
+    "name": "Fior Health & Beauty",
+    "area": "edinburgh",
+    "address": "13 Hamilton Place, Edinburgh EH3 5BA",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.fiorhealthandbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 131 629 3313",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure with traditional polish - 45 min",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac hands - 45 min",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Swedish Massage 60 min",
+        "amount": 66,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://fiorhealthandbeauty.co.uk/treatments",
+    "sourceUrls": [
+      "https://fiorhealthandbeauty.co.uk/",
+      "https://www.instagram.com/fior_health_and_beauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.958996,
+    "lng": -3.207562,
+    "facebook": "https://www.facebook.com/fiorclinic"
+  },
+  {
+    "id": "allure-beauty-lounge-edinburgh",
+    "name": "Allure Beauty Lounge",
+    "area": "edinburgh",
+    "address": "25 Marchmont Crescent, Edinburgh EH9 1HQ",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://www.allurebeautylounge.co.uk/",
+    "bookingUrl": "https://ovatu.com/sites/allure-beauty-lounge/7698/reservation?__render=page",
+    "bookingPlatform": "ovatu",
+    "phone": "+44 131 261 6282",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.allurebeautylounge.co.uk/",
+      "https://www.instagram.com/allure_beauty_lounge_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.937958,
+    "lng": -3.193251,
+    "facebook": "https://www.facebook.com/Allurebeautylounge.co.uk",
+    "embed": true
+  },
+  {
+    "id": "that-rosie-glow-edinburgh",
+    "name": "That Rosie Glow",
+    "area": "edinburgh",
+    "address": "11 East Norton Place, Edinburgh EH7 5DR",
+    "services": [
+      "makeup-artists",
+      "nail-salons",
+      "hairdressers",
+      "beauty-salons"
+    ],
+    "website": "https://www.thatrosieglow.com/",
+    "bookingUrl": "https://www.fresha.com/providers/that-rosie-glow-za52u44t?pId=163138",
+    "bookingPlatform": "fresha",
+    "phone": "+44 131 661 4927",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thatrosieglow.com/",
+      "https://www.instagram.com/thatrosieglow"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.957424,
+    "lng": -3.17078,
+    "facebook": "https://www.facebook.com/thatrosieglow",
+    "embed": false
+  },
+  {
+    "id": "betiva-beauty-edinburgh",
+    "name": "Betiva Beauty",
+    "area": "edinburgh",
+    "address": "7 Morningside Drive, Edinburgh EH10 5LZ",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.betiva.co.uk/",
+    "bookingUrl": "https://s-iq.co/bookingportal/dist/?salonid=45c82099-3706-497f-8e40-16f99d71888a&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 7932 478301",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.betiva.co.uk/",
+      "https://www.instagram.com/betivabeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.924198,
+    "lng": -3.210545,
+    "facebook": "https://www.facebook.com/betivabeauty",
+    "embed": false
+  },
+  {
+    "id": "the-method-edinburgh",
+    "name": "The Method",
+    "area": "edinburgh",
+    "address": "9 St Stephen Street, Edinburgh EH3 5AN",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "http://www.themethod.life/",
+    "bookingUrl": "https://www.fresha.com/a/the-method-edinburgh-uk-9-st-stephen-street-he84vu4h",
+    "bookingPlatform": "fresha",
+    "phone": "+44 131 225 4700",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://themethodonline.com/",
+      "https://www.instagram.com/wearethemethod"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.957565,
+    "lng": -3.207329,
+    "facebook": "https://www.facebook.com/wearethemethod",
+    "embed": false
+  },
+  {
+    "id": "u-beauty-therapy-edinburgh",
+    "name": "U Beauty Therapy, Edinburgh",
+    "area": "edinburgh",
+    "address": "41 Roseburn Terrace, Edinburgh EH12 5NQ",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.ubeautytherapy.co.uk/",
+    "bookingUrl": "https://phorest.com/book/salons/ubeautytherapy",
+    "bookingPlatform": "phorest",
+    "phone": "+44 131 313 3535",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ubeautytherapy.co.uk/",
+      "https://www.instagram.com/ubeautytherapy"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.945671,
+    "lng": -3.234744,
+    "facebook": "https://www.facebook.com/ubeautytherapy",
+    "embed": true
+  },
+  {
+    "id": "awbeautician-beauty-therapy-edinburgh",
+    "name": "Awbeautician -beauty Therapy",
+    "area": "edinburgh",
+    "address": "20 Niddrie Marischal Crescent, Edinburgh EH16 4LA",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.awbeautician.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7757 119190",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Microdermabrasion",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.awbeautician.co.uk/prices",
+    "sourceUrls": [
+      "https://www.awbeautician.co.uk/",
+      "https://www.instagram.com/awbeautician_beauty_clinic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.93343,
+    "lng": -3.123242,
+    "facebook": "https://www.facebook.com/awbeauticians"
+  },
+  {
+    "id": "row66-edinburgh",
+    "name": "Row66",
+    "area": "edinburgh",
+    "address": "66 Henderson Row, Edinburgh EH3 5BJ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://www.row66.co.uk/",
+    "bookingUrl": "https://phorest.com/book/salons/row66",
+    "bookingPlatform": "phorest",
+    "phone": "+44 131 629 3939",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beyondbond.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.959869,
+    "lng": -3.206019,
+    "facebook": "https://www.facebook.com/Row66ltd",
+    "embed": true
+  },
+  {
+    "id": "peaches-colinton-edinburgh",
+    "name": "Peaches Colinton",
+    "area": "edinburgh",
+    "address": "54 Bridge Road, Edinburgh EH13 0LQ",
+    "services": [
+      "beauty-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "https://www.peachescolinton.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 131 441 2266",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Medik8 Expert Facial",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Medik8 Expert Plus Facial",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.peachescolinton.co.uk/medik8",
+    "sourceUrls": [
+      "https://www.peachescolinton.co.uk/",
+      "https://www.instagram.com/peachescolinton"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.907326,
+    "lng": -3.258227,
+    "facebook": "https://www.facebook.com/Peachescolinton"
+  },
+  {
+    "id": "glo-holistic-beauty-therapy-edinburgh",
+    "name": "Glo Holistic Beauty Therapy",
+    "area": "edinburgh",
+    "address": "67 Commercial Street, Edinburgh EH6 6LH",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.gloholistic.com/",
+    "bookingUrl": "https://www.treatwell.co.uk/place/glo-holistic-beauty/",
+    "bookingPlatform": "treatwell",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Jessica GELeration gel manicure - 1 hour",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Jessica manicure",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder overlay (Builder In A Bottle)",
+        "amount": 40,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://gloholistic.com/pages/nails",
+    "sourceUrls": [
+      "https://gloholistic.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.976933,
+    "lng": -3.170807,
+    "embed": false
+  },
+  {
+    "id": "inner-city-sanctum-edinburgh",
+    "name": "Inner(city)sanctum",
+    "area": "edinburgh",
+    "address": "240 Leith Walk, Edinburgh EH6 5EL",
+    "services": [
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.innercitysanctum.co.uk/",
+    "bookingUrl": "https://bookings.gettimely.com/innercitysanctum/bb/book",
+    "bookingPlatform": "timely",
+    "phone": "+44 131 553 1016",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Builder gel overlays",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.innercitysanctum.co.uk/treatments/nails",
+    "sourceUrls": [
+      "https://www.innercitysanctum.co.uk/",
+      "https://www.instagram.com/innercitysanctum"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.966473,
+    "lng": -3.17556,
+    "facebook": "https://www.facebook.com/innercitysanctum1",
+    "embed": true
+  },
+  {
+    "id": "the-beauty-works-edinburgh",
+    "name": "The Beauty Works",
+    "area": "edinburgh",
+    "address": "12 Ormiston Terrace, Edinburgh EH12 7SJ",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.tbwweb.com/",
+    "bookingUrl": "https://phorest.com/book/salons/thebeautyworks1",
+    "bookingPlatform": "phorest",
+    "phone": "+44 131 316 4441",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.tbwweb.com/",
+      "https://www.instagram.com/thebeautyworksedinburgh"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.942802,
+    "lng": -3.283721,
+    "facebook": "https://www.facebook.com/thebeautyworksedinburgh",
+    "embed": true
+  },
+  {
+    "id": "moi-beauty-edinburgh",
+    "name": "Moi Beauty",
+    "area": "edinburgh",
+    "address": "90 Comiston Road, Edinburgh EH10 5QJ",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.moibeauty.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 131 629 4532",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Tailor Made Massage 30mins",
+        "amount": 52,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.moibeauty.co.uk/treatments/body/",
+    "sourceUrls": [
+      "https://www.moibeauty.co.uk/",
+      "https://www.instagram.com/moibeautysalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.922569,
+    "lng": -3.21127,
+    "facebook": "https://www.facebook.com/pages/Moi-Beauty/129458994330"
+  },
+  {
+    "id": "soul-therapy-edinburgh",
+    "name": "Soul Therapy",
+    "area": "edinburgh",
+    "address": "94 Montgomery Street, Edinburgh EH7 5HE",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.soultherapywellbeing.com/",
+    "bookingUrl": "https://www.fresha.com/a/soul-therapy-wellbeing-edinburgh-94-montgomery-street-ec2b37fq?pId=526967",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7740 684364",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Monu Revitalising Facial (30 mins)",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Monu Aromatherapy Facial (60 mins)",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.soultherapywellbeing.com/treatments",
+    "sourceUrls": [
+      "https://www.soultherapywellbeing.com/",
+      "https://www.instagram.com/soultherapywellbeing",
+      "https://www.tiktok.com/@soultherapywellbeing"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.959225,
+    "lng": -3.177391,
+    "facebook": "https://www.facebook.com/soultherapywellbeing",
+    "embed": false
+  },
+  {
+    "id": "joy-beauty-therapy-edinburgh",
+    "name": "Joy Beauty Therapy",
+    "area": "edinburgh",
+    "address": "5 Telford Road, Edinburgh EH4 2AQ",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.joybeautytherapy.co.uk/",
+    "bookingUrl": "https://joybeautytherapy1.gettimely.com/book",
+    "bookingPlatform": "timely",
+    "phone": "+44 131 332 4088",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.joybeautytherapy.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.961002,
+    "lng": -3.258238,
+    "facebook": "https://www.facebook.com/joybeautytherapy",
+    "embed": true
+  },
+  {
+    "id": "true-thai-therapy-edinburgh",
+    "name": "True Thai Therapy",
+    "area": "edinburgh",
+    "address": "55 Causewayside, Edinburgh EH9 1QF",
+    "services": [
+      "massage"
+    ],
+    "website": "https://truethaiedinburgh.co.uk/",
+    "bookingUrl": "https://truethaitherapyedinburgh.setmore.com/",
+    "bookingPlatform": "setmore",
+    "phone": null,
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Traditional Thai Body Massage 60 Minutes",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep Tissue Oil Massage 60 Minutes",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep Tissue Hot Oil Massage 60 Minutes",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://truethaiedinburgh.co.uk/treatments/",
+    "sourceUrls": [
+      "https://truethaiedinburgh.co.uk/",
+      "https://www.instagram.com/truethai_edinburgh"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.938244,
+    "lng": -3.181271,
+    "facebook": "https://www.facebook.com/truethaitherapy",
+    "embed": true
+  },
+  {
+    "id": "mind-and-body-thai-spa-edinburgh",
+    "name": "Mind and Body Thai Spa",
+    "area": "edinburgh",
+    "address": "244 Morrison Street, Edinburgh EH3 8DT",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://mindandbodyspa.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 131 629 5860",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Thai Combination Massage 60 min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Swedish Relax Massage 60 min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep Tissue Massage 60 min",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mindandbodyspa.co.uk/",
+    "sourceUrls": [
+      "https://mindandbodyspa.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.946304,
+    "lng": -3.214387,
+    "facebook": "https://www.facebook.com/1000888433263911"
+  },
+  {
+    "id": "rebalance-massage-clinic-edinburgh",
+    "name": "Rebalance Massage Clinic",
+    "area": "edinburgh",
+    "address": "46 Pleasance, Edinburgh EH8 9TJ",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.rebalance.scot/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7854 192476",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Sports & Clinical Massage 60 min",
+        "amount": 78.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.rebalance.scot/services--prices.html",
+    "sourceUrls": [
+      "https://www.rebalance.scot/",
+      "https://www.instagram.com/rebalance.scot"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.948219,
+    "lng": -3.18147,
+    "facebook": "https://www.facebook.com/RebalancePeebles"
+  },
+  {
+    "id": "udon-thai-spa-and-therapy-edinburgh",
+    "name": "Udon Thai Spa And Therapy",
+    "area": "edinburgh",
+    "address": "70 Montrose Terrace, Edinburgh EH7 5DP",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.udonthaispaandtherapy.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 131 563 1166",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Traditional Thai Massage 60 mins",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai Hot Oil Massage 60 mins",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai Aroma Oil Massage 60 mins",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.udonthaispaandtherapy.com/massage",
+    "sourceUrls": [
+      "https://www.udonthaispaandtherapy.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.957085,
+    "lng": -3.169969,
+    "facebook": "https://www.facebook.com/udonthaimassage"
+  },
+  {
+    "id": "mb-fusion-massage-studio-edinburgh",
+    "name": "Mb Fusion Massage Studio",
+    "area": "edinburgh",
+    "address": "21 Lansdowne Crescent, Edinburgh EH12 5EH",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.mbfusion.co.uk/",
+    "bookingUrl": "https://www.fresha.com/a/mb-fusion-edinburgh-massage-therapy-edinburgh-uk-21-lansdowne-crescent-w4ovakh5",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7828 598337",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mbfusion.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.946953,
+    "lng": -3.21943,
+    "embed": false
+  },
+  {
+    "id": "chinese-health-massage-therapy-long-life-spa-edinburgh",
+    "name": "Chinese Health Massage Therapy (Long Life Spa)",
+    "area": "edinburgh",
+    "address": "26 Dalry Road, Edinburgh EH11 2BA",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://longlifespatherapy.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7935 588688",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Swedish Massage 60 mins",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Chinese Tui Na Massage (Meridian Massage) 60 mins",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://longlifespatherapy.com/massage-therapies/",
+    "sourceUrls": [
+      "https://longlifespatherapy.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.94511,
+    "lng": -3.217492,
+    "facebook": "https://www.facebook.com/LongLifeSpaTherapy"
+  },
+  {
+    "id": "meadows-retreat-edinburgh",
+    "name": "Meadows Retreat",
+    "area": "edinburgh",
+    "address": "37 Buccleuch Street, Edinburgh EH8 9LT",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.meadowsretreat.co.uk/",
+    "bookingUrl": "https://meadowsretreat.as.me/",
+    "bookingPlatform": "acuity",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://meadowsretreat.co.uk/",
+      "https://www.instagram.com/meadows_retreat"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.943035,
+    "lng": -3.184446,
+    "facebook": "https://www.facebook.com/meadowsretreatstudio",
+    "embed": true
+  },
+  {
+    "id": "jaydee-massage-therapies-edinburgh",
+    "name": "Jaydee Massage Therapies",
+    "area": "edinburgh",
+    "address": "67-71 Colinton Road, Edinburgh EH10 5EG",
+    "services": [
+      "massage"
+    ],
+    "website": "https://jaydee.scot/",
+    "bookingUrl": "https://www.fresha.com/book-now/jaydee-massage-therapies-exojxzi1/all-offer?share=true&pId=861535",
+    "bookingPlatform": "fresha",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://jaydee.scot/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.93084,
+    "lng": -3.219497,
+    "facebook": "https://www.facebook.com/JaydeeMassageTherapies",
+    "embed": false
+  },
+  {
+    "id": "sabai-body-massage-in-edinburgh",
+    "name": "Sabai Body Massage in Edinburgh",
+    "area": "edinburgh",
+    "address": "64 Corstorphine Road, Edinburgh EH12 6JQ",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.sabaibodymassage.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/sabai-body-massage-in-edinburgh-lw04u2b4/services?lid=2599097&share&pId=2517289",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7519 008531",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sabaibodymassage.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.944878,
+    "lng": -3.2518,
+    "facebook": "https://www.facebook.com/595835343611165",
+    "embed": false
+  },
+  {
+    "id": "jasmine-thai-herbal-and-spa-edinburgh",
+    "name": "Jasmine Thai Herbal and Spa",
+    "area": "edinburgh",
+    "address": "50 Haymarket Terrace, Edinburgh EH12 5LA",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://jasminethaiherbalspa.co.uk/",
+    "bookingUrl": "https://jasminethaiherbalspa.simplybook.it/v2/",
+    "bookingPlatform": "other",
+    "phone": "+44 131 313 0964",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://jasminethaiherbalspa.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.946053,
+    "lng": -3.220936,
+    "facebook": "https://www.facebook.com/JasmineThaiHerbalSpa",
+    "embed": true
+  },
+  {
+    "id": "wellness-thai-massage-therapy-edinburgh",
+    "name": "Wellness Thai Massage Therapy",
+    "area": "edinburgh",
+    "address": "First Floor, 93 Constitution Street, Edinburgh EH6 7AE",
+    "services": [
+      "massage"
+    ],
+    "website": "https://wellnessthaimassage.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7492 890900",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Traditional Thai Massage 60 minutes",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai Deep Tissue Oil Massage 60 minutes",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aromatherapy Body Massage 60 minutes",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.wellnessthaimassage.co.uk/",
+    "sourceUrls": [
+      "https://www.wellnessthaimassage.co.uk/",
+      "https://www.instagram.com/wellness.thai"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.97319,
+    "lng": -3.16807,
+    "facebook": "https://www.facebook.com/people/Wellness-Thai/100090603305642"
+  },
+  {
+    "id": "essential-health-massage-therapy-edinburgh",
+    "name": "Essential Health Massage Therapy",
+    "area": "edinburgh",
+    "address": "44 Hillview Crescent, Edinburgh EH12 8QG",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.essentialhealthmassagetherapy.com",
+    "bookingUrl": "https://www.fresha.com/book-now/essential-health-massage-therapy-x5jrzexg/all-offer?pId=802935",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7947 259240",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Bespoke Facial",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Deep Cleansing Facial",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Rejuvenating Facial",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.essentialhealthmassagetherapy.com/facial-treatments",
+    "sourceUrls": [
+      "https://www.essentialhealthmassagetherapy.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.946712,
+    "lng": -3.285674,
+    "facebook": "https://www.facebook.com/essentialhealthmassagetherapy",
+    "embed": false
+  },
+  {
+    "id": "hermeduss-sports-deep-tissue-massage-edinburgh",
+    "name": "Hermeduss Sports & Deep tissue massage",
+    "area": "edinburgh",
+    "address": "9 Gillespie Place, Edinburgh EH10 4HS",
+    "services": [
+      "massage"
+    ],
+    "website": "https://hermeduss.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7860 211726",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Sports Massage 60 min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Relaxation Massage 60 min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep Tissue Massage 60 min",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hermeduss.co.uk/",
+    "sourceUrls": [
+      "https://hermeduss.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.940689,
+    "lng": -3.203902,
+    "facebook": "https://www.facebook.com/237893156283400"
+  },
+  {
+    "id": "cyan-therapy-edinburgh",
+    "name": "Cyan Therapy",
+    "area": "edinburgh",
+    "address": "170 Gorgie Road, Edinburgh EH11 2NT",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.cyantherapy.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7456 672024",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Deep Tissue Massage 30 mins",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Swedish Massage 30 mins",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Sports Massage 30 mins",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://cyantherapy.co.uk/prices-of-massage",
+    "sourceUrls": [
+      "https://cyantherapy.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.937988,
+    "lng": -3.232323
+  },
+  {
+    "id": "hollywood-nailspa-edinburgh",
+    "name": "Hollywood Nailspa",
+    "area": "edinburgh",
+    "address": "59 Newington Road, Edinburgh EH9 1QW",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.hollywoodnailspa.uk/",
+    "bookingUrl": "https://appbooking.vdit.co.uk/Beauty/FindService/?cid=20250117103921758701",
+    "bookingPlatform": "other",
+    "phone": "+44 131 466 4888",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full set Coloured Powder",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full set acrylic overlay",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full set with Shellac Gel Polish",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hollywoodnailspa.uk/services/",
+    "sourceUrls": [
+      "https://hollywoodnailspa.uk/",
+      "https://www.instagram.com/hwnailspa",
+      "https://www.tiktok.com/@hwnailspa"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.938103,
+    "lng": -3.17844,
+    "facebook": "https://www.facebook.com/hwnailspa",
+    "embed": true
+  },
+  {
+    "id": "cute-but-deadly-nail-co-edinburgh",
+    "name": "Cute But Deadly Nail Co",
+    "area": "edinburgh",
+    "address": "30 Easter Road, Edinburgh EH7 5RG",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.cutebutdeadly.co.uk/",
+    "bookingUrl": "https://www.fresha.com/a/cute-but-deadly-nail-co-bathgate-bathgate-18-easter-inch-road-na9mdzzq",
+    "bookingPlatform": "fresha",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://cutebutdeadly.co.uk/",
+      "https://www.instagram.com/cutebutdeadlynailco.bathgate"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.95821,
+    "lng": -3.171659,
+    "facebook": "https://www.facebook.com/cutebutdeadly",
+    "embed": false
+  },
+  {
+    "id": "t1-nail-spa-edinburgh",
+    "name": "T1 Nail Spa",
+    "area": "edinburgh",
+    "address": "1 Montagu Terrace, Edinburgh EH3 5QX",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.t1nailspa.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 131 259 0100",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Acrylic - Overlay",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB / Builder gel",
+        "amount": 28,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.t1nailspa.co.uk/",
+    "sourceUrls": [
+      "https://www.t1nailspa.co.uk/",
+      "https://www.instagram.com/t1nailspa"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.971153,
+    "lng": -3.208597,
+    "facebook": "https://www.facebook.com/101839475880903"
+  },
+  {
+    "id": "nail-hub-edinburgh",
+    "name": "Nail Hub",
+    "area": "edinburgh",
+    "address": "65 Home Street, Edinburgh EH3 9JP",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nailhub.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 131 229 7888",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Express Manicure",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB Gel Overlays",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Hard Gel / BIAB Extensions",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.nailhub.co.uk/our-treatments",
+    "sourceUrls": [
+      "https://www.nailhub.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.942215,
+    "lng": -3.203362,
+    "facebook": "https://www.facebook.com/702652959788042"
+  },
+  {
+    "id": "ocean-nail-spa-edinburgh",
+    "name": "Ocean Nail & Spa Edinburgh",
+    "area": "edinburgh",
+    "address": "Ocean Terminal Shopping Centre, Ocean Drive, Edinburgh EH6 6JJ",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://oceannailspa.uk/booking",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7391 295777",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Clear",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Gel",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB Gel",
+        "amount": 32,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://oceannailspa.uk/services",
+    "sourceUrls": [
+      "https://oceannailspa.uk/booking",
+      "https://www.instagram.com/oceannailandspa.edinburgh"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.979988,
+    "lng": -3.179605,
+    "facebook": "https://www.facebook.com/people/Ocean-Nail-Spa-Edinburgh/100064060177386"
+  },
+  {
+    "id": "top-nails-spa-edinburgh",
+    "name": "Top Nails & Spa Edinburgh",
+    "area": "edinburgh",
+    "address": "22 Deanhaugh Street, Edinburgh EH4 1LY",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://topnailsandspaedinburgh.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full set",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder gel/BIAB full set",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac or gel colour on hands",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://topnailsandspaedinburgh.com/services.html",
+    "sourceUrls": [
+      "http://topnailsandspaedinburgh.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.958187,
+    "lng": -3.209435,
+    "facebook": "https://www.facebook.com/profile.php?id=100058130991580"
+  },
+  {
+    "id": "ambiance-nailspa-edinburgh",
+    "name": "Ambiance nailspa",
+    "area": "edinburgh",
+    "address": "60 Clerk Street, Edinburgh EH8 9JB",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ambiancenailspa.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 131 274 0819",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Acrylic with Gel Polish",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure with Gel",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ambiancenailspa.co.uk/pricelist/",
+    "sourceUrls": [
+      "https://www.ambiancenailspa.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.941914,
+    "lng": -3.181722,
+    "facebook": "https://www.facebook.com/101022362929954"
+  },
+  {
+    "id": "have-a-nice-day-studios-edinburgh",
+    "name": "Have A Nice Day Studios",
+    "area": "edinburgh",
+    "address": "Rm 14, 130 Leith Walk, Edinburgh EH6 5DT",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.haveanicedaystudios.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Bare Nails Manicure",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish Manicure",
+        "amount": 43,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB (Builder In A Bottle)",
+        "amount": 53,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.haveanicedaystudios.com/pricelists",
+    "sourceUrls": [
+      "https://www.haveanicedaystudios.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.968288,
+    "lng": -3.17401,
+    "facebook": "https://www.facebook.com/181680748369527"
+  },
+  {
+    "id": "lipstick-lashes-locks-edinburgh",
+    "name": "Lipstick, Lashes & Locks",
+    "area": "edinburgh",
+    "address": "67 Causewayside, Edinburgh EH9 1QF",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.lipsticklashesandlocks.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 131 281 1942",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Curly Cuts",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Straight Cuts",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Balayage / Highlights",
+        "amount": 80,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.lipsticklashesandlocks.com/",
+    "sourceUrls": [
+      "https://www.lipsticklashesandlocks.com/",
+      "https://www.instagram.com/lipsticklashesandlocks"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.938129,
+    "lng": -3.181041
+  },
+  {
+    "id": "arthaus-edinburgh",
+    "name": "Arthaus",
+    "area": "edinburgh",
+    "address": "111 Broughton Street, Edinburgh EH1 3RZ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.arthaushair.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 131 556 6858",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Style",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blowdry",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full Head Colour",
+        "amount": 80,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.arthaushair.com/",
+    "sourceUrls": [
+      "https://www.arthaushair.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.958988,
+    "lng": -3.190304,
+    "facebook": "https://www.facebook.com/arthaushair1"
+  },
+  {
+    "id": "danielle-carr-hairdressing-edinburgh",
+    "name": "Danielle-carr Hairdressing",
+    "area": "edinburgh",
+    "address": "66 Newington Road, Edinburgh EH9 1QN",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.daniellecarrhairdressing.com/",
+    "bookingUrl": "https://beautybykelsang.mytreatwell.co.uk/services.html",
+    "bookingPlatform": "treatwell",
+    "phone": "+44 131 667 7303",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Colour",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express Manicure",
+        "amount": 29,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Swedish Massage (Full body- 60mins)",
+        "amount": 63,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep Tissue Massage (Full Body – 60mins)",
+        "amount": 63,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://daniellecarrhairdressing.com/beauty-services/",
+    "sourceUrls": [
+      "https://daniellecarrhairdressing.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.937893,
+    "lng": -3.178781,
+    "embed": false
+  },
+  {
+    "id": "connolly-hair-edinburgh",
+    "name": "Connolly Hair",
+    "area": "edinburgh",
+    "address": "16 Howe Street, Edinburgh EH3 6TD",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.connollyhair.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=5a940de4-ee79-4ff4-9f44-08cf0bc58d2f&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 131 226 5300",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies Cut & Style",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow-dry",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.connollyhair.co.uk/services",
+    "sourceUrls": [
+      "https://www.connollyhair.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.956047,
+    "lng": -3.202292,
+    "facebook": "https://www.facebook.com/connollyhairdressing",
+    "embed": false
+  },
+  {
+    "id": "march-hair-edinburgh",
+    "name": "March-hair Edinburgh",
+    "area": "edinburgh",
+    "address": "7 Marchmont Road, Edinburgh EH9 1HY",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.march-hair.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 131 229 8212",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Dry cut",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet cut",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut and blow-dry",
+        "amount": 52,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.march-hair.com/?page_id=188",
+    "sourceUrls": [
+      "https://www.march-hair.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.939411,
+    "lng": -3.195005,
+    "facebook": "https://www.facebook.com/384959684952283"
+  },
+  {
+    "id": "salon-328-edinburgh",
+    "name": "Salon 328",
+    "area": "edinburgh",
+    "address": "32 Montrose Terrace, Edinburgh EH7 5DL",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.salon328.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry (冼吹剪)",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle (新造型)",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry (吹髮)",
+        "amount": 30,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://salon328.co.uk/pricelist/",
+    "sourceUrls": [
+      "https://salon328.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.956791,
+    "lng": -3.171487,
+    "facebook": "https://www.facebook.com/Salon328.edinburgh"
+  },
+  {
+    "id": "indigo-hair-beauty-edinburgh",
+    "name": "Indigo Hair & Beauty",
+    "area": "edinburgh",
+    "address": "332 Leith Walk, Edinburgh EH6 5BR",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.indigo.scot/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 131 554 1612",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Express Cut 30 min",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Shampoo & Blowdry 45 min",
+        "amount": 32,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Shampoo & Blowdry with Curls 60 min",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Manicure 60 min",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB Manicure with Gel Overlay 90 min",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express Polish Manicure (not gel) 45 min",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Classic Facial 60 min",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.indigo.scot/price-list",
+    "sourceUrls": [
+      "https://www.indigo.scot/",
+      "https://www.instagram.com/indigohairandbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.964561,
+    "lng": -3.17716,
+    "facebook": "https://www.facebook.com/429776333793179"
+  },
+  {
+    "id": "barocco-hair-salon-edinburgh",
+    "name": "Barocco Hair Salon",
+    "area": "edinburgh",
+    "address": "60 Corstorphine High Street, Edinburgh EH12 7SY",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://baroccohair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Blowdry",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Semi-permanent colour",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full head tint",
+        "amount": 57.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.baroccohair.co.uk/price-list.html",
+    "sourceUrls": [
+      "https://www.baroccohair.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.940525,
+    "lng": -3.284809
+  },
+  {
+    "id": "bau-hair-design-edinburgh",
+    "name": "Bau Hair Design",
+    "area": "edinburgh",
+    "address": "5 Brougham Street, Edinburgh EH3 9JS",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://www.bauhair.co.uk/",
+    "bookingUrl": "https://bauhairdesign.gettimely.com/book",
+    "bookingPlatform": "timely",
+    "phone": "+44 131 466 0506",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Full Head Highlights",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Half Head Highlights",
+        "amount": 104,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Balayage / Ombré",
+        "amount": 104,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Barbering Cut",
+        "amount": 48,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.bauhair.co.uk/prices/",
+    "sourceUrls": [
+      "https://www.bauhair.co.uk/",
+      "https://www.instagram.com/bauhairdesign"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.943417,
+    "lng": -3.20307,
+    "facebook": "https://www.facebook.com/bauhairdesign",
+    "embed": true
+  },
+  {
+    "id": "salon-fairnington-edinburgh",
+    "name": "Salon Fairnington",
+    "area": "edinburgh",
+    "address": "152 Dalkeith Road, Edinburgh EH16 5DX",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.salonfairnington.com/",
+    "bookingUrl": "https://www.treatwell.co.uk/place/salon-fairnington/",
+    "bookingPlatform": "treatwell",
+    "phone": "+44 131 667 7161",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salonfairnington.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.93388,
+    "lng": -3.167099,
+    "facebook": "https://www.facebook.com/salonfairnington",
+    "embed": false
+  },
+  {
+    "id": "pomona-edinburgh",
+    "name": "Pomona",
+    "area": "edinburgh",
+    "address": "175 Dundee Street, Edinburgh EH11 1BY",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://pomonahair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 131 221 9691",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and Finish",
+        "amount": 54,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Highlights (Partial)",
+        "amount": 121,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Highlights (Half Hsad)",
+        "amount": 135,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://pomonahair.co.uk/our-services",
+    "sourceUrls": [
+      "https://pomonahair.co.uk/",
+      "https://www.instagram.com/pomonahair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.939827,
+    "lng": -3.219968,
+    "facebook": "https://www.facebook.com/pomonahair"
+  },
+  {
+    "id": "ishi-salon-edinburgh",
+    "name": "Ishi Salon",
+    "area": "edinburgh",
+    "address": "4 Roseneath Street, Edinburgh EH9 1JH",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.ishisalon.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 131 229 4111",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash, cut and finish",
+        "amount": 20,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Half head highlights",
+        "amount": 73.5,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "T-line highlights",
+        "amount": 68.5,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.ishisalon.co.uk/services",
+    "sourceUrls": [
+      "https://www.ishisalon.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.938213,
+    "lng": -3.192088,
+    "facebook": "https://www.facebook.com/ishisalon"
+  },
+  {
+    "id": "babu-hair-beauty-edinburgh",
+    "name": "Babu Hair & Beauty",
+    "area": "edinburgh",
+    "address": "104 Marchmont Crescent, Edinburgh EH9 1HD",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "http://www.babuhair.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 131 477 9116",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Coloured",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Luxury dermalogica facial",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microzone facial",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.babuhair.com/beauty-prices/",
+    "sourceUrls": [
+      "http://www.babuhair.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.936153,
+    "lng": -3.194228,
+    "facebook": "https://www.facebook.com/babuhairandbeauty"
+  },
+  {
+    "id": "short-cut-to-the-shore-edinburgh",
+    "name": "Short Cut to The Shore",
+    "area": "edinburgh",
+    "address": "30 Henderson Street, Edinburgh EH6 6DE",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://www.shortcuttotheshore.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7936 520387",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircuts",
+        "amount": 18,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.shortcuttotheshore.com",
+    "sourceUrls": [
+      "http://www.shortcuttotheshore.com"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.973061,
+    "lng": -3.173071,
+    "facebook": "https://www.facebook.com/shortcuttotheshoreleithbarbers"
+  },
+  {
+    "id": "the-gloss-house-edinburgh",
+    "name": "The Gloss House",
+    "area": "edinburgh",
+    "address": "24 Grindlay Street, Edinburgh EH3 9AP",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.theglosshousesalon.co.uk/",
+    "bookingUrl": "https://v2-book.getslick.com/salon/5205",
+    "bookingPlatform": "slick",
+    "phone": "+44 131 629 0010",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Style",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 41,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry with Pin Curls",
+        "amount": 44,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://theglosshousesalon.co.uk/services",
+    "sourceUrls": [
+      "https://theglosshousesalon.co.uk/",
+      "https://www.instagram.com/theglosshouse_salon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.946709,
+    "lng": -3.204468,
+    "facebook": "https://www.facebook.com/glosshousesalon",
+    "embed": true
+  },
+  {
+    "id": "adam-and-eve-barber-edinburgh",
+    "name": "Adam and Eve Barber",
+    "area": "edinburgh",
+    "address": "157 Dalry Road, Edinburgh EH11 2EA",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.adam-eve.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Men - Haircut 30 min",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Men - Skin Fade",
+        "amount": 22,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.adam-eve.uk/services-1",
+    "sourceUrls": [
+      "https://www.adam-eve.uk/",
+      "https://www.tiktok.com/@wix"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.942673,
+    "lng": -3.221241,
+    "facebook": "https://www.facebook.com/108181721460215"
+  },
+  {
+    "id": "him-grooming-edinburgh",
+    "name": "HIM Grooming",
+    "area": "edinburgh",
+    "address": "2 Lynedoch Place, Edinburgh EH3 7PX",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://www.himgrooming.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7393 625009",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Wet Cut",
+        "amount": 32,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.himgrooming.com/pages/salonPrices.html",
+    "sourceUrls": [
+      "http://www.himgrooming.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.951782,
+    "lng": -3.212588,
+    "facebook": "https://www.facebook.com/HimGrooming"
+  },
+  {
+    "id": "sink-and-anchor-barber-shop-edinburgh",
+    "name": "Sink and Anchor Barber Shop",
+    "area": "edinburgh",
+    "address": "48 E Fountainbridge, Edinburgh EH3 9BH",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.sinkandanchor.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 131 259 0551",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircut",
+        "amount": 25,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://sinkandanchor.com/",
+    "sourceUrls": [
+      "https://sinkandanchor.com/",
+      "https://www.instagram.com/sinkandanchor"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.945122,
+    "lng": -3.204656,
+    "facebook": "https://www.facebook.com/sinkandanchor"
+  },
+  {
+    "id": "finesse-barbershop-edinburgh",
+    "name": "Finesse Barbershop",
+    "area": "edinburgh",
+    "address": "46 Granton Road, Edinburgh EH5 3QS",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://finessebarbershop.co.uk/",
+    "bookingUrl": "https://booksy.com/en-gb/109487_finesse-barbershop_barber_1576586_edinburgh",
+    "bookingPlatform": "booksy",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.finessebarbershop.co.uk/",
+      "https://www.instagram.com/finessebarbershopltd"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.972694,
+    "lng": -3.214929,
+    "facebook": "https://www.facebook.com/profile.php?id=100093261122434",
+    "embed": false
+  },
+  {
+    "id": "blaze-barber-edinburgh",
+    "name": "Blaze Barber",
+    "area": "edinburgh",
+    "address": "38 Queensferry Street, Edinburgh EH2 4QY",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.barbrosedinburgh.co.uk/west-end",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Fade cut",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Standard cut",
+        "amount": 19,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Crew cut",
+        "amount": 14,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.barbrosedinburgh.co.uk/west-end",
+    "sourceUrls": [
+      "https://www.barbrosedinburgh.co.uk/west-end"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.950768,
+    "lng": -3.20943,
+    "facebook": "https://www.facebook.com/103409311501662"
+  },
+  {
+    "id": "half-cut-barbershop-edinburgh",
+    "name": "Half-Cut Barbershop",
+    "area": "edinburgh",
+    "address": "23 Candlemaker Row, Edinburgh EH1 2QG",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.half-cutbarbershop.co.uk/",
+    "bookingUrl": "https://halfcutbarbershopratho.booksy.com/a/",
+    "bookingPlatform": "booksy",
+    "phone": "+44 131 237 8066",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Clipper Cut",
+        "amount": 20,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Haircut",
+        "amount": 23,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://half-cutbarbershop.co.uk/services",
+    "sourceUrls": [
+      "https://half-cutbarbershop.co.uk/",
+      "https://www.instagram.com/half_cut_barbershop"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.947193,
+    "lng": -3.19158,
+    "facebook": "https://www.facebook.com/100451066300806",
+    "embed": false
+  },
+  {
+    "id": "labelles-barbershop-edinburgh",
+    "name": "Labelle's barbershop",
+    "area": "edinburgh",
+    "address": "35 Mertoun Place, Edinburgh EH11 1JX",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.labellesbarbershop.co.uk/",
+    "bookingUrl": "https://labellesbarbershop.setmore.com",
+    "bookingPlatform": "setmore",
+    "phone": "+44 131 241 0028",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.labellesbarbershop.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.937687,
+    "lng": -3.219199,
+    "facebook": "https://www.facebook.com/100728485600468",
+    "embed": true
+  },
+  {
+    "id": "a-plus-barber-edinburgh",
+    "name": "A Plus Barber",
+    "area": "edinburgh",
+    "address": "170 Balgreen Road, Edinburgh EH11 3AU",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://aplusbarber.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7462 147147",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Adults Skin Fade",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Clipper Haircut",
+        "amount": 12,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://aplusbarber.net/",
+    "sourceUrls": [
+      "https://aplusbarber.net/",
+      "https://www.tiktok.com/@a_plus_barber"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.937332,
+    "lng": -3.249542
+  },
+  {
+    "id": "bottittas-barber-edinburgh",
+    "name": "Bottitta's Barber",
+    "area": "edinburgh",
+    "address": "253 Morningside Road, Edinburgh EH10 4RD",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.bottittasbarber.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Skinfade",
+        "amount": 24,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Scissor cut",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Crew cut (0-1-2)",
+        "amount": 15,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.bottittasbarber.co.uk/services",
+    "sourceUrls": [
+      "https://www.bottittasbarber.co.uk/?fbclid=PAZnRzaANs0NhleHRuA2FlbQIxMQABp5t2SEyEW4DrGHXRqn_qTIBau8tAqVNeAjpm5S1-zrubDsIkqjJW5g2t4Pr8_aem_yfiSAGVFbxA50ej32y4Zmw",
+      "https://www.instagram.com/bottittasbarber",
+      "https://www.tiktok.com/@bottittasbarber_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.927128,
+    "lng": -3.209138,
+    "facebook": "https://www.facebook.com/p/Bottittas-Barber-100064045596716"
+  },
+  {
+    "id": "makeup-beauty-bar-edinburgh",
+    "name": "Makeup & Beauty Bar",
+    "area": "edinburgh",
+    "address": "133 Great Jct Street, Edinburgh EH6 5JB",
+    "services": [
+      "makeup-artists",
+      "nail-salons",
+      "eyelash-extensions",
+      "beauty-salons"
+    ],
+    "website": "https://www.makeupbeautybar.com/",
+    "bookingUrl": "https://www.fresha.com/book-now/makeup-beauty-bar-tu3ka7ri/all-offer?share&pId=20051",
+    "bookingPlatform": "fresha",
+    "phone": "+44 131 283 8303",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.makeupbeautybar.com/",
+      "https://www.instagram.com/makeupbeautybarx"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.972576,
+    "lng": -3.175205,
+    "facebook": "https://www.facebook.com/makeupbeautybarx",
+    "embed": false
+  }
+]

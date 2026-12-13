@@ -1,0 +1,1606 @@
+[
+  {
+    "id": "fine-to-fabulous-hair-beauty-salon-brighton",
+    "name": "Fine to Fabulous Hair & Beauty Salon",
+    "area": "brighton",
+    "address": "11 Richardson Road, Brighton BN3 5RB",
+    "services": [
+      "hairdressers",
+      "beauty-salons"
+    ],
+    "website": "https://www.finetofabulous.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=f192acfa-7d4e-40b6-afcf-b229c1176190",
+    "bookingPlatform": "other",
+    "phone": "+44 1273 748999",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blowdry",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle Cut & Blowdry",
+        "amount": 46,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 26,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.finetofabulous.co.uk/salon-price-list",
+    "sourceUrls": [
+      "https://www.finetofabulous.co.uk/",
+      "https://www.instagram.com/finetofab_salon",
+      "https://www.tiktok.com/@finetofabuloussalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.83091,
+    "lng": -0.188104,
+    "facebook": "https://www.facebook.com/finetofabuloussalon",
+    "embed": false
+  },
+  {
+    "id": "japonica-hair-brighton",
+    "name": "Japonica Hair",
+    "area": "brighton",
+    "address": "46 New England Road, Brighton BN1 4GG",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.japonicahair.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7411 411305",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish 75 min appointment",
+        "amount": 88,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry & Finish 60 min appointment",
+        "amount": 78,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.japonicahair.co.uk/hair-services-and-prices-at-japonica/",
+    "sourceUrls": [
+      "https://www.japonicahair.co.uk/",
+      "https://www.instagram.com/japonicahairsalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.833664,
+    "lng": -0.139702,
+    "facebook": "https://www.facebook.com/japonicahair"
+  },
+  {
+    "id": "stage-one-brighton",
+    "name": "Stage One",
+    "area": "brighton",
+    "address": "36 Bond Street, Brighton BN1 1RD",
+    "services": [
+      "barbers",
+      "hairdressers"
+    ],
+    "website": "https://www.stageonehair.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1273 733633",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Wet Cut/Gents Cut",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 49,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.stageonehair.com/price-list",
+    "sourceUrls": [
+      "https://www.stageonehair.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.823475,
+    "lng": -0.140231,
+    "facebook": "https://www.facebook.com/Stageonebrighton"
+  },
+  {
+    "id": "brighton-hairport-brighton",
+    "name": "Brighton Hairport",
+    "area": "brighton",
+    "address": "10 Hollingbury Place, Brighton BN1 7GE",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.brightonhairport.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1273 567988",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Mens cut",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Crew cut",
+        "amount": 14,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.brightonhairport.co.uk/",
+    "sourceUrls": [
+      "https://www.brightonhairport.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.843861,
+    "lng": -0.130807,
+    "facebook": "https://www.facebook.com/Brightonhairport"
+  },
+  {
+    "id": "north-laine-hair-company-brighton",
+    "name": "North Laine Hair Company",
+    "area": "brighton",
+    "address": "38 Gardner Street, Brighton BN1 1UN",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://www.northlainehairco.co.uk/",
+    "bookingUrl": "https://phorest.com/book/salons/northlainehaircompany",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1273 607057",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Tint Re-growth",
+        "amount": 43,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Tint Full head",
+        "amount": 54,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Bespoke colour",
+        "amount": 52,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.northlainehairco.co.uk/prices/",
+    "sourceUrls": [
+      "https://www.northlainehairco.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.825199,
+    "lng": -0.139228,
+    "facebook": "https://www.facebook.com/NorthLaineHairCompany",
+    "embed": true
+  },
+  {
+    "id": "gorgeous-hair-boutique-brighton",
+    "name": "Gorgeous Hair Boutique",
+    "area": "brighton",
+    "address": "162B Old Shoreham Road, Brighton BN3 7AP",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.gorgeoushairboutique.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1273 778411",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Tint re-growth",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Tint fullhead",
+        "amount": 70,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "10 min colour",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.gorgeoushairboutique.co.uk/blank-page",
+    "sourceUrls": [
+      "https://www.gorgeoushairboutique.co.uk/",
+      "https://www.instagram.com/gorgeous.hairboutique"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.838879,
+    "lng": -0.178411,
+    "facebook": "https://www.facebook.com/gorgeoushairboutique"
+  },
+  {
+    "id": "the-salon-by-daisy-brighton",
+    "name": "The Salon by Daisy",
+    "area": "brighton",
+    "address": "30a Longridge Avenue, Brighton BN2 8LJ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.thesalonbydaisy.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/the-salon-by-daisy-w02z4ela/all-offer?id=1015540&pId=962377",
+    "bookingPlatform": "fresha",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Full head highlights",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Half head highlights",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "T bar highlights",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thesalonbydaisy.co.uk/services/",
+    "sourceUrls": [
+      "https://thesalonbydaisy.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.801003,
+    "lng": -0.036562,
+    "facebook": "https://www.facebook.com/TheSalonbyDaisy",
+    "embed": false
+  },
+  {
+    "id": "love-for-hair-brighton",
+    "name": "Love for Hair",
+    "area": "brighton",
+    "address": "80 Church Road, Brighton BN41 1LA",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://loveforhair.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1273 421273",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and blow dry",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow dry",
+        "amount": 34,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://loveforhair.uk/price-list",
+    "sourceUrls": [
+      "https://loveforhair.uk/",
+      "https://www.instagram.com/loveforhair_uk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.833458,
+    "lng": -0.21419,
+    "facebook": "https://www.facebook.com/loveforhairuk"
+  },
+  {
+    "id": "santoro-hair-salon-brighton",
+    "name": "Santoro Hair Salon",
+    "area": "brighton",
+    "address": "146 Islingword Road, Brighton BN2 9SH",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://www.santorobarbers.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1273 234355",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Colour Roots",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "All-Over Colour",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Half Head Highlights",
+        "amount": 85,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://santorohairsalon.co.uk/appointments-1",
+    "sourceUrls": [
+      "https://santorohairsalon.co.uk/",
+      "https://www.instagram.com/santoro_hair_salon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.831753,
+    "lng": -0.129217,
+    "facebook": "https://www.facebook.com/santorohairsalon"
+  },
+  {
+    "id": "beach-hair-and-beauty-salon-brighton",
+    "name": "Beach Hair and Beauty Salon",
+    "area": "brighton",
+    "address": "134 Portland Road, Brighton BN3 5QL",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "barbers"
+    ],
+    "website": "https://www.beachhair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1273 734171",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies Cut & Blow Dry",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry (short hair)",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry (medium hair)",
+        "amount": 27,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beachhair.co.uk/hair-beauty-prices/",
+    "sourceUrls": [
+      "https://beachhair.co.uk/",
+      "https://www.instagram.com/hairbybeach"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.833111,
+    "lng": -0.184276,
+    "facebook": "https://www.facebook.com/Beachhair.co.uk"
+  },
+  {
+    "id": "jagwa-beauty-and-hair-salon-brighton",
+    "name": "Jagwa Beauty and Hair Salon",
+    "area": "brighton",
+    "address": "119 Dyke Road, Brighton BN1 3JE",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.jagwa.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1273 276793",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.jagwa.co.uk/",
+      "https://www.instagram.com/jagwasalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.830555,
+    "lng": -0.147349,
+    "facebook": "https://www.facebook.com/jagwabrighton"
+  },
+  {
+    "id": "hair-brighton",
+    "name": "Hair",
+    "area": "brighton",
+    "address": "38 The Waterfront, Brighton BN2 5WA",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.hairbrighton.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1273 621978",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash Cut & Blow-Dry",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Dry Haircut",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow-Dry",
+        "amount": 33,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hairbrighton.com/",
+    "sourceUrls": [
+      "https://www.hairbrighton.com/",
+      "https://www.instagram.com/hairbrighton"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.813133,
+    "lng": -0.102386,
+    "facebook": "https://www.facebook.com/hairbrighton"
+  },
+  {
+    "id": "the-riah-hair-studio-brighton",
+    "name": "The Riah Hair Studio",
+    "area": "brighton",
+    "address": "16 St George's Road, Brighton BN2 1EB",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.theriahhairstudio.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1273 622200",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Haircut & blowdry",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blowdry",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full head highlights",
+        "amount": 110,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.theriahhairstudio.co.uk/",
+    "sourceUrls": [
+      "https://www.theriahhairstudio.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.81908,
+    "lng": -0.122874,
+    "facebook": "https://www.facebook.com/theriahhairstudio"
+  },
+  {
+    "id": "lipstick-and-gunpowder-brighton",
+    "name": "Lipstick and Gunpowder",
+    "area": "brighton",
+    "address": "7 Kings Road, Brighton BN1 1NE",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://lipstickandgunpowder.com/",
+    "bookingUrl": "https://www.fresha.com/en-GB/a/lipstick-and-gunpowder-brighton-and-hove-kings-road-fk0b0pwu/booking?cartI",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1273 233583",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lipstickandgunpowder.com/",
+      "https://www.instagram.com/lipstickgunpowderhair",
+      "https://www.tiktok.com/@lipstickandgunpowder"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.82,
+    "lng": -0.139338,
+    "facebook": "https://www.facebook.com/LipstickandGunpowder",
+    "embed": false
+  },
+  {
+    "id": "amorhairbeauty-brighton",
+    "name": "AMORhairbeauty",
+    "area": "brighton",
+    "address": "69 Western Road, Brighton BN3 2JQ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.amorhairandbeauty.co.uk/",
+    "bookingUrl": "https://sales.vagaro.com/spa-software",
+    "bookingPlatform": "vagaro",
+    "phone": "+44 1273 724601",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://amorhairandbeauty.co.uk/",
+      "https://www.instagram.com/amorhairbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.826347,
+    "lng": -0.16253,
+    "facebook": "https://www.facebook.com/AMORhairbeauty-2164447216920152",
+    "embed": false
+  },
+  {
+    "id": "the-treatment-rooms-brighton",
+    "name": "The Treatment Rooms",
+    "area": "brighton",
+    "address": "21 New Road, Brighton BN1 1UF",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "http://www.thetreatmentrooms.com/",
+    "bookingUrl": "https://phorest.com/book/salons/thetreatmentroomsbrighton",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1273 818444",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thetreatmentrooms.co.uk/",
+      "https://www.instagram.com/thetreatmentroomsbrighton"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.823799,
+    "lng": -0.13939,
+    "facebook": "https://www.facebook.com/pages/Brighton-United-Kingdom/THE-TREATMENT-ROOMS/203123687416",
+    "embed": true
+  },
+  {
+    "id": "milly-and-jin-brighton",
+    "name": "Milly And Jin",
+    "area": "brighton",
+    "address": "31 Western Road, Brighton BN3 1AF",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.millyandjin.com/",
+    "bookingUrl": "https://www.fresha.com/a/milly-and-jin-hove-31-western-road-dlgx2oev",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7479 707888",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.millyandjin.com/",
+      "https://www.instagram.com/millyandjin"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.825565,
+    "lng": -0.159204,
+    "facebook": "https://www.facebook.com/millynailbrighton",
+    "embed": false
+  },
+  {
+    "id": "beautalis-brighton",
+    "name": "Beautalis",
+    "area": "brighton",
+    "address": "141-143 Sackville Road, Brighton BN3 3HD",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.beautalis.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1273 204847",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "GELeration manicure",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Classic manicure",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautalis.com/nails",
+    "sourceUrls": [
+      "https://www.beautalis.com/",
+      "https://www.instagram.com/beautalis"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.835018,
+    "lng": -0.176968,
+    "facebook": "https://www.facebook.com/beautyatthesalon"
+  },
+  {
+    "id": "lightning-like-scissors-brighton",
+    "name": "Lightning Like Scissors",
+    "area": "brighton",
+    "address": "16 Preston Street, Brighton BN1 2HN",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.lightninglikescissors.co.uk/",
+    "bookingUrl": "https://cdl.booksy.com/5SvAETqTc4",
+    "bookingPlatform": "booksy",
+    "phone": "+44 7377 194262",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lightninglikescissors.co.uk/",
+      "https://www.tiktok.com/@lightninglikescissors"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.822906,
+    "lng": -0.151558,
+    "facebook": "https://www.facebook.com/lightninglikescissors",
+    "embed": false
+  },
+  {
+    "id": "turn-beautiful-brighton",
+    "name": "Turn Beautiful",
+    "area": "brighton",
+    "address": "12 Market Street, Brighton BN1 1HH",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "https://www.turnbeautiful.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1273 719988",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://turnbeautiful.co.uk/",
+      "https://www.instagram.com/turn_beautiful"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.821297,
+    "lng": -0.139871,
+    "facebook": "https://www.facebook.com/TurnBeautiful"
+  },
+  {
+    "id": "massenka-brighton",
+    "name": "Massenka",
+    "area": "brighton",
+    "address": "284 Portland Road, Brighton BN3 5QU",
+    "services": [
+      "massage",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.massenka.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1273 958650",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Anti-Aging HydraFacial",
+        "amount": 75,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Brightening HydraFacial",
+        "amount": 75,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Deep Cleansing HydraFacial",
+        "amount": 75,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.massenka.co.uk/hydrafacial/",
+    "sourceUrls": [
+      "https://www.massenka.co.uk/",
+      "https://www.instagram.com/massenkatherapy"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.834015,
+    "lng": -0.19234,
+    "facebook": "https://www.facebook.com/massenka"
+  },
+  {
+    "id": "beauty-therapy-brighton",
+    "name": "Beauty Therapy Brighton",
+    "area": "brighton",
+    "address": "544b Falmer Road, Brighton BN2 6ND",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "http://www.beautytherapybrighton.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1273 958181",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautytherapybrighton.com/",
+      "https://www.instagram.com/beautytherapybrighton"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.836582,
+    "lng": -0.075158,
+    "facebook": "https://www.facebook.com/BeautyTherapyBrighton"
+  },
+  {
+    "id": "pretty-people-salon-brighton",
+    "name": "Pretty People Salon",
+    "area": "brighton",
+    "address": "1-3 Kings Road, Brighton BN1 1NS",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "http://www.prettypeoplebrighton.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1273 221612",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Pro Skin 60 - Prescriptive Facial",
+        "amount": 85,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.prettypeoplebrighton.co.uk/facials.html",
+    "sourceUrls": [
+      "http://www.prettypeoplebrighton.co.uk/",
+      "https://www.instagram.com/prettypeoplebrighton"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.819862,
+    "lng": -0.139756,
+    "facebook": "https://www.facebook.com/PrettyPeopleSalon"
+  },
+  {
+    "id": "beautyworks-brighton",
+    "name": "Beautyworks",
+    "area": "brighton",
+    "address": "2 Burlington Gardens, Brighton BN41 2DJ",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.beautyworks.net",
+    "bookingUrl": "https://www.phorest.com/salon/beautyworks",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1273 420198",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautyworks.net/",
+      "https://www.instagram.com/beautyworksbrighton"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.843666,
+    "lng": -0.211028,
+    "facebook": "https://www.facebook.com/beautyworksbrighton",
+    "embed": true
+  },
+  {
+    "id": "the-lanes-health-beauty-brighton",
+    "name": "The Lanes Health & Beauty",
+    "area": "brighton",
+    "address": "5 Market Street, Brighton BN1 1HH",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.thelaneshealthandbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1273 725572",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Medik8 Chemical Peels",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning Facial",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "HydraBeauty Facial",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Classic Manicure",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Manicure",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thelaneshealthandbeauty.com/treatments",
+    "sourceUrls": [
+      "https://www.thelaneshealthandbeauty.com/",
+      "https://www.instagram.com/thelaneshealthandbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.821598,
+    "lng": -0.139518,
+    "facebook": "https://www.facebook.com/LanesHealthBeauty"
+  },
+  {
+    "id": "nail-lounge-spa-brighton",
+    "name": "Nail Lounge & Spa",
+    "area": "brighton",
+    "address": "153 Western Road, Brighton BN1 2DA",
+    "services": [
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.nailloungeandspa.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1273 539380",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Classic Manicure",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Manicure",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB Gel Manicure (Gel Finish)",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning Facial",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Chemical Peel",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microneedling",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Swedish Massage – Full Body (1 hour)",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep Tissue Massage – Full Body (1 hour)",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.nailloungeandspa.co.uk/prices-brighton/",
+    "sourceUrls": [
+      "https://www.nailloungeandspa.co.uk/",
+      "https://www.instagram.com/nail.lounge.and.spa",
+      "https://www.tiktok.com/@nailloungebrighton"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.824703,
+    "lng": -0.15028,
+    "facebook": "https://www.facebook.com/nail.lounge.and.spa"
+  },
+  {
+    "id": "the-parlour-hove-brighton",
+    "name": "The Parlour Hove",
+    "area": "brighton",
+    "address": "183 Church Road, Brighton BN3 2AB",
+    "services": [
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://theparlourhove.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/the-parlour-vby3icfs/all-offer?share&pId=1255260",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7886 675502",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Nail Extensions",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Classic Manicure",
+        "amount": 19,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish/BIAB",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Facials",
+        "amount": 59,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.theparlourhove.co.uk/price-lists",
+    "sourceUrls": [
+      "https://www.theparlourhove.co.uk/",
+      "https://www.instagram.com/theparlourhove",
+      "https://www.tiktok.com/@theparlourhove"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.828789,
+    "lng": -0.177725,
+    "embed": false
+  },
+  {
+    "id": "nail-garden-and-spa-brighton",
+    "name": "Nail Garden and Spa",
+    "area": "brighton",
+    "address": "127 Western Road, Brighton BN1 2AD",
+    "services": [
+      "nail-salons",
+      "eyelash-extensions",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.nailgardenspa.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7411 994612",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "GLASS SKIN FACIAL 45min",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.nailgardenspa.co.uk/massagesbrighton",
+    "sourceUrls": [
+      "https://www.nailgardenspa.co.uk/",
+      "https://www.tiktok.com/@wix"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.824978,
+    "lng": -0.153182,
+    "facebook": "https://www.facebook.com/1562907887320757"
+  },
+  {
+    "id": "daisys-nail-company-spa-brighton",
+    "name": "Daisy's Nail Company & Spa",
+    "area": "brighton",
+    "address": "59 Preston Street, Brighton BN1 2HE",
+    "services": [
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.daisysnailcompany.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7580 196655",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Deep Tissue Massage 60 Min",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.daisysnailcompany.com/massage",
+    "sourceUrls": [
+      "https://www.daisysnailcompany.com/?utm_source=yell&utm_medium=referral&utm_campaign=yell",
+      "https://www.instagram.com/daisysnailcompanyspa"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.824051,
+    "lng": -0.150638,
+    "facebook": "https://www.facebook.com/DaisysNailCompany"
+  },
+  {
+    "id": "anna-nails-beauty-salons-brighton",
+    "name": "Anna nails beauty salons",
+    "area": "brighton",
+    "address": "189 Church Road, Brighton BN3 2AB",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://annanails24.co.uk/",
+    "bookingUrl": "https://appbooking.vdit.co.uk/Beauty/FindService/?cid=20211220155933719656",
+    "bookingPlatform": "other",
+    "phone": "+44 1273 911515",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://annanails24.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.828758,
+    "lng": -0.177993,
+    "facebook": "https://www.facebook.com/109530748061846",
+    "embed": true
+  },
+  {
+    "id": "nailed-it-brighton",
+    "name": "Nailed It",
+    "area": "brighton",
+    "address": "177 Church Road, Brighton BN3 2AB",
+    "services": [
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://nailedithove.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7564 585262",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure on the Go!",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel polish",
+        "amount": 36,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Overlay Biab/AcrylGel (Size S)",
+        "amount": 45,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://nailedithove.co.uk/services-%26-prices",
+    "sourceUrls": [
+      "https://nailedithove.co.uk/",
+      "https://www.instagram.com/nailedithove",
+      "https://www.tiktok.com/@nailedithove"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.828594,
+    "lng": -0.177173,
+    "facebook": "https://www.facebook.com/profile.php?id=100092212905619"
+  },
+  {
+    "id": "buddha-nail-studio-brighton",
+    "name": "Buddha Nail Studio",
+    "area": "brighton",
+    "address": "60 Western Road, Brighton BN1 2HA",
+    "services": [
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.buddhanailstudio.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7444 491930",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel Manicure",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Classic Manicure",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express Manicure",
+        "amount": 23,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://buddhanailstudio.co.uk/pricing",
+    "sourceUrls": [
+      "https://buddhanailstudio.co.uk/",
+      "https://www.instagram.com/buddhanailstudio"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.824032,
+    "lng": -0.148636
+  },
+  {
+    "id": "cure-nail-bar-brighton",
+    "name": "Cure Nail Bar",
+    "area": "brighton",
+    "address": "1 Queen Square, Brighton BN1 3FD",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://curenail.bar/",
+    "bookingUrl": "https://www.fresha.com/book-now/cure-nail-bar-bgybbx88/services?lid=1256223&pId=1192270",
+    "bookingPlatform": "fresha",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.curenail.bar/",
+      "https://www.instagram.com/curenail.bar"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.824051,
+    "lng": -0.14345,
+    "embed": false
+  },
+  {
+    "id": "moskat-nail-studio-brighton",
+    "name": "Moskat Nail Studio",
+    "area": "brighton",
+    "address": "2b Lowther Road, Brighton BN1 6LF",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.moskatstudio.com/?mb=1",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7951 538088",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure (Rubber Base)",
+        "amount": 38,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.moskatstudio.com/prices",
+    "sourceUrls": [
+      "https://www.moskatstudio.com/?mb=1",
+      "https://www.instagram.com/diana.moskat"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.844669,
+    "lng": -0.140135
+  },
+  {
+    "id": "cutter-and-grinder-brighton",
+    "name": "Cutter And Grinder",
+    "area": "brighton",
+    "address": "110c Western Road, Brighton BN1 2AA",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://cutterandgrinder.co.uk/",
+    "bookingUrl": "https://booksy.com/en-gb/21768_cutter-grinder-brighton_barber-shop_785117_brighton-and-hove?_branch_match_id=598867870600453588",
+    "bookingPlatform": "booksy",
+    "phone": "+44 1273 749522",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://cutterandgrinder.co.uk/",
+      "https://www.instagram.com/cutterandgrinderbrighton"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.824989,
+    "lng": -0.154736,
+    "facebook": "https://www.facebook.com/cutterandgrinderbrighton",
+    "embed": false
+  },
+  {
+    "id": "just-gents-brighton",
+    "name": "Just Gents",
+    "area": "brighton",
+    "address": "121 Dyke Road, Brighton BN1 3JE",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://www.justgents-thebarbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1273 700338",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Wet Cut",
+        "amount": 21,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Clipper Cut",
+        "amount": 17,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://Www.justgents-thebarbers.co.uk/",
+    "sourceUrls": [
+      "http://Www.justgents-thebarbers.co.uk/",
+      "https://www.instagram.com/justgentsbrighton"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.830559,
+    "lng": -0.147385,
+    "facebook": "https://www.facebook.com/Just-Gents-Brighton-2225839287482604"
+  },
+  {
+    "id": "gloucester-road-barbers-brighton",
+    "name": "Gloucester Road Barbers",
+    "area": "brighton",
+    "address": "98 Gloucester Road, Brighton BN1 4AP",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://www.gloucesterroadbarbers.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1273 675956",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircut",
+        "amount": 17,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Crew Cut",
+        "amount": 12,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.gloucesterroadbarbers.com/prices-.html",
+    "sourceUrls": [
+      "http://www.gloucesterroadbarbers.com/",
+      "https://www.instagram.com/gloucesterroadbarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.827026,
+    "lng": -0.13904,
+    "facebook": "https://www.facebook.com/145064392231632"
+  },
+  {
+    "id": "unique-barbers-brighton",
+    "name": "Unique Barbers Brighton",
+    "area": "brighton",
+    "address": "Unique barbers, 4 Queens Road, Brighton BN1 3WA",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.unique-barbers.com/",
+    "bookingUrl": "https://booking.setmore.com/scheduleappointment/f869ee11-94bf-405b-b5b1-5e681add7e6f",
+    "bookingPlatform": "setmore",
+    "phone": "+44 7481 121738",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.unique-barbers.com/",
+      "https://www.instagram.com/uniquebarbersbrighton"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.824421,
+    "lng": -0.143155,
+    "facebook": "https://www.facebook.com/100624438614426",
+    "embed": true
+  },
+  {
+    "id": "apex-barbers-brighton",
+    "name": "Apex Barbers",
+    "area": "brighton",
+    "address": "211 Portland Road, Brighton BN3 5JA",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://apexbarbers.com/",
+    "bookingUrl": "https://www.fresha.com/book-now/apex-rgcxwe4c/services?lid=1135362&pId=1076726",
+    "bookingPlatform": "fresha",
+    "phone": null,
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Standard Cut",
+        "amount": 23,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 26,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Taper Fade",
+        "amount": 26,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://apexbarbers.com/",
+    "sourceUrls": [
+      "https://apexbarbers.com/",
+      "https://www.instagram.com/apexevobarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.83427,
+    "lng": -0.192069,
+    "facebook": "https://www.facebook.com/248574398331653",
+    "embed": false
+  },
+  {
+    "id": "black-lamour-barbers-brighton",
+    "name": "Black L'Amour Barbers",
+    "area": "brighton",
+    "address": "17a Lewes Road, Brighton BN2 3HP",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://blacklamourbarbers.com/",
+    "bookingUrl": "https://getsquire.com/booking/book/black-lamour-barbers-brighton",
+    "bookingPlatform": "other",
+    "phone": "+44 1273 389382",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.blacklamourbarbers.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.832836,
+    "lng": -0.128929,
+    "facebook": "https://www.facebook.com/1654417554866500",
+    "embed": false
+  },
+  {
+    "id": "faded-barbers-brighton",
+    "name": "Faded barbers Brighton",
+    "area": "brighton",
+    "address": "57 Preston Street, Brighton BN1 2HE",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://fadedbarbers.club/",
+    "bookingUrl": "https://www.fresha.com/faded-barbers-ur0bt6ky/booking?menu=true",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7447 778932",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Hair Cut",
+        "amount": 17,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin fade",
+        "amount": 18,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.fadedbarbers.club/",
+    "sourceUrls": [
+      "https://www.fadedbarbers.club/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.824142,
+    "lng": -0.150575,
+    "facebook": "https://www.facebook.com/109833680432160",
+    "embed": false
+  },
+  {
+    "id": "rest-massage-beauty-brighton",
+    "name": "Rest Massage & Beauty",
+    "area": "brighton",
+    "address": "32 Baker Street, Brighton BN1 4JN",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.restsalon.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7411 316204",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Massage Therapies at Rest 30 minutes",
+        "amount": 38,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.restsalon.com/massage",
+    "sourceUrls": [
+      "https://www.restsalon.com/",
+      "https://www.instagram.com/rest_massage_beauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.831799,
+    "lng": -0.135173,
+    "facebook": "https://www.facebook.com/440930066644507"
+  },
+  {
+    "id": "number-10-massage-beauty-brighton",
+    "name": "Number 10 Massage & Beauty",
+    "area": "brighton",
+    "address": "10 Blatchington Road, Brighton BN3 3YN",
+    "services": [
+      "massage",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.number10massagebeautyhove.com/",
+    "bookingUrl": "https://www.treatwell.co.uk/place/number-10-massage-beauty/",
+    "bookingPlatform": "treatwell",
+    "phone": "+44 1273 329271",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Facial 30 min",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Facial 45 min",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Facial 60 min",
+        "amount": 58,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://number10massagebeautyhove.com/facials-ear-candling/",
+    "sourceUrls": [
+      "https://number10massagebeautyhove.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.831665,
+    "lng": -0.176893,
+    "facebook": "https://www.facebook.com/number10massagebeauty",
+    "embed": false
+  },
+  {
+    "id": "mariz-therapy-room-brighton",
+    "name": "Mariz Therapy Room",
+    "area": "brighton",
+    "address": "Mariz Therapy Room, 51 George Street, Brighton BN3 3YB",
+    "services": [
+      "massage"
+    ],
+    "website": "https://mariztherapyroom.com/",
+    "bookingUrl": "https://bookings.gettimely.com/mariztherapyroom/bb/book",
+    "bookingPlatform": "timely",
+    "phone": "+44 7802 335411",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mariztherapyroom.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.830288,
+    "lng": -0.173066,
+    "facebook": "https://www.facebook.com/mariztherapyroom",
+    "embed": true
+  },
+  {
+    "id": "phoenix-treatments-beauty-eco-spa-massage-brighton",
+    "name": "Phoenix Treatments & Beauty Eco Spa & Massage Brighton",
+    "area": "brighton",
+    "address": "46 Trafalgar Street, Brighton BN1 4ED",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.phoenixbrighton.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1273 435298",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Bespoke Facial",
+        "amount": 36,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.phoenixbrighton.co.uk/",
+    "sourceUrls": [
+      "https://www.phoenixbrighton.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.828461,
+    "lng": -0.140297,
+    "facebook": "https://www.facebook.com/1933709066850594"
+  }
+]

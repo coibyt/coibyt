@@ -1,0 +1,2583 @@
+[
+  {
+    "id": "mango-hair-salon-leeds",
+    "name": "Mango Hair Salon",
+    "area": "leeds",
+    "address": "6 Iveson Close, Leeds LS16 6NW",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://www.mangohairdesign.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/mango-hair-design-cxfzpbm0/all-offer?pId=596501",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7957 216017",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and Finish",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle and Finish",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Long Hair Cut and Finish",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://mangohairdesign.co.uk/",
+    "sourceUrls": [
+      "http://mangohairdesign.co.uk/",
+      "https://www.instagram.com/leedsmangohairdesign"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.846069,
+    "lng": -1.609714,
+    "facebook": "https://www.facebook.com/mangohairdesign",
+    "embed": false
+  },
+  {
+    "id": "renegade-hair-studio-leeds",
+    "name": "Renegade Hair Studio",
+    "area": "leeds",
+    "address": "23 Cookridge Street, Leeds LS2 3AG",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.renegade-hair-studio.com/",
+    "bookingUrl": "https://www.fresha.com/book-now/renegade-hair-studio-kfgs44v9/all-offer?share=true&pId=2705894",
+    "bookingPlatform": "fresha",
+    "phone": "+44 113 245 9374",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Balayage / artistic colouring",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blowdry",
+        "amount": 30,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.renegade-hair-studio.com/pages/ladies",
+    "sourceUrls": [
+      "https://www.renegade-hair-studio.com/",
+      "https://www.instagram.com/renegadehairstudio"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.800541,
+    "lng": -1.547405,
+    "facebook": "https://www.facebook.com/Renegade-Hair-Studio-130741873631636",
+    "embed": false
+  },
+  {
+    "id": "headfirst-the-hair-specialist-leeds",
+    "name": "Headfirst The Hair Specialist",
+    "area": "leeds",
+    "address": "590 Harrogate Road, Leeds LS17 8DP",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://www.headfirstsalon.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=eae9ddb7-6ad6-400d-8f25-b2000987c6d7&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 113 268 5455",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.Headfirstsalon.co.uk/",
+      "https://www.instagram.com/headfirstleeds"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.855785,
+    "lng": -1.530661,
+    "facebook": "https://www.facebook.com/HeadfirstSalonLeeds",
+    "embed": false
+  },
+  {
+    "id": "hive-hair-salon-leeds",
+    "name": "HIVE Hair Salon",
+    "area": "leeds",
+    "address": "88 Otley Road, Leeds LS6 4BA",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://www.hivehairsalon.co.uk/",
+    "bookingUrl": "https://www.fresha.com/a/hive-hair-salon-leeds-uk-88-otley-road-amchh98b/booking?menu=true&pId=240031",
+    "bookingPlatform": "fresha",
+    "phone": "+44 113 278 1946",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Short Haircuts",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Medium to Long Cuts",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Shag/Wolf Cuts",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Short Haircuts",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Guy’s Haircut",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hivehairsalon.co.uk/price-list.html",
+    "sourceUrls": [
+      "https://www.hivehairsalon.co.uk/",
+      "https://www.instagram.com/hivehairleeds"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.827183,
+    "lng": -1.582334,
+    "facebook": "https://www.facebook.com/293617517461881",
+    "embed": false
+  },
+  {
+    "id": "sl-hair-leeds",
+    "name": "Sl Hair",
+    "area": "leeds",
+    "address": "106 Lidgett Lane, Leeds LS8 1HR",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.slhairleeds.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 113 266 3905",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and Blow Dry",
+        "amount": 43,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Dry Haircut",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 29,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.slhairleeds.co.uk/prices",
+    "sourceUrls": [
+      "https://www.slhairleeds.co.uk/",
+      "https://www.instagram.com/SL_HAIR_LEEDS"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.836243,
+    "lng": -1.520813,
+    "facebook": "https://www.facebook.com/SLHairLeeds"
+  },
+  {
+    "id": "kari-anne-hair-studio-leeds",
+    "name": "Kari-anne Hair Studio",
+    "area": "leeds",
+    "address": "86c Chapel Street, Leeds LS15 7RG",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://www.kariannehairstudio.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 113 260 3442",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & blow-dry",
+        "amount": 28.5,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full head highlights",
+        "amount": 49.5,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Semi-permanent colour",
+        "amount": 22,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://kariannehairstudio.uk/services",
+    "sourceUrls": [
+      "https://kariannehairstudio.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.799068,
+    "lng": -1.465249
+  },
+  {
+    "id": "headhouse-hair-salon-leeds",
+    "name": "Headhouse Hair Salon",
+    "area": "leeds",
+    "address": "334 Low Lane, Leeds LS18 4DD",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.headhousesalon.co.uk/",
+    "bookingUrl": "https://www.fresha.com/headhouse-ve5qact8/booking?menu=true",
+    "bookingPlatform": "fresha",
+    "phone": "+44 113 258 4124",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.headhousesalon.co.uk/",
+      "https://www.instagram.com/headhousehairsalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.837513,
+    "lng": -1.620045,
+    "facebook": "https://www.facebook.com/headhousehairsalon",
+    "embed": false
+  },
+  {
+    "id": "piranha-hair-studio-leeds",
+    "name": "Piranha Hair Studio",
+    "area": "leeds",
+    "address": "60 North Street, Leeds LS2 7PN",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://www.barberb.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 113 243 2160",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies Cut & Blow Dry",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies Wash & Blow Dry",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full Head Highlights",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Gents Clipper Fade",
+        "amount": 15,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.barberb.co.uk/",
+    "sourceUrls": [
+      "https://www.barberb.co.uk/",
+      "https://www.instagram.com/piranhahairstudio"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.801373,
+    "lng": -1.538166,
+    "facebook": "https://www.facebook.com/barber.piranhahair"
+  },
+  {
+    "id": "oasis-hair-leeds",
+    "name": "Oasis Hair",
+    "area": "leeds",
+    "address": "37 Otley Road, Leeds LS6 3AB",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.oasishairleeds.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 113 278 9214",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish",
+        "amount": 47,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Dry Cut",
+        "amount": 34,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 30,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://oasishairleeds.co.uk/price-list/",
+    "sourceUrls": [
+      "https://oasishairleeds.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.820599,
+    "lng": -1.57715,
+    "facebook": "https://www.facebook.com/Oasis-Hair-Leeds-133545286658515"
+  },
+  {
+    "id": "renaissance-hair-beauty-leeds",
+    "name": "Renaissance Hair & Beauty",
+    "area": "leeds",
+    "address": "2 Albion Place, Leeds LS1 6JL",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "barbers",
+      "beauty-salons"
+    ],
+    "website": "https://www.renaissancestyle.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=daca89e5-1bc6-4e66-9e1e-8889249b5c78&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 113 242 6224",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 21,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Manicure",
+        "amount": 26.5,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder in a Bottle",
+        "amount": 26.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.renaissancestyle.co.uk/price-list.html",
+    "sourceUrls": [
+      "https://www.renaissancestyle.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.798168,
+    "lng": -1.544782,
+    "facebook": "https://www.facebook.com/renaissancestyle",
+    "embed": false
+  },
+  {
+    "id": "ego-hair-studio-leeds",
+    "name": "Ego Hair Studio",
+    "area": "leeds",
+    "address": "1 Cross York Street, Leeds LS2 7EE",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.egohairstudio.co.uk",
+    "bookingUrl": "https://www.fresha.com/book-now/ego-hair-studio-tbxyilc3/all-offer?pId=41550",
+    "bookingPlatform": "fresha",
+    "phone": "+44 113 243 2386",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Scissor Cut",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Highlights",
+        "amount": 50,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.egohairstudio.co.uk/gents",
+    "sourceUrls": [
+      "https://www.egohairstudio.co.uk/",
+      "https://www.instagram.com/ego_leeds"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.796261,
+    "lng": -1.536954,
+    "facebook": "https://www.facebook.com/egoleeds",
+    "embed": false
+  },
+  {
+    "id": "sherbet-hairdressing-leeds",
+    "name": "Sherbet Hairdressing",
+    "area": "leeds",
+    "address": "8 Roman View, Leeds LS8 2DL",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://www.sherbethair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 113 266 9898",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 29,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.sherbethair.co.uk/",
+    "sourceUrls": [
+      "http://www.sherbethair.co.uk/",
+      "https://www.instagram.com/sherbethair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.844097,
+    "lng": -1.506684,
+    "facebook": "https://www.facebook.com/sherbethairdressing"
+  },
+  {
+    "id": "edge-boutique-leeds",
+    "name": "Edge Boutique",
+    "area": "leeds",
+    "address": "2 Queen Street, Leeds LS27 9DG",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.edgeboutique.co.uk/",
+    "bookingUrl": "https://bookings.gettimely.com/edgeboutique1/bb/book",
+    "bookingPlatform": "timely",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Restyle cut & finish",
+        "amount": 85,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & finish - long hair",
+        "amount": 52,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & finish - medium hair",
+        "amount": 48,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.edgeboutique.co.uk/ladies-pricelist-1",
+    "sourceUrls": [
+      "https://www.edgeboutique.co.uk/",
+      "https://www.instagram.com/edgeboutique",
+      "https://www.tiktok.com/@edgeboutique0"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.749073,
+    "lng": -1.602403,
+    "facebook": "https://www.facebook.com/edgeboutiquehairandbeauty",
+    "embed": true
+  },
+  {
+    "id": "hanalee-leeds",
+    "name": "Hanalee",
+    "area": "leeds",
+    "address": "86 Street Lane, Leeds LS8 2AL",
+    "services": [
+      "eyelash-extensions",
+      "nail-salons",
+      "hairdressers",
+      "beauty-salons",
+      "makeup-artists"
+    ],
+    "website": "https://www.hanaleeuk.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 113 244 9898",
+    "prices": [
+      {
+        "service": "eyelash-extensions",
+        "label": "Classic Full Set",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Eyelash Extensions - Hybrid (Wet Effect)",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Eyelash Extensions - Volume",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure No Colour",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Manicure",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies Cut",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "makeup-artists",
+        "label": "Make-Up Application",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hanaleeuk.com/",
+    "sourceUrls": [
+      "https://www.hanaleeuk.com/",
+      "https://www.instagram.com/hanaleeleeds"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.845016,
+    "lng": -1.510755,
+    "facebook": "https://www.facebook.com/Hanaleehairdressingleeds"
+  },
+  {
+    "id": "haus-of-xs-leeds",
+    "name": "Haus of XS",
+    "area": "leeds",
+    "address": "118 Gledhow Valley Road, Leeds LS17 6LX",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.hausofxs.co.uk/",
+    "bookingUrl": "https://www.treatwell.co.uk/place/haus-of-xs/",
+    "bookingPlatform": "treatwell",
+    "phone": "+44 113 266 0266",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hausofxs.co.uk/",
+      "https://www.instagram.com/hausofxs"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.835602,
+    "lng": -1.538444,
+    "facebook": "https://www.facebook.com/hausofxs",
+    "embed": false
+  },
+  {
+    "id": "absolute-curls-leeds",
+    "name": "Absolute Curls",
+    "area": "leeds",
+    "address": "66 Town Street, Leeds LS18 4AP",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.absolutecurls.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Root touch up",
+        "amount": 120,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Root to ends",
+        "amount": 140,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Classic Highlights",
+        "amount": 140,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.absolutecurls.com/colour",
+    "sourceUrls": [
+      "https://www.absolutecurls.com/",
+      "https://www.instagram.com/absolute.curls"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.838428,
+    "lng": -1.63966,
+    "facebook": "https://www.facebook.com/absolute.curls"
+  },
+  {
+    "id": "sketch-hair-and-beauty-leeds",
+    "name": "Sketch hair and beauty",
+    "area": "leeds",
+    "address": "10a The Mount, Leeds LS27 7PS",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://sketchhairandbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 113 246 4848",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "6 \\ Half head highlights",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.sketchhairandbeauty.co.uk/copy-of-new-stylist",
+    "sourceUrls": [
+      "https://www.sketchhairandbeauty.co.uk/",
+      "https://www.instagram.com/sketchhairandbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.758919,
+    "lng": -1.593497,
+    "facebook": "https://www.facebook.com/105070862427711"
+  },
+  {
+    "id": "masters-of-craft-leeds",
+    "name": "Masters of Craft",
+    "area": "leeds",
+    "address": "16 Blenheim Terrace, Leeds LS2 9HN",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.mastersofcraft.co.uk/",
+    "bookingUrl": "https://www.phorest.com/salon/mastersofcraft",
+    "bookingPlatform": "phorest",
+    "phone": "+44 113 550 9905",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry – 45 mins",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry – 60 mins",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Balayage – 60 mins",
+        "amount": 71,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mastersofcraft.co.uk/price-list-cost/",
+    "sourceUrls": [
+      "https://mastersofcraft.co.uk/",
+      "https://www.instagram.com/mastersofcrafthair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.806946,
+    "lng": -1.550662,
+    "facebook": "https://www.facebook.com/mastersofcraft",
+    "embed": true
+  },
+  {
+    "id": "bellissima-exclusive-leeds",
+    "name": "Bellissima Exclusive",
+    "area": "leeds",
+    "address": "12 Otley Road, Leeds LS20 8AH",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.bellissimaexclusive.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1943 876868",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Massage Therapy 25 Minutes",
+        "amount": 52,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.bellissimaexclusive.com/pricelist/",
+    "sourceUrls": [
+      "https://www.bellissimaexclusive.com/",
+      "https://www.instagram.com/bellissimaexclusive"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.872723,
+    "lng": -1.709564,
+    "facebook": "https://www.facebook.com/BellissimaExclusive"
+  },
+  {
+    "id": "eden-beauty-leeds",
+    "name": "Eden Beauty Leeds",
+    "area": "leeds",
+    "address": "Eden Beauty, 400 Kirkstall Road, Leeds LS4 2JX",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.edenbeautyleeds.co.uk",
+    "bookingUrl": "https://www.fresha.com/a/hair-by-lucy-ensor-leeds-uk-400-kirkstall-road-zmx9ehdl",
+    "bookingPlatform": "fresha",
+    "phone": "+44 113 320 2213",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://edenbeautyleeds.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.807549,
+    "lng": -1.586019,
+    "facebook": "https://www.facebook.com/edenbeautyleeds",
+    "embed": false
+  },
+  {
+    "id": "beauty-works-leeds",
+    "name": "Beauty Works",
+    "area": "leeds",
+    "address": "69 St. Michaels Lane, Leeds LS6 3BR",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.beautyworksleeds.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7759 093171",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Standard Manicure",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Plain Shellac Manicure",
+        "amount": 26,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Stamping Manicure",
+        "amount": 28.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautyworksleeds.co.uk/treatments",
+    "sourceUrls": [
+      "https://www.beautyworksleeds.co.uk/",
+      "https://www.instagram.com/beautyworksleeds"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.816044,
+    "lng": -1.580663
+  },
+  {
+    "id": "true-you-skin-clinics-leeds",
+    "name": "True You Skin Clinics",
+    "area": "leeds",
+    "address": "4 Queen Street, Leeds LS27 9DG",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://trueyouskinclinics.co.uk/",
+    "bookingUrl": "https://phorest.com/book/salons/trueyouskin",
+    "bookingPlatform": "phorest",
+    "phone": "+44 113 345 8682",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Signature Hydrafacial – 30mins",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Platinum Hydrafacial – 60mins",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Hydrafacial Signature",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.trueyouskinclinics.co.uk/price-list/",
+    "sourceUrls": [
+      "https://www.trueyouskinclinics.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.749016,
+    "lng": -1.602536,
+    "facebook": "https://www.facebook.com/trueyouskin",
+    "embed": true
+  },
+  {
+    "id": "luscious-leeds",
+    "name": "Luscious",
+    "area": "leeds",
+    "address": "139 Stainbeck Lane, Leeds LS7 2EB",
+    "services": [
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.luscious-salon.com/",
+    "bookingUrl": "https://www.treatwell.co.uk/place/luscious-leeds/",
+    "bookingPlatform": "treatwell",
+    "phone": "+44 113 318 7442",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "BIAB nails",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://luscious-salon.com/biab-nails/",
+    "sourceUrls": [
+      "https://luscious-salon.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.828846,
+    "lng": -1.549815,
+    "facebook": "https://www.facebook.com/lusciousleeds",
+    "embed": false
+  },
+  {
+    "id": "cristal-beauty-leeds",
+    "name": "Cristal Beauty",
+    "area": "leeds",
+    "address": "53b Commercial Street, Leeds LS26 0QD",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.cristalbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 113 288 0155",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning Facial",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Luxury Facial",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.cristalbeauty.co.uk/facials",
+    "sourceUrls": [
+      "https://www.cristalbeauty.co.uk/",
+      "https://www.instagram.com/cristalbeautyuk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.74831,
+    "lng": -1.478076,
+    "facebook": "https://www.facebook.com/cristalbeautyuk"
+  },
+  {
+    "id": "qbs-beauty-lounge-leeds",
+    "name": "QBS Beauty Lounge",
+    "area": "leeds",
+    "address": "311 Roundhay Road, Leeds LS8 4HT",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "hairdressers",
+      "massage"
+    ],
+    "website": "https://qbsbeautylounge.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 113 440 6279",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Pure Refining Facial",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Resurfacing Power Facial",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Resurfacing Facial",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Polygel Nail Extensions",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Overlays",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Hybrid Lashes",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Russian Volume",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://qbsbeautylounge.co.uk/qbs-pricelist/",
+    "sourceUrls": [
+      "https://qbsbeautylounge.co.uk/",
+      "https://www.instagram.com/qbs.beauty.lounge"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.818615,
+    "lng": -1.515214,
+    "facebook": "https://www.facebook.com/qbsbeautylounge"
+  },
+  {
+    "id": "zen-beauty-and-waxing-leeds",
+    "name": "Zen Beauty And Waxing",
+    "area": "leeds",
+    "address": "2 Albion Place, Leeds LS1 6JL",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://zenbeautyandwaxing.book.app/",
+    "bookingUrl": "https://www.ovatu.com?source=bookapp-site&business=zen-beauty-and-waxing",
+    "bookingPlatform": "ovatu",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://zenbeautyandwaxing.book.app/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.797993,
+    "lng": -1.54454,
+    "embed": true
+  },
+  {
+    "id": "the-beauty-studio-leeds",
+    "name": "The Beauty Studio Leeds",
+    "area": "leeds",
+    "address": "94 New Rd Side, Leeds LS18 4QB",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.thebeautystudioleeds.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 113 258 6500",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Full body massage (1 hr)",
+        "amount": 67,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thebeautystudioleeds.co.uk/body-treatments",
+    "sourceUrls": [
+      "https://www.thebeautystudioleeds.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.832146,
+    "lng": -1.641247,
+    "facebook": "https://www.facebook.com/pages/The-Beauty-Studio-Leeds/244957725516097"
+  },
+  {
+    "id": "lips6-aesthetics-and-skin-clinic-leeds",
+    "name": "Lips6 Aesthetics And Skin Clinic",
+    "area": "leeds",
+    "address": "122 Meanwood Road, Leeds LS7 2AQ",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.6clinic.co.uk/",
+    "bookingUrl": "https://booksy.com/en-gb/30604_6-aesthetics-skin-clinic_aesthetic-medicine_1471373_leeds",
+    "bookingPlatform": "booksy",
+    "phone": "+44 113 450 7613",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Microneedling",
+        "amount": 99,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning",
+        "amount": 50,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://6clinic.co.uk/skin-treatments",
+    "sourceUrls": [
+      "https://6clinic.co.uk/",
+      "https://www.instagram.com/6clinics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.810596,
+    "lng": -1.540708,
+    "facebook": "https://www.facebook.com/6clinics",
+    "embed": false
+  },
+  {
+    "id": "salon-27-leeds",
+    "name": "Salon 27",
+    "area": "leeds",
+    "address": "19 Bruntcliffe Road, Leeds LS27 0LJ",
+    "services": [
+      "eyelash-extensions"
+    ],
+    "website": "https://salon27.yolasite.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 113 219 2193",
+    "prices": [
+      {
+        "service": "eyelash-extensions",
+        "label": "Individual Lash Extensions",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salon27.yolasite.com/treatments.php",
+    "sourceUrls": [
+      "https://salon27.yolasite.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.743931,
+    "lng": -1.622716
+  },
+  {
+    "id": "kirens-leeds",
+    "name": "Kiren's",
+    "area": "leeds",
+    "address": "649 Roundhay Road, Leeds LS8 4BA",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "hairdressers"
+    ],
+    "website": "https://www.kirenshairandbeauty.co.uk/",
+    "bookingUrl": "https://www.treatwell.co.uk/place/kiren-s-hair-beauty-oakwood/",
+    "bookingPlatform": "treatwell",
+    "phone": "+44 113 323 5999",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash, Cut & Blow Dry",
+        "amount": 51,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash & Blow Dry",
+        "amount": 32,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kirenshairandbeauty.co.uk/hair/",
+    "sourceUrls": [
+      "https://www.kirenshairandbeauty.co.uk/",
+      "https://www.instagram.com/kirenshairandbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.82663,
+    "lng": -1.506415,
+    "facebook": "https://www.facebook.com/www.kirenshairandbeauty.co.uk",
+    "embed": false
+  },
+  {
+    "id": "tint-leeds",
+    "name": "Tint Leeds",
+    "area": "leeds",
+    "address": "70 North Street, Leeds LS2 7PN",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.tintleeds.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 113 345 2860",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Long Haircut",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Medium Haircut",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Short Haircut",
+        "amount": 47,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://tintleeds.com/services",
+    "sourceUrls": [
+      "https://tintleeds.com/",
+      "https://www.instagram.com/tintleeds",
+      "https://www.tiktok.com/@tintleeds"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.801598,
+    "lng": -1.538034,
+    "facebook": "https://www.facebook.com/tintleeds2017"
+  },
+  {
+    "id": "beauty-spot-leeds",
+    "name": "Beauty Spot",
+    "area": "leeds",
+    "address": "209 Stainbeck Road, Leeds LS7 2LR",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://www.leedshairandbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 113 305 0671",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Executive Manicure",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.leedshairandbeauty.co.uk/gents-treatments",
+    "sourceUrls": [
+      "https://www.leedshairandbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.833103,
+    "lng": -1.544669,
+    "facebook": "https://www.facebook.com/beautyspotsalonleeds"
+  },
+  {
+    "id": "base-beauty-leeds",
+    "name": "BASE Beauty",
+    "area": "leeds",
+    "address": "3-5 Town Street, Leeds LS18 5JD",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://basebeautysalon.co.uk/",
+    "bookingUrl": "https://bookings.gettimely.com/basebeautysalonltd/book?uri=https%3A%2F%2Fbook.gettimely.com%2FBooking%2FLocation%2F157730%3Fmobile%3DTrue%26params%3D%25253fclient-login%25253dtrue%252526fbclid%25253dPAcGRvZgJleHRuA2FlbQIxMQBzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAacV-t3-p18NptpE6uKomqsvUfhAJRTtAZd3J3ByZ-eQQMlMn467m49adGQFug_aem_o9QUTnZWFPXOJ_-PuoriCw",
+    "bookingPlatform": "timely",
+    "phone": "+44 113 440 8699",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.basebeautysalon.co.uk/?fbclid=IwAR1gTfZNBS8HTWl6YB0WtY_VmA0pkEV3J6liyh1PwB1HofoG1jkiAIB5RQc",
+      "https://www.instagram.com/basebeautyleeds"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.836903,
+    "lng": -1.642272,
+    "facebook": "https://www.facebook.com/basebeautysalon.co.uk",
+    "embed": true
+  },
+  {
+    "id": "dragonfly-skin-day-spa-leeds",
+    "name": "Dragonfly Skin Day Spa",
+    "area": "leeds",
+    "address": "Briggate, Central Arcade, Leeds LS1 6DX",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://dragonflyskin.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 113 244 0388",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Classic Facial",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "HydraFacial",
+        "amount": 145,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Luxury Facial",
+        "amount": 135,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://dragonflyskin.com/treatments/",
+    "sourceUrls": [
+      "https://dragonflyskin.com/",
+      "https://www.instagram.com/dragonflyskin"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.796391,
+    "lng": -1.54166,
+    "facebook": "https://www.facebook.com/dragonflyskin"
+  },
+  {
+    "id": "skin-care-clinics-leeds",
+    "name": "Skin Care Clinics",
+    "area": "leeds",
+    "address": "21 York Place, Leeds LS1 2EX",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.skincareclinicsuk.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 113 322 2082",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Acne Control Facial",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Brightening Facial",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Essential Balance Facial",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://skincareclinicsuk.com/prices/",
+    "sourceUrls": [
+      "https://skincareclinicsuk.com/",
+      "https://www.instagram.com/skincareclinics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.797153,
+    "lng": -1.55354
+  },
+  {
+    "id": "serenity-aesthetics-leeds",
+    "name": "Serenity Aesthetics",
+    "area": "leeds",
+    "address": "57 Great George Street, Leeds LS1 3BB",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.serenityaesthetics.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 113 821 4565",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Medical micro-needling",
+        "amount": 179,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Alumier Chemical Peel",
+        "amount": 109,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://serenityaesthetics.co.uk/pricelist/",
+    "sourceUrls": [
+      "https://serenityaesthetics.co.uk/",
+      "https://www.instagram.com/serenityaesthetics_leeds"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.80106,
+    "lng": -1.551849,
+    "facebook": "https://www.facebook.com/SerenityAesthetics"
+  },
+  {
+    "id": "skin-deep-laser-beauty-clinic-leeds",
+    "name": "Skin Deep Laser & Beauty Clinic",
+    "area": "leeds",
+    "address": "84 Otley Road, Leeds LS6 4BA",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.skindeepleeds.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 113 275 1715",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Hydrafacial Deluxe 75 Minutes",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Hydrafacial Platinum 90 minutes",
+        "amount": 115,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.skindeepleeds.co.uk/hydrafacial.html",
+    "sourceUrls": [
+      "https://www.skindeepleeds.co.uk/",
+      "https://www.instagram.com/skindeepbeautyleeds"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.827106,
+    "lng": -1.582288,
+    "facebook": "https://www.facebook.com/skindeepleeds"
+  },
+  {
+    "id": "ultra-beauty-leeds",
+    "name": "Ultra Beauty",
+    "area": "leeds",
+    "address": "43a Cross Green Lane, Leeds LS9 8LJ",
+    "services": [
+      "eyelash-extensions"
+    ],
+    "website": "https://www.ultralashexpert.co.uk/",
+    "bookingUrl": "https://www.fresha.com/a/ultra-beauty-leeds-43-a-cross-green-lane-rd13w0op/booking?menu=true",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7447 197463",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ultralashexpert.co.uk/",
+      "https://www.instagram.com/ultra_lash_expert"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.790123,
+    "lng": -1.523348,
+    "facebook": "https://www.facebook.com/eyelashesmagic",
+    "embed": false
+  },
+  {
+    "id": "beauty-retreat-leeds",
+    "name": "Beauty Retreat",
+    "area": "leeds",
+    "address": "34 High Street, Leeds LS27 9AU",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://www.beautyretreatmorley.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 113 253 1965",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 16,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel MAnicure",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Strengthening Gel MAnicure BIAB",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautyretreatmorley.com/nailcare",
+    "sourceUrls": [
+      "https://www.beautyretreatmorley.com/",
+      "https://www.instagram.com/beautyretreatuk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.740906,
+    "lng": -1.599153,
+    "facebook": "https://www.facebook.com/beautyretreatmorley"
+  },
+  {
+    "id": "pure-health-and-beauty-leeds",
+    "name": "Pure Health And Beauty",
+    "area": "leeds",
+    "address": "107a Long ROW, Leeds LS18 5AT",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage",
+      "makeup-artists"
+    ],
+    "website": "https://www.purehealthandbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 113 258 4141",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Massage 60 Minutes",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.purehealthandbeauty.co.uk/body.html",
+    "sourceUrls": [
+      "https://www.purehealthandbeauty.co.uk/home.html"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.845997,
+    "lng": -1.634211,
+    "facebook": "https://www.facebook.com/Pure-Beauty-Leeds-103134369795503"
+  },
+  {
+    "id": "serenity-leeds",
+    "name": "Serenity",
+    "area": "leeds",
+    "address": "24 Ivegate, Leeds LS19 7RE",
+    "services": [
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.serenityleeds.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Manicure",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "CACI Signature Non·Surgical Facial Toning 60 minutes",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "CACI Deluxe Non-Surgical Facial Toning 75 minutes",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Ultimate Non-Surgical Facial Toning 90 minutes",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Full Body Massage 55 minutes",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.serenityleeds.com/services/",
+    "sourceUrls": [
+      "https://www.serenityleeds.com/",
+      "https://www.instagram.com/serenityleeds"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.865013,
+    "lng": -1.68658,
+    "facebook": "https://www.facebook.com/Serenityleedssallyandlisa"
+  },
+  {
+    "id": "docherty-wellbeing-leeds",
+    "name": "Docherty Wellbeing",
+    "area": "leeds",
+    "address": "299 Dewsbury Road, Leeds LS11 5LQ",
+    "services": [
+      "massage"
+    ],
+    "website": "https://dochertywellbeing.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7710 790379",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Massage (in treatment room) 1 hour",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.dochertywellbeing.com/price-list/",
+    "sourceUrls": [
+      "https://www.dochertywellbeing.com/",
+      "https://www.instagram.com/dochertywellbeing"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.772316,
+    "lng": -1.547391
+  },
+  {
+    "id": "elegance-beauty-leeds",
+    "name": "Elegance Beauty",
+    "area": "leeds",
+    "address": "South View Business Centre, Leeds LS20 9PP",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://elegancebeautyspa.weebly.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7841 497962",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Full Hours Facial",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Manicure",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "CND Vinylux Manicure",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 12,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://elegancebeautyspa.weebly.com/services.html",
+    "sourceUrls": [
+      "https://elegancebeautyspa.weebly.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.867664,
+    "lng": -1.705877,
+    "facebook": "https://www.facebook.com/elegance.erw"
+  },
+  {
+    "id": "brittany-jae-leeds",
+    "name": "Brittany Jae",
+    "area": "leeds",
+    "address": "50b Oxford Road, Leeds LS20 8AB",
+    "services": [
+      "makeup-artists"
+    ],
+    "website": "https://www.brittanyjae.com/",
+    "bookingUrl": "https://www.fresha.com/a/brittany-jae-guiseley-50b-oxford-road-5bgeipjb/all-offer?menu=true&pId=290286",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7775 334425",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.brittanyjae.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.873974,
+    "lng": -1.712656,
+    "facebook": "https://www.facebook.com/brittanyjae_makeup",
+    "embed": false
+  },
+  {
+    "id": "cutsmith-leeds",
+    "name": "Cutsmith",
+    "area": "leeds",
+    "address": "71 High Street, Leeds LS19 7SP",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.cutsmith.co.uk/",
+    "bookingUrl": "https://www.fresha.com/a/cutsmith-yeadon-71-high-street-rnr5yqwc",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7585 223549",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.cutsmith.co.uk/",
+      "https://www.instagram.com/cutsmith.barbers",
+      "https://www.tiktok.com/@cutsmith.barbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.866253,
+    "lng": -1.682089,
+    "facebook": "https://www.facebook.com/542116932635960",
+    "embed": false
+  },
+  {
+    "id": "al-barber-leeds",
+    "name": "Al Barber",
+    "area": "leeds",
+    "address": "5c The Headrow, Leeds LS1 6PU",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://al-barber.co.uk",
+    "bookingUrl": "https://phorest.com/book/salons/albarber1",
+    "bookingPlatform": "phorest",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.al-barber.co.uk/",
+      "https://www.instagram.com/al_barber_leeds"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.798843,
+    "lng": -1.540239,
+    "facebook": "https://www.facebook.com/AlBarberLeeds",
+    "embed": true
+  },
+  {
+    "id": "house-101-gents-barbers-leeds",
+    "name": "House 101 - Gents Barbers",
+    "area": "leeds",
+    "address": "857 York Road, Leeds LS14 6AX",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://www.house101.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7501 125566",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Gents Regular Cut",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Scissors Cut",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://house101uk.schedulista.com/",
+    "sourceUrls": [
+      "https://house101uk.schedulista.com/",
+      "https://www.instagram.com/house101uk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.807877,
+    "lng": -1.468073,
+    "facebook": "https://www.facebook.com/2275054362813289"
+  },
+  {
+    "id": "north-for-men-leeds",
+    "name": "North For Men",
+    "area": "leeds",
+    "address": "16 Town Gate, Leeds LS20 9JA",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.northformen.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1943 879490",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Basic dry cut",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.northformen.co.uk/hair-styling-services/",
+    "sourceUrls": [
+      "https://www.northformen.co.uk/",
+      "https://www.instagram.com/northformen"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.875664,
+    "lng": -1.706665,
+    "facebook": "https://www.facebook.com/northformenbarbers"
+  },
+  {
+    "id": "just-men-barbers-leeds",
+    "name": "Just Men Barbers",
+    "area": "leeds",
+    "address": "43 Wade Lane, Leeds LS2 8NJ",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://justmenbarbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7399 190939",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Scissor Cut",
+        "amount": 17,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade Wet Cut",
+        "amount": 18,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://justmenbarbers.co.uk/pricelist/",
+    "sourceUrls": [
+      "https://justmenbarbers.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.801544,
+    "lng": -1.543344
+  },
+  {
+    "id": "blue-collar-barbering-leeds",
+    "name": "Blue-Collar Barbering",
+    "area": "leeds",
+    "address": "90 Kirkgate, Leeds LS2 7DJ",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://www.bluecollarbarbering.com/",
+    "bookingUrl": "http://booksy.com/en-gb/17615_blue-collar-barbering_barber-shop_1471373_leeds",
+    "bookingPlatform": "booksy",
+    "phone": "+44 113 345 4310",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://bluecollarbarbering.com/",
+      "https://www.instagram.com/bluecollarbarbering"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.796036,
+    "lng": -1.538604,
+    "facebook": "https://www.facebook.com/bluecollarbarbering",
+    "embed": false
+  },
+  {
+    "id": "the-end-gents-hair-bramley-leeds",
+    "name": "The End Gents Hair Bramley",
+    "area": "leeds",
+    "address": "303 Upper Town Street, Leeds LS13 3JT",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.theendhair.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 113 255 7021",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Mens skin fade",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://theendhair.co.uk/price-list/",
+    "sourceUrls": [
+      "https://theendhair.co.uk/",
+      "https://www.instagram.com/theendbramley"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.813507,
+    "lng": -1.63186,
+    "facebook": "https://www.facebook.com/The-End-Gents-Hair-Bramley-1187191464649633"
+  },
+  {
+    "id": "cold-bath-barber-shop-leeds",
+    "name": "Cold Bath Barber Shop",
+    "area": "leeds",
+    "address": "43 Harrogate Road, Leeds LS7 3PD",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.cold-bath.co.uk",
+    "bookingUrl": "https://booksy.com/en-gb/44135_coldbath_barber-shop_1471373_leeds",
+    "bookingPlatform": "booksy",
+    "phone": "+44 113 262 1200",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://cold-bath.co.uk/",
+      "https://www.instagram.com/coldbathbarbershop"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.828445,
+    "lng": -1.53773,
+    "facebook": "https://www.facebook.com/coldbathbarbers",
+    "embed": false
+  },
+  {
+    "id": "basement-68-barbers-leeds",
+    "name": "Basement 68 Barbers",
+    "area": "leeds",
+    "address": "68A Wellington Street, Leeds LS1 2EE",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://www.basement-68.co.uk/",
+    "bookingUrl": "https://app.shedul.com/online_bookings/58301/link",
+    "bookingPlatform": "fresha",
+    "phone": "+44 113 242 3322",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.basement-68.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.796471,
+    "lng": -1.552028,
+    "facebook": "https://www.facebook.com/HairBasement68",
+    "embed": false
+  },
+  {
+    "id": "the-barbers-at-rmuk-leeds",
+    "name": "The Barbers at RMUK",
+    "area": "leeds",
+    "address": "57 Great George Street, Leeds LS1 3BB",
+    "services": [
+      "nail-salons",
+      "hairdressers",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.rm-uk.com/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=a3a24f1a-0c13-4101-aa3d-cf4de92cdc06&tab=contact",
+    "bookingPlatform": "other",
+    "phone": "+44 113 243 6842",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 29,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Manicure",
+        "amount": 31,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Aveda Manicure",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Tulasara Facial Trt 90Mins",
+        "amount": 102,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Elemental Nature Facial 60Mins",
+        "amount": 77,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Elemental Nature Facial 30Mins",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aroma Massage 60Mins",
+        "amount": 72,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.rm-uk.com/beauty-pricing",
+    "sourceUrls": [
+      "https://www.rm-uk.com/",
+      "https://www.instagram.com/rmuk_leeds"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.801079,
+    "lng": -1.551852,
+    "facebook": "https://www.facebook.com/rmukleeds",
+    "embed": false
+  },
+  {
+    "id": "moustache-barber-shop-leeds",
+    "name": "Moustache Barber Shop",
+    "area": "leeds",
+    "address": "2a Stonegate Road, Leeds LS6 4HY",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.moustachebarbers.com",
+    "bookingUrl": "https://booksy.com/en-gb/40924_moustache-barbers_barber_1471373_leeds",
+    "bookingPlatform": "booksy",
+    "phone": "+44 113 274 3011",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://moustachebarbers.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.828136,
+    "lng": -1.566491,
+    "facebook": "https://www.facebook.com/228881100815470",
+    "embed": false
+  },
+  {
+    "id": "studio-twelve-barbershop-leeds",
+    "name": "Studio Twelve Barbershop",
+    "area": "leeds",
+    "address": "20 Thorntons Arcade, Leeds LS1 6LQ",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.studiotwelvebarbers.co.uk/",
+    "bookingUrl": "https://booksy.com/en-gb/92361_studio-twelve_barber_1471373_leeds",
+    "bookingPlatform": "booksy",
+    "phone": "+44 113 243 3217",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Gents Cut",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Scissors Cut",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studiotwelvebarbers.co.uk/",
+    "sourceUrls": [
+      "https://www.studiotwelvebarbers.co.uk/",
+      "https://www.instagram.com/s12barbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.798706,
+    "lng": -1.54295,
+    "embed": false
+  },
+  {
+    "id": "hussain-barbers-leeds",
+    "name": "Hussain Barbers",
+    "area": "leeds",
+    "address": "65 Brudenell Grove, Leeds LS6 1HR",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://hussainbarbershop.co.uk/",
+    "bookingUrl": "https://qasimf2si.setmore.com/beta",
+    "bookingPlatform": "setmore",
+    "phone": "+44 7765 365536",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Gents Haircut",
+        "amount": 8,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 10,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hussainbarbershop.co.uk/prices.html",
+    "sourceUrls": [
+      "https://hussainbarbershop.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.811932,
+    "lng": -1.567492,
+    "embed": true
+  },
+  {
+    "id": "nuch-sports-massage-and-thai-spa-leeds",
+    "name": "Nuch Sports Massage and Thai Spa",
+    "area": "leeds",
+    "address": "30 Town Street, Leeds LS19 7EQ",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://nuchsportsmassage.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7538 800169",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Sport Massage 60 minute",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aromatherapy Massage 60 minute",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep tissue Massage 60 minute",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://nuchsportsmassage.com/services/",
+    "sourceUrls": [
+      "https://nuchsportsmassage.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.865917,
+    "lng": -1.6872,
+    "facebook": "https://www.facebook.com/Nuchmobilemassage"
+  },
+  {
+    "id": "sp-sports-massage-therapy-leeds",
+    "name": "Sp Sports Massage Therapy",
+    "area": "leeds",
+    "address": "95 High Street, Leeds LS19 7TA",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.spsportsmassage.com/",
+    "bookingUrl": "https://bookings.gettimely.com/spsportsmassagetherapy/bb/book",
+    "bookingPlatform": "timely",
+    "phone": "+44 7897 025189",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.spsportsmassage.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.866192,
+    "lng": -1.679219,
+    "embed": true
+  },
+  {
+    "id": "the-therapy-room-leeds",
+    "name": "The Therapy Room",
+    "area": "leeds",
+    "address": "Beckett University, North Lodge, Church Wood Avenue, Leeds LS6 3QH",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.therapyroomheadingley.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7900 602691",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Pro Calm Facial Treatment",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Pro Bright Facial Treatment",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.therapyroomheadingley.co.uk/beauty/",
+    "sourceUrls": [
+      "https://www.therapyroomheadingley.co.uk/",
+      "https://www.instagram.com/therapyroom_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.828083,
+    "lng": -1.590233,
+    "facebook": "https://www.facebook.com/TheTherapyRoom"
+  },
+  {
+    "id": "circle-8-massage-leeds",
+    "name": "Circle 8 Massage",
+    "area": "leeds",
+    "address": "2nd Floor, 3 Lower Briggate, Leeds LS1 4AE",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.circle8massage.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 113 403 3391",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Sports & Deep Tissue Massage 60 Minute Treatment",
+        "amount": 67,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Massage 60 Minute Treatment",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Warm Oil Swedish Massage 60 Minute Treatment",
+        "amount": 72,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.circle8massage.co.uk/book-online/",
+    "sourceUrls": [
+      "https://www.circle8massage.co.uk/",
+      "https://www.instagram.com/circle8massage"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.794628,
+    "lng": -1.542386,
+    "facebook": "https://www.facebook.com/circle8massage"
+  },
+  {
+    "id": "charm-massage-and-spa-leeds",
+    "name": "Charm Massage and Spa",
+    "area": "leeds",
+    "address": "1st Floor, 97-99 Vicar Lane, Leeds LS1 6PJ",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.charmmassageandspa.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 113 450 6534",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Royal Traditional Thai Massage 1 hour",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aromatherapy 1 hour",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep Muscular Massage 1 hour",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://charmmassageandspa.co.uk/services",
+    "sourceUrls": [
+      "https://charmmassageandspa.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.799309,
+    "lng": -1.539802,
+    "facebook": "https://www.facebook.com/Charmmassageandspa"
+  },
+  {
+    "id": "movement-matters-leeds",
+    "name": "Movement Matters",
+    "area": "leeds",
+    "address": "4a Green Road, Leeds LS6 4JP",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.movement-matters.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7305 532645",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Sports Massage (1 hour)",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.movement-matters.co.uk/info-prices",
+    "sourceUrls": [
+      "https://www.movement-matters.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.828701,
+    "lng": -1.566653
+  },
+  {
+    "id": "lemon-hair-nail-spa-leeds",
+    "name": "Lemon Hair & Nail Spa",
+    "area": "leeds",
+    "address": "The Old Primary School, Calverley Road, Leeds LS26 8JQ",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.lemonhairandbeautyspa.co.uk/",
+    "bookingUrl": "https://phorest.com/book/salons/lemonhairandnailspa",
+    "bookingPlatform": "phorest",
+    "phone": "+44 113 282 2100",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lemonhairandbeautyspa.co.uk/",
+      "https://www.instagram.com/lemonhairandbeautyspa"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.750019,
+    "lng": -1.450913,
+    "facebook": "https://www.facebook.com/lemonhairandbeauty",
+    "embed": true
+  },
+  {
+    "id": "the-nails-brows-bar-leeds",
+    "name": "The Nails & Brows Bar",
+    "area": "leeds",
+    "address": "10 Church Lane, Leeds LS15 8BD",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.thenailsandbrowsbar.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 113 871 5555",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full set acrylic with plain gel colour",
+        "amount": 28,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Biab overlay",
+        "amount": 28,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.thenailsandbrowsbar.com/services",
+    "sourceUrls": [
+      "https://www.thenailsandbrowsbar.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.807922,
+    "lng": -1.447834,
+    "facebook": "https://www.facebook.com/The-Nails-Brows-Bar-1549720461957138"
+  },
+  {
+    "id": "nechelle-beauty-skincare-nails-leeds",
+    "name": "Nechelle Beauty, Skincare, Nails",
+    "area": "leeds",
+    "address": "129 High Street, Leeds LS19 7TA",
+    "services": [
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.nechellebeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 113 345 4554",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "45 Minute Bespoke Facial",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "60 Minute Bespoke Facial",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "90 Minute Bespoke Facial",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Relaxing Full Body Massage (1 hr)",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.nechellebeauty.co.uk/price-list",
+    "sourceUrls": [
+      "https://www.nechellebeauty.co.uk/",
+      "https://www.instagram.com/nechellebeautyskincare"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.865421,
+    "lng": -1.677266,
+    "facebook": "https://www.facebook.com/p/N%C3%A9chelle-BeautySkincareNails-100063573550379"
+  },
+  {
+    "id": "angel-nails-leeds",
+    "name": "Angel Nails",
+    "area": "leeds",
+    "address": "5 Middleton Park Avenue, Leeds LS10 4HP",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://angelnails.org/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7438 175258",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "BIAB Gel Extension",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure (Naked)",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish (Hands)",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://angelnails.org/services/",
+    "sourceUrls": [
+      "https://angelnails.org/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.747524,
+    "lng": -1.547677,
+    "facebook": "https://www.facebook.com/angelnailsmiddleton"
+  },
+  {
+    "id": "beau-nails-leeds",
+    "name": "Beau Nails Leeds",
+    "area": "leeds",
+    "address": "358 Kirkstall Road, Leeds LS4 2HQ",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://beaunailsleeds.netlify.app/",
+    "bookingUrl": "https://beaunailsleeds.setmore.com",
+    "bookingPlatform": "setmore",
+    "phone": "+44 7753 936999",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish Hands",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB Overlay",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Full Set One Gel Colour",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beaunailsleeds.netlify.app/",
+    "sourceUrls": [
+      "https://beaunailsleeds.netlify.app/",
+      "https://www.instagram.com/beau_nails_leeds"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.806423,
+    "lng": -1.582334,
+    "facebook": "https://www.facebook.com/974584009078511",
+    "embed": true
+  },
+  {
+    "id": "hf-co-hair-beauty-makeup-glam-bar-leeds",
+    "name": "HF & co Hair Beauty Makeup Glam bar",
+    "area": "leeds",
+    "address": "A1 St Catherine’s mill, Broad Lane, Leeds LS13 2TD",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "eyelash-extensions",
+      "beauty-salons"
+    ],
+    "website": "https://hfcoleeds.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 113 257 7067",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish – Hands",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full Set Acrylic with Gel",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder Gel",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hfcoleeds.co.uk/glam-bar-beauty",
+    "sourceUrls": [
+      "https://www.hfcoleeds.co.uk/",
+      "https://www.instagram.com/hfcohairbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.816486,
+    "lng": -1.623759,
+    "facebook": "https://www.facebook.com/Hairfusionleeds"
+  }
+]

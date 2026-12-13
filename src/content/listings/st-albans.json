@@ -1,0 +1,652 @@
+[
+  {
+    "id": "phoenix-barber-co-st-albans",
+    "name": "Phoenix Barber Co",
+    "area": "st-albans",
+    "address": "69A The Quadrant, St Albans AL4 9RD",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.phoenix-barber.co/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircut",
+        "amount": 29.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.phoenix-barber.co/",
+    "sourceUrls": [
+      "https://www.phoenix-barber.co/",
+      "https://www.instagram.com/phoenixbarbercompany"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.763599,
+    "lng": -0.305573,
+    "facebook": "https://www.facebook.com/PhoenixBarberCo"
+  },
+  {
+    "id": "mohair-the-barber-st-albans",
+    "name": "MoHair The Barber",
+    "area": "st-albans",
+    "address": "217 Hatfield Road, St Albans AL1 4SY",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.mohairthebarber.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7859 112999",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Hair Cut",
+        "amount": 16,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade 0.5",
+        "amount": 19,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.mohairthebarber.co.uk/",
+    "sourceUrls": [
+      "https://www.mohairthebarber.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.752029,
+    "lng": -0.310872,
+    "facebook": "https://www.facebook.com/1138490382915257"
+  },
+  {
+    "id": "goodfellas-st-albans",
+    "name": "Goodfellas",
+    "area": "st-albans",
+    "address": "197 Hatfield Road, St Albans AL1 4LH",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://goodfellasbarbershop.org/",
+    "bookingUrl": "https://booksy.com/en-gb/16806_goodfellas-barbershop-st-albans_barber_234686_st-albans",
+    "bookingPlatform": "booksy",
+    "phone": "+44 1727 895600",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://goodfellasbarbershop.org/",
+      "https://www.instagram.com/goodfellasbarbershop_st.albans"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.752083,
+    "lng": -0.312032,
+    "facebook": "https://www.facebook.com/pages/Goodfellas-barbershop/387340408104681",
+    "embed": false
+  },
+  {
+    "id": "barbone-st-albans",
+    "name": "Barbone",
+    "area": "st-albans",
+    "address": "33 High Street, St Albans AL3 4EH",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://barbone.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1727 323517",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://barbone.uk/",
+      "https://www.instagram.com/barbone_stalbans"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.751263,
+    "lng": -0.341476,
+    "facebook": "https://www.facebook.com/barbonebarbers"
+  },
+  {
+    "id": "salon-of-gems-st-albans",
+    "name": "Salon Of Gems",
+    "area": "st-albans",
+    "address": "30 High Street, St Albans AL3 7LL",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage",
+      "makeup-artists"
+    ],
+    "website": "https://www.salonofgems.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1582 793725",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure with Polish",
+        "amount": 24,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Manicure",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Nail Extensions",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Facial Relaxation (1 hour)",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning Facial (1 hour)",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Facial",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Full Body Massage (1 hour)",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Massage 1hour",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salonofgems.com/beauty-make-up",
+    "sourceUrls": [
+      "https://www.salonofgems.com/",
+      "https://www.instagram.com/salonofgems",
+      "https://www.tiktok.com/@salonofgems"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.797245,
+    "lng": -0.394357,
+    "facebook": "https://www.facebook.com/salonofgems"
+  },
+  {
+    "id": "beauty-bar-st-albans",
+    "name": "Beauty Bar St Albans",
+    "area": "st-albans",
+    "address": "14a Beech Road, St Albans AL3 5AS",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.beautybarstalbans.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "massage",
+        "label": "CLASSIQUE MASSAGE 30mins",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautybarstalbans.co.uk/massages",
+    "sourceUrls": [
+      "https://www.beautybarstalbans.co.uk/",
+      "https://www.instagram.com/beautyatno.1"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.766911,
+    "lng": -0.323236,
+    "facebook": "https://www.facebook.com/103277354458654"
+  },
+  {
+    "id": "solange-salons-and-spa-st-albans",
+    "name": "Solange Salons and Spa",
+    "area": "st-albans",
+    "address": "30 Chequer Street, St Albans AL1 3YD",
+    "services": [
+      "beauty-salons",
+      "hairdressers",
+      "massage"
+    ],
+    "website": "https://www.solangeaveda.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1727 837077",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Elemental Nature Massage: 60 mins",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://solangeaveda.co.uk/service/body/",
+    "sourceUrls": [
+      "https://solangeaveda.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.751816,
+    "lng": -0.338913,
+    "facebook": "https://www.facebook.com/Solangesalonsandspa"
+  },
+  {
+    "id": "appleonia-beauty-studio-st-albans",
+    "name": "Appleonia Beauty Studio",
+    "area": "st-albans",
+    "address": "9 High Street, St Albans AL2 1RE",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.appleonia.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1727 825258",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.appleonia.co.uk/",
+      "https://www.instagram.com/appleoniabeautystudio"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.719646,
+    "lng": -0.291037,
+    "facebook": "https://www.facebook.com/226396854038603"
+  },
+  {
+    "id": "the-beautique-st-albans",
+    "name": "The Beautique",
+    "area": "st-albans",
+    "address": "9 Station Road, St Albans AL4 8BU",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "http://www.beautiquebeautyrooms.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1582 831903",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "OPI Manicure (45 mins)",
+        "amount": 28,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.beautiquebeautyrooms.co.uk/nail-salon/",
+    "sourceUrls": [
+      "http://www.beautiquebeautyrooms.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.814388,
+    "lng": -0.293352,
+    "facebook": "https://www.facebook.com/pages/The-Beautique-Wheathampstead/449316835170219"
+  },
+  {
+    "id": "the-cove-spa-st-albans",
+    "name": "The Cove Spa",
+    "area": "st-albans",
+    "address": "17 Russell Avenue, St Albans AL3 5ES",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.thecovespa.co.uk/",
+    "bookingUrl": "https://thecovespa.eu.zenoti.com/webstoreNew/",
+    "bookingPlatform": "other",
+    "phone": "+44 1727 833808",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thecovespa.co.uk/",
+      "https://www.instagram.com/thecovespa",
+      "https://www.tiktok.com/@the.cove.spa"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.754215,
+    "lng": -0.339903,
+    "facebook": "https://www.facebook.com/thecovespa",
+    "embed": false
+  },
+  {
+    "id": "eve-adam-beauty-clinic-st-albans",
+    "name": "Eve & Adam Beauty Clinic",
+    "area": "st-albans",
+    "address": "12 Catherine Street, St Albans AL3 5BX",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "http://www.eve-and-adam.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1727 854483",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "OPI Pamper Manicure",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "OPI Signature Manicure",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "OPI Express Manicure",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.eve-and-adam.com:443/nails",
+    "sourceUrls": [
+      "https://www.eve-and-adam.com:443/",
+      "https://www.instagram.com/eveadambeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.754997,
+    "lng": -0.336706,
+    "facebook": "https://www.facebook.com/eveadambeauty"
+  },
+  {
+    "id": "buff-and-bare-st-albans",
+    "name": "Buff and Bare",
+    "area": "st-albans",
+    "address": "2 Merchant House, 160-162 London Road, St Albans AL1 1PQ",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://buffandbare.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1727 568896",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://buffandbare.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.748287,
+    "lng": -0.33281,
+    "facebook": "https://www.facebook.com/116228488045722"
+  },
+  {
+    "id": "mosaic-hair-studio-st-albans",
+    "name": "Mosaic Hair Studio",
+    "area": "st-albans",
+    "address": "43 The Quadrant, St Albans AL4 9RB",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.mosaichair.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=e2f3e844-02dc-496d-99cc-d369374d6eff&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1727 866807",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Colour Expert",
+        "amount": 126,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.mosaichair.co.uk/price-list",
+    "sourceUrls": [
+      "https://www.mosaichair.co.uk/",
+      "https://www.instagram.com/mosaichairstudio"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.764271,
+    "lng": -0.307355,
+    "facebook": "https://www.facebook.com/mosaichairmarshalswick",
+    "embed": false
+  },
+  {
+    "id": "harper-strand-hair-studio-st-albans",
+    "name": "Harper&Strand Hair studio",
+    "area": "st-albans",
+    "address": "23 Central Drive, St Albans AL4 0UX",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.harperandstrand.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1727 567352",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies cut & blow dry",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies restyle NA",
+        "amount": 74,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow dry short hair",
+        "amount": 28,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://harperandstrand.co.uk/services/",
+    "sourceUrls": [
+      "https://harperandstrand.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.756538,
+    "lng": -0.303413,
+    "facebook": "https://www.facebook.com/100146441360308"
+  },
+  {
+    "id": "mirror-image-hair-london-colney-st-albans",
+    "name": "Mirror Image Hair London Colney",
+    "area": "st-albans",
+    "address": "158 High Street, St Albans AL2 1QF",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.mirror-image.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1727 822379",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mirror-image.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.723579,
+    "lng": -0.295292,
+    "facebook": "https://www.facebook.com/MirrorImageLondonColney"
+  },
+  {
+    "id": "tielsi-hairdressing-st-albans",
+    "name": "Tielsi Hairdressing",
+    "area": "st-albans",
+    "address": "41 Abbey Avenue, St Albans AL3 4BH",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://tielsihair.com/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=13df8dcd-61d5-47f1-999c-81fb32703647",
+    "bookingPlatform": "other",
+    "phone": "+44 1727 859498",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle/Long Hair",
+        "amount": 61,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Re-growth Tint",
+        "amount": 57,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.tielsihair.com/",
+    "sourceUrls": [
+      "https://www.tielsihair.com/",
+      "https://www.instagram.com/tielsihairdressing"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.741394,
+    "lng": -0.357292,
+    "facebook": "https://www.facebook.com/Tielsi-hairdressing-2809930565714979",
+    "embed": false
+  },
+  {
+    "id": "coppertop-hair-heavens-above-beauty-st-albans",
+    "name": "Coppertop Hair & Heavens Above Beauty",
+    "area": "st-albans",
+    "address": "14 High Street, St Albans AL4 8AA",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.coppertopheavensabove.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1582 832119",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Full Head Tint",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Balayage",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle Cut",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure with polish",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.coppertopheavensabove.com/services",
+    "sourceUrls": [
+      "https://www.coppertopheavensabove.com/",
+      "https://www.instagram.com/coppertopheavens",
+      "https://www.tiktok.com/@wix"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.812885,
+    "lng": -0.293666,
+    "facebook": "https://www.facebook.com/profile.php?id=61556645290466"
+  },
+  {
+    "id": "st-albans-thai-massage-st-albans",
+    "name": "St Albans Thai Massage",
+    "area": "st-albans",
+    "address": "67 Hatfield Road, St Albans AL1 4JE",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://stalbansthaimassage.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7367 186767",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Gentle, unhurried relaxation massage 60 min",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Gentle, rhythmic light-pressure massage 60 min",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai Deep Mix Massage 60 min",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://stalbansthaimassage.co.uk/",
+    "sourceUrls": [
+      "https://stalbansthaimassage.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.751942,
+    "lng": -0.321638,
+    "facebook": "https://www.facebook.com/stalbansthaimassage"
+  },
+  {
+    "id": "pretty-neat-nails-st-albans",
+    "name": "Pretty Neat Nails",
+    "area": "st-albans",
+    "address": "Hammers Gate, St Albans AL2 3DZ",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.prettyneatsalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7989 575601",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.prettyneatsalon.co.uk/",
+      "https://www.instagram.com/prettyneatsalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.727966,
+    "lng": -0.361139,
+    "facebook": "https://www.facebook.com/prettyneatsalon"
+  }
+]

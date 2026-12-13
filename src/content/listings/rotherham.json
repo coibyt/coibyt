@@ -1,0 +1,574 @@
+[
+  {
+    "id": "house-hairdressing-rotherham",
+    "name": "House Hairdressing",
+    "area": "rotherham",
+    "address": "250 Bawtry Road, Rotherham S66 1JY",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://welcometohouse.co.uk/",
+    "bookingUrl": "https://houseofs.phorest.me/book",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1709 540488",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://welcometohouse.co.uk/",
+      "https://www.instagram.com/house_hairdressing"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.421223,
+    "lng": -1.28289,
+    "embed": true
+  },
+  {
+    "id": "millionhair-the-beauty-lounge-rotherham",
+    "name": "Millionhair & The Beauty Lounge",
+    "area": "rotherham",
+    "address": "255, 257 Wickersley Road, Rotherham S60 4JS",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.millionhairbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1709 531090",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies cut & finish",
+        "amount": 45.5,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies restyle",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet cut",
+        "amount": 31.5,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://millionhairbeauty.co.uk/page/hair-salon-prices.html",
+    "sourceUrls": [
+      "https://millionhairbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.419376,
+    "lng": -1.309693,
+    "facebook": "https://www.facebook.com/Millionhair-The-Beauty-Lounge-247127038706468"
+  },
+  {
+    "id": "the-orchid-beauty-therapy-hair-design-rotherham",
+    "name": "The Orchid Beauty Therapy & Hair Design",
+    "area": "rotherham",
+    "address": "The Oasis Health Club, Wortley Road, Rotherham S61 1QN",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://theorchid-rotherham.co.uk/",
+    "bookingUrl": "https://www.fresha.com/a/the-orchid-beauty-therapy-hair-design-by-gemma-rotherham-uk-the-oasis-health-club-wortley-road-wegefrw4/booking?menu=true",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7926 999611",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://theorchid-rotherham.co.uk/",
+      "https://www.instagram.com/theorchidbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.438492,
+    "lng": -1.39271,
+    "facebook": "https://www.facebook.com/theorchid.rotherham",
+    "embed": false
+  },
+  {
+    "id": "darcr-hair-salon-rotherham",
+    "name": "Darc'r Hair Salon",
+    "area": "rotherham",
+    "address": "Unit 8, Rotherham S60 1PA",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.darcrgetstoxic.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1709 830435",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://darcrgetstoxic.com/",
+      "https://www.instagram.com/darcr_gets_toxic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.430367,
+    "lng": -1.357489,
+    "facebook": "https://www.facebook.com/DarcrGetsToxic"
+  },
+  {
+    "id": "lox-rotherham",
+    "name": "Lox",
+    "area": "rotherham",
+    "address": "59 Wellgate, Rotherham S60 2LT",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.loxhairandbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1709 375365",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and blow dry",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blowdry",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blowdry (short)",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Nails Full Set",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB Nails",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Luxury Dermaplane Treatment 1HR",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Million Dollar skin peel 40 MINS",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Million Dollar Facial 1HR",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Full Body Massage 1HR",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://loxhairandbeauty.co.uk/services-pricing/",
+    "sourceUrls": [
+      "https://loxhairandbeauty.co.uk/",
+      "https://www.instagram.com/loxhairandbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.429283,
+    "lng": -1.353594,
+    "facebook": "https://www.facebook.com/LoxHairandBeauty"
+  },
+  {
+    "id": "haven-health-and-beauty-rotherham",
+    "name": "Haven Health And Beauty",
+    "area": "rotherham",
+    "address": "274 Bawtry Road, Rotherham S66 1JY",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://haven-healthandbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7791 106808",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Luxury Facial (60 mins)",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Deluxe Facial (75 mins)",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express Manicure (30 mins)",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Manicure (45 mins)",
+        "amount": 29,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep Tissue Full Body (60 mins)",
+        "amount": 52,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.haven-healthandbeauty.co.uk/treatments/",
+    "sourceUrls": [
+      "https://www.haven-healthandbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.42131,
+    "lng": -1.281084,
+    "facebook": "https://www.facebook.com/havenhealthandbeauty"
+  },
+  {
+    "id": "the-beauty-spot-rotherham",
+    "name": "The Beauty Spot",
+    "area": "rotherham",
+    "address": "3-4, Listerdale Shopping Parade, Bawtry Road, Rotherham S65 3JA",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "https://www.thebeautyspotrotherham.com",
+    "bookingUrl": "https://www.fresha.com/book-now/the-beauty-spot-rotheram-xjtro7lb/all-offer?id=1370426&pId=1301349",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1709 542605",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "RECOVER TOUCH FACIAL 55 mins",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "HYDRA GLOW FACIAL 55 mins",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "LUMINANT BRIGHTENING FACIAL 55mins",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thebeautyspotrotherham.com/",
+    "sourceUrls": [
+      "https://thebeautyspotrotherham.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.420311,
+    "lng": -1.306203,
+    "facebook": "https://www.facebook.com/thebeautyspotrotherham",
+    "embed": false
+  },
+  {
+    "id": "creative-touch-rotherham",
+    "name": "Creative Touch",
+    "area": "rotherham",
+    "address": "78a Broom Lane, Rotherham S60 3EW",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "makeup-artists"
+    ],
+    "website": "https://creativetouchrotherham.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7980 742251",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Bioneedling w/ Reliftalia skin peel",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Plump and Glow Facial",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microderma Facial",
+        "amount": 180,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Nails, full set",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic or Gel/Acrylic Overlay",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB Nails with Tips",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Classic Lash",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Volume Lash",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Volume Lash medium Set",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://creativetouchrotherham.co.uk/price-list",
+    "sourceUrls": [
+      "https://creativetouchrotherham.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.417633,
+    "lng": -1.332244,
+    "facebook": "https://www.facebook.com/creative1touch"
+  },
+  {
+    "id": "tranquility-rotherham",
+    "name": "Tranquility",
+    "area": "rotherham",
+    "address": "4b Hunger Hill Lane, Rotherham S60 4BD",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.fionagoddardadvancedskincareclinic.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7769 222887",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://fionagoddardadvancedskincareclinic.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.408031,
+    "lng": -1.322957,
+    "facebook": "https://www.facebook.com/tranquilityskincarewhiston"
+  },
+  {
+    "id": "kv-beauty-rotherham",
+    "name": "KV Beauty",
+    "area": "rotherham",
+    "address": "Unit 4, Atlas Court, Brinsworth Lane, Rotherham S60 5DL",
+    "services": [
+      "beauty-salons",
+      "eyelash-extensions",
+      "hairdressers",
+      "massage"
+    ],
+    "website": "https://www.kvhairbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1709 205826",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry",
+        "amount": 31,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Re-Style",
+        "amount": 37,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 22,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.kvhairbeauty.com/hair",
+    "sourceUrls": [
+      "https://www.kvhairbeauty.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.407997,
+    "lng": -1.367877,
+    "facebook": "https://www.facebook.com/127940097969871"
+  },
+  {
+    "id": "eternal-youth-laser-aesthetics-rotherham",
+    "name": "Eternal Youth Laser & Aesthetics",
+    "area": "rotherham",
+    "address": "1 Victoria Rd E, Rotherham S63 6DL",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://eternalyouth.org.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7702 259570",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.eternalyouth.org.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.506138,
+    "lng": -1.357437,
+    "facebook": "https://www.facebook.com/1258401380874982"
+  },
+  {
+    "id": "no-7-beauty-room-rotherham",
+    "name": "No. 7 Beauty Room",
+    "area": "rotherham",
+    "address": "7 Prior Way, Rotherham S63 8FF",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.no7beautyroom.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "24K Gold Facial",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Hydro-Dermabrasion Facial",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microneedling Facial",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Himalayan Salt Massage 60 min",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep Muscle / Sports Massage 60 min",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://no7beautyroom.co.uk/treatments",
+    "sourceUrls": [
+      "https://no7beautyroom.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.516163,
+    "lng": -1.308849,
+    "facebook": "https://www.facebook.com/104377111822104"
+  },
+  {
+    "id": "rotherham-massage-practice-integral-health-rotherham",
+    "name": "Rotherham Massage Practice & Integral Health",
+    "area": "rotherham",
+    "address": "255 Doncaster Road, Rotherham S65 2UD",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.rotherham-massage-practice.co.uk",
+    "bookingUrl": "https://Rotherham-Massage-Practice-Book-Here.as.me/",
+    "bookingPlatform": "acuity",
+    "phone": "+44 7940 424299",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://rotherham-massage-practice.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.437637,
+    "lng": -1.329807,
+    "facebook": "https://www.facebook.com/678571812166046",
+    "embed": true
+  },
+  {
+    "id": "chomjan-thai-rotherham",
+    "name": "Chomjan Thai",
+    "area": "rotherham",
+    "address": "13 Mansfield Road, Rotherham S60 2DR",
+    "services": [
+      "massage"
+    ],
+    "website": "https://chomjanthai.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7396 880108",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://chomjanthai.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.428417,
+    "lng": -1.353486
+  }
+]

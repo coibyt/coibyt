@@ -1,0 +1,3081 @@
+[
+  {
+    "id": "victorias-health-beauty-bristol",
+    "name": "Victoria's Health & Beauty",
+    "area": "bristol",
+    "address": "2 Cleeve Wood Road, Bristol BS16 2SF",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://www.victoriasbeauty.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=13db351a-c174-494d-9a8d-8ff6919f77e8&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 117 957 5080",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.victoriasbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.492912,
+    "lng": -2.510346,
+    "embed": false
+  },
+  {
+    "id": "cokely-aesthetics-bristol",
+    "name": "Cokely Aesthetics",
+    "area": "bristol",
+    "address": "123 Dundridge Lane, Bristol BS5 8SW",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.cokelyaesthetics.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7590 059220",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "SkinPen Microneedling",
+        "amount": 200,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Mesotox (Airbrushing Facial)",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Red Carpet Dermaplaning",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://cokelyaesthetics.com/prices/",
+    "sourceUrls": [
+      "https://cokelyaesthetics.com/",
+      "https://www.instagram.com/cokelyaesthetics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.450558,
+    "lng": -2.528114,
+    "facebook": "https://www.facebook.com/cokelyaesthetics"
+  },
+  {
+    "id": "bristol-aesthetics-bristol",
+    "name": "Bristol Aesthetics",
+    "area": "bristol",
+    "address": "58 Queen Square, Bristol BS1 4LF",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://bristolaesthetics.org.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7949 582287",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Illumifacial",
+        "amount": 195,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Growth Factor Facial",
+        "amount": 140,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://bristolaesthetics.org.uk/price-list/",
+    "sourceUrls": [
+      "https://bristolaesthetics.org.uk/",
+      "https://www.instagram.com/bristolaesthetics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.450878,
+    "lng": -2.595977,
+    "facebook": "https://www.facebook.com/bristolaesthetics"
+  },
+  {
+    "id": "ginas-beauty-room-bristol",
+    "name": "Gina's Beauty Room",
+    "area": "bristol",
+    "address": "Flat, 48 Coldharbour Road, Bristol BS6 7NA",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://ginasbeautyroom.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gellux manicure 75 mins",
+        "amount": 37.5,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Full body massage 60 mins",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://ginasbeautyroom.co.uk/prices-treatments",
+    "sourceUrls": [
+      "https://ginasbeautyroom.co.uk/",
+      "https://www.instagram.com/ginas_beauty_room"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.475124,
+    "lng": -2.610353
+  },
+  {
+    "id": "harper-victoria-aesthetics-and-beauty-clinic-bristol",
+    "name": "Harper Victoria Aesthetics And Beauty Clinic",
+    "area": "bristol",
+    "address": "Flat, 60 High Street, Bristol BS15 3DR",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.harpervictoria.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 117 329 4046",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning Treatment",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microdermabrasion",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Overlays",
+        "amount": 28,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB",
+        "amount": 38,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://harpervictoria.co.uk/services",
+    "sourceUrls": [
+      "https://harpervictoria.co.uk/",
+      "https://www.instagram.com/harpervictoriaab"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.449059,
+    "lng": -2.51754
+  },
+  {
+    "id": "glamsquad-bristol",
+    "name": "Glamsquad Bristol",
+    "area": "bristol",
+    "address": "63 High Street, Bristol BS15 3DG",
+    "services": [
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.glamsquadbristol.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7423 848204",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full sets",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplane",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microdermabrasion",
+        "amount": 40,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.glamsquadbristol.co.uk/services",
+    "sourceUrls": [
+      "https://www.glamsquadbristol.co.uk/",
+      "https://www.instagram.com/glamsquadbristol"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.448906,
+    "lng": -2.516262,
+    "facebook": "https://www.facebook.com/GlamSquadBristol"
+  },
+  {
+    "id": "venusara-bristol",
+    "name": "Venusara",
+    "area": "bristol",
+    "address": "Flat, 38 Sandy Park Road, Bristol BS4 3PF",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.venusara.com/",
+    "bookingUrl": "https://www.vagaro.com/pro/",
+    "bookingPlatform": "vagaro",
+    "phone": "+44 117 329 4770",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.Venusara.com/",
+      "https://www.instagram.com/venusara333_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.440575,
+    "lng": -2.55421,
+    "facebook": "https://www.facebook.com/Venusara333",
+    "embed": false
+  },
+  {
+    "id": "quinn-clinics-bristol",
+    "name": "Quinn Clinics",
+    "area": "bristol",
+    "address": "The May Wellness Centre, 4 Redland Ct Road, Bristol BS6 7EE",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.quinnclinics.co.uk",
+    "bookingUrl": "https://quinnclinic.eu.zenoti.com/webstoreNew/services",
+    "bookingPlatform": "other",
+    "phone": "+44 117 924 4592",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.quinnclinics.co.uk",
+      "https://www.instagram.com/quinnclinics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.470604,
+    "lng": -2.60104,
+    "facebook": "https://www.facebook.com/QuinnClinics",
+    "embed": false
+  },
+  {
+    "id": "smart-aesthetics-bristol",
+    "name": "Smart Aesthetics Bristol",
+    "area": "bristol",
+    "address": "262 Bath Road, Bristol BS31 1TG",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.smartaestheticsbristol.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/smart-aesthetics-gxoik3k4/services?lid=630055&eid=1737977&pId=590394",
+    "bookingPlatform": "fresha",
+    "phone": null,
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Chemical Peels",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Collagen induction therapy facials",
+        "amount": 35,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.smartaestheticsbristol.co.uk/treatment-list",
+    "sourceUrls": [
+      "https://www.smartaestheticsbristol.co.uk/",
+      "https://www.instagram.com/smart_aesthetics_bristol"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.408878,
+    "lng": -2.473595,
+    "facebook": "https://www.facebook.com/smartaestheticsbristol",
+    "embed": false
+  },
+  {
+    "id": "the-hampton-spa-bristol",
+    "name": "The Hampton Spa",
+    "area": "bristol",
+    "address": "The Hampton Spa, Beggar Bush Lane, Bristol BS8 3TG",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "hairdressers",
+      "massage"
+    ],
+    "website": "https://www.thehamptonspa.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 117 287 2867",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "MANUCURIST Paris Manicure",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "MANUCURIST Paris Semi-Gel Manicure",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express Manicure",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thehamptonspa.co.uk/beauty/",
+    "sourceUrls": [
+      "https://thehamptonspa.co.uk/",
+      "https://www.instagram.com/thehamptonspabristol"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.443417,
+    "lng": -2.667847,
+    "facebook": "https://www.facebook.com/thehamptonspaatredwood"
+  },
+  {
+    "id": "curves-toning-and-solarium-centre-bristol",
+    "name": "Curves Toning and Solarium Centre",
+    "area": "bristol",
+    "address": "19 Cottle Road, Bristol BS14 8QR",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://curvestoningandsolarium.weebly.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1275 836182",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Microdermabrasion Using the Market Leading Skin Base",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://curvestoningandsolarium.weebly.com/services.html",
+    "sourceUrls": [
+      "https://curvestoningandsolarium.weebly.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.41449,
+    "lng": -2.539298,
+    "facebook": "https://www.facebook.com/357002801021888"
+  },
+  {
+    "id": "collistear-beauty-bristol",
+    "name": "Collistear Beauty",
+    "area": "bristol",
+    "address": "137a Shirehampton Road, Bristol BS9 2EA",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.collistear.co.uk/",
+    "bookingUrl": "https://booksy.com/en-gb/7386_collistear-hair-and-beauty_hair-salon_1033813_bristol",
+    "bookingPlatform": "booksy",
+    "phone": "+44 117 329 3464",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.collistear.co.uk/",
+      "https://www.instagram.com/collistear_hair_and_beauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.487629,
+    "lng": -2.648144,
+    "facebook": "https://www.facebook.com/CollistearBeauty",
+    "embed": false
+  },
+  {
+    "id": "skai-aesthetics-bristol",
+    "name": "Skai Aesthetics",
+    "area": "bristol",
+    "address": "24 Swiss Road, Bristol BS3 2RU",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.skai-aesthetics.com/",
+    "bookingUrl": "https://www.fresha.com/skai-aesthetics-mwqqimk1/booking?menu=true",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7896 961478",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.skai-aesthetics.com/",
+      "https://www.instagram.com/skaiaesthetics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.431858,
+    "lng": -2.623468,
+    "facebook": "https://www.facebook.com/skaiaesthetics",
+    "embed": false
+  },
+  {
+    "id": "aspire-pro-beauty-bristol",
+    "name": "Aspire Pro Beauty",
+    "area": "bristol",
+    "address": "15 Juniper Way, Bristol BS32 0BR",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.aspireprobeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7748 412511",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure with CND Shellac 60mins",
+        "amount": 28,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.aspireprobeauty.com/nail-treatments.html",
+    "sourceUrls": [
+      "https://www.aspireprobeauty.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.528477,
+    "lng": -2.533421,
+    "facebook": "https://www.facebook.com/1551386711857976"
+  },
+  {
+    "id": "beaute-bristol",
+    "name": "Beaute",
+    "area": "bristol",
+    "address": "Station Road, Bristol BS34 6HW",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://beautebristol.com/",
+    "bookingUrl": "https://www.salonlite.com/booking/beautesouthwestltd/",
+    "bookingPlatform": "other",
+    "phone": "+44 1454 270269",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautebristol.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.529415,
+    "lng": -2.564069,
+    "facebook": "https://www.facebook.com/681159068635554",
+    "embed": true
+  },
+  {
+    "id": "beauty-at-kelliannes-bristol",
+    "name": "Beauty at Kellianne's",
+    "area": "bristol",
+    "address": "3, The Old Bakehouse, 42A High Street, Bristol BS20 6EL",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://www.beautyatkelliannes.com/",
+    "bookingUrl": "https://www.fresha.com/a/beauty-kelliannes-portishead-3-the-old-bakehouse-42a-high-street-mlz3q6dx?pId=63846",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1275 217386",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautyatkelliannes.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.484081,
+    "lng": -2.769164,
+    "facebook": "https://www.facebook.com/424920127605213",
+    "embed": false
+  },
+  {
+    "id": "quayside-bristol",
+    "name": "Quayside",
+    "area": "bristol",
+    "address": "42 Merchant Square, Bristol BS20 7PE",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "barbers",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://quaysidehairandbeauty.co.uk/",
+    "bookingUrl": "https://booksy.com/en-gb/93192_quayside-hair-and-beauty_hair-salon_1145507_portishead?do=invite",
+    "bookingPlatform": "booksy",
+    "phone": "+44 1275 217300",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blowdry (45 mins)",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blowdry (60 mins)",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Re-style & Blowdry (75 mins)",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder gel manicure",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Cut only (30 mins)",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Clipper cut (30 mins)",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Diamond Microdermabrasion (45mins)",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning Facial (45 mins)",
+        "amount": 56,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning Facial (30 mins)",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Full Body Swedish Massage (60 mins)",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aromatherapy Full Body Massage (60 mins)",
+        "amount": 62,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://quaysidehairandbeauty.co.uk/",
+    "sourceUrls": [
+      "https://quaysidehairandbeauty.co.uk/",
+      "https://www.instagram.com/quayside_hairandbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.488701,
+    "lng": -2.759943,
+    "facebook": "https://www.facebook.com/quaysidehairandbeauty",
+    "embed": false
+  },
+  {
+    "id": "premier-beauty-bristol",
+    "name": "Premier Beauty",
+    "area": "bristol",
+    "address": "49 Sandy Park Road, Bristol BS4 3PH",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "https://premierbeautybristol.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7887 523829",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Multivitamin Power Exfoliant Facial 60 mins",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder Gel combined with Shellac",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Individual Eyelash Extensions Full Set",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Russian Volume Lashes",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Swedish Massage 60 mins",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aromatherapy Massage 60 mins",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.premierbeautybristol.com/price-list",
+    "sourceUrls": [
+      "https://www.premierbeautybristol.com/",
+      "https://www.instagram.com/premierbeautybristol"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.440586,
+    "lng": -2.55505,
+    "facebook": "https://www.facebook.com/Premierbeautybristol"
+  },
+  {
+    "id": "kabuki-bristol",
+    "name": "Kabuki",
+    "area": "bristol",
+    "address": "127 Coldharbour Road, Bristol BS6 7SN",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://kabukistudios.com/",
+    "bookingUrl": "https://www.fresha.com/a/kabuki-studios-bristol-kabuki-studios-127-coldharbour-road-rkkgvyaq/all-offer?menu=true&pId=1474050",
+    "bookingPlatform": "fresha",
+    "phone": "+44 117 330 8297",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kabukistudios.com/",
+      "https://www.instagram.com/kabuki_studios"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.478191,
+    "lng": -2.607796,
+    "facebook": "https://www.facebook.com/314283416139448",
+    "embed": false
+  },
+  {
+    "id": "ministry-of-beauty-bristol",
+    "name": "Ministry of Beauty",
+    "area": "bristol",
+    "address": "20 Cotham Hill, Bristol BS6 6LF",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.beautysalonmob.co.uk",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=201742ba-de2f-4766-9f06-d110fab7dbb5&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 117 973 3364",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Full body aromatherapy massage (1h)",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Full body deep tissue massage (60min)",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautysalonmob.co.uk/massages.html",
+    "sourceUrls": [
+      "https://www.beautysalonmob.co.uk",
+      "https://www.instagram.com/ministryofbeautycotham"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.464294,
+    "lng": -2.608554,
+    "facebook": "https://www.facebook.com/Ministry-of-Beauty-150570798416906",
+    "embed": false
+  },
+  {
+    "id": "grace-kingsley-treatment-rooms-bristol",
+    "name": "Grace Kingsley Treatment Rooms",
+    "area": "bristol",
+    "address": "Lower Ground Floor, 155 Whiteladies Road, Bristol BS8 2RF",
+    "services": [
+      "nail-salons",
+      "beauty-salons",
+      "makeup-artists"
+    ],
+    "website": "https://www.gracekingsley.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7779 592317",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 20,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder Gel",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Nail Extensions",
+        "amount": 42,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Holistic Facials",
+        "amount": 75,
+        "from": true
+      },
+      {
+        "service": "makeup-artists",
+        "label": "Make Up",
+        "amount": 25,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://gracekingsley.co.uk/service-menu/",
+    "sourceUrls": [
+      "https://gracekingsley.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.46809,
+    "lng": -2.612764,
+    "facebook": "https://www.facebook.com/491780110873578"
+  },
+  {
+    "id": "sh-aesthetics-bristol",
+    "name": "Sh Aesthetics",
+    "area": "bristol",
+    "address": "41 Henleaze Road, Bristol BS9 4JU",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://sophiehyettaesthetics.co.uk/",
+    "bookingUrl": "https://bookings.gettimely.com/shaesthetics1/bb/book",
+    "bookingPlatform": "timely",
+    "phone": null,
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Alumier Chemical Peel",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://sophiehyettaesthetics.co.uk/treatments",
+    "sourceUrls": [
+      "https://sophiehyettaesthetics.co.uk/",
+      "https://www.instagram.com/s_h_aesthetics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.484489,
+    "lng": -2.61272,
+    "facebook": "https://www.facebook.com/230877057648953",
+    "embed": true
+  },
+  {
+    "id": "vsbeautique-bristol",
+    "name": "V'sbeautique",
+    "area": "bristol",
+    "address": "55 Swanmoor Crescent, Bristol BS10 7EU",
+    "services": [
+      "beauty-salons",
+      "eyelash-extensions"
+    ],
+    "website": "https://www.vsbeautique.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7972 857197",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Microneedling Facial Treatment",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Deep cleanse facial",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Skin peels",
+        "amount": 80,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.vsbeautique.co.uk/prices/",
+    "sourceUrls": [
+      "https://www.vsbeautique.co.uk/",
+      "https://www.instagram.com/v.s.beautique"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.513691,
+    "lng": -2.614783,
+    "facebook": "https://www.facebook.com/vsbeautiquebristol"
+  },
+  {
+    "id": "bloggs-salons-bristol",
+    "name": "Bloggs Salons",
+    "area": "bristol",
+    "address": "288 Gloucester Road, Bristol BS7 8PD",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.bloggssalons.co.uk/",
+    "bookingUrl": "https://www.phorest.com/salon/bloggssalons",
+    "bookingPlatform": "phorest",
+    "phone": "+44 117 924 4006",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry below the shoulders",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry above the shoulders",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.bloggssalons.co.uk/services",
+    "sourceUrls": [
+      "https://www.bloggssalons.co.uk/",
+      "https://www.instagram.com/bloggssalons"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.481269,
+    "lng": -2.588379,
+    "approx": true,
+    "facebook": "https://www.facebook.com/Bloggs-Hair-Design-279825102119525",
+    "embed": true
+  },
+  {
+    "id": "dyenamix-bristol",
+    "name": "Dyenamix",
+    "area": "bristol",
+    "address": "43a Holmoak Road, Bristol BS31 2RZ",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.dyenamixhairandbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 117 986 9365",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel/Acrylic Extensions",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish Finger nails",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Aromatherapy Facial",
+        "amount": 52.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.dyenamixhairandbeauty.co.uk/beauty",
+    "sourceUrls": [
+      "https://www.dyenamixhairandbeauty.co.uk/",
+      "https://www.instagram.com/dyenamix"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.405895,
+    "lng": -2.511203
+  },
+  {
+    "id": "alma-bella-boutique-bristol",
+    "name": "Alma Bella Boutique",
+    "area": "bristol",
+    "address": "16 Alma Vale Road, Bristol BS8 2HY",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.almabellaboutique.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 117 973 7700",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 40,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://almabellaboutique.co.uk/hair-styling/",
+    "sourceUrls": [
+      "https://almabellaboutique.co.uk/",
+      "https://www.instagram.com/melisabetemarques"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.462471,
+    "lng": -2.61487,
+    "facebook": "https://www.facebook.com/Almabellaboutique"
+  },
+  {
+    "id": "innovation-unisex-hairdressing-bristol",
+    "name": "Innovation Unisex Hairdressing",
+    "area": "bristol",
+    "address": "168 Wells Road, Bristol BS4 2AG",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.innovation-unisex.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 117 971 5772",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 33.4,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 66.9,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.innovation-unisex.co.uk/beauty-treatments-prices/",
+    "sourceUrls": [
+      "https://www.innovation-unisex.co.uk/",
+      "https://www.instagram.com/innovation_unisex_hair_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.440544,
+    "lng": -2.574361,
+    "facebook": "https://www.facebook.com/innovation.unisex.hairdressing"
+  },
+  {
+    "id": "hair-at-58-bristol",
+    "name": "Hair at 58",
+    "area": "bristol",
+    "address": "58 Cotham Hill, Bristol BS6 6JX",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.hairat58.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=3181270f-d4b5-4ad7-8b04-8b6f1ff97951&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 117 973 7793",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hairat58.co.uk/",
+      "https://www.instagram.com/hairat58"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.463364,
+    "lng": -2.607082,
+    "facebook": "https://www.facebook.com/58bristol",
+    "embed": false
+  },
+  {
+    "id": "bonomini-hair-salon-bristol",
+    "name": "Bonomini Hair Salon",
+    "area": "bristol",
+    "address": "Basement Flat, 22 Alma Vale Road, Bristol BS8 2HY",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.bonominihair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 117 923 9169",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & finish luxe ritual",
+        "amount": 82,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & finish",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 85,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.bonominihair.co.uk/services",
+    "sourceUrls": [
+      "https://www.bonominihair.co.uk/",
+      "https://www.instagram.com/bonominihair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.462563,
+    "lng": -2.614652,
+    "facebook": "https://www.facebook.com/bonomini.hair.5"
+  },
+  {
+    "id": "hair-and-beauty-station-bristol",
+    "name": "Hair And Beauty Station",
+    "area": "bristol",
+    "address": "34 High Street, Bristol BS11 0DL",
+    "services": [
+      "hairdressers",
+      "beauty-salons"
+    ],
+    "website": "https://www.hairbeautystation.co.uk/",
+    "bookingUrl": "https://www.fresha.com/a/hair-and-beauty-station-ltd-bristol-34-high-street-a6hyrjpq/booking?menu=true",
+    "bookingPlatform": "fresha",
+    "phone": "+44 117 336 8682",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hairbeautystation.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.489426,
+    "lng": -2.676249,
+    "facebook": "https://www.facebook.com/Hair-Beauty-Station-Bristol-302110780449176",
+    "embed": false
+  },
+  {
+    "id": "altered-image-bristol",
+    "name": "Altered Image Bristol",
+    "area": "bristol",
+    "address": "26 Alma Vale Road, Bristol BS8 2HY",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://hairbyalteredimage.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 117 973 9763",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Womens haircuts",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Regrowth/Full Head Tint or Colouring/Lifting",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Balayage/ Ombré",
+        "amount": 130,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.hairbyalteredimage.com/Services.html",
+    "sourceUrls": [
+      "https://www.hairbyalteredimage.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.462574,
+    "lng": -2.614455,
+    "facebook": "https://www.facebook.com/607038325978300"
+  },
+  {
+    "id": "haus-of-hair-bristol",
+    "name": "Haus of Hair Bristol",
+    "area": "bristol",
+    "address": "103 Coldharbour Road, Bristol BS6 7SD",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.hausofhairbristol.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 117 239 7539",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wet cut",
+        "amount": 54,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut and blow dry",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 67,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hausofhairbristol.com/",
+    "sourceUrls": [
+      "https://www.hausofhairbristol.com/",
+      "https://www.instagram.com/hausofhairbristol"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.477596,
+    "lng": -2.608534,
+    "facebook": "https://www.facebook.com/319365602076781"
+  },
+  {
+    "id": "stages-hair-design-bristol",
+    "name": "Stages Hair Design",
+    "area": "bristol",
+    "address": "Flat, 131 Stoke Lane, Bristol BS9 3RW",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.stageshairdesign.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 117 962 0900",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Trim & Blow-Dry",
+        "amount": 48.5,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle & Finish",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow-Dry",
+        "amount": 26,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.stageshairdesign.co.uk/price-list/",
+    "sourceUrls": [
+      "https://www.stageshairdesign.co.uk/",
+      "https://www.instagram.com/stages_hair_design"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.48843,
+    "lng": -2.624695,
+    "facebook": "https://www.facebook.com/StagesHairDesign"
+  },
+  {
+    "id": "sp-hair-company-bristol",
+    "name": "SP Hair Company",
+    "area": "bristol",
+    "address": "80 High Street, Bristol BS48 1AS",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://www.sphairco.co.uk",
+    "bookingUrl": "https://book.getslick.com/?_gl=1*3kfn7k*_gcl_au*NzYxMjA2NjAuMTc2NDg1NTg3Nw..*_ga*MTE0NTIxMDM2OS4xNzY0ODU1ODc3*_ga_4KMW8RB5D6*czE3NjQ4NTU4NzYkbzEkZzEkdDE3NjQ4NTYxNDEkajYwJGwwJGgw",
+    "bookingPlatform": "slick",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Women’s Wet Cut",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle Wet Cut",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry Short Hair – 45mins",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Men’s Wet Cut",
+        "amount": 26,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://sphairco.co.uk/services-prices/",
+    "sourceUrls": [
+      "https://sphairco.co.uk/",
+      "https://www.instagram.com/sphairco"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.434643,
+    "lng": -2.754122,
+    "facebook": "https://www.facebook.com/sphairco",
+    "embed": true
+  },
+  {
+    "id": "jayjayshair-bristol",
+    "name": "JayJaysHair",
+    "area": "bristol",
+    "address": "102 High Street, Bristol BS16 5HL",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.jayjayshair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 117 956 3868",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Blow dry short",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow dry med - long",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & blow dry short",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.jayjayshair.co.uk/prices",
+    "sourceUrls": [
+      "https://www.jayjayshair.co.uk/",
+      "https://www.instagram.com/jayjays.hair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.481106,
+    "lng": -2.508193,
+    "facebook": "https://www.facebook.com/jayjayshair1"
+  },
+  {
+    "id": "style-creation-hair-and-beauty-bristol",
+    "name": "Style Creation Hair and Beauty",
+    "area": "bristol",
+    "address": "53, Style creation hair and beauty LTD, 53A High Street, Bristol BS15 3DQ",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "eyelash-extensions",
+      "beauty-salons"
+    ],
+    "website": "https://www.stylecreationhairandbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 117 967 8478",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish 1 Hour",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Medi Facial 45 minutes",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Luxury Facial 1 Hour",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning Treatment 30 minutes",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.stylecreationhairandbeauty.com/blank-2",
+    "sourceUrls": [
+      "https://www.stylecreationhairandbeauty.com/",
+      "https://www.instagram.com/stylecreationhairand"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.449024,
+    "lng": -2.516931,
+    "facebook": "https://www.facebook.com/179115955495284"
+  },
+  {
+    "id": "the-basement-hair-studio-bristol",
+    "name": "The Basement Hair Studio",
+    "area": "bristol",
+    "address": "7 Portland Street, Bristol BS8 4JA",
+    "services": [
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.omglamour.co.uk/",
+    "bookingUrl": "https://booksy.com/en-gb/182383_omglamour_nail-salon_1033813_bristol",
+    "bookingPlatform": "booksy",
+    "phone": "+44 117 973 0454",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aromatherapy Massage (1 Hour)",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.omglamour.co.uk/beauty",
+    "sourceUrls": [
+      "https://www.omglamour.co.uk/",
+      "https://www.instagram.com/omglamourclifton"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.455673,
+    "lng": -2.62054,
+    "facebook": "https://www.facebook.com/OmglamourClifton",
+    "embed": false
+  },
+  {
+    "id": "petite-hair-design-bristol",
+    "name": "Petite Hair Design",
+    "area": "bristol",
+    "address": "98 High Street, Bristol BS20 6AJ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.petitehair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1275 390822",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blowdry",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blowdry",
+        "amount": 32,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "T-Section Highlights",
+        "amount": 89,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.petitehair.co.uk/",
+    "sourceUrls": [
+      "https://www.petitehair.co.uk/",
+      "https://www.instagram.com/petite_hair_design"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.482357,
+    "lng": -2.768808,
+    "facebook": "https://www.facebook.com/PetiteHairDesign"
+  },
+  {
+    "id": "lavish-hair-bristol",
+    "name": "Lavish Hair",
+    "area": "bristol",
+    "address": "55 Stokes Croft, Bristol BS1 3QP",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.lavishbristol.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 117 908 5028",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Advanced Colouring",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microdermabrasion",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://lavishbristol.com/prices/",
+    "sourceUrls": [
+      "https://lavishbristol.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.462219,
+    "lng": -2.590441,
+    "facebook": "https://www.facebook.com/lavish.beauty.and.nails"
+  },
+  {
+    "id": "bangshanky-hair-salon-bristol",
+    "name": "Bangshanky Hair Salon",
+    "area": "bristol",
+    "address": "76 Colston Street, Bristol BS1 5BB",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.bangshanky.co.uk/",
+    "bookingUrl": "https://squareup.com/appointments/book/fi5dwdowuwbywg/L595K8BP200NN/start",
+    "bookingPlatform": "square",
+    "phone": "+44 117 929 7881",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Restyle or Very Thick Hair",
+        "amount": 68,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash, Cut & Finish",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Tint Regrowth",
+        "amount": 65,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://bangshanky.co.uk/",
+    "sourceUrls": [
+      "https://bangshanky.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.456741,
+    "lng": -2.597334,
+    "facebook": "https://www.facebook.com/p/Bangshanky-Hair-Salon-100067754087957",
+    "embed": true
+  },
+  {
+    "id": "elements-hair-and-beauty-portishead-bristol",
+    "name": "Elements Hair and Beauty Portishead",
+    "area": "bristol",
+    "address": "311 Newfoundland Way, Bristol BS20 7QN",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://elementshairandbeauty.co.uk/",
+    "bookingUrl": "https://www.phorest.com/salon/elementshairandbeauty/book",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1275 846636",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.elementshairandbeauty.co.uk/",
+      "https://www.instagram.com/elements_hair_and_beauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.489075,
+    "lng": -2.758867,
+    "facebook": "https://www.facebook.com/elementshairandbeautyportishead",
+    "embed": true
+  },
+  {
+    "id": "sisu-hairdressing-bristol",
+    "name": "Sisu Hairdressing",
+    "area": "bristol",
+    "address": "138 Whiteladies Road, Bristol BS8 2RS",
+    "services": [
+      "hairdressers",
+      "massage"
+    ],
+    "website": "https://www.sisuhair.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 117 973 0852",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & finish short hair",
+        "amount": 48,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & finish medium hair",
+        "amount": 51,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & finish long hair",
+        "amount": 54,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.sisuhair.com/our-services/",
+    "sourceUrls": [
+      "https://www.sisuhair.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.469021,
+    "lng": -2.614344
+  },
+  {
+    "id": "bauhaus-hair-design-bristol",
+    "name": "Bauhaus Hair Design",
+    "area": "bristol",
+    "address": "50 Bedminster Parade, Bristol BS3 4HS",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.bauhaushairdesign.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 117 966 1066",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Short Wash and Cut",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Short Cut and Finish",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Medium Wash and Cut",
+        "amount": 40,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.bauhaushairdesign.co.uk/",
+    "sourceUrls": [
+      "https://www.bauhaushairdesign.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.444309,
+    "lng": -2.593054,
+    "facebook": "https://www.facebook.com/pages/Bauhaus-Hair-Design/132912113526197"
+  },
+  {
+    "id": "taras-beautique-hair-and-beauty-bristol",
+    "name": "Taras Beautique Hair And Beauty",
+    "area": "bristol",
+    "address": "6a North View, Bristol BS6 7QB",
+    "services": [
+      "hairdressers",
+      "massage"
+    ],
+    "website": "https://tarasbeautique.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/taras-beautique-hair-and-beauty-i8qd0zj2/all-offer?share&pId=790251",
+    "bookingPlatform": "fresha",
+    "phone": "+44 117 973 8202",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://tarasbeautique.co.uk/",
+      "https://www.instagram.com/tarasbeautique"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.479225,
+    "lng": -2.61409,
+    "facebook": "https://www.facebook.com/westburyontrym",
+    "embed": false
+  },
+  {
+    "id": "fuss-at-804-bristol",
+    "name": "Fuss At 804",
+    "area": "bristol",
+    "address": "804 Fishponds Road, Bristol BS16 3TE",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.fuss804hairandbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 117 958 4804",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash & cut",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Dry cut",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash, cut & blow dry",
+        "amount": 38.5,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.fuss804hairandbeauty.co.uk/hair-services/",
+    "sourceUrls": [
+      "https://www.fuss804hairandbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.481266,
+    "lng": -2.527862
+  },
+  {
+    "id": "ten-hairdressing-bristol",
+    "name": "Ten Hairdressing",
+    "area": "bristol",
+    "address": "10 North Street, Bristol BS3 1HT",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.tenhair.co.uk/",
+    "bookingUrl": "https://v2-book.getslick.com/salon/6576",
+    "bookingPlatform": "slick",
+    "phone": "+44 117 963 8435",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blowdry",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blowdry",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.tenhair.co.uk/services-5",
+    "sourceUrls": [
+      "https://www.tenhair.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.44138,
+    "lng": -2.601839,
+    "facebook": "https://www.facebook.com/1416263451956964",
+    "embed": true
+  },
+  {
+    "id": "pig-tails-hair-studio-bristol",
+    "name": "Pig Tails Hair Studio",
+    "area": "bristol",
+    "address": "130 Rodway Road, Bristol BS34 5PF",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://pigtailshair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 117 931 4148",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash, Haircut & Blow Dry (45 mins)",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle Haircut & Blow Dry (1 hr)",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle Haircut (45 mins)",
+        "amount": 37,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.pigtailshair.co.uk/services-bristol",
+    "sourceUrls": [
+      "https://www.pigtailshair.co.uk/",
+      "https://www.instagram.com/pigtailshairstudio"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.531628,
+    "lng": -2.576941,
+    "facebook": "https://www.facebook.com/pigtailshairstudio"
+  },
+  {
+    "id": "adam-lee-hair-and-beauty-bristol",
+    "name": "Adam Lee Hair and Beauty",
+    "area": "bristol",
+    "address": "45 High Street, Bristol BS15 4AA",
+    "services": [
+      "hairdressers",
+      "beauty-salons",
+      "makeup-artists"
+    ],
+    "website": "https://www.adamleehairandbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 117 935 3667",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Luxury Blow Dry",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry - Short",
+        "amount": 46,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://adamleehairandbeauty.co.uk/services-prices/",
+    "sourceUrls": [
+      "https://adamleehairandbeauty.co.uk/",
+      "https://www.instagram.com/adamleesalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.462498,
+    "lng": -2.50391,
+    "facebook": "https://www.facebook.com/adamleehairandbeauty"
+  },
+  {
+    "id": "the-retreat-hair-studio-bristol",
+    "name": "The Retreat Hair Studio",
+    "area": "bristol",
+    "address": "91 Broomhill Road, Bristol BS4 4SB",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.theretreathairstudio.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 117 971 5566",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Dry Cut",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash & Cut",
+        "amount": 23,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.theretreathairstudio.co.uk/pricelist/",
+    "sourceUrls": [
+      "https://www.theretreathairstudio.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.440662,
+    "lng": -2.537461,
+    "facebook": "https://www.facebook.com/308518306147310"
+  },
+  {
+    "id": "sk109-bristol",
+    "name": "SK109",
+    "area": "bristol",
+    "address": "109 Coldharbour Road, Westbury Park, Bristol BS6 7SD",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.sk109.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 117 924 7981",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash, cut, and finish",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash and cut",
+        "amount": 41,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle and finish",
+        "amount": 57,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.sk109.co.uk/pricelist/",
+    "sourceUrls": [
+      "https://www.sk109.co.uk/",
+      "https://www.instagram.com/sk109haircompany"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.477661,
+    "lng": -2.608387,
+    "facebook": "https://www.facebook.com/sk109hair"
+  },
+  {
+    "id": "halo-hair-and-beauty-salon-bristol",
+    "name": "Halo Hair And Beauty Salon",
+    "area": "bristol",
+    "address": "26 St James Place, Bristol BS16 9JB",
+    "services": [
+      "hairdressers",
+      "eyelash-extensions",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.halobristol.co.uk/",
+    "bookingUrl": "https://www.fresha.com/a/halo-hair-and-beauty-bristol-26-saint-james-place-kgcx59ky/booking?menu=true",
+    "bookingPlatform": "fresha",
+    "phone": null,
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Relax and Unwind Facial",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Delux Microdermabrasion",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microdermabrasion with micro-needling",
+        "amount": 82,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "60 Mins Full Body Massage",
+        "amount": 52,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://halobristol.co.uk/massage-facials/",
+    "sourceUrls": [
+      "https://halobristol.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.483097,
+    "lng": -2.485003,
+    "facebook": "https://www.facebook.com/1644573292459299",
+    "embed": false
+  },
+  {
+    "id": "hairticians-bristol",
+    "name": "Hairticians",
+    "area": "bristol",
+    "address": "Flat 2, 41 Church Road, Bristol BS5 9JJ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.hairticians.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 117 941 2362",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies Afro All Over Colour",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies European Full Head Highlights",
+        "amount": 95,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies Afro Half Head Highlights",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hairticians.com/services",
+    "sourceUrls": [
+      "https://www.hairticians.com/",
+      "https://www.instagram.com/hairticians_official",
+      "https://www.tiktok.com/@hairticians"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.458035,
+    "lng": -2.562742,
+    "facebook": "https://www.facebook.com/Hairticians"
+  },
+  {
+    "id": "style-collection-bristol",
+    "name": "Style Collection",
+    "area": "bristol",
+    "address": "3 Cleeve Wood Road, Bristol BS16 2SF",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://www.stylecollection.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 117 956 9287",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish",
+        "amount": 54,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle & Finish",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.stylecollection.co.uk/prices",
+    "sourceUrls": [
+      "http://www.stylecollection.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.492996,
+    "lng": -2.510184,
+    "facebook": "https://www.facebook.com/pages/Style-Collection/258911330800973"
+  },
+  {
+    "id": "jamesb-hair-bristol",
+    "name": "JamesB Hair",
+    "area": "bristol",
+    "address": "167-169 East Street, Bristol BS3 4EJ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.jamesbhair.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Pixie crop — wash, cut & finish",
+        "amount": 76,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Bob — wash, cut & finish",
+        "amount": 69,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Fine hair — wash, cut & finish",
+        "amount": 62,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.jamesbhair.com/services-prices",
+    "sourceUrls": [
+      "https://www.jamesbhair.com/",
+      "https://www.instagram.com/jamesbhair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.440689,
+    "lng": -2.600682,
+    "facebook": "https://www.facebook.com/jamesbhairdressing"
+  },
+  {
+    "id": "yours-truly-hair-salon-bristol",
+    "name": "Yours Truly Hair salon",
+    "area": "bristol",
+    "address": "36 Triangle W, Bristol BS8 1ER",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.yourstrulyhair.co.uk/",
+    "bookingUrl": "https://bookings.gettimely.com/yourstruly/bb/book",
+    "bookingPlatform": "timely",
+    "phone": "+44 117 973 0412",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies cut and finish",
+        "amount": 67,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash and blowdry",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full head colour",
+        "amount": 110,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.yourstrulyhair.co.uk/prices-alternative",
+    "sourceUrls": [
+      "https://www.yourstrulyhair.co.uk/",
+      "https://www.instagram.com/yourstrulyhairsalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.456753,
+    "lng": -2.607776,
+    "facebook": "https://www.facebook.com/Yours.Truly.Hair.Salon",
+    "embed": true
+  },
+  {
+    "id": "seventh-avenue-hair-and-beauty-bristol",
+    "name": "Seventh Avenue Hair and Beauty",
+    "area": "bristol",
+    "address": "7 Boyce's Avenue, Bristol BS8 4AA",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://www.seventhavenue.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut and Blow Wave",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle and Blow Wave",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.seventhavenue.co.uk/hair.html",
+    "sourceUrls": [
+      "http://www.seventhavenue.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.455273,
+    "lng": -2.618042,
+    "facebook": "https://www.facebook.com/479503032392414"
+  },
+  {
+    "id": "kgvi-barbershop-bristol",
+    "name": "KGVI Barbershop",
+    "area": "bristol",
+    "address": "769 Filton Avenue, Bristol BS34 7JX",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.kgbarber.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 117 969 0890",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Men's cut",
+        "amount": 19,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skinfade",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kgbarber.co.uk/",
+    "sourceUrls": [
+      "https://www.kgbarber.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.507771,
+    "lng": -2.56406,
+    "facebook": "https://www.facebook.com/Kgvibarbershop"
+  },
+  {
+    "id": "barber-company-bristol",
+    "name": "Barber Company",
+    "area": "bristol",
+    "address": "85 Henleaze Road, Bristol BS9 4JP",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.barbercompany.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 117 962 4280",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Hair Cut",
+        "amount": 19,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Fade",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://barbercompany.co.uk/services",
+    "sourceUrls": [
+      "https://barbercompany.co.uk/",
+      "https://www.instagram.com/barbercompanybristol"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.485664,
+    "lng": -2.611317,
+    "facebook": "https://www.facebook.com/508379802664989"
+  },
+  {
+    "id": "south-central-barbers-bristol",
+    "name": "South Central Barbers",
+    "area": "bristol",
+    "address": "3 Marsh Street, Bristol BS1 1RT",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.wearesouthcentral.com/",
+    "bookingUrl": "https://online.getsquire.com/book/south-central-barbers-bristol",
+    "bookingPlatform": "other",
+    "phone": "+44 117 929 2309",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.wearesouthcentral.com/",
+      "https://www.instagram.com/southcentral_uk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.453503,
+    "lng": -2.595948,
+    "facebook": "https://www.facebook.com/pg/wearesouthcentral",
+    "embed": false
+  },
+  {
+    "id": "scammells-barber-shop-bristol",
+    "name": "Scammells Barber Shop",
+    "area": "bristol",
+    "address": "47 Broad Street, Bristol BS16 5LS",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.scammellsbarbershop.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 117 957 1900",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Mens haircut",
+        "amount": 23,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Mens skin fade",
+        "amount": 26,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://scammellsbarbershop.co.uk/services",
+    "sourceUrls": [
+      "https://scammellsbarbershop.co.uk/",
+      "https://www.instagram.com/scammellsbarbershop"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.481075,
+    "lng": -2.503746,
+    "facebook": "https://www.facebook.com/scammellsbarbershop"
+  },
+  {
+    "id": "exposure-men-studio-bristol",
+    "name": "Exposure Men Studio",
+    "area": "bristol",
+    "address": "7 Union Street, Bristol BS1 2DD",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.exposuremenstudio.com/",
+    "bookingUrl": "https://phorest.com/book/salons/exposuremenstudiolyd",
+    "bookingPlatform": "phorest",
+    "phone": "+44 117 927 6851",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircut/ scissor cut",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Fade/Skinfade",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skinfade Clipper cut",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.exposuremenstudio.com/",
+    "sourceUrls": [
+      "https://www.exposuremenstudio.com/",
+      "https://www.instagram.com/exposuremenstudio"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.455887,
+    "lng": -2.590881,
+    "facebook": "https://www.facebook.com/Exposure-Men-Studio-2104436599587558",
+    "embed": true
+  },
+  {
+    "id": "the-barber-unit-bristol",
+    "name": "The Barber Unit",
+    "area": "bristol",
+    "address": "167 Beach Road, Bristol BS35 4PQ",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://thebarberunit.co.uk/book-appointment",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7551 974814",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Standard cut",
+        "amount": 14,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin fade",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Zero fade",
+        "amount": 16,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thebarberunit.co.uk/",
+    "sourceUrls": [
+      "https://thebarberunit.co.uk/book-appointment",
+      "https://www.instagram.com/thebarberunit"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.560272,
+    "lng": -2.665392,
+    "facebook": "https://www.facebook.com/Thebarberunit"
+  },
+  {
+    "id": "mikes-headquarters-bristol",
+    "name": "Mike's Headquarters",
+    "area": "bristol",
+    "address": "196 Bloomfield Road, Bristol BS4 3QU",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.mikesheadquarters.com/",
+    "bookingUrl": "https://booksy.com/en-gb/57589_melissas-hairdressing_hair-salon_1033813_bristol",
+    "bookingPlatform": "booksy",
+    "phone": "+44 117 977 5109",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mikesheadquarters.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.445183,
+    "lng": -2.552374,
+    "facebook": "https://www.facebook.com/mikesheadquarters",
+    "embed": false
+  },
+  {
+    "id": "aldos-barbershop-bristol",
+    "name": "Aldo's Barbershop",
+    "area": "bristol",
+    "address": "26 West Street, Bristol BS2 0BH",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://aldosbarber.co.uk/",
+    "bookingUrl": "https://aldosbarbershop.as.me/",
+    "bookingPlatform": "acuity",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.aldosbarber.co.uk/",
+      "https://www.instagram.com/aldosbarbershop_26"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.456684,
+    "lng": -2.578826,
+    "facebook": "https://www.facebook.com/323474061682861",
+    "embed": true
+  },
+  {
+    "id": "wbs-barbers-bristol",
+    "name": "WBS barbers",
+    "area": "bristol",
+    "address": "39 North Road, Bristol BS34 8PB",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.wbsbarbershop.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7725 795459",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Hair cut",
+        "amount": 19,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin fade",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.wbsbarbershop.co.uk/",
+    "sourceUrls": [
+      "https://www.wbsbarbershop.co.uk/",
+      "https://www.instagram.com/wbsbarber"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.515816,
+    "lng": -2.546226,
+    "facebook": "https://www.facebook.com/pg/wbsbarbershop/posts"
+  },
+  {
+    "id": "ralphs-hair-and-barbering-bristol",
+    "name": "Ralph's Hair and Barbering",
+    "area": "bristol",
+    "address": "Unit 7, Boyce's Avenue, Bristol BS8 4AA",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.ralphsbarbershop.co.uk/",
+    "bookingUrl": "https://booksy.com/en-gb/50125_ralph-s-barbershop_barber-shop_1033813_bristol?do=invite",
+    "bookingPlatform": "booksy",
+    "phone": "+44 117 239 4015",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Adult Short Haircut",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ralphsbarbershop.co.uk/services",
+    "sourceUrls": [
+      "https://www.ralphsbarbershop.co.uk/",
+      "https://www.instagram.com/ralphsbarbershopbristol"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.455593,
+    "lng": -2.618576,
+    "facebook": "https://www.facebook.com/100456045227003",
+    "embed": false
+  },
+  {
+    "id": "francos-barbering-lounge-bristol",
+    "name": "Franco's Barbering Lounge",
+    "area": "bristol",
+    "address": "31 Gloucester Road, Bristol BS7 8AA",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://bristolbarber.com/",
+    "bookingUrl": "https://francos-barbering-lounge.square.site/",
+    "bookingPlatform": "square",
+    "phone": "+44 117 944 6265",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.bristolbarber.com/",
+      "https://www.instagram.com/bristolbarber"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.471077,
+    "lng": -2.592843,
+    "facebook": "https://www.facebook.com/pages/Barbering-at-Francos/387567287929709",
+    "embed": true
+  },
+  {
+    "id": "the-filton-barbers-bristol",
+    "name": "The Filton Barbers",
+    "area": "bristol",
+    "address": "3 Gloucester Rd N, Bristol BS7 0SG",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.thefiltonbarbers.co.uk/",
+    "bookingUrl": "https://thefiltonbarbers.nearcut.com/book",
+    "bookingPlatform": "nearcut",
+    "phone": "+44 117 239 3288",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Men's Cut 30 minutes",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade 30 minutes",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thefiltonbarbers.co.uk/",
+    "sourceUrls": [
+      "https://www.thefiltonbarbers.co.uk/",
+      "https://www.instagram.com/thefiltonbarber"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.500965,
+    "lng": -2.579194,
+    "facebook": "https://www.facebook.com/483576515000347",
+    "embed": false
+  },
+  {
+    "id": "spruce-barbershop-bristol",
+    "name": "Spruce Barbershop",
+    "area": "bristol",
+    "address": "186a Church Road, Bristol BS5 9HX",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://sprucebarbershop.co.uk/",
+    "bookingUrl": "https://booksy.com/en-gb/129795_spruce-barbershop_barber_1033813_bristol",
+    "bookingPlatform": "booksy",
+    "phone": "+44 117 985 4850",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sprucebarbershop.co.uk/",
+      "https://www.instagram.com/sprucebarbershopbristol"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.459606,
+    "lng": -2.551307,
+    "facebook": "https://www.facebook.com/283453468180312",
+    "embed": false
+  },
+  {
+    "id": "gios-barber-shop-bristol",
+    "name": "Gio's Barber Shop",
+    "area": "bristol",
+    "address": "160A Muller Road, Bristol BS7 9RE",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://gios-barbershop.co.uk/",
+    "bookingUrl": "https://booksy.com/en-gb/40170_gios-barbershop_barber-shop_1033813_bristol",
+    "bookingPlatform": "booksy",
+    "phone": "+44 7512 740784",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 28,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Full Scissor Cut",
+        "amount": 24,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Standard Hair Cut",
+        "amount": 21,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://gios-barbershop.co.uk/",
+    "sourceUrls": [
+      "https://gios-barbershop.co.uk/",
+      "https://www.instagram.com/giosbarbershop"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.483292,
+    "lng": -2.579547,
+    "facebook": "https://www.facebook.com/giosbarbershop2006",
+    "embed": false
+  },
+  {
+    "id": "route-8-barbers-bristol",
+    "name": "Route 8 Barbers",
+    "area": "bristol",
+    "address": "Town Square, Willow brook centre, Savages Wood Road, Bristol BS32 8EF",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.route8barbershop.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1793 278891",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Men's Haircuts",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade /Taper",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Scissors cut",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.route8barbershop.co.uk/legal-notice",
+    "sourceUrls": [
+      "https://www.route8barbershop.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.535648,
+    "lng": -2.549961,
+    "facebook": "https://www.facebook.com/117066351325197"
+  },
+  {
+    "id": "bosscut-barbers-and-hair-salon-bristol",
+    "name": "Bosscut Barbers and Hair Salon",
+    "area": "bristol",
+    "address": "BossCut Barbers, Bristol BS20 8LR",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://bosscut.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7368 528792",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "HairCut",
+        "amount": 20,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Fade",
+        "amount": 23,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://bosscut.co.uk/price-list-barbers/",
+    "sourceUrls": [
+      "https://bosscut.co.uk/",
+      "https://www.instagram.com/bosscut_barbers_hair_salon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.483379,
+    "lng": -2.767584,
+    "facebook": "https://www.facebook.com/BosscutHair"
+  },
+  {
+    "id": "the-hs-barbershop-bristol",
+    "name": "The H's Barbershop",
+    "area": "bristol",
+    "address": "77A Quaker's Road, Bristol BS16 6NH",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.thehsbarbershop.co.uk/",
+    "bookingUrl": "https://nearcut.com",
+    "bookingPlatform": "nearcut",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thehsbarbershop.co.uk/",
+      "https://www.instagram.com/thehsbarbershop"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.499378,
+    "lng": -2.503242,
+    "facebook": "https://www.facebook.com/thehsbarbershop",
+    "embed": false
+  },
+  {
+    "id": "bristol-massage-clinic-bristol",
+    "name": "Bristol Massage Clinic",
+    "area": "bristol",
+    "address": "Clifton Dental Studio, 92 Queens Road, Bristol BS8 1RT",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.bristolmassageclinic.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7411 282827",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Massage 60 minutes",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://bristolmassageclinic.co.uk/prices",
+    "sourceUrls": [
+      "https://bristolmassageclinic.co.uk/",
+      "https://www.instagram.com/bristol_massage_clinic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.458084,
+    "lng": -2.61094,
+    "facebook": "https://www.facebook.com/bristolmassageclinic"
+  },
+  {
+    "id": "thai-massage-kingswood-bristol",
+    "name": "Thai Massage Kingswood",
+    "area": "bristol",
+    "address": "80 Cock Road, Bristol BS15 9SG",
+    "services": [
+      "massage"
+    ],
+    "website": "https://thaimassagekingswoodbristol.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7575 778880",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Full body massage 1 hour",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "1 Hour sports massage",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "1 Hour Thai massage",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thaimassagekingswoodbristol.co.uk/",
+    "sourceUrls": [
+      "https://thaimassagekingswoodbristol.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.45393,
+    "lng": -2.491653
+  },
+  {
+    "id": "made-to-motivate-bristol",
+    "name": "Made to Motivate",
+    "area": "bristol",
+    "address": "6 Brentry Road, Fishponds, Bristol BS16 2AA",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.madetomotivate.co.uk/",
+    "bookingUrl": "https://app.acuityscheduling.com/schedule/06c663e9",
+    "bookingPlatform": "acuity",
+    "phone": "+44 7855 406733",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://madetomotivate.co.uk/",
+      "https://www.instagram.com/madetomotivatebristol"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.476398,
+    "lng": -2.54043,
+    "facebook": "https://www.facebook.com/MadeToMotivateBristol",
+    "embed": true
+  },
+  {
+    "id": "loop-massage-studio-bristol",
+    "name": "Loop Massage Studio",
+    "area": "bristol",
+    "address": "Unit 1, Hope Quay, Rope Walk, Bristol BS1 6ZJ",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://loopmassage.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "massage",
+        "label": "CLASSIC 'LOOP' MASSAGE 60min",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "CLASSIC LOOP FACIAL 60min",
+        "amount": 82,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://loopmassage.com/new-booking",
+    "sourceUrls": [
+      "https://loopmassage.com/",
+      "https://www.instagram.com/loopmassage"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.446832,
+    "lng": -2.59857,
+    "approx": true,
+    "facebook": "https://www.facebook.com/211718885987898"
+  },
+  {
+    "id": "park-avenue-nails-and-beauty-bristol",
+    "name": "Park Avenue Nails and Beauty",
+    "area": "bristol",
+    "address": "27 Park Avenue, Bristol BS36 1NH",
+    "services": [
+      "nail-salons",
+      "eyelash-extensions",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.parkavenuenailsandbeauty.com",
+    "bookingUrl": "http://parkavenuenailsandbeauty.simplybook.me/index/about",
+    "bookingPlatform": "other",
+    "phone": "+44 1454 773114",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Express Manicure",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full Set Natural Acrylic Nails",
+        "amount": 46,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Manicure",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Individual Lash Extensions",
+        "amount": 40.5,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Russian Lash Extensions",
+        "amount": 52.5,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "60 Minute Aromatherapy Massage",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "60 Minute Swedish Massage",
+        "amount": 46,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.parkavenuenailsandbeauty.com/treatments",
+    "sourceUrls": [
+      "https://www.parkavenuenailsandbeauty.com/",
+      "https://www.instagram.com/parkavenuenailsandbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.527645,
+    "lng": -2.499386,
+    "facebook": "https://www.facebook.com/Parkavenuenailsandbeauty",
+    "embed": true
+  },
+  {
+    "id": "willownails-bristol",
+    "name": "Willownails",
+    "area": "bristol",
+    "address": "Jarret’s, The Park, Bath Road, Bristol BS30 6EE",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://willownailsco.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/willownails-kz1yrd47/all-offer?lid=2790695&pId=2699083&rwg_token=ACgRB3cUKZDgQxDgAOcPoNDuzHM4KEVjMV2Rx_rsNKJdny-As5EF4ystt5MTrDfAWDfn5t-kx3277ppdJHtR6tDQ5AilW_LYigNO3aOJfvHCmjAum_fH-tI%3D",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7765 614779",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Fullset with Gel Polish",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB with Gel Polish",
+        "amount": 37,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://willownailsco.uk/",
+    "sourceUrls": [
+      "https://willownailsco.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.429737,
+    "lng": -2.47871,
+    "facebook": "https://www.facebook.com/485156314675910",
+    "embed": false
+  },
+  {
+    "id": "zsazsa-nails-bristol",
+    "name": "ZsaZsa Nails",
+    "area": "bristol",
+    "address": "311 Newfoundland Way, Bristol BS20 7QN",
+    "services": [
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://zsazsa-nails.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7796 661111",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gelish Soft Gel Tip Extension Full Set",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://zsazsa-nails.co.uk/",
+    "sourceUrls": [
+      "https://zsazsa-nails.co.uk/",
+      "https://www.instagram.com/zsazsanails_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.489113,
+    "lng": -2.758881,
+    "facebook": "https://www.facebook.com/110970557108710"
+  },
+  {
+    "id": "coco-nails-westbury-bristol",
+    "name": "Coco Nails Westbury",
+    "area": "bristol",
+    "address": "9 Canford Lane, Bristol BS9 3DB",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.coconails.co.uk/",
+    "bookingUrl": "https://coconailswestburyy1g8.setmore.com/",
+    "bookingPlatform": "setmore",
+    "phone": "+44 7462 739830",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://coconails.co.uk/",
+      "https://www.instagram.com/coconailswestbury"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.493141,
+    "lng": -2.619279,
+    "facebook": "https://www.facebook.com/profile.php?id=61577125560267",
+    "embed": true
+  }
+]

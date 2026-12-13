@@ -1,0 +1,1039 @@
+[
+  {
+    "id": "coloured-soul-dundee",
+    "name": "Coloured Soul",
+    "area": "dundee",
+    "address": "22 Union Street, Dundee DD1 4BH",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://colouredsoul-dundee.book.app/book-now",
+    "bookingUrl": "https://www.ovatu.com?source=bookapp-site&business=colouredsoul-dundee",
+    "bookingPlatform": "ovatu",
+    "phone": "+44 1382 760156",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://colouredsoul-dundee.book.app/book-now"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.459084,
+    "lng": -2.97101,
+    "facebook": "https://www.facebook.com/521901771267897",
+    "embed": true
+  },
+  {
+    "id": "mcintyres-hairdressing-dundee",
+    "name": "McIntyres Hairdressing",
+    "area": "dundee",
+    "address": "121 Perth Road, Dundee DD1 4JB",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.mcintyres.co.uk",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=9cebe658-96ed-48ef-a134-9a779e9a7cd0&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1382 668077",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mcintyres.co.uk/",
+      "https://www.tiktok.com/@mcintyressalons"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.455982,
+    "lng": -2.99027,
+    "facebook": "https://www.facebook.com/mcintyreshair",
+    "embed": false
+  },
+  {
+    "id": "fresh-vibes-hair-beauty-dundee",
+    "name": "Fresh Vibes Hair & Beauty",
+    "area": "dundee",
+    "address": "170 Blackness Road, Dundee DD1 5PQ",
+    "services": [
+      "hairdressers",
+      "beauty-salons"
+    ],
+    "website": "https://freshvibeshairbeauty.co.uk/",
+    "bookingUrl": "https://booksy.com/en-gb/122013_fresh-vibes-hair-beauty_hair-salon_1598293_dundee?hl=en-GB&gei=35PfZZmjCKmAhbIP4q-_oA8&rwg_token=AAh05qYgYQ2XeJXaHXyJQg09nYy1sENkuN8eO3k8Qd0lqNPUXC_Mkxs-xPalQ0Vq2aY1H2I5EfJIe3xZt26ydlEn6WLaoTasOg%3D%3D",
+    "bookingPlatform": "booksy",
+    "phone": "+44 7896 340369",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Dry Cut",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blowdry",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Gua Sha Facial",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://freshvibeshairbeauty.co.uk/price-list/",
+    "sourceUrls": [
+      "https://freshvibeshairbeauty.co.uk/",
+      "https://www.instagram.com/fresh_vibes_127",
+      "https://www.tiktok.com/@freshvibes127"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.460075,
+    "lng": -2.993109,
+    "facebook": "https://www.facebook.com/freshvibess",
+    "embed": false
+  },
+  {
+    "id": "partners-broughty-ferry-dundee",
+    "name": "Partners Broughty Ferry",
+    "area": "dundee",
+    "address": "128 Gray Street, Dundee DD5 2DG",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://www.partnersbroughtyferry.co.uk/",
+    "bookingUrl": "https://www.phorest.com/salon/partnersdundee",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1382 732737",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies Cut & Finish",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies Wet Cut",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "BlowDry Short Hair",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.partnersbroughtyferry.co.uk/hairdressing-prices/",
+    "sourceUrls": [
+      "https://www.partnersbroughtyferry.co.uk/",
+      "https://www.instagram.com/partners_broughtyferry"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.467648,
+    "lng": -2.87274,
+    "facebook": "https://www.facebook.com/partnersbroughtyferry",
+    "embed": true
+  },
+  {
+    "id": "freedom-hair-dundee",
+    "name": "Freedom Hair Dundee",
+    "area": "dundee",
+    "address": "17 Dock Street, Dundee DD1 3DP",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.freedom-hairdressing.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1382 225393",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Short Hair Blowdry",
+        "amount": 27,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Long Hair Blowdry",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Pin Curl Blowdry",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://freedom-hairdressing.com/price-list/",
+    "sourceUrls": [
+      "https://freedom-hairdressing.com/",
+      "https://www.instagram.com/freedomhairdundeebroughtyferry"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.460148,
+    "lng": -2.966977,
+    "facebook": "https://www.facebook.com/FreedomHairDundee"
+  },
+  {
+    "id": "complete-hair-and-beauty-dundee",
+    "name": "Complete Hair and Beauty",
+    "area": "dundee",
+    "address": "126 Victoria Road, Dundee DD1 2QW",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.completehair.co.uk",
+    "bookingUrl": "https://www.fresha.com/a/complete-hair-and-beauty-dundee-126-128-victoria-road-wxjj74i2",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1382 227259",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wet or Dry Cut 45 mins",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Complete Curly Cut 45 mins",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Complete Cut and Style 45 mins",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure 45 mins",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Hands 50 mins",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Facial (30 mins) 30 mins",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Facial (45 mins) 45 mins",
+        "amount": 42,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://completehair.co.uk/our-services/",
+    "sourceUrls": [
+      "https://completehair.co.uk/",
+      "https://www.instagram.com/chbdundee"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.467205,
+    "lng": -2.963583,
+    "facebook": "https://www.facebook.com/104169700925302",
+    "embed": false
+  },
+  {
+    "id": "mimosa-hair-dundee",
+    "name": "Mimosa Hair",
+    "area": "dundee",
+    "address": "56 West Port, Dundee DD1 5ER",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://www.mimosahair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1382 202736",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 29.5,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry/Style",
+        "amount": 34,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry/Style Short",
+        "amount": 17.5,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.mimosahair.co.uk/prices",
+    "sourceUrls": [
+      "http://www.mimosahair.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.459419,
+    "lng": -2.979763,
+    "facebook": "https://www.facebook.com/117056661692215"
+  },
+  {
+    "id": "bliss-hairdressing-dundee",
+    "name": "Bliss Hairdressing",
+    "area": "dundee",
+    "address": "8 Union Street, Dundee DD5 4NG",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://www.bliss-hairdressing.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & style",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow dry",
+        "amount": 18,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.bliss-hairdressing.com/price-list",
+    "sourceUrls": [
+      "http://www.bliss-hairdressing.com/",
+      "https://www.instagram.com/hairdressingbliss"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.480652,
+    "lng": -2.819204,
+    "facebook": "https://www.facebook.com/blissmonifieth"
+  },
+  {
+    "id": "hqq-dundee",
+    "name": "HQQ",
+    "area": "dundee",
+    "address": "37 Cowgate, Dundee DD1 2JF",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.hqshair.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 8445 710640",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hqshair.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.463993,
+    "lng": -2.96672,
+    "facebook": "https://www.facebook.com/Hqshair"
+  },
+  {
+    "id": "hair-force-dundee",
+    "name": "Hair Force Dundee",
+    "area": "dundee",
+    "address": "28 Ogilvie Street, Dundee DD4 6SE",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://hairforce.snipsy.co/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7883 433249",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Standard haircut service 25 Minutes",
+        "amount": 16,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Skin fade haircut 30 Minutes",
+        "amount": 18,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://hairforcebarber.co.uk/",
+    "sourceUrls": [
+      "https://hairforcebarber.co.uk/",
+      "https://www.instagram.com/hairforcedundee"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.472046,
+    "lng": -2.962654,
+    "facebook": "https://www.facebook.com/hairforcedundee"
+  },
+  {
+    "id": "the-jungle-collective-barber-shop-dundee",
+    "name": "The Jungle Collective Barber Shop",
+    "area": "dundee",
+    "address": "310 Perth Road, Dundee DD2 1AU",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.thejunglecollectivebarbershop.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1382 913085",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thejunglecollectivebarbershop.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.456131,
+    "lng": -2.99429,
+    "facebook": "https://www.facebook.com/thejunglecollectivebarbershop"
+  },
+  {
+    "id": "rafs-barber-dundee",
+    "name": "Raf's Barber",
+    "area": "dundee",
+    "address": "104 Albert Street, Dundee DD4 6NY",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://rafsbarber.wixsite.com/barbershop",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Classic haircut",
+        "amount": 8,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.rafsbarbershopdundee.com/",
+    "sourceUrls": [
+      "https://www.rafsbarbershopdundee.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.470413,
+    "lng": -2.957386,
+    "facebook": "https://www.facebook.com/818223174893327"
+  },
+  {
+    "id": "the-gentlemans-groom-room-dundee",
+    "name": "The Gentleman's Groom Room",
+    "area": "dundee",
+    "address": "42 Whitehall Crescent, Dundee DD1 4AY",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.thegentlemansgroomroom.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1382 801504",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thegentlemansgroomroom.com/",
+      "https://www.instagram.com/thegentlemansgroomroom"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.458721,
+    "lng": -2.970066,
+    "facebook": "https://www.facebook.com/people/The-Gentlemans-Groom-Room/100057687630313"
+  },
+  {
+    "id": "patterson-and-ross-west-end-barbers-dundee",
+    "name": "Patterson And Ross West End Barbers",
+    "area": "dundee",
+    "address": "131 Nethergate, Dundee DD1 4DP",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.pattersonandrossbarbers.com/",
+    "bookingUrl": "https://booksy.com/en-gb/36637_patterson-ross_barber-shop_1598293_dundee?do=invite",
+    "bookingPlatform": "booksy",
+    "phone": null,
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircut",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.pattersonandrossbarbers.com/",
+    "sourceUrls": [
+      "https://www.pattersonandrossbarbers.com/",
+      "https://www.instagram.com/pattersonandrossbarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.457306,
+    "lng": -2.976132,
+    "facebook": "https://www.facebook.com/pattersonandrossbarbers",
+    "embed": false
+  },
+  {
+    "id": "craigie-cutz-dundee",
+    "name": "Craigie Cutz",
+    "area": "dundee",
+    "address": "148 Arbroath Road, Dundee DD4 7PU",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://craigie-cutz.co.uk/",
+    "bookingUrl": "https://nearcut.com",
+    "bookingPlatform": "nearcut",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.craigie-cutz.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.473305,
+    "lng": -2.928316,
+    "facebook": "https://www.facebook.com/craigiecutz",
+    "embed": false
+  },
+  {
+    "id": "lovetts-barber-shop-dundee",
+    "name": "Lovett's Barber Shop",
+    "area": "dundee",
+    "address": "15 Whitehall Crescent, Dundee DD1 4AR",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.lovettsbarbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1382 223209",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lovettsbarbers.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.45911,
+    "lng": -2.969673,
+    "facebook": "https://www.facebook.com/451367899023481"
+  },
+  {
+    "id": "smartguys-barber-shop-dundee",
+    "name": "Smartguys Barber Shop",
+    "area": "dundee",
+    "address": "19 Princes Street, Dundee DD4 6BY",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://smartguysbarbers.co.uk",
+    "bookingUrl": "https://nearcut.com/features",
+    "bookingPlatform": "nearcut",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.smartguysbarbers.co.uk/",
+      "https://www.instagram.com/Smartguysbarbers_dundeecity"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.465855,
+    "lng": -2.96211,
+    "facebook": "https://www.facebook.com/713247018832210",
+    "embed": false
+  },
+  {
+    "id": "kurdish-barber-dundee",
+    "name": "Kurdish Barber Dundee",
+    "area": "dundee",
+    "address": "22 Reform Street, Dundee DD1 1RH",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://kurdishbarberdundee.wordpress.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7490 475522",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Hair cut",
+        "amount": 12,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin fade",
+        "amount": 13,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kurdishbarberdundee.wordpress.com/",
+    "sourceUrls": [
+      "https://kurdishbarberdundee.wordpress.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.460957,
+    "lng": -2.971107
+  },
+  {
+    "id": "grantwell-barbers-dundee",
+    "name": "Grantwell Barbers",
+    "area": "dundee",
+    "address": "282 Perth Road, Dundee DD2 1AN",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://grantwellbarbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1382 666651",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://grantwellbarbers.co.uk/",
+      "https://www.instagram.com/grantwellbarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.45602,
+    "lng": -2.993211,
+    "facebook": "https://www.facebook.com/grantwellbarbers"
+  },
+  {
+    "id": "forte-beauty-clinic-dundee",
+    "name": "Forte Beauty Clinic",
+    "area": "dundee",
+    "address": "312 Broughty Ferry Road, Dundee DD4 7NJ",
+    "services": [
+      "beauty-salons",
+      "hairdressers"
+    ],
+    "website": "https://www.fortebeauty.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1382 862340",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle (long to short)",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry Short Hair",
+        "amount": 20,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://fortebeauty.co.uk/sarah-lindsay-hair",
+    "sourceUrls": [
+      "https://fortebeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.468643,
+    "lng": -2.923055,
+    "facebook": "https://www.facebook.com/349330738444134"
+  },
+  {
+    "id": "pure-beauty-dundee",
+    "name": "Pure Beauty",
+    "area": "dundee",
+    "address": "318 Perth Road, Dundee DD2 1AU",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.purebeauty.biz/",
+    "bookingUrl": "https://phorest.com/book/salons/purebeautydundee",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1382 642172",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Pure Beauty Wellness Facial 1 hour",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Steam Facial 45 mins",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Deluxe Facial 1 hour 30 mins",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "GELeration Manicure 60 mins",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Jessica Manicure",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Natural Looking Nail Extensions",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Full Body Massage 1 hour",
+        "amount": 63,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.purebeauty.biz/price-list",
+    "sourceUrls": [
+      "https://www.purebeauty.biz/",
+      "https://www.instagram.com/purebeautydundee"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.45631,
+    "lng": -2.994878,
+    "facebook": "https://www.facebook.com/purebeautydundee",
+    "embed": true
+  },
+  {
+    "id": "honeydew-beauty-studios-dundee",
+    "name": "Honeydew Beauty Studios",
+    "area": "dundee",
+    "address": "23 Exchange Street, Dundee DD1 3DJ",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions"
+    ],
+    "website": "https://www.honeydewbeautystudios.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7761 082787",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.honeydewbeautystudios.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.460602,
+    "lng": -2.96688
+  },
+  {
+    "id": "duchess-lounge-dundee",
+    "name": "Duchess Lounge",
+    "area": "dundee",
+    "address": "34-36 Claypotts Road, Dundee DD5 1BS",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.duchesslounge.com",
+    "bookingUrl": "https://www.phorest.com/salon/duchesslounge",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1382 525555",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.duchesslounge.com/",
+      "https://www.instagram.com/duchessloungedundee"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.473888,
+    "lng": -2.884732,
+    "facebook": "https://www.facebook.com/duchessloungedundee",
+    "embed": true
+  },
+  {
+    "id": "midas-touch-beauty-salon-dundee",
+    "name": "Midas Touch Beauty Salon",
+    "area": "dundee",
+    "address": "83 Meadowside, Dundee DD1 1EN",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.midastouchbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7784 905680",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Dermalogica Facial",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.midastouchbeauty.co.uk/price-list",
+    "sourceUrls": [
+      "https://www.midastouchbeauty.co.uk/",
+      "https://www.instagram.com/midastouchdundee"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.464512,
+    "lng": -2.971066,
+    "facebook": "https://www.facebook.com/midastouchdundee"
+  },
+  {
+    "id": "discover-beauty-dundee",
+    "name": "Discover Beauty",
+    "area": "dundee",
+    "address": "131 Strathmartine Road, Dundee DD3 8DB",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://discoverbeauty.book.app/reviews",
+    "bookingUrl": "https://www.ovatu.com?source=bookapp-site&business=discover-beauty-dundee",
+    "bookingPlatform": "ovatu",
+    "phone": "+44 1382 699092",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://discoverbeauty.book.app/reviews",
+      "https://www.instagram.com/discoverbeautydundee"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.47578,
+    "lng": -2.981452,
+    "facebook": "https://www.facebook.com/254667297900160",
+    "embed": true
+  },
+  {
+    "id": "clarendon-aesthetics-dundee",
+    "name": "Clarendon Aesthetics",
+    "area": "dundee",
+    "address": "556 Perth Road, Dundee DD2 1PY",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.clarendon-aesthetics.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7761 577451",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://clarendon-aesthetics.co.uk/",
+      "https://www.instagram.com/ClarendonAesthetics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.457493,
+    "lng": -3.03157,
+    "facebook": "https://www.facebook.com/428714444145186"
+  },
+  {
+    "id": "jaconelli-dundee",
+    "name": "Jaconelli",
+    "area": "dundee",
+    "address": "169 Perth Road, Dundee DD2 1AS",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.jaconelli57.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Blow dry appointment",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.jaconelli57.co.uk/",
+    "sourceUrls": [
+      "https://www.jaconelli57.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.456329,
+    "lng": -2.99345
+  },
+  {
+    "id": "charm-spa-dundee",
+    "name": "Charm Spa Dundee",
+    "area": "dundee",
+    "address": "41 N Lindsay Street, Dundee DD1 1PW",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.charmspa.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7894 077706",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.charmspa.co.uk/",
+      "https://www.instagram.com/charm_jurga"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.460888,
+    "lng": -2.975688,
+    "facebook": "https://www.facebook.com/charmjurga"
+  },
+  {
+    "id": "aesthete-beauty-dundee",
+    "name": "Aesthete Beauty",
+    "area": "dundee",
+    "address": "76 Bell Street, Dundee DD1 1HF",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://aesthetebeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1382 217888",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "CLINICCARE Facial",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Skin Peel",
+        "amount": 84,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Micro-needling",
+        "amount": 129,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB Nails",
+        "amount": 49,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish Manicure",
+        "amount": 43,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 25,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://aesthetebeauty.co.uk/treatments/",
+    "sourceUrls": [
+      "https://aesthetebeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.4636,
+    "lng": -2.972337,
+    "facebook": "https://www.facebook.com/akaAesthete"
+  },
+  {
+    "id": "the-tranquility-zone-dundee",
+    "name": "The Tranquility Zone",
+    "area": "dundee",
+    "address": "2 William Lammond Crescent, Dundee DD5 4LZ",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.tranquilityzone.co.uk",
+    "bookingUrl": "https://ovatu.com/sites/the-tranquility-zone/22082/reservation?menu=true",
+    "bookingPlatform": "ovatu",
+    "phone": "+44 7854 408179",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Full body massage (60 minutes)",
+        "amount": 58,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://tranquilityzone.co.uk/prices/",
+    "sourceUrls": [
+      "https://tranquilityzone.co.uk/",
+      "https://www.instagram.com/tranquilityzone"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.48476,
+    "lng": -2.835788,
+    "facebook": "https://www.facebook.com/TheTranquilityZone",
+    "embed": true
+  },
+  {
+    "id": "perfect-nails-dundee",
+    "name": "Perfect Nails",
+    "area": "dundee",
+    "address": "18 Union Street, Dundee DD1 4BH",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://perfectnailssalon.weebly.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full Set",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://perfectnailssalon.weebly.com/prices.html",
+    "sourceUrls": [
+      "http://perfectnailssalon.weebly.com"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 56.459171,
+    "lng": -2.971166,
+    "facebook": "https://www.facebook.com/111087880733456"
+  }
+]

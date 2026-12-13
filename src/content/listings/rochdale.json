@@ -1,0 +1,262 @@
+[
+  {
+    "id": "elements-day-spa-rochdale",
+    "name": "Elements Day Spa",
+    "area": "rochdale",
+    "address": "6 Shaw Road, Rochdale OL16 4LT",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.elements-newhey.co.uk/",
+    "bookingUrl": "https://www.fresha.com/a/elements-was-abby-rose-holistics-newhey-6-shaw-road-ukb9ntz9",
+    "bookingPlatform": "fresha",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.elements-newhey.co.uk/",
+      "https://www.instagram.com/elementsnewhey"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.599926,
+    "lng": -2.097972,
+    "facebook": "https://www.facebook.com/abbyroseholistics",
+    "embed": false
+  },
+  {
+    "id": "singhar-beauty-manchester-rochdale",
+    "name": "Singhar Beauty Manchester",
+    "area": "rochdale",
+    "address": "42 Yorkshire Street, Rochdale OL16 1JN",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.singharbeauty.com/",
+    "bookingUrl": "https://www.fresha.com/book-now/singhar-beauty-ashton-nek2i1kn/all-offer?share&pId=1167076",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1706 651110",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Skin Treatment: Radiant Gold Facial",
+        "amount": 35,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://singharbeauty.com/services/singhar-beauty-ashton/",
+    "sourceUrls": [
+      "https://singharbeauty.com/",
+      "https://www.instagram.com/singharwelwyn"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.617962,
+    "lng": -2.157921,
+    "facebook": "https://www.facebook.com/1839209039654818",
+    "embed": false
+  },
+  {
+    "id": "the-salon-rochdale",
+    "name": "The Salon",
+    "area": "rochdale",
+    "address": "669-671 Edenfield Road, Rochdale OL11 5XE",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.salonnorden.co.uk/",
+    "bookingUrl": "https://www.phorest.com/salon/thesalon9",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1706 861000",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning Facial",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Chemical Peel",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Expert Facial",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salonnorden.co.uk/facials/",
+    "sourceUrls": [
+      "https://salonnorden.co.uk/",
+      "https://www.instagram.com/thesalonnorden_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.626793,
+    "lng": -2.211059,
+    "facebook": "https://www.facebook.com/thesalonnorden",
+    "embed": true
+  },
+  {
+    "id": "be-beau-with-grace-rochdale",
+    "name": "Be Beau With Grace",
+    "area": "rochdale",
+    "address": "Stonehill Crescent, Rochdale OL12 7JW",
+    "services": [
+      "eyelash-extensions",
+      "beauty-salons"
+    ],
+    "website": "https://www.bebeau-withgrace.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7435 193905",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bebeau-withgrace.co.uk/",
+      "https://www.instagram.com/bebeauwithgrace"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.632214,
+    "lng": -2.191238,
+    "facebook": "https://www.facebook.com/bebeauwithgrace"
+  },
+  {
+    "id": "the-beauty-clinic-rochdale",
+    "name": "The Beauty Clinic",
+    "area": "rochdale",
+    "address": "563B Bury Road, Rochdale OL11 4DQ",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://thebeautyclinic.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1706 482092",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Manicure",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thebeautyclinic.uk/price-list/",
+    "sourceUrls": [
+      "https://thebeautyclinic.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.612801,
+    "lng": -2.186987,
+    "facebook": "https://www.facebook.com/thebeautyclinicFB"
+  },
+  {
+    "id": "shh-aesthetics-skin-care-rochdale",
+    "name": "SHH Aesthetics & Skin Care",
+    "area": "rochdale",
+    "address": "1 Hartley Street, Firgrove, Rochdale OL16 3BB",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.shhaesthetics.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7584 971186",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://shhaesthetics.co.uk/",
+      "https://www.instagram.com/sarashhaesthetics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.616238,
+    "lng": -2.126163,
+    "facebook": "https://www.facebook.com/SHHAesthetics1"
+  },
+  {
+    "id": "allure-aesthetics-rochdale",
+    "name": "Allure Aesthetics Rochdale",
+    "area": "rochdale",
+    "address": "Redbrook Mill, Bury Road, Rochdale OL11 4EE",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.allure-aesthetics.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1706 803103",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://allure-aesthetics.co.uk/",
+      "https://www.instagram.com/allureaestheticsrochdale"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.615562,
+    "lng": -2.169673,
+    "facebook": "https://www.facebook.com/105286055668626"
+  },
+  {
+    "id": "mayfair-hair-and-beauty-rochdale",
+    "name": "Mayfair Hair And Beauty",
+    "area": "rochdale",
+    "address": "806 Edenfield Road, Rochdale OL12 7RB",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://mayfairhairandbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1706 631497",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and Blows 30 min",
+        "amount": 23.5,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://mayfairhairandbeauty.com/",
+    "sourceUrls": [
+      "http://mayfairhairandbeauty.com/",
+      "https://www.instagram.com/mayfairhairandbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.626804,
+    "lng": -2.210114,
+    "facebook": "https://www.facebook.com/mayfairhairandbeautynorden"
+  },
+  {
+    "id": "supawadee-thai-massage-rochdale",
+    "name": "Supawadee Thai Massage",
+    "area": "rochdale",
+    "address": "891 Manchester Road, Rochdale OL11 2ST",
+    "services": [
+      "massage"
+    ],
+    "website": "http://supawadee-thaimassage.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1706 861586",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://supawadee-thaimassage.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.589504,
+    "lng": -2.17652,
+    "facebook": "https://www.facebook.com/Supawadee-Thai-Massage-533462157030481"
+  }
+]

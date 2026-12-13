@@ -1,0 +1,1130 @@
+[
+  {
+    "id": "vanilla-hair-beauty-cheltenham",
+    "name": "Vanilla Hair & Beauty Cheltenham",
+    "area": "cheltenham",
+    "address": "10 Cambray Place, Cheltenham GL50 1JS",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.vanillainc.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1242 228228",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & blow dry",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle & blow dry",
+        "amount": 51,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow dry",
+        "amount": 32,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://vanillainc.co.uk/hair/",
+    "sourceUrls": [
+      "https://vanillainc.co.uk/",
+      "https://www.instagram.com/vanillacheltenham"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.898788,
+    "lng": -2.073725,
+    "facebook": "https://www.facebook.com/vanillasaloncheltenham"
+  },
+  {
+    "id": "ella-hair-salon-cheltenham",
+    "name": "Ella Hair Salon",
+    "area": "cheltenham",
+    "address": "208 Bath Road, Cheltenham GL53 7NE",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.ellahair.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=e3ed025e-4289-4c37-ad43-2cc90614eac5&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1242 526333",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and Finish",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blowdry",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full Head Colour",
+        "amount": 54,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://ellahair.co.uk/prices/",
+    "sourceUrls": [
+      "https://ellahair.co.uk/",
+      "https://www.instagram.com/ellahairsalon208"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.888725,
+    "lng": -2.079529,
+    "facebook": "https://www.facebook.com/ella.hair.9",
+    "embed": false
+  },
+  {
+    "id": "scene-the-salon-cheltenham",
+    "name": "Scene The Salon",
+    "area": "cheltenham",
+    "address": "207 London Road, Cheltenham GL52 6HY",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.scenethesalon.com/",
+    "bookingUrl": "https://shair.eu.zenoti.com/webstoreNew",
+    "bookingPlatform": "other",
+    "phone": "+44 1242 524135",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.scenethesalon.com/",
+      "https://www.instagram.com/scenethesalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.888866,
+    "lng": -2.054208,
+    "facebook": "https://www.facebook.com/scenethesalon",
+    "embed": false
+  },
+  {
+    "id": "harani-hair-cheltenham",
+    "name": "Harani Hair",
+    "area": "cheltenham",
+    "address": "62 Bath Road, Cheltenham GL53 7JT",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://www.haranihair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1242 260800",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash cut & Finish",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry",
+        "amount": 53,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Highlights Full Head",
+        "amount": 81,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.haranihair.co.uk/price-list",
+    "sourceUrls": [
+      "http://www.haranihair.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.896332,
+    "lng": -2.074199,
+    "facebook": "https://www.facebook.com/198149786863267"
+  },
+  {
+    "id": "talking-heads-cheltenham",
+    "name": "Talking Heads",
+    "area": "cheltenham",
+    "address": "76 Tennyson Road, Cheltenham GL51 7DB",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.talkingheadscheltenham.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1242 239056",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Deluxe Facial (1 hour)",
+        "amount": 38.5,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Full Body Massage (1 hour)",
+        "amount": 38.5,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Reiki Healing Massage (1 hour)",
+        "amount": 38.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://talkingheadscheltenham.co.uk/beauty/",
+    "sourceUrls": [
+      "https://talkingheadscheltenham.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.899307,
+    "lng": -2.111336,
+    "facebook": "https://www.facebook.com/Talking-Heads-Cheltenham-105900608075038"
+  },
+  {
+    "id": "costantinous-hairdressing-for-men-cheltenham",
+    "name": "Costantinous Hairdressing for Men",
+    "area": "cheltenham",
+    "address": "110 Winchcombe Street, Cheltenham GL52 2NW",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.costantinous.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1242 221350",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircut",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Classic 0.5 skin fade",
+        "amount": 12,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.costantinous.co.uk/",
+    "sourceUrls": [
+      "https://www.costantinous.co.uk/",
+      "https://www.instagram.com/costantinous_1957"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.903393,
+    "lng": -2.07049,
+    "facebook": "https://www.facebook.com/Costantinous-original-barbers-of-Cheltenham-109448828240625"
+  },
+  {
+    "id": "house-of-halo-co-cheltenham",
+    "name": "House Of Halo & Co",
+    "area": "cheltenham",
+    "address": "41 Bath Road, Cheltenham GL53 7HQ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.houseofhaloandco.co.uk/",
+    "bookingUrl": "https://s-iq.co/bookingportal/dist/?salonid=2edd0100-a814-4c55-a2f0-5907af4d175a&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1242 463629",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.houseofhaloandco.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.897079,
+    "lng": -2.073696,
+    "facebook": "https://www.facebook.com/480351591822112",
+    "embed": false
+  },
+  {
+    "id": "sorella-hair-boutique-cheltenham",
+    "name": "Sorella Hair Boutique",
+    "area": "cheltenham",
+    "address": "14 Suffolk Parade, Cheltenham GL50 2AB",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.sorellahairboutique.co.uk/",
+    "bookingUrl": "https://bookings.gettimely.com/sorellahairboutique/bb/book",
+    "bookingPlatform": "timely",
+    "phone": "+44 1242 321005",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Full Head Colour",
+        "amount": 72,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Root Retouch",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blowdry",
+        "amount": 55,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://sorellahairboutique.co.uk/price-list",
+    "sourceUrls": [
+      "https://sorellahairboutique.co.uk/",
+      "https://www.instagram.com/mollbondhair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.892731,
+    "lng": -2.079972,
+    "facebook": "https://www.facebook.com/sorellahairboutiquecheltenham",
+    "embed": true
+  },
+  {
+    "id": "barber-n-bar-cheltenham",
+    "name": "Barber n' Bar",
+    "area": "cheltenham",
+    "address": "Gloucestershire, 51 Winchcombe Street, Cheltenham GL52 2NE",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://barbernbar.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1242 513777",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Skin fade",
+        "amount": 21,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Default clipper haircut",
+        "amount": 16,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://barbernbar.co.uk/free-drink-barber-prices/services/",
+    "sourceUrls": [
+      "http://barbernbar.co.uk/",
+      "https://www.instagram.com/barber_n_bar"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.901649,
+    "lng": -2.071538,
+    "facebook": "https://www.facebook.com/barbernbar"
+  },
+  {
+    "id": "the-barber-shop-cheltenham",
+    "name": "The Barber Shop",
+    "area": "cheltenham",
+    "address": "9 Montpellier Walk, Cheltenham GL50 1SD",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://thebarbershopcheltenham.co.uk/",
+    "bookingUrl": "https://booksy.com/en-gb/16968_the-barber-shop-montpellier-ltd_barber-shop_1121636_cheltenham",
+    "bookingPlatform": "booksy",
+    "phone": null,
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Clipper cuts",
+        "amount": 12.5,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.thebarbershopcheltenham.co.uk/",
+    "sourceUrls": [
+      "https://www.thebarbershopcheltenham.co.uk/",
+      "https://www.instagram.com/thebarbershopmontpellier"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.895855,
+    "lng": -2.081671,
+    "facebook": "https://www.facebook.com/Thebarbershopcheltenham",
+    "embed": false
+  },
+  {
+    "id": "signature-barbers-cheltenham",
+    "name": "Signature Barbers",
+    "area": "cheltenham",
+    "address": "3 Suffolk Road, Cheltenham GL50 2AG",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.signature-barbers.co.uk/",
+    "bookingUrl": "https://shops.getsquire.com/book/signature-barbers-cheltenham/barber",
+    "bookingPlatform": "other",
+    "phone": "+44 1242 571288",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Gents haircut",
+        "amount": 24,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin fades",
+        "amount": 28,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.signature-barbers.co.uk/pricing",
+    "sourceUrls": [
+      "https://www.signature-barbers.co.uk/",
+      "https://www.instagram.com/signaturebarbers_cheltenham"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.891659,
+    "lng": -2.079133,
+    "facebook": "https://www.facebook.com/Signature-Barbers-121358551279067",
+    "embed": false
+  },
+  {
+    "id": "mendoza-co-cheltenham",
+    "name": "Mendoza&co",
+    "area": "cheltenham",
+    "address": "14 Winchcombe Street, Cheltenham GL52 2LX",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://mendozaco.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/mendoza-co-e1lpk0ih/all-offer?id=2956707&share=true&pId=2858180",
+    "bookingPlatform": "fresha",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mendozaco.co.uk/",
+      "https://www.instagram.com/sweeneytomuk",
+      "https://www.tiktok.com/@oscmendoza"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.900608,
+    "lng": -2.07277,
+    "facebook": "https://www.facebook.com/sweeneytomuk",
+    "embed": false
+  },
+  {
+    "id": "the-original-barbers-of-cheltenham",
+    "name": "The Original Barbers of Cheltenham",
+    "area": "cheltenham",
+    "address": "30 Andover Road, Cheltenham GL50 2TJ",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.barbersofcheltenham.com/",
+    "bookingUrl": "https://app.acuityscheduling.com/schedule.php?owner=23263671",
+    "bookingPlatform": "acuity",
+    "phone": "+44 7970 195002",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.barbersofcheltenham.com/",
+      "https://www.instagram.com/barbersofcheltenham"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.892185,
+    "lng": -2.086167,
+    "facebook": "https://www.facebook.com/Barbers-of-Cheltenham-104191465195638",
+    "embed": true
+  },
+  {
+    "id": "tonic-cheltenham",
+    "name": "Tonic Cheltenham",
+    "area": "cheltenham",
+    "address": "19, Rotunda Terrace, Montpellier Street, Cheltenham GL50 1SW",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.tonic-cheltenham.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1242 260425",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.tonic-cheltenham.com/",
+      "https://www.instagram.com/tonic_cheltenham"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.895878,
+    "lng": -2.082198,
+    "facebook": "https://www.facebook.com/toniccheltenhamspa"
+  },
+  {
+    "id": "lily-ps-beauty-boutique-cheltenham",
+    "name": "Lily P's Beauty Boutique",
+    "area": "cheltenham",
+    "address": "36a Griffiths Avenue, Cheltenham GL51 7BL",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.lilypbeautyboutique.com/",
+    "bookingUrl": "https://bookings.gettimely.com/lilypsbeautyboutique/bb/book",
+    "bookingPlatform": "timely",
+    "phone": "+44 7471 818859",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lilypbeautyboutique.com/",
+      "https://www.instagram.com/lilypbeautyboutique"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.896736,
+    "lng": -2.106238,
+    "facebook": "https://www.facebook.com/385614072291747",
+    "embed": true
+  },
+  {
+    "id": "vogue-beauty-aesthetic-cheltenham",
+    "name": "Vogue Beauty & Aesthetic",
+    "area": "cheltenham",
+    "address": "Inside - Simply Gym, 2 Wymans Lane, Cheltenham GL51 9NA",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.vovibebeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7500 255815",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://vovibebeauty.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.918167,
+    "lng": -2.093689,
+    "facebook": "https://www.facebook.com/242471068945651"
+  },
+  {
+    "id": "beauty-beyond-cheltenham",
+    "name": "Beauty Beyond",
+    "area": "cheltenham",
+    "address": "2A Bull Lane, Cheltenham GL54 5HY",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "https://www.beautybeyondwinchcombe.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1242 604017",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "GUINOT MIRIFIC RELAXING MASSAGE 1 hour",
+        "amount": 78,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "AROMATHERAPY MASSAGE 1 hour",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "DEEP TISSUE MUSCLE ENERGISER MASSAGE 1 hour",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautybeyondwinchcombe.co.uk/body-treatments/",
+    "sourceUrls": [
+      "https://beautybeyondwinchcombe.co.uk/",
+      "https://www.instagram.com/beautybeyondwinchcombe"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.954174,
+    "lng": -1.964338,
+    "facebook": "https://www.facebook.com/beautybeyondwinchcombe"
+  },
+  {
+    "id": "nineteen-beauty-aesthetics-cheltenham",
+    "name": "Nineteen Beauty & Aesthetics",
+    "area": "cheltenham",
+    "address": "19 Shurdington Road, Cheltenham GL53 0JA",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "http://www.19beauty.co.uk/",
+    "bookingUrl": "https://phorest.com/book/salons/ndskinbodyclinic",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1242 706443",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ndskinbody.co.uk/",
+      "https://www.instagram.com/ndskinbodyclinic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.887268,
+    "lng": -2.081132,
+    "facebook": "https://www.facebook.com/Ndskinbodyclinic",
+    "embed": true
+  },
+  {
+    "id": "hibiscus-beauty-cheltenham",
+    "name": "Hibiscus Beauty",
+    "area": "cheltenham",
+    "address": "13 Bennington Street, Cheltenham GL50 4ED",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "http://www.hibiscus--beauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7785 323286",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Aromatic Facial Treatments (60 min)",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Hydra-Lift Collagen Facial Treatment (60 min)",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Line Smooting Algae facial Treatment (60 min)",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.hibiscus--beauty.com/menu.html",
+    "sourceUrls": [
+      "http://www.hibiscus--beauty.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.902328,
+    "lng": -2.075276,
+    "facebook": "https://www.facebook.com/Hibiscusbeautycheltenham"
+  },
+  {
+    "id": "bella-estetica-cheltenham",
+    "name": "Bella Estetica",
+    "area": "cheltenham",
+    "address": "5 St. Georges Street, Cheltenham GL50 4AF",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://bellaestetica.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7565 456199",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bellaestetica.co.uk/",
+      "https://www.instagram.com/bella_estetica_cheltenham"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.903309,
+    "lng": -2.0786
+  },
+  {
+    "id": "studio-m-cheltenham",
+    "name": "Studio M",
+    "area": "cheltenham",
+    "address": "40 Croft Road, Cheltenham GL53 8LA",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://studiomatck.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7912 019464",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studiomatck.com/",
+      "https://www.instagram.com/studio_m_at_ck"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.880127,
+    "lng": -2.051841,
+    "facebook": "https://www.facebook.com/studiomatck"
+  },
+  {
+    "id": "accent-on-beauty-cheltenham",
+    "name": "Accent On Beauty",
+    "area": "cheltenham",
+    "address": "264A London Road, Cheltenham GL52 6HS",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "https://accentonbeauty.co.uk/",
+    "bookingUrl": "https://accentonbeautysalon.gettimely.com/",
+    "bookingPlatform": "timely",
+    "phone": "+44 1242 529529",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.accentonbeauty.co.uk/",
+      "https://www.instagram.com/accentonbeautysalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.888912,
+    "lng": -2.053825,
+    "facebook": "https://www.facebook.com/106046387822849",
+    "embed": false
+  },
+  {
+    "id": "sj-beauty-cheltenham",
+    "name": "SJ Beauty",
+    "area": "cheltenham",
+    "address": "8, Tarlings Yard, Church Road, Cheltenham GL52 8RN",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://sjbeauty.bookinbeautiful.com/r/OV5AMY",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1242 674414",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sjbeauty.bookinbeautiful.com/",
+      "https://www.instagram.com/sj_beauty89"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.947674,
+    "lng": -2.060427,
+    "facebook": "https://www.facebook.com/SJBeautycleeve"
+  },
+  {
+    "id": "second-glance-beauty-cheltenham",
+    "name": "Second Glance Beauty",
+    "area": "cheltenham",
+    "address": "19 Haweswater Road, Cheltenham GL51 3NF",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://www.secondglancebeautycheltenham.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7847 279091",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.secondglancebeautycheltenham.co.uk/",
+      "https://www.instagram.com/second_glance_beauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.88615,
+    "lng": -2.110389,
+    "facebook": "https://www.facebook.com/secondglacebeauty"
+  },
+  {
+    "id": "beauty-secret-cheltenham",
+    "name": "Beauty Secret Cheltenham",
+    "area": "cheltenham",
+    "address": "7 Montpellier Terrace, Cheltenham GL50 1US",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "hairdressers"
+    ],
+    "website": "https://beautysecretcheltenham.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7546 152758",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Ultrasonic Deep Clean Facial",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Caviar Dermaplaning",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Classic Lash extensions- Full Set",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Russian volume Lash Extensions- Full Set",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Hybrid Lash Extensions- Full Set",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautysecretcheltenham.com/price-list/",
+    "sourceUrls": [
+      "https://beautysecretcheltenham.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.894329,
+    "lng": -2.083077,
+    "facebook": "https://www.facebook.com/212357648779475"
+  },
+  {
+    "id": "montpellier-massage-and-beauty-cheltenham",
+    "name": "Montpellier Massage And Beauty",
+    "area": "cheltenham",
+    "address": "11 Montpellier Street, Cheltenham GL50 1SR",
+    "services": [
+      "massage",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "http://www.montpelliermassageandbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7961 737720",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Elemis PRO-GLOW TOUCH FACIALS 50 MINS",
+        "amount": 85,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.montpelliermassage-cheltenham.co.uk/",
+    "sourceUrls": [
+      "https://www.montpelliermassage-cheltenham.co.uk/",
+      "https://www.instagram.com/montpellier_massage_and_beauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.895653,
+    "lng": -2.08274,
+    "facebook": "https://www.facebook.com/montpelliermassageandbeauty"
+  },
+  {
+    "id": "luna-rock-wellness-healing-cheltenham",
+    "name": "Luna Rock Wellness & Healing",
+    "area": "cheltenham",
+    "address": "18 Bath Parade, Cheltenham GL53 7HN",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.lunarockwellness.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7746 529364",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lunarockwellness.co.uk/",
+      "https://www.instagram.com/luna_rock_wellness_healing"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.896465,
+    "lng": -2.072647,
+    "facebook": "https://www.facebook.com/people/Luna-Rock-Wellness-Healing/61550241887181"
+  },
+  {
+    "id": "cheltenham-reflexology-and-massage-cheltenham",
+    "name": "Cheltenham Reflexology and Massage",
+    "area": "cheltenham",
+    "address": "Cheltenham Film Studios, near Manor by the Lake, Hatherley Lane, Cheltenham GL51 6PN",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.reflexologyandmassage.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1242 255440",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.reflexologyandmassage.co.uk/",
+      "https://www.instagram.com/chelttherapy"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.890931,
+    "lng": -2.12545,
+    "approx": true,
+    "facebook": "https://www.facebook.com/reflexologyandmassage.co.uk"
+  },
+  {
+    "id": "sleepy-elephant-thai-massage-cheltenham",
+    "name": "Sleepy Elephant Thai Massage",
+    "area": "cheltenham",
+    "address": "105-107 Bath Road, Cheltenham GL53 7LE",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.sleepyelephantmassage.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7375 982314",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sleepyelephantmassage.co.uk/",
+      "https://www.instagram.com/sleepyelephant.thaimassage"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.891908,
+    "lng": -2.077557,
+    "approx": true,
+    "facebook": "https://www.facebook.com/SleepyElephantThaiMassage"
+  },
+  {
+    "id": "oriental-blossom-cheltenham",
+    "name": "Oriental Blossom",
+    "area": "cheltenham",
+    "address": "Floors 1 & 2, 18 Winchcombe Street, Cheltenham GL52 2LX",
+    "services": [
+      "massage"
+    ],
+    "website": "https://orientalblossommassagecheltenham.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7894 297361",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://orientalblossommassage.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.900665,
+    "lng": -2.072735,
+    "facebook": "https://www.facebook.com/100265649822393"
+  },
+  {
+    "id": "sabai-thai-massage-cheltenham",
+    "name": "Sabai Thai Massage",
+    "area": "cheltenham",
+    "address": "29 Albion Street, Cheltenham GL52 2LT",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.sabaithai.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1242 471269",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Aromatherapy Hot Oil Massage One hour",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.sabaithai.co.uk/price-list",
+    "sourceUrls": [
+      "https://www.sabaithai.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.901249,
+    "lng": -2.072683,
+    "facebook": "https://www.facebook.com/profile.php?id=61556731165232"
+  },
+  {
+    "id": "lds-sports-massage-cheltenham",
+    "name": "LDS Sports Massage",
+    "area": "cheltenham",
+    "address": "2 Stoke Road, Cheltenham GL52 8RP",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.cotswoldchiro.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "massage",
+        "label": "30 minutes sports massage (existing patients only)",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.cotswoldchiro.co.uk/sports-massage",
+    "sourceUrls": [
+      "https://www.cotswoldchiro.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.946712,
+    "lng": -2.06572,
+    "facebook": "https://www.facebook.com/Cotswold-Chiropractic-149498875189196"
+  },
+  {
+    "id": "magicaltouchuk-cheltenham-chinese-massage-cheltenham",
+    "name": "Magicaltouchuk Cheltenham Chinese Massage",
+    "area": "cheltenham",
+    "address": "44 Goldsmith Road, Cheltenham GL51 7RY",
+    "services": [
+      "massage"
+    ],
+    "website": "https://magicaltouchuk.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7399 993050",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://magicaltouchuk.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.902317,
+    "lng": -2.113532
+  },
+  {
+    "id": "cleeve-retreat-room-cheltenham",
+    "name": "Cleeve Retreat Room",
+    "area": "cheltenham",
+    "address": "76 Two Hedges Road, Cheltenham GL52 8AB",
+    "services": [
+      "massage",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.cleeveretreatroom.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7989 368227",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Ishga Facial - 30 mins",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.cleeveretreatroom.co.uk/facials",
+    "sourceUrls": [
+      "https://www.cleeveretreatroom.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.94207,
+    "lng": -2.055502
+  },
+  {
+    "id": "chapter1-salon-cheltenham",
+    "name": "Chapter1 Salon",
+    "area": "cheltenham",
+    "address": "35 St George's Road, Cheltenham GL50 3DU",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://chapter1salon.com/",
+    "bookingUrl": "https://www.fresha.com/en-GB/a/chapter1-salon-cheltenham-35-saint-georges-road-pr6kyrb7",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7424 306741",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://chapter1salon.com/",
+      "https://www.instagram.com/chapter1cheltenham",
+      "https://www.tiktok.com/@chapter1cheltenham"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.899185,
+    "lng": -2.081115,
+    "facebook": "https://www.facebook.com/274668299052756",
+    "embed": false
+  },
+  {
+    "id": "cheltenham-lashes-cheltenham",
+    "name": "Cheltenham Lashes",
+    "area": "cheltenham",
+    "address": "8 St James Street, Cheltenham GL52 2SH",
+    "services": [
+      "eyelash-extensions"
+    ],
+    "website": "https://www.cheltenhamlashes.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7879 846390",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.cheltenhamlashes.co.uk/",
+      "https://www.instagram.com/cheltenhamlashes"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.897995,
+    "lng": -2.070584,
+    "facebook": "https://www.facebook.com/cheltenhamlashescheltenham"
+  },
+  {
+    "id": "lash-junkie-cheltenham",
+    "name": "Lash Junkie",
+    "area": "cheltenham",
+    "address": "77 St Paul's Road, Cheltenham GL50 4HZ",
+    "services": [
+      "eyelash-extensions"
+    ],
+    "website": "http://www.lashjunkie.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7971 408815",
+    "prices": [
+      {
+        "service": "eyelash-extensions",
+        "label": "Full Set of Eyelash Extensions",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.lashjunkie.co.uk/prices/",
+    "sourceUrls": [
+      "http://www.lashjunkie.co.uk/",
+      "https://www.instagram.com/lashjunkieuk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.906937,
+    "lng": -2.078703,
+    "facebook": "https://www.facebook.com/lashjunkiecheltenham"
+  }
+]

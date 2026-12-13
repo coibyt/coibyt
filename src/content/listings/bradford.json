@@ -1,0 +1,828 @@
+[
+  {
+    "id": "royal-onsen-bradford",
+    "name": "Royal Onsen",
+    "area": "bradford",
+    "address": "2 Valley Road, Bradford BD1 4AF",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.royalonsen.com/",
+    "bookingUrl": "https://phorest.com/book/salons/royalonsen",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1274 296792",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Signature Aqua Hydrofacial Glow 60 MINS",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Aqua Hydrofacial 50 MINS",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Carbon Facial 45 MINS",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://royalonsen.com/facials/",
+    "sourceUrls": [
+      "https://royalonsen.com/",
+      "https://www.instagram.com/royalonsen",
+      "https://www.tiktok.com/@royalonsen"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.797447,
+    "lng": -1.750544,
+    "facebook": "https://www.facebook.com/royalonsen",
+    "embed": true
+  },
+  {
+    "id": "rubys-bradford",
+    "name": "Rubys Bradford",
+    "area": "bradford",
+    "address": "105-111 First Floor, Bradford Plaza, Bradford BD3 8JW",
+    "services": [
+      "hairdressers",
+      "beauty-salons"
+    ],
+    "website": "http://www.rubys-salons.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash, Cut & Blow Dry",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Roots",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full Head Colour",
+        "amount": 50,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.rubys-salons.co.uk/hair.html",
+    "sourceUrls": [
+      "http://www.rubys-salons.co.uk/",
+      "https://www.instagram.com/rubysbradford"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.800827,
+    "lng": -1.711987,
+    "facebook": "https://www.facebook.com/rubysbradford"
+  },
+  {
+    "id": "room-907-bradford",
+    "name": "Room 907",
+    "area": "bradford",
+    "address": "Room 907, 905 Harrogate Road, Bradford BD10 0QY",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.room907.com/",
+    "bookingUrl": "https://phorest.com/book/salons/room907",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1274 617107",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.room907.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.830814,
+    "lng": -1.712751,
+    "facebook": "https://www.facebook.com/Room907",
+    "embed": true
+  },
+  {
+    "id": "dermadays-aesthetics-bradford",
+    "name": "DermaDays Aesthetics",
+    "area": "bradford",
+    "address": "25 Brompton Drive, Bradford BD10 0DW",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://dermadaysaesthetics.co.uk/",
+    "bookingUrl": "https://dermadaysaesthetics.setmore.com/",
+    "bookingPlatform": "setmore",
+    "phone": "+44 1274 971310",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Chemical Peels (BioRePeel C3)",
+        "amount": 65,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://dermadaysaesthetics.co.uk/",
+    "sourceUrls": [
+      "https://dermadaysaesthetics.co.uk/",
+      "https://www.instagram.com/dermadays_aesthetics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.837284,
+    "lng": -1.716411,
+    "facebook": "https://www.facebook.com/DermaDaysAesthetics",
+    "embed": true
+  },
+  {
+    "id": "beauty-by-bhav-bradford",
+    "name": "Beauty By Bhav",
+    "area": "bradford",
+    "address": "13 Rockland Crescent, Bradford BD7 2SN",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://www.beautybybhav.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7868 849373",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautybybhav.com/",
+      "https://www.instagram.com/BeautyByBhavUK"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.78614,
+    "lng": -1.801569,
+    "facebook": "https://www.facebook.com/BeautyByBhavUK"
+  },
+  {
+    "id": "the-beauty-lounge-bradford",
+    "name": "The Beauty Lounge",
+    "area": "bradford",
+    "address": "Well House, Main Street, Bradford BD15 0JW",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://www.thebeautylounge.co/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1535 271158",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thebeautylounge.co/",
+      "https://www.instagram.com/thebeautyloungewilsden"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.818596,
+    "lng": -1.858856,
+    "facebook": "https://www.facebook.com/thebeautyloungewilsden"
+  },
+  {
+    "id": "browline-bradford",
+    "name": "Browline",
+    "area": "bradford",
+    "address": "Kirkgate Shopping Centre, Westgate, Bradford BD1 1TQ",
+    "services": [
+      "beauty-salons",
+      "eyelash-extensions"
+    ],
+    "website": "https://www.browlineltd.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7788 705609",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.browlineltd.com/",
+      "https://www.instagram.com/browlinebeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.794659,
+    "lng": -1.755699,
+    "facebook": "https://www.facebook.com/browlinebeauty"
+  },
+  {
+    "id": "skin-britannia-bradford",
+    "name": "Skin Britannia",
+    "area": "bradford",
+    "address": "5-7 Salem Street, Bradford BD1 4QH",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.skinbritannia.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1274 305553",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://skinbritannia.co.uk/",
+      "https://www.instagram.com/draminaskin"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.79784,
+    "lng": -1.755156,
+    "facebook": "https://www.facebook.com/skin.britannia"
+  },
+  {
+    "id": "clear-skin-clinic-bradford",
+    "name": "Clear Skin Clinic",
+    "area": "bradford",
+    "address": "43 Darley Street, Bradford BD1 3HN",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.clearskinclinic.co.uk/",
+    "bookingUrl": "https://clearskinclinic1.booksy.com/a/",
+    "bookingPlatform": "booksy",
+    "phone": "+44 1274 630006",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Hydra facial and chemical peel",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Chemical peel for acne salicylic",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Hydra Facial",
+        "amount": 75,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://clearskinclinic.co.uk/prices/",
+    "sourceUrls": [
+      "https://clearskinclinic.co.uk/",
+      "https://www.instagram.com/clear_skin_clinic",
+      "https://www.tiktok.com/@skinclinicbradford"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.796143,
+    "lng": -1.75501,
+    "facebook": "https://www.facebook.com/clearskinclinic1",
+    "embed": false
+  },
+  {
+    "id": "prityskincare-co-uk-bradford",
+    "name": "Prityskincare.co.uk",
+    "area": "bradford",
+    "address": "4 Central Place, Bradford BD14 6AZ",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.prityskincare.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1274 307040",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://prityskincare.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.7836,
+    "lng": -1.819752,
+    "facebook": "https://www.facebook.com/pritysalon"
+  },
+  {
+    "id": "la-beaute-aesthetics-bradford",
+    "name": "La Beaute Aesthetics",
+    "area": "bradford",
+    "address": "10 North Parade, Bradford BD1 3HT",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://la-beaute.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7894 428853",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://la-beaute.co.uk/",
+      "https://www.instagram.com/labeauteaesthetic",
+      "https://www.tiktok.com/@labeauteaestheticclinic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.796806,
+    "lng": -1.755809
+  },
+  {
+    "id": "rosa-massimo-bradford",
+    "name": "Rosa Massimo",
+    "area": "bradford",
+    "address": "498 Thornton Road, Bradford BD8 9NA",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://www.rosamassimo.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1274 945545",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Root touch up only, with finish",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut and finish",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.rosamassimo.com/",
+    "sourceUrls": [
+      "https://www.rosamassimo.com/",
+      "https://www.instagram.com/rosamassimo",
+      "https://www.tiktok.com/@rosamassimohair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.799324,
+    "lng": -1.785006,
+    "facebook": "https://www.facebook.com/ROSAMASSIMOHAIRSALON"
+  },
+  {
+    "id": "faye-louise-hair-salon-bradford",
+    "name": "Faye Louise Hair Salon",
+    "area": "bradford",
+    "address": "23 Stone Hall Road, Bradford BD2 2EJ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://www.fayelouisehairsalon.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1274 635165",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies wash cut & blow dry",
+        "amount": 26,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Dry cut",
+        "amount": 17,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.fayelouisehairsalon.co.uk/hair-services",
+    "sourceUrls": [
+      "https://www.fayelouisehairsalon.co.uk/",
+      "https://www.instagram.com/fayelouise_hairsalon_bradford"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.818565,
+    "lng": -1.729022,
+    "facebook": "https://www.facebook.com/people/Faye-Louise-hair-salon-bradford/100057612573000"
+  },
+  {
+    "id": "af-hair-extensions-bradford",
+    "name": "Af Hair Extensions",
+    "area": "bradford",
+    "address": "411 Thornton Road, Bradford BD13 3JN",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.afhairextensions.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7732 314521",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.afhairextensions.co.uk/",
+      "https://www.instagram.com/alexfhairextensions"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.790489,
+    "lng": -1.85385,
+    "facebook": "https://www.facebook.com/AlexFerrisDrake01"
+  },
+  {
+    "id": "sharp-cuts-wilsden-bradford",
+    "name": "Sharp Cuts Wilsden",
+    "area": "bradford",
+    "address": "Sharp Cuts Ltd Wilsden, 141 Main Street, Bradford BD15 0AQ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.sharp-cuts.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1535 272514",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sharp-cuts.co.uk/",
+      "https://www.instagram.com/sharpcutswilsden"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.822159,
+    "lng": -1.859464,
+    "facebook": "https://www.facebook.com/sharpcutswilsden"
+  },
+  {
+    "id": "villagesalonoakenshaw-bradford",
+    "name": "VillageSalonOakenshaw",
+    "area": "bradford",
+    "address": "4 Greenside, Bradford BD12 7DW",
+    "services": [
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.villagesalonbfd.weebly.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1274 607414",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://villagesalonbfd.weebly.com/",
+      "https://www.instagram.com/villagesalonoakenshaw"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.747375,
+    "lng": -1.741494,
+    "facebook": "https://www.facebook.com/VillageSalonOakenshaw"
+  },
+  {
+    "id": "millionhairs-bradford",
+    "name": "Millionhairs",
+    "area": "bradford",
+    "address": "123 Wrose Road, Bradford BD18 1LB",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.millionhairsbodycomplex.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1274 591321",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure with Gel",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Fingers",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Hydrating Facial",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Nourishing Facial",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Brightening Facial",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.millionhairsbodycomplex.co.uk/services/beauty/",
+    "sourceUrls": [
+      "https://www.millionhairsbodycomplex.co.uk/",
+      "https://www.instagram.com/thedefinery_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.828243,
+    "lng": -1.753965,
+    "facebook": "https://www.facebook.com/323981281343173"
+  },
+  {
+    "id": "that-nail-girl-bradford",
+    "name": "That Nail Girl",
+    "area": "bradford",
+    "address": "73 Odsal Road, Bradford BD6 1PN",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.thatnailgirl.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1274 966069",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thatnailgirl.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.766392,
+    "lng": -1.765789
+  },
+  {
+    "id": "alisons-beauty-and-nails-boutique-and-laser-clinic-bradford",
+    "name": "Alison's Beauty and Nails Boutique and Laser Clinic",
+    "area": "bradford",
+    "address": "Arkitec Hair, 9 Park Lane, Bradford BD14 6AR",
+    "services": [
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.alisonsbeautyandnailsboutique.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full Set of Acrylic Nails",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Natural Tip with Shellac/Gel polish",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Overlay with shellac/gel polish",
+        "amount": 32,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.alisonsbeautyandnailsboutique.co.uk/nailsforhands-feet",
+    "sourceUrls": [
+      "https://www.alisonsbeautyandnailsboutique.co.uk/",
+      "https://www.instagram.com/alisonsbeautyboutique"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.782345,
+    "lng": -1.820395,
+    "facebook": "https://www.facebook.com/alisonbeautyandnails"
+  },
+  {
+    "id": "nail-angel-bradford",
+    "name": "Nail Angel",
+    "area": "bradford",
+    "address": "Far Crook, Bradford BD10 8WF",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nailangel.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7758 743668",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nailangel.net/",
+      "https://www.instagram.com/nailangel01"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.839584,
+    "lng": -1.747641,
+    "facebook": "https://www.facebook.com/nailangel01"
+  },
+  {
+    "id": "pim-zen-spa-thai-massage-bradford",
+    "name": "Pim Zen Spa Thai Massage",
+    "area": "bradford",
+    "address": "284 Keighley Road, Bradford BD9 4LH",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.pimzenspa2017.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7476 485408",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Choose a massage…Thai Traditional Massage — 60 min",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://pimzenspa2017.co.uk/",
+    "sourceUrls": [
+      "https://pimzenspa2017.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.818855,
+    "lng": -1.773606,
+    "facebook": "https://www.facebook.com/pimzenspa"
+  },
+  {
+    "id": "ar-holistic-therapies-bradford",
+    "name": "Ar Holistic Therapies",
+    "area": "bradford",
+    "address": "540 Manchester Road, Bradford BD5 7LR",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.arholistictherapies.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7856 767968",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://arholistictherapies.co.uk/?doing_wp_cron=1797174531.1523280143737792968750",
+      "https://www.tiktok.com/@arholistictherapies"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.780922,
+    "lng": -1.759854,
+    "facebook": "https://www.facebook.com/ash.mohamammed55"
+  },
+  {
+    "id": "bee-bee-thai-therapy-bradford",
+    "name": "Bee Bee Thai Therapy",
+    "area": "bradford",
+    "address": "Business Enterprise Centre, Barkerend Road, Bradford BD1 5BE",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.thaitherapies.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7533 231526",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thaitherapies.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.795403,
+    "lng": -1.745979,
+    "facebook": "https://www.facebook.com/Bee-Bee-Thai-Therapy-138743656992865"
+  },
+  {
+    "id": "body-restore-sports-therapy-bradford",
+    "name": "Body Restore Sports Therapy",
+    "area": "bradford",
+    "address": "106 Main Street, Bradford BD15 0AB",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.bodyrestoretherapy.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7491 372976",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bodyrestoretherapy.co.uk/",
+      "https://www.instagram.com/Bodyrestoresports"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.823547,
+    "lng": -1.860945,
+    "facebook": "https://www.facebook.com/231167913673475"
+  },
+  {
+    "id": "movemen-salon-bradford",
+    "name": "Movemen Salon",
+    "area": "bradford",
+    "address": "24 High Street, Bradford BD13 2PA",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.movemen.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/the-studio-khaignfo/all-offer?share=true&pId=709004",
+    "bookingPlatform": "fresha",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://movemen.co.uk/",
+      "https://www.instagram.com/movemensalon",
+      "https://www.tiktok.com/@movemensalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.768414,
+    "lng": -1.844703,
+    "facebook": "https://www.facebook.com/themovemensalon",
+    "embed": false
+  },
+  {
+    "id": "ramsons-barbershop-bradford",
+    "name": "Ramson's Barbershop",
+    "area": "bradford",
+    "address": "93 High Street, Bradford BD6 1LX",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://www.ramsonsbarbershop.co.uk/",
+    "bookingUrl": "https://booksy.com/en-gb/41083_ramsons-barbershop_barber_1448132_wibsey",
+    "bookingPlatform": "booksy",
+    "phone": "+44 1274 678622",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ramsonsbarbershop.com/",
+      "https://www.instagram.com/ramsonsbarbershop"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.766968,
+    "lng": -1.770577,
+    "facebook": "https://www.facebook.com/RamsonsBarbershop",
+    "embed": false
+  },
+  {
+    "id": "barnets-of-wilsden-bradford",
+    "name": "Barnets Of Wilsden",
+    "area": "bradford",
+    "address": "118 Main Street, Bradford BD15 0AB",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.barnetsofwilsden.co.uk/",
+    "bookingUrl": "https://my.setmore.com/shortBookingPage/5dec29e0-acec-4c50-9a9b-dc08bb77fbc7",
+    "bookingPlatform": "setmore",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.barnetsofwilsden.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.822746,
+    "lng": -1.8607,
+    "embed": true
+  },
+  {
+    "id": "xanadu1816-mens-grooming-bradford",
+    "name": "Xanadu1816 Men's Grooming",
+    "area": "bradford",
+    "address": "Eastbrook Hall - Leeds Road - Bradford, 59A, Bradford BD1 5AE",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.xanadu1816.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/xanadu1816-hzsn992z/all-offer?id=39937&pId=37126",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1274 497860",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.xanadu1816.co.uk/",
+      "https://www.instagram.com/xanadu1816"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.793392,
+    "lng": -1.746313,
+    "facebook": "https://www.facebook.com/xanadu1816",
+    "embed": false
+  }
+]

@@ -1,0 +1,1207 @@
+[
+  {
+    "id": "barber-loft-plymouth",
+    "name": "Barber Loft",
+    "area": "plymouth",
+    "address": "48 Albert Road, Plymouth PL2 1AE",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.barberloft.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 21,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Hair Cut",
+        "amount": 16,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Clipper 1 Guard Only Cut",
+        "amount": 9,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.barberloft.com/services-and-prices/",
+    "sourceUrls": [
+      "https://www.barberloft.com/",
+      "https://www.instagram.com/barberloft"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.379711,
+    "lng": -4.169385,
+    "facebook": "https://www.facebook.com/Barberloft-254867091668046"
+  },
+  {
+    "id": "grade-a-barbers-plymouth",
+    "name": "Grade A Barbers",
+    "area": "plymouth",
+    "address": "18-20 Underwood Road, Plymouth PL7 1SY",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.gradeasalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1752 348343",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.gradeasalon.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.385605,
+    "lng": -4.06078,
+    "facebook": "https://www.facebook.com/gradeasalon"
+  },
+  {
+    "id": "zenith-cutz-plymouth",
+    "name": "Zenith Cutz",
+    "area": "plymouth",
+    "address": "3 Radford Park Road, Plymouth PL9 9DG",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.zenithcutz.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1752 289088",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Men’s Haircut",
+        "amount": 12,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Men’s Skin Fade",
+        "amount": 13,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.zenithcutz.co.uk/",
+    "sourceUrls": [
+      "https://www.zenithcutz.co.uk/",
+      "https://www.instagram.com/zenithcutzplymstock"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.359486,
+    "lng": -4.093753,
+    "facebook": "https://www.facebook.com/zenithcutz"
+  },
+  {
+    "id": "the-blind-pig-plymouth",
+    "name": "The Blind Pig",
+    "area": "plymouth",
+    "address": "3 Moon Street, Plymouth PL4 0AL",
+    "services": [
+      "barbers",
+      "hairdressers"
+    ],
+    "website": "https://www.theblindpigspeakeasy.co.uk/",
+    "bookingUrl": "https://bookings.gettimely.com/theblindpig/bb/book",
+    "bookingPlatform": "timely",
+    "phone": "+44 1752 651141",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and Finish Short Hair",
+        "amount": 34.95,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut and Finish Medium Length",
+        "amount": 44.95,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut and Finish Long Hair",
+        "amount": 49.95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.theblindpigspeakeasy.co.uk/price-list.html",
+    "sourceUrls": [
+      "https://www.theblindpigspeakeasy.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.37122,
+    "lng": -4.134332,
+    "facebook": "https://www.facebook.com/114867255236227",
+    "embed": true
+  },
+  {
+    "id": "city-gent-barbers-plymouth",
+    "name": "City Gent Barbers",
+    "area": "plymouth",
+    "address": "12 Drake Circus, Plymouth PL4 8AQ",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://citygentbarbersplymouth.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1752 269809",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://citygentbarbersplymouth.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.373886,
+    "lng": -4.138206,
+    "facebook": "https://www.facebook.com/1628290634145663"
+  },
+  {
+    "id": "southway-barbershop-plymouth",
+    "name": "Southway Barbershop",
+    "area": "plymouth",
+    "address": "Shopping Centre, 331A Southway Drive, Plymouth PL6 6QR",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://southwaybarbershop.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7869 222191",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Standard Cut",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Scissor Cut",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 22,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://southwaybarbershop.co.uk/services",
+    "sourceUrls": [
+      "https://southwaybarbershop.co.uk/",
+      "https://www.instagram.com/barbershopsouthway"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.42931,
+    "lng": -4.126004,
+    "facebook": "https://www.facebook.com/102748801256536"
+  },
+  {
+    "id": "lukas-barbers-plymouth",
+    "name": "Luka's Barbers",
+    "area": "plymouth",
+    "address": "91 Cornwall Street, Plymouth PL1 1NX",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://lukasbarbers.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1752 240828",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://signaturebarbershop.co.uk/",
+      "https://www.instagram.com/signaturebarbers_uk",
+      "https://www.tiktok.com/@signaturebarbers_uk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.372299,
+    "lng": -4.145072,
+    "facebook": "https://www.facebook.com/SignatureBarbersUK"
+  },
+  {
+    "id": "union-barbers-plymouth",
+    "name": "Union barbers",
+    "area": "plymouth",
+    "address": "90a Union Street, Plymouth PL1 3EZ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://www.chhair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1752 656921",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://Www.chhair.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.369713,
+    "lng": -4.152078,
+    "facebook": "https://www.facebook.com/chhairltd"
+  },
+  {
+    "id": "focus-barber-plymouth",
+    "name": "Focus Barber",
+    "area": "plymouth",
+    "address": "13 Mutley Plain, Plymouth PL4 6JG",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://focusbarbershop.com",
+    "bookingUrl": "https://nearcut.com",
+    "bookingPlatform": "nearcut",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://focusbarbershop.com",
+      "https://www.instagram.com/focus.barber1",
+      "https://www.tiktok.com/@focusbarbershop6"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.38076,
+    "lng": -4.133071,
+    "facebook": "https://www.facebook.com/profile.php?id=100089195561508",
+    "embed": false
+  },
+  {
+    "id": "projects-barber-shop-plymouth",
+    "name": "Projects Barber Shop",
+    "area": "plymouth",
+    "address": "122B Cornwall Street, Plymouth PL1 1NF",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://www.theprojectsplymouth.co.uk/",
+    "bookingUrl": "https://getsquire.com/booking/book/the-projects-plymouth-plymouth",
+    "bookingPlatform": "other",
+    "phone": "+44 1752 224422",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Skin Fade 45 mins",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Clipper Cut 30 mins",
+        "amount": 10,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Haircut / Skin Fade 45 mins",
+        "amount": 18,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://Www.theprojectsplymouth.co.uk/Our_Pricing.php",
+    "sourceUrls": [
+      "http://Www.theprojectsplymouth.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.372437,
+    "lng": -4.14575,
+    "facebook": "https://www.facebook.com/Projectstattoo",
+    "embed": false
+  },
+  {
+    "id": "large-cuts-barbershop-plymouth",
+    "name": "Large Cuts Barbershop",
+    "area": "plymouth",
+    "address": "148 Eggbuckland Road, Plymouth PL3 5JU",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://largecutsbarbershop.book.app/",
+    "bookingUrl": "https://www.ovatu.com?source=bookapp-site&business=large-cuts-barbershop",
+    "bookingPlatform": "ovatu",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://largecutsbarbershop.book.app/",
+      "https://www.instagram.com/large.cuts"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.392262,
+    "lng": -4.119449,
+    "facebook": "https://www.facebook.com/24881649494",
+    "embed": true
+  },
+  {
+    "id": "friends-hair-beauty-plymouth",
+    "name": "Friends hair & beauty",
+    "area": "plymouth",
+    "address": "45 Craven Avenue, Plymouth PL4 8SW",
+    "services": [
+      "hairdressers",
+      "nail-salons"
+    ],
+    "website": "https://www.friendshairandbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1752 667027",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies Cut and blow dry",
+        "amount": 43,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet/dry cut",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full set",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac nails",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.friendshairandbeauty.co.uk/services/",
+    "sourceUrls": [
+      "https://www.friendshairandbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.376202,
+    "lng": -4.12223,
+    "facebook": "https://www.facebook.com/friendshairandbeauty"
+  },
+  {
+    "id": "chameleons-hair-and-scalp-plymouth",
+    "name": "Chameleons Hair And Scalp",
+    "area": "plymouth",
+    "address": "254 Dean Cross Road, Plymouth PL9 7AZ",
+    "services": [
+      "hairdressers",
+      "massage"
+    ],
+    "website": "https://www.chameleonshairandscalp.com/",
+    "bookingUrl": "https://phorest.com/book/salons/chameleons1",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1752 480030",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry/Set",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Woven Half Head",
+        "amount": 150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://chameleonshairandscalp.com/hair-salon-prices/",
+    "sourceUrls": [
+      "https://chameleonshairandscalp.com/",
+      "https://www.instagram.com/chameleonsplymouth"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.360588,
+    "lng": -4.093665,
+    "facebook": "https://www.facebook.com/chameleonsplymouth",
+    "embed": true
+  },
+  {
+    "id": "hair-jungle-plymouth",
+    "name": "Hair Jungle",
+    "area": "plymouth",
+    "address": "44 Ebrington Street, Plymouth PL4 9AD",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://www.hairjungle.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1752 222297",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies wet cut or wash, cut and blowdry",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full head highlights or Balayage",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Gents cuts",
+        "amount": 10,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Wet Cut",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Dry Clipper Cut",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hairjungle.co.uk/salon-prices/",
+    "sourceUrls": [
+      "https://www.hairjungle.co.uk/",
+      "https://www.instagram.com/hair.jungle"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.372433,
+    "lng": -4.135413,
+    "facebook": "https://www.facebook.com/hairjungleplymouth"
+  },
+  {
+    "id": "vanilla-hair-and-beauty-plymouth",
+    "name": "Vanilla hair and beauty",
+    "area": "plymouth",
+    "address": "448 Crownhill Road, Plymouth PL5 2QT",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://vanillahairplymouth.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1752 366633",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://vanillahairplymouth.co.uk/",
+      "https://www.instagram.com/vanillahairandbeautyplymouth"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.413006,
+    "lng": -4.168733,
+    "facebook": "https://www.facebook.com/VanillaHairandBeautyPlymouth"
+  },
+  {
+    "id": "clippers-and-cliphers-plymouth",
+    "name": "Clippers and Cliphers",
+    "area": "plymouth",
+    "address": "73 Ridgeway, Plymouth PL7 2AW",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.clippersandcliphers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1752 348195",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.clippersandcliphers.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.387844,
+    "lng": -4.052557,
+    "facebook": "https://www.facebook.com/pages/Clippers-Cliphers/103571473332"
+  },
+  {
+    "id": "envy-plymouth",
+    "name": "Envy",
+    "area": "plymouth",
+    "address": "9 The Broadway, Plymouth PL9 7AA",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.envymyhair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1752 401417",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.envymyhair.co.uk/",
+      "https://www.instagram.com/envytraciegunningham"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.357563,
+    "lng": -4.08743,
+    "facebook": "https://www.facebook.com/377825292265424"
+  },
+  {
+    "id": "ghq-salon-plymouth",
+    "name": "GHQ Salon",
+    "area": "plymouth",
+    "address": "1 Whimple Street, Plymouth PL1 2DH",
+    "services": [
+      "nail-salons",
+      "hairdressers"
+    ],
+    "website": "https://www.ghqsalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1752 202122",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder Gel Overlay",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Regrowth Tint",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Global Colour",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash, Cut & Finish",
+        "amount": 53,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ghqsalon.co.uk/services",
+    "sourceUrls": [
+      "https://www.ghqsalon.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.36961,
+    "lng": -4.138399,
+    "facebook": "https://www.facebook.com/244337059088970"
+  },
+  {
+    "id": "cox-and-co-salon-plymouth",
+    "name": "Cox and Co Salon",
+    "area": "plymouth",
+    "address": "33 Foxwood Gardens, Plymouth PL9 9HX",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.coxandcosalon.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1752 651670",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.coxandcosalon.com/",
+      "https://www.instagram.com/coxandcosalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.352818,
+    "lng": -4.087416,
+    "facebook": "https://www.facebook.com/coxandcosalon"
+  },
+  {
+    "id": "fringe-the-salon-plymouth",
+    "name": "Fringe the Salon",
+    "area": "plymouth",
+    "address": "1a Pemros Road, Plymouth PL5 1LZ",
+    "services": [
+      "eyelash-extensions"
+    ],
+    "website": "http://www.fringeplymouth.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7849 026091",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.fringeplymouth.co.uk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.40276,
+    "lng": -4.187675,
+    "facebook": "https://www.facebook.com/daivaatfringethesalon"
+  },
+  {
+    "id": "synergy-salon-plymouth",
+    "name": "Synergy Salon",
+    "area": "plymouth",
+    "address": "17 Lower Park Drive, Plymouth PL9 9DA",
+    "services": [
+      "massage",
+      "nail-salons",
+      "hairdressers"
+    ],
+    "website": "https://www.synergysalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1752 492269",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & blow dry",
+        "amount": 36.5,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Dry cut",
+        "amount": 22.5,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow dry",
+        "amount": 20,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.synergysalon.co.uk/hair",
+    "sourceUrls": [
+      "https://www.synergysalon.co.uk/",
+      "https://www.instagram.com/synergysalonn"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.347843,
+    "lng": -4.084589
+  },
+  {
+    "id": "perfectly-polished-plymouth",
+    "name": "Perfectly Polished",
+    "area": "plymouth",
+    "address": "11d Radford Park Road, Plymouth PL9 9DG",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.perfectlypolished-perfectlyyou.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1752 946929",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://perfectlypolished-perfectlyyou.co.uk/",
+      "https://www.instagram.com/perfectlypolishedplymstock",
+      "https://www.tiktok.com/@perfectlypolished_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.359241,
+    "lng": -4.094125,
+    "facebook": "https://www.facebook.com/1769250459985749"
+  },
+  {
+    "id": "emilees-salon-plymouth",
+    "name": "Emilee's Salon",
+    "area": "plymouth",
+    "address": "153A Eggbuckland Road, Plymouth PL3 6QA",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.emileessalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1752 771100",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Dry/Wet cut",
+        "amount": 24,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut and blow dry",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle cut and blow dry",
+        "amount": 42,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.emileessalon.co.uk/prices/",
+    "sourceUrls": [
+      "https://www.emileessalon.co.uk/",
+      "https://www.instagram.com/emileessalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.392372,
+    "lng": -4.117999,
+    "facebook": "https://www.facebook.com/Emilees-Salon-179896239295697"
+  },
+  {
+    "id": "soft-soles-health-and-beauty-plymouth",
+    "name": "Soft Soles Health And Beauty",
+    "area": "plymouth",
+    "address": "35b Segrave Road, Plymouth PL2 3DR",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://www.diamondsalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7949 177737",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Luxury Dewy GLOW Facial",
+        "amount": 219,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microneedling / BB Glow",
+        "amount": 119,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://diamondsalon.co.uk/price-list/",
+    "sourceUrls": [
+      "https://diamondsalon.co.uk/",
+      "https://www.instagram.com/diamondsalonplymouth"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.390049,
+    "lng": -4.15537,
+    "facebook": "https://www.facebook.com/diamondsalon.co.uk"
+  },
+  {
+    "id": "aesthetic-and-laser-clinic-plymouth",
+    "name": "Aesthetic And Laser Clinic",
+    "area": "plymouth",
+    "address": "134 North Hill, Plymouth PL4 8LA",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.aestheticlaser.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1752 252544",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.aestheticlaser.co.uk/",
+      "https://www.instagram.com/aestheticandlaserplymouth"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.379807,
+    "lng": -4.13343,
+    "facebook": "https://www.facebook.com/AestheticandLaserPlymouth"
+  },
+  {
+    "id": "rebeccas-warwick-avenue-plymouth",
+    "name": "Rebeccas Warwick Avenue",
+    "area": "plymouth",
+    "address": "76-78 Warwick Avenue, Plymouth PL5 4BG",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://rebeccas.book.app/",
+    "bookingUrl": "https://www.ovatu.com?source=bookapp-site&business=rebecca-s",
+    "bookingPlatform": "ovatu",
+    "phone": "+44 1752 770773",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://rebeccas.book.app/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.415054,
+    "lng": -4.143788,
+    "facebook": "https://www.facebook.com/379414579123793",
+    "embed": true
+  },
+  {
+    "id": "gaia-spa-boringdon-plymouth",
+    "name": "Gaia Spa Boringdon",
+    "area": "plymouth",
+    "address": "Boringdon Hall Hotel, Hill, Colebrook Road, Plymouth PL7 4DP",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.gaiaboringdon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1752 344455",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Naturally GAIA Facial 45 minutes",
+        "amount": 110,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "GAIA Jade Facial 60 minutes",
+        "amount": 125,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Equilibrium Crystal Facial 60 minutes",
+        "amount": 135,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://gaiaboringdon.co.uk/treatments/facials/",
+    "sourceUrls": [
+      "https://gaiaboringdon.co.uk/",
+      "https://www.instagram.com/GaiaBoringdon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.401924,
+    "lng": -4.056729,
+    "facebook": "https://www.facebook.com/GaiaBoringdon"
+  },
+  {
+    "id": "beautique-secrets-plymouth",
+    "name": "Beautique Secrets",
+    "area": "plymouth",
+    "address": "3 Radford Park Road, Lower Ground Floor, Plymouth PL9 9DG",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "https://beautiquesecrets.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7800 768639",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "40 min Pamper Facial",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "60 min Pamper Facial inc Hot Towel",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautiquesecrets.com/facials/",
+    "sourceUrls": [
+      "https://beautiquesecrets.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.359383,
+    "lng": -4.094305,
+    "facebook": "https://www.facebook.com/1128838120323669"
+  },
+  {
+    "id": "beyond-beauty-plymouth",
+    "name": "Beyond Beauty",
+    "area": "plymouth",
+    "address": "48 Notte Street, Plymouth PL1 2AG",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.plymouthbeautysalon.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/beyond-beauty-jdspagux/all-offer?share=true&pId=2786569",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1752 261662",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.plymouthbeautysalon.co.uk/",
+      "https://www.instagram.com/beyondbeauty48"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.368359,
+    "lng": -4.139143,
+    "facebook": "https://www.facebook.com/bbplymouth",
+    "embed": false
+  },
+  {
+    "id": "brow-envy-plymouth",
+    "name": "Brow Envy Plymouth",
+    "area": "plymouth",
+    "address": "6 Hobart Street, Plymouth PL1 3DG",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://browenvyplymouth.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1752 228777",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.browenvyplymouth.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.368462,
+    "lng": -4.155015,
+    "facebook": "https://www.facebook.com/1533599203534989"
+  },
+  {
+    "id": "revive-beauty-plymouth",
+    "name": "Revive Beauty",
+    "area": "plymouth",
+    "address": "Venture House, 19 Tavistock Road, Plymouth PL6 7BB",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "http://www.revivebeauty.net/",
+    "bookingUrl": "https://bookings.gettimely.com/revive14/book",
+    "bookingPlatform": "timely",
+    "phone": "+44 1752 766487",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.revivebeauty.net/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.438759,
+    "lng": -4.108541,
+    "facebook": "https://www.facebook.com/579962209144757",
+    "embed": true
+  },
+  {
+    "id": "arched-aesthetics-plymouth",
+    "name": "Arched Aesthetics",
+    "area": "plymouth",
+    "address": "33 Looe Street, Plymouth PL4 0EA",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.archedaesthetics.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7517 416782",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.archedaesthetics.co.uk/",
+      "https://www.instagram.com/archedaesthetics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.369576,
+    "lng": -4.136586,
+    "facebook": "https://www.facebook.com/archedaestheticsuk"
+  },
+  {
+    "id": "rainbow-nails-plymouth",
+    "name": "Rainbow Nails",
+    "area": "plymouth",
+    "address": "1B Sefton Avenue, Plymouth PL4 7HB",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.rainbownails.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1752 227484",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.rainbownails.co.uk/",
+      "https://www.instagram.com/sophrainbownails"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.38076,
+    "lng": -4.120412,
+    "facebook": "https://www.facebook.com/rainbownailsbysophie"
+  },
+  {
+    "id": "cherish-nail-studio-plymouth",
+    "name": "Cherish Nail Studio",
+    "area": "plymouth",
+    "address": "29 Mayflower Street, Plymouth PL1 1QJ",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.cherishnailextensions.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1752 266038",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "BIAB on real nails",
+        "amount": 28,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://cherishnailextensions.co.uk/price-list",
+    "sourceUrls": [
+      "https://cherishnailextensions.co.uk/",
+      "https://www.instagram.com/cherishnailstudio"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.373295,
+    "lng": -4.141315,
+    "facebook": "https://www.facebook.com/cherishnailstudio"
+  },
+  {
+    "id": "candy-rain-plymouth",
+    "name": "Candy Rain Plymouth",
+    "area": "plymouth",
+    "address": "Quay West Studio, Plymouth PL7 5BH",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://candyrain.book.app/",
+    "bookingUrl": "https://www.ovatu.com?source=bookapp-site&business=candy-rain",
+    "bookingPlatform": "ovatu",
+    "phone": "+44 7572 619112",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://candyrain.book.app/",
+      "https://www.instagram.com/candyrainsalon",
+      "https://www.tiktok.com/@candyrainuk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.397697,
+    "lng": -4.037064,
+    "facebook": "https://www.facebook.com/1479842382305264",
+    "embed": true
+  },
+  {
+    "id": "lomi-lomi-massage-plymouth",
+    "name": "Lomi Lomi Massage",
+    "area": "plymouth",
+    "address": "12 Cumberland Street, Plymouth PL1 4DX",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.lomi-lomi-massage-spa.com/",
+    "bookingUrl": "https://lomilomimassageandspa.setmore.com/pcx2bxddpq",
+    "bookingPlatform": "setmore",
+    "phone": "+44 7902 710033",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lomi-lomi-massage-spa.com/",
+      "https://www.instagram.com/lomi_lomi_massage_spa_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.370163,
+    "lng": -4.174551,
+    "facebook": "https://www.facebook.com/1332529573530825",
+    "embed": true
+  },
+  {
+    "id": "massage-solutions-plymouth",
+    "name": "Massage Solutions",
+    "area": "plymouth",
+    "address": "City Business Park, Somerset Place, Plymouth PL3 4BB",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "http://www.massagesolutions.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7419 821285",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://massagesolutions.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.381603,
+    "lng": -4.161209,
+    "facebook": "https://www.facebook.com/massagesolutionsplymouth"
+  },
+  {
+    "id": "siam-spa-wellness-massage-plymouth",
+    "name": "Siam Spa Wellness & Massage Plymouth",
+    "area": "plymouth",
+    "address": "Flat 1, 5 Devonport Road, Plymouth PL3 4DJ",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.siamspawellnessandmassage.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/siam-spa-wellness-massage-plymouth-fhfm7n7h/services?lid=2575511&eid=4531763&share&pId=2494939",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7816 609491",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.siamspawellnessandmassage.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.381767,
+    "lng": -4.164741,
+    "embed": false
+  }
+]

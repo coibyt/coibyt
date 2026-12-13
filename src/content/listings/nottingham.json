@@ -1,0 +1,2415 @@
+[
+  {
+    "id": "complexions-beauty-centre-nottingham",
+    "name": "Complexions Beauty Centre",
+    "area": "nottingham",
+    "address": "1A Church Drive, Nottingham NG5 6JD",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://complexionsnottingham.co.uk/",
+    "bookingUrl": "https://phorest.com/book/salons/complexions",
+    "bookingPlatform": "phorest",
+    "phone": "+44 115 920 8144",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://complexionsnottingham.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.000996,
+    "lng": -1.138021,
+    "facebook": "https://www.facebook.com/408192292555067",
+    "embed": true
+  },
+  {
+    "id": "emilys-touch-nottingham",
+    "name": "Emily's Touch",
+    "area": "nottingham",
+    "address": "45 Plains Road, Nottingham NG3 5JU",
+    "services": [
+      "massage",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://emilystouch.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 115 960 9080",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "FULL BODY MASSAGE – 55 Mins",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "FULL BODY MASSAGE – 1 hour 25 Mins",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel fingers",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full set of gel nail extensions",
+        "amount": 53,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "JAPANESE MANICURE (30 mins)",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "CACI Hydrating Facial",
+        "amount": 41,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "TIMEXPERT VITAMIN C FACIAL – 1hr",
+        "amount": 89,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://emilystouch.com/price-list/",
+    "sourceUrls": [
+      "https://emilystouch.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.985649,
+    "lng": -1.11959
+  },
+  {
+    "id": "kudos-beauty-nottingham",
+    "name": "Kudos Beauty",
+    "area": "nottingham",
+    "address": "364 Carlton Hill, Nottingham NG4 1JB",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://kudosbeauty.book.app/",
+    "bookingUrl": "https://www.ovatu.com?source=bookapp-site&business=kudos-beauty",
+    "bookingPlatform": "ovatu",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kudosbeauty.book.app/",
+      "https://www.instagram.com/kudosbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.965885,
+    "lng": -1.110768,
+    "facebook": "https://www.facebook.com/kudosbeautycarlton",
+    "embed": true
+  },
+  {
+    "id": "healing-touch-treatment-cabin-nottingham",
+    "name": "Healing Touch Treatment Cabin",
+    "area": "nottingham",
+    "address": "160 Nottingham Road, Nottingham NG16 3GG",
+    "services": [
+      "massage",
+      "nail-salons",
+      "eyelash-extensions",
+      "beauty-salons"
+    ],
+    "website": "https://www.httc-nottingham.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 115 648 5895",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "60 minutes Full body massage",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Nail extensions",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Facial treatments 30 minutes",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Deluxe microneedling 30 minutes",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Royal facial 75 minutes",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.httc-nottingham.co.uk/treatments.html",
+    "sourceUrls": [
+      "https://www.httc-nottingham.co.uk/",
+      "https://www.instagram.com/healingtouch.co"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.01672,
+    "lng": -1.300819,
+    "facebook": "https://www.facebook.com/healingtouchtreatmentcabin"
+  },
+  {
+    "id": "treats-beauty-and-aesthetics-nottingham",
+    "name": "Treats Beauty and Aesthetics",
+    "area": "nottingham",
+    "address": "93C Melton Road, Nottingham NG2 6EN",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "https://www.treatsbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 115 982 2287",
+    "prices": [
+      {
+        "service": "eyelash-extensions",
+        "label": "UV Classic Lashes",
+        "amount": 61,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "UV/LED Hybrid Lashes",
+        "amount": 66,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "UV Russian Lashes",
+        "amount": 71,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.treatsbeauty.com/treatments/lashes/",
+    "sourceUrls": [
+      "https://www.treatsbeauty.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.926933,
+    "lng": -1.129009,
+    "facebook": "https://www.facebook.com/TreatsBeautyandAesthetics/reviews"
+  },
+  {
+    "id": "willow-house-beauty-nottingham",
+    "name": "Willow House Beauty",
+    "area": "nottingham",
+    "address": "3 Holden Gardens, Nottingham NG9 7GX",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.willowhousebeauty.co.uk/",
+    "bookingUrl": "https://willow-house-beauty.square.site/",
+    "bookingPlatform": "square",
+    "phone": "+44 7928 453656",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Full Body Massage (50 Minutes)",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.willowhousebeauty.co.uk/treatment-menu",
+    "sourceUrls": [
+      "https://www.willowhousebeauty.co.uk/",
+      "https://www.instagram.com/willowhousebeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.925106,
+    "lng": -1.268318,
+    "facebook": "https://www.facebook.com/willowhousebeauty",
+    "embed": true
+  },
+  {
+    "id": "monas-beauty-bar-nottingham",
+    "name": "Mona's Beauty Bar",
+    "area": "nottingham",
+    "address": "26 Long Row W, Market Street, Nottingham NG1 2DR",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions"
+    ],
+    "website": "https://www.monasbeauty.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 115 941 3654",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel Nails",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB Gel Nails",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB Gel Nail Extensions",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.monasbeauty.co.uk/nail-extensions/",
+    "sourceUrls": [
+      "https://www.monasbeauty.co.uk/",
+      "https://www.instagram.com/monas.beauty.bar"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.953743,
+    "lng": -1.149767,
+    "facebook": "https://www.facebook.com/MonasBeautyBar"
+  },
+  {
+    "id": "synergy-beauty-nottingham",
+    "name": "Synergy Beauty",
+    "area": "nottingham",
+    "address": "29A Long Acre, Nottingham NG13 8AF",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.synergybeauty.co.uk/",
+    "bookingUrl": "https://www.phorest.com/salon/synergybeautynottinghamltd",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1949 831633",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.synergybeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.951382,
+    "lng": -0.953996,
+    "facebook": "https://www.facebook.com/1469654263285529",
+    "embed": true
+  },
+  {
+    "id": "euphoria-nottingham",
+    "name": "Euphoria",
+    "area": "nottingham",
+    "address": "4 Stoney Street, Nottingham NG9 2LA",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.euphoria.org.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 115 922 0304",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning (standard) 45 mins",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning (deluxe) 60 mins",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Pro Microneedling 75 mins",
+        "amount": 130,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.euphoria.org.uk/services/facials/",
+    "sourceUrls": [
+      "https://www.euphoria.org.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.928318,
+    "lng": -1.214318,
+    "facebook": "https://www.facebook.com/182222575152065"
+  },
+  {
+    "id": "urban-escape-nottingham",
+    "name": "Urban Escape",
+    "area": "nottingham",
+    "address": "Wollaton Street, Nottingham NG1 5RH",
+    "services": [
+      "massage",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://urbanescape-nottingham.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 115 958 6323",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "INNER CALM MASSAGE (60 minutes)",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "POSITIVITY MASSAGE (60 minutes)",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "ESPA FITNESS MASSAGE (60 minutes)",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "EXPRESS MANICURE (30 minutes)",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "INNER BEAUTY FACIAL (60 minutes)",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://urbanescape-nottingham.co.uk/spa/treatments/",
+    "sourceUrls": [
+      "https://urbanescape-nottingham.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.955463,
+    "lng": -1.156726,
+    "facebook": "https://www.facebook.com/124203121013757"
+  },
+  {
+    "id": "stylish-nottingham",
+    "name": "Stylish",
+    "area": "nottingham",
+    "address": "181 Loughborough Road, Nottingham NG2 7JR",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "barbers",
+      "beauty-salons"
+    ],
+    "website": "https://www.stylishstrands.com/",
+    "bookingUrl": "https://www.treatwell.co.uk/place/stylish-strands-hair-design-by-fj/",
+    "bookingPlatform": "treatwell",
+    "phone": "+44 115 981 1798",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash & Cut",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash, cut & Finish (short)",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash, cut & Finish (mid-length)",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Dry Cut",
+        "amount": 19,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://stylishstrands.com/about-us/price-list/",
+    "sourceUrls": [
+      "https://stylishstrands.com/",
+      "https://www.instagram.com/stylishstrands_hair_and_beauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.923447,
+    "lng": -1.135945,
+    "facebook": "https://www.facebook.com/stylishstrandsWB",
+    "embed": false
+  },
+  {
+    "id": "adjust-massage-nottingham",
+    "name": "Adjust Massage",
+    "area": "nottingham",
+    "address": "113 Trent Boulevard, Nottingham NG2 5BN",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.adjustmassage.co.uk/clinics/west-bridgford",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 115 837 3553",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Back Massage 45 mins",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep Tissue / Remedial Massage 45 mins",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Sports Massage 45 mins",
+        "amount": 48,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.adjustmassage.co.uk/prices",
+    "sourceUrls": [
+      "https://www.adjustmassage.co.uk/clinics/nottingham/west-bridgford"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.938507,
+    "lng": -1.119364,
+    "facebook": "https://www.facebook.com/forecastdesignstudio"
+  },
+  {
+    "id": "the-body-project-nottingham",
+    "name": "The Body Project",
+    "area": "nottingham",
+    "address": "54A Valley Road, Nottingham NG2 6HT",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.thebodyproject.net/",
+    "bookingUrl": "https://clients.mindbodyonline.com/connect/appbutton?siteID=473621",
+    "bookingPlatform": "mindbody",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thebodyproject.net/",
+      "https://www.instagram.com/thebodyprojectnottingham"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.919712,
+    "lng": -1.109898,
+    "facebook": "https://www.facebook.com/thebodyproj",
+    "embed": false
+  },
+  {
+    "id": "the-wellbeing-studio-nottingham",
+    "name": "The Wellbeing Studio",
+    "area": "nottingham",
+    "address": "51 Portland Road, Nottingham NG15 7SL",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://thewellbeingstudio.net/",
+    "bookingUrl": "https://ovatu.com/sites/the-wellbeing-studio/20462",
+    "bookingPlatform": "ovatu",
+    "phone": "+44 7936 027051",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Eve Taylor - Revitalising Spring Facial",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Eve Taylor - Intensive Prescriptive Facial",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Eve Taylor - Essential Facial",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thewellbeingstudio.net/facials",
+    "sourceUrls": [
+      "https://thewellbeingstudio.net/",
+      "https://www.instagram.com/thewellbeingstudiouk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.035412,
+    "lng": -1.198695,
+    "facebook": "https://www.facebook.com/545680335883899",
+    "embed": true
+  },
+  {
+    "id": "adjust-massage-nottingham-2",
+    "name": "Adjust Massage",
+    "area": "nottingham",
+    "address": "48 Wollaton Road, Beeston, Nottingham NG9 2NR",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.adjustmassage.co.uk/clinics/beeston",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 115 969 9926",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Back Massage 45 mins",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep Tissue / Remedial Massage 45 mins",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Sports Massage 45 mins",
+        "amount": 48,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.adjustmassage.co.uk/prices",
+    "sourceUrls": [
+      "https://www.adjustmassage.co.uk/clinics/nottingham/beeston"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.927724,
+    "lng": -1.216066,
+    "approx": true,
+    "facebook": "https://www.facebook.com/forecastdesignstudio"
+  },
+  {
+    "id": "mse-sports-and-remedial-massage-nottingham",
+    "name": "MSE Sports and Remedial Massage",
+    "area": "nottingham",
+    "address": "Annexe, 38 Thackeray's Lane, Nottingham NG5 4HQ",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.msesportsmassage.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7777 509299",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Sports Massage for Injury (60 Mins)",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.msesportsmassage.co.uk/injury-treatments",
+    "sourceUrls": [
+      "https://www.msesportsmassage.co.uk/",
+      "https://www.instagram.com/mse_sports_massage"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.992165,
+    "lng": -1.134412,
+    "facebook": "https://www.facebook.com/msesportsmassage"
+  },
+  {
+    "id": "blend-barbers-nottingham",
+    "name": "Blend Barbers",
+    "area": "nottingham",
+    "address": "154 Derby Road, Nottingham NG9 7AY",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://blendbarbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Skin Fade / Taper Fade",
+        "amount": 17,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.blendbarbers.co.uk/",
+    "sourceUrls": [
+      "https://www.blendbarbers.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.926109,
+    "lng": -1.280326
+  },
+  {
+    "id": "ted-barber-nottingham",
+    "name": "Ted Barber",
+    "area": "nottingham",
+    "address": "87 Derby Road, Nottingham NG1 5BB",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.tedbarber.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 115 841 1973",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircut",
+        "amount": 16,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin/Zero Fade",
+        "amount": 17,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.tedbarber.com/",
+    "sourceUrls": [
+      "https://www.tedbarber.com/",
+      "https://www.instagram.com/ted.barber.nottingham",
+      "https://www.tiktok.com/@tedbarber87"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.955605,
+    "lng": -1.16092,
+    "facebook": "https://www.facebook.com/tedbarbergrooming"
+  },
+  {
+    "id": "hairport-barbershop-nottingham",
+    "name": "Hairport Barbershop",
+    "area": "nottingham",
+    "address": "18 Hurts Yard, Nottingham NG1 6JD",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.hairportbarbershop.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 115 941 7140",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircut (including skin fades)",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hairportbarbershop.co.uk/",
+    "sourceUrls": [
+      "https://www.hairportbarbershop.co.uk/",
+      "https://www.instagram.com/hairport.barbershop"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.954433,
+    "lng": -1.152425,
+    "facebook": "https://www.facebook.com/hairportnottingham"
+  },
+  {
+    "id": "goat-barbers-nottingham",
+    "name": "GOAT Barbers",
+    "area": "nottingham",
+    "address": "77 Upper Parliament Street, Nottingham NG1 6LD",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.goatbarbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 115 784 4423",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 18.5,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Haircut",
+        "amount": 17,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.goatbarbers.co.uk/",
+    "sourceUrls": [
+      "https://www.goatbarbers.co.uk/",
+      "https://www.tiktok.com/@goatbarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.954712,
+    "lng": -1.152853,
+    "facebook": "https://www.facebook.com/112439632556957"
+  },
+  {
+    "id": "levis-barbershop-nottingham",
+    "name": "Levi's Barbershop",
+    "area": "nottingham",
+    "address": "120 Chilwell Road, Nottingham NG9 1ES",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://levisbarbershop.com/",
+    "bookingUrl": "https://nearcut.com/features",
+    "bookingPlatform": "nearcut",
+    "phone": "+44 7885 239226",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.levisbarbershop.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.922768,
+    "lng": -1.220281,
+    "facebook": "https://www.facebook.com/pg/LevisBarbershop",
+    "embed": false
+  },
+  {
+    "id": "solo-men-grooming-salon-nottingham",
+    "name": "SOLO Men Grooming Salon",
+    "area": "nottingham",
+    "address": "6 Wollaton Road, Nottingham NG9 2NR",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.solomengroomingsalon.co.uk/",
+    "bookingUrl": "https://www.fresha.com/a/solomengroomingsalon-beeston-united-kingdom-6-wollaton-road-zumv9s8a/booking",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7918 137844",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.solomengroomingsalon.co.uk/",
+      "https://www.instagram.com/solomengrooming"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.927334,
+    "lng": -1.215696,
+    "facebook": "https://www.facebook.com/solomengroomingsalon",
+    "embed": false
+  },
+  {
+    "id": "raw-image-barber-studio-nottingham",
+    "name": "Raw Image Barber Studio",
+    "area": "nottingham",
+    "address": "199 Station Road, Nottingham NG16 4AF",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://raw-image.co.uk/",
+    "bookingUrl": "https://booksy.com/en-gb/104353_raw-image-barber-studio_barber_45886_langley-mill?do=invite&_branch_match_id=1222169758109114581&utm_medium=merchant_customer_invite&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXT07J0UvKz88urtRLzs%2FVd%2FTPcCwxTwxxqkwCAIrgpGEiAAAA",
+    "bookingPlatform": "booksy",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://Raw-image.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.01955,
+    "lng": -1.328646,
+    "facebook": "https://www.facebook.com/116395534736604",
+    "embed": false
+  },
+  {
+    "id": "raw-cutz-nottingham",
+    "name": "Raw Cutz",
+    "area": "nottingham",
+    "address": "15 Mansfield Road, Nottingham NG1 3FB",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.rawcutzbarber.co.uk/",
+    "bookingUrl": "https://nearcut.com",
+    "bookingPlatform": "nearcut",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.rawcutzbarber.co.uk/",
+      "https://www.instagram.com/raw_cutz"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.958096,
+    "lng": -1.149166,
+    "facebook": "https://www.facebook.com/Raw-Cutz-905060272912270",
+    "embed": false
+  },
+  {
+    "id": "kh-barber-nottingham",
+    "name": "KH Barber",
+    "area": "nottingham",
+    "address": "63 Market Place, Nottingham NG10 1JQ",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://khbarbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 115 973 2409",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Gents Cut",
+        "amount": 10,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://khbarbers.co.uk/",
+    "sourceUrls": [
+      "https://khbarbers.co.uk/",
+      "https://www.instagram.com/khbarber_long_eaton"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.899025,
+    "lng": -1.271539,
+    "facebook": "https://www.facebook.com/KH-Barbers-106586305316016"
+  },
+  {
+    "id": "no-9-mens-hair-nottingham",
+    "name": "No.9 Mens Hair",
+    "area": "nottingham",
+    "address": "9 Radcliffe Road, Nottingham NG2 5FF",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.no9menshair.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Gents Haircut",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Gents Skin Fade",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://no9menshair.co.uk/",
+    "sourceUrls": [
+      "https://no9menshair.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.937664,
+    "lng": -1.13386
+  },
+  {
+    "id": "blade-barbers-nottingham",
+    "name": "Blade Barbers",
+    "area": "nottingham",
+    "address": "353 Westdale Lane, Nottingham NG3 6EW",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.bladebarber.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 115 960 5935",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Men's Haircut",
+        "amount": 14,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Men’s Clippers Cut",
+        "amount": 12,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.bladebarber.co.uk",
+    "sourceUrls": [
+      "https://www.bladebarber.co.uk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.981544,
+    "lng": -1.107595,
+    "facebook": "https://www.facebook.com/Blade-Barbers-Westdale-Lane-110457527384372"
+  },
+  {
+    "id": "occult-barbershop-nottingham",
+    "name": "Occult Barbershop",
+    "area": "nottingham",
+    "address": "Humber Road, Nottingham NG9 2ET",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.occultbarbershop.co.uk/",
+    "bookingUrl": "https://nearcut.com",
+    "bookingPlatform": "nearcut",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.occultbarbershop.co.uk/",
+      "https://www.instagram.com/occultbarbershop",
+      "https://www.tiktok.com/@occultbarbershop"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.927528,
+    "lng": -1.204334,
+    "facebook": "https://www.facebook.com/674313639104708",
+    "embed": false
+  },
+  {
+    "id": "heart-nails-spa-nottingham",
+    "name": "Heart Nails & Spa",
+    "area": "nottingham",
+    "address": "18 Albert Street, Nottingham NG1 7DA",
+    "services": [
+      "nail-salons",
+      "hairdressers",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://heart-nails-spa-nottingham.web.app/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 115 958 3632",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Fullset with Color Powder 45 mins",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Full Set with Shellac 1 hr",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Full Set with Shellac 45 mins",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://heart-nails-spa-nottingham.web.app/services/",
+    "sourceUrls": [
+      "https://heart-nails-spa-nottingham.web.app/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.95187,
+    "lng": -1.149249
+  },
+  {
+    "id": "dk-nails-nottingham",
+    "name": "DK Nails",
+    "area": "nottingham",
+    "address": "2a Bath Street, Nottingham NG1 1DF",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.dknails.co.uk/",
+    "bookingUrl": "https://booking.setmore.com/scheduleappointment/e9f6b6fbaeae1cbb729c43bcd89ecf1d485a1d92",
+    "bookingPlatform": "setmore",
+    "phone": "+44 7712 134039",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Acrylic",
+        "amount": 30,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://Www.dknails.co.uk/treatments.html",
+    "sourceUrls": [
+      "http://Www.dknails.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.954041,
+    "lng": -1.136703,
+    "facebook": "https://www.facebook.com/dknailsbar",
+    "embed": true
+  },
+  {
+    "id": "inspire-hair-nails-beauty-nottingham",
+    "name": "Inspire Hair Nails & Beauty",
+    "area": "nottingham",
+    "address": "20 Plains Road, Nottingham NG3 5LF",
+    "services": [
+      "nail-salons",
+      "eyelash-extensions",
+      "hairdressers",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.inspirehairnailsbeauty.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/inspire-hair-rwpb3w4h/all-offer?pId=781826",
+    "bookingPlatform": "fresha",
+    "phone": "+44 115 919 2325",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full Set Nail Extensions",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish Fingers",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry Short Hair",
+        "amount": 28,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Short but Sweet Facial",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Rejuvenating Facial",
+        "amount": 61,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://inspirehairnailsbeauty.co.uk/",
+    "sourceUrls": [
+      "https://inspirehairnailsbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.986877,
+    "lng": -1.117002,
+    "facebook": "https://www.facebook.com/259487537756631",
+    "embed": false
+  },
+  {
+    "id": "unique-nails-beauty-nottingham",
+    "name": "Unique Nails & Beauty",
+    "area": "nottingham",
+    "address": "12 Lincoln Street, Nottingham NG1 3DJ",
+    "services": [
+      "nail-salons",
+      "eyelash-extensions",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://uniquenails.uk/",
+    "bookingUrl": "https://appbooking.vdit.co.uk/Beauty/FindService/?cid=20210319153205232742",
+    "bookingPlatform": "other",
+    "phone": "+44 115 924 3322",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel polish application",
+        "amount": 15,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://uniquenails.uk/little-darling/",
+    "sourceUrls": [
+      "https://uniquenails.uk/",
+      "https://www.instagram.com/uniquenails.notts",
+      "https://www.tiktok.com/@uniquenails.notts"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.954395,
+    "lng": -1.146806,
+    "facebook": "https://www.facebook.com/uniquenails.notts",
+    "embed": true
+  },
+  {
+    "id": "ck-nails-nottingham",
+    "name": "CK Nails Nottingham",
+    "area": "nottingham",
+    "address": "29 High Road, Nottingham NG9 4AF",
+    "services": [
+      "nail-salons",
+      "hairdressers"
+    ],
+    "website": "https://cknailsnottingham.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 115 919 2507",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full set - Acrylic Nails with Gel Polish",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full set - Colour Powder",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Overlays with Gel Colour",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://cknailsnottingham.co.uk/Service/Index",
+    "sourceUrls": [
+      "https://cknailsnottingham.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.922031,
+    "lng": -1.221244,
+    "facebook": "https://www.facebook.com/102779578342064"
+  },
+  {
+    "id": "luxury-nails-beauty-lounge-nottingham",
+    "name": "Luxury Nails&Beauty Lounge",
+    "area": "nottingham",
+    "address": "10a St Bartholomews Road, Nottingham NG3 3EG",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.luxurynailsnotts.com/",
+    "bookingUrl": "https://bookings.gettimely.com/luxurynailsbeautylounge/bb/book",
+    "bookingPlatform": "timely",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.luxurynailsnotts.com/",
+      "https://www.instagram.com/luxurynailsandbeautylounge"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.965096,
+    "lng": -1.12964,
+    "facebook": "https://www.facebook.com/LuxurynailsandbeautyLounge",
+    "embed": true
+  },
+  {
+    "id": "chloe-nail-spa-nottingham",
+    "name": "Chloe Nail Spa",
+    "area": "nottingham",
+    "address": "8 Thurland Street, Nottingham NG1 3DR",
+    "services": [
+      "nail-salons",
+      "eyelash-extensions",
+      "beauty-salons"
+    ],
+    "website": "https://chloenails.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "BIAB on nail extensions, colour finish",
+        "amount": 33,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://chloenails.co.uk/biab-nails/",
+    "sourceUrls": [
+      "https://chloenails.co.uk/",
+      "https://www.instagram.com/nailspachloe"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.953911,
+    "lng": -1.146442,
+    "facebook": "https://www.facebook.com/Chloenailnottingham"
+  },
+  {
+    "id": "berry-nails-nottingham",
+    "name": "Berry Nails",
+    "area": "nottingham",
+    "address": "80 Derby Road, Nottingham NG9 7AB",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://berrynails80.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7777 393967",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full Set Acrylic",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure With Gel Colour",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder Gel On Extension",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://berrynails80.co.uk/",
+    "sourceUrls": [
+      "https://berrynails80.co.uk/",
+      "https://www.instagram.com/berry_nails67"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.928009,
+    "lng": -1.278306,
+    "facebook": "https://www.facebook.com/profile.php?id=61573560897118"
+  },
+  {
+    "id": "marble-hair-salon-nails-beauty-nottingham",
+    "name": "Marble Hair Salon, Nails & Beauty",
+    "area": "nottingham",
+    "address": "25 Clayfield Close, Nottingham NG6 8DG",
+    "services": [
+      "nail-salons",
+      "eyelash-extensions",
+      "hairdressers",
+      "beauty-salons"
+    ],
+    "website": "https://marblehair.webnode.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7507 779974",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Half Highlights",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://marblehair.webnode.page/hair-pricelist/",
+    "sourceUrls": [
+      "https://marblehair.webnode.page/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.996788,
+    "lng": -1.203658
+  },
+  {
+    "id": "radcliffe-nail-spa-nottingham",
+    "name": "Radcliffe Nail & Spa",
+    "area": "nottingham",
+    "address": "11 Shelford Road, Nottingham NG12 2AE",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://radcliffenailandspa.co.uk/",
+    "bookingUrl": "https://appbooking.vdit.co.uk/Beauty/FindService/?cid=20250722131703639636",
+    "bookingPlatform": "other",
+    "phone": "+44 7438 138510",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://radcliffenailandspa.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.947239,
+    "lng": -1.039844,
+    "facebook": "https://www.facebook.com/profile.php?id=61578161321705",
+    "embed": true
+  },
+  {
+    "id": "vince-nails-spa-nottingham",
+    "name": "Vince Nails Spa",
+    "area": "nottingham",
+    "address": "31a Plains Road, Nottingham NG3 5JU",
+    "services": [
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://vincenailsspa.co.uk/",
+    "bookingUrl": "https://vincenailsspa25.setmore.com",
+    "bookingPlatform": "setmore",
+    "phone": "+44 115 784 3826",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://vincenailsspa.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.984947,
+    "lng": -1.120807,
+    "facebook": "https://www.facebook.com/903962986124726",
+    "embed": true
+  },
+  {
+    "id": "first-class-nails-and-pedicure-nottingham",
+    "name": "First Class Nails and Pedicure",
+    "area": "nottingham",
+    "address": "108 Front Street, Nottingham NG5 7EG",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://vnailsspa.co.uk/",
+    "bookingUrl": "https://vnails-spa.setmore.com/",
+    "bookingPlatform": "setmore",
+    "phone": "+44 115 920 5611",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://vnailsspa.co.uk/",
+      "https://www.instagram.com/vnailsandspaarnold"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.00457,
+    "lng": -1.127109,
+    "facebook": "https://www.facebook.com/VNailsSpa.Arnold",
+    "embed": true
+  },
+  {
+    "id": "hp-nails-spa-nottingham",
+    "name": "HP Nails & Spa",
+    "area": "nottingham",
+    "address": "360 Aspley Lane, Nottingham NG8 5GB",
+    "services": [
+      "nail-salons",
+      "hairdressers",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://hpnailsnottingham.web.app/services/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "BIAB buider gel Fullset 35 mins",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB buider gel Fullset with Shellac 45 mins",
+        "amount": 33,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hpnailsnottingham.web.app/services/",
+    "sourceUrls": [
+      "https://hpnailsnottingham.web.app/services/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.971039,
+    "lng": -1.19744,
+    "facebook": "https://www.facebook.com/831531893385008"
+  },
+  {
+    "id": "bliss-hairdressing-nottingham",
+    "name": "Bliss Hairdressing",
+    "area": "nottingham",
+    "address": "658 Mansfield Road, Nottingham NG5 2GA",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.blisshair.com",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=bf8c7a69-6960-43fe-a320-6737ec61a02c&tab=book&showSalons=1",
+    "bookingPlatform": "other",
+    "phone": "+44 115 962 6232",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & blow dry",
+        "amount": 31,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Buzz cut",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow dry / up do",
+        "amount": 27,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.blisshair.com/price-lists/",
+    "sourceUrls": [
+      "https://www.blisshair.com/",
+      "https://www.instagram.com/blisshairdressing",
+      "https://www.tiktok.com/@blisshairdressing"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.98304,
+    "lng": -1.144692,
+    "facebook": "https://www.facebook.com/profile.php?id=61555005644144",
+    "embed": false
+  },
+  {
+    "id": "pineapple-hair-beauty-nottingham",
+    "name": "Pineapple Hair & Beauty",
+    "area": "nottingham",
+    "address": "153 Watnall Road, Nottingham NG15 7NG",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.pineapplehairbeauty.com/",
+    "bookingUrl": "https://pineapplehairbeauty.setmore.com/",
+    "bookingPlatform": "setmore",
+    "phone": "+44 115 963 7171",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & style",
+        "amount": 18.5,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Colour",
+        "amount": 28,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Express colour services",
+        "amount": 75,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.pineapplehairbeauty.com/menu",
+    "sourceUrls": [
+      "https://www.pineapplehairbeauty.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.033089,
+    "lng": -1.207993,
+    "facebook": "https://www.facebook.com/pineapplehairbeauty",
+    "embed": true
+  },
+  {
+    "id": "no-4-west-bridgford-nottingham",
+    "name": "No.4 West Bridgford",
+    "area": "nottingham",
+    "address": "4 Tudor Square, Nottingham NG2 6BT",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.no4.hair/",
+    "bookingUrl": "https://www.fresha.com/en-GB/a/no-4-west-bridgford-west-bridgford-4-tudor-square-next-to-emm-dee-stores-lx996ere/booking?menu=true&pId=1225027&dppub=true&cartId=c06dc641-a067-48ac-83f8-fd7e8464bedf",
+    "bookingPlatform": "fresha",
+    "phone": "+44 115 646 3818",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://no4.hair/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.931332,
+    "lng": -1.125495,
+    "embed": false
+  },
+  {
+    "id": "kh-hair-west-bridgford-nottingham",
+    "name": "KH Hair West Bridgford",
+    "area": "nottingham",
+    "address": "14 Central Avenue, Nottingham NG2 5GR",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.khhair-westbridgford.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=f54a9bef-9580-40f6-a019-5d67a1255890&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 115 945 5235",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle & Blow Dry",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry – short",
+        "amount": 34,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://khhair-westbridgford.co.uk/pricing/",
+    "sourceUrls": [
+      "https://khhair-westbridgford.co.uk/",
+      "https://www.instagram.com/khhair_westbridgford"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.93219,
+    "lng": -1.12709,
+    "facebook": "https://www.facebook.com/KHHairWestBridgford",
+    "embed": false
+  },
+  {
+    "id": "the-park-hair-studio-nottingham",
+    "name": "The Park Hair Studio",
+    "area": "nottingham",
+    "address": "154 Russell Drive, Nottingham NG8 2BE",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://theparkhair.com/",
+    "bookingUrl": "https://v2-book.getslick.com/salon/5219",
+    "bookingPlatform": "slick",
+    "phone": "+44 115 837 0905",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.theparkhair.com/",
+      "https://www.instagram.com/theparkhairstudio"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.955341,
+    "lng": -1.222572,
+    "facebook": "https://www.facebook.com/Twenty10hair",
+    "embed": true
+  },
+  {
+    "id": "all-hair-and-beauty-salon-nottingham",
+    "name": "All Hair And Beauty Salon",
+    "area": "nottingham",
+    "address": "26 Peveril Street, Nottingham NG7 4AL",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.allhairandbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash & Blowdry",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Colour",
+        "amount": 35,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://allhairandbeauty.com/services",
+    "sourceUrls": [
+      "https://allhairandbeauty.com/",
+      "https://www.instagram.com/allhairandbeauty",
+      "https://www.tiktok.com/@allhairandbeautysalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.959972,
+    "lng": -1.16814
+  },
+  {
+    "id": "hairworks-nottingham",
+    "name": "Hairworks",
+    "area": "nottingham",
+    "address": "395 Tamworth Road, Nottingham NG10 3JP",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://hairworkslongeaton.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 115 973 3729",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash & Restyle",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blowdry",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blowdry with straightening",
+        "amount": 17,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hairworkslongeaton.co.uk/price-list/",
+    "sourceUrls": [
+      "https://hairworkslongeaton.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.886471,
+    "lng": -1.283827,
+    "facebook": "https://www.facebook.com/198320533860880"
+  },
+  {
+    "id": "fusion-hair-beauty-nottingham",
+    "name": "Fusion Hair & Beauty",
+    "area": "nottingham",
+    "address": "358 Aspley Lane, Nottingham NG8 5GB",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://www.fusionsalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 115 929 6609",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash and Blow dry",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash, Blow Dry & Trim",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Dry Cut",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Dry Cut",
+        "amount": 25,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.fusionsalon.co.uk/kids-price-list",
+    "sourceUrls": [
+      "https://www.fusionsalon.co.uk/",
+      "https://www.instagram.com/fusion.hairandbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.970856,
+    "lng": -1.197558,
+    "facebook": "https://www.facebook.com/chantybs"
+  },
+  {
+    "id": "simply-hair-beauty-lounge-nottingham",
+    "name": "Simply Hair & Beauty Lounge",
+    "area": "nottingham",
+    "address": "263 Derby Road, Nottingham NG9 3JA",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://simplyhairandbeautyloungecouk.squarespace.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 115 939 3797",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel Manicure",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "New Set of Acrylic nails",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB hard gel overlay",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://simplyhairandbeautyloungecouk.squarespace.com/beauty",
+    "sourceUrls": [
+      "https://simplyhairandbeautyloungecouk.squarespace.com/",
+      "https://www.instagram.com/simplyhairandbeautylounge"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.934139,
+    "lng": -1.256557,
+    "facebook": "https://www.facebook.com/simplyhairandbeautylounge"
+  },
+  {
+    "id": "keirl-hairdressing-nottingham",
+    "name": "Keirl Hairdressing",
+    "area": "nottingham",
+    "address": "1a Exchange Road, Nottingham NG2 6BX",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.keirlhairdressing.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 115 981 8762",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash, Cut and Blow dry",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash, Cut and Blow dry (long/ thick hair/Restyle)",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Dry cut",
+        "amount": 42,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://keirlhairdressing.com/our-services/",
+    "sourceUrls": [
+      "https://keirlhairdressing.com/",
+      "https://www.instagram.com/keirl_hairdressing"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.930786,
+    "lng": -1.126322,
+    "facebook": "https://www.facebook.com/keirlhairdressing"
+  },
+  {
+    "id": "the-venu-hair-studio-nottingham",
+    "name": "The Venu Hair Studio",
+    "area": "nottingham",
+    "address": "178 St Albans Road, Nottingham NG5 6GW",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.thevenuhairstudio.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 115 962 6677",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash Cut & Finish",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Dry Cut",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 30,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.thevenuhairstudio.com/price-list/",
+    "sourceUrls": [
+      "https://www.thevenuhairstudio.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.003117,
+    "lng": -1.13883,
+    "facebook": "https://www.facebook.com/venuhairandbeauty"
+  },
+  {
+    "id": "jacks-buckley-nottingham",
+    "name": "Jacks & Buckley",
+    "area": "nottingham",
+    "address": "12 Castle Gate, Nottingham NG1 7AS",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "barbers",
+      "beauty-salons",
+      "massage",
+      "makeup-artists"
+    ],
+    "website": "https://www.jacksandbuckley.com/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=bd472efb-1648-4efb-b7f3-9dff24f103aa&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 115 950 1700",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash & blowdry",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Camo colour & cut",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full head colour",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Men's cut",
+        "amount": 18,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://jacksandbuckley.com/hair-prices/",
+    "sourceUrls": [
+      "https://jacksandbuckley.com/",
+      "https://www.instagram.com/jacksandbuckley"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.951347,
+    "lng": -1.149983,
+    "facebook": "https://www.facebook.com/JacksandBuckley",
+    "embed": false
+  },
+  {
+    "id": "super-tress-hair-extensions-nottingham",
+    "name": "Super Tress Hair Extensions",
+    "area": "nottingham",
+    "address": "378 Radford Road, Nottingham NG7 5GQ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://supertress-hairextensions.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 115 837 6336",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash/cut/dry",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Half head highlights/Low lights",
+        "amount": 50,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.supertress-hairextensions.com/prices/",
+    "sourceUrls": [
+      "http://www.supertress-hairextensions.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.970829,
+    "lng": -1.174264,
+    "facebook": "https://www.facebook.com/pages/Super-Tress-Hair-Extensions/628528683948289"
+  },
+  {
+    "id": "individuals-hair-design-nottingham",
+    "name": "Individuals Hair Design",
+    "area": "nottingham",
+    "address": "38 Gordon Road, Nottingham NG2 5LN",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.individualshair.com/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=eb4102f0-07ed-4163-bde2-f3ab90e48523&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 115 981 3028",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash Cut and Finish",
+        "amount": 49.5,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry short - medium",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry medium - long",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://individualshair.com/prices/",
+    "sourceUrls": [
+      "https://individualshair.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.929359,
+    "lng": -1.125465,
+    "facebook": "https://www.facebook.com/156787591014226",
+    "embed": false
+  },
+  {
+    "id": "wallis-and-goodrich-hairdressing-nottingham",
+    "name": "Wallis and Goodrich Hairdressing",
+    "area": "nottingham",
+    "address": "1 Standhill Road, Nottingham NG4 1JL",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://www.wallisandgoodrich.squarespace.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 115 987 6595",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow-dry",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Technical/creative colouring",
+        "amount": 60,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://wallisandgoodrich.squarespace.com/prices",
+    "sourceUrls": [
+      "http://wallisandgoodrich.squarespace.com/",
+      "https://www.instagram.com/wallisandgoodrichhair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.965977,
+    "lng": -1.111543,
+    "facebook": "https://www.facebook.com/200676336614263"
+  },
+  {
+    "id": "sutherland-barnett-hairdressing-colour-salon-nottingham",
+    "name": "Sutherland & Barnett Hairdressing & Colour Salon",
+    "area": "nottingham",
+    "address": "7 Fletcher Gate, Nottingham NG1 1QQ",
+    "services": [
+      "hairdressers",
+      "barbers",
+      "beauty-salons",
+      "makeup-artists"
+    ],
+    "website": "https://www.sutherlandbarnett.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=0fc7777f-ad6c-41cd-a8d9-98c5ce6c3e02&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 115 950 7341",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "All-over colour, rich and true to tone",
+        "amount": 64,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 19,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://sutherlandbarnett.co.uk/pages/colour",
+    "sourceUrls": [
+      "https://sutherlandbarnett.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.95277,
+    "lng": -1.145478,
+    "facebook": "https://www.facebook.com/158341344203004",
+    "embed": false
+  },
+  {
+    "id": "the-green-room-hair-beauty-nottingham",
+    "name": "The Green Room Hair & Beauty",
+    "area": "nottingham",
+    "address": "Unit 3, 110 Trowell Road, Nottingham NG8 2DH",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "barbers",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.thegreenroomwollaton.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 115 648 2862",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and blow",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full head highlights",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Half head highlights",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Barber haircut",
+        "amount": 15,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thegreenroomwollaton.co.uk/price-list.html",
+    "sourceUrls": [
+      "https://www.thegreenroomwollaton.co.uk/",
+      "https://www.instagram.com/thegreenroomwollaton"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.955563,
+    "lng": -1.229801,
+    "facebook": "https://www.facebook.com/thegreenroomwollaton"
+  },
+  {
+    "id": "hairline-nottingham",
+    "name": "Hairline",
+    "area": "nottingham",
+    "address": "892a Woodborough Road, Nottingham NG3 5QR",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.hairlinebarbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 115 953 0403",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Gents Haircut",
+        "amount": 18.5,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Crew Cut",
+        "amount": 12,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "SkinFade",
+        "amount": 18,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hairlinebarbers.co.uk/",
+    "sourceUrls": [
+      "https://www.hairlinebarbers.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.98365,
+    "lng": -1.122396,
+    "facebook": "https://www.facebook.com/926964547396519"
+  },
+  {
+    "id": "mh-hair-nottingham",
+    "name": "MH Hair",
+    "area": "nottingham",
+    "address": "94 Trent Boulevard, Nottingham NG2 5BL",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.mariehallhair.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=0d3fdb56-8211-472a-b74c-ab9bfe356313&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 115 982 1061",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle & Finish",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 33,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mariehallhair.co.uk/services",
+    "sourceUrls": [
+      "https://mariehallhair.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.938404,
+    "lng": -1.12037,
+    "facebook": "https://www.facebook.com/1723333187931468",
+    "embed": false
+  },
+  {
+    "id": "hair-kandi-nottingham",
+    "name": "Hair Kandi",
+    "area": "nottingham",
+    "address": "34 Station Road, Nottingham NG10 5BG",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.hairkandisandiacre.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 115 939 9779",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry",
+        "amount": 27,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Dry Haircut",
+        "amount": 17,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hairkandisandiacre.co.uk/",
+    "sourceUrls": [
+      "https://www.hairkandisandiacre.co.uk/",
+      "https://www.instagram.com/hair.kandi"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.922604,
+    "lng": -1.286253,
+    "facebook": "https://www.facebook.com/479308335548608"
+  },
+  {
+    "id": "hairven-salon-nottingham",
+    "name": "Hairven Salon",
+    "area": "nottingham",
+    "address": "14 High Road, Nottingham NG9 2JP",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://www.hairven-salon.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=01781a5d-057b-444a-a6e8-8027763d5ff4&tab=contact&showSalons=1",
+    "bookingPlatform": "other",
+    "phone": "+44 115 943 0007",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & finish (short hair)",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & finish (long hair)",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 54,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Dry or wet cut",
+        "amount": 27,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Dry cut",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hairven-salon.co.uk/services.html",
+    "sourceUrls": [
+      "https://www.hairven-salon.co.uk/",
+      "https://www.instagram.com/hairven_salon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.926929,
+    "lng": -1.215245,
+    "facebook": "https://www.facebook.com/hairvensalongroup",
+    "embed": false
+  },
+  {
+    "id": "gracie-b-west-bridgford-nottingham",
+    "name": "Gracie B - West Bridgford",
+    "area": "nottingham",
+    "address": "32 Musters Road, Nottingham NG2 7PL",
+    "services": [
+      "hairdressers",
+      "nail-salons"
+    ],
+    "website": "https://www.gracieb.co.uk/",
+    "bookingUrl": "https://www.fresha.com/providers/gdxzlzvh?pId=443934",
+    "bookingPlatform": "fresha",
+    "phone": "+44 115 981 4436",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.gracieb.co.uk/",
+      "https://www.instagram.com/gracieb_salon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.934586,
+    "lng": -1.13315,
+    "facebook": "https://www.facebook.com/graciebsalon",
+    "embed": false
+  },
+  {
+    "id": "ava-hair-beauty-nottingham",
+    "name": "Ava Hair & Beauty",
+    "area": "nottingham",
+    "address": "70 Radford Road, Nottingham NG7 5FT",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.avahairandbeauty.weebly.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Dry Cut",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash,Cut & Style",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle&Finish",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://avahairandbeauty.weebly.com/hair.html",
+    "sourceUrls": [
+      "https://avahairandbeauty.weebly.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.96431,
+    "lng": -1.169631,
+    "facebook": "https://www.facebook.com/566230823480377"
+  }
+]

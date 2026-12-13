@@ -1,0 +1,1204 @@
+[
+  {
+    "id": "doo-das-hairdressers-and-beauty-salon-maidstone",
+    "name": "Doo-das Hairdressers And Beauty Salon",
+    "area": "maidstone",
+    "address": "72 Bank Street, Maidstone ME14 1SN",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.doo-das.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1622 685515",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Permanent colour",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Balayage",
+        "amount": 124,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://doo-das.com/hair/",
+    "sourceUrls": [
+      "https://doo-das.com/",
+      "https://www.instagram.com/doodashair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.272804,
+    "lng": 0.52128,
+    "facebook": "https://www.facebook.com/doodashairgroup"
+  },
+  {
+    "id": "kent-hair-maidstone",
+    "name": "Kent Hair",
+    "area": "maidstone",
+    "address": "47a BOW Road, Maidstone ME18 5DN",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://kenthair.co/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1622 812665",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Dry Cut",
+        "amount": 12,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut and Blow-dry",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kenthair.co/",
+    "sourceUrls": [
+      "https://www.kenthair.co/",
+      "https://www.instagram.com/kenthairwateringbury"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.25351,
+    "lng": 0.421819,
+    "facebook": "https://www.facebook.com/KENT-HAIR-179222255456512"
+  },
+  {
+    "id": "beautique-hair-beauty-salon-maidstone",
+    "name": "Beautique Hair & Beauty Salon",
+    "area": "maidstone",
+    "address": "439D Loose Road, Maidstone ME15 9UJ",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.beautiqueloose.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1622 746917",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle Cut & Blow Dry",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet Haircut",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Manicure",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Standard Manicure",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Kaeso Facial",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Skinbase Microdermabrasion",
+        "amount": 39,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautiqueloose.com/price-list",
+    "sourceUrls": [
+      "https://www.beautiqueloose.com/",
+      "https://www.instagram.com/beautiqueloose"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.251823,
+    "lng": 0.527247,
+    "facebook": "https://www.facebook.com/beautiquemaidstone"
+  },
+  {
+    "id": "rouge-hair-maidstone",
+    "name": "Rouge Hair",
+    "area": "maidstone",
+    "address": "33 Union Street, Maidstone ME14 1ED",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://rougehair.weebly.com/price-list.html",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1622 769510",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Permanent full head",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://rougehair.weebly.com/price-list.html",
+    "sourceUrls": [
+      "http://rougehair.weebly.com/price-list.html"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.276028,
+    "lng": 0.524494,
+    "facebook": "https://www.facebook.com/605218079622569"
+  },
+  {
+    "id": "revolution-hair-maidstone",
+    "name": "Revolution Hair",
+    "area": "maidstone",
+    "address": "1, Snowdon Parade, Snowdon Avenue, Maidstone ME14 5NS",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.revolutionhairmaidstone.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1622 763222",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and finish",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet cut",
+        "amount": 29,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow dry/set",
+        "amount": 21,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.revolutionhairmaidstone.co.uk/price-list",
+    "sourceUrls": [
+      "https://www.revolutionhairmaidstone.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.276443,
+    "lng": 0.537229,
+    "facebook": "https://www.facebook.com/588083505043844"
+  },
+  {
+    "id": "so-hairdressing-maidstone",
+    "name": "SO Hairdressing",
+    "area": "maidstone",
+    "address": "85 Ashford Road, Maidstone ME14 4BS",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://www.sohairdressing.com/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=72ecf7e6-e25f-44ca-9da5-1d6a095342e2&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1622 739001",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Blowdry & Style",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "60 Minutes - Half Head",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "90 Minutes - Full Head",
+        "amount": 98,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.sohairdressing.com/service-menu",
+    "sourceUrls": [
+      "http://www.sohairdressing.com/",
+      "https://www.instagram.com/sohairdressing",
+      "https://www.tiktok.com/@so_hairdressing"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.268459,
+    "lng": 0.566574,
+    "facebook": "https://www.facebook.com/SoHairdressingUK",
+    "embed": false
+  },
+  {
+    "id": "hollywood-hair-beauty-maidstone",
+    "name": "Hollywood Hair & Beauty",
+    "area": "maidstone",
+    "address": "15, Starnes Court, Union Street, Maidstone ME14 1EB",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.hollywoodhairextensions.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7889 549136",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hollywoodhairextensions.co.uk/",
+      "https://www.instagram.com/hollywoodhairbeautymaidstone"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.276279,
+    "lng": 0.523478,
+    "facebook": "https://www.facebook.com/188120461202563"
+  },
+  {
+    "id": "the-oast-hair-beauty-maidstone",
+    "name": "The Oast Hair & Beauty",
+    "area": "maidstone",
+    "address": "The Oast, Maidstone ME14 5JN",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.theoastsalon.com/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=44123961-ba0f-4bcf-b835-719e57843e28&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1622 631505",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Balayage",
+        "amount": 106,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.theoastsalon.com/hair-colour/",
+    "sourceUrls": [
+      "https://www.theoastsalon.com/",
+      "https://www.instagram.com/theoasthairandbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.274258,
+    "lng": 0.557552,
+    "facebook": "https://www.facebook.com/TheOastSalon",
+    "embed": false
+  },
+  {
+    "id": "monkey-hair-inc-maidstone",
+    "name": "Monkey Hair Inc",
+    "area": "maidstone",
+    "address": "10 St Faith's Street, Maidstone ME14 1LL",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://www.monkeyhair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1622 750733",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and blow dry",
+        "amount": 48,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow dry",
+        "amount": 38,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Regrowth tint",
+        "amount": 58,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.monkeyhair.co.uk/pages/hair-pricelist",
+    "sourceUrls": [
+      "https://www.monkeyhair.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.276169,
+    "lng": 0.521897,
+    "facebook": "https://www.facebook.com/monkeyhair"
+  },
+  {
+    "id": "directors-hair-and-beauty-studio-maidstone",
+    "name": "Directors Hair and Beauty Studio",
+    "area": "maidstone",
+    "address": "7, Yeoman Court, Ashford Road, Maidstone ME14 4ND",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://directorshairandbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1622 738772",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.directorshairandbeauty.co.uk/",
+      "https://www.instagram.com/directorshairandbeautystudio"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.267494,
+    "lng": 0.573517,
+    "facebook": "https://www.facebook.com/directorshairandbeauty"
+  },
+  {
+    "id": "salon-62-maidstone",
+    "name": "Salon 62",
+    "area": "maidstone",
+    "address": "62A West Street, Maidstone ME17 1HU",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.salonsixtytwo.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1622 858276",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Style Short Hair",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Style Long Hair",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 27,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.salonsixtytwo.com/price-list",
+    "sourceUrls": [
+      "https://www.salonsixtytwo.com/",
+      "https://www.instagram.com/salon_62_harrietsham"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.242432,
+    "lng": 0.674786,
+    "facebook": "https://www.facebook.com/salon62Harrietsham"
+  },
+  {
+    "id": "hl2-hairdressing-maidstone",
+    "name": "HL2 Hairdressing",
+    "area": "maidstone",
+    "address": "319b Boxley Road, Maidstone ME14 2HN",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.hl2hair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1622 755173",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Express Cut & Finish (30 mins)",
+        "amount": 27,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Premium Cut & Finish (60 mins)",
+        "amount": 39,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Premium Restyle & Finish (85 mins)",
+        "amount": 66,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://hl2hair.co.uk/",
+    "sourceUrls": [
+      "https://hl2hair.co.uk/",
+      "https://www.instagram.com/hl2_hairdressing"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.28846,
+    "lng": 0.535736,
+    "facebook": "https://www.facebook.com/HL2Hair"
+  },
+  {
+    "id": "inspired-heads-maidstone",
+    "name": "Inspired Heads",
+    "area": "maidstone",
+    "address": "11 Camden Street, Maidstone ME14 1UU",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://inspired-heads.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7593 100999",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.inspired-heads.co.uk/",
+      "https://www.instagram.com/inspiredheads"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.277767,
+    "lng": 0.524967,
+    "facebook": "https://www.facebook.com/InspiredHeads"
+  },
+  {
+    "id": "j-sabai-spa-maidstone",
+    "name": "J Sabai Spa",
+    "area": "maidstone",
+    "address": "40 King Street, Maidstone ME14 1BS",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.jsabaispa.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1622 296400",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Trad Thai Massage 60 Mins",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep Tissue Massage 60 Mins",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.jsabaispa.com/treatments-1",
+    "sourceUrls": [
+      "https://www.jsabaispa.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.273769,
+    "lng": 0.52528,
+    "facebook": "https://www.facebook.com/567102113393334"
+  },
+  {
+    "id": "on-point-aesthetics-maidstone",
+    "name": "On Point Aesthetics",
+    "area": "maidstone",
+    "address": "77 Bargrove Road, Maidstone ME14 5RT",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions"
+    ],
+    "website": "https://www.onpointaesthetics.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7910 071562",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.onpointaesthetics.co.uk/",
+      "https://www.instagram.com/onpoint_aesthetics_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.277996,
+    "lng": 0.543429,
+    "facebook": "https://www.facebook.com/OnpointAestheticsx"
+  },
+  {
+    "id": "bushes-beauty-therapy-maidstone",
+    "name": "Bushes Beauty Therapy",
+    "area": "maidstone",
+    "address": "28 Derby Road, Maidstone ME15 7JB",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.bushesbeautytherapy.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7730 605678",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure with Original Polish",
+        "amount": 26,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.bushesbeautytherapy.co.uk/treatment-list-prices",
+    "sourceUrls": [
+      "https://www.bushesbeautytherapy.co.uk/",
+      "https://www.instagram.com/bushesbeautytherapy"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.255066,
+    "lng": 0.541161,
+    "facebook": "https://www.facebook.com/bushesbeautytherapymaidstone"
+  },
+  {
+    "id": "tranquil-soul-beauty-therapies-maidstone",
+    "name": "Tranquil Soul Beauty Therapies",
+    "area": "maidstone",
+    "address": "116 Fennel Cl, Maidstone ME16 0XT",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.tranquilsoulbeautytherapies.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7865 042852",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Tranquil Soul Signature Facial",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Basic Manicure",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.tranquilsoulbeautytherapies.com/treatments-pricing",
+    "sourceUrls": [
+      "https://www.tranquilsoulbeautytherapies.com/",
+      "https://www.instagram.com/tranquilsoulbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.270485,
+    "lng": 0.487195,
+    "facebook": "https://www.facebook.com/tranquilsoulbeauty"
+  },
+  {
+    "id": "the-beauty-closet-maidstone",
+    "name": "The Beauty Closet",
+    "area": "maidstone",
+    "address": "6 Longshaw Road, Maidstone ME15 9JD",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "hairdressers"
+    ],
+    "website": "https://www.beauty-closet.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Dermalogica Facial",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermalogica Multivitamin Facial",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Skinbase Microdermabrasion",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish (Fingers)",
+        "amount": 29,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 26,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure with gel polish",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beauty-closet.co.uk/beauty-menu",
+    "sourceUrls": [
+      "https://www.beauty-closet.co.uk/",
+      "https://www.instagram.com/beautycloset1"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.239929,
+    "lng": 0.55687,
+    "facebook": "https://www.facebook.com/thebeautycloset"
+  },
+  {
+    "id": "in-you-beauty-maidstone",
+    "name": "In You Beauty",
+    "area": "maidstone",
+    "address": "173 Ashford Road, Maidstone ME14 4NE",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.inyoubeauty.co.uk/brochure-pricelist/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1622 807333",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Microdermabrasion: 45 Minutes",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.inyoubeauty.co.uk/brochure-pricelist/",
+    "sourceUrls": [
+      "https://www.inyoubeauty.co.uk/brochure-pricelist/",
+      "https://www.instagram.com/inyoubeauty_maidstone"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.267109,
+    "lng": 0.578465,
+    "facebook": "https://www.facebook.com/InYouBeauty"
+  },
+  {
+    "id": "hathor-beauty-maidstone",
+    "name": "Hathor Beauty",
+    "area": "maidstone",
+    "address": "11 Mill Street, Maidstone ME15 6XW",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://hathorbeauty.expert/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7949 191127",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hathorbeauty.expert/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.272438,
+    "lng": 0.52098,
+    "facebook": "https://www.facebook.com/hathorbeauty"
+  },
+  {
+    "id": "mulberry-beauty-room-maidstone",
+    "name": "Mulberry Beauty Room",
+    "area": "maidstone",
+    "address": "3 Silchester Court, Maidstone ME14 2DF",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "http://www.mulberrybeautyroom.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7725 219249",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Full Body Massage 60 mins",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.mulberrybeautyroom.co.uk/massage/",
+    "sourceUrls": [
+      "https://www.mulberrybeautyroom.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.286198,
+    "lng": 0.53841,
+    "facebook": "https://www.facebook.com/100216495058484"
+  },
+  {
+    "id": "pure-beauty-essentials-maidstone",
+    "name": "Pure Beauty Essentials",
+    "area": "maidstone",
+    "address": "Newnham Court, Bearsted Road, Maidstone ME14 5LH",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "hairdressers",
+      "massage"
+    ],
+    "website": "https://purebeautyandhair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1622 738774",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel Manicure (Full manicure with a gel polish)",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Classic Individual Eyelash Extensions (2 hour appointment)",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Hybrid Lash Extensions (2 hour 30 minute appointment)",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Russian Lash Extensions (3 hour appointment)",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://purebeautyandhair.co.uk/services/beauty-salon/",
+    "sourceUrls": [
+      "https://purebeautyandhair.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.284248,
+    "lng": 0.551946,
+    "facebook": "https://www.facebook.com/117943248230665"
+  },
+  {
+    "id": "baan-thai-massage-beauty-maidstone",
+    "name": "Baan Thai Massage & Beauty",
+    "area": "maidstone",
+    "address": "33 Plains Avenue, Maidstone ME15 7AR",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.baanthai-massage.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7506 210875",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Traditional Thai Massage: 60 Minutes",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aromatherapy Oil Massage: 60 Minutes",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://baanthai-massage.co.uk/prices/",
+    "sourceUrls": [
+      "http://baanthai-massage.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.26004,
+    "lng": 0.533056
+  },
+  {
+    "id": "therapeutic-massage-maidstone",
+    "name": "Therapeutic Massage Maidstone",
+    "area": "maidstone",
+    "address": "21 Bridgeside Mews, Maidstone ME15 6TB",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.massagemaidstone.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7955 359541",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.massagemaidstone.com/",
+      "https://www.instagram.com/therapeuticmassagemaidstone"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.263622,
+    "lng": 0.509055,
+    "facebook": "https://www.facebook.com/therapeuticmassagemaidstone"
+  },
+  {
+    "id": "maidstone-health-massage-centre-maidstone",
+    "name": "Maidstone Health Massage Centre",
+    "area": "maidstone",
+    "address": "43A Union Street Maidstone Uk, Maidstone ME14 1ED",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.maidstonehealthmassage.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7478 762888",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.maidstonehealthmassage.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.276047,
+    "lng": 0.524754
+  },
+  {
+    "id": "waves-holistics-maidstone",
+    "name": "Waves Holistics",
+    "area": "maidstone",
+    "address": "26 Ashford Road, Maidstone ME14 5BH",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.wavesholistics.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7711 667545",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.wavesholistics.co.uk/",
+      "https://www.instagram.com/waves.massage"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.273182,
+    "lng": 0.531203,
+    "facebook": "https://www.facebook.com/profile.php?id=100077892244339"
+  },
+  {
+    "id": "zenith-massage-maidstone",
+    "name": "Zenith Massage",
+    "area": "maidstone",
+    "address": "Unit G15, Baltic Wharf, St Peter's Street, Maidstone ME16 0ST",
+    "services": [
+      "massage"
+    ],
+    "website": "https://zenithmassage.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7446 146585",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.zenithmassage.co.uk/",
+      "https://www.instagram.com/zenith.massage"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.276642,
+    "lng": 0.515951,
+    "facebook": "https://www.facebook.com/profile.php?id=100076240360536"
+  },
+  {
+    "id": "mancave-maidstone",
+    "name": "ManCave",
+    "area": "maidstone",
+    "address": "1 Middle Row, Maidstone ME14 1TF",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.mancavecompany.co.uk/",
+    "bookingUrl": "https://mancavecompanyfolkestone.as.me",
+    "bookingPlatform": "acuity",
+    "phone": "+44 1622 693760",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Adult haircuts",
+        "amount": 18,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Adults dry haircut",
+        "amount": 18,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.mancavecompany.co.uk/",
+    "sourceUrls": [
+      "https://www.mancavecompany.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.273323,
+    "lng": 0.52172,
+    "facebook": "https://www.facebook.com/1740098986213893",
+    "embed": true
+  },
+  {
+    "id": "bryant-barbers-maidstone",
+    "name": "Bryant Barbers",
+    "area": "maidstone",
+    "address": "58 Penenden Heath Road, Maidstone ME14 2DE",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.bryantbarbers.co.uk/",
+    "bookingUrl": "https://iframe-1525.nearcut.com/book?source_domain=https%3A%2F%2Fbryantbarbers.co.uk%2F%23nearcut",
+    "bookingPlatform": "nearcut",
+    "phone": "+44 1622 222000",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bryantbarbers.co.uk/",
+      "https://www.instagram.com/bryantbarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.286083,
+    "lng": 0.540687,
+    "facebook": "https://www.facebook.com/bryantbarbers",
+    "embed": false
+  },
+  {
+    "id": "uk-barbershops-maidstone",
+    "name": "UK Barbershops",
+    "area": "maidstone",
+    "address": "28 Union Street, Maidstone ME14 1ED",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://ukbarbershops.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1622 755660",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ukbarbershops.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.275879,
+    "lng": 0.524089,
+    "facebook": "https://www.facebook.com/ukbarbershops"
+  },
+  {
+    "id": "maidstone-nails-beauty-maidstone",
+    "name": "Maidstone Nails & Beauty",
+    "area": "maidstone",
+    "address": "36 High Street, Maidstone ME14 1JH",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.maidstonenailsbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1622 664830",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Acrylic / Overlay",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Biab Extension",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.maidstonenailsbeauty.co.uk/treatments.html",
+    "sourceUrls": [
+      "https://www.maidstonenailsbeauty.co.uk/",
+      "https://www.instagram.com/maidstonenailsandbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.272762,
+    "lng": 0.519854,
+    "facebook": "https://www.facebook.com/MaidstoneNailsBeauty"
+  },
+  {
+    "id": "house-of-nails-and-spa-maidstone",
+    "name": "House of Nails and Spa Maidstone",
+    "area": "maidstone",
+    "address": "4 Gabriel's Hill, Maidstone ME15 6JG",
+    "services": [
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.houseofnailsandspamaidstone.co.uk/booking",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full Set SNS Extensions",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB Full Set on Extensions",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure with Gel",
+        "amount": 31,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.houseofnailsandspamaidstone.co.uk/booking",
+    "sourceUrls": [
+      "https://www.houseofnailsandspamaidstone.co.uk/booking"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.273735,
+    "lng": 0.523233,
+    "facebook": "https://www.facebook.com/107907931699527"
+  },
+  {
+    "id": "hair-nails-and-beauty-in-maidstone",
+    "name": "Hair, Nails and Beauty in Maidstone",
+    "area": "maidstone",
+    "address": "leafy lane, London road at Welcome Gym, Maidstone ME16 0DT",
+    "services": [
+      "nail-salons",
+      "hairdressers",
+      "beauty-salons"
+    ],
+    "website": "https://www.irmasbeauty.co.uk/",
+    "bookingUrl": "https://www.fresha.com/a/irmas-beauty-ltd-maidstone-leafy-lane-london-road-c2mygl46/booking?menu=true&pId=1003635&dppub=true",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7551 340210",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel polish manicure",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIIAB/builder gel manicure with nailform extension",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Bouncy blow-dry",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies Express blow dry",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Balayage or Ombre",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Deep Facials",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Derma Bio Glass Facial",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.irmasbeauty.co.uk/prices",
+    "sourceUrls": [
+      "https://www.irmasbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.277973,
+    "lng": 0.50742,
+    "facebook": "https://www.facebook.com/p/Hair-Nails-and-Beauty-in-Maidstone-100063507615624",
+    "embed": false
+  },
+  {
+    "id": "lashlife-by-victoria-maidstone",
+    "name": "Lashlife by Victoria",
+    "area": "maidstone",
+    "address": "66 Edna Road, Maidstone ME14 2QN",
+    "services": [
+      "eyelash-extensions"
+    ],
+    "website": "https://www.lashlife.online/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7818 400045",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lashlife.online/",
+      "https://www.instagram.com/lashlife_by_victoria"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.29097,
+    "lng": 0.516182
+  }
+]

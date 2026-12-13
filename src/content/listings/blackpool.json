@@ -1,0 +1,330 @@
+[
+  {
+    "id": "paolos-hair-design-blackpool",
+    "name": "Paolo's Hair Design",
+    "area": "blackpool",
+    "address": "25 Clifton Street, Blackpool FY1 1JD",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.paoloshairdesigners.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=5253942f-ae00-4010-9dff-034dca1001f4&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1253 627181",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.paoloshairdesigners.co.uk/",
+      "https://www.instagram.com/paoloshair_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.818707,
+    "lng": -3.052997,
+    "facebook": "https://www.facebook.com/Paoloshairdressers",
+    "embed": false
+  },
+  {
+    "id": "k-co-hair-blackpool",
+    "name": "K&Co Hair",
+    "area": "blackpool",
+    "address": "8 Dobson Road, Normoss Road, Blackpool FY3 7SH",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.kandcohair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and Blow",
+        "amount": 38,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 19,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Woven Highlights Full Head Long",
+        "amount": 60,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.kandcohair.co.uk/",
+    "sourceUrls": [
+      "https://www.kandcohair.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.827995,
+    "lng": -3.00603,
+    "facebook": "https://www.facebook.com/KandCoHairSalon"
+  },
+  {
+    "id": "ak-hair-blackpool",
+    "name": "AK Hair",
+    "area": "blackpool",
+    "address": "119 Red Bank Road, Blackpool FY2 9HZ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.akhair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1253 424824",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://akhair.co.uk/",
+      "https://www.instagram.com/akhairuk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.850296,
+    "lng": -3.048558,
+    "facebook": "https://www.facebook.com/akhairuk"
+  },
+  {
+    "id": "scorpios-hair-studio-blackpool",
+    "name": "Scorpio's Hair Studio",
+    "area": "blackpool",
+    "address": "137 Newhouse Road, Blackpool FY4 4JP",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.scorpiosblackpool.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1253 767421",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Restyle, cut & blow dry",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & blow",
+        "amount": 19,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.scorpiosblackpool.com/hair",
+    "sourceUrls": [
+      "https://www.scorpiosblackpool.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.801788,
+    "lng": -3.01711,
+    "facebook": "https://www.facebook.com/243678869316198"
+  },
+  {
+    "id": "simply-natural-blackpool",
+    "name": "Simply Natural",
+    "area": "blackpool",
+    "address": "93 Highfield Road, Blackpool FY4 2JE",
+    "services": [
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.simply-natural.org/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1253 342900",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full set of nail extensions using tips",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder gel plain/no colour",
+        "amount": 29,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder gel with colour",
+        "amount": 34,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.simply-natural.org/our_services/gel-nails/",
+    "sourceUrls": [
+      "https://www.simply-natural.org/",
+      "https://www.instagram.com/simplynaturalbeautyclinic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.785835,
+    "lng": -3.043298,
+    "facebook": "https://www.facebook.com/simplynaturalbeautyclinic"
+  },
+  {
+    "id": "intoto-beauty-salon-blackpool",
+    "name": "Intoto Beauty Salon",
+    "area": "blackpool",
+    "address": "46 Red Bank Road, Blackpool FY2 9HR",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://intotobeautysalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1253 355368",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.intotobeautysalon.co.uk/",
+      "https://www.instagram.com/intotobeautysalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.849716,
+    "lng": -3.051239,
+    "facebook": "https://www.facebook.com/IntotoBeauty"
+  },
+  {
+    "id": "empathy-health-studio-blackpool",
+    "name": "Empathy Health Studio",
+    "area": "blackpool",
+    "address": "50 St Anne's Road, Blackpool FY4 2AS",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.empathyhealthstudio.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1253 348969",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Uplifting Facial",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microdermabrasion Treatment",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.empathyhealthstudio.co.uk/prices.html",
+    "sourceUrls": [
+      "https://www.empathyhealthstudio.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.797836,
+    "lng": -3.042318,
+    "facebook": "https://www.facebook.com/Empathy-Health-Studio-387661801425596/timeline"
+  },
+  {
+    "id": "salonred-blackpool",
+    "name": "SalonRed Blackpool",
+    "area": "blackpool",
+    "address": "176 Dickson Road, Blackpool FY1 2JS",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.salonred.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1253 299414",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salonred.co.uk/",
+      "https://www.instagram.com/salonredblackpool"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.83078,
+    "lng": -3.053132,
+    "facebook": "https://www.facebook.com/salonredblackpool"
+  },
+  {
+    "id": "twinz-nails-blackpool",
+    "name": "Twinz Nails",
+    "area": "blackpool",
+    "address": "56 Red Bank Road, Blackpool FY2 9HR",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://twinznails.com/online-lux-correction-2-0/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7521 178986",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://twinznails.com/online-lux-correction-2-0/",
+      "https://www.instagram.com/twinz_nails"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.849781,
+    "lng": -3.050619,
+    "facebook": "https://www.facebook.com/702135159807982"
+  },
+  {
+    "id": "thai-sabai-massage-blackpool",
+    "name": "Thai Sabai Massage",
+    "area": "blackpool",
+    "address": "33 Chain Lane, Blackpool FY3 0DB",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.thai-sabai-massage.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Thai and Relaxation Massage 30 min",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thai-sabai-massage.co.uk/services",
+    "sourceUrls": [
+      "https://www.thai-sabai-massage.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.817558,
+    "lng": -2.988341,
+    "facebook": "https://www.facebook.com/p/Thai-Sabai-Massage-Staining-100054345498219"
+  },
+  {
+    "id": "soma-therapies-blackpool",
+    "name": "Soma Therapies",
+    "area": "blackpool",
+    "address": "The White Room, 78 Norbreck Road, Blackpool FY5 1RP",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.somatherapies.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7800 818637",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://somatherapies.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.857765,
+    "lng": -3.046985,
+    "facebook": "https://www.facebook.com/182463196533"
+  }
+]

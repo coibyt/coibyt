@@ -1,0 +1,337 @@
+[
+  {
+    "id": "vanity-room-telford",
+    "name": "Vanity Room Telford",
+    "area": "telford",
+    "address": "3 Kingsland, Telford TF1 2LB",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.vanity-room.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1952 247474",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Dry Cut",
+        "amount": 14,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash & Cut",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash, Cut, Blow Dry & Finish",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://vanity-room.co.uk/hair-by-lilly",
+    "sourceUrls": [
+      "https://vanity-room.co.uk/",
+      "https://www.instagram.com/vanityroomsalontelford"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.694839,
+    "lng": -2.504099,
+    "facebook": "https://www.facebook.com/vanityroomTelford"
+  },
+  {
+    "id": "yutopia-spa-telford",
+    "name": "Yutopia Spa",
+    "area": "telford",
+    "address": "36-37 High Street, Telford TF7 5AS",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.yutopiaspa.co.uk/",
+    "bookingUrl": "https://bookings.gettimely.com/yutopiaspa/bb/purchase",
+    "bookingPlatform": "timely",
+    "phone": "+44 1952 259713",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Million Dollar Dermaplaning",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.yutopiaspa.co.uk/facial-treatment/",
+    "sourceUrls": [
+      "https://www.yutopiaspa.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.637085,
+    "lng": -2.445106,
+    "facebook": "https://www.facebook.com/yutopiaspa",
+    "embed": true
+  },
+  {
+    "id": "tranquillity-st-georges-telford",
+    "name": "Tranquillity st Georges",
+    "area": "telford",
+    "address": "17-19 Church Street, Telford TF2 9JU",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.beautysalonstelford.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1952 273356",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautysalonstelford.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.694866,
+    "lng": -2.435013,
+    "facebook": "https://www.facebook.com/perfessionalservice"
+  },
+  {
+    "id": "sweetcheeks-salon-telford",
+    "name": "Sweetcheeks Salon",
+    "area": "telford",
+    "address": "62 High Street, Telford TF4 2EX",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.wearesweetcheeks.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1952 879436",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "BIAB",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic overlay",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Hard gel extensions",
+        "amount": 42,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://wearesweetcheeks.com/beauty-services/",
+    "sourceUrls": [
+      "https://wearesweetcheeks.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.663628,
+    "lng": -2.467072,
+    "facebook": "https://www.facebook.com/www.wearesweetcheeks.co.uk"
+  },
+  {
+    "id": "enlightenment-beauty-salon-telford",
+    "name": "Enlightenment Beauty Salon",
+    "area": "telford",
+    "address": "Jesson house, Stafford Court, Stafford Park 1, Telford TF3 3BD",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.enlightenmenttelford.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7581 152156",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Full Body Massage 60 mins",
+        "amount": 47,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://enlightenmenttelford.co.uk/massage/",
+    "sourceUrls": [
+      "https://enlightenmenttelford.co.uk/",
+      "https://www.instagram.com/enlightenmentbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.679283,
+    "lng": -2.433826,
+    "facebook": "https://www.facebook.com/profile.php?id=61568996069766"
+  },
+  {
+    "id": "moon-skin-telford",
+    "name": "Moon Skin",
+    "area": "telford",
+    "address": "Haybridge Road, Telford TF1 2NW",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://moonskin.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7915 243138",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Deluxe hydro facial",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Deluxe dermaplaning",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel polish",
+        "amount": 23,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic sets",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB gel nails",
+        "amount": 28,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://moonskin.uk/pricing.html",
+    "sourceUrls": [
+      "https://moonskin.uk/",
+      "https://www.instagram.com/moonskinltd",
+      "https://www.tiktok.com/@moonskinltd"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.697292,
+    "lng": -2.502174,
+    "facebook": "https://www.facebook.com/moonskinltd"
+  },
+  {
+    "id": "el-beauty-therapy-telford",
+    "name": "EL Beauty & therapy",
+    "area": "telford",
+    "address": "Unit 2, 8 Sutton Road, Telford TF5 0AY",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://elbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1952 768457",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://elbeauty.co.uk/",
+      "https://www.instagram.com/elbeautyandtherapy"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.712841,
+    "lng": -2.545172,
+    "facebook": "https://www.facebook.com/ELBeautytherapy"
+  },
+  {
+    "id": "kates-beautique-telford",
+    "name": "Kate’s Beautique",
+    "area": "telford",
+    "address": "18 Kesworth Drive, Telford TF2 9TE",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://katesbeautique.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Microdermabrasion",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.katesbeautique.co.uk/test",
+    "sourceUrls": [
+      "https://www.katesbeautique.co.uk/",
+      "https://www.instagram.com/kates_beautique"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.687279,
+    "lng": -2.41719,
+    "facebook": "https://www.facebook.com/katesbeautique1"
+  },
+  {
+    "id": "shades-fades-hair-and-beauty-salon-telford",
+    "name": "Shades & Fades Hair and Beauty Salon",
+    "area": "telford",
+    "address": "4 Acorn Way, Telford TF5 0LW",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://shropshirejapaneseheadspa.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7584 160045",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://shropshirejapaneseheadspa.co.uk/",
+      "https://www.instagram.com/shades_and_fades_87",
+      "https://www.tiktok.com/@shadesandfades"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.718243,
+    "lng": -2.530267,
+    "facebook": "https://www.facebook.com/shadesandfades"
+  },
+  {
+    "id": "fifteen-09-lounge-telford",
+    "name": "Fifteen 09 Lounge",
+    "area": "telford",
+    "address": "50a High Street, Telford TF4 2EX",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.fifteen09lounge.com/",
+    "bookingUrl": "https://nearcut.com/features",
+    "bookingPlatform": "nearcut",
+    "phone": "+44 1952 793725",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.fifteen09lounge.com/",
+      "https://www.instagram.com/fifteen09lounge"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.663845,
+    "lng": -2.46754,
+    "embed": false
+  }
+]

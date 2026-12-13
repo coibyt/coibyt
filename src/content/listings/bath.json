@@ -1,0 +1,1428 @@
+[
+  {
+    "id": "hacketts-mens-hairdressers-bath",
+    "name": "Hacketts Men's Hairdressers",
+    "area": "bath",
+    "address": "5 Green Park Road, Bath BA1 1BJ",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.hackettsbath.co.uk/",
+    "bookingUrl": "https://nearcut.com/features",
+    "bookingPlatform": "nearcut",
+    "phone": "+44 1225 465200",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hackettsbath.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.380165,
+    "lng": -2.36598,
+    "facebook": "https://www.facebook.com/hackettsbath",
+    "embed": false
+  },
+  {
+    "id": "billys-barbershop-bath",
+    "name": "Billy’s Barbershop",
+    "area": "bath",
+    "address": "110c Mount Road, Bath BA2 1LN",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://barbershopbillys.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1225 465223",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Men's Haircut",
+        "amount": 21,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade / Taper",
+        "amount": 25,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://barbershopbillys.com/",
+    "sourceUrls": [
+      "https://barbershopbillys.com/",
+      "https://www.instagram.com/barbershopbillys"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.371712,
+    "lng": -2.396416,
+    "facebook": "https://www.facebook.com/Barbershopbillys"
+  },
+  {
+    "id": "fine-dandy-barbershop-bath",
+    "name": "Fine & Dandy Barbershop",
+    "area": "bath",
+    "address": "4 Prior Park Road, Bath BA2 4NG",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.fineanddandybarbers.com/",
+    "bookingUrl": "https://booksy.com/en-gb/42547_fine-dandy-barbershop_barber-shop_1023243_bath",
+    "bookingPlatform": "booksy",
+    "phone": "+44 1225 461848",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Gents Cut",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skinfade",
+        "amount": 17,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.fineanddandybarbers.com/",
+    "sourceUrls": [
+      "https://www.fineanddandybarbers.com/",
+      "https://www.instagram.com/fineanddandybarbershop"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.376335,
+    "lng": -2.35345,
+    "facebook": "https://www.facebook.com/fineanddandybarbershop",
+    "embed": false
+  },
+  {
+    "id": "black-sails-barbershop-bath",
+    "name": "Black Sails barbershop",
+    "area": "bath",
+    "address": "15 Lark Place, Bath BA1 3BA",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.blacksailsbarbershop.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1225 287839",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://blacksailsbarbershop.co.uk/",
+      "https://www.instagram.com/Blacksails_barbershop"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.385563,
+    "lng": -2.378699,
+    "facebook": "https://www.facebook.com/Blacksailsbarbershop"
+  },
+  {
+    "id": "dappa-bath",
+    "name": "Dappa",
+    "area": "bath",
+    "address": "7 Argyle Street, Bath BA2 4BA",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.dappa.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/dappa-barbershop-qoi6u0kf/services?lid=3202702&share=true&pId=3097492",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1225 447929",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.dappa.co.uk/",
+      "https://www.instagram.com/dappabarbers_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.383472,
+    "lng": -2.356895,
+    "facebook": "https://www.facebook.com/DappaHair",
+    "embed": false
+  },
+  {
+    "id": "heads-up-barbers-bath",
+    "name": "Heads up barbers Bath",
+    "area": "bath",
+    "address": "35 Moorland Road, Bath BA2 3PN",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://headsupbarbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1225 464027",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://headsupbarbers.co.uk/",
+      "https://www.instagram.com/headsupbarbers_bath"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.377174,
+    "lng": -2.378646,
+    "facebook": "https://www.facebook.com/HeadsupbarbersBath"
+  },
+  {
+    "id": "bath-barber-co-bath",
+    "name": "Bath Barber Co",
+    "area": "bath",
+    "address": "16 Dorchester Street, Bath BA1 1SS",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.bathbarbercompany.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1225 330292",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Mens Dry Cut",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Clipper Cut",
+        "amount": 12,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.bathbarbercompany.co.uk/",
+    "sourceUrls": [
+      "https://www.bathbarbercompany.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.377972,
+    "lng": -2.357162,
+    "facebook": "https://www.facebook.com/118529168202114"
+  },
+  {
+    "id": "littlelab-bath",
+    "name": "Littlelab",
+    "area": "bath",
+    "address": "20 Broad Street, Bath BA1 5LN",
+    "services": [
+      "makeup-artists",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.littlelab.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1225 310849",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.littlelab.co.uk/",
+      "https://www.instagram.com/makeuplittlelab"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.384972,
+    "lng": -2.360478,
+    "facebook": "https://www.facebook.com/littlelabbath"
+  },
+  {
+    "id": "jjs-hairdressers-beauty-salon-bath",
+    "name": "Jj's Hairdressers & Beauty Salon",
+    "area": "bath",
+    "address": "217 London Road East, Bath BA1 7NB",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.jjshairdesign.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1225 858565",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Half Head Long Meche",
+        "amount": 58,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Half Head Short Meche",
+        "amount": 56,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full head meche long",
+        "amount": 78,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.jjshairdesign.co.uk/hair-design/",
+    "sourceUrls": [
+      "https://www.jjshairdesign.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.405582,
+    "lng": -2.3176
+  },
+  {
+    "id": "12trimstreet-bath",
+    "name": "12trimstreet",
+    "area": "bath",
+    "address": "12 Trim Street, Bath BA1 1HB",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "eyelash-extensions"
+    ],
+    "website": "https://www.12trimstreet.com/",
+    "bookingUrl": "https://www.fresha.com/book-now/12-trim-street-ltd-yht9da4q/services?lid=423613&pId=395379",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1225 533005",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel manicure",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder gel manicure",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Classic lash extensions",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Hybrid lash extensions",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Russian lash extensions",
+        "amount": 85,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.12trimstreet.com/beauty",
+    "sourceUrls": [
+      "https://www.12trimstreet.com/",
+      "https://www.instagram.com/12trimstreet",
+      "https://www.tiktok.com/@12trimstreet"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.382637,
+    "lng": -2.361567,
+    "facebook": "https://www.facebook.com/12trimstreet",
+    "embed": false
+  },
+  {
+    "id": "backstage-atelier-hair-salon-bath",
+    "name": "Backstage Atelier Hair Salon",
+    "area": "bath",
+    "address": "27 Broad Street, Bath BA1 5LW",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.backstageatelier.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1225 552181",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://backstageatelier.co.uk/",
+      "https://www.instagram.com/backstage_atelier_hair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.384552,
+    "lng": -2.360406,
+    "facebook": "https://www.facebook.com/BackstageAtelierHairsalon"
+  },
+  {
+    "id": "cherry-blossom-hair-studios-bath",
+    "name": "Cherry Blossom Hair Studios",
+    "area": "bath",
+    "address": "59 Frome Road, Bath BA2 2PW",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://cherryblossomhairstudios.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1225 849078",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash & Cut",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash & Cut Long",
+        "amount": 36,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://cherryblossomhairstudios.com/prices",
+    "sourceUrls": [
+      "https://cherryblossomhairstudios.com/",
+      "https://www.tiktok.com/@cherryblossomhairstudios"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.359966,
+    "lng": -2.378738,
+    "facebook": "https://www.facebook.com/cherryblossomhairstudios"
+  },
+  {
+    "id": "ba1-hair-bath",
+    "name": "BA1 Hair",
+    "area": "bath",
+    "address": "5 Bartlett Street, Bath BA1 2QZ",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://www.ba1hair.co.uk",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=b9613427-abb9-472f-8ece-2aed5bb3500c&tab=book",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ba1hair.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.385651,
+    "lng": -2.361802,
+    "facebook": "https://www.facebook.com/ba1hair",
+    "embed": false
+  },
+  {
+    "id": "chelsea-clipper-bath",
+    "name": "Chelsea Clipper",
+    "area": "bath",
+    "address": "8B Chelsea Road, Bath BA1 3DU",
+    "services": [
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://chelseaclipper.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1225 333958",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Express Manicure",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 26,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder Gel Application",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Aromatherapy Facial (60 mins)",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Collagen Facial (90 mins)",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microdermabrasion Facial (45 mins)",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://chelseaclipper.co.uk/",
+    "sourceUrls": [
+      "https://chelseaclipper.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.385319,
+    "lng": -2.388713,
+    "facebook": "https://www.facebook.com/people/Chelsea-Clipper/100063828361646"
+  },
+  {
+    "id": "figo-hair-bath",
+    "name": "Figo Hair",
+    "area": "bath",
+    "address": "15 Margarets Buildings, Keynsham, Bath BA1 2LP",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.figohairltd.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1225 338866",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.figohairltd.co.uk/",
+      "https://www.instagram.com/figohairsalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.386669,
+    "lng": -2.36584,
+    "facebook": "https://www.facebook.com/157458764305853"
+  },
+  {
+    "id": "giuseppes-of-bath",
+    "name": "Giuseppe's Of Bath",
+    "area": "bath",
+    "address": "6 Terrace Walk, Bath BA1 1LN",
+    "services": [
+      "hairdressers",
+      "beauty-salons",
+      "makeup-artists"
+    ],
+    "website": "https://www.giuseppesofbath.co.uk/",
+    "bookingUrl": "https://booksy.com/en-gb/170799_giuseppe-s-of-bath_hair-salon_1023243_bath",
+    "bookingPlatform": "booksy",
+    "phone": "+44 1225 465141",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.giuseppesofbath.co.uk/",
+      "https://www.instagram.com/giuseppesofbath"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.381222,
+    "lng": -2.357725,
+    "facebook": "https://www.facebook.com/giuseppesbath",
+    "embed": false
+  },
+  {
+    "id": "luna-hair-care-bath",
+    "name": "Luna Hair Care",
+    "area": "bath",
+    "address": "4 Princes Street, Bath BA1 1HL",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://www.lunahaircare.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1225 315230",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies Cut & Blow Dry",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Colouring",
+        "amount": 30,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.lunahaircare.co.uk/",
+    "sourceUrls": [
+      "http://www.lunahaircare.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.382534,
+    "lng": -2.363845,
+    "facebook": "https://www.facebook.com/142018232507990"
+  },
+  {
+    "id": "the-courtyard-hair-consultants-bath",
+    "name": "The Courtyard Hair Consultants",
+    "area": "bath",
+    "address": "10 Monmouth Place, Bath BA1 2AU",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.thecourtyardhairconsultants.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1225 338334",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Signature Cut",
+        "amount": 53,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full Head Tint",
+        "amount": 58,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://thecourtyardhairconsultants.co.uk/services/",
+    "sourceUrls": [
+      "https://thecourtyardhairconsultants.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.383297,
+    "lng": -2.367818,
+    "facebook": "https://www.facebook.com/147127775334742"
+  },
+  {
+    "id": "number-three-bath",
+    "name": "Number Three",
+    "area": "bath",
+    "address": "3 Saville Row, Bath BA1 2QP",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://www.numberthreebath.com/",
+    "bookingUrl": "https://phorest.com/book/salons/numberthree",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1225 443222",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies cut & finish",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow dry",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Colour blow dry",
+        "amount": 32,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://numberthreebath.com/hair",
+    "sourceUrls": [
+      "http://www.numberthreebath.com/",
+      "https://www.instagram.com/numberthreebath"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.386375,
+    "lng": -2.36207,
+    "facebook": "https://www.facebook.com/111687588056797",
+    "embed": true
+  },
+  {
+    "id": "corners-hair-studio-bath",
+    "name": "Corners Hair Studio",
+    "area": "bath",
+    "address": "11 St James's Street, Bath BA1 2TW",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.cornershairstudio.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and blow dry",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Dry Cut",
+        "amount": 17,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.cornershairstudio.com/",
+    "sourceUrls": [
+      "https://www.cornershairstudio.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.388203,
+    "lng": -2.367734,
+    "facebook": "https://www.facebook.com/530579077036605"
+  },
+  {
+    "id": "artizan-bath",
+    "name": "Artizan",
+    "area": "bath",
+    "address": "8a George Street, Bath BA1 2EH",
+    "services": [
+      "hairdressers",
+      "barbers",
+      "massage"
+    ],
+    "website": "https://www.artizanbath.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1225 447087",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.artizanbath.co.uk/",
+      "https://www.instagram.com/artizanhairbath"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.384583,
+    "lng": -2.36296,
+    "facebook": "https://www.facebook.com/ArtizanHairGeorgeSt"
+  },
+  {
+    "id": "wisteria-lane-bath",
+    "name": "Wisteria Lane",
+    "area": "bath",
+    "address": "2 Trim Bridge, Bath BA1 1HD",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://wisterialaneuk.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1225 337912",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full set of Gel Extensions",
+        "amount": 56,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://wisterialaneuk.com/nail-parlour/",
+    "sourceUrls": [
+      "https://wisterialaneuk.com/",
+      "https://www.instagram.com/wisterialaneuk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.382614,
+    "lng": -2.361805,
+    "facebook": "https://www.facebook.com/wisterialanebath"
+  },
+  {
+    "id": "beauty-at-no-32-bath",
+    "name": "Beauty At No.32",
+    "area": "bath",
+    "address": "32 Monmouth Street, Bath BA1 2AN",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.beautyatnumber32.co.uk/",
+    "bookingUrl": "https://www.phorest.com/salon/beautyno32",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1225 428741",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautyatnumber32.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.382107,
+    "lng": -2.363735,
+    "facebook": "https://www.facebook.com/BathBeautyatnumber32",
+    "embed": true
+  },
+  {
+    "id": "sacco-beauty-bath",
+    "name": "Sacco Beauty",
+    "area": "bath",
+    "address": "4 Monmouth Street, Bath BA1 1EP",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.saccobeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1225 471292",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Swedish Massage 55 mins",
+        "amount": 88,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep tissue Massage 55 mins",
+        "amount": 94,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aqua Massage 55 mins",
+        "amount": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.saccobeauty.com/massages",
+    "sourceUrls": [
+      "https://www.saccobeauty.com/",
+      "https://www.instagram.com/saccobeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.3815,
+    "lng": -2.362516,
+    "facebook": "https://www.facebook.com/SaccoBeauty"
+  },
+  {
+    "id": "dermaguru-bath",
+    "name": "DermaGuru",
+    "area": "bath",
+    "address": "Nourish Center, 33 Gay Street, Bath BA1 2NT",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.dermaguru.co.uk",
+    "bookingUrl": "https://bookings.gettimely.com/dermaguru/book",
+    "bookingPlatform": "timely",
+    "phone": "+44 1225 356972",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.dermaguru.co.uk/",
+      "https://www.instagram.com/dermaguru"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.384502,
+    "lng": -2.363322,
+    "facebook": "https://www.facebook.com/DermaGuruBath",
+    "embed": true
+  },
+  {
+    "id": "sj-beauty-bath",
+    "name": "SJ Beauty",
+    "area": "bath",
+    "address": "134 Wells Road, Bath BA2 3AH",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions"
+    ],
+    "website": "https://www.sj-beauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1225 339833",
+    "prices": [
+      {
+        "service": "eyelash-extensions",
+        "label": "Individual Eyelash Extensions *: 90min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Russian Volume Lashes*: 2hr 30min",
+        "amount": 95,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://sj-beauty.com/eye-treatments/",
+    "sourceUrls": [
+      "https://sj-beauty.com/",
+      "https://www.instagram.com/sjbeauty.bath"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.374119,
+    "lng": -2.367103,
+    "facebook": "https://www.facebook.com/SJ-Beauty-659439547473276"
+  },
+  {
+    "id": "chapel-row-beauty-rooms-bath",
+    "name": "Chapel Row Beauty Rooms",
+    "area": "bath",
+    "address": "8 Chapel Row, Bath BA1 1HN",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "https://www.chapelrowbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1225 426123",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "SkinCeutical custom facial 60 mins",
+        "amount": 62.5,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "SkinCeutical glycolic peel glow facial 60 mins",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Signature non-surgical facial 60 mins",
+        "amount": 62.5,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel manicure 50 mins",
+        "amount": 36.5,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Hard Gel Overlays 75 mins",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://chapelrowbeauty.co.uk/treatments/",
+    "sourceUrls": [
+      "https://chapelrowbeauty.co.uk/",
+      "https://www.instagram.com/chapelrowbeautyrooms"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.382778,
+    "lng": -2.364608,
+    "facebook": "https://www.facebook.com/ChapelRowBeautyRooms"
+  },
+  {
+    "id": "glow-beauty-bath",
+    "name": "Glow Beauty Bath",
+    "area": "bath",
+    "address": "5b Bartlett Street, Bath BA1 2QZ",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "https://www.glowbeautybath.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1225 443005",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Signature Gel Polish Manicure 1 hour",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.glowbeautybath.co.uk/",
+    "sourceUrls": [
+      "https://www.glowbeautybath.co.uk/",
+      "https://www.instagram.com/glowbeautybath"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.385651,
+    "lng": -2.361815,
+    "facebook": "https://www.facebook.com/863495783848823"
+  },
+  {
+    "id": "mk-beauty-bath",
+    "name": "MK Beauty Bath",
+    "area": "bath",
+    "address": "1 Margaret's Buildings, Bath BA1 2LP",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://www.mkbeautybath.net/",
+    "bookingUrl": "https://book.squareup.com/appointments/8hmti265zszu7f/location/L8MB7Y4A0CSJF/services",
+    "bookingPlatform": "square",
+    "phone": "+44 1225 466609",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mkbeautybath.net/",
+      "https://www.instagram.com/mkbeautybath"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.386414,
+    "lng": -2.365927,
+    "facebook": "https://www.facebook.com/MK-Beauty-1462728000624775",
+    "embed": true
+  },
+  {
+    "id": "calming-minervas-holistic-therapies-bath",
+    "name": "Calming Minerva's Holistic Therapies",
+    "area": "bath",
+    "address": "11 Northumberland Place, Bath BA1 5AR",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.minervahealing.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7908 750534",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.minervahealing.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.382374,
+    "lng": -2.36016
+  },
+  {
+    "id": "the-brow-place-bath",
+    "name": "The Brow Place",
+    "area": "bath",
+    "address": "1 Abbey Street, Bath BA1 1NN",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://thebrowplace.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1225 443821",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thebrowplace.co.uk/",
+      "https://www.instagram.com/thebrowplacebath"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.380817,
+    "lng": -2.35909,
+    "facebook": "https://www.facebook.com/The-Brow-Place-Bath-220914064752238"
+  },
+  {
+    "id": "la-deesse-beauty-loft-bath",
+    "name": "La Déesse Beauty Loft",
+    "area": "bath",
+    "address": "16 Green Street, Bath BA1 2JZ",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://ladeesse.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/la-deesse-beauty-loft-dkm2j9ca/all-offer?pId=210381",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1225 251398",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ladeesse.co.uk/",
+      "https://www.instagram.com/ladeesse_beauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.383373,
+    "lng": -2.360501,
+    "facebook": "https://www.facebook.com/ladeesse.co.uk",
+    "embed": false
+  },
+  {
+    "id": "saqua-beauty-clinic-bath",
+    "name": "Saqua Beauty Clinic",
+    "area": "bath",
+    "address": "2 Northumberland Buildings, Bath BA1 2JB",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.saqua.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7766 617766",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.saqua.co.uk/",
+      "https://www.instagram.com/saquabeauty",
+      "https://www.tiktok.com/@saquabeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.38327,
+    "lng": -2.362674,
+    "facebook": "https://www.facebook.com/saquabeauty"
+  },
+  {
+    "id": "amk-beauty-bath",
+    "name": "AMK Beauty",
+    "area": "bath",
+    "address": "87 High Street, Bath BA2 1DE",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://www.amkbeauty.co.uk/",
+    "bookingUrl": "https://www.vagaro.com/amkbeauty",
+    "bookingPlatform": "vagaro",
+    "phone": "+44 1225 732404",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "BIAB Manicure",
+        "amount": 32,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Manicure",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic",
+        "amount": 40,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.amkbeauty.co.uk/services",
+    "sourceUrls": [
+      "https://www.amkbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.380108,
+    "lng": -2.395871,
+    "facebook": "https://www.facebook.com/AMKbeautybath",
+    "embed": false
+  },
+  {
+    "id": "touch-thai-massage-spa-bath",
+    "name": "Touch Thai Massage Spa",
+    "area": "bath",
+    "address": "9 Widcombe Parade, Bath BA2 4JT",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.bathtouchthaimassagespa.co.uk/",
+    "bookingUrl": "https://appbooking.vdit.co.uk/Beauty/FindService/?cid=2025120313575191207",
+    "bookingPlatform": "other",
+    "phone": "+44 7849 039247",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.bathtouchthaimassagespa.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.376465,
+    "lng": -2.35411,
+    "facebook": "https://www.facebook.com/798612550206135",
+    "embed": true
+  },
+  {
+    "id": "the-bath-massage-company-bath",
+    "name": "The Bath Massage Company",
+    "area": "bath",
+    "address": "The Bath Practice, 26 Monmouth Street, Bath BA1 2AP",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.thebathpractice.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1225 427835",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thebathpractice.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.382404,
+    "lng": -2.364655
+  },
+  {
+    "id": "rose-holistic-treatments-bath",
+    "name": "Rose Holistic Treatments",
+    "area": "bath",
+    "address": "9 Avondale Road, Bath BA1 3EG",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.roseholistictreatments.co.uk/",
+    "bookingUrl": "https://roseholistictreatments.as.me/",
+    "bookingPlatform": "acuity",
+    "phone": "+44 7860 559184",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "60 Min Holistic Massage",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.roseholistictreatments.co.uk/",
+    "sourceUrls": [
+      "https://www.roseholistictreatments.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.382862,
+    "lng": -2.39437,
+    "facebook": "https://www.facebook.com/roseholistictreatments",
+    "embed": true
+  },
+  {
+    "id": "thy-spa-bath",
+    "name": "Thy Spa",
+    "area": "bath",
+    "address": "10 Quiet Street, Bath BA1 2JU",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://uk.thyspa.com/",
+    "bookingUrl": "https://www.fresha.com/book-now/thy-spa-uwqetdh0/services?share=true&pId=37714&utm_source=uk.thyspa.com&utm_medium=redirect&utm_campaign=booking&src=thyspa-uk&src_key=services&src_path=%2Fbook%2Fservices",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1225 727111",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Thai Facial 50 min",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Gold Collagen Facial 50 min",
+        "amount": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://uk.thyspa.com/",
+    "sourceUrls": [
+      "https://uk.thyspa.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.383221,
+    "lng": -2.361826,
+    "facebook": "https://www.facebook.com/626903173831423",
+    "embed": false
+  },
+  {
+    "id": "massage-therapy-at-mulberry-park-bath",
+    "name": "Massage Therapy at Mulberry Park",
+    "area": "bath",
+    "address": "15 Willis Road, Bath BA2 5EB",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.mulberrymassagebath.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7775 565560",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Swedish Massage 60 minutes",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.mulberrymassagebath.com/",
+    "sourceUrls": [
+      "https://www.mulberrymassagebath.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.36298,
+    "lng": -2.352581,
+    "facebook": "https://www.facebook.com/massagetherapyatmulberrypark"
+  },
+  {
+    "id": "hopwoods-holistic-therapies-bath",
+    "name": "Hopwood's Holistic Therapies",
+    "area": "bath",
+    "address": "Priston, Priston Village, Bath BA2 9ED",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.hh-therapies.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7488 318068",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hh-therapies.co.uk/",
+      "https://www.instagram.com/hopwoods_holistics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.340797,
+    "lng": -2.440847
+  },
+  {
+    "id": "bath-holistic-massage-bath",
+    "name": "Bath Holistic Massage",
+    "area": "bath",
+    "address": "11A Queen Street, Bath BA1 1HE",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "http://www.bathholisticmassage.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1225 984379",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://manipurahouse.com/",
+      "https://www.instagram.com/manipurahouse"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.382774,
+    "lng": -2.362036,
+    "facebook": "https://www.facebook.com/1404672753133007"
+  },
+  {
+    "id": "bath-massage-therapy-bath",
+    "name": "Bath Massage Therapy",
+    "area": "bath",
+    "address": "3 Newmarket Row, Bath BA2 4AN",
+    "services": [
+      "massage"
+    ],
+    "website": "https://bathmassagetherapy.com/",
+    "bookingUrl": "http://bathmassagetherapy.booksy.com/a/",
+    "bookingPlatform": "booksy",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bathmassagetherapy.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.382648,
+    "lng": -2.35815,
+    "embed": false
+  },
+  {
+    "id": "ks-holistic-therapies-bath",
+    "name": "Ks Holistic Therapies",
+    "area": "bath",
+    "address": "26 Upper Borough Walls, Bath BA1 1RH",
+    "services": [
+      "massage"
+    ],
+    "website": "https://ksholistic.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/ks-holistic-therapies-lr8us1sf/all-offer?share=true&pId=2487007",
+    "bookingPlatform": "fresha",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ksholistic.uk/",
+      "https://www.instagram.com/ks.holistic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.382496,
+    "lng": -2.36044,
+    "embed": false
+  },
+  {
+    "id": "mediterranean-therapy-bath",
+    "name": "Mediterranean Therapy",
+    "area": "bath",
+    "address": "2 Hetling Court, Bath BA1 1SH",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.mediterraneantherapy.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7378 275075",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Relaxing Full Body Massage 1 hour",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep Tissue Massage 1 hour",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Mediterranean Facial Treatments 1 hour",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.mediterraneantherapy.co.uk/our-services/",
+    "sourceUrls": [
+      "https://www.mediterraneantherapy.co.uk/",
+      "https://www.instagram.com/mediterraneantherapy"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.380436,
+    "lng": -2.361566,
+    "facebook": "https://www.facebook.com/mediterraneantherapy"
+  },
+  {
+    "id": "american-nails-and-beauty-bath",
+    "name": "American Nails and Beauty",
+    "area": "bath",
+    "address": "12 Westgate Street, Bath BA1 1EQ",
+    "services": [
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://operations4396.wordpress.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1225 789612",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 12,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://operations4396.wordpress.com/price-list/",
+    "sourceUrls": [
+      "https://operations4396.wordpress.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.381405,
+    "lng": -2.361355,
+    "facebook": "https://www.facebook.com/167809100085720"
+  }
+]

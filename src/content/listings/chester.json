@@ -1,0 +1,929 @@
+[
+  {
+    "id": "the-salon-chester",
+    "name": "The Salon",
+    "area": "chester",
+    "address": "5 Chantry Court, Chester CH1 4QN",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.thesalonchester.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1244 555038",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thesalonchester.co.uk/",
+      "https://www.instagram.com/thesalon_____"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.193439,
+    "lng": -2.927482,
+    "facebook": "https://www.facebook.com/search/top"
+  },
+  {
+    "id": "the-scented-garden-retreat-chester",
+    "name": "The Scented Garden Retreat",
+    "area": "chester",
+    "address": "6 Northgate Street, Chester CH1 2HA",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.scented-garden.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1244 900532",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.scented-garden.co.uk/",
+      "https://www.instagram.com/scentedgardenretreat"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.190819,
+    "lng": -2.890891,
+    "facebook": "https://www.facebook.com/thescentedgardenretreat"
+  },
+  {
+    "id": "spa-by-kasia-chester",
+    "name": "Spa By Kasia",
+    "area": "chester",
+    "address": "Grosvenor Pulford Hotel & Spa, Wrexham Road, Chester CH4 9DG",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.spabykasia.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1244 572199",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://spabykasia.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.13072,
+    "lng": -2.929123,
+    "approx": true,
+    "facebook": "https://www.facebook.com/123858410989831"
+  },
+  {
+    "id": "revive-chester",
+    "name": "Revive",
+    "area": "chester",
+    "address": "17 Handbridge, Chester CH4 7JE",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.revivehandbridge.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=9f4a15f0-70e7-42ad-9428-a15f0cb277b1&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1244 681610",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Monu active collagen-bio facial 60 mins",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Monu smoothing algae facial 60 mins",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microdermabrasion 30 mins",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://revivehandbridge.co.uk/treatments/facials/",
+    "sourceUrls": [
+      "https://revivehandbridge.co.uk/",
+      "https://www.instagram.com/revivehandbridge"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.184372,
+    "lng": -2.88773,
+    "facebook": "https://www.facebook.com/revivehandbridge",
+    "embed": false
+  },
+  {
+    "id": "the-beauty-studio-chester",
+    "name": "The Beauty Studio",
+    "area": "chester",
+    "address": "The Long Barn, High Street, Chester CH3 6PU",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.thebeautystudio.biz/",
+    "bookingUrl": "https://phorest.com/book/salons/thebeautystudiohighst",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1829 270511",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Non - invasive Carboxytherapy Facial",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Prescriptive Facial",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Cinderella/Black Tie Facial",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express Manicure",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai fusion body massage - 60 minutes",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thebeautystudio.biz/Treatments",
+    "sourceUrls": [
+      "https://www.thebeautystudio.biz/",
+      "https://www.instagram.com/the_beauty_studio"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.085098,
+    "lng": -2.878466,
+    "facebook": "https://www.facebook.com/175005019228167",
+    "embed": true
+  },
+  {
+    "id": "glow-beauty-chester",
+    "name": "GLOW Beauty Chester",
+    "area": "chester",
+    "address": "42 Lower Bridge Street, Chester CH1 1RS",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://www.glow-beauty.com",
+    "bookingUrl": "https://glowwrexham.phorest.me/locations/",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1244 348483",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://glow-beauty.com/",
+      "https://www.instagram.com/glow_beauty_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.18758,
+    "lng": -2.890488,
+    "facebook": "https://www.facebook.com/GLOWbeautysalons",
+    "embed": false
+  },
+  {
+    "id": "hoole-medi-spa-chester",
+    "name": "Hoole Medi Spa",
+    "area": "chester",
+    "address": "51 Hoole Road, Chester CH2 3NH",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.hoolemedispa.co.uk/",
+    "bookingUrl": "https://www.phorest.com/salon/hoolemedispa",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1244 319628",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Aromatherapy Body Massage – 55 minutes",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Full Body Massage – 55 minutes",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep Tissue Massage – 55 minute",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hoolemedispa.co.uk/massage",
+    "sourceUrls": [
+      "https://www.hoolemedispa.co.uk/",
+      "https://www.instagram.com/hoolemedispa"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.200191,
+    "lng": -2.876463,
+    "facebook": "https://www.facebook.com/292193737894190",
+    "embed": true
+  },
+  {
+    "id": "nu-me-beauty-aesthetics-chester",
+    "name": "NU-ME Beauty & Aesthetics",
+    "area": "chester",
+    "address": "14 Christleton Road, Chester CH3 5UG",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://www.nu-mebeauty.co.uk/",
+    "bookingUrl": "https://www.fresha.com/a/nu-me-beauty-aesthetics-chester-uk-92-boughton-iyr5x8c8/booking?menu=true",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1244 243567",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nu-mebeauty.co.uk/",
+      "https://www.instagram.com/nume_beauty_and_aesthetics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.19157,
+    "lng": -2.870506,
+    "facebook": "https://www.facebook.com/NUMEbeautyandaesthetics",
+    "embed": false
+  },
+  {
+    "id": "i-siam-thai-massage-and-spa-chester",
+    "name": "I-siam Thai Massage And Spa",
+    "area": "chester",
+    "address": "28a Frodsham Street, Chester CH1 3JL",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.isiamspa.com/",
+    "bookingUrl": "https://www.fresha.com/book-now/i-siam-thai-massage-spa-r4ik97wu/services?lid=705040&share=true&pId=662092",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1244 630780",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Full body massage 60 min",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.isiamspa.com/treatments",
+    "sourceUrls": [
+      "https://www.isiamspa.com/",
+      "https://www.instagram.com/i.siamspa"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.191902,
+    "lng": -2.888132,
+    "facebook": "https://www.facebook.com/i.SiamThaiSpa",
+    "embed": false
+  },
+  {
+    "id": "baan-bifern-thai-therapist-massage-chester",
+    "name": "Baan Bifern Thai Therapist Massage",
+    "area": "chester",
+    "address": "Flat 2, 7 Upper Northgate Street, Chester CH1 4EE",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.baanbifernmassage.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7952 616070",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.baanbifernmassage.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.1945,
+    "lng": -2.89385
+  },
+  {
+    "id": "phatcha-thai-massage-and-beauty-chester",
+    "name": "Phatcha Thai Massage and Beauty",
+    "area": "chester",
+    "address": "Frodsham Street, Chester CH1 3LE",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.phatchathaimassage.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7544 373149",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Deep tissue 60mins",
+        "amount": 55,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://Www.phatchathaimassage.co.uk/",
+    "sourceUrls": [
+      "https://Www.phatchathaimassage.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.19265,
+    "lng": -2.888683,
+    "facebook": "https://www.facebook.com/Phatcha-Thai-massage-and-beauty-327561554727542"
+  },
+  {
+    "id": "health-wellbeing-therapies-chester",
+    "name": "Health & Wellbeing Therapies",
+    "area": "chester",
+    "address": "29 Wealstone Court, Newton Lane, Chester CH2 1HA",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.h-wtherapies.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7501 312647",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.h-wtherapies.co.uk/",
+      "https://www.instagram.com/hwtherapies"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.206833,
+    "lng": -2.87781,
+    "facebook": "https://www.facebook.com/hwtherapies.co.uk"
+  },
+  {
+    "id": "nunas-thai-massage-chester",
+    "name": "Nuna's Thai Massage",
+    "area": "chester",
+    "address": "2nd floor, 68 Watergate Street, Chester CH1 2LA",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.nunasthaimassage.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7379 467661",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Full body Thai Traditional massage (1hr)",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Full body Thai oil massage (1hr)",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Full body Swedish massage (1hr)",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://nunasthaimassage.uk/",
+    "sourceUrls": [
+      "https://nunasthaimassage.uk/",
+      "https://www.instagram.com/nunas.massage"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.190048,
+    "lng": -2.894483,
+    "facebook": "https://www.facebook.com/nunasthaimassage"
+  },
+  {
+    "id": "the-nail-beauty-hub-hoole-chester",
+    "name": "The Nail & Beauty Hub Hoole",
+    "area": "chester",
+    "address": "Accent House, 26a Charles Street, Chester CH2 3AY",
+    "services": [
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.thenailandbeautyhub.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1244 343915",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Nail extensions (full set)",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Extensions including Gel Polish",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thenailandbeautyhub.co.uk/prices/",
+    "sourceUrls": [
+      "https://www.thenailandbeautyhub.co.uk/",
+      "https://www.instagram.com/thenailhubhoole"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.199295,
+    "lng": -2.874586,
+    "facebook": "https://www.facebook.com/TheNailAndBeautyHubHoole"
+  },
+  {
+    "id": "simply-beautiful-nails-chester",
+    "name": "Simply Beautiful Nails",
+    "area": "chester",
+    "address": "16 Glastonbury Avenue, Chester CH2 1NG",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nailschester.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1244 345931",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full Set of Acrylic Nails",
+        "amount": 43,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Simplicité PolyDip",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Manicure",
+        "amount": 26,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://nailschester.co.uk/services",
+    "sourceUrls": [
+      "https://nailschester.co.uk/wordpress/",
+      "https://www.instagram.com/simply_beautiful_nails"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.21685,
+    "lng": -2.871804,
+    "facebook": "https://www.facebook.com/nailschester"
+  },
+  {
+    "id": "novum-chester",
+    "name": "Novum",
+    "area": "chester",
+    "address": "73 High Street, Chester CH3 8JA",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://novumsalons.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1829 740112",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish (Short Hair)",
+        "amount": 44,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish (Long Hair)",
+        "amount": 49,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish (Very Long Hair)",
+        "amount": 59,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.novumsalons.co.uk/tarvin-chester-hairdresser-cut-and-finish",
+    "sourceUrls": [
+      "https://www.novumsalons.co.uk/",
+      "https://www.instagram.com/novumsalonsgroup",
+      "https://www.tiktok.com/@novumsalons"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.197849,
+    "lng": -2.763127,
+    "facebook": "https://www.facebook.com/novumsalonsgroup"
+  },
+  {
+    "id": "dd-hair-beauty-chester",
+    "name": "DD Hair & Beauty",
+    "area": "chester",
+    "address": "Mode Hair Salon, Frodsham Street, Chester CH1 3JJ",
+    "services": [
+      "hairdressers",
+      "beauty-salons"
+    ],
+    "website": "https://ddhairandbeauty.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=f9198a32-0da8-4647-8e2f-c721e08eca64&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1244 723300",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ddhairandbeauty.co.uk/",
+      "https://www.instagram.com/ddhair_beauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.193127,
+    "lng": -2.888979,
+    "facebook": "https://www.facebook.com/modesalonchester",
+    "embed": false
+  },
+  {
+    "id": "vain-chester",
+    "name": "Vain",
+    "area": "chester",
+    "address": "First Floor, 68 Watergate Street, Chester CH1 2LA",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://www.houseofvain.co.uk/",
+    "bookingUrl": "https://booksy.com/en-gb/128735_vainhomme_barber_588056_chester",
+    "bookingPlatform": "booksy",
+    "phone": "+44 1244 346202",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://houseofvain.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.189972,
+    "lng": -2.894316,
+    "facebook": "https://www.facebook.com/VAINatelier",
+    "embed": false
+  },
+  {
+    "id": "lamb-chester",
+    "name": "lamb",
+    "area": "chester",
+    "address": "59a Bridge Street, Chester CH1 1NW",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.lambchester.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1244 329476",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies Haircuts with Georgia",
+        "amount": 60,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.lambchester.co.uk/",
+    "sourceUrls": [
+      "https://www.lambchester.co.uk/",
+      "https://www.instagram.com/Lamb_chester_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.188858,
+    "lng": -2.890946,
+    "facebook": "https://www.facebook.com/198343347427270"
+  },
+  {
+    "id": "number-1-chester",
+    "name": "Number 1",
+    "area": "chester",
+    "address": "1 Rufus Court Row, Chester CH1 2JB",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://number1-hairdresser.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1244 351326",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://number1-hairdresser.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.193771,
+    "lng": -2.892359,
+    "facebook": "https://www.facebook.com/pages/Number-1/911942085511099"
+  },
+  {
+    "id": "sensari-hair-beauty-chester",
+    "name": "Sensari Hair & Beauty",
+    "area": "chester",
+    "address": "84 Boughton, Chester CH3 5AQ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.sensari.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1244 320588",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sensari.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.192337,
+    "lng": -2.877171,
+    "facebook": "https://www.facebook.com/101033394926013"
+  },
+  {
+    "id": "just-cuts-chester",
+    "name": "Just Cuts",
+    "area": "chester",
+    "address": "94 Northgate Street, Chester CH1 2HT",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://justcutschester.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1244 317007",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Clipper cut 10 min",
+        "amount": 9,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.justcutschester.com/",
+    "sourceUrls": [
+      "https://www.justcutschester.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.192905,
+    "lng": -2.892719,
+    "facebook": "https://www.facebook.com/158109847534112"
+  },
+  {
+    "id": "morgan-hair-studio-chester",
+    "name": "Morgan Hair Studio",
+    "area": "chester",
+    "address": "2A Upton Drive, Chester CH2 1BU",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.morganhairstudio.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1244 378781",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Dry cut",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet cut",
+        "amount": 18,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://morganhairstudio.co.uk/menu",
+    "sourceUrls": [
+      "https://morganhairstudio.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.209202,
+    "lng": -2.892561,
+    "facebook": "https://www.facebook.com/163193644435"
+  },
+  {
+    "id": "hair-repair-smp-chester",
+    "name": "Hair Repair SMP Chester",
+    "area": "chester",
+    "address": "74 Lower Bridge Street, Chester CH1 1RU",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.hairrepairsmpclinic.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7709 189390",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairrepairsmpclinic.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.186848,
+    "lng": -2.88992
+  },
+  {
+    "id": "ego-x-barbers-chester",
+    "name": "Ego X Barbers",
+    "area": "chester",
+    "address": "63 Bridge Street Row E, Chester CH1 1NW",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.ego-x.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1244 403331",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ego-x.co.uk/",
+      "https://www.instagram.com/egoxbarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.188721,
+    "lng": -2.890918,
+    "facebook": "https://www.facebook.com/Egochester"
+  },
+  {
+    "id": "yolo-barber-chester",
+    "name": "Yolo barber",
+    "area": "chester",
+    "address": "36a High Street, Chester CH3 8EE",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.yolobarber.com/",
+    "bookingUrl": "https://nearcut.com/features",
+    "bookingPlatform": "nearcut",
+    "phone": "+44 7842 016161",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.yolobarber.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.197403,
+    "lng": -2.764433,
+    "facebook": "https://www.facebook.com/yolobarberchester",
+    "embed": false
+  },
+  {
+    "id": "groom-lounge-barbershop-chester",
+    "name": "Groom Lounge Barbershop",
+    "area": "chester",
+    "address": "Chester Road, Chester CH4 0DP",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://www.groomloungebarbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Gents Haircut",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.groomloungebarbers.co.uk/",
+    "sourceUrls": [
+      "http://www.groomloungebarbers.co.uk/",
+      "https://www.instagram.com/groomloungebarbershop"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.168346,
+    "lng": -2.971461,
+    "facebook": "https://www.facebook.com/groomloungebarbershop"
+  },
+  {
+    "id": "fractured-society-barbershop-chester",
+    "name": "Fractured Society Barbershop",
+    "area": "chester",
+    "address": "82 Weston Grove, Chester CH2 1QL",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.fracturedsociety.co.uk/blog/howwegothere",
+    "bookingUrl": "https://booksy.com/en-gb/17637_fractured-society-barber-shop_barber_596344_upton?do=invite&_branch_match_id=1435643286836963239&utm_medium=merchant_customer_invite&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXT07J0UvKz88urtRLzs%2FVL8zIT%2FcPKTG09EmyrytKTUstKsrMS49PKsovL04tsg1OTEssygQAUKirOTwAAAA%3D",
+    "bookingPlatform": "booksy",
+    "phone": "+44 1244 382066",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircut",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skinfade",
+        "amount": 23,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Scissor cut",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.fracturedsociety.co.uk/services",
+    "sourceUrls": [
+      "https://www.fracturedsociety.co.uk/blog/howwegothere",
+      "https://www.instagram.com/fracturedsocietyartistic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.214191,
+    "lng": -2.880747,
+    "facebook": "https://www.facebook.com/fracturedsocietyco",
+    "embed": false
+  },
+  {
+    "id": "locks-and-lashes-chester",
+    "name": "Locks And Lashes",
+    "area": "chester",
+    "address": "5 Kilmorey Park Avenue, Chester CH2 3QU",
+    "services": [
+      "eyelash-extensions",
+      "hairdressers"
+    ],
+    "website": "https://locksandlasheschester.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7508 059566",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.locksandlasheschester.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.200294,
+    "lng": -2.877815
+  },
+  {
+    "id": "this-is-moxi-chester",
+    "name": "This is moxi",
+    "area": "chester",
+    "address": "4 High Street, Chester CH4 8SE",
+    "services": [
+      "makeup-artists"
+    ],
+    "website": "https://www.moximakeup.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/this-is-moxi-v1z6y8sk/all-offer?pId=484834",
+    "bookingPlatform": "fresha",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.moximakeup.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.179657,
+    "lng": -2.920675,
+    "facebook": "https://www.facebook.com/pg/thisismoxi/photos",
+    "embed": false
+  }
+]

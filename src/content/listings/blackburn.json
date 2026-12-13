@@ -1,0 +1,428 @@
+[
+  {
+    "id": "flossy-hair-salon-blackburn",
+    "name": "Flossy Hair Salon",
+    "area": "blackburn",
+    "address": "430 Preston Old Road, Blackburn BB2 5LP",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://flossyhairsalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1254 208343",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Root Tint",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full Head Tint",
+        "amount": 54,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "T-Section",
+        "amount": 31,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://flossyhairsalon.co.uk/",
+    "sourceUrls": [
+      "https://flossyhairsalon.co.uk/",
+      "https://www.instagram.com/flossyhairsalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.732533,
+    "lng": -2.520747,
+    "facebook": "https://www.facebook.com/Flossy-Hair-Salon-2080883325564387"
+  },
+  {
+    "id": "bamboo-langho-blackburn",
+    "name": "Bamboo Langho",
+    "area": "blackburn",
+    "address": "1 Ribblesdale View, Blackburn BB6 8BZ",
+    "services": [
+      "nail-salons",
+      "eyelash-extensions",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.bamboo-langho.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1254 248830",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel polish",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB with gel polish",
+        "amount": 38.5,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Russian lashes full set",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Classics lashes full set",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Catio Vital Facial",
+        "amount": 66,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Catio Lift Facial",
+        "amount": 66,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Catio Vital Lift Facial",
+        "amount": 82,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://bamboo-langho.co.uk/our-treatments/",
+    "sourceUrls": [
+      "https://bamboo-langho.co.uk/",
+      "https://www.instagram.com/bamboolangho"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.804203,
+    "lng": -2.448575,
+    "facebook": "https://www.facebook.com/bamboobeautysalon"
+  },
+  {
+    "id": "beauty-lounge-4-you-blackburn",
+    "name": "Beauty Lounge 4 You",
+    "area": "blackburn",
+    "address": "486 Bolton Road, Blackburn BB2 4JP",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "http://beautylounge4you.co.uk/",
+    "bookingUrl": "https://www.fresha.com/a/bb-lounge-skin-laser-blackburn-486-bolton-road-p4iw5q3z/booking?entryPoint=book_now_link",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7531 766858",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure with gel polish",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB / hard gel",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Nail extensions",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://bbloungeskinandlaser.co.uk/nails/",
+    "sourceUrls": [
+      "https://bbloungeskinandlaser.co.uk/",
+      "https://www.instagram.com/beautylounge4you"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.725098,
+    "lng": -2.487893,
+    "facebook": "https://www.facebook.com/beautyl4you",
+    "embed": false
+  },
+  {
+    "id": "rsb-aesthetics-blackburn",
+    "name": "Rsb Aesthetics",
+    "area": "blackburn",
+    "address": "70 King William Street, Blackburn BB1 7DT",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.rsbaesthetics.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7940 389073",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Meline ID Microneedling",
+        "amount": 180,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://rsbaesthetics.co.uk/pigmentation",
+    "sourceUrls": [
+      "https://rsbaesthetics.co.uk/",
+      "https://www.instagram.com/rsbaesthetics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.750332,
+    "lng": -2.485133,
+    "facebook": "https://www.facebook.com/199904040856179"
+  },
+  {
+    "id": "elysian-blackburn",
+    "name": "Elysian",
+    "area": "blackburn",
+    "address": "918 Whalley New Road, Blackburn BB1 9BD",
+    "services": [
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.elysian-beauty.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/elysian-bdyeashe/services?lid=270510&share=true&pId=252609",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1254 246651",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full Set of Hard Gel",
+        "amount": 41,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full Set of Acrylic",
+        "amount": 41,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish",
+        "amount": 26,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.elysian-beauty.co.uk/treatments",
+    "sourceUrls": [
+      "https://www.elysian-beauty.co.uk/",
+      "https://www.instagram.com/elysianwilpshire",
+      "https://www.tiktok.com/@elysianbeautywilpshire"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.779331,
+    "lng": -2.4774,
+    "facebook": "https://www.facebook.com/elysianwilpshire",
+    "embed": false
+  },
+  {
+    "id": "la-femme-blackburn",
+    "name": "La Femme",
+    "area": "blackburn",
+    "address": "1 Church View, Blackburn BB1 9HL",
+    "services": [
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.lafemmebeauty.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/la-femme-qtg5mele/services?lid=861595&pId=810134",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1254 245389",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Signature Hydrafacial 30mins",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Bespoke Platinum Hydrafacial 60 mins",
+        "amount": 145,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Hydraplaning Facial 90 mins",
+        "amount": 165,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.lafemmebeauty.co.uk/hydrafacial",
+    "sourceUrls": [
+      "https://www.lafemmebeauty.co.uk/",
+      "https://www.instagram.com/lafemmebeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.791222,
+    "lng": -2.486236,
+    "facebook": "https://www.facebook.com/lafemmebeauty1",
+    "embed": false
+  },
+  {
+    "id": "the-beauty-retreat-blackburn",
+    "name": "The Beauty Retreat",
+    "area": "blackburn",
+    "address": "304 Bolton Road, Blackburn BB2 4HY",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://www.beauty-retreat.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1254 694040",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beauty-retreat.co.uk/",
+      "https://www.instagram.com/the_beauty_retreat_blackburn"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.728565,
+    "lng": -2.491369,
+    "facebook": "https://www.facebook.com/beauty.retreat.blackburn"
+  },
+  {
+    "id": "azalea-nails-beauty-blackburn",
+    "name": "Azalea Nails & Beauty",
+    "area": "blackburn",
+    "address": "The Barn, Lower Woodcocks Farm, York Lane, Blackburn BB6 8DW",
+    "services": [
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "http://www.azaleanailsandbeauty.co.uk/",
+    "bookingUrl": "https://azaleanailsandbeauty.setmore.com/",
+    "bookingPlatform": "setmore",
+    "phone": "+44 7946 542395",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full Set Acrylic / Gel Extensions",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder in a Bottle (BIAB)",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish Hands",
+        "amount": 22,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.azaleanailsandbeauty.co.uk/prices.htm",
+    "sourceUrls": [
+      "http://www.azaleanailsandbeauty.co.uk/",
+      "https://www.instagram.com/Azaleanailsandbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.801266,
+    "lng": -2.450312,
+    "facebook": "https://www.facebook.com/Azaleanailsandbeauty",
+    "embed": true
+  },
+  {
+    "id": "form-barbershop-blackburn",
+    "name": "Form Barbershop",
+    "area": "blackburn",
+    "address": "42 Queen Street, Blackburn BB6 7QQ",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://www.formbarbershop.co.uk/",
+    "bookingUrl": "https://getsquire.com/booking/book/form-barbershop-clitheroe-clitheroe-1",
+    "bookingPlatform": "other",
+    "phone": "+44 1254 888392",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.formbarbershop.co.uk/",
+      "https://www.instagram.com/formbarbershopuk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.786179,
+    "lng": -2.405438,
+    "facebook": "https://www.facebook.com/formbarbershopuk",
+    "embed": false
+  },
+  {
+    "id": "new-look-barbers-blackburn",
+    "name": "New Look Barbers",
+    "area": "blackburn",
+    "address": "18 King Street, Blackburn BB2 2DH",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.newlookbarbershop.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7954 042170",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Skin fade",
+        "amount": 14,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Classic cut",
+        "amount": 10,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.newlookbarbershop.co.uk/",
+    "sourceUrls": [
+      "https://www.newlookbarbershop.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.746887,
+    "lng": -2.485993
+  },
+  {
+    "id": "soulcentric-blackburn",
+    "name": "Soulcentric",
+    "area": "blackburn",
+    "address": "1a Glebe Street, Blackburn BB6 7AA",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.soulcentric.me.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7385 587302",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://soulcentric.me.uk/",
+      "https://www.instagram.com/soulcentricme"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.785587,
+    "lng": -2.406832,
+    "facebook": "https://www.facebook.com/100531584706695"
+  }
+]

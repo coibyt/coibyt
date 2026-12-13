@@ -1,0 +1,1192 @@
+[
+  {
+    "id": "the-hair-group-swindon",
+    "name": "The Hair Group",
+    "area": "swindon",
+    "address": "23 High Street, Swindon SN1 3EG",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.thehairgroupswindon.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=1a677a82-6168-4b85-aacd-a2892b704687&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1793 484988",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry",
+        "amount": 46,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry Short",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thehairgroupswindon.co.uk/prices_old_town",
+    "sourceUrls": [
+      "https://thehairgroupswindon.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.551731,
+    "lng": -1.773677,
+    "embed": false
+  },
+  {
+    "id": "pixal-rose-hair-design-swindon",
+    "name": "Pixal Rose Hair Design",
+    "area": "swindon",
+    "address": "200 Rodbourne Road, Swindon SN2 2AA",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://pixalrosehairdesign.com/",
+    "bookingUrl": "https://www.fresha.com/a/pixal-rose-hair-design-swindon-163-rodbourne-road-owdqm7ka/booking?menu=true&dppub=true",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1793 487964",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.pixalrosehairdesign.com/",
+      "https://www.instagram.com/pixalrose_vegansalon_swindon_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.56316,
+    "lng": -1.799958,
+    "facebook": "https://www.facebook.com/PixalRose",
+    "embed": false
+  },
+  {
+    "id": "brunettes-hair-salon-swindon",
+    "name": "Brunettes Hair Salon",
+    "area": "swindon",
+    "address": "24 Wood Street, Swindon SN1 4AB",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://brunetteshairsalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1793 529157",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies Cut & Blow-dry",
+        "amount": 44,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow-dry & Styling",
+        "amount": 26,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "All Over Colour",
+        "amount": 42,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://brunetteshairsalon.co.uk/prices.php",
+    "sourceUrls": [
+      "https://brunetteshairsalon.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.552494,
+    "lng": -1.776117,
+    "facebook": "https://www.facebook.com/130566850306027"
+  },
+  {
+    "id": "madames-hair-beauty-swindon",
+    "name": "Madames Hair & Beauty",
+    "area": "swindon",
+    "address": "6, Covingham Square, Covingham Drive, Swindon SN3 5AA",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "http://www.madameshairbeauty.com/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=359328bd-d437-4292-88ee-d354e89496de&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1793 488758",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.madameshairbeauty.com/",
+      "https://www.instagram.com/madameshairbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.567608,
+    "lng": -1.738703,
+    "facebook": "https://www.facebook.com/madameshairbeauty",
+    "embed": false
+  },
+  {
+    "id": "ciannas-hair-lounge-beauty-bar-swindon",
+    "name": "Ciannas Hair Lounge & Beauty Bar",
+    "area": "swindon",
+    "address": "124a High Street, Swindon SN4 7AU",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.ciannashairlounge.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1793 293860",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ciannashairlounge.com/",
+      "https://www.instagram.com/ciannashairlounge"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.54287,
+    "lng": -1.902761,
+    "facebook": "https://www.facebook.com/ciannashairlounge"
+  },
+  {
+    "id": "salon-52-swindon",
+    "name": "Salon 52",
+    "area": "swindon",
+    "address": "52 Godwin Court, Swindon SN1 4BB",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://www.salon52.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1793 431558",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash, cut & blow dry",
+        "amount": 37,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow dry",
+        "amount": 23,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.salon52.co.uk/service.html",
+    "sourceUrls": [
+      "http://www.salon52.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.551857,
+    "lng": -1.775632,
+    "facebook": "https://www.facebook.com/salon52swindon"
+  },
+  {
+    "id": "the-den-swindon",
+    "name": "The Den",
+    "area": "swindon",
+    "address": "214 Beechcroft Road, Swindon SN2 7QQ",
+    "services": [
+      "nail-salons",
+      "hairdressers",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.thedensalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1793 722299",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Basic Manicure",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel nails",
+        "amount": 31,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder Gel",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash, cut & blow dry",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow-dry",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Basic Facial",
+        "amount": 31,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Collagen Facial",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Deep Cleansing Facial",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Full Body Massage 60 mins",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thedensalon.co.uk/",
+    "sourceUrls": [
+      "https://www.thedensalon.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.590054,
+    "lng": -1.764584,
+    "facebook": "https://www.facebook.com/thedenhairandbeautysalonswindon"
+  },
+  {
+    "id": "capelli-group-swindon",
+    "name": "Capelli Group",
+    "area": "swindon",
+    "address": "78a Thames Avenue, Swindon SN25 3NT",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.capelligroup.co.uk/",
+    "bookingUrl": "https://bookings.gettimely.com/capelligroup/bb/book",
+    "bookingPlatform": "timely",
+    "phone": "+44 1793 615615",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.capelligroup.co.uk/",
+      "https://www.instagram.com/CapelliGroup",
+      "https://www.tiktok.com/@CapelliGroup"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.587635,
+    "lng": -1.796272,
+    "facebook": "https://www.facebook.com/CapelliGroup",
+    "embed": true
+  },
+  {
+    "id": "the-hair-booth-swindon",
+    "name": "The Hair Booth",
+    "area": "swindon",
+    "address": "16 Laburnum Road, Swindon SN2 1QY",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.swindonsalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7917 551171",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.swindonsalon.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.583107,
+    "lng": -1.783553
+  },
+  {
+    "id": "bloomin-beautiful-swindon",
+    "name": "Bloomin Beautiful",
+    "area": "swindon",
+    "address": "28 Victoria Road, Swindon SN1 3AW",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.bloominbeautiful.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1793 537569",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "BB Bespoke Relaxation Facials 60 Minutes",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "BB Bespoke Relaxation Facials",
+        "amount": 155,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "BB Bespoke Relaxation Facials 90 Mins",
+        "amount": 108,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.bloominbeautiful.co.uk/menu",
+    "sourceUrls": [
+      "https://www.bloominbeautiful.co.uk/",
+      "https://www.instagram.com/bloominbeautiful"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.557167,
+    "lng": -1.778995,
+    "facebook": "https://www.facebook.com/10211963117169911"
+  },
+  {
+    "id": "bleu-beauty-wellness-swindon",
+    "name": "BLEU Beauty & Wellness",
+    "area": "swindon",
+    "address": "1A, Lucena House Shaw Village Centre, Swindon SN5 5PY",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.bleubeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1793 976616",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.bleubeauty.co.uk/",
+      "https://www.instagram.com/bleubeautywellness"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.567841,
+    "lng": -1.837521,
+    "facebook": "https://www.facebook.com/BleuBeautyWellness"
+  },
+  {
+    "id": "the-laser-clinic-swindon",
+    "name": "The Laser Clinic",
+    "area": "swindon",
+    "address": "60 High Street, Swindon SN4 7AQ",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.swindonlaserclinic.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1793 686486",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Microdermabrasion (30mins)",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://swindonlaserclinic.co.uk/prices/",
+    "sourceUrls": [
+      "https://swindonlaserclinic.co.uk/",
+      "https://www.instagram.com/rwblaserclinic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.543522,
+    "lng": -1.901947,
+    "facebook": "https://www.facebook.com/TheLaserClinicSwindon"
+  },
+  {
+    "id": "sugaura-swindon",
+    "name": "Sugaura",
+    "area": "swindon",
+    "address": "19 Middle Ground, Swindon SN4 8LJ",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.sugaura.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1793 852300",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full set - Natural",
+        "amount": 39,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.sugaura.com/prices.html",
+    "sourceUrls": [
+      "http://www.sugaura.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.544708,
+    "lng": -1.880261,
+    "facebook": "https://www.facebook.com/sugaura"
+  },
+  {
+    "id": "kays-beauty-salon-swindon",
+    "name": "Kay's Beauty Salon",
+    "area": "swindon",
+    "address": "96 Cricklade Road, Swindon SN2 8AF",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://www.kaysbeautysalon.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1793 524317",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Chemical peels",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure with polish",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure with gel polish",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kaysbeautysalon.com/pricing/",
+    "sourceUrls": [
+      "https://kaysbeautysalon.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.571808,
+    "lng": -1.776981,
+    "facebook": "https://www.facebook.com/464065203698546"
+  },
+  {
+    "id": "beyoutiful-beauty-and-aesthetics-swindon",
+    "name": "Beyoutiful Beauty And Aesthetics",
+    "area": "swindon",
+    "address": "133 Cloatley Crescent, Swindon SN4 7FX",
+    "services": [
+      "beauty-salons",
+      "eyelash-extensions"
+    ],
+    "website": "https://www.bbawiltshire.co.uk/",
+    "bookingUrl": "https://www.fresha.com/a/beyoutiful-beauty-and-aesthetics-royal-wootton-bassett-133-cloatley-crescent-io9eqq1j/booking",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7864 932411",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bbawiltshire.co.uk/",
+      "https://www.instagram.com/beyoutifulbeautyandaesthetics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.534718,
+    "lng": -1.895785,
+    "facebook": "https://www.facebook.com/beyoutifulbeautyandaesthetics",
+    "embed": false
+  },
+  {
+    "id": "timeless-aesthetics-beauty-swindon",
+    "name": "Timeless Aesthetics Beauty",
+    "area": "swindon",
+    "address": "3 Teo Close, Swindon SN25 4EN",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions"
+    ],
+    "website": "https://www.timelessaesthetics.beauty/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7713 634063",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Microneedling Facial",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Pro Facial",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.timelessaesthetics.beauty/",
+    "sourceUrls": [
+      "https://www.timelessaesthetics.beauty/",
+      "https://www.instagram.com/timelessaestheticsbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.605637,
+    "lng": -1.790666,
+    "facebook": "https://www.facebook.com/lashed.up.3"
+  },
+  {
+    "id": "the-treatment-rooms-swindon",
+    "name": "The Treatment Rooms",
+    "area": "swindon",
+    "address": "13 High Street, Swindon SN6 8AN",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "https://www.treatmentroomsshrivenham.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1793 784444",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Bespoke Advanced Facial",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microneedling with Dermapen",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicures",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder Gel",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.treatmentroomsshrivenham.co.uk/treatment-guide",
+    "sourceUrls": [
+      "https://www.treatmentroomsshrivenham.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.599129,
+    "lng": -1.652325,
+    "facebook": "https://www.facebook.com/463085157089413"
+  },
+  {
+    "id": "above-and-beyond-aesthetics-swindon",
+    "name": "Above and Beyond Aesthetics",
+    "area": "swindon",
+    "address": "33 High Street, Swindon SN6 8AN",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://aboveandbeyondaesthetics.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/above-and-beyond-aesthetics-m75nwaw0/all-offer?pId=1037966",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7854 047126",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.aboveandbeyondaesthetics.co.uk/",
+      "https://www.instagram.com/aboveandbeyondaesthetic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.598587,
+    "lng": -1.654201,
+    "facebook": "https://www.facebook.com/rebeccasbeauty87",
+    "embed": false
+  },
+  {
+    "id": "secrets-beauty-salon-swindon",
+    "name": "Secrets Beauty Salon",
+    "area": "swindon",
+    "address": "The Ridge, Swindon SN26 7AS",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.blunsdonhouse.co.uk/wellbeing/beauty",
+    "bookingUrl": "https://www.phorest.com/salon/secrets",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1793 721701",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.blunsdonhouse.co.uk/wellbeing/beauty",
+      "https://www.instagram.com/blunsdon_house_hotel"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.61351,
+    "lng": -1.790226,
+    "facebook": "https://www.facebook.com/BlunsdonHouseHotel",
+    "embed": true
+  },
+  {
+    "id": "dauphine-aesthetics-lab-swindon",
+    "name": "Dauphine Aesthetics Lab",
+    "area": "swindon",
+    "address": "Suite 2A Cheviot House, 41 Bath Road, Swindon SN1 4AS",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.dauphineaestheticslab.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7542 572178",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.dauphineaestheticslab.com/?fbclid=PAAaZNY3WywFdz-jSxfkRY_IRzcgwqk3DlPvs8HjRnyZd19h6v2NvGe7DKB_I_aem_ASdDJw2C5OeXswoPm3UdtdFWVOFV5Q2ueNh0g735sQxdJJQVEp5PKIjp0ePiJ2B9OF4",
+      "https://www.instagram.com/dauphineaestheticslab",
+      "https://www.tiktok.com/@dauphineaestheticslab"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.551575,
+    "lng": -1.773933
+  },
+  {
+    "id": "a-style-barbers-swindon",
+    "name": "A Style Barbers",
+    "area": "swindon",
+    "address": "117 Manchester Road, Swindon SN1 2AF",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://astylebarbers.co.uk/",
+    "bookingUrl": "https://booksy.com/en-gb/16768_a-style-barbers_barber-shop_1180742_swindon",
+    "bookingPlatform": "booksy",
+    "phone": "+44 7526 774324",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ASTYLEBARBERS.CO.UK/",
+      "https://www.instagram.com/astylebarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.565445,
+    "lng": -1.778635,
+    "facebook": "https://www.facebook.com/astylebarbers",
+    "embed": false
+  },
+  {
+    "id": "the-boss-barber-swindon",
+    "name": "The Boss Barber",
+    "area": "swindon",
+    "address": "30 Havelock Street, Swindon SN1 1SD",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://thebossbarber.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Gents Haircut",
+        "amount": 13,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Stylist Skin Fade",
+        "amount": 16,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Full Scissor Cut",
+        "amount": 17,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thebossbarber.com/",
+    "sourceUrls": [
+      "https://thebossbarber.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.559605,
+    "lng": -1.78515,
+    "facebook": "https://www.facebook.com/bossbarber1"
+  },
+  {
+    "id": "uppercuts-barbershop-swindon",
+    "name": "Uppercuts Barbershop",
+    "area": "swindon",
+    "address": "127 High Street, Swindon SN4 7AY",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.uppercutsbarbershop.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7763 776880",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.uppercutsbarbershop.uk/",
+      "https://www.instagram.com/uppercuts_barbershop"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.542473,
+    "lng": -1.903336,
+    "facebook": "https://www.facebook.com/UPPERCUTSBARBERSHOPROYALWOOTTONBASSETT"
+  },
+  {
+    "id": "route-8-barbers-swindon",
+    "name": "Route 8 Barbers",
+    "area": "swindon",
+    "address": "Orbital centre, Thamesdown Drive, Swindon SN25 4AN",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.route8barbershop.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1793 278891",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Men's Haircuts",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade /Taper",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Scissors cut",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.route8barbershop.co.uk/legal-notice",
+    "sourceUrls": [
+      "https://www.route8barbershop.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.596264,
+    "lng": -1.806113,
+    "facebook": "https://www.facebook.com/625257234349838"
+  },
+  {
+    "id": "punchdrunkbarber-swindon",
+    "name": "Punchdrunkbarber",
+    "area": "swindon",
+    "address": "Sensor house, Langley Road, Swindon SN5 5WB",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.punchdrunkbarber.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7538 463681",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Gents haircuts",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.punchdrunkbarber.com/",
+    "sourceUrls": [
+      "https://www.punchdrunkbarber.com/",
+      "https://www.instagram.com/punchdrunkbarber"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.572731,
+    "lng": -1.832548,
+    "facebook": "https://www.facebook.com/punchdrunkbarber"
+  },
+  {
+    "id": "mir-barbers-swindon",
+    "name": "Mir Barbers",
+    "area": "swindon",
+    "address": "543 Cricklade Road, Swindon SN2 1AH",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.mirbarbers.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1793 976900",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Gents Hair Cut",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Full Scissor Cut",
+        "amount": 18,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.mirbarbers.com/",
+    "sourceUrls": [
+      "https://www.mirbarbers.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.584812,
+    "lng": -1.775445,
+    "facebook": "https://www.facebook.com/278026749524275"
+  },
+  {
+    "id": "the-barber-shop-swindon",
+    "name": "The Barber Shop",
+    "area": "swindon",
+    "address": "1 Wood Street, Swindon SN4 7BB",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://thebarbershop.online/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1793 850950",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Crew cut",
+        "amount": 15.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thebarbershop.online/",
+    "sourceUrls": [
+      "https://www.thebarbershop.online/",
+      "https://www.instagram.com/gh_thebarbershop"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.541569,
+    "lng": -1.905332,
+    "facebook": "https://www.facebook.com/barbersinbassett"
+  },
+  {
+    "id": "solo-nails-and-eyes-swindon",
+    "name": "Solo Nails And Eyes",
+    "area": "swindon",
+    "address": "28 High Street, Swindon SN6 7AQ",
+    "services": [
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://sololashandnailbar.co.uk/",
+    "bookingUrl": "https://squareup.com/appointments/book/503mhy7594wis5/L8H1Q76E8E7HT/start",
+    "bookingPlatform": "square",
+    "phone": "+44 7854 329510",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel polish",
+        "amount": 23,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express manicure",
+        "amount": 11,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microdermabrasion facial",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Deluxe microdermabrasion facial",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning facial",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.sololashandnailbar.co.uk/services",
+    "sourceUrls": [
+      "https://www.sololashandnailbar.co.uk/",
+      "https://www.instagram.com/solobeautyhighworth"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.630653,
+    "lng": -1.711609,
+    "facebook": "https://www.facebook.com/profile.php?id=100086878084905",
+    "embed": true
+  },
+  {
+    "id": "piyada-thai-massage-spa-swindon",
+    "name": "Piyada Thai Massage Spa",
+    "area": "swindon",
+    "address": "25 Faringdon Road, Swindon SN1 5AR",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.piyadathaimassagespa.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1793 435635",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.piyadathaimassagespa.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.561497,
+    "lng": -1.789051,
+    "facebook": "https://www.facebook.com/PiyadaThaiMassageSpa"
+  },
+  {
+    "id": "discovering-alternative-health-swindon",
+    "name": "Discovering Alternative Health",
+    "area": "swindon",
+    "address": "10 Wood Street, Swindon SN1 4AB",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.discovering-health.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7708 028525",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Thai Massage 1 hour",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.discovering-health.com/prices.html",
+    "sourceUrls": [
+      "https://www.discovering-health.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.552483,
+    "lng": -1.775112,
+    "facebook": "https://www.facebook.com/228320067181910"
+  },
+  {
+    "id": "sri-zen-den-swindon",
+    "name": "Sri Zen Den",
+    "area": "swindon",
+    "address": "Second Floor, 1 The Square, Swindon SN1 3EB",
+    "services": [
+      "massage"
+    ],
+    "website": "https://zenden-uk.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7949 799681",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.zenden-uk.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.551628,
+    "lng": -1.773538,
+    "facebook": "https://www.facebook.com/933096860048115"
+  },
+  {
+    "id": "mantra-thai-massage-swindon",
+    "name": "Mantra Thai Massage",
+    "area": "swindon",
+    "address": "204 Rodbourne Road, Swindon SN2 2AA",
+    "services": [
+      "massage"
+    ],
+    "website": "https://supremethaimassage.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7983 679786",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Deep Tissue Massage 60 Minutes",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Traditional Thai Massage 60 Minutes",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Sports Massage 60 Minutes",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://supremethaimassage.co.uk/services/",
+    "sourceUrls": [
+      "https://supremethaimassage.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.562939,
+    "lng": -1.799851,
+    "facebook": "https://www.facebook.com/Supremethaimassage"
+  },
+  {
+    "id": "urban-retreat-swindon",
+    "name": "Urban Retreat",
+    "area": "swindon",
+    "address": "4 Burcot Close, Swindon SN25 2BN",
+    "services": [
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://theurbanretreat.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7875 377036",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Anti-Aging Facial",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://theurbanretreat.net/facials/",
+    "sourceUrls": [
+      "https://theurbanretreat.net/",
+      "https://www.instagram.com/the_urban_retreat_sd"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.599888,
+    "lng": -1.823931,
+    "facebook": "https://www.facebook.com/Urban-Retreat-168991660677390"
+  },
+  {
+    "id": "sports-massage-swindon",
+    "name": "Sports Massage Swindon",
+    "area": "swindon",
+    "address": "77A High Street, Wroughton, Swindon SN4 9JU",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.sportsmassageswindon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7849 367479",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sportsmassageswindon.co.uk/",
+      "https://www.instagram.com/squarespace"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.522827,
+    "lng": -1.796843,
+    "approx": true,
+    "facebook": "https://www.facebook.com/sportsmassageswindon"
+  },
+  {
+    "id": "body-boost-therapy-swindon",
+    "name": "Body Boost Therapy",
+    "area": "swindon",
+    "address": "1 The Masons, Swindon SN5 4DJ",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.bodyboosttherapy.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7748 947746",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bodyboosttherapy.co.uk/",
+      "https://www.instagram.com/bodyboosttherapy"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.586109,
+    "lng": -1.880654,
+    "facebook": "https://www.facebook.com/bbtbev"
+  },
+  {
+    "id": "swindon-soft-tissue-therapy-swindon",
+    "name": "Swindon Soft Tissue Therapy",
+    "area": "swindon",
+    "address": "Simply Gym, Chelmsford Road, Swindon SN5 7HX",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.swindonsofttissuetherapy.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7786 658118",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://swindonsofttissuetherapy.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.564701,
+    "lng": -1.824223,
+    "facebook": "https://www.facebook.com/SwindonSoftTissueTherapy"
+  }
+]

@@ -1,0 +1,586 @@
+[
+  {
+    "id": "harlow-house-of-beauty-harrogate",
+    "name": "Harlow House Of Beauty",
+    "area": "harrogate",
+    "address": "131 Otley Road, Harrogate HG2 0AG",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.harlowhouseofbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1423 875775",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Signature Manicure",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Standard Gel Manicure",
+        "amount": 47,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://harlowhouseofbeauty.co.uk/orly-treatments/",
+    "sourceUrls": [
+      "https://harlowhouseofbeauty.co.uk/",
+      "https://www.instagram.com/harlowhouseofbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.981533,
+    "lng": -1.55843,
+    "facebook": "https://www.facebook.com/harlowhousebeauty"
+  },
+  {
+    "id": "the-scissors-project-harrogate",
+    "name": "The Scissors Project",
+    "area": "harrogate",
+    "address": "45 Tower Street, Harrogate HG1 1HS",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://thescissorsproject.com/",
+    "bookingUrl": "https://thescissorsproject.nearcut.com/book/shops/O7NSQ5/services",
+    "bookingPlatform": "nearcut",
+    "phone": "+44 7944 392397",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://Thescissorsproject.com/",
+      "https://www.instagram.com/thescissorsproject"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.989502,
+    "lng": -1.53865,
+    "facebook": "https://www.facebook.com/The-Scissors-Project-219782032677892",
+    "embed": false
+  },
+  {
+    "id": "snob-harrogate",
+    "name": "Snob",
+    "area": "harrogate",
+    "address": "18 Kings Road, Harrogate HG1 1BT",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.snobharrogate.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1423 527960",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.snobharrogate.co.uk/",
+      "https://www.instagram.com/snobharrogate"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.995129,
+    "lng": -1.54311,
+    "facebook": "https://www.facebook.com/snobharrogate"
+  },
+  {
+    "id": "the-treatment-rooms-harrogate",
+    "name": "The Treatment Rooms",
+    "area": "harrogate",
+    "address": "18A Mayfield Grove, Harrogate HG1 5HB",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.beauty-thetreatmentrooms.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1423 875678",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beauty-thetreatmentrooms.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.996422,
+    "lng": -1.537941,
+    "facebook": "https://www.facebook.com/thetreatmentroomsharrogate"
+  },
+  {
+    "id": "cdl-aesthetics-harrogate",
+    "name": "Cdl Aesthetics",
+    "area": "harrogate",
+    "address": "24a Cheltenham Mount, Harrogate HG1 1DL",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.cdlaesthetics.co.uk/",
+    "bookingUrl": "https://www.vagaro.com/cdlaesthetics",
+    "bookingPlatform": "vagaro",
+    "phone": "+44 7968 696244",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.cdlaesthetics.co.uk/",
+      "https://www.instagram.com/cdlaesthetics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.995758,
+    "lng": -1.541021,
+    "facebook": "https://www.facebook.com/cdlaesthetics",
+    "embed": false
+  },
+  {
+    "id": "renaissance-health-beauty-spa-harrogate",
+    "name": "Renaissance Health & Beauty Spa",
+    "area": "harrogate",
+    "address": "64a Station Parade, Harrogate HG1 1TU",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.renaissance-harrogate.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1423 709040",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Prescriptive facial",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Revolutionary ultra sound facial",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://renaissance-harrogate.co.uk/facials/",
+    "sourceUrls": [
+      "https://renaissance-harrogate.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.993454,
+    "lng": -1.538526
+  },
+  {
+    "id": "skin-sanctuary-harrogate",
+    "name": "Skin Sanctuary",
+    "area": "harrogate",
+    "address": "36 Parliament Street, Harrogate HG1 2RL",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.skinsanctuary.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1423 538539",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Antioxidant vitamin facial treatment 60 minutes",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "3-Bright Facial 50mins",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.skinsanctuary.co.uk/facial/",
+    "sourceUrls": [
+      "https://www.skinsanctuary.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.994236,
+    "lng": -1.543469,
+    "facebook": "https://www.facebook.com/389108734470422"
+  },
+  {
+    "id": "harrogate-skin-studio-harrogate",
+    "name": "Harrogate Skin Studio",
+    "area": "harrogate",
+    "address": "26a E Parade, Harrogate HG1 5LT",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.harrogateskinstudio.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7375 692659",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.harrogateskinstudio.co.uk/",
+      "https://www.instagram.com/harrogateskinstudio"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.995548,
+    "lng": -1.533513,
+    "facebook": "https://www.facebook.com/harrogateskinstudio.co.uk"
+  },
+  {
+    "id": "the-ottoman-rooms-harrogate",
+    "name": "The Ottoman Rooms",
+    "area": "harrogate",
+    "address": "The Phoenix Lounge Hair & Beauty, 73 Station Parade, Harrogate HG1 1ST",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "http://theottomanrooms.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7904 939169",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Microneedling facial",
+        "amount": 150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://theottomanrooms.co.uk/facials/",
+    "sourceUrls": [
+      "http://theottomanrooms.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.991413,
+    "lng": -1.537352,
+    "facebook": "https://www.facebook.com/The-Ottoman-Rooms-102459096463932"
+  },
+  {
+    "id": "headroom-harrogate",
+    "name": "Headroom Harrogate",
+    "area": "harrogate",
+    "address": "4 Oxford Street, Harrogate HG1 1QJ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.headroomharrogate.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1423 504232",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://headroomharrogate.co.uk/",
+      "https://www.instagram.com/headroomharrogate"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.994637,
+    "lng": -1.538785,
+    "facebook": "https://www.facebook.com/pg/HeadroomHairHarrogate"
+  },
+  {
+    "id": "revive-skin-and-beauty-harrogate",
+    "name": "Revive Skin and Beauty",
+    "area": "harrogate",
+    "address": "First Floor, Wellness Rooms, 1 Cold Bath Place, Harrogate HG2 0PQ",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.reviveskinandbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1423 209066",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Murad AHA Rapid Exfoliator Chemical Peel 60/30mins",
+        "amount": 85,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Murad Retinol Advanced Chemical Peel 75/30mins",
+        "amount": 95,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Murad Multi-Layered Skin Chemical Peel",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Elim Manicure",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Elim Manicure with Shellac",
+        "amount": 42,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.reviveskinandbeauty.co.uk/services-3-10",
+    "sourceUrls": [
+      "https://www.reviveskinandbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.988434,
+    "lng": -1.550509,
+    "facebook": "https://www.facebook.com/186682538592511"
+  },
+  {
+    "id": "the-french-reception-harrogate",
+    "name": "The French Reception",
+    "area": "harrogate",
+    "address": "7-9 Westmoreland Street, Harrogate HG1 5AY",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://thefrenchreception.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1423 709777",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thefrenchreception.com/",
+      "https://www.instagram.com/thefrenchreception"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.997429,
+    "lng": -1.529906,
+    "facebook": "https://www.facebook.com/2126475004244689"
+  },
+  {
+    "id": "pearl-beauty-and-hair-salon-harrogate",
+    "name": "Pearl Beauty and Hair Salon",
+    "area": "harrogate",
+    "address": "2 Parliament Street, Harrogate HG1 2QZ",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.pearlbeautysalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7877 855966",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "1 Blow Dry",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "2 Cut and Finish",
+        "amount": 42,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "3 High/ Lowlights (including cut and finish)",
+        "amount": 84,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.pearlbeautysalon.co.uk/hair-treatments",
+    "sourceUrls": [
+      "https://www.pearlbeautysalon.co.uk/",
+      "https://www.instagram.com/pearlbeauty_harrogate"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.993214,
+    "lng": -1.54261,
+    "facebook": "https://www.facebook.com/pearlbeautyharrogate"
+  },
+  {
+    "id": "bebabo-hair-salon-harrogate",
+    "name": "Bebabo Hair Salon Harrogate",
+    "area": "harrogate",
+    "address": "2 Cold Bath Road, Harrogate HG2 0NF",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.bebabo.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1423 500660",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bebabo.co.uk/",
+      "https://www.instagram.com/bebabo_harrogate"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.992676,
+    "lng": -1.545788,
+    "facebook": "https://www.facebook.com/Bebabo.hair"
+  },
+  {
+    "id": "hampsthwaite-hair-beauty-salon-harrogate",
+    "name": "Hampsthwaite Hair & Beauty Salon",
+    "area": "harrogate",
+    "address": "5 High Street, Harrogate HG3 2EP",
+    "services": [
+      "hairdressers",
+      "nail-salons"
+    ],
+    "website": "https://www.hampsthwaitesalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Full Head Colour",
+        "amount": 77,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Root Retouch",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Half Head Headlights",
+        "amount": 88,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hampsthwaitesalon.co.uk/prices",
+    "sourceUrls": [
+      "https://www.hampsthwaitesalon.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.023804,
+    "lng": -1.605999,
+    "facebook": "https://www.facebook.com/hampsthwaitehair"
+  },
+  {
+    "id": "bohair-harrogate",
+    "name": "Bohair",
+    "area": "harrogate",
+    "address": "1 Crown Place, Harrogate HG1 2RY",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.bohair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blowdry",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://bohair.co.uk/price-list",
+    "sourceUrls": [
+      "https://bohair.co.uk/",
+      "https://www.instagram.com/bohairsalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.993641,
+    "lng": -1.546477,
+    "facebook": "https://www.facebook.com/bohairsalon"
+  },
+  {
+    "id": "barber-mack-harrogate",
+    "name": "Barber & Mack",
+    "area": "harrogate",
+    "address": "10 Montpellier Street, Harrogate HG1 2TQ",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.barberandmack.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1423 705778",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircut",
+        "amount": 38.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://barberandmack.co.uk/barbers-and-pricing/",
+    "sourceUrls": [
+      "https://barberandmack.co.uk/",
+      "https://www.instagram.com/barberandmack"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.993172,
+    "lng": -1.543932,
+    "facebook": "https://www.facebook.com/barberandmack"
+  },
+  {
+    "id": "the-barber-harrogate",
+    "name": "The Barber Harrogate",
+    "area": "harrogate",
+    "address": "2a Church Avenue, Harrogate HG1 4HE",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.harrogatebarber.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1423 503111",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Skin Fade with Foils",
+        "amount": 22,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.harrogatebarber.com/",
+    "sourceUrls": [
+      "https://www.harrogatebarber.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.004154,
+    "lng": -1.535377,
+    "facebook": "https://www.facebook.com/thebarberharrogate"
+  },
+  {
+    "id": "thai-garden-massage-harrogate",
+    "name": "Thai Garden Massage",
+    "area": "harrogate",
+    "address": "Warren Lodge, Ripon Road, Harrogate HG3 2AT",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.thaigardenmassage.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7753 323292",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thaigardenmassage.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.015862,
+    "lng": -1.559526,
+    "facebook": "https://www.facebook.com/1673483172886730"
+  }
+]

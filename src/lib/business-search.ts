@@ -8,7 +8,7 @@ import { prisma } from "@/lib/prisma";
 // categories through these lists, not just to literal service names.
 const CATEGORY_KEYWORDS: Record<string, string[]> = {
   nails: [
-    "nail", "nails", "móng", "mong", "sơn gel", "son gel", "gel", "manicure", "pedicure", "nối móng",
+    "nail", "nails", "nail salon", "nail salons", "nail bar", "nail technician", "biab", "acrylics", "acrylic nails", "móng", "mong", "sơn gel", "son gel", "gel", "manicure", "pedicure", "nối móng",
     "kynsi", "kynnet", "kynsien", "rakennekynnet", "geelilakka", "geelilakkaus", "manikyyri", "jalkahoito", "pedikyyri",
     "geelikynnet", "geelikynsi", "jalkahoidot", "kestolakkaus",
     "nagel", "nägel", "naegel", "fingernägel", "gelnägel", "gelnaegel", "gellack", "shellac", "maniküre", "manikuere", "pediküre", "pedikuere", "fußpflege", "fusspflege", "neumodellage",
@@ -16,17 +16,17 @@ const CATEGORY_KEYWORDS: Record<string, string[]> = {
     "nehty", "nehtů", "nehtu", "nehtové studio", "gelové", "gelove", "manikúra", "manikura", "pedikúra", "pedikura",
   ],
   "eyebrows-lashes": [
-    "lash", "lashes", "brow", "brows", "eyelash", "mi", "nối mi", "noi mi", "lông mi", "chân mày", "lông mày",
+    "lash", "lashes", "lash tech", "lash technician", "russian volume", "threading", "brow", "brows", "eyelash", "mi", "nối mi", "noi mi", "lông mi", "chân mày", "lông mày",
     "ripset", "ripsi", "ripsien", "ripsienpidennys", "pidennys", "kulmat", "kulmien",
     "wimper", "wimpern", "wimpernverlängerung", "augenbrauen", "brauen",
     "rzęsy", "rzęs", "rzesy", "rzes", "brwi",
     "řasy", "řas", "rasy", "prodloužení řas", "obočí", "oboci",
   ],
-  "hair-salon": ["hair", "haircut", "tóc", "toc", "cắt tóc", "cat toc", "nhuộm", "uốn", "kampaamo", "hius", "hiukset", "hiustenleikkaus", "parturi-kampaamo", "friseur", "frisör", "frisoer", "damenfriseur", "haare", "haarschnitt", "haarverlängerung", "strähnen", "balayage", "fryzjer", "włosy", "włosów", "wlosy", "strzyżenie", "strzyzenie", "kadeřnictví", "kadernictvi", "kadeřník", "vlasy", "střih", "strih"],
-  barber: ["barber", "cắt tóc nam", "râu", "parturi", "parta", "barbier", "herrenfriseur", "bart", "bartpflege", "broda", "brody", "holičství", "holicstvi", "vousy"],
+  "hair-salon": ["hair", "haircut", "hairdresser", "hairdressers", "hairdressing", "hair stylist", "blow dry", "blow-dry", "highlights", "tóc", "toc", "cắt tóc", "cat toc", "nhuộm", "uốn", "kampaamo", "hius", "hiukset", "hiustenleikkaus", "parturi-kampaamo", "friseur", "frisör", "frisoer", "damenfriseur", "haare", "haarschnitt", "haarverlängerung", "strähnen", "balayage", "fryzjer", "włosy", "włosów", "wlosy", "strzyżenie", "strzyzenie", "kadeřnictví", "kadernictvi", "kadeřník", "vlasy", "střih", "strih"],
+  barber: ["barber", "barbers", "barbershop", "gents hairdresser", "skin fade", "beard trim", "cắt tóc nam", "râu", "parturi", "parta", "barbier", "herrenfriseur", "bart", "bartpflege", "broda", "brody", "holičství", "holicstvi", "vousy"],
   "spa-massage": ["spa", "spas", "massage", "thaimassage", "mát xa", "mat xa", "matxa", "hieronta", "hierova", "hieroja", "masaż", "masaz", "masáž", "masáže", "masaze"],
-  skincare: ["facial", "skincare", "da mặt", "chăm sóc da", "kasvohoito", "kasvohoidot", "ihonhoito", "kosmetologi", "kosmetik", "gesichtsbehandlung", "gesichtspflege", "gesichtsreinigung", "hautpflege", "kosmetyczny", "kosmetyczka", "twarz", "kosmetika", "pleť", "čištění pleti"],
-  makeup: ["makeup", "make-up", "trang điểm", "trang diem", "meikki", "meikkaus", "ehostus", "schminken", "visagist", "brautstyling", "makijaż", "makijaz", "líčení", "liceni"],
+  skincare: ["facial", "skincare", "beautician", "beauticians", "beauty salon", "beauty salons", "beauty therapist", "waxing", "dermaplaning", "da mặt", "chăm sóc da", "kasvohoito", "kasvohoidot", "ihonhoito", "kosmetologi", "kosmetik", "gesichtsbehandlung", "gesichtspflege", "gesichtsreinigung", "hautpflege", "kosmetyczny", "kosmetyczka", "twarz", "kosmetika", "pleť", "čištění pleti"],
+  makeup: ["makeup", "make-up", "make up", "make up artist", "trang điểm", "trang diem", "meikki", "meikkaus", "ehostus", "schminken", "visagist", "brautstyling", "makijaż", "makijaz", "líčení", "liceni"],
   wellness: ["wellness", "thư giãn", "hyvinvointi", "rentoutus"],
 };
 

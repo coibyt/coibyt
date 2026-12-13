@@ -1,0 +1,1337 @@
+[
+  {
+    "id": "boome-peterborough",
+    "name": "Boome",
+    "area": "peterborough",
+    "address": "27 Market Street, Peterborough PE7 1BA",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.boome.biz/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1733 205499",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and finish",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Long hair cut and finish",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 45,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.boome.biz/services.php",
+    "sourceUrls": [
+      "https://www.boome.biz/",
+      "https://www.instagram.com/boomehb"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.556454,
+    "lng": -0.130137,
+    "facebook": "https://www.facebook.com/boomehb"
+  },
+  {
+    "id": "house-of-varsha-beauty-therapy-peterborough",
+    "name": "House Of Varsha Beauty Therapy",
+    "area": "peterborough",
+    "address": "85 Sprignall, Peterborough PE3 9YG",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "makeup-artists"
+    ],
+    "website": "https://www.houseofvarshabeautytherapy.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7985 217277",
+    "prices": [
+      {
+        "service": "makeup-artists",
+        "label": "Day Makeup/Evening Makeup in Salon (1 hour)",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "makeup-artists",
+        "label": "European Bridal Makeup in Salon (1 hour)",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "makeup-artists",
+        "label": "Indian Makeup in Salon (1 hour)",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.houseofvarshabeautytherapy.co.uk/makeup/",
+    "sourceUrls": [
+      "https://www.houseofvarshabeautytherapy.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.583038,
+    "lng": -0.290529
+  },
+  {
+    "id": "remember-the-magic-salon-peterborough",
+    "name": "Remember The Magic Salon",
+    "area": "peterborough",
+    "address": "83b Manor WAY, Peterborough PE6 8PX",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.rememberthemagicsalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7808 165978",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full Set",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish",
+        "amount": 27,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.rememberthemagicsalon.co.uk/price-list-231212.html",
+    "sourceUrls": [
+      "https://www.rememberthemagicsalon.co.uk/",
+      "https://www.instagram.com/rememberthemagicsalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.672935,
+    "lng": -0.294937,
+    "facebook": "https://www.facebook.com/rememberthemagicsalon"
+  },
+  {
+    "id": "beauty-rituals-advanced-skin-and-aesthetics-peterborough",
+    "name": "Beauty Rituals Advanced Skin And Aesthetics",
+    "area": "peterborough",
+    "address": "156 Broadway, Peterborough PE7 3JD",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://skintherapiesclinic.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7933 210023",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Enzyme Facial",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Facial",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Crystal wand facial",
+        "amount": 41,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.skintherapiesclinic.co.uk/price-list",
+    "sourceUrls": [
+      "https://www.skintherapiesclinic.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.51828,
+    "lng": -0.258058
+  },
+  {
+    "id": "the-nest-spa-and-beauty-therapies-peterborough",
+    "name": "The Nest Spa and Beauty Therapies",
+    "area": "peterborough",
+    "address": "Unit 5F, Aston Business Park, Shrewsbury Avenue, Peterborough PE2 7BF",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://www.thenestspaandbeauty.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/the-nest-spa-and-beauty-therapies-e7n3fh8d/all-offer?share&pId=867524",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7707 299604",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Prescriptive 30 Facial 30 mins",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Prescriptive 60 Facial 60 mins",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Prescriptive 75 Facial 75 mins",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thenestspaandbeauty.co.uk/facial-treatments/",
+    "sourceUrls": [
+      "https://thenestspaandbeauty.co.uk/",
+      "https://www.instagram.com/the_nest_peterborough"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.55711,
+    "lng": -0.264639,
+    "facebook": "https://www.facebook.com/TheNestPeterborough",
+    "embed": false
+  },
+  {
+    "id": "salon-81-peterborough",
+    "name": "Salon 81",
+    "area": "peterborough",
+    "address": "226 Dogsthorpe Road, Peterborough PE1 3PB",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.81broadway.com/",
+    "bookingUrl": "https://www.fresha.com/store/salon-81-online-store-skgvwrhh?pId=1184131",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1733 602602",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Skin peels",
+        "amount": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.81broadway.com/pricelist",
+    "sourceUrls": [
+      "https://www.81broadway.com/",
+      "https://www.instagram.com/salon81.beauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.590546,
+    "lng": -0.240207,
+    "facebook": "https://www.facebook.com/salon81.beauty",
+    "embed": false
+  },
+  {
+    "id": "truly-confident-aesthetics-peterborough",
+    "name": "Truly Confident Aesthetics",
+    "area": "peterborough",
+    "address": "1c West Street, Peterborough PE6 7DU",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.trulyconfidentaesthetics.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7951 484752",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.trulyconfidentaesthetics.net/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.634861,
+    "lng": -0.3445
+  },
+  {
+    "id": "the-beauty-retreat-peterborough",
+    "name": "The Beauty Retreat",
+    "area": "peterborough",
+    "address": "122 Church Street, Peterborough PE6 8AL",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.thebeauty-retreat.co.uk/",
+    "bookingUrl": "https://www.fresha.com/the-beauty-retreat-nye1m5pb/booking?menu=true",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1778 380840",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thebeauty-retreat.co.uk/",
+      "https://www.instagram.com/thebeautyretreat"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.675495,
+    "lng": -0.317831,
+    "facebook": "https://www.facebook.com/beautyretreat122",
+    "embed": false
+  },
+  {
+    "id": "my-body-essentials-peterborough",
+    "name": "My Body Essentials",
+    "area": "peterborough",
+    "address": "48 Papyrus Road, Peterborough PE4 5BH",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.mybodyessentials.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7710 603121",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Cosmeceutical Facial Lifts",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mybodyessentials.co.uk/my-body-essentials-price-list",
+    "sourceUrls": [
+      "https://mybodyessentials.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.616688,
+    "lng": -0.290661,
+    "facebook": "https://www.facebook.com/mybodyessentials"
+  },
+  {
+    "id": "unique-brows-peterborough",
+    "name": "Unique Brows",
+    "area": "peterborough",
+    "address": "3 Marconi Drive, Peterborough PE7 3ZR",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.uniquebrows.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7584 687707",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.uniquebrows.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.520027,
+    "lng": -0.266129
+  },
+  {
+    "id": "little-bird-hair-design-peterborough",
+    "name": "Little Bird Hair Design",
+    "area": "peterborough",
+    "address": "27 Maxwell Road, Peterborough PE2 7JE",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://littlebirdhairdesign.co.uk/",
+    "bookingUrl": "https://www.fresha.com/providers/little-bird-hair-design-u8666k6j?pId=255428",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7927 227888",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Shampoo and cut",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & blow dry long hair",
+        "amount": 42.5,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & blow dry short hair",
+        "amount": 37.5,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Clipper cut",
+        "amount": 18,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.littlebirdhairdesign.co.uk/services-pricing/",
+    "sourceUrls": [
+      "https://www.littlebirdhairdesign.co.uk/",
+      "https://www.instagram.com/littlebirdhairdesign"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.557545,
+    "lng": -0.2601,
+    "facebook": "https://www.facebook.com/littlebirdhairdesign",
+    "embed": false
+  },
+  {
+    "id": "the-old-forge-hair-beauty-peterborough",
+    "name": "The Old Forge Hair & Beauty",
+    "area": "peterborough",
+    "address": "12 Cross Street, Peterborough PE7 3DE",
+    "services": [
+      "hairdressers",
+      "eyelash-extensions",
+      "beauty-salons"
+    ],
+    "website": "https://www.theoldforgesalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1733 245392",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Re-Style, Cut and Blow Dry",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://theoldforgesalon.co.uk/hair-treatments/",
+    "sourceUrls": [
+      "https://theoldforgesalon.co.uk/",
+      "https://www.instagram.com/beautyattheforge"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.535774,
+    "lng": -0.223351,
+    "facebook": "https://www.facebook.com/theoldforgehairandbeauty"
+  },
+  {
+    "id": "hair-beautique-peterborough",
+    "name": "Hair Beautique",
+    "area": "peterborough",
+    "address": "17 Market Street, Peterborough PE7 1BA",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://hairbeautique.co.uk/",
+    "bookingUrl": "http://hairbeautique27.booksy.com/f/",
+    "bookingPlatform": "booksy",
+    "phone": "+44 1733 214906",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Straight Finish",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 28,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hairbeautique.co.uk/prices-services",
+    "sourceUrls": [
+      "https://www.hairbeautique.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.556446,
+    "lng": -0.129508,
+    "facebook": "https://www.facebook.com/1677184602577065",
+    "embed": false
+  },
+  {
+    "id": "emilio-hair-design-peterborough",
+    "name": "Emilio Hair Design Peterborough",
+    "area": "peterborough",
+    "address": "2a Orton Avenue, Peterborough PE2 9HL",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.emiliohairdesign.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1733 349230",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.emiliohairdesign.co.uk/",
+      "https://www.instagram.com/emilio_hair_design"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.558464,
+    "lng": -0.255154,
+    "facebook": "https://www.facebook.com/177183065669873"
+  },
+  {
+    "id": "seven-hair-body-peterborough",
+    "name": "Seven Hair & Body",
+    "area": "peterborough",
+    "address": "70 Storrington Way, Peterborough PE4 6QP",
+    "services": [
+      "hairdressers",
+      "beauty-salons"
+    ],
+    "website": "https://www.sevenhairbody.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1733 322727",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Hair Cut",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle/long hair",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash & Cut",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Facial",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.sevenhairbody.co.uk/",
+    "sourceUrls": [
+      "https://www.sevenhairbody.co.uk/",
+      "https://www.instagram.com/sevenhairbody"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.610287,
+    "lng": -0.268402,
+    "facebook": "https://www.facebook.com/sevenhairbody"
+  },
+  {
+    "id": "serenity-loves-peterborough",
+    "name": "Serenity Loves",
+    "area": "peterborough",
+    "address": "438 Oundle Road, Peterborough PE2 7DB",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "eyelash-extensions",
+      "barbers",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.serenityloves.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1733 687835",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel polish manicure",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express gel polish",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Extension Full Set",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Classic eyelash full set",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Hybrid eyelash full set",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Russian Volume full set",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Standard facial",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Luxury facial",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplanning 30min facial",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Swedish full body massage (60 mins*)",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.serenityloves.co.uk/beauty-salon-peterborough/",
+    "sourceUrls": [
+      "https://www.serenityloves.co.uk/",
+      "https://www.instagram.com/serenitylovesofficial"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.559975,
+    "lng": -0.268164,
+    "facebook": "https://www.facebook.com/SerenityLovesPeterborough"
+  },
+  {
+    "id": "verso-hair-salon-peterborough",
+    "name": "Verso Hair Salon",
+    "area": "peterborough",
+    "address": "Walton Retail Park, 971 Lincoln Road, Peterborough PE4 6AF",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://www.verso-hair.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies Cut and Blow Dry",
+        "amount": 75,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 85,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 65,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.verso-hair.com/prices/",
+    "sourceUrls": [
+      "https://www.verso-hair.com/",
+      "https://www.instagram.com/versohair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.601269,
+    "lng": -0.265352,
+    "facebook": "https://www.facebook.com/versohairsalon"
+  },
+  {
+    "id": "spencers-hair-salon-peterborough",
+    "name": "Spencers Hair Salon",
+    "area": "peterborough",
+    "address": "969 Lincoln Road, Peterborough PE4 6AF",
+    "services": [
+      "hairdressers",
+      "barbers",
+      "beauty-salons"
+    ],
+    "website": "https://www.spencershairsalon.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1733 324568",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blowdry",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Re-Style & Long Hair",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Wet Cut",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "One Length Clipper Cut",
+        "amount": 18,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.spencershairsalon.com/price-list/",
+    "sourceUrls": [
+      "https://www.spencershairsalon.com/",
+      "https://www.instagram.com/spencershairsalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.60133,
+    "lng": -0.265039
+  },
+  {
+    "id": "elam-hair-studio-peterborough",
+    "name": "Elam Hair Studio",
+    "area": "peterborough",
+    "address": "43 Lockwood Way, Peterborough PE7 8QP",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.elamhairstudio.com/",
+    "bookingUrl": "https://www.fresha.com/a/elam-hair-studio-peterborough-43-lockwood-way-za7p16y0/booking?pId=281156",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7385 833055",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.elamhairstudio.com/",
+      "https://www.instagram.com/elamhairstudio",
+      "https://www.tiktok.com/@elamhairstudio"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.529575,
+    "lng": -0.259539,
+    "facebook": "https://www.facebook.com/elamhairstudio",
+    "embed": false
+  },
+  {
+    "id": "izzo-co-peterborough",
+    "name": "Izzo & Co",
+    "area": "peterborough",
+    "address": "5 Staniland Way, Peterborough PE4 6NA",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.izzoandco.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1733 731515",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.izzoandco.com/",
+      "https://www.instagram.com/izzoandco"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.621342,
+    "lng": -0.272108,
+    "facebook": "https://www.facebook.com/izzoandco"
+  },
+  {
+    "id": "tuya-exclusive-hair-studio-peterborough",
+    "name": "Tuya Exclusive Hair Studio",
+    "area": "peterborough",
+    "address": "14 Vale Drive, Peterborough PE7 8EP",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.tuya.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1733 246484",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.tuya.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.531078,
+    "lng": -0.269401,
+    "facebook": "https://www.facebook.com/pages/Tuya-exclusive-hair-studio/226973854006753"
+  },
+  {
+    "id": "nm-hair-beauty-peterborough",
+    "name": "NM Hair&Beauty",
+    "area": "peterborough",
+    "address": "Bakewell Road, Peterborough PE2 6XU",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.nmhairbeauty.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/nmhb-ltd-dxebs8kh/all-offer?pId=620377",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7380 189252",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nmhairbeauty.co.uk/",
+      "https://www.instagram.com/nmhairbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.540154,
+    "lng": -0.31488,
+    "facebook": "https://www.facebook.com/NMHAIRBEAUTYPB",
+    "embed": false
+  },
+  {
+    "id": "dc10-hairdressing-peterborough",
+    "name": "DC10 Hairdressing",
+    "area": "peterborough",
+    "address": "15 High Street, Peterborough PE6 8ED",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://www.dc10hairdressing.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1778 218731",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow-dry (Short)",
+        "amount": 31,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Luxury Cut & Blow-dryBook by phone",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow-dry (Medium to Long)",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Gents' Dry Cut",
+        "amount": 15,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://dc10hairdressing.com/services",
+    "sourceUrls": [
+      "https://dc10hairdressing.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.67477,
+    "lng": -0.315188,
+    "facebook": "https://www.facebook.com/pages/DC10-Hairdressing/291871517512172"
+  },
+  {
+    "id": "pink-white-peterborough",
+    "name": "Pink & White",
+    "area": "peterborough",
+    "address": "Rivergate, Peterborough PE1 1EL",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.pinkandwhiteuk.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1733 565666",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "New set extensions with a gel polish",
+        "amount": 37,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel polish own nails",
+        "amount": 26,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://pinkandwhiteuk.com/",
+    "sourceUrls": [
+      "https://pinkandwhiteuk.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.570004,
+    "lng": -0.242905,
+    "facebook": "https://www.facebook.com/153959984628070"
+  },
+  {
+    "id": "connections-hair-nails-and-beauty-salon-peterborough",
+    "name": "Connections Hair, Nails And Beauty Salon",
+    "area": "peterborough",
+    "address": "22 Faraday Close, Peterborough PE7 3ZZ",
+    "services": [
+      "beauty-salons",
+      "hairdressers",
+      "massage"
+    ],
+    "website": "https://www.connectionshairbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1733 244494",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies Cut",
+        "amount": 28.5,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies Cut & Blow-dry",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 45.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.connectionshairbeauty.co.uk/hair.html",
+    "sourceUrls": [
+      "https://www.connectionshairbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.521435,
+    "lng": -0.264396,
+    "facebook": "https://www.facebook.com/connectionshairbeauty"
+  },
+  {
+    "id": "polished-nails-beauty-peterborough",
+    "name": "Polished Nails & Beauty",
+    "area": "peterborough",
+    "address": "The Haycock Manor Hotel, London Road, Peterborough PE8 6JA",
+    "services": [
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.polished-nailsandbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7811 057715",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure with polish",
+        "amount": 27,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gelish Manicure",
+        "amount": 36,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.polished-nailsandbeauty.co.uk/prices",
+    "sourceUrls": [
+      "https://www.polished-nailsandbeauty.co.uk/",
+      "https://www.instagram.com/polishednailsandbeautyuk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.578659,
+    "lng": -0.414186,
+    "facebook": "https://www.facebook.com/polishednailsandbeautyuk"
+  },
+  {
+    "id": "tallulahs-nails-peterborough",
+    "name": "Tallulahs Nails",
+    "area": "peterborough",
+    "address": "Paynesholm, Peterborough PE4 7BQ",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.tallulahsnails.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7855 205476",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.tallulahsnails.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.604435,
+    "lng": -0.240676,
+    "facebook": "https://www.facebook.com/AlishaTallulahsnails"
+  },
+  {
+    "id": "sereen-nails-beauty-peterborough",
+    "name": "Sereen Nails & Beauty",
+    "area": "peterborough",
+    "address": "11 Church Street, Peterborough PE4 6QA",
+    "services": [
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.sereen.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7706 644735",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sereen.co.uk/",
+      "https://www.instagram.com/sereen.nailsbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.612865,
+    "lng": -0.276778,
+    "facebook": "https://www.facebook.com/Sereen-Nails-and-Beauty-109490678020924"
+  },
+  {
+    "id": "fosters-barbershop-peterborough",
+    "name": "Fosters Barbershop",
+    "area": "peterborough",
+    "address": "60 Napier Place, Peterborough PE2 6XN",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://www.fostersbarbershop.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1733 236333",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Gents Cut",
+        "amount": 21,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade Cut",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://fostersbarbershop.co.uk/prices/",
+    "sourceUrls": [
+      "http://fostersbarbershop.co.uk/",
+      "https://www.instagram.com/fostersbarbershop"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.555351,
+    "lng": -0.313976,
+    "facebook": "https://www.facebook.com/Fosters-Barber-Shop-178359042179840"
+  },
+  {
+    "id": "suave-male-image-and-grooming-peterborough",
+    "name": "Suave Male Image and Grooming",
+    "area": "peterborough",
+    "address": "11 Desborough Avenue, Peterborough PE2 8RG",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.suavehair.co.uk/",
+    "bookingUrl": "https://l.fresha.com/3zvbb7j28",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1733 686020",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Skin fade",
+        "amount": 23,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Crew cut",
+        "amount": 11,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.suavehair.co.uk/services",
+    "sourceUrls": [
+      "https://www.suavehair.co.uk/",
+      "https://www.instagram.com/suavehair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.549934,
+    "lng": -0.219819,
+    "facebook": "https://www.facebook.com/SUAVEHAIRPETERBOROUGH",
+    "embed": false
+  },
+  {
+    "id": "ritzy-barbers-peterborough",
+    "name": "Ritzy Barbers",
+    "area": "peterborough",
+    "address": "13 Queens Walk, Peterborough PE2 9AN",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://ritzybarbers.com/",
+    "bookingUrl": "https://ritzybarbers.nearcut.com/book/shops/9KYJFS/barbers",
+    "bookingPlatform": "nearcut",
+    "phone": "+44 1733 732594",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ritzybarbers.co.uk/",
+      "https://www.instagram.com/ritzybarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.56308,
+    "lng": -0.244102,
+    "facebook": "https://www.facebook.com/RitzyBarbers",
+    "embed": false
+  },
+  {
+    "id": "meydei-peterborough",
+    "name": "Meydei",
+    "area": "peterborough",
+    "address": "Unit 5C, Wharf Road Industrial Estate, Wharf Road, Peterborough PE2 9PS",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.meydei.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1733 913727",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircut",
+        "amount": 18,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Clipper cut",
+        "amount": 16,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.meydei.com/services",
+    "sourceUrls": [
+      "https://www.meydei.com/",
+      "https://www.instagram.com/meydei__"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.566959,
+    "lng": -0.255114,
+    "facebook": "https://www.facebook.com/170751786128863"
+  },
+  {
+    "id": "euphoria-sports-therapy-peterborough",
+    "name": "Euphoria Sports Therapy",
+    "area": "peterborough",
+    "address": "8 Beaulieu Court, Peterborough PE6 7XT",
+    "services": [
+      "massage"
+    ],
+    "website": "https://euphoriasportstherapy.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7807 492887",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://euphoriasportstherapy.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.608257,
+    "lng": -0.198816,
+    "facebook": "https://www.facebook.com/florian.massage.therapy"
+  },
+  {
+    "id": "orchid-thai-massage-peterborough",
+    "name": "Orchid Thai Massage",
+    "area": "peterborough",
+    "address": "32 Park Road, Peterborough PE1 2TD",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.orchidthaimassagepe.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7511 152459",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Traditional Thai Massage 60 Minutes",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai Combination Massage 60 Minutes",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep Tissue Massage 60 Minutes",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://orchidthaimassagepe.com/",
+    "sourceUrls": [
+      "https://orchidthaimassagepe.com/",
+      "https://www.instagram.com/orchidthaimassagepeterborough",
+      "https://www.tiktok.com/@orchidthaimassagepb"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.575779,
+    "lng": -0.24232,
+    "facebook": "https://www.facebook.com/profile.php?id=61595131940058"
+  },
+  {
+    "id": "china-jade-therapy-peterborough",
+    "name": "China Jade Therapy",
+    "area": "peterborough",
+    "address": "33A Broadway, Peterborough PE1 1SQ",
+    "services": [
+      "massage"
+    ],
+    "website": "https://chinajadetherapy.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7555 886087",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://chinajadetherapy.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.576824,
+    "lng": -0.240665
+  },
+  {
+    "id": "jasmine-massage-and-spa-peterborough",
+    "name": "Jasmine Massage and Spa",
+    "area": "peterborough",
+    "address": "7 Wentworth Street, Peterborough PE1 1DH",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.jasminemassage.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1733 813385",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.jasminemassage.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.571274,
+    "lng": -0.243281,
+    "facebook": "https://www.facebook.com/Jasminemassageandspa"
+  },
+  {
+    "id": "ploys-massage-peterborough",
+    "name": "Ploy's Massage Peterborough",
+    "area": "peterborough",
+    "address": "48 Papyrus Road, Peterborough PE4 5BH",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.ploysmassagepeterborough.co.uk/",
+    "bookingUrl": "https://ploysmassage.setmore.com/book",
+    "bookingPlatform": "setmore",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ploysmassagepeterborough.co.uk/",
+      "https://www.instagram.com/ploysmassage"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.616711,
+    "lng": -0.290654,
+    "facebook": "https://www.facebook.com/profile.php?id=61582482575980",
+    "embed": true
+  },
+  {
+    "id": "rejuvenate-massage-therapy-peterborough",
+    "name": "Rejuvenate Massage Therapy",
+    "area": "peterborough",
+    "address": "Able Fitness, One Retail Park, Eye Road, Peterborough PE1 4YZ",
+    "services": [
+      "massage"
+    ],
+    "website": "https://rejuvenate-massage-therapy.co.uk",
+    "bookingUrl": "https://www.fresha.com/book-now/rejuvenate-massage-therapy-dfrqhx45/all-offer?pId=604828",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7546 917428",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Sports Massage-1hr",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep/soft tissue Massage-1hr",
+        "amount": 47,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://rejuvenate-massage-therapy.co.uk",
+    "sourceUrls": [
+      "https://rejuvenate-massage-therapy.co.uk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.599945,
+    "lng": -0.215121,
+    "embed": false
+  }
+]

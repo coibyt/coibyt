@@ -1,0 +1,927 @@
+[
+  {
+    "id": "celine-barbers-worthing",
+    "name": "Celine Barbers",
+    "area": "worthing",
+    "address": "273 Goring Road, Worthing BN12 4PA",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://celinebarbers.co.uk/",
+    "bookingUrl": "https://booksy.com/en-gb/7848_celine-barbers_barbers_1011330_goring-by-sea",
+    "bookingPlatform": "booksy",
+    "phone": "+44 1903 247032",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://celinebarbers.co.uk/",
+      "https://www.instagram.com/celinebarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.812035,
+    "lng": -0.421195,
+    "facebook": "https://www.facebook.com/381556618912768",
+    "embed": false
+  },
+  {
+    "id": "fhodsi-barbers-worthing",
+    "name": "Fhodsi Barbers",
+    "area": "worthing",
+    "address": "32 Goring Road, Worthing BN12 4AD",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://www.ghodsi.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1903 500606",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.ghodsi.co.uk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.813553,
+    "lng": -0.402152,
+    "facebook": "https://www.facebook.com/801147323351152"
+  },
+  {
+    "id": "oasis-spa-therapy-worthing",
+    "name": "Oasis Spa Therapy",
+    "area": "worthing",
+    "address": "15 Rowlands Road, Worthing BN11 3LF",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://oasisspa.uk",
+    "bookingUrl": "https://www.fresha.com/a/oasis-spa-therapy-worthing-15-rowlands-road-gx9gxq8b/booking?menu=true",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1903 916363",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Prescriptive Facial 50min",
+        "amount": 57,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Aromatic Facial 50min",
+        "amount": 57,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.oasisspa.uk/facials/",
+    "sourceUrls": [
+      "https://www.oasisspa.uk/",
+      "https://www.instagram.com/oasisspatherapy"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.809723,
+    "lng": -0.37951,
+    "facebook": "https://www.facebook.com/oasisspatherapy",
+    "embed": false
+  },
+  {
+    "id": "beauty-first-worthing",
+    "name": "Beauty First",
+    "area": "worthing",
+    "address": "30 Ferring Street, Worthing BN12 5HJ",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.beauty-first.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1903 245030",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Facials",
+        "amount": 40,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.beauty-first.co.uk/treatments/",
+    "sourceUrls": [
+      "https://www.beauty-first.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.814129,
+    "lng": -0.447388,
+    "facebook": "https://www.facebook.com/199710770112548"
+  },
+  {
+    "id": "the-beauty-island-sanctuary-worthing",
+    "name": "The Beauty Island Sanctuary",
+    "area": "worthing",
+    "address": "75 Victoria Road, Worthing BN11 1UN",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://thebeautyisland.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1903 206954",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Sushi Ceremony Facial (55 mins)",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Hydra Facial – Sanctuary (55 min)",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Hydra Facial – Deluxe (90 min)",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Mineral Manicure (30 mins)",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure with Gel Polish",
+        "amount": 46,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thebeautyisland.co.uk/pricing/",
+    "sourceUrls": [
+      "https://thebeautyisland.co.uk/",
+      "https://www.instagram.com/thebeautyislandsanctuary"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.818348,
+    "lng": -0.376758,
+    "facebook": "https://www.facebook.com/pages/The-Beauty-Island/297769770243942"
+  },
+  {
+    "id": "twenty-six-worthing",
+    "name": "Twenty Six",
+    "area": "worthing",
+    "address": "7-9 Chatsworth Road, Worthing BN11 1LY",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://www.twentysixhair.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7306 666301",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash cut & blow dry",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet/dry cut",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Wet/dry cut",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.twentysixhair.com/",
+    "sourceUrls": [
+      "https://www.twentysixhair.com/",
+      "https://www.instagram.com/twenty.six.hair.worthing"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.812859,
+    "lng": -0.369963,
+    "facebook": "https://www.facebook.com/TwentySixHair"
+  },
+  {
+    "id": "bespoke-you-worthing",
+    "name": "Bespoke You",
+    "area": "worthing",
+    "address": "45 Broadwater St W, Worthing BN14 9BY",
+    "services": [
+      "nail-salons",
+      "massage",
+      "makeup-artists"
+    ],
+    "website": "https://www.bespokeyou.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1903 201202",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bespokeyou.co.uk/",
+      "https://www.instagram.com/bespoke.you"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.828934,
+    "lng": -0.375462,
+    "facebook": "https://www.facebook.com/bespokeyou"
+  },
+  {
+    "id": "blossom-beauty-boutique-worthing",
+    "name": "Blossom Beauty Boutique",
+    "area": "worthing",
+    "address": "Unit 8, Liverpool Buildings, Liverpool Road, Worthing BN11 1SY",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://blossombeautyboutique.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel manicures",
+        "amount": 29,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://blossombeautyboutique.co.uk/",
+    "sourceUrls": [
+      "https://blossombeautyboutique.co.uk/",
+      "https://www.instagram.com/blossombeautyboutiqueworthing"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.811268,
+    "lng": -0.37088,
+    "facebook": "https://www.facebook.com/blossombeautyboutiqueworthing"
+  },
+  {
+    "id": "beauty-heaven-worthing",
+    "name": "Beauty Heaven",
+    "area": "worthing",
+    "address": "90 Montague Street, Worthing BN11 3HF",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.beautyheavensussex.co.uk/",
+    "bookingUrl": "https://www.treatwell.co.uk/place/beauty-heaven-2/",
+    "bookingPlatform": "treatwell",
+    "phone": "+44 1903 531217",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Aromatherapy massage 60 mins",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "DEEP TISSUE MASSAGE 60 Mins",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "SWEDISH MASSAGE 60 Mins",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautyheavensussex.co.uk/massage-treatments/",
+    "sourceUrls": [
+      "https://beautyheavensussex.co.uk/",
+      "https://www.instagram.com/beauty_heaven_sussex"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.810085,
+    "lng": -0.375219,
+    "facebook": "https://www.facebook.com/Beautyheavensussex",
+    "embed": false
+  },
+  {
+    "id": "high-beech-beauty-clinic-worthing",
+    "name": "High Beech Beauty Clinic",
+    "area": "worthing",
+    "address": "High Beech, Findon Bypass, Worthing BN14 0TP",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://highbeechbeautyclinic.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Collagen Induction Therapy (Microneedling)",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Chemical Peels",
+        "amount": 87.5,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.highbeechbeautyclinic.co.uk/treatments",
+    "sourceUrls": [
+      "https://www.highbeechbeautyclinic.co.uk/",
+      "https://www.instagram.com/highbeech_beautyclinic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.870319,
+    "lng": -0.409,
+    "facebook": "https://www.facebook.com/HighBeechBeauty"
+  },
+  {
+    "id": "precision-beauty-uk-worthing",
+    "name": "Precision Beauty UK",
+    "area": "worthing",
+    "address": "Manor Parade, Salvington Road, Worthing BN13 2JP",
+    "services": [
+      "beauty-salons",
+      "eyelash-extensions"
+    ],
+    "website": "https://www.precision-beauty.com/",
+    "bookingUrl": "https://www.fresha.com/a/lash-precision-escape-beauty-rooms-worthing-manor-parade-salvington-road-bcaio0lq/booking?menu=true",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7917 203394",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.precision-beauty.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.835468,
+    "lng": -0.41126,
+    "facebook": "https://www.facebook.com/precisionbeautyltd",
+    "embed": false
+  },
+  {
+    "id": "cedar-aesthetics-worthing",
+    "name": "Cedar Aesthetics",
+    "area": "worthing",
+    "address": "10 Cedar Avenue, Worthing BN13 2HU",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.cedaraesthetics.co.uk/",
+    "bookingUrl": "https://www.fresha.com/a/cedar-aesthetics-worthing-uk-10-cedar-avenue-pfd7qjd6/booking?menu=true",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7749 600913",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Microneedling Facial",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Luxury Facials",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Carboxytherapy Facial",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.cedaraesthetics.co.uk/facials",
+    "sourceUrls": [
+      "https://www.cedaraesthetics.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.833454,
+    "lng": -0.40155,
+    "facebook": "https://www.facebook.com/104649075446365",
+    "embed": false
+  },
+  {
+    "id": "euphoric-beauty-and-skin-clinic-worthing",
+    "name": "Euphoric Beauty and Skin Clinic",
+    "area": "worthing",
+    "address": "The Studio, 1A Mersham Gardens, Worthing BN12 4TG",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.euphoric-beauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7552 237569",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://euphoric-beauty.co.uk/",
+      "https://www.instagram.com/euphoricskin"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.813438,
+    "lng": -0.425084,
+    "facebook": "https://www.facebook.com/euphoricbeauty"
+  },
+  {
+    "id": "a-touch-of-beauty-worthing",
+    "name": "A Touch Of Beauty Worthing",
+    "area": "worthing",
+    "address": "Sunningdale Road, Worthing BN13 2NQ",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://atouchofbeautyworthing.book.app/",
+    "bookingUrl": "https://www.ovatu.com?source=bookapp-site&business=a-touch-of-beauty-worthing",
+    "bookingPlatform": "ovatu",
+    "phone": "+44 7475 771808",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://atouchofbeautyworthing.book.app/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.830868,
+    "lng": -0.406851,
+    "facebook": "https://www.facebook.com/https",
+    "embed": true
+  },
+  {
+    "id": "trimmers-hairdressers-worthing",
+    "name": "Trimmers Hairdressers",
+    "area": "worthing",
+    "address": "11, Downlands Parade, Sompting Road, Worthing BN14 9JJ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.trimmershairdressers.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1903 200206",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Long Hair Blow Dry",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Dry Cut",
+        "amount": 29,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.trimmershairdressers.com/prices",
+    "sourceUrls": [
+      "https://www.trimmershairdressers.com/",
+      "https://www.instagram.com/trimmershairdressers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.833866,
+    "lng": -0.367409,
+    "facebook": "https://www.facebook.com/trimmershairdressers"
+  },
+  {
+    "id": "baggs-of-hair-beauty-worthing",
+    "name": "Bagg's of Hair & Beauty",
+    "area": "worthing",
+    "address": "122 New Road, Worthing BN13 3HS",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "barbers",
+      "beauty-salons"
+    ],
+    "website": "https://www.baggsofhairandbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7899 954461",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and finish",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet cut",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Dry cut",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel overlays / extensions",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Wet cut",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Dry cut",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Luxury natural bespoke facial · 1 hour",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://baggsofhairandbeauty.com/",
+    "sourceUrls": [
+      "https://baggsofhairandbeauty.com/",
+      "https://www.instagram.com/baggsofhairbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.834179,
+    "lng": -0.421504,
+    "facebook": "https://www.facebook.com/baggsofhairbeauty"
+  },
+  {
+    "id": "mirror-mirror-hair-and-beauty-worthing",
+    "name": "Mirror Mirror Hair and Beauty",
+    "area": "worthing",
+    "address": "224 Findon Road, Worthing BN14 0EJ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.mirrormirrorfindon.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1903 873292",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Style Dry",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Dry Cut",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.mirrormirrorfindon.com/services",
+    "sourceUrls": [
+      "https://www.mirrormirrorfindon.com/",
+      "https://www.instagram.com/mirrormirrorfindon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.849442,
+    "lng": -0.398061,
+    "facebook": "https://www.facebook.com/mirrormirrorfindon"
+  },
+  {
+    "id": "v-hair-salon-worthing",
+    "name": "V-Hair Salon",
+    "area": "worthing",
+    "address": "2 Goring Road, Worthing BN12 4AJ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://v-hairsalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7966 564163",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash & cut",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "BLOW DRY ( short )",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "BLOW DRY (long)",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.v-hairsalon.co.uk/prices",
+    "sourceUrls": [
+      "https://www.v-hairsalon.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.813904,
+    "lng": -0.400538,
+    "facebook": "https://www.facebook.com/562233183963223"
+  },
+  {
+    "id": "the-hair-and-beauty-lounge-findon-worthing",
+    "name": "The Hair and Beauty Lounge Findon",
+    "area": "worthing",
+    "address": "the parade, High Street, Worthing BN14 0SU",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://thehairandbeautyloungefindon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies Cut and Finish",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies Wet Cut",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full head of Highlights",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full Manicure with Gel Polish",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Manicure",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full Set",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Full Body Aromatherapy Massage (55 mins)",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thehairandbeautyloungefindon.co.uk/",
+    "sourceUrls": [
+      "https://thehairandbeautyloungefindon.co.uk/",
+      "https://www.instagram.com/thehairandbeautyloungefindon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.863525,
+    "lng": -0.408202,
+    "facebook": "https://www.facebook.com/pages/category/Hair-Salon/The-Hair-and-Beauty-Lounge-Findon-103861134356995"
+  },
+  {
+    "id": "ego-hair-spa-worthing",
+    "name": "EGO Hair Spa",
+    "area": "worthing",
+    "address": "The Boulevard, Worthing BN12 6DH",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.egohairspa.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1903 709444",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash cut and style",
+        "amount": 14,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.egohairspa.co.uk/price-list",
+    "sourceUrls": [
+      "https://www.egohairspa.co.uk/",
+      "https://www.instagram.com/egohairspa"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.819859,
+    "lng": -0.410757,
+    "facebook": "https://www.facebook.com/egohairspa"
+  },
+  {
+    "id": "zen-den-worthing",
+    "name": "Zen Den Worthing",
+    "area": "worthing",
+    "address": "20 Ainsdale Close, Worthing BN13 2QX",
+    "services": [
+      "massage"
+    ],
+    "website": "https://zendenworthing.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7947 502512",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Sports massage · 60 min",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://zendenworthing.com/zen-den-worthing/sports-massage",
+    "sourceUrls": [
+      "https://zendenworthing.com/",
+      "https://www.instagram.com/zendenworthing"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.83247,
+    "lng": -0.41359,
+    "facebook": "https://www.facebook.com/zendenworthing"
+  },
+  {
+    "id": "laroma-therapies-worthing",
+    "name": "Laroma Therapies",
+    "area": "worthing",
+    "address": "15 Buckingham Road, Worthing BN11 1TH",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.laromatherapies.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1903 201104",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Body Massage 50 Minutes",
+        "amount": 57,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Hawaiian Massage 50 Minutes",
+        "amount": 57,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Sports Massage 50 Minutes",
+        "amount": 57,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://laromatherapies.co.uk/massage-and-holistic-therapies/",
+    "sourceUrls": [
+      "https://laromatherapies.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.810566,
+    "lng": -0.374918,
+    "facebook": "https://www.facebook.com/885158988166669"
+  },
+  {
+    "id": "sports-and-body-massage-worthing",
+    "name": "Sports and Body Massage",
+    "area": "worthing",
+    "address": "Parkside, 97 Brighton Road, Worthing BN11 2EL",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.sportsandbodymassage.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7854 332667",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "SPORTS MASSAGE 1 Hour",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "massage",
+        "label": "SWEDISH BODY MASSAGE 1 Hour",
+        "amount": 45,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://sportsandbodymassage.com/prices.html",
+    "sourceUrls": [
+      "https://www.sportsandbodymassage.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.812473,
+    "lng": -0.361947,
+    "facebook": "https://www.facebook.com/sportsandbodymassage"
+  },
+  {
+    "id": "optimum-massages-worthing",
+    "name": "Optimum Massages",
+    "area": "worthing",
+    "address": "1 Sanditon Way, Worthing BN14 9QD",
+    "services": [
+      "massage"
+    ],
+    "website": "http://optimummassages.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7870 673193",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://optimummassages.co.uk/",
+      "https://www.instagram.com/optimum.massages"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.836433,
+    "lng": -0.381848,
+    "facebook": "https://www.facebook.com/Optimum.massages"
+  },
+  {
+    "id": "md-nails-worthing",
+    "name": "MD Nails Worthing",
+    "area": "worthing",
+    "address": "62 Chapel Road, Worthing BN11 1BN",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.mdnailsworthing.uk/",
+    "bookingUrl": "http://mdnailsworthing.setmore.com",
+    "bookingPlatform": "setmore",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mdnailsworthing.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.814602,
+    "lng": -0.371105,
+    "facebook": "https://www.facebook.com/1147124248475680",
+    "embed": true
+  }
+]

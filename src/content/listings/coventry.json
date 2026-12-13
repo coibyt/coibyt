@@ -1,0 +1,897 @@
+[
+  {
+    "id": "lotus-health-beauty-coventry",
+    "name": "Lotus Health & Beauty",
+    "area": "coventry",
+    "address": "78A Baginton Road, Coventry CV3 6FQ",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage",
+      "makeup-artists"
+    ],
+    "website": "https://lotussalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 24 7767 0220",
+    "prices": [
+      {
+        "service": "eyelash-extensions",
+        "label": "Eyelash Extensions - Hybrid",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Hybrid Full Set 1hr",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Eyelash Extensions - Classic Mink",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.lotussalon.co.uk/eyelashes-nails",
+    "sourceUrls": [
+      "https://www.lotussalon.co.uk/",
+      "https://www.instagram.com/lotushealthbeautycoventry"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.384686,
+    "lng": -1.51442,
+    "facebook": "https://www.facebook.com/Lotushealthandbeautysalon"
+  },
+  {
+    "id": "feonix-aesthetics-coventry",
+    "name": "Feonix Aesthetics",
+    "area": "coventry",
+    "address": "15 Little Park Street, Coventry CV1 2JZ",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://feonixaesthetics.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 3337 721277",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://feonixaesthetics.co.uk/",
+      "https://www.instagram.com/feonixaesthetics",
+      "https://www.tiktok.com/@feonixaesthetics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.406345,
+    "lng": -1.508846,
+    "facebook": "https://www.facebook.com/feonixaesthetics"
+  },
+  {
+    "id": "aesthetics-at-the-healthy-practice-coventry",
+    "name": "Aesthetics at the Healthy Practice",
+    "area": "coventry",
+    "address": "131 Sutton Avenue, Coventry CV5 7ER",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.thehealthypractice.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Aromatherapy: Full Body Massage 1 hour",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aromatherapy: Back Massage 1 hour",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Sports Massage: Full Body 1 hour",
+        "amount": 56,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thehealthypractice.co.uk/prices/",
+    "sourceUrls": [
+      "https://thehealthypractice.co.uk/",
+      "https://www.instagram.com/beauty_thehealthypractice"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.415535,
+    "lng": -1.592846,
+    "facebook": "https://www.facebook.com/134167486608431"
+  },
+  {
+    "id": "salon181-coventry",
+    "name": "Salon181 Coventry",
+    "area": "coventry",
+    "address": "181 Cheveral Avenue, Coventry CV6 3EN",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.salon181.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 24 7659 5903",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salon181.co.uk/",
+      "https://www.instagram.com/salon181amyelizabeth_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.425751,
+    "lng": -1.51855,
+    "facebook": "https://www.facebook.com/salon181coventry"
+  },
+  {
+    "id": "astounding-skin-aesthetics-coventry",
+    "name": "Astounding Skin Aesthetics",
+    "area": "coventry",
+    "address": "Windmill Surgery, 150 Longford Road, Coventry CV6 6DR",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.astoundingskinaesthetics.co.uk/",
+    "bookingUrl": "https://www.vagaro.com/astoundingskinaestheticsltd",
+    "bookingPlatform": "vagaro",
+    "phone": "+44 7404 430685",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.astoundingskinaesthetics.co.uk/",
+      "https://www.instagram.com/astounding_skin_aesthetics",
+      "https://www.tiktok.com/@astoundingskinaesthetics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.449139,
+    "lng": -1.485475,
+    "facebook": "https://www.facebook.com/astoundingskinaesthetics",
+    "embed": false
+  },
+  {
+    "id": "mana-spa-coventry",
+    "name": "Mana Spa",
+    "area": "coventry",
+    "address": "The Wave Waterpark, New Union Street, Coventry CV1 2PS",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://manaspa.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 24 7625 2565",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Prescription Facial 30 mins",
+        "amount": 56,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Prescription Facial 60 mins",
+        "amount": 86,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Crème de la Crème Radiance Facial 60 mins",
+        "amount": 96,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "SIGNATURE MANICURE 40 mins",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "PAMPER MANICURE 50 mins",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder gel",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Relaxing Aromatherapy Massage 60 mins",
+        "amount": 76,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Reviving Deep Tissue Massage 60 mins",
+        "amount": 79,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://manaspa.co.uk/treatments/",
+    "sourceUrls": [
+      "https://manaspa.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.405678,
+    "lng": -1.511254,
+    "facebook": "https://www.facebook.com/426758711448052"
+  },
+  {
+    "id": "reflection-coventry",
+    "name": "Reflection",
+    "area": "coventry",
+    "address": "43 Earlsdon Street, Coventry CV5 6EP",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.reflectionearlsdon.com/",
+    "bookingUrl": "https://scottjm6d.setmore.com/scott",
+    "bookingPlatform": "setmore",
+    "phone": "+44 24 7671 2429",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Capped Highlights - 45mins",
+        "amount": 91,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full Head Colour - 45mins",
+        "amount": 91,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Root Colour - 30mins",
+        "amount": 74,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.reflectionearlsdon.com/pages/colour",
+    "sourceUrls": [
+      "https://www.reflectionearlsdon.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.39872,
+    "lng": -1.532556,
+    "facebook": "https://www.facebook.com/363726134066891",
+    "embed": true
+  },
+  {
+    "id": "blondies-hair-design-coventry",
+    "name": "Blondies Hair Design",
+    "area": "coventry",
+    "address": "103 Lowther Street, Coventry CV2 4GL",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.blondieshairdesign.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 24 7622 6443",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://blondieshairdesign.co.uk/",
+      "https://www.instagram.com/blondieshairdesigncoventry"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.414406,
+    "lng": -1.487776,
+    "facebook": "https://www.facebook.com/p/Blondies-Hair-Design-100041258746433"
+  },
+  {
+    "id": "cuts-colours-coventry",
+    "name": "Cuts & Colours",
+    "area": "coventry",
+    "address": "15 Trinity Street, Coventry CV1 1FJ",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "eyelash-extensions",
+      "barbers",
+      "beauty-salons"
+    ],
+    "website": "https://cutsandcolours.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/cuts-colours-o7z0t2m7/all-offer?pId=368988",
+    "bookingPlatform": "fresha",
+    "phone": "+44 24 7623 0606",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Technical haircut",
+        "amount": 24.5,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle haircut",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Shampoo, haircut & style",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "One guard clipper",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Technical haircut",
+        "amount": 24.5,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skinfade",
+        "amount": 28,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.cutsandcolours.co.uk/barbering.html",
+    "sourceUrls": [
+      "https://www.cutsandcolours.co.uk/",
+      "https://www.instagram.com/cutsandcolourscoventry"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.409763,
+    "lng": -1.509445,
+    "facebook": "https://www.facebook.com/Cutsandcoloursuk",
+    "embed": false
+  },
+  {
+    "id": "avenue-hair-beauty-coventry",
+    "name": "Avenue Hair & Beauty",
+    "area": "coventry",
+    "address": "122 Grayswood Avenue, Coventry CV5 8HP",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.avenuebeautygroup.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 24 7667 9909",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.avenuebeautygroup.com/",
+      "https://www.instagram.com/avenuebeautysupplies",
+      "https://www.tiktok.com/@gelavenue"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.41433,
+    "lng": -1.547738,
+    "facebook": "https://www.facebook.com/GelAvenueLashAvenue"
+  },
+  {
+    "id": "hair-lab-hair-and-beauty-salon-coventry",
+    "name": "Hair Lab Hair and Beauty Salon",
+    "area": "coventry",
+    "address": "1A, Sherbourne Arcade, Shopping Center, Coventry CV1 1DN",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "eyelash-extensions",
+      "barbers",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.hairlabandbeautysalon.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/house-of-beauty-mjp9nrj2/all-offer?pId=62363",
+    "bookingPlatform": "fresha",
+    "phone": "+44 24 7767 2760",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure with gel polish",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Nails With Gel Polish",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Biab nails with gel",
+        "amount": 38,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hairlabandbeautysalon.co.uk/nails.html",
+    "sourceUrls": [
+      "https://www.hairlabandbeautysalon.co.uk/",
+      "https://www.instagram.com/hair_lab_hair_and_beauty_salon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.407928,
+    "lng": -1.51408,
+    "facebook": "https://www.facebook.com/HAIR-LAB-334763240222810",
+    "embed": false
+  },
+  {
+    "id": "the-hair-room-coventry",
+    "name": "The Hair Room Coventry",
+    "area": "coventry",
+    "address": "11 Broomfield Road, Coventry CV5 6JW",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.thehairroomcoventry.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 24 7671 3344",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Signature Balayage Hand-painted, sun-kissed colour",
+        "amount": 120,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Colour Global Tint Full head permanent colour",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry",
+        "amount": 40,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://thehairroomcoventry.co.uk/",
+    "sourceUrls": [
+      "https://thehairroomcoventry.co.uk/",
+      "https://www.instagram.com/thehairroomcoventry"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.403744,
+    "lng": -1.526511,
+    "facebook": "https://www.facebook.com/TheHairRoomCoventry"
+  },
+  {
+    "id": "ego-hair-and-beauty-coventry",
+    "name": "Ego Hair and Beauty",
+    "area": "coventry",
+    "address": "55 Alderminster Road, Coventry CV5 7JT",
+    "services": [
+      "hairdressers",
+      "beauty-salons"
+    ],
+    "website": "https://www.egohair-salon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 24 7646 5854",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://egohair-salon.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.41198,
+    "lng": -1.570768,
+    "facebook": "https://www.facebook.com/179848718738063"
+  },
+  {
+    "id": "rehab-hair-salon-coventry",
+    "name": "Rehab Hair Salon",
+    "area": "coventry",
+    "address": "Unit 2, Westmede Centre, Winsford Avenue, Coventry CV5 9AF",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://rehabhairsalon.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/rehab-xqg9vbc4/all-offer?share=true&pId=59442",
+    "bookingPlatform": "fresha",
+    "phone": "+44 24 7669 1327",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "T-Section",
+        "amount": 55.5,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "T-Section & Retouch",
+        "amount": 67,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Half Head & Retouch",
+        "amount": 73.5,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.rehabhairsalon.co.uk/services/colour/",
+    "sourceUrls": [
+      "https://www.rehabhairsalon.co.uk/",
+      "https://www.instagram.com/rehabhairsalonnn"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.413212,
+    "lng": -1.55417,
+    "facebook": "https://www.facebook.com/rehabhairsaloncoventry",
+    "embed": false
+  },
+  {
+    "id": "suzannes-hair-and-beauty-clinic-coventry",
+    "name": "Suzannes Hair and Beauty Clinic",
+    "area": "coventry",
+    "address": "124 Church Lane, Coventry CV2 4AJ",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "barbers",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.suzanneshairandbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 24 7663 5078",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Dermagensis Microdermabrasion 45-minute treatment",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Lemon Bottle Facial",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Signature Skin Facial",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Swedish full body massage (1hr)",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.suzanneshairandbeauty.com/beauty-prices/",
+    "sourceUrls": [
+      "https://www.suzanneshairandbeauty.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.410763,
+    "lng": -1.474949,
+    "facebook": "https://www.facebook.com/Suzannes.Hair.Beauty.Clinic"
+  },
+  {
+    "id": "two-ten-hair-and-beauty-coventry",
+    "name": "Two Ten Hair And Beauty",
+    "area": "coventry",
+    "address": "210 Station Road, Coventry CV7 7EE",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://www.twotensalon.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Full Head Highlights",
+        "amount": 85,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Half Head Highlights",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "T-Section Highlights",
+        "amount": 55,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.twotensalon.com/Price-List.html",
+    "sourceUrls": [
+      "http://www.twotensalon.com/",
+      "https://www.instagram.com/twotenhairdressers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.392117,
+    "lng": -1.648792,
+    "facebook": "https://www.facebook.com/twoten.hair"
+  },
+  {
+    "id": "sagars-barber-shop-coventry",
+    "name": "Sagars Barber Shop",
+    "area": "coventry",
+    "address": "51 Alderminster Road, Coventry CV5 7JT",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.sagarsbarbers.co.uk/",
+    "bookingUrl": "https://nearcut.com/features",
+    "bookingPlatform": "nearcut",
+    "phone": "+44 7707 244684",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sagarsbarbers.co.uk/",
+      "https://www.instagram.com/sagarsbarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.411972,
+    "lng": -1.570889,
+    "facebook": "https://www.facebook.com/sagarsbarbers",
+    "embed": false
+  },
+  {
+    "id": "barber-room-coventry",
+    "name": "Barber Room",
+    "area": "coventry",
+    "address": "1C Kynner Way, Coventry CV3 2SB",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.barber-room.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 24 7645 0129",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://barber-room.co.uk/",
+      "https://www.instagram.com/barberroom"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.398327,
+    "lng": -1.433702,
+    "facebook": "https://www.facebook.com/barberroomcoventry"
+  },
+  {
+    "id": "cult-barbers-coventry",
+    "name": "Cult barbers",
+    "area": "coventry",
+    "address": "2 Station Avenue, Tile Hill Lane, Coventry CV4 9HS",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://cultbarbers.com/",
+    "bookingUrl": "https://www.fresha.com/a/cult-barbers-coventry-2-station-avenue-iuh3wfo3",
+    "bookingPlatform": "fresha",
+    "phone": null,
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircuts",
+        "amount": 22,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://cultbarbers.com/",
+    "sourceUrls": [
+      "https://cultbarbers.com/",
+      "https://www.instagram.com/cult_barbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.400654,
+    "lng": -1.595632,
+    "facebook": "https://www.facebook.com/107757895401598",
+    "embed": false
+  },
+  {
+    "id": "practically-magic-nails-beauty-coventry",
+    "name": "Practically Magic Nails & Beauty",
+    "area": "coventry",
+    "address": "5 Bayliss Avenue, Coventry CV6 6PP",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://practicallymagic-nailsbeauty.book.app/book-now",
+    "bookingUrl": "https://www.ovatu.com?source=bookapp-site&business=practically-magic-nails-beauty",
+    "bookingPlatform": "ovatu",
+    "phone": "+44 7927 617705",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://practicallymagic-nailsbeauty.book.app/book-now"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.452339,
+    "lng": -1.480827,
+    "facebook": "https://www.facebook.com/240627139635691",
+    "embed": true
+  },
+  {
+    "id": "lina-liu-nails-and-lashes-coventry",
+    "name": "Lina Liu Nails and Lashes",
+    "area": "coventry",
+    "address": "13 The Firs, Coventry CV5 6QD",
+    "services": [
+      "nail-salons",
+      "eyelash-extensions",
+      "beauty-salons"
+    ],
+    "website": "https://linaliu.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7453 878858",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://linaliu.co.uk/",
+      "https://www.instagram.com/linaliu.co.uk",
+      "https://www.tiktok.com/@linaliu.co.uk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.396091,
+    "lng": -1.523657,
+    "facebook": "https://www.facebook.com/linaliu.co.uk"
+  },
+  {
+    "id": "first-relax-thai-massage-coventry",
+    "name": "First Relax Thai Massage",
+    "area": "coventry",
+    "address": "212 Foleshill Road, Coventry CV1 4JH",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "http://www.supapthaimassage.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7932 456525",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Traditional Thai Massage 60 mins",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.supapthaimassage.com/Traditional-Thai-Massage-Prices.html",
+    "sourceUrls": [
+      "http://www.supapthaimassage.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.419857,
+    "lng": -1.506465
+  },
+  {
+    "id": "fire-earth-sports-massage-coventry",
+    "name": "Fire & Earth Sports Massage",
+    "area": "coventry",
+    "address": "10 Park Road, Coventry CV1 2LD",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.fireandearthuk.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 24 7601 9930",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.fireandearthuk.com/",
+      "https://www.instagram.com/fireandearthuk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.402027,
+    "lng": -1.510613,
+    "facebook": "https://www.facebook.com/FireAndEarthUK"
+  },
+  {
+    "id": "thai-lanna-treatment-coventry",
+    "name": "Thai Lanna Treatment",
+    "area": "coventry",
+    "address": "46 Earlsdon Street, Coventry CV5 6EJ",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.thailannatreatment.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 24 7704 1737",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Traditional Thai 60 minutes",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep Tissue 60 minutes",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aromatherapy Massage 60 minutes",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thailannatreatment.com/treatments",
+    "sourceUrls": [
+      "https://www.thailannatreatment.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.398991,
+    "lng": -1.532531,
+    "facebook": "https://www.facebook.com/p/Thai-Lanna-Treatment-Massage-Spa-61557316000922"
+  },
+  {
+    "id": "glam-lashes-and-beauty-coventry",
+    "name": "Glam Lashes and Beauty",
+    "area": "coventry",
+    "address": "1st Floor, 2 Spon Street, Coventry CV1 3BA",
+    "services": [
+      "eyelash-extensions",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://glambeautybysue.co.uk/",
+    "bookingUrl": "https://www.fresha.com/a/glam-lashes-beauty-by-sue-coventry-1st-floor-2-spon-st-itl2etfv/booking?pId=967390",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7405 985126",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Facials",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://glambeautybysue.co.uk/",
+    "sourceUrls": [
+      "https://glambeautybysue.co.uk/",
+      "https://www.instagram.com/glamlashesandbeautybysue",
+      "https://www.tiktok.com/@sueglamlashes"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.408413,
+    "lng": -1.515853,
+    "facebook": "https://www.facebook.com/GlamLashesandBeautybySue",
+    "embed": false
+  }
+]

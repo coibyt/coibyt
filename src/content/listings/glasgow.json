@@ -1,0 +1,2217 @@
+[
+  {
+    "id": "illusion-hair-beauty-glasgow",
+    "name": "Illusion Hair & Beauty",
+    "area": "glasgow",
+    "address": "194 Crown Street, Glasgow G5 9XS",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.illusionhairandbeauty.co.uk/",
+    "bookingUrl": "https://phorest.com/book/salons/illusionhairandbeauty",
+    "bookingPlatform": "phorest",
+    "phone": "+44 141 420 6006",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://illusionhairandbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.848759,
+    "lng": -4.251345,
+    "facebook": "https://www.facebook.com/illusion.glasgow",
+    "embed": true
+  },
+  {
+    "id": "miu-hair-glasgow",
+    "name": "Miu Hair",
+    "area": "glasgow",
+    "address": "1072 Argyle Street, Glasgow G3 8LY",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.miusalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 141 221 9676",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Re-style",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://miusalon.co.uk/prices",
+    "sourceUrls": [
+      "https://miusalon.co.uk/",
+      "https://www.instagram.com/miu_hair_glasgow"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.864708,
+    "lng": -4.283595,
+    "facebook": "https://www.facebook.com/MIUSalon"
+  },
+  {
+    "id": "mohair-glasgow",
+    "name": "Mohair Glasgow",
+    "area": "glasgow",
+    "address": "87 Saltmarket, Glasgow G1 5LE",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.yourmohair.com",
+    "bookingUrl": "https://online.getsquire.com/book/mohair-glasgow/barber",
+    "bookingPlatform": "other",
+    "phone": "+44 141 552 5599",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & style",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow dry & style",
+        "amount": 19,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.yourmohair.com/services/",
+    "sourceUrls": [
+      "https://www.yourmohair.com/",
+      "https://www.instagram.com/mohairglasgow"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.855396,
+    "lng": -4.245001,
+    "facebook": "https://www.facebook.com/mohairglasgow",
+    "embed": false
+  },
+  {
+    "id": "nine-zero-salon-glasgow",
+    "name": "Nine Zero Salon",
+    "area": "glasgow",
+    "address": "2B Fernleigh Road, Glasgow G43 2UE",
+    "services": [
+      "hairdressers",
+      "nail-salons"
+    ],
+    "website": "https://www.ninezero.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=9b257632-6847-4f91-86ff-7f3d9a9a0486&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 7375 997081",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry Long / Thick",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry Medium",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ninezero.co.uk/price-lists/hair/",
+    "sourceUrls": [
+      "https://www.ninezero.co.uk/",
+      "https://www.instagram.com/ninezerosalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.813103,
+    "lng": -4.291027,
+    "facebook": "https://www.facebook.com/ninezerosalon",
+    "embed": false
+  },
+  {
+    "id": "paulines-hair-and-beauty-salon-glasgow",
+    "name": "Paulines Hair and Beauty Salon",
+    "area": "glasgow",
+    "address": "Laundry express, 6-8 Cathkin Drive, Glasgow G76 7PF",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.paulineshairandbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 141 621 1363",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Calgel Overlay",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Calgel Extensions",
+        "amount": 46,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.paulineshairandbeauty.co.uk/price-list-1/beauty-therapies",
+    "sourceUrls": [
+      "https://www.paulineshairandbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.792091,
+    "lng": -4.289297,
+    "facebook": "https://www.facebook.com/143020275758903"
+  },
+  {
+    "id": "curlers-hairdressers-giffnock-glasgow",
+    "name": "Curlers Hairdressers Giffnock",
+    "area": "glasgow",
+    "address": "162b Fenwick Road, Glasgow G46 6XF",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.curlersgiffnock.co.uk/",
+    "bookingUrl": "https://book.squareup.com/appointments/g2ox4r13xbkqpv/location/LMG1J6AV30WXK/services",
+    "bookingPlatform": "square",
+    "phone": "+44 141 638 6481",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies Cut & Finish",
+        "amount": 54,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies Cut & Finish Long/Thick",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies Signature Salon Blow Dry",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.curlersgiffnock.co.uk/prices.html",
+    "sourceUrls": [
+      "https://www.curlersgiffnock.co.uk/",
+      "https://www.instagram.com/curlersgiffnock"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.803005,
+    "lng": -4.295099,
+    "facebook": "https://www.facebook.com/curlersgiffnock",
+    "embed": true
+  },
+  {
+    "id": "hair-in-the-city-glasgow",
+    "name": "Hair In The City",
+    "area": "glasgow",
+    "address": "14 High Street, Glasgow G1 1NL",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.hairinthecity.co.uk/",
+    "bookingUrl": "https://www.phorest.com/salon/hairinthecity",
+    "bookingPlatform": "phorest",
+    "phone": "+44 141 552 2848",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and Style",
+        "amount": 23.5,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Balayage Services",
+        "amount": 97.5,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Signature Bouncy Blowdry",
+        "amount": 20,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.hairinthecity.co.uk/hair-services-prices-glasgow",
+    "sourceUrls": [
+      "https://www.hairinthecity.co.uk/",
+      "https://www.instagram.com/hairinthecity",
+      "https://www.tiktok.com/@hairinthecityglasgow"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.857006,
+    "lng": -4.243233,
+    "facebook": "https://www.facebook.com/hairinthecityhighst",
+    "embed": true
+  },
+  {
+    "id": "snm-hair-extensions-and-braids-glasgow",
+    "name": "Snm Hair Extensions And Braids",
+    "area": "glasgow",
+    "address": "15 Westmuir Street, Glasgow G31 5EH",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://snmhairxtensions.com/",
+    "bookingUrl": "https://snmhairbooking.as.me/",
+    "bookingPlatform": "acuity",
+    "phone": "+44 7563 387222",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://snmhairxtensions.com/",
+      "https://www.instagram.com/snmhairxtensions"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.851532,
+    "lng": -4.196916,
+    "facebook": "https://www.facebook.com/SnmHairXtentions",
+    "embed": true
+  },
+  {
+    "id": "kennedy-co-hairdressing-glasgow",
+    "name": "Kennedy + Co Hairdressing",
+    "area": "glasgow",
+    "address": "436 Dumbarton Road, Glasgow G11 6SB",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.kennedyhair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 141 339 1555",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Style",
+        "amount": 41,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 29,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Bouncy Blowdry",
+        "amount": 36,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.kennedyhair.co.uk/",
+    "sourceUrls": [
+      "https://www.kennedyhair.co.uk/",
+      "https://www.instagram.com/kennedyandco"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.8708,
+    "lng": -4.311101,
+    "facebook": "https://www.facebook.com/kennedyandcohairdressing"
+  },
+  {
+    "id": "bettina-hair-salon-glasgow",
+    "name": "Bettina Hair Salon",
+    "area": "glasgow",
+    "address": "170 Fenwick Road, Glasgow G46 6XF",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.bettinahairsalon.co.uk/",
+    "bookingUrl": "https://book.getslick.com/?fbclid=PAdGRleAPYgDVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAaexJ8oYHgPLI1PteZWYija3m3hz12NGr5s3VELvvqUC66Zd5VCfTtUZ7eWZ5Q_aem_eWy8AQbeQDwr57ejXlTMoA",
+    "bookingPlatform": "slick",
+    "phone": "+44 141 638 1716",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel Manicure",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB Manicure",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.bettinahairsalon.co.uk/services-7",
+    "sourceUrls": [
+      "https://www.bettinahairsalon.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.802944,
+    "lng": -4.295286,
+    "facebook": "https://www.facebook.com/bettinahairsalon",
+    "embed": true
+  },
+  {
+    "id": "f-m-hairdressing-glasgow",
+    "name": "F & M Hairdressing",
+    "area": "glasgow",
+    "address": "29-31 Cross Arthurlie Street, Glasgow G78 1QY",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.fmhairdressing.com",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=654d1d91-5985-4369-b1a1-3c2d4f00dc46&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 141 876 0330",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.fmhairdressing.com/",
+      "https://www.instagram.com/fmhairdressing"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.79969,
+    "lng": -4.39785,
+    "facebook": "https://www.facebook.com/FMHairdressing",
+    "embed": false
+  },
+  {
+    "id": "roar-hair-beauty-glasgow",
+    "name": "Roar Hair & Beauty",
+    "area": "glasgow",
+    "address": "735 Pollokshaws Road, Glasgow G41 2AA",
+    "services": [
+      "hairdressers",
+      "beauty-salons"
+    ],
+    "website": "https://www.roarhairandbeauty.com/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=9635702e-fef9-4633-8be6-38dcab35737b&tab=courses",
+    "bookingPlatform": "other",
+    "phone": "+44 141 258 0329",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Design Cut & Styledry",
+        "amount": 44,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Style-dry/Blow dry shoulder and above",
+        "amount": 33,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "ROAR Bouncy Blowdry",
+        "amount": 39,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://roarhairandbeauty.com/hair-price-menu",
+    "sourceUrls": [
+      "https://roarhairandbeauty.com/",
+      "https://www.instagram.com/roarhairandbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.835808,
+    "lng": -4.271137,
+    "facebook": "https://www.facebook.com/roarhairandbeauty",
+    "embed": false
+  },
+  {
+    "id": "westend-hair-glasgow",
+    "name": "Westend Hair",
+    "area": "glasgow",
+    "address": "487 Great Western Road, Glasgow G12 8HL",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://www.westendhair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 141 337 2999",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut And Finish",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "T-bar Highlights",
+        "amount": 58,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.westendhair.co.uk/price-list-hair/",
+    "sourceUrls": [
+      "https://www.westendhair.co.uk/",
+      "https://www.instagram.com/westend_hair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.875313,
+    "lng": -4.281914,
+    "facebook": "https://www.facebook.com/WestendHairGlasgow"
+  },
+  {
+    "id": "1302-hair-design-glasgow",
+    "name": "1302 Hair Design",
+    "area": "glasgow",
+    "address": "10 Lindsayfield Retail Parade, Lindsayfield Road, Glasgow G75 9SA",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.1302hairdesign.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1355 579922",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 63,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "One colour",
+        "amount": 30,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.1302hairdesign.co.uk/pricelist/",
+    "sourceUrls": [
+      "https://www.1302hairdesign.co.uk/",
+      "https://www.instagram.com/1302hairdesign"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.741802,
+    "lng": -4.198339,
+    "facebook": "https://www.facebook.com/1302HD"
+  },
+  {
+    "id": "slicks-barber-shop-glasgow",
+    "name": "Slicks Barber Shop",
+    "area": "glasgow",
+    "address": "128 Duke's Road, Glasgow G73 5AF",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.slicksbarbers.co.uk/",
+    "bookingUrl": "https://nearcut.com",
+    "bookingPlatform": "nearcut",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.slicksbarbers.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.818378,
+    "lng": -4.191334,
+    "facebook": "https://www.facebook.com/slicksbarbers",
+    "embed": false
+  },
+  {
+    "id": "west-barbers-glasgow",
+    "name": "West Barbers Glasgow",
+    "area": "glasgow",
+    "address": "53 Hyndland Street, Glasgow G11 5QF",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.westbarbers.com/",
+    "bookingUrl": "https://nearcut.com",
+    "bookingPlatform": "nearcut",
+    "phone": "+44 7508 577611",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.westbarbers.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.872063,
+    "lng": -4.302407,
+    "facebook": "https://www.facebook.com/1105961279491639",
+    "embed": false
+  },
+  {
+    "id": "mr-blonde-glasgow",
+    "name": "Mr Blonde",
+    "area": "glasgow",
+    "address": "20 Wilson Street, Glasgow G1 1SS",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.mr-blonde.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 141 230 0524",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & style",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & style (long)",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut and style",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mr-blonde.uk/services",
+    "sourceUrls": [
+      "https://mr-blonde.uk/",
+      "https://www.instagram.com/squarespace"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.858665,
+    "lng": -4.24645,
+    "facebook": "https://www.facebook.com/squarespace"
+  },
+  {
+    "id": "degenesis-hair-salon-barber-shop-glasgow",
+    "name": "Degenesis Hair Salon & Barber Shop",
+    "area": "glasgow",
+    "address": "150 Gallowgate, Glasgow G1 5DR",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://degenesisglasgow.co.uk/",
+    "bookingUrl": "https://www.fresha.com/a/degenesis-hair-salon-glasgow-uk-150-gallowgate-kbjmuu8x/booking?menu=true",
+    "bookingPlatform": "fresha",
+    "phone": "+44 141 237 3150",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://degenesisglasgow.co.uk/",
+      "https://www.instagram.com/degenesis_hair_salon",
+      "https://www.tiktok.com/@degenesis15"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.855793,
+    "lng": -4.239768,
+    "facebook": "https://www.facebook.com/degenesishairsaloon",
+    "embed": false
+  },
+  {
+    "id": "nile-barbers-glasgow",
+    "name": "Nile Barbers",
+    "area": "glasgow",
+    "address": "103 West Nile Street, Glasgow G1 2SD",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://thenilebarbers.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 141 332 4212",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Scissor Cut",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Zero Fade Full Haircut",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade (Foil)",
+        "amount": 22,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thenilebarbers.com/",
+    "sourceUrls": [
+      "https://www.thenilebarbers.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.863365,
+    "lng": -4.254578,
+    "facebook": "https://www.facebook.com/TheNileBarbers"
+  },
+  {
+    "id": "badguy-barbers-glasgow",
+    "name": "Badguy Barbers",
+    "area": "glasgow",
+    "address": "288 Duke Street, Glasgow G31 1RZ",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://badguybarbers.schedulista.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 141 237 0460",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Skinfade",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://badguybarbers.schedulista.com:443/",
+    "sourceUrls": [
+      "https://badguybarbers.schedulista.com:443/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.858166,
+    "lng": -4.224128,
+    "facebook": "https://www.facebook.com/1428967397404727"
+  },
+  {
+    "id": "the-briar-grove-barbers-glasgow",
+    "name": "The Briar Grove Barbers",
+    "area": "glasgow",
+    "address": "The Brair Grove Barbers, 1373 Argyle Street, Glasgow G3 8AF",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.thebriargrovebarbers.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=c7e348f3-ae77-4a8e-9da0-89adc671b0b4&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 141 357 3597",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Full cut",
+        "amount": 29,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Clipper cut",
+        "amount": 21,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thebriargrovebarbers.co.uk/",
+    "sourceUrls": [
+      "https://thebriargrovebarbers.co.uk/",
+      "https://www.instagram.com/thebriargrovebarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.867756,
+    "lng": -4.291487,
+    "facebook": "https://www.facebook.com/thebriargrovebarbers",
+    "embed": false
+  },
+  {
+    "id": "barber-browns-glasgow",
+    "name": "Barber Browns",
+    "area": "glasgow",
+    "address": "67 Main Street, Glasgow G78 3NH",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://barberbrowns.co.uk/",
+    "bookingUrl": "https://nearcut.com/features",
+    "bookingPlatform": "nearcut",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.barberbrowns.co.uk/",
+      "https://www.instagram.com/Barberbrownsglasgow"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.784809,
+    "lng": -4.425857,
+    "facebook": "https://www.facebook.com/profile.php?id=100057077815036",
+    "embed": false
+  },
+  {
+    "id": "the-barbers-under-the-bridge-glasgow",
+    "name": "The Barbers Under The Bridge",
+    "area": "glasgow",
+    "address": "236 Argyle Street, Glasgow G2 8HA",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://thebarbersunderthebridge.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7505 937070",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Gents Haircut",
+        "amount": 23,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Foil Fade",
+        "amount": 28,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thebarbersunderthebridge.co.uk/",
+    "sourceUrls": [
+      "https://thebarbersunderthebridge.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.858601,
+    "lng": -4.259031,
+    "facebook": "https://www.facebook.com/thebarbersunderthebridge"
+  },
+  {
+    "id": "marshalls-mens-stylist-glasgow",
+    "name": "Marshalls Men's Stylist",
+    "area": "glasgow",
+    "address": "1036 Maryhill Road, Glasgow G20 9TE",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.marshallsmensstylist.com/",
+    "bookingUrl": "https://booksy.com/en-gb/33379_marshall-s-men-s-stylist_barber-shop_1630701_glasgow",
+    "bookingPlatform": "booksy",
+    "phone": "+44 141 945 1206",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.marshallsmensstylist.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.885136,
+    "lng": -4.281803,
+    "facebook": "https://www.facebook.com/Marshalls-Mens-Stylist-110056867098570",
+    "embed": false
+  },
+  {
+    "id": "sharp-scissors-glasgow",
+    "name": "Sharp Scissors",
+    "area": "glasgow",
+    "address": "718 Dumbarton Road, Glasgow G11 6RB",
+    "services": [
+      "barbers",
+      "hairdressers"
+    ],
+    "website": "https://sharpscissorsbarbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7460 895795",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://sharpscissorsbarbers.co.uk/price-list/",
+    "sourceUrls": [
+      "https://sharpscissorsbarbers.co.uk/",
+      "https://www.instagram.com/partick_sharp_scissors"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.871014,
+    "lng": -4.321367,
+    "facebook": "https://www.facebook.com/SharpScissors.barbershop"
+  },
+  {
+    "id": "fratelli-barbers-glasgow",
+    "name": "Fratelli Barbers",
+    "area": "glasgow",
+    "address": "6 Dowanhill Street, Glasgow G11 5QS",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://fratellibarbers.co.uk/booking/",
+    "bookingUrl": "https://fratellibarbers.nearcut.com/book/shops/6HQPCN/services",
+    "bookingPlatform": "nearcut",
+    "phone": "+44 7949 423963",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircut 30 minutes",
+        "amount": 24,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade 40 minutes",
+        "amount": 28,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://fratellibarbers.co.uk/barber-partick/",
+    "sourceUrls": [
+      "https://fratellibarbers.co.uk/booking/",
+      "https://www.instagram.com/fratelli_barbers_glasgow"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.870975,
+    "lng": -4.300478,
+    "facebook": "https://www.facebook.com/profile.php?id=100091881416742",
+    "embed": false
+  },
+  {
+    "id": "girasoli-barbers-glasgow",
+    "name": "Girasoli Barbers",
+    "area": "glasgow",
+    "address": "24 Skirving Street, Glasgow G41 3AA",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.girasoli.co.uk/",
+    "bookingUrl": "https://nearcut.com",
+    "bookingPlatform": "nearcut",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.girasoli.co.uk/",
+      "https://www.instagram.com/girasolibarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.829651,
+    "lng": -4.280828,
+    "facebook": "https://www.facebook.com/girasoli16",
+    "embed": false
+  },
+  {
+    "id": "curleys-urbane-barbers-glasgow",
+    "name": "Curley's Urbane Barbers",
+    "area": "glasgow",
+    "address": "15 Minard Road, Glasgow G41 2HR",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://curleysbarbers.co.uk/",
+    "bookingUrl": "https://booksy.com/en-gb/125074_curleys-urbane-barbers_barber_1630701_glasgow",
+    "bookingPlatform": "booksy",
+    "phone": "+44 141 649 0988",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Skinfade",
+        "amount": 33,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.curleysurbanebarbers.co.uk/prices/",
+    "sourceUrls": [
+      "https://www.curleysurbanebarbers.co.uk/",
+      "https://www.instagram.com/curleysbarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.831741,
+    "lng": -4.279363,
+    "facebook": "https://www.facebook.com/308967019224802",
+    "embed": false
+  },
+  {
+    "id": "guy-beard-glasgow",
+    "name": "Guy & Beard",
+    "area": "glasgow",
+    "address": "2 King's Inch Road, Glasgow G51 4BN",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.guyandbeard.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Gents haircut",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Scissor haircut",
+        "amount": 22,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.guyandbeard.co.uk/services/",
+    "sourceUrls": [
+      "https://www.guyandbeard.co.uk/",
+      "https://www.instagram.com/guyandbeard",
+      "https://www.tiktok.com/@guyandbeardlimited"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.874966,
+    "lng": -4.36286,
+    "facebook": "https://www.facebook.com/guyandbeard"
+  },
+  {
+    "id": "eutopia-glasgow",
+    "name": "Eutopia",
+    "area": "glasgow",
+    "address": "109 - 111 Clarence Drive, Glasgow G12 9RW",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "barbers",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.eutopiaspa.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=75fb761e-e842-4a91-b502-0f8475432efa&tab=book&showSalons=1",
+    "bookingPlatform": "other",
+    "phone": "+44 141 341 0062",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Balayage",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wella Color Touch Demi-Permanent",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wella Permanent Colour",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Orly Express Manicure",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Orly Gel Manicure",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermalogical Facial Treatment",
+        "amount": 68.5,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermalogica Facial Treatment",
+        "amount": 68.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.eutopiaspa.co.uk/prices/",
+    "sourceUrls": [
+      "https://www.eutopiaspa.co.uk/",
+      "https://www.instagram.com/eutopiaspa"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.877632,
+    "lng": -4.313419,
+    "facebook": "https://www.facebook.com/168653173182672",
+    "embed": false
+  },
+  {
+    "id": "elegance-beauty-by-design-glasgow",
+    "name": "Elegance Beauty By Design",
+    "area": "glasgow",
+    "address": "13 Main Street, Glasgow G71 7ES",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "http://www.elegancebeauty.net/",
+    "bookingUrl": "https://www.fresha.com/book-now/elegance-beauty-by-design-a8tvajuv/services?eid=2496861&lid=1035607&pId=981601",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1698 818958",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicures",
+        "amount": 22,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://elegancebeauty.net/nails",
+    "sourceUrls": [
+      "http://elegancebeauty.net/",
+      "https://www.instagram.com/ebeautybydesign"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.818081,
+    "lng": -4.082144,
+    "facebook": "https://www.facebook.com/elegancebeautybydesign",
+    "embed": false
+  },
+  {
+    "id": "bloom-salon-glasgow",
+    "name": "Bloom Salon",
+    "area": "glasgow",
+    "address": "48 Buchanan Street, Glasgow G1 3JN",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.bloomlifestyle.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=ce32c111-8bf1-436d-8b56-442e7c03a71c&tab=book&showSalons=1",
+    "bookingPlatform": "other",
+    "phone": "+44 141 472 0043",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.bloomlifestyle.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.859203,
+    "lng": -4.253863,
+    "embed": false
+  },
+  {
+    "id": "salon-supreme-brows-glasgow",
+    "name": "Salon Supreme Brows",
+    "area": "glasgow",
+    "address": "211 Old Edinburgh Road, Glasgow G71 6BJ",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "http://www.salonsupremebrows.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7756 568325",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Luxury Facial",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.salonsupremebrows.co.uk/",
+    "sourceUrls": [
+      "http://www.salonsupremebrows.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.834454,
+    "lng": -4.088828,
+    "facebook": "https://www.facebook.com/bySabby"
+  },
+  {
+    "id": "l-n-beauty-glasgow",
+    "name": "L & N Beauty",
+    "area": "glasgow",
+    "address": "Hillfoot Cafe, 137 Milngavie Road, Glasgow G61 2QJ",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "http://www.landnbeauty.com/",
+    "bookingUrl": "https://phorest.com/book/salons/lnbeautyltd",
+    "bookingPlatform": "phorest",
+    "phone": "+44 141 942 0512",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://landnbeauty.com/",
+      "https://www.instagram.com/landnbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.919529,
+    "lng": -4.321399,
+    "facebook": "https://www.facebook.com/LandNBeauty",
+    "embed": true
+  },
+  {
+    "id": "cornucopia-glasgow",
+    "name": "Cornucopia",
+    "area": "glasgow",
+    "address": "2 Millersneuk Road, Glasgow G66 5JD",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.cornucopiabeauty.com/",
+    "bookingUrl": "https://phorest.com/book/salons/cornucopia",
+    "bookingPlatform": "phorest",
+    "phone": "+44 141 776 5005",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://cornucopiabeauty.com/",
+      "https://www.instagram.com/cornucopia_beauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.920799,
+    "lng": -4.151639,
+    "facebook": "https://www.facebook.com/CornucopiaBeauty",
+    "embed": true
+  },
+  {
+    "id": "head-to-toe-baillieston-glasgow",
+    "name": "Head to Toe Baillieston",
+    "area": "glasgow",
+    "address": "51 Main Street, Glasgow G69 6AD",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "hairdressers",
+      "massage"
+    ],
+    "website": "https://headtotoesalon.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=4dc3954f-d83d-4db0-ac9a-7aa312fad2aa&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 141 230 7439",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Hydro Glow Facial",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microdermabrasion",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "CACI Synergy Red Carpet Facial (90 mins)",
+        "amount": 98,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish Hands",
+        "amount": 32,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder Gel Hands",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "massage",
+        "label": "Full Body Massage (55 mins)",
+        "amount": 59,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://headtotoesalon.co.uk/beauty-treatments",
+    "sourceUrls": [
+      "https://headtotoesalon.co.uk/",
+      "https://www.instagram.com/headtotoebaillieston",
+      "https://www.tiktok.com/@headtotoebaillieston"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.850319,
+    "lng": -4.11097,
+    "facebook": "https://www.facebook.com/1856572157964925",
+    "embed": false
+  },
+  {
+    "id": "viva-glam-glasgow",
+    "name": "Viva Glam",
+    "area": "glasgow",
+    "address": "13 New Kirk Road, Glasgow G61 3SJ",
+    "services": [
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://vivaglamsalon.wordpress.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 141 942 3162",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Shellac Manicures",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://vivaglamsalon.wordpress.com/services-prices/",
+    "sourceUrls": [
+      "https://vivaglamsalon.wordpress.com/",
+      "https://www.instagram.com/vivaglamsalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.920143,
+    "lng": -4.333405,
+    "facebook": "https://www.facebook.com/Viva-Glam-Salon-101571242092973"
+  },
+  {
+    "id": "erasure-skin-glasgow",
+    "name": "Erasure Skin",
+    "area": "glasgow",
+    "address": "110a Maxwell Avenue, Glasgow G61 1HU",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.erasureskin.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7444 474030",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Facials",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Hollywood Carbon Facial",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Re-energising Facial",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.erasureskin.com/prices-page",
+    "sourceUrls": [
+      "https://www.erasureskin.com/",
+      "https://www.instagram.com/erasure_skin"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.904118,
+    "lng": -4.333033,
+    "facebook": "https://www.facebook.com/erasureskin"
+  },
+  {
+    "id": "in-touch-beauty-salon-glasgow",
+    "name": "In Touch Beauty Salon",
+    "area": "glasgow",
+    "address": "108c Kirkintilloch Road, Glasgow G64 2AB",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.intouchbeautysalon.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 141 772 0072",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 32.5,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac manicure",
+        "amount": 42.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://intouchbeautysalon.com/pricelist/",
+    "sourceUrls": [
+      "https://intouchbeautysalon.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.903168,
+    "lng": -4.22728,
+    "facebook": "https://www.facebook.com/101420906608446"
+  },
+  {
+    "id": "natural-beauty-and-aesthetic-skin-clinic-glasgow",
+    "name": "Natural Beauty And Aesthetic Skin Clinic",
+    "area": "glasgow",
+    "address": "217 Hope Street, Glasgow G2 2UW",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage",
+      "makeup-artists"
+    ],
+    "website": "https://www.naturalbeautyglasgow.co.uk/",
+    "bookingUrl": "http://www.phorest.com/book/salons/naturalbeauty",
+    "bookingPlatform": "phorest",
+    "phone": "+44 141 333 1155",
+    "prices": [
+      {
+        "service": "makeup-artists",
+        "label": "Bridal Make up",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://naturalbeautyglasgow.co.uk/services/make-up/",
+    "sourceUrls": [
+      "https://naturalbeautyglasgow.co.uk/",
+      "https://www.instagram.com/naturalbeautyglasgow"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.863533,
+    "lng": -4.257947,
+    "facebook": "https://www.facebook.com/Natural-Beauty-1785558598350493",
+    "embed": true
+  },
+  {
+    "id": "pristine-aesthetics-glasgow",
+    "name": "Pristine Aesthetics",
+    "area": "glasgow",
+    "address": "17 Main Street, Glasgow G72 7EX",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://pristineaesthetics.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7475 155870",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Chemical peel",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Elimis hydrating facial",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "3 in 1 blade needle peel glass facial",
+        "amount": 135,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.pristineaesthetics.co.uk/prices/",
+    "sourceUrls": [
+      "https://www.pristineaesthetics.co.uk/",
+      "https://www.instagram.com/pristineaestheticsx"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.819294,
+    "lng": -4.165357
+  },
+  {
+    "id": "laser-skin-renewal-glasgow",
+    "name": "Laser Skin Renewal",
+    "area": "glasgow",
+    "address": "3 Hillfoot Avenue, Glasgow G61 3QA",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.laserskinrenewal.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 141 237 2727",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "IllumiFacial",
+        "amount": 220,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://laserskinrenewal.co.uk/pricing",
+    "sourceUrls": [
+      "https://laserskinrenewal.co.uk/",
+      "https://www.instagram.com/laserskinrenewal"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.922626,
+    "lng": -4.32278,
+    "facebook": "https://www.facebook.com/Laser-Skin-Renewal-868506493514649"
+  },
+  {
+    "id": "the-one-lounge-glasgow",
+    "name": "The One Lounge",
+    "area": "glasgow",
+    "address": "455 Clarkston Road, Glasgow G44 3LW",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.onelounge.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/the-one-lounge-d4ugf41u/all-offer?share=true&pId=35376",
+    "bookingPlatform": "fresha",
+    "phone": "+44 141 637 5668",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.onelounge.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.809879,
+    "lng": -4.271028,
+    "facebook": "https://www.facebook.com/The-One-Lounge-450676305111491",
+    "embed": false
+  },
+  {
+    "id": "revival-retreat-glasgow",
+    "name": "Revival Retreat",
+    "area": "glasgow",
+    "address": "309 Byres Road, Glasgow G12 8UQ",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.revivalretreat.co.uk/",
+    "bookingUrl": "https://phorest.com/book/salons/revivalbyres",
+    "bookingPlatform": "phorest",
+    "phone": "+44 141 337 1234",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Revival Facial",
+        "amount": 56.5,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Revival Signature Relaxing Facial",
+        "amount": 76.5,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microdermabrasion by Revival",
+        "amount": 95.5,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.revivalretreat.co.uk/blank-1",
+    "sourceUrls": [
+      "https://www.revivalretreat.co.uk/",
+      "https://www.instagram.com/revival__retreat"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.876389,
+    "lng": -4.292579,
+    "facebook": "https://www.facebook.com/397134806995506",
+    "embed": true
+  },
+  {
+    "id": "orchid-thai-massage-studio-glasgow",
+    "name": "Orchid Thai Massage Studio",
+    "area": "glasgow",
+    "address": "5 Burns Street, Glasgow G4 9SA",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.orchidthaimassagestudio.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Sculptural Facial Lifting 60 mins",
+        "amount": 150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.orchidthaimassagestudio.com/services",
+    "sourceUrls": [
+      "https://www.orchidthaimassagestudio.com/",
+      "https://www.instagram.com/orchidglasgow"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.873592,
+    "lng": -4.260161,
+    "facebook": "https://www.facebook.com/orchidmassageglasgow"
+  },
+  {
+    "id": "jk-healing-hands-glasgow",
+    "name": "Jk Healing Hands",
+    "area": "glasgow",
+    "address": "7 Margaretta Buildings, Glasgow G44 4EE",
+    "services": [
+      "massage"
+    ],
+    "website": "http://jkhealinghands.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7852 299455",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Traditional Thai Massage 60 min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aromatherapy Hot Oil Massage 60 min",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://jkhealinghands.co.uk/",
+    "sourceUrls": [
+      "http://jkhealinghands.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.81757,
+    "lng": -4.261715
+  },
+  {
+    "id": "jasmine-thai-massage-glasgow",
+    "name": "Jasmine Thai Massage",
+    "area": "glasgow",
+    "address": "100A Brunswick Street, Glasgow G1 1TF",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.jasminethaimassage.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 141 552 7296",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "THAI TRADITIONAL MASSAGE 60 min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "DEEP TISSUE MASSAGE 60 min",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "AROMATHERAPY MASSAGE 60 min",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.jasminethaimassage.net/treatments",
+    "sourceUrls": [
+      "https://www.jasminethaimassage.net/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.858788,
+    "lng": -4.24703,
+    "facebook": "https://www.facebook.com/551014524947958"
+  },
+  {
+    "id": "relax-massage-glasgow",
+    "name": "Relax Massage Glasgow",
+    "area": "glasgow",
+    "address": "76 Cumming Drive, Glasgow G42 9BN",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.relaxglasgow.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 141 328 4119",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Norel Facial Treatment 60 min 60 min",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Norel Facial Treatment 90 min 90 min",
+        "amount": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://relaxglasgow.co.uk/price-list",
+    "sourceUrls": [
+      "https://relaxglasgow.co.uk/",
+      "https://www.instagram.com/relaxglasgow",
+      "https://www.tiktok.com/@relaxglasgow"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.826916,
+    "lng": -4.255332,
+    "facebook": "https://www.facebook.com/RelaxForTheBodyAndSoul"
+  },
+  {
+    "id": "lan-thai-massage-spa-glasgow",
+    "name": "Lan Thai Massage & Spa",
+    "area": "glasgow",
+    "address": "12 Chancellor Street, Glasgow G11 5RQ",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.lanthaimassage.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 141 258 1770",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Thai Traditional Massage 60 mins",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai Aromatherapy Oil Massage 60 mins",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Sport Massage 60 mins",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.lanthaimassage.com/price-list",
+    "sourceUrls": [
+      "https://www.lanthaimassage.com"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.871807,
+    "lng": -4.298397,
+    "facebook": "https://www.facebook.com/Lan-Thai-Massage-Spa-1949618475358780"
+  },
+  {
+    "id": "thai-ann-massage-therapy-glasgow",
+    "name": "Thai Ann Massage Therapy",
+    "area": "glasgow",
+    "address": "38 Paisley Rd W, Glasgow G51 1LB",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.thaiann.com/",
+    "bookingUrl": "https://bookings.gettimely.com/thaiannmassagetherapy1/book",
+    "bookingPlatform": "timely",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thaiann.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.8536,
+    "lng": -4.280322,
+    "facebook": "https://www.facebook.com/ThaiAnnMassage",
+    "embed": true
+  },
+  {
+    "id": "leelawadee-thai-wellness-centre-glasgow",
+    "name": "Leelawadee Thai Wellness Centre",
+    "area": "glasgow",
+    "address": "136 Bridgegate, Glasgow G1 5HZ",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.leelawadeethaiwellnesscentreglasgow.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Sports massage (focusing on problem areas) 1 hour",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Sports massage (focusing on problem areas) 1hr",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai Traditional Massage 1 hour",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.leelawadeethaiwellnesscentreglasgow.com/services-4",
+    "sourceUrls": [
+      "https://www.leelawadeethaiwellnesscentreglasgow.com/",
+      "https://www.instagram.com/leelawadeethaiwellnesscentre"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.854782,
+    "lng": -4.249698,
+    "facebook": "https://www.facebook.com/jai.leelawadee"
+  },
+  {
+    "id": "phuket-thai-massage-glasgow",
+    "name": "Phuket Thai Massage",
+    "area": "glasgow",
+    "address": "Ste 3.1 3rd Floor, Waterloo Chambers, 19 Waterloo Street, Glasgow G2 6AY",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.phuket-thai-massage.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7507 843343",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Thai Oil Massage 60 min",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep Tissue Massage 60 min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai Traditional Massage 60 min",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.phuket-thai-massage.co.uk/",
+    "sourceUrls": [
+      "https://www.phuket-thai-massage.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.860138,
+    "lng": -4.259896,
+    "facebook": "https://www.facebook.com/286845584522357"
+  },
+  {
+    "id": "nina-thai-massage-and-healing-glasgow",
+    "name": "Nina Thai Massage and Healing",
+    "area": "glasgow",
+    "address": "203 Bath Street, Glasgow G2 4HZ",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.ninathaitherapy.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "massage",
+        "label": "THAI RELAXING MASSAGE 45 mins",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "THAI RELAXING MASSAGE 75 mins",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "FUSION SPORT MASSAGE 45 mins",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ninathaitherapy.com/",
+    "sourceUrls": [
+      "https://www.ninathaitherapy.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.864639,
+    "lng": -4.263933,
+    "facebook": "https://www.facebook.com/140040169197300"
+  },
+  {
+    "id": "alpha-omega-massage-glasgow",
+    "name": "Alpha & Omega Massage",
+    "area": "glasgow",
+    "address": "1 Queen Elizabeth Avenue, Glasgow G52 4NQ",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.alphaomegamassage.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7478 938998",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Relax & restore - bespoke massage 80 minutes",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.alphaomegamassage.co.uk/service-page/relax-restore-1",
+    "sourceUrls": [
+      "https://www.alphaomegamassage.co.uk/",
+      "https://www.instagram.com/alphaomegamassage"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.858738,
+    "lng": -4.38154
+  },
+  {
+    "id": "hugs-healing-massage-therapy-glasgow",
+    "name": "Hugs & Healing Massage Therapy",
+    "area": "glasgow",
+    "address": "Westerton Business Centre, 110a Maxwell Avenue, Glasgow G61 1HU",
+    "services": [
+      "massage"
+    ],
+    "website": "https://hugs-and-healing.book.app/",
+    "bookingUrl": "https://www.ovatu.com?source=bookapp-site&business=hugs-healing-massage-therapy",
+    "bookingPlatform": "ovatu",
+    "phone": "+44 7877 829557",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hugs-and-healing.book.app/",
+      "https://www.instagram.com/hugsandhealingmt"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.904648,
+    "lng": -4.333912,
+    "facebook": "https://www.facebook.com/Hugsandhealingmassagetherapy",
+    "embed": true
+  },
+  {
+    "id": "uddingston-top-nails-glasgow",
+    "name": "Uddingston Top Nails",
+    "area": "glasgow",
+    "address": "36 Main Street, Glasgow G71 7LS",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.uddingstontopnails.co.uk/",
+    "bookingUrl": "https://hollywoodstarnails.setmore.com",
+    "bookingPlatform": "setmore",
+    "phone": "+44 7307 548207",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.uddingstontopnails.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.819069,
+    "lng": -4.082006,
+    "embed": true
+  },
+  {
+    "id": "glossy-nail-glasgow",
+    "name": "Glossy Nail",
+    "area": "glasgow",
+    "address": "9 Stuart Street, Glasgow G74 4NG",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.glossynail.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/glossy-nail-tqtd6g1z/services?lid=1084489&share&pId=1028274",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1355 721048",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.glossynail.co.uk/",
+      "https://www.instagram.com/glossynailek"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.765259,
+    "lng": -4.173918,
+    "facebook": "https://www.facebook.com/p/Glossy-Nail-100095023624461",
+    "embed": false
+  },
+  {
+    "id": "juli-nails-glasgow",
+    "name": "Juli Nails",
+    "area": "glasgow",
+    "address": "54 Howard Street, Glasgow G1 4EE",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://skincareheadspa.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7396 731949",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Basic facial",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Intensive skin cleansing facial",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Anti wrinkle facial",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://skincareheadspa.co.uk/menu/",
+    "sourceUrls": [
+      "https://skincareheadspa.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.856621,
+    "lng": -4.254803,
+    "facebook": "https://www.facebook.com/104145954731768"
+  },
+  {
+    "id": "get-tipsy-nails-glasgow",
+    "name": "Get Tipsy Nails",
+    "area": "glasgow",
+    "address": "598 Dumbarton Road, Glasgow G11 6RJ",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.gettipsynails.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel polish",
+        "amount": 27,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder Overlay",
+        "amount": 35,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.gettipsynails.com/our-services",
+    "sourceUrls": [
+      "https://www.gettipsynails.com/",
+      "https://www.instagram.com/gettipsy_nails"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.870846,
+    "lng": -4.316822
+  },
+  {
+    "id": "lux-nails-spa-glasgow",
+    "name": "Lux Nails & Spa",
+    "area": "glasgow",
+    "address": "27 Cowgate, Glasgow G66 1HW",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.luxnailsglasgow.co.uk/",
+    "bookingUrl": "https://appbooking.vdit.co.uk/Beauty/FindService/?cid=20260309105039155199",
+    "bookingPlatform": "other",
+    "phone": "+44 7463 065368",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Fullset BIAB w Extensions",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish Hands",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure w Gel Polish",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.luxnailsglasgow.co.uk/",
+    "sourceUrls": [
+      "https://www.luxnailsglasgow.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.940655,
+    "lng": -4.158278,
+    "facebook": "https://www.facebook.com/821074591097864",
+    "embed": true
+  },
+  {
+    "id": "nailcraft-by-katrina-glasgow",
+    "name": "Nailcraft - By Katrina",
+    "area": "glasgow",
+    "address": "28 Westwood square, Glasgow G75 8JQ",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailcraftbykatrina.book.app/",
+    "bookingUrl": "https://www.ovatu.com?source=bookapp-site&business=nail-craft-by-katrina",
+    "bookingPlatform": "ovatu",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nailcraftbykatrina.book.app/",
+      "https://www.instagram.com/Nailcraftbykatrina"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.757204,
+    "lng": -4.201605,
+    "approx": true,
+    "facebook": "https://www.facebook.com/Nailcraftbykatrina",
+    "embed": true
+  },
+  {
+    "id": "planet-babe-glasgow",
+    "name": "Planet Babe",
+    "area": "glasgow",
+    "address": "Rm 3, Floor 4, 41 St Vincent Place, Glasgow G1 2ER",
+    "services": [
+      "makeup-artists"
+    ],
+    "website": "https://www.planet-babe.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7523 758278",
+    "prices": [
+      {
+        "service": "makeup-artists",
+        "label": "Make-Up",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "makeup-artists",
+        "label": "Soft glam make-up",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "makeup-artists",
+        "label": "Full glam make-up",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.planet-babe.co.uk/makeup",
+    "sourceUrls": [
+      "https://www.planet-babe.co.uk/",
+      "https://www.instagram.com/planetbabe_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.860844,
+    "lng": -4.253726,
+    "facebook": "https://www.facebook.com/profile.php?id=100094126209643"
+  },
+  {
+    "id": "love-those-lashes-glasgow",
+    "name": "Love Those Lashes",
+    "area": "glasgow",
+    "address": "Unit 9B, First Floor, St Georges Studios, Glasgow G3 6JA",
+    "services": [
+      "eyelash-extensions",
+      "beauty-salons"
+    ],
+    "website": "https://www.lovethoselashes.co.uk/",
+    "bookingUrl": "https://lovethoselashes.phorest.me/locations",
+    "bookingPlatform": "phorest",
+    "phone": "+44 141 328 8939",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lovethoselashes.co.uk/",
+      "https://www.instagram.com/love_those_lashes",
+      "https://www.tiktok.com/@love.those.lashes.uk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.868065,
+    "lng": -4.270988,
+    "facebook": "https://www.facebook.com/Love-Those-Lashes-534763496644710",
+    "embed": false
+  },
+  {
+    "id": "make-up-brows-lashes-by-ina-glasgow",
+    "name": "Make Up, Brows & Lashes by Ina",
+    "area": "glasgow",
+    "address": "451 Gallowgate, Glasgow G40 2DX",
+    "services": [
+      "eyelash-extensions",
+      "beauty-salons"
+    ],
+    "website": "https://www.inavasileva.com/",
+    "bookingUrl": "https://www.fresha.com/book-now/ina-v-makeup-hh9ucebj/services?lid=101081&eid=287824&pId=93834",
+    "bookingPlatform": "fresha",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.inavasileva.com/",
+      "https://www.instagram.com/inavasilevamua"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 55.855698,
+    "lng": -4.227411,
+    "facebook": "https://www.facebook.com/163914754259263",
+    "embed": false
+  }
+]

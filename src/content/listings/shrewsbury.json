@@ -1,0 +1,828 @@
+[
+  {
+    "id": "the-parlour-hair-beauty-shrewsbury",
+    "name": "The Parlour Hair & Beauty",
+    "area": "shrewsbury",
+    "address": "15 Hills Lane, Shrewsbury SY1 1QU",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://parlourhairandbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1743 358063",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & blowdry",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blowdry",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Roots",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://parlourhairandbeauty.co.uk/services/hair",
+    "sourceUrls": [
+      "https://parlourhairandbeauty.co.uk/",
+      "https://www.instagram.com/parlourhairandbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.70937,
+    "lng": -2.75752,
+    "facebook": "https://www.facebook.com/The-Parlour-157012827658018"
+  },
+  {
+    "id": "fusion-hair-and-beauty-salon-shrewsbury",
+    "name": "Fusion Hair and Beauty Salon",
+    "area": "shrewsbury",
+    "address": "50 Mardol, Shrewsbury SY1 1PP",
+    "services": [
+      "hairdressers",
+      "beauty-salons"
+    ],
+    "website": "https://www.fusionhairandbeautysalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7734 375580",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://fusionhairandbeautysalon.co.uk/",
+      "https://www.instagram.com/_fusion_salon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.709328,
+    "lng": -2.756273,
+    "facebook": "https://www.facebook.com/fusionhairandbeautysalon"
+  },
+  {
+    "id": "sy2-the-salon-shrewsbury",
+    "name": "SY2 The Salon",
+    "area": "shrewsbury",
+    "address": "19 Conway Drive, Shrewsbury SY2 5UA",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.sy2thesalon.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/sy-salons-ewh705wu/services?lid=209398&pId=195515",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1743 355534",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Dry cut Short Hair",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Dry Cut Long or Thick Hair",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash & cut",
+        "amount": 36,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.sy2thesalon.co.uk/services",
+    "sourceUrls": [
+      "https://www.sy2thesalon.co.uk/",
+      "https://www.instagram.com/sy2thesalon_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.716888,
+    "lng": -2.722825,
+    "facebook": "https://www.facebook.com/sy2thesalon",
+    "embed": false
+  },
+  {
+    "id": "sy1-hair-shrewsbury",
+    "name": "SY1 Hair",
+    "area": "shrewsbury",
+    "address": "8 Dogpole, Shrewsbury SY1 1EN",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.sy1hair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1743 240032",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Dry cut Short Hair",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Dry Cut Long or Thick Hair",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash & cut",
+        "amount": 36,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.sy1hair.co.uk/services",
+    "sourceUrls": [
+      "https://www.sy1hair.co.uk/",
+      "https://www.instagram.com/sy1hair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.707218,
+    "lng": -2.751108,
+    "facebook": "https://www.facebook.com/sy1hair"
+  },
+  {
+    "id": "rainbow-connection-shrewsbury",
+    "name": "Rainbow Connection",
+    "area": "shrewsbury",
+    "address": "129 Hereford Road, Shrewsbury SY3 7QZ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.rainbowconnectionsalon.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=e990124a-d3b2-43e9-96e7-b4d112ada0cc&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1743 235344",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies Cut & Blow short hair",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies Cut and Blowdry shoulder Length",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies Cut and Blowdry Long Hair",
+        "amount": 48,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.rainbowconnectionsalon.co.uk/prices/",
+    "sourceUrls": [
+      "https://www.rainbowconnectionsalon.co.uk/",
+      "https://www.instagram.com/rainbowconnectionsalon",
+      "https://www.tiktok.com/@hannieturner"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.692471,
+    "lng": -2.755337,
+    "facebook": "https://www.facebook.com/193743057456862",
+    "embed": false
+  },
+  {
+    "id": "this-way-shrewsbury",
+    "name": "This Way",
+    "area": "shrewsbury",
+    "address": "24 Wyle Cop, Shrewsbury SY1 1XB",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.thiswayhair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1743 236045",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thiswayhair.co.uk/",
+      "https://www.instagram.com/thiswayhair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.706284,
+    "lng": -2.75023,
+    "facebook": "https://www.facebook.com/thiswayhair"
+  },
+  {
+    "id": "hair-21-shrewsbury",
+    "name": "Hair 21",
+    "area": "shrewsbury",
+    "address": "12 Abbey Foregate, Shrewsbury SY2 6AE",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.hair21.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1743 242438",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hair21.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.707306,
+    "lng": -2.745327,
+    "facebook": "https://www.facebook.com/hair21"
+  },
+  {
+    "id": "seven-salon-shrewsbury",
+    "name": "Seven Salon",
+    "area": "shrewsbury",
+    "address": "26 Claremont Street, Shrewsbury SY1 1QG",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.sevensalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1743 364444",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies wash, cut and blow dry",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash and blow dry",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash and blow dry (Long)",
+        "amount": 38,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.sevensalon.co.uk/services",
+    "sourceUrls": [
+      "https://www.sevensalon.co.uk/",
+      "https://www.instagram.com/sevensalonshrewsbury"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.707844,
+    "lng": -2.756263,
+    "facebook": "https://www.facebook.com/sevensalonshrewsbury"
+  },
+  {
+    "id": "royston-blythe-shrewsbury",
+    "name": "Royston Blythe",
+    "area": "shrewsbury",
+    "address": "Winchester House, 9 St Mary's Street, Shrewsbury SY1 1EB",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://www.roystonblythe.co.uk/",
+    "bookingUrl": "https://www.phorest.com/salon/roystonblytheshrewsbury",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1743 249555",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 78,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish",
+        "amount": 72,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Balayage",
+        "amount": 110,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.roystonblythe.co.uk/services/prices/",
+    "sourceUrls": [
+      "https://www.roystonblythe.co.uk/",
+      "https://www.instagram.com/roystonblytheofficial"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.707928,
+    "lng": -2.751488,
+    "facebook": "https://www.facebook.com/roystonblythe",
+    "embed": true
+  },
+  {
+    "id": "frankwell-barbers-shrewsbury",
+    "name": "Frankwell Barbers",
+    "area": "shrewsbury",
+    "address": "10 New Street, Shrewsbury SY3 8JN",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://frankwellbarbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7711 781086",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.frankwellbarbers.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.711231,
+    "lng": -2.760725,
+    "facebook": "https://www.facebook.com/750881688417421"
+  },
+  {
+    "id": "legion-barbers-shrewsbury",
+    "name": "Legion Barbers",
+    "area": "shrewsbury",
+    "address": "Legion Barbers, Market Place, Battlefield Road, Shrewsbury SY1 4AN",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://legionbarbers.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1743 623225",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://legionbarbers.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.740334,
+    "lng": -2.724028,
+    "facebook": "https://www.facebook.com/461432717654807"
+  },
+  {
+    "id": "rons-barbershop-shrewsbury",
+    "name": "Rons barbershop",
+    "area": "shrewsbury",
+    "address": "19 a Conway Drive, Shrewsbury SY2 5UA",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://ronsbarbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7311 149185",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Skin fade",
+        "amount": 15.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://ronsbarbers.co.uk/",
+    "sourceUrls": [
+      "https://ronsbarbers.co.uk/",
+      "https://www.instagram.com/ronsbarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.716869,
+    "lng": -2.722719,
+    "facebook": "https://www.facebook.com/rons.barber.shrewsbury"
+  },
+  {
+    "id": "cryozone-health-shrewsbury",
+    "name": "Cryozone Health",
+    "area": "shrewsbury",
+    "address": "16 Longbow Close, Shrewsbury SY1 3GZ",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.cryozonehealth.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1743 817871",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "LED / Cryo-Facial Combo (1 hour)",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Deluxe Facial (1hour)",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.cryozonehealth.co.uk/pricing/",
+    "sourceUrls": [
+      "https://www.cryozonehealth.co.uk/",
+      "https://www.instagram.com/cryozonehealth"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.740429,
+    "lng": -2.73254,
+    "facebook": "https://www.facebook.com/pg/cryozonehealth"
+  },
+  {
+    "id": "beauty-boutique-shrewsbury",
+    "name": "Beauty Boutique Shrewsbury",
+    "area": "shrewsbury",
+    "address": "143 Belle Vue Road, Shrewsbury SY3 7NN",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "hairdressers",
+      "massage"
+    ],
+    "website": "https://www.beautyboutiqueshrewsbury.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/beauty-boutique-w11basrl/all-offer?pId=1112425",
+    "bookingPlatform": "fresha",
+    "phone": null,
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Luxury facial",
+        "amount": 46,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning",
+        "amount": 41,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel manicure with BIAB",
+        "amount": 31,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "GEL MANICURE WITH BIAB Shaper",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylics full set",
+        "amount": 31,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & blow dry",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet cut",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 18,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautyboutiqueshrewsbury.co.uk/services",
+    "sourceUrls": [
+      "https://beautyboutiqueshrewsbury.co.uk/",
+      "https://www.instagram.com/beautyboutique_shrewsbury"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.698063,
+    "lng": -2.749834,
+    "facebook": "https://www.facebook.com/220179708091136",
+    "embed": false
+  },
+  {
+    "id": "the-glam-studio-shrewsbury",
+    "name": "The Glam Studio",
+    "area": "shrewsbury",
+    "address": "23 Belle Vue Road, Shrewsbury SY3 7LN",
+    "services": [
+      "eyelash-extensions",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.theglamstudioshrewsbury.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7565 118044",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.theglamstudioshrewsbury.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.703388,
+    "lng": -2.745299,
+    "facebook": "https://www.facebook.com/theglamstudioshrewsbury"
+  },
+  {
+    "id": "browns-shrewsbury",
+    "name": "Brown's",
+    "area": "shrewsbury",
+    "address": "26 Princess Street, Shrewsbury SY1 1LW",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://brownshairdressers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1743 246606",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.brownshairdressers.co.uk/",
+      "https://www.instagram.com/brownshairdressers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.706947,
+    "lng": -2.753795,
+    "facebook": "https://www.facebook.com/Brown"
+  },
+  {
+    "id": "total-look-beauty-salon-shrewsbury",
+    "name": "Total Look Beauty Salon",
+    "area": "shrewsbury",
+    "address": "6a Holyhead Road, Shrewsbury SY4 1DB",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.totallookbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1743 741327",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Well Being Back Massage 25mins",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.totallookbeauty.co.uk/treatments-therapies/body-therapy/",
+    "sourceUrls": [
+      "https://www.totallookbeauty.co.uk/",
+      "https://www.instagram.com/totallook_beauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.768711,
+    "lng": -2.917448,
+    "facebook": "https://www.facebook.com/totallookbeauty"
+  },
+  {
+    "id": "glow-beauty-shrewsbury",
+    "name": "Glow Beauty",
+    "area": "shrewsbury",
+    "address": "Suite 2, Canon Court East, Abbey Lawn, Shrewsbury SY2 5DE",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.glowshrewsbury.co.uk/",
+    "bookingUrl": "https://bookings.gettimely.com/glow18/bb/book",
+    "bookingPlatform": "timely",
+    "phone": "+44 1743 632611",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.glowshrewsbury.co.uk/",
+      "https://www.instagram.com/glowshrewsbury"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.709194,
+    "lng": -2.743085,
+    "facebook": "https://www.facebook.com/glowbeautyshrewsbury",
+    "embed": true
+  },
+  {
+    "id": "natura-aesthetics-shrewsbury",
+    "name": "Natura Aesthetics",
+    "area": "shrewsbury",
+    "address": "Danley House, Welshpool Road, Shrewsbury SY3 5AA",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.naturaaesthetics.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7579 024738",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://naturaaesthetics.co.uk/",
+      "https://www.instagram.com/naturaaesthetic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.714119,
+    "lng": -2.799621,
+    "facebook": "https://www.facebook.com/184496305700609"
+  },
+  {
+    "id": "mirror-mirror-shrewsbury",
+    "name": "Mirror Mirror",
+    "area": "shrewsbury",
+    "address": "22-23 Castle Street, Shrewsbury SY1 2BJ",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://www.mirrormirrorshrewsbury.co.uk/",
+    "bookingUrl": "https://www.fresha.com/en-GB/a/mirror-mirror-shrewsbury-shrewsbury-22-castle-st-ym6ytn03?pId=74328",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1743 598086",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mirrormirrorshrewsbury.co.uk/",
+      "https://www.instagram.com/mirrormirrorgroup"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.709953,
+    "lng": -2.750857,
+    "facebook": "https://www.facebook.com/mirrormirrorgroup",
+    "embed": false
+  },
+  {
+    "id": "william-nails-shrewsbury",
+    "name": "William Nails",
+    "area": "shrewsbury",
+    "address": "Unit 3, Thorne's Hall, 28 Castle Street, Shrewsbury SY1 2BQ",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.williamnails.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Acrylics (shellac - gel colour)",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Clear Powder Gel (Shellac - Gel Colour)",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Hands",
+        "amount": 18,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.williamnails.co.uk/Service/Index",
+    "sourceUrls": [
+      "http://www.williamnails.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.709755,
+    "lng": -2.750888,
+    "facebook": "https://www.facebook.com/106518471948444"
+  },
+  {
+    "id": "chanya-thai-therapy-shrewsbury",
+    "name": "Chanya Thai Therapy",
+    "area": "shrewsbury",
+    "address": "63A Whitehall Street, Shrewsbury SY2 5AD",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.chanyathaitherapy.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1743 233852",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Thai Combination Massage 60 mins",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aroma Relaxation Massage 60 mins",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Organic Coconut Oil Massage 60 mins",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.chanyathaitherapy.co.uk/treatments-1/",
+    "sourceUrls": [
+      "https://www.chanyathaitherapy.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.708015,
+    "lng": -2.738737,
+    "facebook": "https://www.facebook.com/114696781919353"
+  },
+  {
+    "id": "thai-serenity-soul-shrewsbury",
+    "name": "Thai Serenity & Soul",
+    "area": "shrewsbury",
+    "address": "83A Wyle Cop, Shrewsbury SY1 1UT",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.thaiserenity.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1743 247993",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Thai Traditional Massage 60 mins",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "massage",
+        "label": "Thai Herbal Healer 60 mins",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Aromatic Facial (Purify) 60 mins",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Golden Aromatic Facial (Uplifting) 75 mins",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thaiserenity.co.uk/services",
+    "sourceUrls": [
+      "https://www.thaiserenity.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.706871,
+    "lng": -2.75194,
+    "facebook": "https://www.facebook.com/943218335718303"
+  },
+  {
+    "id": "ploy-star-thai-massage-shrewsbury",
+    "name": "Ploy Star Thai Massage",
+    "area": "shrewsbury",
+    "address": "41 Wood Street, Shrewsbury SY1 2PN",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://ploystarthaimassage.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7307 156765",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "1 Hour Massage Service",
+        "amount": 50,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.ploystarthaimassage.com/",
+    "sourceUrls": [
+      "https://www.ploystarthaimassage.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.718067,
+    "lng": -2.751671,
+    "facebook": "https://www.facebook.com/113175963381178"
+  }
+]

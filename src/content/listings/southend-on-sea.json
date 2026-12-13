@@ -1,0 +1,1298 @@
+[
+  {
+    "id": "pierre-and-james-hair-salon-southend-on-sea",
+    "name": "Pierre And James Hair Salon",
+    "area": "southend-on-sea",
+    "address": "56 Queens Road, Southend-on-Sea SS1 1PZ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.pierreandjames-hairsalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1702 330707",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and Finish",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle and Finish",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "BlowDry or Finish short / medium",
+        "amount": 32,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.pierreandjames-hairsalon.co.uk/pricelist.html",
+    "sourceUrls": [
+      "https://www.pierreandjames-hairsalon.co.uk/",
+      "https://www.instagram.com/pierreandjameshairsalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.539219,
+    "lng": 0.707372,
+    "facebook": "https://www.facebook.com/pages/Pierre-and-James-Hair-Salon/160123204022532"
+  },
+  {
+    "id": "ultimate-hair-beauty-southend-on-sea",
+    "name": "Ultimate Hair & Beauty",
+    "area": "southend-on-sea",
+    "address": "40 Progress Road, Southend-on-Sea SS9 5PR",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "eyelash-extensions",
+      "barbers",
+      "beauty-salons"
+    ],
+    "website": "https://ultimatehb.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1702 520000",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ultimatehb.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.56852,
+    "lng": 0.644
+  },
+  {
+    "id": "woo-hair-southend-on-sea",
+    "name": "Woo Hair",
+    "area": "southend-on-sea",
+    "address": "40 Barnstaple Road, Southend-on-Sea SS1 3PA",
+    "services": [
+      "hairdressers",
+      "barbers",
+      "massage"
+    ],
+    "website": "https://www.woo.uk.com/index.php",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=47058981-8570-400d-8976-280bb2657df1&tab=contact",
+    "bookingPlatform": "other",
+    "phone": "+44 1702 337272",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish",
+        "amount": 20,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow-dry (short)",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow-dry (long)",
+        "amount": 30,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.woo.uk.com/woo-prices/",
+    "sourceUrls": [
+      "https://www.woo.uk.com/",
+      "https://www.instagram.com/woo.hair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.53838,
+    "lng": 0.760831,
+    "facebook": "https://www.facebook.com/WooThorpeBay",
+    "embed": false
+  },
+  {
+    "id": "blades-hair-co-southend-on-sea",
+    "name": "Blades Hair Co",
+    "area": "southend-on-sea",
+    "address": "625 Southchurch Road, Southend-on-Sea SS1 2PN",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.bladeshaircompany.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1702 600333",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 29,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 24,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish",
+        "amount": 33,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://bladeshaircompany.co.uk/service-menu/",
+    "sourceUrls": [
+      "https://bladeshaircompany.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.540718,
+    "lng": 0.732425,
+    "facebook": "https://www.facebook.com/Bladeshaircompany"
+  },
+  {
+    "id": "chopp-southend-on-sea",
+    "name": "Chopp",
+    "area": "southend-on-sea",
+    "address": "100 The Ridgeway, Southend-on-Sea SS0 8NU",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.chopphair.com/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=cd8c9d38-c40e-40ae-aaea-0df033bc4bc5&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1702 474404",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash, Cut & Finish",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash, Cut & Finish (Long/Thick)",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 38,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.chopphair.com/services",
+    "sourceUrls": [
+      "https://www.chopphair.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.538853,
+    "lng": 0.673663,
+    "facebook": "https://www.facebook.com/chopphair",
+    "embed": false
+  },
+  {
+    "id": "hair-revisited-salon-southend-on-sea",
+    "name": "Hair Revisited Salon",
+    "area": "southend-on-sea",
+    "address": "56 Queens Road, Southend-on-Sea SS1 1PZ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.hairrevisited.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1702 353238",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hairrevisited.com/",
+      "https://www.instagram.com/hairrevisited"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.539219,
+    "lng": 0.707372,
+    "facebook": "https://www.facebook.com/hairrevisited"
+  },
+  {
+    "id": "the-wild-hare-salon-southend-on-sea",
+    "name": "The Wild Hare Salon",
+    "area": "southend-on-sea",
+    "address": "700 London Road, Southend-on-Sea SS0 9HQ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://thewild-hare.co.uk/",
+    "bookingUrl": "https://phorest.com/book/salons/thewildharehaircolourspecialis",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1702 842270",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Colours",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blowdry & Cuts",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Balayage",
+        "amount": 66,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thewild-hare.co.uk/",
+    "sourceUrls": [
+      "https://thewild-hare.co.uk/",
+      "https://www.instagram.com/thewildharecolourspecialists"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.545486,
+    "lng": 0.68011,
+    "facebook": "https://www.facebook.com/thewildhaircolourspecialists",
+    "embed": true
+  },
+  {
+    "id": "jarrod-hair-salon-southend-on-sea",
+    "name": "Jarrod Hair Salon",
+    "area": "southend-on-sea",
+    "address": "The Flower Market, 18 Alexandra Street, Southend-on-Sea SS1 1BU",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.jarrodhairsalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Tint",
+        "amount": 47,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.jarrodhairsalon.co.uk/blank-4",
+    "sourceUrls": [
+      "https://www.jarrodhairsalon.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.53529,
+    "lng": 0.71281,
+    "facebook": "https://www.facebook.com/profile.php?id=100058891153802"
+  },
+  {
+    "id": "glam-iris-hair-beauty-southend-on-sea",
+    "name": "Glam-Iris Hair & Beauty",
+    "area": "southend-on-sea",
+    "address": "1713 London Road, Southend-on-Sea SS9 2SW",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.glam-iris.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1702 479271",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.glam-iris.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.54837,
+    "lng": 0.633097,
+    "facebook": "https://www.facebook.com/glamirishairsalon"
+  },
+  {
+    "id": "face-hairdressers-southend-on-sea",
+    "name": "Face Hairdressers",
+    "area": "southend-on-sea",
+    "address": "1A Burdett Avenue, Southend-on-Sea SS0 7JN",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.facehairdressers.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1702 333369",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "LED Gel Manicure",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Jelena's Facial (60 min)",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Electro Facial* (60 min)",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.facehairdressers.com/beauty-therapist.php",
+    "sourceUrls": [
+      "https://www.facehairdressers.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.541126,
+    "lng": 0.696334,
+    "facebook": "https://www.facebook.com/234957089915031"
+  },
+  {
+    "id": "halo-westcliff-southend-on-sea",
+    "name": "Halo Westcliff",
+    "area": "southend-on-sea",
+    "address": "112 Hamlet Ct Road, Southend-on-Sea SS0 7LP",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://halowestcliff.com/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=7c957f8f-682e-44cb-9ec2-b7ee1dd868a4&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1702 344040",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and blow dry",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow dry",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blowdry (all stylists)",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.halowestcliff.com/hair",
+    "sourceUrls": [
+      "http://www.halowestcliff.com/",
+      "https://www.instagram.com/halowestcliff"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.539543,
+    "lng": 0.694157,
+    "facebook": "https://www.facebook.com/halowestcliff",
+    "embed": false
+  },
+  {
+    "id": "urban-edge-southend-on-sea",
+    "name": "Urban Edge",
+    "area": "southend-on-sea",
+    "address": "2 Rectory Grove, Southend-on-Sea SS9 2HB",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.urbanedgehair.co.uk/",
+    "bookingUrl": "https://bookings.gettimely.com/urbanedge1/bb/book",
+    "bookingPlatform": "timely",
+    "phone": "+44 1702 480099",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Blow dry",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow dry long",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Express Cut",
+        "amount": 37,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.urbanedgehair.co.uk/pages/pricing.php",
+    "sourceUrls": [
+      "https://www.urbanedgehair.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.542545,
+    "lng": 0.653975,
+    "facebook": "https://www.facebook.com/198744656857174",
+    "embed": true
+  },
+  {
+    "id": "brush-71-southend-on-sea",
+    "name": "Brush.71",
+    "area": "southend-on-sea",
+    "address": "71 Leigh Road, Southend-on-Sea SS9 1JN",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.brush71.com/",
+    "bookingUrl": "https://www.fresha.com/book-now/brush-bf33vbnq/services?lid=545760&pId=510254",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1702 817261",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & finish",
+        "amount": 42,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet cut",
+        "amount": 32,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow dry",
+        "amount": 24,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://brush71.com/price-list/",
+    "sourceUrls": [
+      "https://brush71.com/",
+      "https://www.instagram.com/brush.71"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.543598,
+    "lng": 0.669091,
+    "facebook": "https://www.facebook.com/290258832776398",
+    "embed": false
+  },
+  {
+    "id": "big-yin-salon-southend-on-sea",
+    "name": "Big Yin Salon",
+    "area": "southend-on-sea",
+    "address": "783 Southchurch Road, Southend-on-Sea SS1 2PP",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://bigyinsalon.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1702 300021",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and Blow-Dry",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow-Dry (Straight)",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://bigyinsalon.com/prices/",
+    "sourceUrls": [
+      "http://bigyinsalon.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.541492,
+    "lng": 0.736735
+  },
+  {
+    "id": "the-ivy-essex-beauty-bar-southend-on-sea",
+    "name": "The Ivy Essex Beauty Bar",
+    "area": "southend-on-sea",
+    "address": "119 Hamlet Ct Road, Southend-on-Sea SS0 7EW",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.theivyessexbeautybar.com/",
+    "bookingUrl": "https://TheivyessexbeautybarBookings.as.me/",
+    "bookingPlatform": "acuity",
+    "phone": "+44 1702 337248",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.theivyessexbeautybar.com/",
+      "https://www.instagram.com/theivyessexbeautybar"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.539917,
+    "lng": 0.694159,
+    "facebook": "https://www.facebook.com/theivyessexbeautybar",
+    "embed": true
+  },
+  {
+    "id": "luxe-beauty-southend-on-sea",
+    "name": "Luxe Beauty",
+    "area": "southend-on-sea",
+    "address": "32 Alexandra Street, Southend-on-Sea SS1 1BU",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "https://www.elliesluxebeauty.co.uk/",
+    "bookingUrl": "http://luxebeauty95.booksy.com/a/",
+    "bookingPlatform": "booksy",
+    "phone": "+44 7947 114162",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Microdermabrasion (1hr)",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microdermabrasion (30 mins)",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Luxury Dermaplaning Facial (1hr)",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "EVO Gel Manicure",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Biab Manicure (No Gel)",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Biab Manicure With Gel",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "60 Minute Full body massage (1hr)",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://elliesluxebeauty.co.uk/treatments-and-prices/",
+    "sourceUrls": [
+      "https://elliesluxebeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.535286,
+    "lng": 0.711991,
+    "facebook": "https://www.facebook.com/elliesluxebeauty",
+    "embed": false
+  },
+  {
+    "id": "broadway-beauty-southend-on-sea",
+    "name": "Broadway Beauty",
+    "area": "southend-on-sea",
+    "address": "74-76 Broadway, Southend-on-Sea SS9 1AE",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.nikkidnailbeauty.com/",
+    "bookingUrl": "https://www.fresha.com/a/broadway-beauty-southend-on-sea-74-broadway-dpbb8q9i",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1702 476688",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nikkidnailbeauty.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.541389,
+    "lng": 0.659243,
+    "facebook": "https://www.facebook.com/BroadwayBeauty74",
+    "embed": false
+  },
+  {
+    "id": "chc-aesthetics-southend-on-sea",
+    "name": "CHC Aesthetics",
+    "area": "southend-on-sea",
+    "address": "CHC Aesthetics, 35 Alexandra Street, Southend-on-Sea SS1 1BW",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://essexlaserlipo.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7441 367597",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://essexlaserlipo.com/",
+      "https://www.instagram.com/chc_aesthetics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.53513,
+    "lng": 0.712037,
+    "facebook": "https://www.facebook.com/cliffhouseclinic"
+  },
+  {
+    "id": "posh-beauty-southend-southend-on-sea",
+    "name": "Posh Beauty Southend",
+    "area": "southend-on-sea",
+    "address": "13b Queens Road, Southend-on-Sea SS1 1LT",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.poshbeautysouthend.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7837 478595",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.poshbeautysouthend.co.uk/",
+      "https://www.instagram.com/southendlaser"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.539505,
+    "lng": 0.710917,
+    "facebook": "https://www.facebook.com/poshbeautysouthend"
+  },
+  {
+    "id": "beauty-by-laser-southend-on-sea",
+    "name": "Beauty by Laser",
+    "area": "southend-on-sea",
+    "address": "Unit 3 Beaumont Court, 61 - 71 Victoria Avenue, Southend-on-Sea SS2 6EB",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.beautybylaser.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1702 842522",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautybylaser.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.544586,
+    "lng": 0.707729,
+    "facebook": "https://www.facebook.com/beautybylasersouthend"
+  },
+  {
+    "id": "leigh-sanctuary-day-spa-southend-on-sea",
+    "name": "Leigh Sanctuary Day Spa",
+    "area": "southend-on-sea",
+    "address": "Stable Mews, Broadway, Southend-on-Sea SS9 1AW",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.leighsanctuary.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1702 482224",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "ESPA Facials",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "ESPA INNER BEAUTY FACIAL (55mins)",
+        "amount": 61,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "ESPA PRO ACTIVE NUTRIENTS FACIAL (55mins)",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.leighsanctuary.co.uk/facials",
+    "sourceUrls": [
+      "https://www.leighsanctuary.co.uk/",
+      "https://www.instagram.com/leighsanctuarydayspa"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.541439,
+    "lng": 0.655421,
+    "facebook": "https://www.facebook.com/leighsanctuary"
+  },
+  {
+    "id": "adonia-boutique-hammam-spa-southend-on-sea",
+    "name": "Adonia Boutique Hammam Spa",
+    "area": "southend-on-sea",
+    "address": "49-51 Hamlet Ct Road, Southend-on-Sea SS0 7EY",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://adoniahammam.co.uk/",
+    "bookingUrl": "https://bookings.gettimely.com/adonia/bb/book",
+    "bookingPlatform": "timely",
+    "phone": "+44 7503 568925",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.adoniahammam.co.uk/",
+      "https://www.instagram.com/adoniahammamspa",
+      "https://www.tiktok.com/@adonia.hammam.spa"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.538303,
+    "lng": 0.692876,
+    "facebook": "https://www.facebook.com/adoniahammam",
+    "embed": true
+  },
+  {
+    "id": "eden-health-and-beauty-southend-on-sea",
+    "name": "Eden Health and Beauty",
+    "area": "southend-on-sea",
+    "address": "76-78 The Ridgeway, Southend-on-Sea SS0 8NU",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.edenbeautyandaesthetics.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1702 480773",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "IMAGE Max Firm Spa Facial 75 minutes",
+        "amount": 105,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://edenbeautyandaesthetics.co.uk/treatments/image-spa-facials-2/",
+    "sourceUrls": [
+      "https://edenbeautyandaesthetics.co.uk/",
+      "https://www.instagram.com/edenchalkwell"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.539207,
+    "lng": 0.67444,
+    "facebook": "https://www.facebook.com/Edenchalkwell"
+  },
+  {
+    "id": "the-blind-barber-southend-on-sea",
+    "name": "The Blind Barber",
+    "area": "southend-on-sea",
+    "address": "72 Broadway, Southend-on-Sea SS9 1AE",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.theblindbarber.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/the-blind-barber-hb36135a/all-offer?id=716044&pId=661624",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7813 387181",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircut",
+        "amount": 23,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 27,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Taper Fade",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.theblindbarber.co.uk/barbers-thundersley-essex.php",
+    "sourceUrls": [
+      "https://www.theblindbarber.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.541451,
+    "lng": 0.659101,
+    "facebook": "https://www.facebook.com/538340459839948",
+    "embed": false
+  },
+  {
+    "id": "lloyds-gentlemens-barbers-co-southend-on-sea",
+    "name": "Lloyds Gentlemen's Barbers Co",
+    "area": "southend-on-sea",
+    "address": "1721 London Road, Southend-on-Sea SS9 2SW",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.lloydsgentlemensbarbers.co.uk/",
+    "bookingUrl": "https://nearcut.com/features",
+    "bookingPlatform": "nearcut",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lloydsgentlemensbarbers.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.548397,
+    "lng": 0.632734,
+    "facebook": "https://www.facebook.com/Lloydsgentlemansbarbers",
+    "embed": false
+  },
+  {
+    "id": "fitchys-barber-lounge-southend-on-sea",
+    "name": "Fitchy's Barber Lounge",
+    "area": "southend-on-sea",
+    "address": "115 Sutton Road, Southend-on-Sea SS2 5PB",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://www.fitchysbarberlounge.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1702 460928",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Scissor Cut",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Fade",
+        "amount": 22.5,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Bald Fade",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://fitchy83barbers.co.uk/prices/",
+    "sourceUrls": [
+      "https://fitchy83barbers.co.uk/",
+      "https://www.instagram.com/fitchys_barber_lounge"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.543011,
+    "lng": 0.718442,
+    "facebook": "https://www.facebook.com/fitchysbarberlounge"
+  },
+  {
+    "id": "companyhq-barbers-southend-on-sea",
+    "name": "Companyhq barbers",
+    "area": "southend-on-sea",
+    "address": "7, Manners Corner, Manners Way, Southend-on-Sea SS2 6QR",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://companyhqbarbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1702 864518",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircut",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 23,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://companyhqbarbers.co.uk/prices/",
+    "sourceUrls": [
+      "https://companyhqbarbers.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.562782,
+    "lng": 0.702587,
+    "facebook": "https://www.facebook.com/companyhqbarbers"
+  },
+  {
+    "id": "giuseppes-barber-shop-southend-on-sea",
+    "name": "Giuseppes Barber Shop",
+    "area": "southend-on-sea",
+    "address": "303 London Road, Southend-on-Sea SS0 7BX",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.giuseppesbarbers.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1702 432393",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.giuseppesbarbers.com/",
+      "https://www.instagram.com/giuseppesbarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.541416,
+    "lng": 0.697647,
+    "facebook": "https://www.facebook.com/giuseppesbarbershop"
+  },
+  {
+    "id": "kristinas-nail-lounge-southend-on-sea",
+    "name": "Kristina's Nail Lounge",
+    "area": "southend-on-sea",
+    "address": "1176, 1178 London Road, Southend-on-Sea SS9 2AH",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://kristinasnaillounge.co.uk/",
+    "bookingUrl": "https://www.treatwell.co.uk/place/kristina-s-nail-lounge/",
+    "bookingPlatform": "treatwell",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel colour",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel polish colour",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://kristinasnaillounge.co.uk/pages/gel",
+    "sourceUrls": [
+      "https://kristinasnaillounge.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.548405,
+    "lng": 0.65091,
+    "facebook": "https://www.facebook.com/kristinasnailloungeleighonsea",
+    "embed": false
+  },
+  {
+    "id": "lily-nails-southend-on-sea",
+    "name": "Lily Nails",
+    "area": "southend-on-sea",
+    "address": "284 London Road, Southend-on-Sea SS0 7JG",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://lily-nails.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1702 337785",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full Set Acrylic",
+        "amount": 28,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish",
+        "amount": 20,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full Set Gel Powder",
+        "amount": 35,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://lily-nails.co.uk/",
+    "sourceUrls": [
+      "https://lily-nails.co.uk/",
+      "https://www.instagram.com/lilynails_westcliff_on_sea"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.540874,
+    "lng": 0.698806,
+    "facebook": "https://www.facebook.com/101614332176406"
+  },
+  {
+    "id": "southend-nails-beauty-southend-on-sea",
+    "name": "Southend Nails & Beauty",
+    "area": "southend-on-sea",
+    "address": "702 Southchurch Road, Southend-on-Sea SS1 2LR",
+    "services": [
+      "nail-salons",
+      "eyelash-extensions",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.beautytrainingsouthend.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1702 619949",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautytrainingsouthend.co.uk/",
+      "https://www.instagram.com/beautytrainingsouthend"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.539898,
+    "lng": 0.719588,
+    "facebook": "https://www.facebook.com/beautytrainingsouthend"
+  },
+  {
+    "id": "white-orchid-thai-massage-southend-on-sea",
+    "name": "White Orchid Thai Massage",
+    "area": "southend-on-sea",
+    "address": "876 London Road, Southend-on-Sea SS9 3NQ",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.whiteorchidthaimassage.co.uk/",
+    "bookingUrl": "https://whiteorchidthaimassage.as.me/?appointmentType=76318423",
+    "bookingPlatform": "acuity",
+    "phone": "+44 1702 808284",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Thai Massage 1 Hour",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Oil Massage 1 Hour",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Sports Massage 1 Hour",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.whiteorchidthaimassage.co.uk/services",
+    "sourceUrls": [
+      "https://www.whiteorchidthaimassage.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.54718,
+    "lng": 0.664786,
+    "facebook": "https://www.facebook.com/WhiteOrchidThaiMassage",
+    "embed": true
+  },
+  {
+    "id": "deluxe-thai-spa-southend-on-sea",
+    "name": "Deluxe Thai Spa",
+    "area": "southend-on-sea",
+    "address": "1490 London Road, Southend-on-Sea SS9 2UR",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.deluxethaispa.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1702 826750",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Massage Therapy 60 Mins",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.deluxethaispa.co.uk/massages",
+    "sourceUrls": [
+      "https://www.deluxethaispa.co.uk/",
+      "https://www.instagram.com/deluxethaispa"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.548145,
+    "lng": 0.632211
+  },
+  {
+    "id": "ban-thai-massage-and-spa-southend-on-sea",
+    "name": "Ban Thai Massage and Spa",
+    "area": "southend-on-sea",
+    "address": "69-71 Rectory Grove, Southend-on-Sea SS9 2HA",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.banthai-massageandspa.co.uk/",
+    "bookingUrl": "https://appbooking.vdit.co.uk/Beauty/FindService/?cid=20180712145705199163",
+    "bookingPlatform": "other",
+    "phone": "+44 1702 864044",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Swedish Massage 60 min",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep Tissue Massage 60 min",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aromatherapy Massage 60 min",
+        "amount": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.banthai-massageandspa.co.uk/treatments",
+    "sourceUrls": [
+      "https://www.banthai-massageandspa.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.542507,
+    "lng": 0.651638,
+    "facebook": "https://www.facebook.com/BanThaiMassage",
+    "embed": true
+  },
+  {
+    "id": "leigh-massage-and-reflexology-southend-on-sea",
+    "name": "Leigh Massage and Reflexology",
+    "area": "southend-on-sea",
+    "address": "Bailey Road, Southend-on-Sea SS9 3PJ",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.leighmassageandreflexology.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1702 900390",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.LeighMassageandReflexology.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.549477,
+    "lng": 0.634826,
+    "facebook": "https://www.facebook.com/305973699882563"
+  },
+  {
+    "id": "land-of-thai-spa-southend-on-sea",
+    "name": "Land Of Thai Spa, Southend-on-sea",
+    "area": "southend-on-sea",
+    "address": "94 London Road, Southend-on-Sea SS1 1PG",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.landofthaispa.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1702 781252",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "TRADITIONAL THAI MASSAGE 30mins",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "massage",
+        "label": "MASSAGE 30mins",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "massage",
+        "label": "FULL-BODY RELAXING MASSAGE 30mins",
+        "amount": 40,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.landofthaispa.co.uk/",
+    "sourceUrls": [
+      "https://www.landofthaispa.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.540146,
+    "lng": 0.706461
+  },
+  {
+    "id": "vanity-hair-make-up-southend-on-sea",
+    "name": "Vanity Hair & Make-Up",
+    "area": "southend-on-sea",
+    "address": "702 Southchurch Road, Southend-on-Sea SS1 2PS",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://www.vanityhairandmakeup.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1702 808281",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.vanityhairandmakeup.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.541195,
+    "lng": 0.736222,
+    "facebook": "https://www.facebook.com/vanityhairandmakeupsouthend"
+  }
+]

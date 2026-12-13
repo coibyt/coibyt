@@ -1,0 +1,1195 @@
+[
+  {
+    "id": "kmc-barbers-stockport",
+    "name": "Kmc Barbers",
+    "area": "stockport",
+    "address": "92a Heaton Moor Road, Stockport SK4 4NZ",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.kmcbarbers.com/",
+    "bookingUrl": "https://kmcbarbers.nearcut.com/book",
+    "bookingPlatform": "nearcut",
+    "phone": "+44 7946 914360",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "General Cut",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Crew Cut",
+        "amount": 18,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kmcbarbers.com/prices",
+    "sourceUrls": [
+      "https://www.kmcbarbers.com/",
+      "https://www.instagram.com/kmcbarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.423203,
+    "lng": -2.183633,
+    "facebook": "https://www.facebook.com/kokmcbarbers",
+    "embed": false
+  },
+  {
+    "id": "majestic-turkish-barber-stockport",
+    "name": "Majestic Turkish Barber",
+    "area": "stockport",
+    "address": "14 Bridge Street, Stockport SK1 1XR",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.majesticbarber.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 161 900 8667",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 17,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.majesticbarber.co.uk/",
+    "sourceUrls": [
+      "https://www.majesticbarber.co.uk/",
+      "https://www.instagram.com/MajesticTurkishBarber"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.412144,
+    "lng": -2.15822,
+    "facebook": "https://www.facebook.com/MajesticTurkishBarber"
+  },
+  {
+    "id": "glasshouse-male-image-grooming-stockport",
+    "name": "GlassHouse Male Image & Grooming",
+    "area": "stockport",
+    "address": "79 Broadstone Road, Stockport SK5 7AS",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://glasshousebarbers.com/",
+    "bookingUrl": "https://online.getsquire.com/book/glasshouse-stockport/barber",
+    "bookingPlatform": "other",
+    "phone": "+44 7961 542955",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.glasshousebarbers.com/",
+      "https://www.instagram.com/glasshousebarbers",
+      "https://www.tiktok.com/@glasshousebarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.435505,
+    "lng": -2.164505,
+    "facebook": "https://www.facebook.com/102995767813233",
+    "embed": false
+  },
+  {
+    "id": "bobbys-barbers-stockport",
+    "name": "Bobby's Barbers",
+    "area": "stockport",
+    "address": "106 Heaton Moor Road, Stockport SK4 4NZ",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.bobbysmcr.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7354 199733",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircut",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Regular Haircuts 25 minutes",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade 30 minutes",
+        "amount": 22,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.bobbysmcr.co.uk/services",
+    "sourceUrls": [
+      "https://www.bobbysmcr.co.uk/",
+      "https://www.instagram.com/bobbys_barbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.423008,
+    "lng": -2.184012,
+    "facebook": "https://www.facebook.com/people/Bobbys_barbers/61551636820017"
+  },
+  {
+    "id": "thedukesbarbershop-stockport",
+    "name": "Thedukesbarbershop",
+    "area": "stockport",
+    "address": "137 Heaton Moor Road, Stockport SK4 4HY",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.dukesbarbershop.co.uk/",
+    "bookingUrl": "https://thedukesofheatonmoor.nearcut.com/book/shops/8GAQZX/services",
+    "bookingPlatform": "nearcut",
+    "phone": null,
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Adult HaircutS",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin fades",
+        "amount": 22,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.dukesbarbershop.co.uk/services",
+    "sourceUrls": [
+      "https://www.dukesbarbershop.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.41729,
+    "lng": -2.18928,
+    "facebook": "https://www.facebook.com/102604828749408",
+    "embed": false
+  },
+  {
+    "id": "studio26-haircare-stockport",
+    "name": "Studio26 Haircare",
+    "area": "stockport",
+    "address": "7 Cooke Street, Stockport SK7 4EG",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.studio26haircare.co.uk/",
+    "bookingUrl": "https://www.fresha.com/a/studio26-barbershop-stockport-1-cooke-street-y23pvmbp/all-offer?menu=true&share=true&pId=579904",
+    "bookingPlatform": "fresha",
+    "phone": "+44 161 222 4760",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studio26haircare.co.uk/",
+      "https://www.instagram.com/studio26haircare"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.380573,
+    "lng": -2.124604,
+    "facebook": "https://www.facebook.com/studio26haircare",
+    "embed": false
+  },
+  {
+    "id": "opus-hairdressing-stockport",
+    "name": "Opus Hairdressing",
+    "area": "stockport",
+    "address": "5, Tudor House, Meadway, Stockport SK7 2DG",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.opushairdressing.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 161 439 2194",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish",
+        "amount": 43,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies Restyle",
+        "amount": 48,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies Wet Cut",
+        "amount": 32,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.opushairdressing.com/services-pricing",
+    "sourceUrls": [
+      "https://www.opushairdressing.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.35651,
+    "lng": -2.164806,
+    "facebook": "https://www.facebook.com/162439523906929"
+  },
+  {
+    "id": "sublime-hair-studio-stockport",
+    "name": "Sublime Hair Studio",
+    "area": "stockport",
+    "address": "25 Bulkeley Road, Stockport SK12 1NR",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://www.sublimehairstudio.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1625 878713",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.sublimehairstudio.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.347591,
+    "lng": -2.117585
+  },
+  {
+    "id": "the-icehouse-hair-studio-stockport",
+    "name": "The Icehouse Hair Studio",
+    "area": "stockport",
+    "address": "45 Broadstone Road, Stockport SK5 7AR",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.icehousehairstudio.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 161 431 0979",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Dry Cut",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.icehousehairstudio.com/salon-price-list",
+    "sourceUrls": [
+      "https://www.icehousehairstudio.com/",
+      "https://www.instagram.com/icehousehairstudio"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.435795,
+    "lng": -2.163038,
+    "facebook": "https://www.facebook.com/icehousehairstudio"
+  },
+  {
+    "id": "eds-hair-bramhall-stockport",
+    "name": "Ed's Hair Bramhall",
+    "area": "stockport",
+    "address": "13 Bramhall Lane South, Stockport SK7 1AL",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.edshair.co.uk/",
+    "bookingUrl": "http://phorest.com/book/salons/edshair",
+    "bookingPlatform": "phorest",
+    "phone": "+44 161 439 8058",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Roots (up to 3cm)",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full Head Colour (permanent)",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://edshair.co.uk/pages/services",
+    "sourceUrls": [
+      "https://edshair.co.uk/",
+      "https://www.instagram.com/edshairbramhall"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.357841,
+    "lng": -2.165676,
+    "facebook": "https://www.facebook.com/EdsHairBramhall",
+    "embed": true
+  },
+  {
+    "id": "the-colour-room-stockport",
+    "name": "The Colour Room",
+    "area": "stockport",
+    "address": "21 – 23 Great Underbank, Stockport SK1 1LF",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.thecolourroom.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 161 476 1881",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thecolourroom.co.uk/",
+      "https://www.instagram.com/thecolourroomstockport"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.41143,
+    "lng": -2.158053,
+    "facebook": "https://www.facebook.com/thecolourroomhairdressing"
+  },
+  {
+    "id": "paul-george-hair-beauty-stockport",
+    "name": "Paul George Hair & Beauty",
+    "area": "stockport",
+    "address": "75a Park Lane, Stockport SK12 1RD",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "http://www.paulgeorgesalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1625 858899",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Style",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies Wet Cut",
+        "amount": 32,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.paulgeorgesalon.co.uk/",
+    "sourceUrls": [
+      "http://www.paulgeorgesalon.co.uk/",
+      "https://www.instagram.com/paulgeorgehair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.348713,
+    "lng": -2.118231,
+    "facebook": "https://www.facebook.com/PaulGeorgeSalon"
+  },
+  {
+    "id": "sage-hair-beauty-salon-stockport",
+    "name": "Sage Hair & Beauty Salon",
+    "area": "stockport",
+    "address": "167 Strines Road, Stockport SK6 7GD",
+    "services": [
+      "hairdressers",
+      "nail-salons"
+    ],
+    "website": "https://sagehairandbeautystudio.co.uk/",
+    "bookingUrl": "https://bookings.gettimely.com/sagehairandbeautysalon/bb/book",
+    "bookingPlatform": "timely",
+    "phone": "+44 7784 994807",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & blow dry",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Dry cut",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full set of plain",
+        "amount": 24,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full set with gel overlay",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel nail overlay",
+        "amount": 26.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://sagehairandbeautystudio.co.uk/price-list/",
+    "sourceUrls": [
+      "https://sagehairandbeautystudio.co.uk/",
+      "https://www.instagram.com/sage_studiomcr"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.374008,
+    "lng": -2.04195,
+    "facebook": "https://www.facebook.com/352844898381836",
+    "embed": true
+  },
+  {
+    "id": "dazzle-hair-beauty-stockport",
+    "name": "Dazzle Hair & Beauty",
+    "area": "stockport",
+    "address": "8 Fiveways Parade, Stockport SK7 6DG",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "eyelash-extensions"
+    ],
+    "website": "https://www.dazzlehairandbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1625 878163",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Full Balayage",
+        "amount": 99,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full Head Highlights",
+        "amount": 75,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "T-Section",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Classic Lashes",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Hybrid Lashes",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Russian Lashes",
+        "amount": 45,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://dazzlehairandbeauty.com/",
+    "sourceUrls": [
+      "https://dazzlehairandbeauty.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.367825,
+    "lng": -2.114273,
+    "facebook": "https://www.facebook.com/116713475157868"
+  },
+  {
+    "id": "hair-beauty-lounge-stockport",
+    "name": "Hair & Beauty Lounge",
+    "area": "stockport",
+    "address": "28-30 Castle Street, Stockport SK3 9AD",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.hairandbeautyloungestockport.co.uk",
+    "bookingUrl": "https://hairandbeautylounge.phorest.me/book",
+    "bookingPlatform": "phorest",
+    "phone": "+44 161 477 1989",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hairandbeautyloungestockport.co.uk/",
+      "https://www.instagram.com/hairandbeautystockport"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.402405,
+    "lng": -2.164436,
+    "facebook": "https://www.facebook.com/211207308952980",
+    "embed": true
+  },
+  {
+    "id": "jirathai-beauty-therapy-stockport",
+    "name": "Jirathai Beauty&therapy",
+    "area": "stockport",
+    "address": "27 Gorton Road, Stockport SK5 6AZ",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.jirathaimassage.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7342 198916",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://jirathaimassage.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.438564,
+    "lng": -2.159816
+  },
+  {
+    "id": "sawasdee-thai-massage-and-spa-stockport",
+    "name": "Sawasdee Thai Massage and Spa",
+    "area": "stockport",
+    "address": "484 Manchester Road, Stockport SK4 5DL",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.sawasdeethaimassageandspa.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7508 334203",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sawasdeethaimassageandspa.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.429806,
+    "lng": -2.178649,
+    "facebook": "https://www.facebook.com/2154364961487372"
+  },
+  {
+    "id": "blue-aura-stockport",
+    "name": "Blue Aura",
+    "area": "stockport",
+    "address": "The Old Pump House, Middlewood Road, Stockport SK12 1SH",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.blue-aura.co.uk/",
+    "bookingUrl": "https://bookings.gettimely.com/blueaura/bb/book",
+    "bookingPlatform": "timely",
+    "phone": "+44 7495 880764",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://blue-aura.co.uk/",
+      "https://www.instagram.com/blue_aura_poynton"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.352283,
+    "lng": -2.09349,
+    "facebook": "https://www.facebook.com/639947965860621",
+    "embed": true
+  },
+  {
+    "id": "raw-therapies-stockport",
+    "name": "RAW Therapies",
+    "area": "stockport",
+    "address": "178A London Road, Stockport SK7 4DJ",
+    "services": [
+      "massage"
+    ],
+    "website": "https://raw-therapies.org/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7894 552111",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "60 minute full body massage",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://raw-therapies.org/swedish-massage/",
+    "sourceUrls": [
+      "https://raw-therapies.org/",
+      "https://www.instagram.com/rawtherapies"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.380264,
+    "lng": -2.122531,
+    "facebook": "https://www.facebook.com/RAW-Therapies-111720127255899"
+  },
+  {
+    "id": "dee-thai-massage-stockport",
+    "name": "Dee Thai Massage",
+    "area": "stockport",
+    "address": "Unit 3D Mackenzie industrial Estate, Cheadle Heath, Stockport SK3 0SB",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.deesthaimassage.co.uk/book",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7561 841557",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.deesthaimassage.co.uk/book"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.394859,
+    "lng": -2.186475,
+    "approx": true,
+    "facebook": "https://www.facebook.com/143496652901057"
+  },
+  {
+    "id": "the-beauty-sanctuary-stockport",
+    "name": "The Beauty Sanctuary",
+    "area": "stockport",
+    "address": "10 Ack Lane East, Stockport SK7 2BY",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.sanctuaryskinclinic.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 161 440 0001",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sanctuaryskinclinic.com/",
+      "https://www.instagram.com/sanctuary.bramhall"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.357647,
+    "lng": -2.166712,
+    "facebook": "https://www.facebook.com/sanctuarybramhall"
+  },
+  {
+    "id": "beauty-clinic-at-99-stockport",
+    "name": "Beauty Clinic At 99",
+    "area": "stockport",
+    "address": "99a London Road, Stockport SK7 4AX",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions"
+    ],
+    "website": "https://www.beautyclinic99.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/beauty-clinic-99-kcbulq6c/all-offer?share&pId=60173",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7395 148896",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautyclinic99.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.381966,
+    "lng": -2.124091,
+    "embed": false
+  },
+  {
+    "id": "the-works-stockport",
+    "name": "The Works",
+    "area": "stockport",
+    "address": "21 Hollins Lane, Stockport SK6 6AW",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "eyelash-extensions",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.theworksmarple.com/",
+    "bookingUrl": "https://www.treatwell.co.uk/place/the-works-marple/",
+    "bookingPlatform": "treatwell",
+    "phone": "+44 161 425 9909",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash, cut and blow dry 45 mins",
+        "amount": 38,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow dry 30 mins to 1 hr",
+        "amount": 18,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Haircut 30 mins",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel manicure 45 mins",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB extensions 1 hr 30 mins",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure 30 mins",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Classic lash extensions 1 hr 15 mins",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Hybrid lash extensions 1 hr 15 mins",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Russian volume lash extensions 1 hr 30 mins",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Signature facials 30 to 45 mins",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microdermabrasion 30 mins",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning 20 to 50 mins",
+        "amount": 35,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://theworksmarple.com/",
+    "sourceUrls": [
+      "https://theworksmarple.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.395596,
+    "lng": -2.062979,
+    "facebook": "https://www.facebook.com/Theworksmarple",
+    "embed": false
+  },
+  {
+    "id": "guinot-bramhall-stockport",
+    "name": "Guinot Bramhall",
+    "area": "stockport",
+    "address": "6 Woodford Road, Stockport SK7 1JJ",
+    "services": [
+      "beauty-salons",
+      "eyelash-extensions"
+    ],
+    "website": "https://www.guinotbramhall.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 161 439 3111",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://guinotbramhall.com/",
+      "https://www.instagram.com/guinotbramhall"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.357147,
+    "lng": -2.16612,
+    "facebook": "https://www.facebook.com/GuinotBramhall"
+  },
+  {
+    "id": "luna-beauty-lounge-stockport",
+    "name": "Luna Beauty Lounge",
+    "area": "stockport",
+    "address": "21-23 Great Underbank, Stockport SK1 1LF",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://lunabeautylounge.book.app/book-now",
+    "bookingUrl": "https://www.ovatu.com?source=bookapp-site&business=luna-beauty-lounge",
+    "bookingPlatform": "ovatu",
+    "phone": "+44 161 478 5412",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lunabeautylounge.book.app/book-now",
+      "https://www.instagram.com/lunastockport"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.411259,
+    "lng": -2.158208,
+    "facebook": "https://www.facebook.com/lunastockport",
+    "embed": true
+  },
+  {
+    "id": "bali-room-stockport",
+    "name": "Bali Room",
+    "area": "stockport",
+    "address": "12a FIR Road, Stockport SK7 2NP",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.baliroom.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7462 311611",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.baliroom.co.uk/",
+      "https://www.instagram.com/bali_room"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.372124,
+    "lng": -2.159487
+  },
+  {
+    "id": "love-yourself-stockport",
+    "name": "Love Yourself",
+    "area": "stockport",
+    "address": "22 Stockport Road, Stockport SK6 6AB",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://loveyourselfmarple.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7515 640845",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://loveyourselfmarple.co.uk/",
+      "https://www.instagram.com/loveyourself_marple"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.394688,
+    "lng": -2.063719
+  },
+  {
+    "id": "salon-vogue-woodley-stockport",
+    "name": "Salon-Vogue Woodley",
+    "area": "stockport",
+    "address": "40 Woodley Precinct, Stockport SK6 1RJ",
+    "services": [
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.vogue-woodley.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 161 430 3120",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Nailtiques Manicure",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac/ Gel Bottle Gel polish Nails",
+        "amount": 27,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Overlay",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Faradic Facial",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aromatherapy Full Body Massage (1hr)",
+        "amount": 41,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.vogue-woodley.com/prices",
+    "sourceUrls": [
+      "https://www.vogue-woodley.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.425655,
+    "lng": -2.10065,
+    "facebook": "https://www.facebook.com/pages/Salon-Vogue-Woodley/270337212996096"
+  },
+  {
+    "id": "beauty-works-stockport",
+    "name": "Beauty Works",
+    "area": "stockport",
+    "address": "4 Compstall Road, Stockport SK6 4DS",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.beautyworkscheshire.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 161 478 7032",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Guinot Hydraclean Deep Cleansing Facial",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Guinot Hydra Peeling Facial",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Beauty Lab Black Diamond Facial",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full set [up to 90 mins]",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Jessica GELeration application with manicure [60 mins]",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full set of tips (extensions) with Gel",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Full body massage [60 mins]",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautyworkscheshire.co.uk/treatments",
+    "sourceUrls": [
+      "https://www.beautyworkscheshire.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.413849,
+    "lng": -2.087664,
+    "facebook": "https://www.facebook.com/beautyworkscheshire"
+  },
+  {
+    "id": "diamonds-beauty-nail-bar-stockport",
+    "name": "Diamonds Beauty & Nail Bar",
+    "area": "stockport",
+    "address": "44-46 Castle Street, Stockport SK3 9AD",
+    "services": [
+      "nail-salons",
+      "hairdressers",
+      "beauty-salons"
+    ],
+    "website": "http://www.diamonds-stockport.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 161 477 7704",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Nail Extensions",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Nails with Gel Overlay",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Hands",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash, Cut & Blow",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle with Wash and Blow",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Dry Cut",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microdermabrasion",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microneedling",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.Diamonds-stockport.co.uk/",
+    "sourceUrls": [
+      "http://www.Diamonds-stockport.co.uk/",
+      "https://www.instagram.com/diamondsbeautyfitness"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.402275,
+    "lng": -2.165246,
+    "facebook": "https://www.facebook.com/diamondsbeautycheshire"
+  },
+  {
+    "id": "vix-nails-and-beauty-stockport",
+    "name": "Vix Nails And Beauty",
+    "area": "stockport",
+    "address": "46 Beaumaris Crescent, Stockport SK7 5NG",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://vixnailsbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7818 453366",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel Full Set",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish",
+        "amount": 20,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 15,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://vixnailsbeauty.com/pages/pricing",
+    "sourceUrls": [
+      "https://vixnailsbeauty.com/",
+      "https://www.instagram.com/vixnailsbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.370659,
+    "lng": -2.130162,
+    "facebook": "https://www.facebook.com/vixhairnailsandbeauty"
+  },
+  {
+    "id": "tran-nails-salon-stockport",
+    "name": "Tran Nails Salon",
+    "area": "stockport",
+    "address": "4 Woodman Street, Stockport SK1 1RX",
+    "services": [
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.stockport.co.uk/listing/120886-Tran-Nails",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 161 429 8325",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.stockport.co.uk/listing/120886-Tran-Nails/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.411625,
+    "lng": -2.161525,
+    "facebook": "https://www.facebook.com/114306308626071"
+  },
+  {
+    "id": "nail-haus-stockport",
+    "name": "Nail Haus Stockport",
+    "area": "stockport",
+    "address": "248 Stockport Rd W, Stockport SK6 2AN",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nailhaus.online/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 161 566 0389",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nailhaus.online/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.422676,
+    "lng": -2.115001,
+    "facebook": "https://www.facebook.com/688855994310752"
+  }
+]

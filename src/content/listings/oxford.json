@@ -1,0 +1,1299 @@
+[
+  {
+    "id": "brothers-oxford",
+    "name": "Brothers",
+    "area": "oxford",
+    "address": "57 High Street, Oxford OX1 4AS",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.brotherssalons.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1865 250696",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies Design, Cut & Finish",
+        "amount": 60.95,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies Design, Cut & Finish Long",
+        "amount": 72.95,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies Restyle",
+        "amount": 72.95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://brotherssalons.co.uk/brothers-thame-price-list/",
+    "sourceUrls": [
+      "https://brotherssalons.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.752522,
+    "lng": -1.249177
+  },
+  {
+    "id": "popham-hairdressing-oxford",
+    "name": "Popham Hairdressing",
+    "area": "oxford",
+    "address": "267 Banbury Road, Oxford OX2 7HT",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.popham.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1865 570001",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Full head colour",
+        "amount": 105,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.popham.com/hairdressing-prices/",
+    "sourceUrls": [
+      "https://www.popham.com/",
+      "https://www.instagram.com/popham.salons"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.778736,
+    "lng": -1.265964,
+    "facebook": "https://www.facebook.com/pophamsalons"
+  },
+  {
+    "id": "nu-hair-oxford",
+    "name": "Nu Hair",
+    "area": "oxford",
+    "address": "33 Cowley Road, Oxford OX4 1HP",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.nu-hair.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/nu-hair-pg29l067/services?lid=2979207&oiid=sv%3A27522823&share=true&pId=2879678",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1865 236914",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Haircut",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://nu-hair.co.uk/prices",
+    "sourceUrls": [
+      "https://nu-hair.co.uk/",
+      "https://www.instagram.com/nuhairoxford"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.749424,
+    "lng": -1.242405,
+    "facebook": "https://www.facebook.com/104990968887978",
+    "embed": false
+  },
+  {
+    "id": "studio-e-oxford",
+    "name": "Studio E",
+    "area": "oxford",
+    "address": "489 Marston Road, Oxford OX3 0JQ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.studioeoxford.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1865 689456",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies Cut & Finish",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies Restyle",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow-Dry (Short)",
+        "amount": 26,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://studioeoxford.co.uk/",
+    "sourceUrls": [
+      "https://studioeoxford.co.uk/",
+      "https://www.instagram.com/studioe.oxford"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.767323,
+    "lng": -1.232284,
+    "facebook": "https://www.facebook.com/Studio-E-412053439602107"
+  },
+  {
+    "id": "mint-marigold-oxford",
+    "name": "Mint & Marigold",
+    "area": "oxford",
+    "address": "3 Chawley Lane, Oxford OX2 9PX",
+    "services": [
+      "massage",
+      "nail-salons",
+      "hairdressers",
+      "beauty-salons"
+    ],
+    "website": "https://www.mintandmarigold.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=c414eb29-5e55-48bc-b81b-650b72782c67&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1865 862619",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies Cut & Finish",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle Cut & Finish",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash & Blowdry",
+        "amount": 42,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mintandmarigold.co.uk/hair-services/",
+    "sourceUrls": [
+      "https://mintandmarigold.co.uk/",
+      "https://www.instagram.com/mintandmarigold03"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.73716,
+    "lng": -1.318844,
+    "facebook": "https://www.facebook.com/mintandmarigoldoxford",
+    "embed": false
+  },
+  {
+    "id": "demop-hair-salon-oxford",
+    "name": "Demop Hair Salon",
+    "area": "oxford",
+    "address": "238 London Road, Oxford OX3 9EG",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://demophairsalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1865 762427",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full Manicure",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Manicure",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Deep Facial",
+        "amount": 45.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.demophairsalon.co.uk/beauty/",
+    "sourceUrls": [
+      "https://www.demophairsalon.co.uk/",
+      "https://www.instagram.com/demophairsalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.76194,
+    "lng": -1.203141,
+    "facebook": "https://www.facebook.com/demophairsalon"
+  },
+  {
+    "id": "kennys-hair-boutique-oxford",
+    "name": "Kenny's Hair Boutique",
+    "area": "oxford",
+    "address": "6 Cinnaminta Road, Oxford OX3 7JB",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.kennyshairboutique.com",
+    "bookingUrl": "https://www.fresha.com/book-now/kennys-hair-boutique-czryptxw/all-offer?share=true&pId=2683892",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1865 236390",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies haircut & finish",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies Restyle haircut",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "T-Section",
+        "amount": 38,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.kennyshairboutique.com/services",
+    "sourceUrls": [
+      "https://www.kennyshairboutique.com/",
+      "https://www.instagram.com/kennyshairboutique"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.746799,
+    "lng": -1.20336,
+    "facebook": "https://www.facebook.com/Kennyshairboutique",
+    "embed": false
+  },
+  {
+    "id": "evergreen-hair-and-beauty-oxford",
+    "name": "Evergreen Hair and Beauty",
+    "area": "oxford",
+    "address": "Church Way, Oxford OX2 9SX",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.evergreenhairandbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1865 493990",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.evergreenhairandbeauty.com/",
+      "https://www.instagram.com/evergreenhairandbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.751324,
+    "lng": -1.298735,
+    "facebook": "https://www.facebook.com/people/Evergreen-Hair-and-Beauty/100093180529689"
+  },
+  {
+    "id": "s-j-hair-2-oxford",
+    "name": "S&J Hair 2",
+    "area": "oxford",
+    "address": "2B Windmill Road, Oxford OX3 7BX",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.sandjhair.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1865 602369",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sandjhair.com/",
+      "https://www.instagram.com/sjhair.oxford"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.7598,
+    "lng": -1.210949,
+    "facebook": "https://www.facebook.com/people/SJ-Hair-2/61561229134153"
+  },
+  {
+    "id": "kellys-hair-oxford",
+    "name": "Kelly's Hair",
+    "area": "oxford",
+    "address": "33 St Clement's Street, Oxford OX4 1AB",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.kellyshairoxford.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=867b4fe0-e26d-4cef-b07d-833803ea84bd&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1865 727077",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & blow dry",
+        "amount": 78,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow dry short",
+        "amount": 54,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow dry medium to long",
+        "amount": 78,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kellyshairoxford.co.uk/prices/",
+    "sourceUrls": [
+      "https://www.kellyshairoxford.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.750248,
+    "lng": -1.242342,
+    "facebook": "https://www.facebook.com/102593686015984",
+    "embed": false
+  },
+  {
+    "id": "mahogany-hairdressing-oxford",
+    "name": "Mahogany Hairdressing",
+    "area": "oxford",
+    "address": "5 Turl Street, Oxford OX1 3DQ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.mahoganyhair.co.uk",
+    "bookingUrl": "https://www.fresha.com/providers/mahogany-hair-mrivn6h7?share=&pId=2497222&dppub=true",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1865 248143",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 64,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "T-Section",
+        "amount": 138,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Regrowth Colour",
+        "amount": 103,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.mahoganyhair.co.uk/our-prices/",
+    "sourceUrls": [
+      "https://www.mahoganyhair.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.752495,
+    "lng": -1.255915,
+    "facebook": "https://www.facebook.com/150311308334705",
+    "embed": false
+  },
+  {
+    "id": "blue-moon-hair-design-oxford",
+    "name": "Blue Moon Hair Design",
+    "area": "oxford",
+    "address": "29 Elm Drive, Garsington, Oxford OX44 9AG",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.bluemoonhairdesign.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=a44ca40b-441f-4baf-8d47-ef054b726528&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1865 634353",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies Wet Cut",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Shampoo, Cut & Set",
+        "amount": 29.5,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Root Tint",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://bluemoonhairdesign.co.uk/",
+    "sourceUrls": [
+      "https://bluemoonhairdesign.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.721584,
+    "lng": -1.167978,
+    "facebook": "https://www.facebook.com/bluemoonhairdesign",
+    "embed": false
+  },
+  {
+    "id": "cc-hair-studio-oxford",
+    "name": "CC Hair Studio",
+    "area": "oxford",
+    "address": "20 Florence Park Road, Oxford OX4 3PH",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.cchairstudio.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/cc-hair-studio-sux18sbn/all-offer?share=true&pId=2608306",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1865 777059",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.cchairstudio.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.733528,
+    "lng": -1.225168,
+    "facebook": "https://www.facebook.com/201708950315271",
+    "embed": false
+  },
+  {
+    "id": "sheyda-hair-beauty-oxford",
+    "name": "Sheyda Hair & Beauty",
+    "area": "oxford",
+    "address": "15 South Parade, Oxford OX2 7JN",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.sheydabeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1865 580409",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sheydabeauty.com/",
+      "https://www.instagram.com/sheyda_beauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.778263,
+    "lng": -1.267746
+  },
+  {
+    "id": "whispers-oxford",
+    "name": "Whispers",
+    "area": "oxford",
+    "address": "7 Kendall Crescent, Oxford OX2 8NE",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.whisperssalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1865 515011",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 20.5,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Trim & Blow Dry",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Colour & Finish",
+        "amount": 55,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://whisperssalon.co.uk/services/",
+    "sourceUrls": [
+      "https://whisperssalon.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.789955,
+    "lng": -1.265022,
+    "facebook": "https://www.facebook.com/105329405089056"
+  },
+  {
+    "id": "capelli-barber-shop-oxford",
+    "name": "Capelli Barber Shop",
+    "area": "oxford",
+    "address": "117 Botley Road, Oxford OX2 0HD",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://www.capellioxford.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7909 133650",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://capellioxford.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.752506,
+    "lng": -1.282095,
+    "facebook": "https://www.facebook.com/151620645305219"
+  },
+  {
+    "id": "tarek-barber-shop-oxford",
+    "name": "Tarek barber shop",
+    "area": "oxford",
+    "address": "2A Station Road, Oxford OX33 1ST",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://tarekbarbershop.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1865 682049",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Dry Cut",
+        "amount": 14.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://tarekbarbershop.co.uk/",
+    "sourceUrls": [
+      "https://tarekbarbershop.co.uk/",
+      "https://www.instagram.com/tarekbarber_shop",
+      "https://www.tiktok.com/@tareksbarbershop"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.747116,
+    "lng": -1.139252,
+    "facebook": "https://www.facebook.com/OxfordBarbiere"
+  },
+  {
+    "id": "master-barbers-oxford",
+    "name": "Master Barbers",
+    "area": "oxford",
+    "address": "49 Barns Road, Oxford OX4 3QY",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://master-barbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1865 776044",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://master-barbers.co.uk/",
+      "https://www.instagram.com/masterbarbers1973"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.727161,
+    "lng": -1.209851,
+    "facebook": "https://www.facebook.com/Master-Barbers-140368029341432"
+  },
+  {
+    "id": "vintage-barbers-oxford",
+    "name": "Vintage Barbers Oxford",
+    "area": "oxford",
+    "address": "55 Cowley Road, Oxford OX4 1HR",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.vintagebarbersoxford.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1865 794635",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Standard Haircut",
+        "amount": 16,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skinfade",
+        "amount": 17,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.vintagebarbersoxford.co.uk/programs",
+    "sourceUrls": [
+      "https://www.vintagebarbersoxford.co.uk/",
+      "https://www.instagram.com/vintagebarbersoxford"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.749084,
+    "lng": -1.241328,
+    "facebook": "https://www.facebook.com/VintageBarbersOxford"
+  },
+  {
+    "id": "quirky-barber-salon-oxford",
+    "name": "Quirky Barber & Salon",
+    "area": "oxford",
+    "address": "Belsyre Court, 63 Woodstock Road, Oxford OX2 6HJ",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.quirkybarbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1865 745158",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Gents Cut",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skinfade",
+        "amount": 23,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Scissors Cut (short hair)",
+        "amount": 23,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.quirkybarbers.co.uk/",
+    "sourceUrls": [
+      "https://www.quirkybarbers.co.uk/",
+      "https://www.instagram.com/quirky_barbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.762291,
+    "lng": -1.263336,
+    "facebook": "https://www.facebook.com/quirkybarbers"
+  },
+  {
+    "id": "littlemore-barber-shop-oxford",
+    "name": "Littlemore Barber Shop",
+    "area": "oxford",
+    "address": "72 Cowley Road, Oxford OX4 4LG",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://littlemorebarber.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1865 454202",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircut Styles",
+        "amount": 12,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 13,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://littlemorebarber.com/",
+    "sourceUrls": [
+      "https://littlemorebarber.com/",
+      "https://www.instagram.com/littlemorebarber"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.724998,
+    "lng": -1.219865,
+    "facebook": "https://www.facebook.com/littlemorebarbers"
+  },
+  {
+    "id": "barberium-oxford",
+    "name": "Barberium",
+    "area": "oxford",
+    "address": "3 Covered Market, High Street, Oxford OX1 3DX",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.barberiumoxford.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7851 501982",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Gents Cut",
+        "amount": 19,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Scissors Cut",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.barberiumoxford.co.uk/prices-and-services/",
+    "sourceUrls": [
+      "https://www.barberiumoxford.co.uk/",
+      "https://www.instagram.com/theoxfordmarketbarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.752377,
+    "lng": -1.256506,
+    "facebook": "https://www.facebook.com/oxfordmarketbarbers"
+  },
+  {
+    "id": "jericho-barbers-oxford",
+    "name": "Jericho Barbers",
+    "area": "oxford",
+    "address": "165 Kingston Road, Oxford OX2 6EG",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.jerichobarbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7925 185067",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://jerichobarbers.co.uk/",
+      "https://www.instagram.com/jericho_barbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.762653,
+    "lng": -1.268509,
+    "facebook": "https://www.facebook.com/100530772492412"
+  },
+  {
+    "id": "oxford-nails-oxford",
+    "name": "Oxford Nails",
+    "area": "oxford",
+    "address": "128A High Street, Oxford OX1 4DF",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.oxfordnails.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1865 682348",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full Set",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full set with gel polish",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 18,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.oxfordnails.co.uk/services.php",
+    "sourceUrls": [
+      "https://www.oxfordnails.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.752113,
+    "lng": -1.256369,
+    "facebook": "https://www.facebook.com/201177903331901"
+  },
+  {
+    "id": "oxford-wedding-hair-makeup-oxford",
+    "name": "Oxford Wedding Hair & Makeup",
+    "area": "oxford",
+    "address": "268 Iffley Road, Oxford OX4 4AA",
+    "services": [
+      "makeup-artists"
+    ],
+    "website": "https://www.hollypreston.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7555 527417",
+    "prices": [
+      {
+        "service": "makeup-artists",
+        "label": "Wedding day makeup",
+        "amount": 250,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hollypreston.co.uk/bridal-hair--makeup-prices.html",
+    "sourceUrls": [
+      "https://www.hollypreston.co.uk/",
+      "https://www.instagram.com/oxfordweddinghairandmakeup"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.74012,
+    "lng": -1.23636,
+    "facebook": "https://www.facebook.com/oxfordweddinghairandmakeup"
+  },
+  {
+    "id": "face-oxford",
+    "name": "Face Oxford",
+    "area": "oxford",
+    "address": "104 Walton Street, Oxford OX2 6EB",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.faceoxford.com/",
+    "bookingUrl": "https://www.phorest.com/salon/faceoxford",
+    "bookingPlatform": "phorest",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://faceoxford.com/",
+      "https://www.instagram.com/faceoxford"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.761002,
+    "lng": -1.267204,
+    "facebook": "https://www.facebook.com/FaceOxford-1111711348994865",
+    "embed": true
+  },
+  {
+    "id": "tao-beauty-salon-oxford",
+    "name": "Tao Beauty Salon",
+    "area": "oxford",
+    "address": "1st floor, 99 St Aldate's, Oxford OX1 1BT",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.taobeautyoxford.co.uk/",
+    "bookingUrl": "https://phorest.com/book/salons/taobeautysalonlimited",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1865 249347",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "55min full body massage",
+        "amount": 68,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.taobeautyoxford.co.uk/massage",
+    "sourceUrls": [
+      "https://www.taobeautyoxford.co.uk/",
+      "https://www.instagram.com/taobeautyoxford",
+      "https://www.tiktok.com/@tao.beauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.750847,
+    "lng": -1.257096,
+    "facebook": "https://www.facebook.com/Taobeautysalon",
+    "embed": true
+  },
+  {
+    "id": "cannelle-skin-clinic-in-oxford",
+    "name": "Cannelle Skin Clinic in Oxford",
+    "area": "oxford",
+    "address": "1 Oakthorpe Road, Oxford OX2 7BD",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://cannelleskinclinic.co.uk/",
+    "bookingUrl": "https://skingevity.eu.zenoti.com/webstoreNew/services/d6da35fd-0b58-43d6-b3e1-3ec78b59300d",
+    "bookingPlatform": "other",
+    "phone": "+44 1865 638614",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Microneedling",
+        "amount": 260,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://cannelleskinclinic.co.uk/treatments/skin/",
+    "sourceUrls": [
+      "https://cannelleskinclinic.co.uk/",
+      "https://www.instagram.com/cannelleskinclinic",
+      "https://www.tiktok.com/@cannelle.skin.clin"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.776268,
+    "lng": -1.265278,
+    "facebook": "https://www.facebook.com/cannelleskinclinic",
+    "embed": false
+  },
+  {
+    "id": "v-f-beauty-lounge-oxford",
+    "name": "V&F Beauty Lounge",
+    "area": "oxford",
+    "address": "142 London Road, Oxford OX3 9ED",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "hairdressers"
+    ],
+    "website": "https://www.vfbeautylounge.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1865 741333",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "3D-Hydra Facial (1 Hour) Popular 60 min",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Gold Facial (50 Min)50 min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Spa Facial (1 Hour)60 min",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.vfbeautylounge.co.uk/facials-oxford.php",
+    "sourceUrls": [
+      "https://www.vfbeautylounge.co.uk/",
+      "https://www.instagram.com/vfbeautylounge"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.760471,
+    "lng": -1.209576,
+    "facebook": "https://www.facebook.com/people/VF-Beauty-Lounge/100076077603706"
+  },
+  {
+    "id": "oxford-beauty-oxford",
+    "name": "Oxford Beauty",
+    "area": "oxford",
+    "address": "24 Acremead Road, Oxford OX33 1NZ",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.oxfordbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Hydro Facial's",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Advanced Facial's",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Aromatherapy Facial's",
+        "amount": 40,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.oxfordbeauty.co.uk/",
+    "sourceUrls": [
+      "https://www.oxfordbeauty.co.uk/",
+      "https://www.instagram.com/oxfordbeautyUK"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.745621,
+    "lng": -1.154576,
+    "facebook": "https://www.facebook.com/Oxfordmassageandbeauty"
+  },
+  {
+    "id": "glowbar-oxford",
+    "name": "Glowbar Oxford",
+    "area": "oxford",
+    "address": "19-21 Woodstock Road, Oxford OX2 6HA",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "https://www.glowbaroxford.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1865 579978",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.glowbaroxford.co.uk/",
+      "https://www.instagram.com/glowbar_oxford",
+      "https://www.tiktok.com/@glowbar_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.759373,
+    "lng": -1.261207,
+    "facebook": "https://www.facebook.com/334973037362693"
+  },
+  {
+    "id": "laras-beauty-lounge-oxford",
+    "name": "Lara's Beauty Lounge",
+    "area": "oxford",
+    "address": "White Lodge, 16 Oxford Road, Oxford OX2 9NN",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://www.larasbeautylounge.co.uk/",
+    "bookingUrl": "https://ovatu.com/sites/beauty-by-lara/8556/reservation",
+    "bookingPlatform": "ovatu",
+    "phone": "+44 7872 553170",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "V.I.P Dermaplaning experience",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microneedle Facial",
+        "amount": 110,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.larasbeautylounge.co.uk/facials",
+    "sourceUrls": [
+      "https://www.larasbeautylounge.co.uk/",
+      "https://www.instagram.com/larasxbeautyxlounge"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.761036,
+    "lng": -1.351205,
+    "facebook": "https://www.facebook.com/larasbeautyloungekidlington",
+    "embed": true
+  },
+  {
+    "id": "the-parlour-health-and-beauty-oxford",
+    "name": "The Parlour Health and Beauty",
+    "area": "oxford",
+    "address": "Barton House, 45 Barton Road, Oxford OX3 9JE",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.oxfordbeautysalon.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1865 765968",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Luxury Facial incorporating Microdermabrasion",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Luxury Microdermabrasion Facial",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermapen Facial",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Nails with Manicure",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.oxfordbeautysalon.com/pages/beauty-oxford.html",
+    "sourceUrls": [
+      "https://www.oxfordbeautysalon.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.765533,
+    "lng": -1.203705,
+    "facebook": "https://www.facebook.com/Parlour.Beauty"
+  },
+  {
+    "id": "lotus-energy-healing-oxford",
+    "name": "Lotus Energy Healing",
+    "area": "oxford",
+    "address": "48 Lodge Close, Oxford OX3 0QP",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.lotusenergyhealing.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7722 474735",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lotusenergyhealing.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.778027,
+    "lng": -1.238388,
+    "facebook": "https://www.facebook.com/paolacoaching"
+  },
+  {
+    "id": "the-oxford-massage-centre-oxford",
+    "name": "The Oxford Massage Centre",
+    "area": "oxford",
+    "address": "293 London Road, Oxford OX3 9EH",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://theoxfordmassage.co.uk/",
+    "bookingUrl": "https://bookings.gettimely.com/theoxfordmassagecentre/bb/book",
+    "bookingPlatform": "timely",
+    "phone": "+44 7562 821923",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.theoxfordmassage.co.uk/",
+      "https://www.instagram.com/theoxfordmassagecentre"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.762489,
+    "lng": -1.200252,
+    "facebook": "https://www.facebook.com/theoxfordmassage.co.uk",
+    "embed": true
+  },
+  {
+    "id": "knead-me-oxford",
+    "name": "Knead Me",
+    "area": "oxford",
+    "address": "93 Botley Road, Oxford OX2 0EZ",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.kneadme.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7900 313484",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kneadme.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.752251,
+    "lng": -1.279625,
+    "facebook": "https://www.facebook.com/158652147496918"
+  },
+  {
+    "id": "optimum-body-oxford",
+    "name": "Optimum Body",
+    "area": "oxford",
+    "address": "1 Bryony Cl, Oxford OX4 7UT",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.obsportsmassage.com/",
+    "bookingUrl": "https://optimumbody.gettimely.com/book/embed?location=145248&staff=268312",
+    "bookingPlatform": "timely",
+    "phone": "+44 1865 910385",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.obsportsmassage.com/",
+      "https://www.instagram.com/optimumbodymassage"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.722122,
+    "lng": -1.187434,
+    "facebook": "https://www.facebook.com/obsportsmassage",
+    "embed": true
+  },
+  {
+    "id": "yindee-thai-massage-oxford-from-66-hr-oxford",
+    "name": "Yindee Thai Massage Oxford From 66/hr",
+    "area": "oxford",
+    "address": "59 Church Cowley Road, Oxford OX4 3JS",
+    "services": [
+      "massage"
+    ],
+    "website": "https://yindeemassageoxford.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7517 845825",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.yindeemassageoxford.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.732567,
+    "lng": -1.224997
+  },
+  {
+    "id": "monri-wellness-oxford",
+    "name": "Monri Wellness",
+    "area": "oxford",
+    "address": "152 Herschel Crescent, Oxford OX4 3TY",
+    "services": [
+      "massage"
+    ],
+    "website": "https://monriwellness.co.uk/",
+    "bookingUrl": "https://bookings.gettimely.com/monriwellness/bb/book?scrolling=",
+    "bookingPlatform": "timely",
+    "phone": "+44 7519 538604",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://monriwellness.co.uk/",
+      "https://www.instagram.com/monriwellness"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.726292,
+    "lng": -1.212319,
+    "facebook": "https://www.facebook.com/Monriwellness",
+    "embed": true
+  }
+]

@@ -1,0 +1,1260 @@
+[
+  {
+    "id": "refresh-cambridge",
+    "name": "Refresh",
+    "area": "cambridge",
+    "address": "16a Mill Road, Cambridge CB1 2AD",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.refreshcambridge.com",
+    "bookingUrl": "https://booksy.com/en-gb/136209_janjira-thai-massage-therapy_massage_148251_cambridge?hl=en-GB&gei=iX8hZ5u0FIvZhbIPyoCK0Q0&gsas=1&ahbb=1&rwg_token=AJKvS9UuMIhIFIw_Zrf-FD2rro6XN-_TOMs2Ar-9QDckEXD6YMgCFIXOWnhMZEhlW--ZF6icazY1ZTuRE3OtFt9-b9ipLMHacA%3D%3D",
+    "bookingPlatform": "booksy",
+    "phone": "+44 1223 464064",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash, Cut & Finish",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash, Blowdry & Finish",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Global hair colour",
+        "amount": 60,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.refreshcambridge.co.uk/hair",
+    "sourceUrls": [
+      "https://www.refreshcambridge.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.201401,
+    "lng": 0.133578,
+    "facebook": "https://www.facebook.com/refreshcambridgehair",
+    "embed": false
+  },
+  {
+    "id": "fontana-beauty-cambridge",
+    "name": "Fontana Beauty",
+    "area": "cambridge",
+    "address": "202 Mill Road, Cambridge CB1 3NF",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.fontanabeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure 45 min",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Elim Medi Hand Manicure - 60 mins",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Manicure 45 min",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.fontanabeauty.co.uk/hands-and-feet",
+    "sourceUrls": [
+      "https://www.fontanabeauty.co.uk/",
+      "https://www.instagram.com/fontanabeauty_cambridge",
+      "https://www.tiktok.com/@fontanabeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.197559,
+    "lng": 0.144258,
+    "facebook": "https://www.facebook.com/FontanaBeauty"
+  },
+  {
+    "id": "the-white-room-beauty-lounge-cambridge",
+    "name": "The White Room Beauty Lounge",
+    "area": "cambridge",
+    "address": "6 Cobble Yard, Napier Street, Cambridge CB1 1HP",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.whiteroombl.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7432 863584",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Dermalux LED Light Therapy Facial",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Nails",
+        "amount": 51,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB Nails With Colour",
+        "amount": 53,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.whiteroombl.com/treatments",
+    "sourceUrls": [
+      "https://www.whiteroombl.com/",
+      "https://www.instagram.com/thewhiteroom_bl"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.207531,
+    "lng": 0.134227,
+    "facebook": "https://www.facebook.com/whiteroombl"
+  },
+  {
+    "id": "elite-beauty-sawston-cambridge",
+    "name": "Elite Beauty Sawston",
+    "area": "cambridge",
+    "address": "46a High Street, Cambridge CB22 3BG",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "https://www.elitebeautysawston.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1223 834111",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Facial ½ hour",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Facial 45mins",
+        "amount": 64.5,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "1/2 hour Facial",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Eyelash Extensions Volume Lashes",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Eyelash Extensions Classic Lashes",
+        "amount": 59,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://elitebeautysawston.com/price-list",
+    "sourceUrls": [
+      "https://elitebeautysawston.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.123039,
+    "lng": 0.169609,
+    "facebook": "https://www.facebook.com/EliteBeautySawston"
+  },
+  {
+    "id": "waterlilies-cambridge",
+    "name": "Waterlilies",
+    "area": "cambridge",
+    "address": "2D Dolphin Way, off London Road, Cambridge CB22 5DW",
+    "services": [
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.waterlilies.org.uk",
+    "bookingUrl": "https://www.phorest.com/salon/waterliliesbeautysalon",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1223 844700",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.waterlilies.org.uk/",
+      "https://www.instagram.com/waterliliesbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.145218,
+    "lng": 0.144093,
+    "facebook": "https://www.facebook.com/waterliliesuk",
+    "embed": true
+  },
+  {
+    "id": "cambridge-city-laser-cambridge",
+    "name": "Cambridge City Laser",
+    "area": "cambridge",
+    "address": "117 Hills Road, Cambridge CB2 1PG",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.cambridgecitylaser.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7599 987555",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.cambridgecitylaser.co.uk/",
+      "https://www.instagram.com/cambridgecitylaser"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.193012,
+    "lng": 0.13347
+  },
+  {
+    "id": "andrea-ashley-health-beauty-cambridge",
+    "name": "Andrea Ashley Health & Beauty",
+    "area": "cambridge",
+    "address": "105 Cambridge Road, Cambridge CB23 7QG",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://andreaashley.co.uk/",
+    "bookingUrl": "https://www.phorest.com/salon/andreaashley",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1954 212323",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://andreaashley.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.215645,
+    "lng": 0.012661,
+    "facebook": "https://www.facebook.com/p/Andrea-Ashley-Health-Beauty-100063509922929",
+    "embed": true
+  },
+  {
+    "id": "the-beauty-cabin-cambridge",
+    "name": "The Beauty Cabin",
+    "area": "cambridge",
+    "address": "Broad Street, Cambridge CB23 6JN",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "https://www.thebeautycabin.biz",
+    "bookingUrl": "https://thebeautycabin.saloniris.app/book",
+    "bookingPlatform": "other",
+    "phone": "+44 1954 715532",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Inner Calm Massage – 55 mins",
+        "amount": 81.5,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Swedish Aromatherapy Massage (Full Body) – 60 mins",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep Muscle Massage – 60 mins",
+        "amount": 86.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thebeautycabin.biz/massage/",
+    "sourceUrls": [
+      "https://thebeautycabin.biz/",
+      "https://www.instagram.com/thebeautycabinsalon",
+      "https://www.tiktok.com/@thebeautycabinsalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.218563,
+    "lng": -0.070059,
+    "facebook": "https://www.facebook.com/TheBeautyCabinSalon",
+    "embed": true
+  },
+  {
+    "id": "bliss-beauty-cambridge",
+    "name": "Bliss Beauty",
+    "area": "cambridge",
+    "address": "Morleys Place, 9, High Street, Cambridge CB22 3TG",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.blisshealth-beauty.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/bliss-beauty-salon-frcd2e7j/all-offer?pId=649581",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1223 830513",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Bliss Manicure with Polish",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Bliss Manicure with Gels",
+        "amount": 39,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://blisshealth-beauty.co.uk/",
+    "sourceUrls": [
+      "https://blisshealth-beauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.122574,
+    "lng": 0.170015,
+    "facebook": "https://www.facebook.com/blissbeautysawston",
+    "embed": false
+  },
+  {
+    "id": "scruffs-hairdressing-cambridge",
+    "name": "Scruffs Hairdressing",
+    "area": "cambridge",
+    "address": "68-69 Bridge Street, Cambridge CB2 1UR",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.scruffs.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=2fd39c5e-a031-4f6a-9f77-aef30df93847",
+    "bookingPlatform": "other",
+    "phone": "+44 1223 355358",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Stylist blow dry",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Half Head (THICK HAIR)",
+        "amount": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://scruffs.co.uk/prices/",
+    "sourceUrls": [
+      "https://scruffs.co.uk/",
+      "https://www.instagram.com/scruffs_hairdressing"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.207943,
+    "lng": 0.118916,
+    "facebook": "https://www.facebook.com/Scruffs-Hairdressing-2279295445475177",
+    "embed": false
+  },
+  {
+    "id": "elem-hair-cambridge",
+    "name": "Elem Hair",
+    "area": "cambridge",
+    "address": "84 Cherry Hinton Road, Cambridge CB1 7AG",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.elem-hair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1223 778488",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.elem-hair.co.uk/",
+      "https://www.instagram.com/elemhaircambridge"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.188473,
+    "lng": 0.140746,
+    "facebook": "https://www.facebook.com/ElemHair"
+  },
+  {
+    "id": "mb-hair-studio-cambridge",
+    "name": "MB Hair Studio cambridge",
+    "area": "cambridge",
+    "address": "157 Mill Road, Cambridge CB1 3AA",
+    "services": [
+      "hairdressers",
+      "beauty-salons"
+    ],
+    "website": "https://www.mbhairstudio.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash, Blow-Dry & Style for any occasion",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies Haircut",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Hair colour",
+        "amount": 90,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.mbhairstudio.co.uk/",
+    "sourceUrls": [
+      "https://www.mbhairstudio.co.uk/",
+      "https://www.instagram.com/mbhairstudiocambridge"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.198238,
+    "lng": 0.143063,
+    "facebook": "https://www.facebook.com/577664745731081"
+  },
+  {
+    "id": "salon-262-cambridge",
+    "name": "Salon 262",
+    "area": "cambridge",
+    "address": "262 Mill Road, Cambridge CB1 3NF",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.salon262.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1223 561164",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salon262.co.uk/",
+      "https://www.instagram.com/salon262"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.197155,
+    "lng": 0.146611,
+    "facebook": "https://www.facebook.com/salon262"
+  },
+  {
+    "id": "reeds-hair-cambridge",
+    "name": "Reeds Hair",
+    "area": "cambridge",
+    "address": "44 Hobson Street, Cambridge CB1 1NL",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.reedshair.com/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=62a0b2b5-5ba3-4bbc-b832-5126875b662f&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1223 363107",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies cleanse cut & style",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cleanse & finish (short blow dry)",
+        "amount": 29,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cleanse & style (long blow dry)",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.reedshair.com/sawston-price-list/",
+    "sourceUrls": [
+      "https://www.reedshair.com/",
+      "https://www.instagram.com/reedshair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.207115,
+    "lng": 0.121407,
+    "facebook": "https://www.facebook.com/ReedsHair",
+    "embed": false
+  },
+  {
+    "id": "elaje-hair-beauty-cambridge",
+    "name": "Elaje Hair & Beauty",
+    "area": "cambridge",
+    "address": "148 Hills Road, Cambridge CB2 8PB",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.elaje.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1223 244888",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 66,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB Manicure",
+        "amount": 74,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB Manicure Plus Gel Colour Finish",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Pro Microneedling",
+        "amount": 195,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Ultrasonic Skin Peeling",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microdermabrasion",
+        "amount": 92,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://elaje.co.uk/beauty-salon-cambridge/",
+    "sourceUrls": [
+      "https://elaje.co.uk/",
+      "https://www.instagram.com/elajecambridge"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.189621,
+    "lng": 0.134747,
+    "facebook": "https://www.facebook.com/elajehair"
+  },
+  {
+    "id": "the-salon-cambridge",
+    "name": "The Salon Cambridge",
+    "area": "cambridge",
+    "address": "11 Haymarket Road, Cambridge CB3 0BQ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://thesaloncambridge.com/",
+    "bookingUrl": "https://bookings.gettimely.com/thesaloncambridge/bb/book",
+    "bookingPlatform": "timely",
+    "phone": "+44 1223 369739",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Short Cut",
+        "amount": 51,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Haircut",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Long Haircut",
+        "amount": 78,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thesaloncambridge.com/",
+    "sourceUrls": [
+      "https://www.thesaloncambridge.com/",
+      "https://www.instagram.com/the_salon_cambridge"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.211536,
+    "lng": 0.111578,
+    "facebook": "https://www.facebook.com/thesaloncambridge",
+    "embed": true
+  },
+  {
+    "id": "frankies-salon-cambridge",
+    "name": "Frankie's Salon",
+    "area": "cambridge",
+    "address": "73 Osprey Drive, Cambridge CB2 9BS",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.frankies-salon.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=4d3a547d-3ce0-4314-8f69-b53f1a14de91",
+    "bookingPlatform": "other",
+    "phone": "+44 1223 665923",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://frankies-salon.co.uk/",
+      "https://www.tiktok.com/@frankies_salon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.169273,
+    "lng": 0.104577,
+    "facebook": "https://www.facebook.com/115622998305263",
+    "embed": false
+  },
+  {
+    "id": "urban-hair-cambridge",
+    "name": "Urban Hair",
+    "area": "cambridge",
+    "address": "42 Burleigh Street, Cambridge CB1 1DJ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.urbanhair.co",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1223 304278",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies cut & blow dry",
+        "amount": 54,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies wet cut",
+        "amount": 46,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow dry",
+        "amount": 33,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.urbanhair.co/prices",
+    "sourceUrls": [
+      "https://www.urbanhair.co/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.205437,
+    "lng": 0.13364,
+    "facebook": "https://www.facebook.com/420898018297916"
+  },
+  {
+    "id": "adam-hair-beauty-cambridge",
+    "name": "Adam Hair & Beauty",
+    "area": "cambridge",
+    "address": "37 Clarendon Street, Cambridge CB1 1JX",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://www.adam4hair.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1223 353580",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cleanse cut & finish",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://adam4hair.com/hair/",
+    "sourceUrls": [
+      "http://adam4hair.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.204594,
+    "lng": 0.127505
+  },
+  {
+    "id": "cb1-cambridge-nails-cambridge",
+    "name": "Cb1 Cambridge Nails",
+    "area": "cambridge",
+    "address": "36 Burleigh Street, Cambridge CB1 1DG",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.cb1nails.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1223 668215",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel Colour",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB",
+        "amount": 38,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://cb1nails.uk/price-list/",
+    "sourceUrls": [
+      "https://cb1nails.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.205711,
+    "lng": 0.133543,
+    "facebook": "https://www.facebook.com/cb1nails"
+  },
+  {
+    "id": "the-cambridge-hair-and-nail-company-cambridge",
+    "name": "The Cambridge Hair and Nail Company",
+    "area": "cambridge",
+    "address": "16 Magdalene Street, Cambridge CB3 0AF",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.cambridgehairandnailcompany.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1223 355770",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full Set",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.cambridgehairandnailcompany.co.uk/",
+    "sourceUrls": [
+      "http://www.cambridgehairandnailcompany.co.uk/",
+      "https://www.instagram.com/cambridgehairandnails"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.21048,
+    "lng": 0.11534,
+    "facebook": "https://www.facebook.com/205514192906190"
+  },
+  {
+    "id": "american-nail-care-in-cambridge",
+    "name": "American Nail Care in Cambridge",
+    "area": "cambridge",
+    "address": "54 Burleigh Street, Cambridge CB1 1DJ",
+    "services": [
+      "nail-salons",
+      "eyelash-extensions"
+    ],
+    "website": "https://cambridgenailsspa.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1223 971385",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel Colour",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Eyelash Extensions – Classic",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Eyelash Extensions – Volumn",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://cambridgenailsspa.co.uk/price-list.php",
+    "sourceUrls": [
+      "https://cambridgenailsspa.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.20591,
+    "lng": 0.132936,
+    "facebook": "https://www.facebook.com/cambridge.nailsspa"
+  },
+  {
+    "id": "hills-barbers-cambridge",
+    "name": "Hills Barbers",
+    "area": "cambridge",
+    "address": "55 Hills Road, Cambridge CB2 1NT",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://hillsbarbers.app/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1223 300734",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 23,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://hillsbarbers.app/",
+    "sourceUrls": [
+      "http://hillsbarbers.app/",
+      "https://www.instagram.com/hillsbarbers55"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.195358,
+    "lng": 0.1312,
+    "facebook": "https://www.facebook.com/Hills-barbers-692079974204904"
+  },
+  {
+    "id": "cambridge-city-barbers-cambridge",
+    "name": "Cambridge City Barbers",
+    "area": "cambridge",
+    "address": "2 Arbury Court, Cambridge CB4 2JQ",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.cambridgecitybarbers.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1223 709255",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Dry cut",
+        "amount": 19,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Full scissors cut",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Clipper cut",
+        "amount": 16,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.cambridgecitybarbers.co.uk/prices/",
+    "sourceUrls": [
+      "https://www.cambridgecitybarbers.co.uk/",
+      "https://www.instagram.com/cambridgecitybarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.224792,
+    "lng": 0.12833
+  },
+  {
+    "id": "celiks-mensroom-cambridge",
+    "name": "Celik's Mensroom",
+    "area": "cambridge",
+    "address": "97 King Street, Cambridge CB1 1LD",
+    "services": [
+      "barbers",
+      "hairdressers"
+    ],
+    "website": "https://www.celiksmensroom.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1223 461811",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Clipper cut",
+        "amount": 14,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash, cut & blow dry",
+        "amount": 23,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.celiksmensroom.com/",
+    "sourceUrls": [
+      "https://www.celiksmensroom.com/",
+      "https://www.instagram.com/celiksmensroom"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.20747,
+    "lng": 0.125307,
+    "facebook": "https://www.facebook.com/celiks.mensroom"
+  },
+  {
+    "id": "the-barbers-cambridge",
+    "name": "The Barbers Cambridge",
+    "area": "cambridge",
+    "address": "27 King Street, Cambridge CB1 1LH",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.thebarberscambridge.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1223 470126",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircut",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Clipper Cut",
+        "amount": 16,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thebarberscambridge.co.uk/prices",
+    "sourceUrls": [
+      "https://www.thebarberscambridge.co.uk/",
+      "https://www.instagram.com/thebarberscambridge"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.207386,
+    "lng": 0.123207,
+    "facebook": "https://www.facebook.com/pages/category/Barber-Shop/The-Barbers-Cambridge-268440907120501"
+  },
+  {
+    "id": "mens-room-cambridge",
+    "name": "Men's Room",
+    "area": "cambridge",
+    "address": "104 High Street, Cambridge CB1 9HT",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://cambridgemensroom.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1223 211056",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Dry Cut",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Clipper Cut",
+        "amount": 16,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 21,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://mensroomcambridge.co.uk/",
+    "sourceUrls": [
+      "http://mensroomcambridge.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.18737,
+    "lng": 0.173938,
+    "facebook": "https://www.facebook.com/147124915325518"
+  },
+  {
+    "id": "rulos-barbers-cambridge",
+    "name": "Rulos Barbers",
+    "area": "cambridge",
+    "address": "4 Anstey Way, Cambridge CB2 9JE",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.rulos.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1223 778593",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://rulos.co.uk/",
+      "https://www.instagram.com/rulosbarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.173332,
+    "lng": 0.113037,
+    "facebook": "https://www.facebook.com/rulosbarbers"
+  },
+  {
+    "id": "barnwell-barbers-cambridge",
+    "name": "Barnwell Barbers Cambridge",
+    "area": "cambridge",
+    "address": "9 Barnwell Road, Cambridge CB5 8RG",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://barnwellbarbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1223 241964",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Dry Cut",
+        "amount": 18,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 22,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Clipper Cut",
+        "amount": 15,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://barnwellbarbers.co.uk/",
+    "sourceUrls": [
+      "http://barnwellbarbers.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.21183,
+    "lng": 0.163283,
+    "facebook": "https://www.facebook.com/BarbersBarnwell"
+  },
+  {
+    "id": "the-barbers-cambridge-2",
+    "name": "The Barbers Cambridge",
+    "area": "cambridge",
+    "address": "Toft Road, Cambridge CB23 2TT",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.cambridgecountryclub.com/",
+    "bookingUrl": "https://clients.mindbodyonline.com/asp/adm/adm_appt_search.asp?studioid=5730962&fl=true&tabID=9",
+    "bookingPlatform": "mindbody",
+    "phone": "+44 7853 131344",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://cambridgecountryclub.com/",
+      "https://www.instagram.com/cambscountryclub"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.184895,
+    "lng": -0.050532,
+    "facebook": "https://www.facebook.com/cambridgecountryclub",
+    "embed": false
+  },
+  {
+    "id": "ashleys-barber-shop-cambridge",
+    "name": "Ashleys Barber Shop",
+    "area": "cambridge",
+    "address": "159 The Spinney, Cambridge CB23 8TW",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.ashleythebarber.co.uk/index.html",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7704 135888",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ashleythebarber.co.uk/index.html"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.250107,
+    "lng": 0.0176,
+    "facebook": "https://www.facebook.com/274924349256702"
+  },
+  {
+    "id": "the-reflexology-and-massage-clinic-cambridge",
+    "name": "The Reflexology And Massage Clinic",
+    "area": "cambridge",
+    "address": "18 Discovery Way, Cambridge CB4 1FE",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.themassagecliniccambridge.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7812 435924",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Aromatherapy 60 minutes",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep Tissue 60 minutes",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Swedish 60 minutes",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.themassagecliniccambridge.co.uk/massage",
+    "sourceUrls": [
+      "https://www.themassagecliniccambridge.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.225937,
+    "lng": 0.153978,
+    "facebook": "https://www.facebook.com/TheMassageClinicCambridge"
+  },
+  {
+    "id": "lone-tree-sports-therapy-and-massage-cambridge",
+    "name": "Lone Tree Sports Therapy and Massage",
+    "area": "cambridge",
+    "address": "33 Lone Tree Avenue, Cambridge CB24 9PG",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.lonetreesportstherapy.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7305 205365",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lonetreesportstherapy.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.235931,
+    "lng": 0.107776,
+    "facebook": "https://www.facebook.com/108384015067924"
+  },
+  {
+    "id": "karim-wellness-cambridge-massage-cambridge",
+    "name": "Karim Wellness Cambridge Massage",
+    "area": "cambridge",
+    "address": "Queen Anne House, Ymca, Gonville Place, Cambridge CB1 1ND",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.karimwellness.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7960 830760",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.karimwellness.com/",
+      "https://www.instagram.com/karimwellness"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.200577,
+    "lng": 0.129892,
+    "facebook": "https://www.facebook.com/karimwellness"
+  },
+  {
+    "id": "beauty-massage-by-edyta-cambridge",
+    "name": "Beauty & Massage By Edyta",
+    "area": "cambridge",
+    "address": "16 Haviland Way, Cambridge CB4 2RA",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.beautymassagebyedyta.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7553 361928",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautymassagebyedyta.co.uk/",
+      "https://www.instagram.com/beautymassagebyedyta"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.226913,
+    "lng": 0.133306,
+    "facebook": "https://www.facebook.com/beautymassagebyedyta"
+  },
+  {
+    "id": "kamon-thai-massage-cambridge",
+    "name": "Kamon Thai Massage",
+    "area": "cambridge",
+    "address": "136 Fulbourn Old Drift, Cambridge CB1 9LR",
+    "services": [
+      "massage"
+    ],
+    "website": "https://thaimassagecambridge.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7396 802200",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thaimassagecambridge.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.187923,
+    "lng": 0.186539
+  }
+]

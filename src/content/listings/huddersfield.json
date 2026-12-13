@@ -1,0 +1,757 @@
+[
+  {
+    "id": "features-beauty-clinic-huddersfield",
+    "name": "Features Beauty Clinic",
+    "area": "huddersfield",
+    "address": "3-5 St Helen's Gate, Huddersfield HD4 6SD",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.featuresbeautyclinic.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1484 427415",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://featuresbeautyclinic.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.631355,
+    "lng": -1.745913,
+    "facebook": "https://www.facebook.com/208142465866842"
+  },
+  {
+    "id": "hr-treatment-rooms-huddersfield",
+    "name": "HR Treatment Rooms",
+    "area": "huddersfield",
+    "address": "100A Wakefield Road, Huddersfield HD8 0DL",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "https://www.hrtreatmentrooms.co.uk/",
+    "bookingUrl": "https://www.fresha.com/a/hr-treatment-rooms-huddersfield-hr-treatment-rooms-100a-wakefield-road-pueu07xb",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1484 621801",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hrtreatmentrooms.co.uk/",
+      "https://www.instagram.com/hr_treatment_rooms"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.634792,
+    "lng": -1.715092,
+    "facebook": "https://www.facebook.com/HRTreatmentRooms",
+    "embed": false
+  },
+  {
+    "id": "alexandra-house-spa-huddersfield",
+    "name": "Alexandra House Spa",
+    "area": "huddersfield",
+    "address": "128 Halifax Old Road, Huddersfield HD2 2RL",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.alexandrahouse.org.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1484 303786",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.alexandrahouse.org.uk/",
+      "https://www.instagram.com/alexandrahouse_spa"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.661156,
+    "lng": -1.787098,
+    "facebook": "https://www.facebook.com/alexandrahousespa"
+  },
+  {
+    "id": "titanic-spa-huddersfield",
+    "name": "Titanic Spa",
+    "area": "huddersfield",
+    "address": "Titanic Spa, Low Westwood Lane, Huddersfield HD7 5UN",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "http://www.titanicspa.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1484 843544",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.titanicspa.com",
+      "https://www.instagram.com/titanic_spa"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.628365,
+    "lng": -1.853957,
+    "facebook": "https://www.facebook.com/titanicspauk"
+  },
+  {
+    "id": "skin-suite-aesthetics-huddersfield",
+    "name": "Skin Suite Aesthetics",
+    "area": "huddersfield",
+    "address": "2, Whitby Court, Abbey Road, Huddersfield HD8 8EL",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.skinsuiteaesthetics.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1484 861016",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.skinsuiteaesthetics.com/",
+      "https://www.instagram.com/skinsuiteaesthetics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.590275,
+    "lng": -1.699366,
+    "facebook": "https://www.facebook.com/skinsuiteaesthetics"
+  },
+  {
+    "id": "hopkinson-aesthetics-huddersfield",
+    "name": "Hopkinson Aesthetics",
+    "area": "huddersfield",
+    "address": "96 Westwood Edge Road, Huddersfield HD7 4JY",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.hopkinsonaesthetics.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7539 911448",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hopkinsonaesthetics.com/",
+      "https://www.instagram.com/hopkinson_aesthetics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.632748,
+    "lng": -1.873018,
+    "facebook": "https://www.facebook.com/HopkinsonAesthetics"
+  },
+  {
+    "id": "estetica-beauty-clinic-huddersfield",
+    "name": "Estetica Beauty Clinic",
+    "area": "huddersfield",
+    "address": "38 Acre Street, Huddersfield HD3 3DY",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.esteticabeautyclinic.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1484 423344",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Estetica Signature Facial",
+        "amount": 89.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.esteticabeautyclinic.co.uk/facials/",
+    "sourceUrls": [
+      "https://www.esteticabeautyclinic.co.uk/",
+      "https://www.instagram.com/esteticabeautyclinic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.654301,
+    "lng": -1.817563,
+    "facebook": "https://www.facebook.com/EsteticaBeautyLindley"
+  },
+  {
+    "id": "rewonder-huddersfield",
+    "name": "Rewonder",
+    "area": "huddersfield",
+    "address": "634 Wakefield Road, Huddersfield HD5 8PZ",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.rewonder.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1484 423023",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://rewonder.co.uk/",
+      "https://www.instagram.com/rewonderclinic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.644791,
+    "lng": -1.737618,
+    "facebook": "https://www.facebook.com/rewonderfab"
+  },
+  {
+    "id": "spirit-of-the-bee-huddersfield",
+    "name": "Spirit Of The Bee",
+    "area": "huddersfield",
+    "address": "1 Ned Lane, Huddersfield HD7 5HQ",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://spiritofthebee.co.uk/",
+    "bookingUrl": "https://ovatu.com/sites/the-little-beauty-salon/6304/reservation",
+    "bookingPlatform": "ovatu",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://spiritofthebee.co.uk/",
+      "https://www.instagram.com/the.little.beauty.salon_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.621227,
+    "lng": -1.880834,
+    "facebook": "https://www.facebook.com/Franatthelittlebeautysalon",
+    "embed": true
+  },
+  {
+    "id": "skin-physicians-huddersfield",
+    "name": "Skin Physicians",
+    "area": "huddersfield",
+    "address": "71a Woodhouse Hill, Huddersfield HD2 1DH",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://skinphysicians.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1484 766888",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://skinphysicians.co.uk/",
+      "https://www.instagram.com/skin_physicians"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.66684,
+    "lng": -1.771696,
+    "facebook": "https://www.facebook.com/profile.php?id=100085392957537"
+  },
+  {
+    "id": "meta-salon-huddersfield",
+    "name": "Meta Salon",
+    "area": "huddersfield",
+    "address": "335C Wakefield Road, Huddersfield HD8 8RT",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.meta-salon.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/meta-salon-d2jx0oz6/all-offer?pId=914018",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1484 502410",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies Cut and Finish",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Long Hair Blow Dry",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://meta-salon.co.uk/services-pricing/",
+    "sourceUrls": [
+      "https://meta-salon.co.uk/",
+      "https://www.instagram.com/hair.by.craig_parkinson"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.572807,
+    "lng": -1.655952,
+    "facebook": "https://www.facebook.com/bridalbycraigparkinson",
+    "embed": false
+  },
+  {
+    "id": "reflex-hair-studio-huddersfield",
+    "name": "Reflex Hair Studio",
+    "area": "huddersfield",
+    "address": "8 Town End, Huddersfield HD7 4QD",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://reflexhairstudio.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1484 505240",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.reflexhairstudio.com/",
+      "https://www.instagram.com/reflex_hair_studio"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.639366,
+    "lng": -1.85601,
+    "facebook": "https://www.facebook.com/ReflexHairStudio"
+  },
+  {
+    "id": "hair-affair-huddersfield",
+    "name": "Hair Affair",
+    "area": "huddersfield",
+    "address": "47 Leymoor Road, Huddersfield HD3 4SW",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.hair-affair.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/francescas-hair-salon-u60y20c6/all-offer?id=195285&pId=182318",
+    "bookingPlatform": "fresha",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies cut & blow dry",
+        "amount": 27,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies blow dry",
+        "amount": 14,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Highlights full head",
+        "amount": 75,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.hair-affair.co.uk/",
+    "sourceUrls": [
+      "https://www.hair-affair.co.uk/",
+      "https://www.instagram.com/hairaffairhuddersfield"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.645496,
+    "lng": -1.841399,
+    "facebook": "https://www.facebook.com/HairAffairHuddersfield",
+    "embed": false
+  },
+  {
+    "id": "nix-creative-hair-design-huddersfield",
+    "name": "NIX creative hair design",
+    "area": "huddersfield",
+    "address": "72B Westbourne Road, Huddersfield HD1 4LE",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://nixcreativehairdesign.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1484 424714",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 19,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash Cut and finish",
+        "amount": 36.5,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Dry wet cut",
+        "amount": 27,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.nixcreativehairdesign.co.uk/hairdressing-services-prices/",
+    "sourceUrls": [
+      "https://www.nixcreativehairdesign.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.651588,
+    "lng": -1.804885,
+    "facebook": "https://www.facebook.com/426166177552382"
+  },
+  {
+    "id": "coco-north-huddersfield",
+    "name": "Coco North",
+    "area": "huddersfield",
+    "address": "39 Wakefield Road, Huddersfield HD5 0AN",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "http://www.coco-north.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1484 422214",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Highlights full head",
+        "amount": 74,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Highlights half head",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Highlights t-section",
+        "amount": 49,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.coco-north.co.uk/hair-colour",
+    "sourceUrls": [
+      "https://www.coco-north.co.uk/",
+      "https://www.instagram.com/coconorthltd"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.645245,
+    "lng": -1.731649,
+    "facebook": "https://www.facebook.com/CoCoNorthSalon"
+  },
+  {
+    "id": "headlines-2-huddersfield",
+    "name": "Headlines 2",
+    "area": "huddersfield",
+    "address": "803 New Hey Road, Huddersfield HD3 3YP",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.headlines2.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut Style & Finish",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Curley Blow Dry",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Hollywood Glaze Shine Blow Dry",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://headlines2.co.uk/",
+    "sourceUrls": [
+      "https://headlines2.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.657516,
+    "lng": -1.872811,
+    "facebook": "https://www.facebook.com/Headlines2Outlane"
+  },
+  {
+    "id": "headlines-huddersfield",
+    "name": "Headlines",
+    "area": "huddersfield",
+    "address": "11 St Peter's Street, Huddersfield HD1 1DL",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://www.headlines1973.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1484 541077",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Shampoo, Cut & Finish",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Shampoo, Cut & Blast Dry",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Shampoo & Cut",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.headlines1973.co.uk",
+    "sourceUrls": [
+      "http://www.headlines1973.co.uk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.648094,
+    "lng": -1.782092,
+    "facebook": "https://www.facebook.com/headlineshuddersfield"
+  },
+  {
+    "id": "xxi-hair-design-huddersfield",
+    "name": "XXI Hair Design",
+    "area": "huddersfield",
+    "address": "21-21A Westgate, Huddersfield HD5 8XF",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.xxihairdesign.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1484 308411",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and blow dry",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow dry",
+        "amount": 16.5,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow dry and curling",
+        "amount": 20,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.xxihairdesign.co.uk/hair-services",
+    "sourceUrls": [
+      "https://www.xxihairdesign.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.631241,
+    "lng": -1.747109,
+    "facebook": "https://www.facebook.com/pg/XXIHairDesign/videos"
+  },
+  {
+    "id": "nailspa-huddersfield",
+    "name": "Nailspa",
+    "area": "huddersfield",
+    "address": "137 Wakefield Road, Huddersfield HD8 9HR",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.belindapricenailspa.co.uk/",
+    "bookingUrl": "https://phorest.com/book/salons/nailspa",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1484 866963",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.belindapricenailspa.co.uk/",
+      "https://www.instagram.com/nailspahuddersfield"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.590858,
+    "lng": -1.623076,
+    "facebook": "https://www.facebook.com/NailspaHuddersfield",
+    "embed": true
+  },
+  {
+    "id": "urbanescape-beauty-nail-salon-huddersfield",
+    "name": "Urbanescape Beauty & Nail Salon",
+    "area": "huddersfield",
+    "address": "8 Station Street, Huddersfield HD1 1LN",
+    "services": [
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://urbanescape.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1484 424244",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure – 30mins",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Nail Extensions – 75mins",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Nail extensions with Geloverlay – 75mins",
+        "amount": 44,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.urbanescape.co.uk/nail-treatments/",
+    "sourceUrls": [
+      "https://www.urbanescape.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.647312,
+    "lng": -1.783449,
+    "facebook": "https://www.facebook.com/urbanescape8"
+  },
+  {
+    "id": "alura-nail-beauty-huddersfield",
+    "name": "Alura Nail & Beauty",
+    "area": "huddersfield",
+    "address": "58-60 North Road, Huddersfield HD8 0RU",
+    "services": [
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "http://www.aluranailandbeauty.co.uk/",
+    "bookingUrl": "https://www.treatwell.co.uk/place/alura-beauty-clinic/?partner_id=412742&campaign_id=shared_link",
+    "bookingPlatform": "treatwell",
+    "phone": "+44 1484 950750",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://alurabeautyclinic.com/treatments/facials/",
+    "sourceUrls": [
+      "https://alurabeautyclinic.com/",
+      "https://www.instagram.com/alurabeautyclinic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.610561,
+    "lng": -1.702953,
+    "facebook": "https://www.facebook.com/227594954265169",
+    "embed": false
+  },
+  {
+    "id": "time-for-you-facials-and-massage-huddersfield",
+    "name": "Time For You - Facials and Massage",
+    "area": "huddersfield",
+    "address": "101 Lidget Street, Huddersfield HD3 3JR",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.timeforyoubylaura.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1484 504877",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Personalised Facials",
+        "amount": 97,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "60-Minute Personalised Facial",
+        "amount": 97,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "90-Minute Personalised Facial",
+        "amount": 130,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.timeforyoubylaura.co.uk/facials-huddersfield",
+    "sourceUrls": [
+      "https://www.timeforyoubylaura.co.uk/",
+      "https://www.instagram.com/timeforyou.facials.massage"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.661785,
+    "lng": -1.824362,
+    "facebook": "https://www.facebook.com/timeforyoufacialsandmassage"
+  },
+  {
+    "id": "golden-hands-thai-therapy-and-spa-huddersfield",
+    "name": "Golden Hands Thai Therapy and Spa",
+    "area": "huddersfield",
+    "address": "511 Wakefield Road, Huddersfield HD5 9XN",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.goldenhandsthaitherapyandspa.co.uk/",
+    "bookingUrl": "https://appbooking.vdit.co.uk/Beauty/FindService/?cid=20260807152417636863",
+    "bookingPlatform": "other",
+    "phone": "+44 7539 194909",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.goldenhandsthaitherapyandspa.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.644352,
+    "lng": -1.747043,
+    "facebook": "https://www.facebook.com/103214422368954",
+    "embed": true
+  },
+  {
+    "id": "tranquility-at-northgate-huddersfield",
+    "name": "Tranquility At Northgate",
+    "area": "huddersfield",
+    "address": "61 Northgate, Huddersfield HD5 8RX",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.tranquilityatnorthgate.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7301 022398",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.tranquilityatnorthgate.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.63385,
+    "lng": -1.748056,
+    "facebook": "https://www.facebook.com/223154477555994"
+  }
+]

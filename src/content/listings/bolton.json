@@ -1,0 +1,835 @@
+[
+  {
+    "id": "aura-hair-and-beauty-bolton",
+    "name": "Aura Hair And Beauty",
+    "area": "bolton",
+    "address": "100 Winter Hey Lane, Bolton BL6 7PJ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.aurahairandbeauty.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/aura-hair-and-beauty-by-amy-louise-ohq6yom4/all-offer?pId=315665",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7746 923191",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.aurahairandbeauty.uk/",
+      "https://www.instagram.com/aurahairandbeautyhorwich"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.597889,
+    "lng": -2.549032,
+    "facebook": "https://www.facebook.com/aurahairandbeautyhorwich",
+    "embed": false
+  },
+  {
+    "id": "the-village-retreat-bolton",
+    "name": "The Village Retreat",
+    "area": "bolton",
+    "address": "8 Blackburn Road, Bolton BL7 0BB",
+    "services": [
+      "nail-salons",
+      "eyelash-extensions",
+      "hairdressers",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "http://www.thevillageretreat.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1204 852028",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 27,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Overlay with gel polish",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full set of extend",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Classic Lashes – Full Set",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning facial",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Luxury dermaplaning facial",
+        "amount": 46,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Deluxe dermaplaning facial",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Full Body Massage 60 minutes",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://thevillageretreat.net/beauty-prices",
+    "sourceUrls": [
+      "http://thevillageretreat.net/",
+      "https://www.instagram.com/thevillageretreatedgworth"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.647694,
+    "lng": -2.393174,
+    "facebook": "https://www.facebook.com/thevillageretreatedgworth"
+  },
+  {
+    "id": "platinum-hair-studio-bolton",
+    "name": "Platinum Hair Studio",
+    "area": "bolton",
+    "address": "458 Blackburn Road, Bolton BL1 8NL",
+    "services": [
+      "hairdressers",
+      "beauty-salons"
+    ],
+    "website": "https://www.theplatinumhairstudio.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1204 609249",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Dry / Wet Cut",
+        "amount": 22,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.theplatinumhairstudio.com/prices",
+    "sourceUrls": [
+      "https://www.theplatinumhairstudio.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.598354,
+    "lng": -2.432559,
+    "facebook": "https://www.facebook.com/theplatinumhairstudio"
+  },
+  {
+    "id": "serenity-hair-beauty-horwich-bolton",
+    "name": "Serenity Hair & Beauty Horwich",
+    "area": "bolton",
+    "address": "651 Chorley New Road, Bolton BL6 6LH",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.serenitycorner.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1204 777082",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.serenitycorner.co.uk/",
+      "https://www.instagram.com/serenitycorner"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.587486,
+    "lng": -2.528966,
+    "facebook": "https://www.facebook.com/serenitycorner653"
+  },
+  {
+    "id": "artisan-hair-bolton",
+    "name": "Artisan Hair Bolton",
+    "area": "bolton",
+    "address": "446 Darwen Road, Bolton BL7 9HZ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.artisan-hair-bolton.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1204 416249",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and finish short",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut and finish long",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full Head Colour",
+        "amount": 52,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.artisan-hair-bolton.co.uk/prices",
+    "sourceUrls": [
+      "https://www.artisan-hair-bolton.co.uk/",
+      "https://www.instagram.com/artisanhairbolton"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.619038,
+    "lng": -2.428651,
+    "facebook": "https://www.facebook.com/artisanhairbromleycross"
+  },
+  {
+    "id": "coco-hair-design-bolton",
+    "name": "Coco Hair Design",
+    "area": "bolton",
+    "address": "88 Bradshaw Brow, Bolton BL2 3DD",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://cocobolton.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1204 307060",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Dry cut",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.cocobolton.co.uk/hair",
+    "sourceUrls": [
+      "https://www.cocobolton.co.uk/",
+      "https://www.instagram.com/cocohairdesign"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.602745,
+    "lng": -2.406461,
+    "facebook": "https://www.facebook.com/coco.hairdesign"
+  },
+  {
+    "id": "cabello-for-hair-bolton",
+    "name": "Cabello For Hair",
+    "area": "bolton",
+    "address": "353 Wigan Road, Bolton BL3 5QU",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.cabellohairltd.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1204 62330",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Shampoo & Blow Dry - Medium Hair",
+        "amount": 13,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Shampoo & Blow Dry - Long Hair",
+        "amount": 15,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Curly Blow dry - Medium",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.cabellohairltd.co.uk/services.html",
+    "sourceUrls": [
+      "https://www.cabellohairltd.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.567444,
+    "lng": -2.463849,
+    "facebook": "https://www.facebook.com/1511021772459737"
+  },
+  {
+    "id": "craigs-barber-shop-bolton",
+    "name": "Craigs Barber Shop",
+    "area": "bolton",
+    "address": "Flat 2, 194 Tonge Moor Road, Bolton BL2 2HN",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.craigsbarbershop.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1204 322513",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.craigsbarbershop.co.uk/",
+      "https://www.instagram.com/craigsbarbershopbolton",
+      "https://www.tiktok.com/@craigsbarbershop"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.590103,
+    "lng": -2.412171,
+    "facebook": "https://www.facebook.com/craigsbarbershopbl2"
+  },
+  {
+    "id": "fratelli-mens-hairdressing-bolton",
+    "name": "Fratelli Men's Hairdressing",
+    "area": "bolton",
+    "address": "542 Chorley Old Road, Bolton BL1 6AB",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://www.fratellionline.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1204 497788",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.fratellionline.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.588818,
+    "lng": -2.462186,
+    "facebook": "https://www.facebook.com/pages/Fratelli-Mens-Hairdressing-Bolton/160490114795"
+  },
+  {
+    "id": "jb-the-barber-shop-bolton",
+    "name": "JB The Barber Shop",
+    "area": "bolton",
+    "address": "102 Newport Street, Bolton BL3 6AB",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://jbbarbers.co.uk/",
+    "bookingUrl": "https://my.setmore.com/bookingpage/d637b789edc7c663c20a4396cd1df645fa9ec054",
+    "bookingPlatform": "setmore",
+    "phone": "+44 1204 362224",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://jbbarbers.co.uk/",
+      "https://www.instagram.com/jbthebarbershop"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.575058,
+    "lng": -2.428202,
+    "facebook": "https://www.facebook.com/jbbarbers",
+    "embed": true
+  },
+  {
+    "id": "razors-barbers-bolton",
+    "name": "Razors Barbers",
+    "area": "bolton",
+    "address": "9 Chapelstead, Bolton BL5 2LZ",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://razorsbarbersbl5.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7765 979480",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://razorsbl5.co.uk/",
+      "https://www.instagram.com/razorsbarbers16"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.533478,
+    "lng": -2.521392,
+    "facebook": "https://www.facebook.com/razorsatherton"
+  },
+  {
+    "id": "enhance-clinispa-skin-clinic-bolton",
+    "name": "Enhance Clinispa Skin Clinic",
+    "area": "bolton",
+    "address": "351 Park Road, Bolton BL5 3HU",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://enhanceclinispa.com/",
+    "bookingUrl": "https://enhanceclinispa.eu.zenoti.com/webstoreNew/services",
+    "bookingPlatform": "other",
+    "phone": "+44 1942 811355",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://enhanceclinispa.com/",
+      "https://www.instagram.com/enhanceclinispa"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.550838,
+    "lng": -2.49942,
+    "facebook": "https://www.facebook.com/enhanceclinispa",
+    "embed": false
+  },
+  {
+    "id": "adonia-aesthetics-bolton",
+    "name": "Adonia Aesthetics",
+    "area": "bolton",
+    "address": "295a Darwen Road, Bolton BL7 9BT",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.adoniaaesthetics.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1204 263263",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.adoniaaesthetics.co.uk/",
+      "https://www.instagram.com/adonia_aesthetics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.616261,
+    "lng": -2.421825,
+    "facebook": "https://www.facebook.com/AdoniaAesthetics"
+  },
+  {
+    "id": "individual-beauty-salon-bolton",
+    "name": "Individual Beauty Salon",
+    "area": "bolton",
+    "address": "264A Darwen Road, Bolton BL7 9JG",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://individualbeautystudio.co.uk/",
+    "bookingUrl": "https://www.phorest.com/salon/individualbeauty",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1204 307863",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://individualbeautystudio.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.616798,
+    "lng": -2.422103,
+    "facebook": "https://www.facebook.com/individualbeautysalon",
+    "embed": true
+  },
+  {
+    "id": "synergy-aesthetics-bolton",
+    "name": "Synergy Aesthetics",
+    "area": "bolton",
+    "address": "Ground Floor, 114 Winter Hey Lane, Bolton BL6 7PJ",
+    "services": [
+      "beauty-salons",
+      "eyelash-extensions"
+    ],
+    "website": "https://www.synergy-aesthetics.co.uk/",
+    "bookingUrl": "https://www.fresha.com/a/synergy-aesthetics-horwich-116-winter-hey-lane-bdxhsg5e/booking?menu=true&pId=101219",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7548 867428",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "30 Minute HydroFacial",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "60 Minute HydroFacial",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "90 Minute HydroFacial",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://synergy-aesthetics.co.uk/hydrafacial/",
+    "sourceUrls": [
+      "https://synergy-aesthetics.co.uk/",
+      "https://www.instagram.com/synergy_aesthetics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.597752,
+    "lng": -2.549567,
+    "facebook": "https://www.facebook.com/SynergyAestheticsUK",
+    "embed": false
+  },
+  {
+    "id": "aura-bolton",
+    "name": "Aura",
+    "area": "bolton",
+    "address": "549-551 Halliwell Road, Bolton BL1 8DB",
+    "services": [
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "http://www.aurabolton.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7870 660613",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Acrylic with Tips",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.aurabolton.co.uk/nails.html",
+    "sourceUrls": [
+      "http://www.aurabolton.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.595623,
+    "lng": -2.448896,
+    "facebook": "https://www.facebook.com/AuraBolton"
+  },
+  {
+    "id": "bodywise-skin-clinic-bolton",
+    "name": "Bodywise Skin Clinic",
+    "area": "bolton",
+    "address": "110 Winter Hey Lane, Bolton BL6 7PJ",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.bodywiseskinclinic.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1204 667487",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.bodywiseskinclinic.co.uk/",
+      "https://www.instagram.com/bodywiseskinclinic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.597805,
+    "lng": -2.549493,
+    "facebook": "https://www.facebook.com/bodywiseskinclinic.co.uk"
+  },
+  {
+    "id": "house-of-gb-bolton",
+    "name": "House Of Gb",
+    "area": "bolton",
+    "address": "125 Chorley Old Road, Bolton BL1 3BD",
+    "services": [
+      "eyelash-extensions",
+      "beauty-salons"
+    ],
+    "website": "http://www.houseofgb.co.uk/",
+    "bookingUrl": "https://olindastudios.setmore.com/",
+    "bookingPlatform": "setmore",
+    "phone": "+44 1204 840487",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://olindastudios.co.uk/",
+      "https://www.instagram.com/olinda_studios_houseofgb"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.584774,
+    "lng": -2.44807,
+    "facebook": "https://www.facebook.com/HouseofGBx",
+    "embed": true
+  },
+  {
+    "id": "oasis-beauty-therapy-bolton",
+    "name": "Oasis Beauty Therapy",
+    "area": "bolton",
+    "address": "5 Deansgate, Bolton BL1 1HH",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.oasisbeautytherapy.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7896 854886",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Facials",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 18,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.oasisbeautytherapy.com/",
+    "sourceUrls": [
+      "https://www.oasisbeautytherapy.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.579514,
+    "lng": -2.42714
+  },
+  {
+    "id": "me-beauty-bolton",
+    "name": "Me Beauty",
+    "area": "bolton",
+    "address": "4A New Hall Lane, Bolton BL1 5LN",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://mebeautyheaton.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1204 450435",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Platinum Facial (Medik8 Signature Facial)",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Medik8 Expert Facial",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Brightening Platinum Facial",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Full Body Massage - 55 minutes",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mebeautyheaton.co.uk/facials-spa/",
+    "sourceUrls": [
+      "https://mebeautyheaton.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.587807,
+    "lng": -2.465995,
+    "facebook": "https://www.facebook.com/100309928185397"
+  },
+  {
+    "id": "luxe-retreat-bolton",
+    "name": "Luxe Retreat",
+    "area": "bolton",
+    "address": "9 Williams Street, Bolton BL3 1LQ",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://luxeretreat.book.app/book-now",
+    "bookingUrl": "https://www.ovatu.com?source=bookapp-site&business=luxe-retreat",
+    "bookingPlatform": "ovatu",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://luxeretreat.book.app/book-now",
+      "https://www.instagram.com/https"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.56218,
+    "lng": -2.367013,
+    "facebook": "https://www.facebook.com/https",
+    "embed": true
+  },
+  {
+    "id": "thrive-sports-massage-bolton",
+    "name": "Thrive Sports Massage",
+    "area": "bolton",
+    "address": "359 Manchester Road, Bolton BL6 5BL",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.thrivesportsmassage.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7513 411246",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thrivesportsmassage.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.586388,
+    "lng": -2.572883,
+    "facebook": "https://www.facebook.com/thrivesportsmassage"
+  },
+  {
+    "id": "nst-sports-therapy-bolton",
+    "name": "NST Sports Therapy",
+    "area": "bolton",
+    "address": "315 Chorley New Road, Bolton BL1 5BP",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.nstsportstherapy.com/about-5",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7526 999158",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nstsportstherapy.com/bookonline",
+      "https://www.instagram.com/nst_sportstherapy"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.579498,
+    "lng": -2.465121,
+    "facebook": "https://www.facebook.com/NST.SportsTherapy"
+  },
+  {
+    "id": "sb-sports-massage-rehabilitation-bolton",
+    "name": "SB Sports Massage & Rehabilitation",
+    "area": "bolton",
+    "address": "Business Park, Unit R, Dodd Lane, Bolton BL5 3NA",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.sb-massage.co.uk/",
+    "bookingUrl": "https://www.fresha.com/providers/e63u3ge1",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1204 326520",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sb-massage.co.uk/",
+      "https://www.instagram.com/sbsportsmassage"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.565578,
+    "lng": -2.544855,
+    "facebook": "https://www.facebook.com/SBMassage",
+    "embed": false
+  },
+  {
+    "id": "orchid-thai-massage-bolton",
+    "name": "Orchid Thai Massage",
+    "area": "bolton",
+    "address": "First Floor, 65 Castle Street, Bolton BL2 1AD",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.thaimassagebolton.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7784 987858",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Thai Oil Massage 60 minutes",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Traditional Massage 60 minutes",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Sports Massage 60 minutes",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thaimassagebolton.co.uk/",
+    "sourceUrls": [
+      "https://www.thaimassagebolton.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.578152,
+    "lng": -2.417281,
+    "facebook": "https://www.facebook.com/422642107595068"
+  },
+  {
+    "id": "the-brow-rehab-bolton",
+    "name": "The Brow Rehab",
+    "area": "bolton",
+    "address": "133 High Street, Bolton BL3 1LX",
+    "services": [
+      "hairdressers",
+      "beauty-salons"
+    ],
+    "website": "https://www.thebrowrehab.com/",
+    "bookingUrl": "https://www.fresha.com/book-now/the-brow-rehab-jehcbcsu/all-offer?share=true&pId=2692621",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7956 788403",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thebrowrehab.com/",
+      "https://www.instagram.com/thebrowrehabbolton_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.561371,
+    "lng": -2.368306,
+    "facebook": "https://www.facebook.com/100728558175197",
+    "embed": false
+  },
+  {
+    "id": "house-of-justine-at-no-24-microblading-and-semi-pe-bolton",
+    "name": "House of Justine at no 24 Microblading and semi permanent make up",
+    "area": "bolton",
+    "address": "24 Chorley New Road, Bolton BL1 4AP",
+    "services": [
+      "massage"
+    ],
+    "website": "https://houseofjustineatno24.co.uk/home/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1204 849300",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://houseofjustineatno24.co.uk/home/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.582194,
+    "lng": -2.442941,
+    "approx": true,
+    "facebook": "https://www.facebook.com/justinespmu"
+  }
+]

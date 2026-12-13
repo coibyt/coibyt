@@ -1,0 +1,1460 @@
+[
+  {
+    "id": "leonard-barbers-bournemouth",
+    "name": "Leonard Barbers",
+    "area": "bournemouth",
+    "address": "180 Tuckton Road, Bournemouth BH6 3AA",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.leonardbarbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7593 786981",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.leonardbarbers.co.uk/",
+      "https://www.instagram.com/leonardbarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.728359,
+    "lng": -1.792153,
+    "facebook": "https://www.facebook.com/leonardbarbers"
+  },
+  {
+    "id": "brawling-barbers-bournemouth",
+    "name": "Brawling Barbers",
+    "area": "bournemouth",
+    "address": "298 Wallisdown Road, Bournemouth BH11 8PN",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.thebrawlingbarbers.co.uk/",
+    "bookingUrl": "https://nearcut.com",
+    "bookingPlatform": "nearcut",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thebrawlingbarbers.co.uk/",
+      "https://www.instagram.com/brawlingbarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.746773,
+    "lng": -1.911782,
+    "facebook": "https://www.facebook.com/The-Brawling-Barbers-241588429589046",
+    "embed": false
+  },
+  {
+    "id": "razorhead-barbers-bournemouth",
+    "name": "Razorhead Barbers",
+    "area": "bournemouth",
+    "address": "264 Old Christchurch Road, Bournemouth BH1 1PF",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.razorheadbarbers.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1202 291332",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.razorheadbarbers.com/",
+      "https://www.instagram.com/razorheadbournemouth"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.722206,
+    "lng": -1.868203,
+    "facebook": "https://www.facebook.com/TheRazorheadBarbers"
+  },
+  {
+    "id": "true-gents-barbers-bournemouth",
+    "name": "True Gents Barbers",
+    "area": "bournemouth",
+    "address": "26 The Triangle, Bournemouth BH2 5SE",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.truegentsbarbers.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7714 195974",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Skinfade",
+        "amount": 18,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://truegentsbarbers.com/",
+    "sourceUrls": [
+      "https://truegentsbarbers.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.720181,
+    "lng": -1.884453,
+    "facebook": "https://www.facebook.com/1614095805475528"
+  },
+  {
+    "id": "blades-bournemouth",
+    "name": "Blades",
+    "area": "bournemouth",
+    "address": "22 Fulwood Avenue, Bournemouth BH11 9NJ",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.bladesofbearwood.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1202 900686",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Mens Cut",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin or Tapper Fade",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Clipper Cut",
+        "amount": 12,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.bladesofBearwood.co.uk/",
+    "sourceUrls": [
+      "https://www.bladesofBearwood.co.uk/",
+      "https://www.instagram.com/bladesbarbershops"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.76746,
+    "lng": -1.923092,
+    "facebook": "https://www.facebook.com/blades2barbershop"
+  },
+  {
+    "id": "fade-bournemouth",
+    "name": "FADE Bournemouth",
+    "area": "bournemouth",
+    "address": "2, Royal London House, Bournemouth BH8 8AA",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://fadebarbershops.co.uk/",
+    "bookingUrl": "https://booksy.com/en-gb/19766_fade-bournemouth_barber_1029122_bournemouth",
+    "bookingPlatform": "booksy",
+    "phone": "+44 1202 295042",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircut",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Clipper Cut (One Length)",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://fadebarbershops.co.uk/price-list",
+    "sourceUrls": [
+      "https://fadebarbershops.co.uk/",
+      "https://www.instagram.com/fadebarbershops"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.72224,
+    "lng": -1.865961,
+    "facebook": "https://www.facebook.com/fadebarbershops",
+    "embed": false
+  },
+  {
+    "id": "v-design-salon-bournemouth",
+    "name": "V Design Salon",
+    "area": "bournemouth",
+    "address": "Bourne Avenue, Bournemouth BH2 6DP",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.vdesignsalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1202 554019",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & finish",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow dry",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet cut",
+        "amount": 39,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://vdesignsalon.co.uk/",
+    "sourceUrls": [
+      "https://vdesignsalon.co.uk/",
+      "https://www.instagram.com/vdesignsalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.721127,
+    "lng": -1.880422,
+    "facebook": "https://www.facebook.com/vdesignsalon"
+  },
+  {
+    "id": "stone-hair-salon-bournemouth",
+    "name": "Stone Hair Salon",
+    "area": "bournemouth",
+    "address": "861 Wimborne Road, Bournemouth BH9 2BG",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://www.stone-hair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1202 538899",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and Finish",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Partial Highlights",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.stone-hair.co.uk/prices/",
+    "sourceUrls": [
+      "https://www.stone-hair.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.752865,
+    "lng": -1.87594,
+    "facebook": "https://www.facebook.com/stonehairdesign"
+  },
+  {
+    "id": "you-hair-design-bournemouth",
+    "name": "You Hair Design",
+    "area": "bournemouth",
+    "address": "294 Charminster Road, Bournemouth BH8 9RT",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.youhairdesign.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=eb0e196e-158c-4f63-8ceb-127f2925c2a3&tab=contact",
+    "bookingPlatform": "other",
+    "phone": "+44 1202 524068",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish (1 hour)",
+        "amount": 48.95,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle / Long Hair* (1:15 hour)",
+        "amount": 55.95,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash & Cut (45 mins)",
+        "amount": 40.95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.youhairdesign.co.uk/prices-2/",
+    "sourceUrls": [
+      "https://www.youhairdesign.co.uk/",
+      "https://www.instagram.com/you_hairdesign"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.740658,
+    "lng": -1.863358,
+    "facebook": "https://www.facebook.com/227705010648813",
+    "embed": false
+  },
+  {
+    "id": "redrooms-hair-salon-bournemouth",
+    "name": "Redrooms Hair Salon",
+    "area": "bournemouth",
+    "address": "177 Charminster Road, Bournemouth BH8 9QQ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.redroomshair.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1202 523944",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Style",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 22,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Colour",
+        "amount": 25,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.redroomshair.com/male-services/",
+    "sourceUrls": [
+      "https://www.redroomshair.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.737167,
+    "lng": -1.86462,
+    "facebook": "https://www.facebook.com/Redrooms-Hair-Salon-363520970325476"
+  },
+  {
+    "id": "redlocks-bournemouth",
+    "name": "Redlocks",
+    "area": "bournemouth",
+    "address": "44 Kinson Road, Bournemouth BH10 4AL",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.redlockshair.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/redlocks-hair-and-beauty-r1l0jjjv/all-offer?pId=19758",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1202 514437",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.redlockshair.co.uk/",
+      "https://www.instagram.com/redlocks_hair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.748989,
+    "lng": -1.908271,
+    "facebook": "https://www.facebook.com/redlockshairandbeauty",
+    "embed": false
+  },
+  {
+    "id": "hairworx-bournemouth",
+    "name": "Hairworx",
+    "area": "bournemouth",
+    "address": "128 Tuckton Road, Bournemouth BH6 3JX",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.hair-worx.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1202 420033",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry (Long Hair)",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry (Short Hair)",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut & Rough Dry",
+        "amount": 40,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://hair-worx.co.uk/price-list/",
+    "sourceUrls": [
+      "https://hair-worx.co.uk/",
+      "https://www.instagram.com/hairworx128"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.728451,
+    "lng": -1.794674,
+    "facebook": "https://www.facebook.com/Hairworx128"
+  },
+  {
+    "id": "mane-hair-salon-bournemouth",
+    "name": "Mane Hair Salon",
+    "area": "bournemouth",
+    "address": "167 Tuckton Road, Bournemouth BH6 3LA",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://www.manehairsalon.com/",
+    "bookingUrl": "https://manehairsalon.square.site/",
+    "bookingPlatform": "square",
+    "phone": "+44 7732 892205",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.manehairsalon.com/",
+      "https://www.instagram.com/manehairsalonbournemouth"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.728539,
+    "lng": -1.792632,
+    "facebook": "https://www.facebook.com/manehairsalonbournemouth",
+    "embed": true
+  },
+  {
+    "id": "cwd-hair-beauty-and-education-bournemouth",
+    "name": "CWD Hair, Beauty and Education",
+    "area": "bournemouth",
+    "address": "115 Poole Road, Bournemouth BH4 9BG",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://cwdhairbeauty.com/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=d18726ab-f78b-4687-a07c-7d2cd8582fea&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1202 131415",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full Set",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.cwdhairbeauty.com/services-2",
+    "sourceUrls": [
+      "https://www.cwdhairbeauty.com/",
+      "https://www.instagram.com/cwd_hairdesign"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.723469,
+    "lng": -1.905004,
+    "facebook": "https://www.facebook.com/CWDHAIRDESIGN",
+    "embed": false
+  },
+  {
+    "id": "beauty-in-mind-bournemouth",
+    "name": "Beauty In Mind",
+    "area": "bournemouth",
+    "address": "61d Seamoor Road, Bournemouth BH4 9AE",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.beautyinmind.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1202 983978",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Aromatic Facial - 1 hour",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Hydra Lift Collagen Facial - 1 hour",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Intense Lifting Facials - 1 hour 15 minutes",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautyinmind.co.uk/facials",
+    "sourceUrls": [
+      "https://www.beautyinmind.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.722565,
+    "lng": -1.904078,
+    "facebook": "https://www.facebook.com/BeautyInMindUK"
+  },
+  {
+    "id": "inipi-beauty-bournemouth",
+    "name": "Inipi Beauty",
+    "area": "bournemouth",
+    "address": "1078 Christchurch Road, Bournemouth BH7 6DS",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.inipi.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7353 099845",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Natural Spa Facial",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Manicure",
+        "amount": 29,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.inipi.co.uk/price-list",
+    "sourceUrls": [
+      "https://www.inipi.co.uk/",
+      "https://www.instagram.com/squarespace"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.734051,
+    "lng": -1.818283
+  },
+  {
+    "id": "personally-you-bournemouth",
+    "name": "Personally You",
+    "area": "bournemouth",
+    "address": "164 West Way, Bournemouth BH9 3DY",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.personallyyou.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7789 432956",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://personallyyou.co.uk/",
+      "https://www.instagram.com/lucy_personallyyou"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.756729,
+    "lng": -1.864802,
+    "facebook": "https://www.facebook.com/personallyyoumedicalcosmetics"
+  },
+  {
+    "id": "oceana-day-spa-bournemouth",
+    "name": "Oceana Day Spa",
+    "area": "bournemouth",
+    "address": "Oceana Day Spa, 32 E Overcliff Drive, Bournemouth BH1 3AQ",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.oceanadayspa.co.uk/",
+    "bookingUrl": "https://bookings.gettimely.com/oceanadayspa1/bb/book",
+    "bookingPlatform": "timely",
+    "phone": "+44 1202 208666",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Oceana Signature Facial 55 mins",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://oceanadayspa.co.uk/facials/",
+    "sourceUrls": [
+      "https://oceanadayspa.co.uk/",
+      "https://www.instagram.com/oceanadayspa"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.719322,
+    "lng": -1.860062,
+    "facebook": "https://www.facebook.com/OceanaDaySpaBournemouth",
+    "embed": true
+  },
+  {
+    "id": "beautiful-bodies-bournemouth",
+    "name": "Beautiful Bodies",
+    "area": "bournemouth",
+    "address": "85 Poole Road, Bournemouth BH4 9BB",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "hairdressers",
+      "massage"
+    ],
+    "website": "https://www.beautifulbodieswestbourne.com/",
+    "bookingUrl": "https://www.fresha.com/book-now/beautiful-bodies-w4sswpfz/services?lid=702877&pld=660025",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1202 751777",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Dry Cut",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Re-style",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut and blow dry short hair",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautifulbodieswestbourne.com/hair.html",
+    "sourceUrls": [
+      "https://www.beautifulbodieswestbourne.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.723072,
+    "lng": -1.903422,
+    "facebook": "https://www.facebook.com/beautifulbodieswestbourne",
+    "embed": false
+  },
+  {
+    "id": "essence-bournemouth",
+    "name": "Essence",
+    "area": "bournemouth",
+    "address": "333 Columbia Road, Bournemouth BH10 4EQ",
+    "services": [
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.essence-salon.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1202 525010",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Sea Spa Magic Facial 30 Minutes",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Sea Spa Magic Facial 60 Minutes",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplane Facial 60 Minutes",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.essence-salon.net/menus",
+    "sourceUrls": [
+      "https://www.essence-salon.net/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.752815,
+    "lng": -1.90466,
+    "facebook": "https://www.facebook.com/EssenceBeautyBar"
+  },
+  {
+    "id": "hula-beauty-bournemouth",
+    "name": "Hula Beauty",
+    "area": "bournemouth",
+    "address": "1142 Christchurch Road, Bournemouth BH7 6DY",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "https://www.hulabeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1202 986790",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hulabeauty.co.uk/",
+      "https://www.instagram.com/hula_beauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.734993,
+    "lng": -1.816143,
+    "facebook": "https://www.facebook.com/HulaBeautyRoom"
+  },
+  {
+    "id": "tips-n-toes-bournemouth",
+    "name": "Tips 'n' Toes",
+    "area": "bournemouth",
+    "address": "394 Holdenhurst Road, Bournemouth BH8 8BL",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.tipsntoesbyjemma.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7971 746357",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.tipsntoesbyjemma.com/",
+      "https://www.instagram.com/tipsntoesbyjemmax"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.732773,
+    "lng": -1.850073,
+    "facebook": "https://www.facebook.com/tipsntoesbyjemma"
+  },
+  {
+    "id": "bluewater-spa-bournemouth",
+    "name": "Bluewater Spa",
+    "area": "bournemouth",
+    "address": "30 W Hill Road, W Cliff Road, Bournemouth BH2 5PH",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.theconnaught.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1202 298020",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.theconnaught.co.uk/",
+      "https://www.instagram.com/connaught_bournemouth",
+      "https://www.tiktok.com/@connaughtbournemouth"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.717407,
+    "lng": -1.885351,
+    "facebook": "https://www.facebook.com/theconnaughthotel"
+  },
+  {
+    "id": "hi-therapies-beauty-salon-bournemouth",
+    "name": "HI Therapies Beauty Salon",
+    "area": "bournemouth",
+    "address": "49 Charminster Road, Bournemouth BH8 8UE",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.hi-therapies.co.uk/",
+    "bookingUrl": "https://phorest.com/book/salons/hitherapies",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1202 299778",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Bespoke Massage (55min)",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep Tissue Massage (55mins)",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Heat Therapy Massage (55mins)",
+        "amount": 62,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hi-therapies.co.uk/treatment/massage/",
+    "sourceUrls": [
+      "https://www.hi-therapies.co.uk/",
+      "https://www.instagram.com/hitherapies"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.735046,
+    "lng": -1.868209,
+    "facebook": "https://www.facebook.com/hitherapies",
+    "embed": true
+  },
+  {
+    "id": "polished-nails-beauty-boutique-bournemouth",
+    "name": "Polished Nails & Beauty Boutique",
+    "area": "bournemouth",
+    "address": "28 Seamoor Road, Bournemouth BH4 9AS",
+    "services": [
+      "nail-salons",
+      "hairdressers",
+      "beauty-salons"
+    ],
+    "website": "https://www.polishedofwestbourne.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1202 879925",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "New set of Acrylics",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Collagen manicure with polish",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.polishedofwestbourne.com/",
+    "sourceUrls": [
+      "https://www.polishedofwestbourne.com/",
+      "https://www.instagram.com/polished_of_westbourne"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.722126,
+    "lng": -1.903574,
+    "facebook": "https://www.facebook.com/451161838383726"
+  },
+  {
+    "id": "usa-nails-beauty-bournemouth",
+    "name": "Usa Nails & Beauty Bournemouth",
+    "area": "bournemouth",
+    "address": "121 Old Christchurch Road, Bournemouth BH1 1EP",
+    "services": [
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://usanailbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7353 305678",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full Set Acrylic with Shellac 55m",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full Set Gel Extensions with Polish 45m",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full Set Shellac 55m",
+        "amount": 36,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://usanailbeauty.co.uk/booking",
+    "sourceUrls": [
+      "https://usanailbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.722347,
+    "lng": -1.874671
+  },
+  {
+    "id": "five-star-nails-bournemouth",
+    "name": "Five Star Nails",
+    "area": "bournemouth",
+    "address": "3 The Triangle, Bournemouth BH2 5RY",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://fivestarnailsbournemouth.co.uk/",
+    "bookingUrl": "https://appbooking.vdit.co.uk/Beauty/FindService?cid=20220610172221365938",
+    "bookingPlatform": "other",
+    "phone": "+44 7708 138888",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://fivestarnailsbournemouth.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.719902,
+    "lng": -1.885678,
+    "facebook": "https://www.facebook.com/361326107855853",
+    "embed": true
+  },
+  {
+    "id": "bellisima-nails-beauty-bournemouth",
+    "name": "Bellisima NAILS & Beauty",
+    "area": "bournemouth",
+    "address": "182 Tuckton Road, Bournemouth BH6 3AA",
+    "services": [
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "http://www.bellisimanailsandbeauty.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7845 379296",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Overlay with Shellac",
+        "amount": 31.5,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Nailtiques Manicure",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.bellisimanailsandbeauty.uk/nail-enhancement/",
+    "sourceUrls": [
+      "http://www.bellisimanailsandbeauty.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.72839,
+    "lng": -1.792084,
+    "facebook": "https://www.facebook.com/743814212304369"
+  },
+  {
+    "id": "southbourne-nails-spa-bournemouth",
+    "name": "Southbourne Nails & Spa",
+    "area": "bournemouth",
+    "address": "83 Southbourne Grove, Bournemouth BH6 3QX",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://southbournenailsspa.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1202 428113",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full Set",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://southbournenailsspa.co.uk/services",
+    "sourceUrls": [
+      "https://southbournenailsspa.co.uk/",
+      "https://www.instagram.com/southbournenails"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.726086,
+    "lng": -1.813944,
+    "facebook": "https://www.facebook.com/p/Southbourne-Nails-Spa-100063554049971"
+  },
+  {
+    "id": "crystal-nails-boscombe-bournemouth",
+    "name": "Crystal Nails Boscombe",
+    "area": "bournemouth",
+    "address": "539 Christchurch Road, Bournemouth BH1 4AG",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.crystalnailsboscombe.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1202 394499",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Dipping Powder",
+        "amount": 33,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder Gel (OVerlay)",
+        "amount": 33,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder Gel (with tip)",
+        "amount": 37,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.crystalnailsboscombe.co.uk/treatments.html",
+    "sourceUrls": [
+      "https://www.crystalnailsboscombe.co.uk/",
+      "https://www.instagram.com/crystalnails_boscombe"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.725838,
+    "lng": -1.841971,
+    "facebook": "https://www.facebook.com/CrystalNailsBoscombe"
+  },
+  {
+    "id": "mia-nails-bournemouth",
+    "name": "Mia Nails",
+    "area": "bournemouth",
+    "address": "731 Christchurch Road, Bournemouth BH7 6AQ",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://mianailsboscombe.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1202 397666",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mianailsboscombe.co.uk/",
+      "https://www.instagram.com/tsmianails"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.728119,
+    "lng": -1.833319,
+    "facebook": "https://www.facebook.com/p/BV-Nails-100046069796595"
+  },
+  {
+    "id": "nails-at-thecabin-bournemouth",
+    "name": "Nails at TheCabin",
+    "area": "bournemouth",
+    "address": "68 Bennett Road, Bournemouth BH8 8RH",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://theglamroombournemouth.weebly.com/",
+    "bookingUrl": "https://booksy.com/en-gb/77396_nails-at-thecabin_nail-salon_1029122_bournemouth",
+    "bookingPlatform": "booksy",
+    "phone": "+44 7568 140461",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 10,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "CND Shellac Manicure",
+        "amount": 17,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://theglamroombournemouth.weebly.com/price-list.html",
+    "sourceUrls": [
+      "https://theglamroombournemouth.weebly.com/",
+      "https://www.instagram.com/theglamroombournemouth"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.734173,
+    "lng": -1.85767,
+    "facebook": "https://www.facebook.com/theglamroombournemouth",
+    "embed": false
+  },
+  {
+    "id": "kwan-thai-massage-bournemouth",
+    "name": "Kwan Thai Massage",
+    "area": "bournemouth",
+    "address": "758 Wimborne Road, Bournemouth BH9 2DZ",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.kwanthaimassage.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1202 520180",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "1 Hour Thai Massage",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "1 Hour Deep Tissue Massage",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "1 Hour Thai Oil Massage",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kwanthaimassage.co.uk/",
+    "sourceUrls": [
+      "https://www.kwanthaimassage.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.750565,
+    "lng": -1.877338,
+    "facebook": "https://www.facebook.com/kwanmassage.x"
+  },
+  {
+    "id": "dktherapy-bournemouth",
+    "name": "DKTherapy",
+    "area": "bournemouth",
+    "address": "268 Charminster Road, Bournemouth BH8 9RT",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.dkty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7886 005943",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.dkty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.740574,
+    "lng": -1.863467,
+    "facebook": "https://www.facebook.com/111954587005823"
+  },
+  {
+    "id": "baan-thai-massage-and-spa-bournemouth",
+    "name": "Baan Thai Massage And Spa",
+    "area": "bournemouth",
+    "address": "842 Christchurch Road, Bournemouth BH7 6DQ",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.baanthaimassageandspa.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1202 429700",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://baanthaimassageandspa.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.729713,
+    "lng": -1.828542,
+    "facebook": "https://www.facebook.com/pages/category/Massage-Therapist/Baan-Thai-Massage-and-Spa-2100561013522871"
+  },
+  {
+    "id": "soco-therapies-bournemouth",
+    "name": "SoCo Therapies",
+    "area": "bournemouth",
+    "address": "175 Holdenhurst Road, Bournemouth BH8 8DQ",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.socotherapies.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1202 422000",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Swedish Massage 1-hour Massage",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Shiatsu Massage 1-hour Treatment",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.socotherapies.co.uk/prices",
+    "sourceUrls": [
+      "https://www.socotherapies.co.uk/",
+      "https://www.instagram.com/soco_therapies"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.727798,
+    "lng": -1.860838,
+    "facebook": "https://www.facebook.com/SoCoTherapies"
+  },
+  {
+    "id": "wintonlake-massage-bournemouth",
+    "name": "Wintonlake Massage",
+    "area": "bournemouth",
+    "address": "403 Wimborne Road, Bournemouth BH9 2AJ",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.wintonlakemassage.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7951 823899",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.wintonlakemassage.co.uk/",
+      "https://www.instagram.com/wintonlakemassage"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.7425,
+    "lng": -1.878893,
+    "facebook": "https://www.facebook.com/WintonlakeMassage"
+  },
+  {
+    "id": "bespoke-thai-massage-by-saipin-bournemouth",
+    "name": "Bespoke Thai Massage By Saipin",
+    "area": "bournemouth",
+    "address": "30 Tuckton Road, Bournemouth BH6 3HS",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.bespokethai.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7722 279674",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.bespokethai.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.725929,
+    "lng": -1.800154
+  },
+  {
+    "id": "intulo-health-sports-remedial-massage-bournemouth",
+    "name": "Intulo Health Sports & Remedial Massage",
+    "area": "bournemouth",
+    "address": "Shelley Manor Medical Centre First Floor Private Clinic Beechwood Avenue Boscombe, Bournemouth BH5 1LX",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.intulohealth.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7789 810752",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.intulohealth.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.724075,
+    "lng": -1.832795,
+    "facebook": "https://www.facebook.com/IntuloHealth"
+  },
+  {
+    "id": "soothing-soles-reflexology-bournemouth",
+    "name": "Soothing Soles Reflexology",
+    "area": "bournemouth",
+    "address": "373 Castle Lane, Bournemouth BH8 9TH",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.soothingsolesreflexology.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7756 186685",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://soothingsolesreflexology.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.751797,
+    "lng": -1.84998
+  },
+  {
+    "id": "mind-and-soul-massage-bournemouth",
+    "name": "Mind And Soul Massage",
+    "area": "bournemouth",
+    "address": "549 Charminster Road, Bournemouth BH8 9RF",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.mindnsoulmassage.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7818 467010",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "THAI OIL MASSAGE 30 min",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.mindnsoulmassage.uk/",
+    "sourceUrls": [
+      "https://www.mindnsoulmassage.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.749573,
+    "lng": -1.86084,
+    "facebook": "https://www.facebook.com/people/Mind-and-Soul-Massage/100070067615057"
+  },
+  {
+    "id": "3d-pro-lashes-bournemouth",
+    "name": "3D Pro Lashes",
+    "area": "bournemouth",
+    "address": "328 Wimborne Road, Bournemouth BH9 2HH",
+    "services": [
+      "eyelash-extensions"
+    ],
+    "website": "https://www.3dprolashes.com/",
+    "bookingUrl": "https://www.fresha.com/providers/3d-pro-lashes-ltd-m3nbjz61?pId=7341",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1202 907897",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://3dprolashes.com/",
+      "https://www.instagram.com/3dprolashes"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.740261,
+    "lng": -1.879462,
+    "facebook": "https://www.facebook.com/3dproservices",
+    "embed": false
+  },
+  {
+    "id": "tb-lashes-and-beauty-bournemouth",
+    "name": "TB Lashes and Beauty",
+    "area": "bournemouth",
+    "address": "875 Wimborne Road, Bournemouth BH9 2BJ",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.tblashesandbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7865 696333",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.tblashesandbeauty.com/",
+      "https://www.instagram.com/tblashesandbrowbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.753174,
+    "lng": -1.875741,
+    "facebook": "https://www.facebook.com/tblashesandbeauty"
+  },
+  {
+    "id": "pro-studio-lashes-and-brows-bournemouth",
+    "name": "Pro Studio Lashes And Brows",
+    "area": "bournemouth",
+    "address": "856 Wimborne Road, Bournemouth BH9 2DS",
+    "services": [
+      "eyelash-extensions",
+      "nail-salons",
+      "hairdressers",
+      "beauty-salons"
+    ],
+    "website": "https://prostudio.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7514 231920",
+    "prices": [
+      {
+        "service": "eyelash-extensions",
+        "label": "Hybrid full setClassic and volume combined 2h",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Volume full setLightweight fan-shaped lashes 2h",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "UV LED classic set 2h",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full set · 1h 40",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://prostudio.uk/",
+    "sourceUrls": [
+      "https://prostudio.uk/",
+      "https://www.instagram.com/prostudio_lash_brows"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.752491,
+    "lng": -1.876454
+  },
+  {
+    "id": "caroline-permanent-makeup-bournemouth",
+    "name": "Caroline Permanent Makeup",
+    "area": "bournemouth",
+    "address": "1120 Christchurch Road, Bournemouth BH7 6DT",
+    "services": [
+      "makeup-artists",
+      "beauty-salons"
+    ],
+    "website": "http://carolinepermanentmakeup.com/",
+    "bookingUrl": "https://ovatu.com/sites/blush-beauty-lounge/11427",
+    "bookingPlatform": "ovatu",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://carolinepermanentmakeup.com/",
+      "https://www.instagram.com/the.nano.eyebrows",
+      "https://www.tiktok.com/@blushpmu"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.73457,
+    "lng": -1.81685,
+    "facebook": "https://www.facebook.com/BlushTheNanoEyebrows",
+    "embed": true
+  }
+]

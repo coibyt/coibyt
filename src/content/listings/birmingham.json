@@ -1,0 +1,1948 @@
+[
+  {
+    "id": "active-clinics-birmingham",
+    "name": "Active Clinics",
+    "area": "birmingham",
+    "address": "273 Hagley Road, Birmingham B16 9NB",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.activeclinics.co.uk/",
+    "bookingUrl": "https://www.fresha.com/a/active-clinic-hagley-road-birmingham-birmingham-273-hagley-road-aq5nzkd2/booking?menu=true&share=true&pId=23739&dppub=true",
+    "bookingPlatform": "fresha",
+    "phone": "+44 121 455 6529",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://activeclinics.co.uk/",
+      "https://www.instagram.com/activeclinicsuk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.471909,
+    "lng": -1.946196,
+    "facebook": "https://www.facebook.com/ActiveClinicsUK",
+    "embed": false
+  },
+  {
+    "id": "hemaxi-beauty-birmingham",
+    "name": "Hemaxi Beauty",
+    "area": "birmingham",
+    "address": "802-804 Stratford Road, Birmingham B11 4BS",
+    "services": [
+      "beauty-salons",
+      "hairdressers"
+    ],
+    "website": "https://www.hemaxibeauty.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=a6ce789b-0bb7-4bcf-9aed-e",
+    "bookingPlatform": "other",
+    "phone": "+44 7811 364671",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Eve Taylor Steam Facials",
+        "amount": 29.6,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash, Cut & Blow Dry",
+        "amount": 24,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Roots Hair Colour",
+        "amount": 28,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.hemaxibeauty.co.uk/",
+    "sourceUrls": [
+      "https://www.hemaxibeauty.co.uk/",
+      "https://www.instagram.com/hemaxibeautysparkhill"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.44569,
+    "lng": -1.859288,
+    "facebook": "https://www.facebook.com/hemaxihairandbeauty",
+    "embed": false
+  },
+  {
+    "id": "jdaw-birmingham",
+    "name": "Jdaw",
+    "area": "birmingham",
+    "address": "1067 Yardley Wood Road, Birmingham B14 4BN",
+    "services": [
+      "hairdressers",
+      "beauty-salons"
+    ],
+    "website": "https://www.jdawsalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 121 474 4761",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Dry Cut",
+        "amount": 26.5,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Dry Cut & Straighten",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blowdry",
+        "amount": 51.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.jdawsalon.co.uk/hair/cut-me/",
+    "sourceUrls": [
+      "https://www.jdawsalon.co.uk/",
+      "https://www.instagram.com/jdawsalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.413857,
+    "lng": -1.870422,
+    "facebook": "https://www.facebook.com/Jdawsalon"
+  },
+  {
+    "id": "on-point-salon-birmingham",
+    "name": "On Point Salon",
+    "area": "birmingham",
+    "address": "58 Chester Street, Birmingham B6 4BE",
+    "services": [
+      "hairdressers",
+      "nail-salons"
+    ],
+    "website": "https://www.anchorpoint.uk/onpoint",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 121 594 0649",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish",
+        "amount": 33.5,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 39.9,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 19.9,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://anchorpoint.uk/onpoint",
+    "sourceUrls": [
+      "https://anchorpoint.uk/onpoint",
+      "https://www.instagram.com/anchorpointuk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.493793,
+    "lng": -1.885012,
+    "facebook": "https://www.facebook.com/anchorpointuk"
+  },
+  {
+    "id": "aria-beauty-salon-birmingham",
+    "name": "Aria Beauty Salon",
+    "area": "birmingham",
+    "address": "30 Manor Park Road, Birmingham B36 0DJ",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.the-essentials.co.uk",
+    "bookingUrl": "https://www.phorest.com/salon/theessentials",
+    "bookingPlatform": "phorest",
+    "phone": "+44 121 749 7000",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Full Body Massage (55 Mins)",
+        "amount": 70,
+        "from": true
+      },
+      {
+        "service": "massage",
+        "label": "Deep Tissue Full Body Massage (55 Mins)",
+        "amount": 75,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://the-essentials.co.uk/treatments-prices/body/",
+    "sourceUrls": [
+      "https://the-essentials.co.uk/",
+      "https://www.instagram.com/the.essentials.beauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.504303,
+    "lng": -1.7702,
+    "facebook": "https://www.facebook.com/TheEssentialsBeauty",
+    "embed": true
+  },
+  {
+    "id": "cryotherapy-midlands-birmingham",
+    "name": "Cryotherapy Midlands",
+    "area": "birmingham",
+    "address": "273 Hagley Road, Birmingham B16 9NB",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "http://www.cryotherapymidlands.co.uk/",
+    "bookingUrl": "https://www.fresha.com/a/active-clinic-hagley-road-birmingham-birmingham-273-hagley-road-aq5nzkd2/booking?menu=true&share=true&pId=23739&dppub=true",
+    "bookingPlatform": "fresha",
+    "phone": "+44 121 455 6529",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://activeclinics.co.uk/",
+      "https://www.instagram.com/activeclinicsuk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.471909,
+    "lng": -1.946196,
+    "facebook": "https://www.facebook.com/ActiveClinicsUK",
+    "embed": false
+  },
+  {
+    "id": "rose-skin-clinic-birmingham",
+    "name": "Rose Skin Clinic Birmingham",
+    "area": "birmingham",
+    "address": "1843 Pershore Road, Birmingham B30 3DJ",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.roseskinclinic.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7481 670807",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Basic Facial",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Skin Ceuticles Basic facial",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://roseskinclinic.com/basic-facial/",
+    "sourceUrls": [
+      "https://roseskinclinic.com/",
+      "https://www.instagram.com/roseskinclinic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.416611,
+    "lng": -1.928064,
+    "facebook": "https://www.facebook.com/Rose-Skin-and-Body-Clinic-115519933234102"
+  },
+  {
+    "id": "peaches-beauty-salon-birmingham",
+    "name": "Peaches Beauty Salon",
+    "area": "birmingham",
+    "address": "229 Newton Road, Birmingham B43 6HN",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.peachesbeautysalon.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/peaches-beauty-salon-ptrjs2pe/all-offer?pId=518630",
+    "bookingPlatform": "fresha",
+    "phone": "+44 121 357 0582",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Skin peel",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microneedling",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.peachesbeautysalon.co.uk/treatments",
+    "sourceUrls": [
+      "https://www.peachesbeautysalon.co.uk/",
+      "https://www.instagram.com/peachesbeautysalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.542904,
+    "lng": -1.956379,
+    "facebook": "https://www.facebook.com/pages/category/Beauty-Salon/Peaches-Beauty-Salon-453550962141222",
+    "embed": false
+  },
+  {
+    "id": "greenleaf-treatments-birmingham",
+    "name": "Greenleaf Treatments",
+    "area": "birmingham",
+    "address": "509 Aldridge Road, Birmingham B44 8NA",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "https://www.greenleaftreatments.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 121 439 7500",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Chemical Peel",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Classic Facials",
+        "amount": 28,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Hydro Facial",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 22,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://greenleaftreatments.com/",
+    "sourceUrls": [
+      "https://greenleaftreatments.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.533596,
+    "lng": -1.897206,
+    "facebook": "https://www.facebook.com/444563932364776"
+  },
+  {
+    "id": "skin-nv-birmingham",
+    "name": "Skin Nv",
+    "area": "birmingham",
+    "address": "17c Pitsford Street, Birmingham B18 6LJ",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.skin-nv.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/nsg-beauty-w2b2gb5z/services?lid=71157&share=true&pId=66234",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7394 063322",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Custom Skin Facials",
+        "amount": 48,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Signature Facial",
+        "amount": 58,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.skin-nv.co.uk/",
+    "sourceUrls": [
+      "https://www.skin-nv.co.uk/",
+      "https://www.instagram.com/SKIN.NV",
+      "https://www.tiktok.com/@skin.nv"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.48904,
+    "lng": -1.913527,
+    "embed": false
+  },
+  {
+    "id": "body-phaze-birmingham",
+    "name": "Body Phaze",
+    "area": "birmingham",
+    "address": "Hair By Shervon, 71 Alcester Road South, Birmingham B14 7JG",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "http://body-phaze.com/",
+    "bookingUrl": "https://www.fresha.com/a/body-phaze-laser-hair-removal-birmingham-71-alcester-road-south-skd2o5sk/booking",
+    "bookingPlatform": "fresha",
+    "phone": "+44 121 574 5538",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://body-phaze.com/",
+      "https://www.instagram.com/body_phaze"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.430782,
+    "lng": -1.892626,
+    "facebook": "https://www.facebook.com/Body.Phaze",
+    "embed": false
+  },
+  {
+    "id": "eternal-roop-birmingham",
+    "name": "Eternal Roop",
+    "area": "birmingham",
+    "address": "414 Alum Rock Road, Birmingham B8 3HT",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.eternalroop.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 121 327 6712",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Feathers Cut",
+        "amount": 12,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Re-Style",
+        "amount": 18,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Layered Cut (short hair)",
+        "amount": 18,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure (30 – 40mins)",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Facial (45mins – 1 hour)",
+        "amount": 30,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.eternalroop.com/services/",
+    "sourceUrls": [
+      "https://www.eternalroop.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.488216,
+    "lng": -1.842304,
+    "facebook": "https://www.facebook.com/eternalroop"
+  },
+  {
+    "id": "little-rest-birmingham",
+    "name": "Little Rest",
+    "area": "birmingham",
+    "address": "1 Station Road, Birmingham B14 7SR",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.littlerest.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/little-rest-s9eadvfw/all-offer?pId=351852",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7752 082910",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://littlerest.co.uk/",
+      "https://www.instagram.com/at_littlerest"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.437283,
+    "lng": -1.892953,
+    "facebook": "https://www.facebook.com/atlittlerest",
+    "embed": false
+  },
+  {
+    "id": "re-spa-beauty-birmingham",
+    "name": "Re Spa Beauty",
+    "area": "birmingham",
+    "address": "4C Heathfield Road, Birmingham B14 7DB",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.respabeauty.co.uk/",
+    "bookingUrl": "https://www.phorest.com/salon/respa",
+    "bookingPlatform": "phorest",
+    "phone": "+44 121 694 4145",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.respabeauty.co.uk/",
+      "https://www.instagram.com/respabeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.434494,
+    "lng": -1.891755,
+    "facebook": "https://www.facebook.com/129357870538759",
+    "embed": true
+  },
+  {
+    "id": "browbar-beautisun-birmingham",
+    "name": "Browbar Beautisun",
+    "area": "birmingham",
+    "address": "216 Chinn Brook Road, Birmingham B13 0NE",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://browbarbeautisun.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7542 438270",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Herbal Facial",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Whitening Facial",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Gold Facial",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Hand Nails",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://browbarbeautisun.co.uk/price-list",
+    "sourceUrls": [
+      "https://browbarbeautisun.co.uk/",
+      "https://www.instagram.com/browbar_beautisun"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.420689,
+    "lng": -1.862722,
+    "facebook": "https://www.facebook.com/956411271167769"
+  },
+  {
+    "id": "west-park-beauty-birmingham",
+    "name": "West Park Beauty",
+    "area": "birmingham",
+    "address": "1105 Bristol Rd S, Birmingham B31 2QP",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "http://www.westparkbeauty.com/",
+    "bookingUrl": "https://app.shedul.com/online_bookings/116766/link",
+    "bookingPlatform": "fresha",
+    "phone": "+44 121 679 4457",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Luxury holistic facial",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.westparkbeauty.com/treatments/facials/",
+    "sourceUrls": [
+      "http://Www.westparkbeauty.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.40683,
+    "lng": -1.977263,
+    "facebook": "https://www.facebook.com/434918840269643",
+    "embed": false
+  },
+  {
+    "id": "beu-nails-salon-birmingham",
+    "name": "Beu Nails Salon",
+    "area": "birmingham",
+    "address": "5 Suffolk Street Queensway, Birmingham B1 1LT",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://beunailssalon.co.uk/",
+    "bookingUrl": "https://appbooking.vdit.co.uk/Beauty/FindService?cid=20240618151956931281",
+    "bookingPlatform": "other",
+    "phone": "+44 121 792 8546",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Biab -Builder gel in the bottle",
+        "amount": 34,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Biab extension with one colour",
+        "amount": 39,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 15,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://beunailssalon.co.uk/services",
+    "sourceUrls": [
+      "https://beunailssalon.co.uk/",
+      "https://www.instagram.com/beunailssalon",
+      "https://www.tiktok.com/@beunailssalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.475693,
+    "lng": -1.900439,
+    "embed": true
+  },
+  {
+    "id": "tinas-queen-nails-and-beauty-salon-birmingham",
+    "name": "Tina's Queen Nails And Beauty Salon",
+    "area": "birmingham",
+    "address": "22-24 Timberley Lane, Birmingham B34 7EH",
+    "services": [
+      "nail-salons",
+      "eyelash-extensions",
+      "beauty-salons"
+    ],
+    "website": "https://tinasqueennails.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Nails",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB / Builder Gel",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Lash Extensions",
+        "amount": 40,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://tinasqueennails.co.uk/",
+    "sourceUrls": [
+      "https://tinasqueennails.co.uk/",
+      "https://www.tiktok.com/@TinasQueenNails"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.501293,
+    "lng": -1.77134,
+    "facebook": "https://www.facebook.com/NailSalonAndBeautyServices"
+  },
+  {
+    "id": "cosmos-nail-lounge-birmingham",
+    "name": "Cosmos Nail Lounge",
+    "area": "birmingham",
+    "address": "54 St Mary's Row, Birmingham B13 8JG",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://cosmosnails.co.uk/",
+    "bookingUrl": "https://cosmosnaillounge.setmore.com/",
+    "bookingPlatform": "setmore",
+    "phone": "+44 121 439 6565",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://cosmosnails.co.uk/",
+      "https://www.instagram.com/cosmos_nail_lounge_moseley"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.44595,
+    "lng": -1.886275,
+    "facebook": "https://www.facebook.com/165400434153355",
+    "embed": true
+  },
+  {
+    "id": "kd-nails-birmingham",
+    "name": "KD Nails",
+    "area": "birmingham",
+    "address": "1089A Chester Road, Birmingham B24 0PP",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://kdnails.co.uk/",
+    "bookingUrl": "https://kdnailsbham.setmore.com",
+    "bookingPlatform": "setmore",
+    "phone": "+44 7927 173209",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full set",
+        "amount": 25,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.kdnails.co.uk/services-3",
+    "sourceUrls": [
+      "https://www.kdnails.co.uk/",
+      "https://www.instagram.com/kdnailsbham"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.522438,
+    "lng": -1.805658,
+    "facebook": "https://www.facebook.com/335448056967808",
+    "embed": true
+  },
+  {
+    "id": "colour-nails-beauty-birmingham",
+    "name": "Colour Nails Beauty",
+    "area": "birmingham",
+    "address": "81-83 Bull Street, Birmingham B4 6AB",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://colournails.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 121 233 2879",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "BIAB newset",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure with shellac",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 15,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://colournails.co.uk/",
+    "sourceUrls": [
+      "https://colournails.co.uk/",
+      "https://www.instagram.com/colour_nails_birmingham"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.481327,
+    "lng": -1.895726,
+    "facebook": "https://www.facebook.com/profile.php?id=100093468574620"
+  },
+  {
+    "id": "sunshine-nails-beauty-birmingham",
+    "name": "Sunshine Nails & Beauty",
+    "area": "birmingham",
+    "address": "292 Haunch Lane, Birmingham B13 0QS",
+    "services": [
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://sunshine-nails-kings-heath.web.app/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7916 184833",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full Set Cat Eye 45 mins",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB builder gel Fullset 35 mins",
+        "amount": 33,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://sunshine-nails-kings-heath.web.app/services/",
+    "sourceUrls": [
+      "https://sunshine-nails-kings-heath.web.app/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.421371,
+    "lng": -1.879256,
+    "facebook": "https://www.facebook.com/495589196978455"
+  },
+  {
+    "id": "luxe-visage-birmingham",
+    "name": "Luxe Visage",
+    "area": "birmingham",
+    "address": "12 Sir Benjamin Stone Way, Birmingham B23 5UL",
+    "services": [
+      "eyelash-extensions",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.luxevisage.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7745 221233",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Classic Manicure",
+        "amount": 20,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.luxevisage.co.uk/nails/",
+    "sourceUrls": [
+      "https://www.luxevisage.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.529595,
+    "lng": -1.834928,
+    "approx": true
+  },
+  {
+    "id": "long-nails-beauty-spa-birmingham",
+    "name": "Long Nails Beauty Spa",
+    "area": "birmingham",
+    "address": "943 Alcester Road South, Birmingham B14 5JA",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://longnailsandbeauty.com/",
+    "bookingUrl": "https://appbooking.vdit.co.uk/Beauty/FindService/?cid=2022012612271688243",
+    "bookingPlatform": "other",
+    "phone": "+44 121 792 8876",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://longnailsandbeauty.com/",
+      "https://www.instagram.com/longnailsbeautyspa"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.407021,
+    "lng": -1.887344,
+    "facebook": "https://www.facebook.com/LongNailsBeautySpa",
+    "embed": true
+  },
+  {
+    "id": "celebrity-nail-and-beauty-birmingham",
+    "name": "Celebrity Nail And Beauty",
+    "area": "birmingham",
+    "address": "24 Waterfront Walk, Birmingham B1 1SN",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.celebritythemailbox.co.uk/",
+    "bookingUrl": "https://appbooking.vdit.co.uk/Beauty/FindService/?cid=2025021014561881517",
+    "bookingPlatform": "other",
+    "phone": "+44 7542 551577",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.celebritythemailbox.co.uk/",
+      "https://www.instagram.com/celebrity_themailbox"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.475578,
+    "lng": -1.907711,
+    "facebook": "https://www.facebook.com/profile.php?id=61573964723397",
+    "embed": true
+  },
+  {
+    "id": "cisoria-birmingham",
+    "name": "Cisoria",
+    "area": "birmingham",
+    "address": "15 Vardon Way, Birmingham B38 8YG",
+    "services": [
+      "nail-salons",
+      "hairdressers",
+      "beauty-salons"
+    ],
+    "website": "https://www.cisoria.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 121 458 3896",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel Manicure",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express manicure",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Hydro facial",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://cisoria.co.uk/beauty-therapy/",
+    "sourceUrls": [
+      "https://cisoria.co.uk/",
+      "https://www.instagram.com/cisoria_hair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.401711,
+    "lng": -1.947598,
+    "facebook": "https://www.facebook.com/CisoriaHair"
+  },
+  {
+    "id": "urban-roots-birmingham",
+    "name": "Urban Roots",
+    "area": "birmingham",
+    "address": "6 Lower Temple Street, Birmingham B2 4JD",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.urbanrootshair.com",
+    "bookingUrl": "https://www.phorest.com/salon/urbanroots",
+    "bookingPlatform": "phorest",
+    "phone": "+44 121 643 4747",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Blowdry",
+        "amount": 39,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blowdry",
+        "amount": 54,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.urbanrootshair.com/",
+    "sourceUrls": [
+      "https://www.urbanrootshair.com/",
+      "https://www.instagram.com/urban_roots"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.478844,
+    "lng": -1.899642,
+    "facebook": "https://www.facebook.com/urbanrootsbirmingham",
+    "embed": true
+  },
+  {
+    "id": "tangled-hair-birmingham",
+    "name": "Tangled Hair",
+    "area": "birmingham",
+    "address": "73 Thornbridge Avenue, Birmingham B42 2PW",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.tangledsalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 121 408 5122",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies Blowdry",
+        "amount": 15,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blowdry",
+        "amount": 17.5,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "T-Section",
+        "amount": 20,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.tangledsalon.co.uk/",
+    "sourceUrls": [
+      "https://www.tangledsalon.co.uk/",
+      "https://www.instagram.com/tangledhairltd"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.536076,
+    "lng": -1.906901,
+    "facebook": "https://www.facebook.com/tangledhairltd"
+  },
+  {
+    "id": "julias-scissors-birmingham",
+    "name": "Julias Scissors",
+    "area": "birmingham",
+    "address": "33 York Road, Birmingham B14 7SA",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.juliasscissors.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 121 441 1333",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and Blow Dry",
+        "amount": 41,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Long Hair cut and Blow Dry",
+        "amount": 46,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle cut and Blow Dry",
+        "amount": 48,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.juliasscissors.co.uk/prices/",
+    "sourceUrls": [
+      "https://www.juliasscissors.co.uk/",
+      "https://www.instagram.com/juliasscissors"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.434471,
+    "lng": -1.894389,
+    "facebook": "https://www.facebook.com/juliasscissors.co.uk"
+  },
+  {
+    "id": "stak-hair-studio-birmingham",
+    "name": "Stak Hair Studio",
+    "area": "birmingham",
+    "address": "2260 Coventry Road, Birmingham B26 3JR",
+    "services": [
+      "hairdressers",
+      "beauty-salons"
+    ],
+    "website": "https://stakhairstudio.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7714 869196",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Balayage",
+        "amount": 135,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Colour Change",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full Head Balayage",
+        "amount": 135,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microneedling",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Collagen Facial",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Deep Cleanse Facial",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://stakhairstudio.co.uk/treatments/",
+    "sourceUrls": [
+      "https://stakhairstudio.co.uk/",
+      "https://www.instagram.com/officialstakhairstudio",
+      "https://www.tiktok.com/@stakhairstudio"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.451683,
+    "lng": -1.778571,
+    "facebook": "https://www.facebook.com/stakhairstudiogb"
+  },
+  {
+    "id": "heads-of-coleshill-birmingham",
+    "name": "Heads of Coleshill",
+    "area": "birmingham",
+    "address": "75 High Street, Birmingham B46 3AG",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.headsofcoleshill.com/",
+    "bookingUrl": "https://phorest.com/book/salons/headsofcoleshill",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1675 466040",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash and Blowdry",
+        "amount": 29,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut and Blowdry",
+        "amount": 54,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet cut (no dry)",
+        "amount": 32,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.headsofcoleshill.com/services/",
+    "sourceUrls": [
+      "https://www.headsofcoleshill.com/",
+      "https://www.instagram.com/headsofcoleshill"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.499737,
+    "lng": -1.706957,
+    "facebook": "https://www.facebook.com/headsofcoleshill",
+    "embed": true
+  },
+  {
+    "id": "trew-hair-beauty-birmingham",
+    "name": "Trew Hair & Beauty",
+    "area": "birmingham",
+    "address": "270A Alcester Rd S, Birmingham B14 6EN",
+    "services": [
+      "hairdressers",
+      "barbers",
+      "beauty-salons"
+    ],
+    "website": "https://www.trewhair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 121 444 3625",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & finish",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet cut",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Dry cut",
+        "amount": 19,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Wet cut",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Dry cut",
+        "amount": 19,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://trewhair.co.uk/mens-hairdressers/",
+    "sourceUrls": [
+      "https://trewhair.co.uk/",
+      "https://www.instagram.com/trewhair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.421532,
+    "lng": -1.892299,
+    "facebook": "https://www.facebook.com/TrewHair"
+  },
+  {
+    "id": "sg-hair-birmingham",
+    "name": "SG Hair",
+    "area": "birmingham",
+    "address": "297A Walsall Road, Birmingham B42 1TY",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.sghair.uk/",
+    "bookingUrl": "https://www.vagaro.com/sghair1",
+    "bookingPlatform": "vagaro",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Retouch Colour",
+        "amount": 67.8,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full Head Colour",
+        "amount": 80.4,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.sghair.uk/technical-services/",
+    "sourceUrls": [
+      "https://www.sghair.uk/",
+      "https://www.instagram.com/sghairsalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.526634,
+    "lng": -1.906057,
+    "facebook": "https://www.facebook.com/sghairdressing",
+    "embed": false
+  },
+  {
+    "id": "asraar-hair-and-beauty-centre-birmingham",
+    "name": "Asraar Hair and Beauty Centre",
+    "area": "birmingham",
+    "address": "12 Muntz Street, Birmingham B10 9SN",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage",
+      "makeup-artists"
+    ],
+    "website": "https://www.asraarsalonspa.com/",
+    "bookingUrl": "https://www.fresha.com/book-now/asraar-salon-and-spa-sm8k74gr/all-offer?share=true&pId=3081444",
+    "bookingPlatform": "fresha",
+    "phone": "+44 121 574 7668",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Standard Hydro Facial with LED 60 mins",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Luxury Dermapen Microneedling 1 hour",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep Tissue Massage 60 mins",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aromatherapy Massage 60 mins",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Full Body Swedish Massage 60 mins",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://asraarsalonspa.com/beauty-and-aesthetics",
+    "sourceUrls": [
+      "https://asraarsalonspa.com/",
+      "https://www.instagram.com/asraarsalonandspa",
+      "https://www.tiktok.com/@asraarsalon.spa"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.469841,
+    "lng": -1.857653,
+    "facebook": "https://www.facebook.com/p/Asraar-Hair-and-Beauty-Centre-100063856950627",
+    "embed": false
+  },
+  {
+    "id": "spring-curly-hair-salon-birmingham",
+    "name": "Spring Curly Hair Salon",
+    "area": "birmingham",
+    "address": "18 Caroline Street, Birmingham B3 1TR",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.springisinthehair.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 121 236 5598",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Curl by Curl® Cut and Finish",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Spring Roots – Full Root Cover",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Spring T-Section Highlights",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://springisinthehair.com/services/",
+    "sourceUrls": [
+      "https://springisinthehair.com/",
+      "https://www.instagram.com/springisinthehair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.486469,
+    "lng": -1.908024,
+    "facebook": "https://www.facebook.com/springisinthehair"
+  },
+  {
+    "id": "jds-hair-studio-birmingham",
+    "name": "JDs hair studio",
+    "area": "birmingham",
+    "address": "187 Turnberry Road, Birmingham B42 2HS",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://jdhairstudio.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 121 357 0957",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Shellac Nails",
+        "amount": 17,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.jdhairstudio.co.uk/beauty",
+    "sourceUrls": [
+      "https://www.jdhairstudio.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.542377,
+    "lng": -1.916899,
+    "facebook": "https://www.facebook.com/jdshairstudio"
+  },
+  {
+    "id": "merluza-hair-and-beauty-birmingham",
+    "name": "Merluza Hair and Beauty",
+    "area": "birmingham",
+    "address": "1571 Stratford Road, Birmingham B28 9JA",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "eyelash-extensions",
+      "barbers",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://merluzahairandbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 121 608 2030",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry",
+        "amount": 67,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle Cut & Blow Dry",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Classic Blow Dry",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB or Gel Manicure",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Classic Manicure",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Nails: Full Set",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Men's Haircut",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Gents Skin Fade",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Bespoke Facial",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Purifying Facial",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Revitalising Facial",
+        "amount": 70,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.merluzahairandbeauty.co.uk/pricing-services",
+    "sourceUrls": [
+      "https://www.merluzahairandbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.421013,
+    "lng": -1.835506,
+    "facebook": "https://www.facebook.com/335698959818707"
+  },
+  {
+    "id": "phase-2-premier-salon-birmingham",
+    "name": "Phase 2 Premier Salon",
+    "area": "birmingham",
+    "address": "691 Bristol Rd S, Birmingham B31 2JT",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.phase2hair.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 121 475 4329",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cleanse, Cut ‘n’ Blow Dry/Finish",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut /Dry Cut",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cleanse, Blow Dry/Finish",
+        "amount": 29,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.phase2hair.com/hairdressing2024",
+    "sourceUrls": [
+      "https://www.phase2hair.com/",
+      "https://www.instagram.com/phase2hair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.417313,
+    "lng": -1.968686,
+    "facebook": "https://www.facebook.com/137520546275935"
+  },
+  {
+    "id": "sk-hair-studio-birmingham",
+    "name": "Sk Hair Studio",
+    "area": "birmingham",
+    "address": "70 Hurst Street, Birmingham B5 4TD",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.skhairstudiobirmingham.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 121 622 6288",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Coloring",
+        "amount": 80,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.skhairstudiobirmingham.com/",
+    "sourceUrls": [
+      "https://www.skhairstudiobirmingham.com/",
+      "https://www.instagram.com/sk_hair_studio_birmingham"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.474773,
+    "lng": -1.89695,
+    "facebook": "https://www.facebook.com/profile.php?id=100049319846736"
+  },
+  {
+    "id": "mek-hair-studio-birmingham",
+    "name": "MEK Hair Studio",
+    "area": "birmingham",
+    "address": "39 Station Road, Birmingham B37 7AB",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://bymek.com/",
+    "bookingUrl": "https://www.fresha.com/a/mek-hair-studio-marston-green-39-station-road-2ozrnmoe/booking",
+    "bookingPlatform": "fresha",
+    "phone": "+44 121 779 2743",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bymek.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.467445,
+    "lng": -1.752489,
+    "facebook": "https://www.facebook.com/MEK-Hair-Studio-100370185313333",
+    "embed": false
+  },
+  {
+    "id": "blacc-and-blond-birmingham",
+    "name": "Blacc And Blond",
+    "area": "birmingham",
+    "address": "17 Lionel Street, Birmingham B3 1AQ",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.blaccandblond.com/",
+    "bookingUrl": "https://www.fresha.com/providers/blacc-blond-lf0ijwas?pId=350144",
+    "bookingPlatform": "fresha",
+    "phone": "+44 121 439 6430",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.blaccandblond.com/",
+      "https://www.instagram.com/blaccandblond"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.484871,
+    "lng": -1.902604,
+    "embed": false
+  },
+  {
+    "id": "the-finery-barbers-birmingham",
+    "name": "The Finery Barbers",
+    "area": "birmingham",
+    "address": "31 Raddlebarn Road, Birmingham B29 6HH",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.thefinerybarbers.com/",
+    "bookingUrl": "https://booksy.com/en-gb/118403_the-finery-barbers-warwick_barber_1298065_coventry",
+    "bookingPlatform": "booksy",
+    "phone": "+44 121 472 4840",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thefinerybarbers.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.43726,
+    "lng": -1.929214,
+    "facebook": "https://www.facebook.com/TheFineryBarbers",
+    "embed": false
+  },
+  {
+    "id": "the-barber-house-birmingham",
+    "name": "The Barber House",
+    "area": "birmingham",
+    "address": "14 Waterloo Street, Birmingham B2 5TX",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.thebarberhousebirmingham.co.uk",
+    "bookingUrl": "https://booksy.com/en-gb/32472_the-barber-house_barber-shop_1276035_birmingham",
+    "bookingPlatform": "booksy",
+    "phone": "+44 121 236 7507",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thebarberhousebirmingham.co.uk/",
+      "https://www.instagram.com/thebarberhouse_birmingham"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.479965,
+    "lng": -1.901223,
+    "facebook": "https://www.facebook.com/thebarberhouse102",
+    "embed": false
+  },
+  {
+    "id": "balla-barbers-birmingham",
+    "name": "Balla Barbers",
+    "area": "birmingham",
+    "address": "7 St Mary's Row, Birmingham B13 8HW",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://ballabarbers.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 121 249 0941",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 16,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Dry Cut",
+        "amount": 17,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://ballabarbers.com/",
+    "sourceUrls": [
+      "https://ballabarbers.com/",
+      "https://www.instagram.com/ballabarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.44696,
+    "lng": -1.887862,
+    "facebook": "https://www.facebook.com/ballabarbers"
+  },
+  {
+    "id": "the-barber-the-barista-birmingham",
+    "name": "The Barber & The Barista",
+    "area": "birmingham",
+    "address": "1516 Stratford Road, Birmingham B28 9ET",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://robinhoodbarbers.schedulista.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7307 670817",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Zero Skin Fade",
+        "amount": 17.5,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Adult Cut / Standard Fade",
+        "amount": 16.5,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Crew Cut",
+        "amount": 11.5,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://robinhoodbarbers.schedulista.com:443/",
+    "sourceUrls": [
+      "https://robinhoodbarbers.schedulista.com:443/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.421509,
+    "lng": -1.835259,
+    "facebook": "https://www.facebook.com/102771638643481"
+  },
+  {
+    "id": "barber-therapy-birmingham",
+    "name": "Barber Therapy",
+    "area": "birmingham",
+    "address": "Unit 4b, 58 Spencer Street, Birmingham B18 6DS",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.barbertherapy.co.uk/",
+    "bookingUrl": "https://booksy.com/en-gb/41687_barber-therapy_barber-shop_1276035_birmingham",
+    "bookingPlatform": "booksy",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.barbertherapy.co.uk/",
+      "https://www.instagram.com/barbertherapy.co.uk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.488556,
+    "lng": -1.910904,
+    "facebook": "https://www.facebook.com/barbertherapyuk",
+    "embed": false
+  },
+  {
+    "id": "stay-faded-birmingham",
+    "name": "Stay Faded",
+    "area": "birmingham",
+    "address": "118 Poplar Road, Birmingham B66 4AP",
+    "services": [
+      "barbers",
+      "hairdressers"
+    ],
+    "website": "https://stayfaded-2.ueniweb.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 121 238 4889",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "MEN'S HAIRDRESSING - Men's Haircut",
+        "amount": 10,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://stayfaded-2.ueniweb.com/",
+    "sourceUrls": [
+      "https://stayfaded-2.ueniweb.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.473137,
+    "lng": -1.968112,
+    "facebook": "https://www.facebook.com/settings"
+  },
+  {
+    "id": "mankind-barbershop-birmingham",
+    "name": "Mankind Barbershop",
+    "area": "birmingham",
+    "address": "31 Poplar Road, Birmingham B14 7AA",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://mankindbarbers.co.uk/",
+    "bookingUrl": "https://booksy.com/en-gb/dl/show-business/40726",
+    "bookingPlatform": "booksy",
+    "phone": null,
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Gents dry cut",
+        "amount": 19,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin fades",
+        "amount": 22,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mankindbarbers.co.uk/",
+    "sourceUrls": [
+      "https://mankindbarbers.co.uk/",
+      "https://www.instagram.com/mankindbarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.436241,
+    "lng": -1.891239,
+    "facebook": "https://www.facebook.com/mankindbarbers",
+    "embed": false
+  },
+  {
+    "id": "maniac-barbers-birmingham",
+    "name": "Maniac Barbers",
+    "area": "birmingham",
+    "address": "57 High Street, Birmingham B4 7SY",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://alibarberscom.wordpress.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircut",
+        "amount": 10,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://alibarberscom.wordpress.com/2016/09/09/eid-trims/",
+    "sourceUrls": [
+      "https://alibarberscom.wordpress.com/",
+      "https://www.instagram.com/ali_barbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.480118,
+    "lng": -1.894099,
+    "facebook": "https://www.facebook.com/alibarbers1"
+  },
+  {
+    "id": "888-thai-massage-therapy-birmingham",
+    "name": "888 Thai Massage Therapy",
+    "area": "birmingham",
+    "address": "Unit-2 At, 128 Morville Street, Birmingham B16 8FJ",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.888thaimassage.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 121 455 0088",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Thai Oil Massage 60 Minutes",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://888thaimassage.co.uk/thai-oil-massage",
+    "sourceUrls": [
+      "https://888thaimassage.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.4772,
+    "lng": -1.919533,
+    "facebook": "https://www.facebook.com/888thaimassage"
+  },
+  {
+    "id": "traditional-thai-massage-birmingham",
+    "name": "Traditional Thai Massage",
+    "area": "birmingham",
+    "address": "200 Ryde Park Road, Birmingham B45 8RJ",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.siratraditionalthaimassage.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7517 577514",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Traditional Thai Massage /Aromatherapy Massage 60 minutes",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.siratraditionalthaimassage.co.uk/thai-massage/",
+    "sourceUrls": [
+      "https://www.siratraditionalthaimassage.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.39043,
+    "lng": -1.998779,
+    "facebook": "https://www.facebook.com/Traditional-Thai-Massage-Massage-635835210139304"
+  }
+]

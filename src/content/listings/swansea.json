@@ -1,0 +1,883 @@
+[
+  {
+    "id": "joshuas-barber-shop-swansea",
+    "name": "Joshua's Barber Shop",
+    "area": "swansea",
+    "address": "514 Mumbles Road, Swansea SA3 4BU",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://www.joshuasofmumbles.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1792 367774",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.joshuasofmumbles.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.575203,
+    "lng": -3.998544,
+    "facebook": "https://www.facebook.com/1492514951027351"
+  },
+  {
+    "id": "murphys-barber-shoppe-swansea",
+    "name": "Murphy's Barber Shoppe",
+    "area": "swansea",
+    "address": "31 Walter Road, Swansea SA1 5NW",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.murphysbarbershop.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1792 643933",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.murphysbarbershop.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.619373,
+    "lng": -3.956101,
+    "facebook": "https://www.facebook.com/405300612879548"
+  },
+  {
+    "id": "jonny-blades-swansea",
+    "name": "Jonny Blades",
+    "area": "swansea",
+    "address": "42 High Street, Swansea SA4 4BT",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.jonnyblades.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1792 002678",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://jonnyblades.uk/",
+      "https://www.instagram.com/jonny__blades",
+      "https://www.tiktok.com/@jonny_blades"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.668903,
+    "lng": -4.037675,
+    "facebook": "https://www.facebook.com/2916459341828095"
+  },
+  {
+    "id": "figaros-barbers-and-beauty-salon-swansea",
+    "name": "Figaros Barbers and Beauty Salon",
+    "area": "swansea",
+    "address": "30 Union Street, Swansea SA1 3DW",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://figarosswansea.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1792 446900",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Basic Hair Cut",
+        "amount": 8,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 10,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Scissor Cut",
+        "amount": 10,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://figarosswansea.co.uk/prices-and-services/",
+    "sourceUrls": [
+      "https://figarosswansea.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.619869,
+    "lng": -3.94613,
+    "facebook": "https://www.facebook.com/FigarosBarbersSwansea"
+  },
+  {
+    "id": "scissors-sisters-swansea",
+    "name": "Scissors Sisters",
+    "area": "swansea",
+    "address": "803 Llangyfelach Road, Swansea SA5 9EH",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://www.thescissorsisters.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1792 700710",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies cut and blow dry",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow dry short hair",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow dry long hair",
+        "amount": 18,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.thescissorsisters.co.uk/prices",
+    "sourceUrls": [
+      "http://www.thescissorsisters.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.654644,
+    "lng": -3.948867
+  },
+  {
+    "id": "hush-hair-beauty-swansea",
+    "name": "Hush Hair & Beauty",
+    "area": "swansea",
+    "address": "24 Pennard Road, Swansea SA3 3JG",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.hushhairandbeauty.com/",
+    "bookingUrl": "https://ovatu.com/sites/hush-hair-beauty-kittle-limited/22184",
+    "bookingPlatform": "ovatu",
+    "phone": "+44 1792 447282",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle & Finish",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel nail extensions",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "CACI HYDRATONE FACIAL (15 minutes)",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Full Body Massage (60 minutes)",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Subtle Body Massage (60 minutes)",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "DEEP TISSUE Massage (60 minutes)",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hushhairandbeauty.com/treatment-price-list",
+    "sourceUrls": [
+      "https://hushhairandbeauty.com/",
+      "https://www.instagram.com/hush_hairbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.584064,
+    "lng": -4.060264,
+    "facebook": "https://www.facebook.com/hush1",
+    "embed": true
+  },
+  {
+    "id": "the-colour-lounge-swansea",
+    "name": "The Colour Lounge",
+    "area": "swansea",
+    "address": "52a Plymouth Street, Swansea SA1 3QQ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.thecolourloungeswansea.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1792 651592",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thecolourloungeswansea.co.uk/",
+      "https://www.instagram.com/thecolourloungeswansea"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.618862,
+    "lng": -3.947428,
+    "facebook": "https://www.facebook.com/TheColourLoungeSwansea"
+  },
+  {
+    "id": "arwels-hairdressers-swansea",
+    "name": "Arwels Hairdressers",
+    "area": "swansea",
+    "address": "46 St Teilo Street, Swansea SA4 8SZ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.arwels.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1792 883805",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.arwels.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.714909,
+    "lng": -4.042766,
+    "facebook": "https://www.facebook.com/ArwelsHairdressers"
+  },
+  {
+    "id": "hair-kandi-swansea",
+    "name": "Hair Kandi",
+    "area": "swansea",
+    "address": "79 High Street, Swansea SA4 4BL",
+    "services": [
+      "hairdressers",
+      "massage"
+    ],
+    "website": "https://hairkandi.schedulista.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1792 891319",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash,cut and blowdry",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Dry cut (trim only)",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blowdry (short hair)",
+        "amount": 32,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hairkandi.schedulista.com/",
+    "sourceUrls": [
+      "https://hairkandi.schedulista.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.669235,
+    "lng": -4.040572,
+    "facebook": "https://www.facebook.com/191193220979695"
+  },
+  {
+    "id": "its-science-swansea",
+    "name": "It's Science",
+    "area": "swansea",
+    "address": "22 Walter Road, Swansea SA1 5NN",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://itsscience.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=d87f1042-f963-4588-b5c9-7057039de596&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1792 412458",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Colours",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "All over permanent colour",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full head highlights",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.itsscience.co.uk/services",
+    "sourceUrls": [
+      "https://www.itsscience.co.uk/",
+      "https://www.instagram.com/itsscience.co.uk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.619598,
+    "lng": -3.95498,
+    "facebook": "https://www.facebook.com/itsscience.co.uk",
+    "embed": false
+  },
+  {
+    "id": "visage-swansea",
+    "name": "Visage",
+    "area": "swansea",
+    "address": "11 Picton Lane, Swansea SA1 3BH",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.visageswansea.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1792 643245",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies cut & finish",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies restyle",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Floodlights (Full head)",
+        "amount": 63,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.visageswansea.com/prices/",
+    "sourceUrls": [
+      "https://www.visageswansea.com/",
+      "https://www.instagram.com/swanseavisage"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.619537,
+    "lng": -3.948681,
+    "facebook": "https://www.facebook.com/visageswansea"
+  },
+  {
+    "id": "create-hair-and-beauty-swansea",
+    "name": "Create Hair and Beauty",
+    "area": "swansea",
+    "address": "115 Woodfield Street, Swansea SA6 8AR",
+    "services": [
+      "hairdressers",
+      "beauty-salons"
+    ],
+    "website": "https://www.createhairandbeauty.co.uk/",
+    "bookingUrl": "http://www.vagaro.com/createhairandbeauty1",
+    "bookingPlatform": "vagaro",
+    "phone": "+44 1792 799009",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.createhairandbeauty.co.uk/",
+      "https://www.instagram.com/create_hair_salon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.665462,
+    "lng": -3.925765,
+    "facebook": "https://www.facebook.com/174818089520527",
+    "embed": false
+  },
+  {
+    "id": "bella-beauty-rooms-swansea",
+    "name": "Bella Beauty Rooms",
+    "area": "swansea",
+    "address": "417 Gower Road, Swansea SA2 7AN",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.bellabeautyrooms.com/",
+    "bookingUrl": "https://bookings.gettimely.com/bellabeautyrooms/bb/book",
+    "bookingPlatform": "timely",
+    "phone": "+44 7521 064335",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.bellabeautyrooms.com/",
+      "https://www.instagram.com/bellabeautyrooms_swansea"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.61763,
+    "lng": -4.017889,
+    "facebook": "https://www.facebook.com/BellaBeautyRooms",
+    "embed": true
+  },
+  {
+    "id": "emara-beauty-swansea",
+    "name": "Emara Beauty",
+    "area": "swansea",
+    "address": "44 West Street, Swansea SA4 4AF",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://www.emarabeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1792 447140",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel Manicure",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.emarabeauty.co.uk/",
+    "sourceUrls": [
+      "https://www.emarabeauty.co.uk/",
+      "https://www.instagram.com/emarabeauty_byeleri"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.666981,
+    "lng": -4.041281,
+    "facebook": "https://www.facebook.com/emarabyeleri"
+  },
+  {
+    "id": "femhaus-swansea",
+    "name": "Femhaus",
+    "area": "swansea",
+    "address": "42 The Grove, Swansea SA2 0QR",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://femhaus.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7787 110465",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://femhaus.co.uk/",
+      "https://www.instagram.com/femhausuk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.618801,
+    "lng": -3.967343,
+    "facebook": "https://www.facebook.com/femhaus.uk"
+  },
+  {
+    "id": "belle-esprit-swansea",
+    "name": "Belle Esprit",
+    "area": "swansea",
+    "address": "43 Queen's Road, Swansea SA3 4AW",
+    "services": [
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "http://belleesprit.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7766 017910",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Standard Manicure (40 mins)",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Facial (1hr)",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Full Body Massage (1hr)",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.belleesprit.co.uk/our-price-list/",
+    "sourceUrls": [
+      "http://www.belleesprit.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.574211,
+    "lng": -4.003701,
+    "facebook": "https://www.facebook.com/Belle-Esprit-748238288525495"
+  },
+  {
+    "id": "cozmetic-skin-clinic-swansea",
+    "name": "Cozmetic Skin Clinic",
+    "area": "swansea",
+    "address": "Tal-Y-Coed, Swansea SA4 0XR",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.cozmeticskinclinic.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7530 796033",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Retinol Facial",
+        "amount": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.cozmeticskinclinic.co.uk/price-list",
+    "sourceUrls": [
+      "https://www.cozmeticskinclinic.co.uk/",
+      "https://www.instagram.com/cozmeticskinclinic",
+      "https://www.tiktok.com/@cozmeticskinclinic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.711578,
+    "lng": -4.060485,
+    "facebook": "https://www.facebook.com/cozmeticskinclinic"
+  },
+  {
+    "id": "1192-laser-beauty-clinic-swansea",
+    "name": "1192 Laser & Beauty Clinic",
+    "area": "swansea",
+    "address": "com Stadium, Swansea SA1 2FA",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "https://www.1192clinic.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=aa9cad5a-a443-4021-bfe2-083d4a4fb7b1",
+    "bookingPlatform": "other",
+    "phone": "+44 1792 651412",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.1192clinic.co.uk/",
+      "https://www.instagram.com/the1192clinic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.642769,
+    "lng": -3.93599,
+    "facebook": "https://www.facebook.com/1192clinic.co.uk",
+    "embed": false
+  },
+  {
+    "id": "gorgeous-nails-and-beauty-swansea",
+    "name": "Gorgeous Nails and Beauty",
+    "area": "swansea",
+    "address": "458 Gower Road, Swansea SA2 7AL",
+    "services": [
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.gorgeousnailsandbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1792 202000",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Full Body Massage (1hr)",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.gorgeousnailsandbeauty.com/",
+    "sourceUrls": [
+      "https://www.gorgeousnailsandbeauty.com/",
+      "https://www.instagram.com/gorgeousbeautykillay"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.617588,
+    "lng": -4.020969,
+    "facebook": "https://www.facebook.com/GorgeousBeautyKillay"
+  },
+  {
+    "id": "sports-and-deep-tissue-massage-swansea",
+    "name": "Sports And Deep Tissue Massage",
+    "area": "swansea",
+    "address": "6 Parc-Yr-Helig Road, Swansea SA7 9PN",
+    "services": [
+      "massage"
+    ],
+    "website": "https://sportsmassageswansea.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7971 742797",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sportsmassageswansea.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.664139,
+    "lng": -3.8734
+  },
+  {
+    "id": "therapiesfirst-massage-swansea",
+    "name": "TherapiesFirst massage Swansea",
+    "area": "swansea",
+    "address": "1st floor, 2 Pell Street, Swansea SA1 3ES",
+    "services": [
+      "massage",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.therapiesfirst.co.uk/",
+    "bookingUrl": "https://www.fresha.com/a/therapies-first-swansea-1st-floor-2-pell-street-hgpi7wub/booking?menu=true&pId=26914&dppub=true&employeeId=74343",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7440 158366",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "AROMATHERAPY MASSAGE (60min)",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "HOLISTIC MASSAGE (60min)",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "DEEP TISSUE MASSAGE (60min)",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "GEL MANICURE (60 - 75mins)",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "ESSENTIAL PRESCRIPTIVE FACIAL (45min)",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "INTENSIVE PRESCRIPTIVE FACIAL (75min)",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.therapiesfirst.co.uk/prices",
+    "sourceUrls": [
+      "https://www.therapiesfirst.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.621147,
+    "lng": -3.946748,
+    "facebook": "https://www.facebook.com/TherapiesFirst",
+    "embed": false
+  },
+  {
+    "id": "bellwood-therapies-swansea",
+    "name": "Bellwood Therapies",
+    "area": "swansea",
+    "address": "249 Peniel Green Road, Swansea SA7 9BJ",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://bellwoodtherapies.com/",
+    "bookingUrl": "http://bellwoodtherapies.booksy.com/a/",
+    "bookingPlatform": "booksy",
+    "phone": "+44 7866 256113",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bellwoodtherapies.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.662437,
+    "lng": -3.884896,
+    "facebook": "https://www.facebook.com/167904317332438",
+    "embed": false
+  },
+  {
+    "id": "chariot-sports-massage-swansea",
+    "name": "Chariot Sports Massage",
+    "area": "swansea",
+    "address": "99 Tyle Teg, Swansea SA6 5EB",
+    "services": [
+      "massage"
+    ],
+    "website": "https://chariot.wales/",
+    "bookingUrl": "https://www.fresha.com/book-now/chariot-sports-massage-h74f6zhh/services?lid=594132&eid=1669663&pId=556222",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7885 658184",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://chariot.wales/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.695396,
+    "lng": -3.905013,
+    "facebook": "https://www.facebook.com/101673044754902",
+    "embed": false
+  },
+  {
+    "id": "nd-thai-therapy-swansea",
+    "name": "Nd Thai Therapy",
+    "area": "swansea",
+    "address": "1 Shoppers Walk, Swansea SA1 3AY",
+    "services": [
+      "massage"
+    ],
+    "website": "https://ndthaitherapy.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7376 535458",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ndthaitherapy.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.61871,
+    "lng": -3.948294,
+    "facebook": "https://www.facebook.com/739085465949525"
+  },
+  {
+    "id": "native-bodyworks-soft-tissue-therapy-swansea",
+    "name": "Native Bodyworks Soft Tissue Therapy",
+    "area": "swansea",
+    "address": "Little Gam Street, Swansea SA1 3HY",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.nativebodyworks.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7979 720044",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nativebodyworks.co.uk/",
+      "https://www.instagram.com/native_bodyworks"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.617889,
+    "lng": -3.950304,
+    "facebook": "https://www.facebook.com/LouiseEvansNative"
+  },
+  {
+    "id": "vn-hands-massage-therapy-swansea",
+    "name": "Vn Hands Massage Therapy",
+    "area": "swansea",
+    "address": "107 Walter Road, Swansea SA1 5QQ",
+    "services": [
+      "massage"
+    ],
+    "website": "https://vnhands.co.uk/",
+    "bookingUrl": "https://calendly.com/tranthikimngan30041993",
+    "bookingPlatform": "other",
+    "phone": "+44 7404 793531",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://vnhands.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.619614,
+    "lng": -3.956974,
+    "facebook": "https://www.facebook.com/helpselfhealing",
+    "embed": false
+  },
+  {
+    "id": "naz-lash-brow-studio-swansea",
+    "name": "Naz lash Brow studio",
+    "area": "swansea",
+    "address": "225 Oxford Street, Swansea SA1 3BJ",
+    "services": [
+      "eyelash-extensions",
+      "hairdressers",
+      "beauty-salons"
+    ],
+    "website": "https://www.nazbeautystudio.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1792 381825",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and smooth",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.nazbeautystudio.com/pricing-plans/list",
+    "sourceUrls": [
+      "https://www.nazbeautystudio.com/",
+      "https://www.instagram.com/nazbeautystudioswansea"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.619053,
+    "lng": -3.948281,
+    "facebook": "https://www.facebook.com/Nazbeautystudioswansea"
+  }
+]

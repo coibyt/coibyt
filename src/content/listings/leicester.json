@@ -1,0 +1,1970 @@
+[
+  {
+    "id": "elan-hair-design-leicester",
+    "name": "Elan Hair Design",
+    "area": "leicester",
+    "address": "17 Woodgate, Leicester LE7 7LL",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.elan-hair.co.uk/",
+    "bookingUrl": "https://www.phorest.com/salon/elanhairdesign",
+    "bookingPlatform": "phorest",
+    "phone": "+44 116 237 4579",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.elan-hair.co.uk/",
+      "https://www.instagram.com/elan_hairdesign",
+      "https://www.tiktok.com/@elanhairdesignrothley"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.709194,
+    "lng": -1.138162,
+    "facebook": "https://www.facebook.com/pages/Elan-Hair-Design-of-Rothley-Ltd/128957897182396",
+    "embed": true
+  },
+  {
+    "id": "blake-edwards-hair-leicester",
+    "name": "Blake Edwards Hair",
+    "area": "leicester",
+    "address": "17b Cank Street, Leicester LE1 5GX",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.blakeedwards.hair/",
+    "bookingUrl": "https://www.fresha.com/en-GB/a/blake-edwards-leicester-uk-17b-cank-street-cdpwgil9?sl=0f1tg8bwt&pId=39924",
+    "bookingPlatform": "fresha",
+    "phone": "+44 116 502 0870",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies wash & blowdry",
+        "amount": 34,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies wash, cut & blowdry",
+        "amount": 46,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Tint regrowth",
+        "amount": 60,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.blakeedwards.hair/services/",
+    "sourceUrls": [
+      "https://www.blakeedwards.hair/",
+      "https://www.instagram.com/flappersandgentlemen"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.635124,
+    "lng": -1.134432,
+    "facebook": "https://www.facebook.com/Flappersandgentlemen",
+    "embed": false
+  },
+  {
+    "id": "donovan-hair-and-beauty-leicester",
+    "name": "Donovan Hair And Beauty",
+    "area": "leicester",
+    "address": "29 Lutterworth Road, Leicester LE8 4DW",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.donovanhairandbeauty.co.uk/",
+    "bookingUrl": "https://phorest.com/book/salons/donovangoode",
+    "bookingPlatform": "phorest",
+    "phone": "+44 116 277 6666",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://donovanhairandbeauty.co.uk/",
+      "https://www.instagram.com/donovan_hair_beauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.574226,
+    "lng": -1.164116,
+    "facebook": "https://www.facebook.com/donovanhairandbeauty",
+    "embed": true
+  },
+  {
+    "id": "love-me-do-hair-boutique-leicester",
+    "name": "Love Me Do Hair Boutique",
+    "area": "leicester",
+    "address": "217 Clarendon Park Road, Leicester LE2 3AN",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.lovemedohairboutique.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 116 270 0616",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 28,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.lovemedohairboutique.co.uk/services-ladies.html",
+    "sourceUrls": [
+      "https://www.lovemedohairboutique.co.uk/",
+      "https://www.instagram.com/lovemedohairboutique"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.615639,
+    "lng": -1.120115
+  },
+  {
+    "id": "eurostyle-hair-salon-leicester",
+    "name": "Eurostyle Hair Salon Leicester",
+    "area": "leicester",
+    "address": "84 Hinckley Road, Leicester LE3 0RD",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.eurostylehair.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 116 224 3266",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Dry Cut",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Highlights Re-Grows",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies wash, hair cut and finish",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Massage 60 min",
+        "amount": 45,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://Www.eurostylehair.com/price-list",
+    "sourceUrls": [
+      "https://Www.eurostylehair.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.631634,
+    "lng": -1.151818,
+    "facebook": "https://www.facebook.com/settings"
+  },
+  {
+    "id": "hair-addiction-leicester",
+    "name": "Hair Addiction",
+    "area": "leicester",
+    "address": "291 Birstall Road, Leicester LE4 4DJ",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.kirstynicolehair.com/",
+    "bookingUrl": "https://www.fresha.com/book-now/kirsty-nicole-w0etz0sc/services?share=true&pId=142947",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7771 236848",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kirstynicolehair.com/",
+      "https://www.instagram.com/hairaddictionkirstynicole"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.675961,
+    "lng": -1.119933,
+    "facebook": "https://www.facebook.com/hairaddictionkirstynicole",
+    "embed": false
+  },
+  {
+    "id": "salon-45-rothley-leicester",
+    "name": "Salon 45 Rothley",
+    "area": "leicester",
+    "address": "8 Woodgate, Leicester LE7 7LJ",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://salon45.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=b5003d54-e3ca-4ce1-bc0f-bd9efd3086b2&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 116 230 2419",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash, cut and finish",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Redesign, cut and finish",
+        "amount": 64,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blowdry 45 minutes",
+        "amount": 43,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://salon45.co.uk/price-list/",
+    "sourceUrls": [
+      "https://salon45.co.uk/",
+      "https://www.instagram.com/salon45rothley"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.709034,
+    "lng": -1.1382,
+    "facebook": "https://www.facebook.com/salon45rothley",
+    "embed": false
+  },
+  {
+    "id": "yan-hair-leicester",
+    "name": "Yan Hair",
+    "area": "leicester",
+    "address": "53A, 55, 55 Queens Road, Leicester LE2 1TT",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.yanhair.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=939aae8e-87f4-4a9b-a906-f90f73bdae1f&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 116 270 9890",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Tinting/Recolour",
+        "amount": 58,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://yanhair.co.uk/services/",
+    "sourceUrls": [
+      "https://yanhair.co.uk/",
+      "https://www.instagram.com/yanhair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.61869,
+    "lng": -1.117669,
+    "facebook": "https://www.facebook.com/yanhairdressing",
+    "embed": false
+  },
+  {
+    "id": "charisma-beauty-hair-laser-clinic-leicester",
+    "name": "Charisma Beauty, Hair & Laser Clinic",
+    "area": "leicester",
+    "address": "266A Narborough Road, Leicester LE3 2AP",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage",
+      "makeup-artists"
+    ],
+    "website": "https://www.charismabeautyclinic.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 116 282 5574",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Blow-dry & Finish",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Hair Colour & Highlights",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Hair Cuts & Styling",
+        "amount": 20,
+        "from": true
+      },
+      {
+        "service": "makeup-artists",
+        "label": "Bridal Makeup",
+        "amount": 85,
+        "from": true
+      },
+      {
+        "service": "makeup-artists",
+        "label": "Prom Makeup",
+        "amount": 35,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.charismabeautyclinic.com/hair-makeup",
+    "sourceUrls": [
+      "https://www.charismabeautyclinic.com/",
+      "https://www.instagram.com/charismabeauty_clinic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.621864,
+    "lng": -1.15551,
+    "facebook": "https://www.facebook.com/1670086553277891"
+  },
+  {
+    "id": "hair-at-roystons-leicester",
+    "name": "Hair At Roystons",
+    "area": "leicester",
+    "address": "1 Stamford Street, Leicester LE3 8DL",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.hairatroystons.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7747 442951",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Dry Cut",
+        "amount": 20,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 22,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry",
+        "amount": 32,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.hairatroystons.co.uk/prices",
+    "sourceUrls": [
+      "https://www.hairatroystons.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.649601,
+    "lng": -1.205174
+  },
+  {
+    "id": "la-femme-belle-leicester",
+    "name": "La Femme Belle",
+    "area": "leicester",
+    "address": "56 Rosemead Drive, Leicester LE2 5SF",
+    "services": [
+      "hairdressers",
+      "nail-salons"
+    ],
+    "website": "https://www.lafemmebelle.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 116 271 5056",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Haircut & Finish",
+        "amount": 38,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies Wet Cut",
+        "amount": 23.5,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Balayage",
+        "amount": 65,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.lafemmebelle.co.uk/",
+    "sourceUrls": [
+      "https://www.lafemmebelle.co.uk/",
+      "https://www.instagram.com/lafemmebellehair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.592945,
+    "lng": -1.078554,
+    "facebook": "https://www.facebook.com/lafemmebelle1"
+  },
+  {
+    "id": "sarah-j-hair-leicester",
+    "name": "Sarah J Hair",
+    "area": "leicester",
+    "address": "31 Glenfield Rd E, Leicester LE3 5QW",
+    "services": [
+      "hairdressers",
+      "beauty-salons"
+    ],
+    "website": "https://www.sarahjhair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 116 251 7702",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Colour & Cut",
+        "amount": 59,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ombre / Balayage",
+        "amount": 105,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://sarahjhair.co.uk/colours/",
+    "sourceUrls": [
+      "https://sarahjhair.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.634586,
+    "lng": -1.152077,
+    "facebook": "https://www.facebook.com/552087361866461"
+  },
+  {
+    "id": "barrie-stephen-leicester",
+    "name": "Barrie Stephen",
+    "area": "leicester",
+    "address": "12 King Street, Leicester LE1 6RJ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://barriestephenhair.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=8be906c1-1a5b-4967-8258-8fedddfd3655&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 116 402 6222",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Balayage",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Balayage With Root Colour",
+        "amount": 145,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Global Colour Root to Tip",
+        "amount": 66,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.barriestephenhair.co.uk/services/",
+    "sourceUrls": [
+      "https://www.barriestephenhair.co.uk/",
+      "https://www.instagram.com/barriestephenhair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.631306,
+    "lng": -1.132279,
+    "facebook": "https://www.facebook.com/BarrieStephenHair",
+    "embed": false
+  },
+  {
+    "id": "gorgeous-salon-hair-and-beauty-leicester",
+    "name": "Gorgeous Salon, Hair and Beauty",
+    "area": "leicester",
+    "address": "100-102 Beatrice Road, Leicester LE3 9FF",
+    "services": [
+      "hairdressers",
+      "nail-salons"
+    ],
+    "website": "https://www.gorgeous-salon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 116 253 3355",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Short cut & blow",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & blow dry (above shoulders)",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & blow dry (below shoulders)",
+        "amount": 43,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Plain BIAB",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB with colour",
+        "amount": 27,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.gorgeous-salon.co.uk/services-1",
+    "sourceUrls": [
+      "https://www.gorgeous-salon.co.uk/",
+      "https://www.instagram.com/gorgeous.salon102"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.641415,
+    "lng": -1.157047,
+    "facebook": "https://www.facebook.com/Gorgeous.Leic"
+  },
+  {
+    "id": "m-a-hair-leicester",
+    "name": "M A Hair",
+    "area": "leicester",
+    "address": "10 Fowke Street, Leicester LE7 7PJ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://mahair.uk/",
+    "bookingUrl": "https://www.fresha.com/a/m-a-hair-rothley-uk-10-fowke-street-bn9sffnz",
+    "bookingPlatform": "fresha",
+    "phone": "+44 116 230 2071",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and Finish 1 hour",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle 1h 15min",
+        "amount": 66,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash & Blow Dry 45min",
+        "amount": 39,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mahair.uk/pricing/",
+    "sourceUrls": [
+      "https://mahair.uk/",
+      "https://www.instagram.com/m_a_hair_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.709423,
+    "lng": -1.135264,
+    "facebook": "https://www.facebook.com/m.a.hair.727329",
+    "embed": false
+  },
+  {
+    "id": "city-looks-salon-leicester",
+    "name": "City Looks Salon",
+    "area": "leicester",
+    "address": "340 St Saviours Road, Leicester LE5 4HJ",
+    "services": [
+      "hairdressers",
+      "nail-salons"
+    ],
+    "website": "https://www.citylookssalon.com/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=bdfb485b-20d3-49f3-b263-05d58fa3a948&tab=book",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://citylookssalon.com/",
+      "https://www.instagram.com/citylookssalon",
+      "https://www.tiktok.com/@citylookssalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.632797,
+    "lng": -1.097392,
+    "facebook": "https://www.facebook.com/584084711800206",
+    "embed": false
+  },
+  {
+    "id": "style-hub-hair-beauty-leicester",
+    "name": "Style Hub Hair & Beauty",
+    "area": "leicester",
+    "address": "1 High Street, Leicester LE8 6LP",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.stepinstylehairandbeauty.weebly.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 116 286 7771",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and Finish",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Nails",
+        "amount": 17.5,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Facials",
+        "amount": 25,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://stepinstylehairandbeauty.weebly.com/price-list.html",
+    "sourceUrls": [
+      "https://stepinstylehairandbeauty.weebly.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.573574,
+    "lng": -1.179716,
+    "facebook": "https://www.facebook.com/272798196164172"
+  },
+  {
+    "id": "ashifa-makeup-artist-leicester",
+    "name": "Ashifa Makeup Artist",
+    "area": "leicester",
+    "address": "36 Francis Street, Leicester LE2 2BD",
+    "services": [
+      "makeup-artists"
+    ],
+    "website": "https://www.ashifamakeup.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7903 798568",
+    "prices": [
+      {
+        "service": "makeup-artists",
+        "label": "Makeup",
+        "amount": 110,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://ashifamakeup.com/collections/all",
+    "sourceUrls": [
+      "https://ashifamakeup.com/",
+      "https://www.instagram.com/shopify"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.616749,
+    "lng": -1.101099,
+    "facebook": "https://www.facebook.com/shopify"
+  },
+  {
+    "id": "roop-ki-rani-unisex-beauty-make-up-aesthetics-leicester",
+    "name": "Roop Ki Rani Unisex Beauty Make-Up & Aesthetics",
+    "area": "leicester",
+    "address": "Hamilton's Honour, 41 London Road, Leicester LE2 5DL",
+    "services": [
+      "makeup-artists",
+      "massage"
+    ],
+    "website": "https://www.hamiltonshonour.co.uk/",
+    "bookingUrl": "https://bookings.gettimely.com/trehabilitation/bb/book",
+    "bookingPlatform": "timely",
+    "phone": "+44 7855 480137",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hamiltonshonour.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.597705,
+    "lng": -1.079373,
+    "approx": true,
+    "facebook": "https://www.facebook.com/411749072275053",
+    "embed": true
+  },
+  {
+    "id": "beaute-skin-clinic-leicester",
+    "name": "Beaute Skin Clinic",
+    "area": "leicester",
+    "address": "111 Clarendon Park Road, Leicester LE2 3AH",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.beauteskinclinic.com/",
+    "bookingUrl": "https://phorest.com/book/salons/beauteskinclinic",
+    "bookingPlatform": "phorest",
+    "phone": "+44 116 270 8095",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish",
+        "amount": 27,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB Extensions",
+        "amount": 48,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beauteskinclinic.com/nails",
+    "sourceUrls": [
+      "https://www.beauteskinclinic.com/",
+      "https://www.instagram.com/beauteskinclinic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.617134,
+    "lng": -1.116201,
+    "facebook": "https://www.facebook.com/beauteskinclinic",
+    "embed": true
+  },
+  {
+    "id": "leicester-medispa-leicester",
+    "name": "Leicester Medispa",
+    "area": "leicester",
+    "address": "19 The Parade, Leicester LE2 5BB",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://leicestermedispa.co.uk/",
+    "bookingUrl": "https://leicestermedispa.eu.zenoti.com/webstoreNew/services",
+    "bookingPlatform": "other",
+    "phone": "+44 7447 196842",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Microneedling pen with Hyaluronic Acid",
+        "amount": 150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://leicestermedispa.co.uk/prices/",
+    "sourceUrls": [
+      "https://leicestermedispa.co.uk/?utm_medium=organic&utm_source=google&utm_campaign=gmb-listing"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.599201,
+    "lng": -1.083476,
+    "embed": false
+  },
+  {
+    "id": "oasis-health-beauty-salon-leicester",
+    "name": "Oasis Health & Beauty Salon",
+    "area": "leicester",
+    "address": "2A Victoria Street, Leicester LE19 2DP",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage",
+      "makeup-artists"
+    ],
+    "website": "https://www.oasishealthandbeauty.co.uk/",
+    "bookingUrl": "https://phorest.com/book/salons/oasishealthandbeautyltd",
+    "bookingPlatform": "phorest",
+    "phone": "+44 116 286 6575",
+    "prices": [
+      {
+        "service": "eyelash-extensions",
+        "label": "Individual Lashes",
+        "amount": 39,
+        "from": true
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Full Set -Individual/Classic Lash Extensions 70mins",
+        "amount": 57,
+        "from": true
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "De Luxe- Fuller Lash Extensions 1hr 30mins",
+        "amount": 81,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.oasishealthandbeauty.co.uk/lashes.html",
+    "sourceUrls": [
+      "https://www.oasishealthandbeauty.co.uk/",
+      "https://www.instagram.com/oasishealthandbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.572895,
+    "lng": -1.201585,
+    "facebook": "https://www.facebook.com/OasisHealthandBeauty",
+    "embed": true
+  },
+  {
+    "id": "gayatri-beauty-clinic-leicester",
+    "name": "Gayatri Beauty Clinic",
+    "area": "leicester",
+    "address": "28 Gipsy Lane, Leicester LE4 6RB",
+    "services": [
+      "beauty-salons",
+      "hairdressers",
+      "massage"
+    ],
+    "website": "https://www.gayatribeautyclinic.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7984 888058",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wet cut",
+        "amount": 15.5,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle Wet Cut",
+        "amount": 21.5,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash Cut Finish",
+        "amount": 30.45,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.gayatribeautyclinic.com/hairdressing",
+    "sourceUrls": [
+      "https://www.gayatribeautyclinic.com/",
+      "https://www.instagram.com/gayatribeautyclinic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.65572,
+    "lng": -1.110682,
+    "facebook": "https://www.facebook.com/gayatribeautyclinic"
+  },
+  {
+    "id": "zoes-retreat-leicester",
+    "name": "Zoe's Retreat",
+    "area": "leicester",
+    "address": "Linford House, The Square, Leicester LE3 8DQ",
+    "services": [
+      "nail-salons",
+      "eyelash-extensions",
+      "beauty-salons"
+    ],
+    "website": "https://www.zoesretreat.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 116 287 2266",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel nail extensions",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Russian layering lashes 2 hrs",
+        "amount": 68,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Skin radiance facial 50 min",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning 45 min",
+        "amount": 46,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://zoesretreat.com/beauty/",
+    "sourceUrls": [
+      "https://zoesretreat.com/",
+      "https://www.instagram.com/zoesretreat"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.649685,
+    "lng": -1.205107,
+    "facebook": "https://www.facebook.com/zoesretreat"
+  },
+  {
+    "id": "simply-claires-salon-humberstone-leicester",
+    "name": "Simply Claires Salon - Humberstone",
+    "area": "leicester",
+    "address": "63 Main Street, Leicester LE5 1AE",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.simplyclaires.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 116 276 6988",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Acrylics",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylics with Polish",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylics with Shellac",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Luxury Facial",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.simplyclaires.co.uk/beauty-and-nails/",
+    "sourceUrls": [
+      "https://www.simplyclaires.co.uk/",
+      "https://www.instagram.com/simplyclaires"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.647003,
+    "lng": -1.075274,
+    "facebook": "https://www.facebook.com/163857913687866"
+  },
+  {
+    "id": "anstey-beauty-room-leicester",
+    "name": "Anstey Beauty Room",
+    "area": "leicester",
+    "address": "137 Cropston Road, Leicester LE7 7BR",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.ansteybeautyroom.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/anstey-beauty-room-s1qejffh/all-offer?pId=289312",
+    "bookingPlatform": "fresha",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ansteybeautyroom.co.uk/",
+      "https://www.instagram.com/anstey_beauty_room"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.678467,
+    "lng": -1.179447,
+    "facebook": "https://www.facebook.com/pages/category/Beauty-Salon/Anstey-Beauty-Room-1541814046063422",
+    "embed": false
+  },
+  {
+    "id": "nkd-waxing-leicester",
+    "name": "Nkd Waxing",
+    "area": "leicester",
+    "address": "7 Silver Walk, Leicester LE1 5EW",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.nkdwaxing.com/",
+    "bookingUrl": "https://phorest.com/book/salons/nkdwaxing",
+    "bookingPlatform": "phorest",
+    "phone": "+44 116 430 0337",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nkdwaxing.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.635506,
+    "lng": -1.135565,
+    "embed": true
+  },
+  {
+    "id": "platinum-laser-clinic-leicester",
+    "name": "Platinum Laser Clinic",
+    "area": "leicester",
+    "address": "9 Langham Road, Leicester LE4 9WF",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.platinumlaserclinic.co.uk/",
+    "bookingUrl": "https://www.phorest.com/salon/platinumlaserclinic?fbclid=PAZXh0bgNhZW0CMTEAAaZN-F3mu1lgMebnyLKqLvXWrKGf1uIPJKc0l87TeP3oHO1Kpx3p-Tx33qo_aem_71DJdyjm8kAebOl60-4EUQ",
+    "bookingPlatform": "phorest",
+    "phone": "+44 116 296 4776",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://platinumlaserclinic.co.uk/",
+      "https://www.instagram.com/platinumlaserclinic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.658714,
+    "lng": -1.089516,
+    "facebook": "https://www.facebook.com/1454936067938836",
+    "embed": true
+  },
+  {
+    "id": "haus-of-beaute-leicester",
+    "name": "Haus of Beaute",
+    "area": "leicester",
+    "address": "3 Kingsgate Avenue, Leicester LE4 3HD",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://www.hausofbeaute.uk/",
+    "bookingUrl": "https://www.fresha.com/a/haus-of-beaute-birstall-haus-of-beaute-uk-3-kingsgate-avenue-y9e58plf/booking?pId=609583",
+    "bookingPlatform": "fresha",
+    "phone": "+44 116 267 6662",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Soft Gel Full Cover Nail Extensions",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hausofbeaute.uk/treatments/nails",
+    "sourceUrls": [
+      "https://www.hausofbeaute.uk/",
+      "https://www.instagram.com/haus_of_beaute",
+      "https://www.tiktok.com/@haus_of_beaute"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.681847,
+    "lng": -1.130822,
+    "facebook": "https://www.facebook.com/hausobeaute",
+    "embed": false
+  },
+  {
+    "id": "kl-beauty-aesthetics-leicester",
+    "name": "KL Beauty & Aesthetics",
+    "area": "leicester",
+    "address": "20 Springwell Drive, Leicester LE8 5SQ",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://www.klhbeauty.co.uk/",
+    "bookingUrl": "https://www.phorest.com/salon/klbeautyaesthetics",
+    "bookingPlatform": "phorest",
+    "phone": "+44 7952 468339",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.klhbeauty.co.uk/",
+      "https://www.instagram.com/klhealth_beauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.555096,
+    "lng": -1.145514,
+    "facebook": "https://www.facebook.com/klhbeauty.co.uk/reviews",
+    "embed": true
+  },
+  {
+    "id": "the-beauty-lounge-leicester",
+    "name": "The Beauty Lounge",
+    "area": "leicester",
+    "address": "1 Cosby Road, Leicester LE19 2HG",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://thebeautylounge.book.app/",
+    "bookingUrl": "https://www.ovatu.com?source=bookapp-site&business=the-beauty-lounge",
+    "bookingPlatform": "ovatu",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thebeautylounge.book.app/",
+      "https://www.instagram.com/daisysbeautylounge"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.567173,
+    "lng": -1.200731,
+    "facebook": "https://www.facebook.com/daisysbeautylounge",
+    "embed": true
+  },
+  {
+    "id": "pamper-room-leicester",
+    "name": "Pamper Room",
+    "area": "leicester",
+    "address": "Unit 4, 1189 Melton Road, Leicester LE7 2JT",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.pamperroom.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Essential Prescriptive Facial – 60 minutes",
+        "amount": 53,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Intensive Prescriptive Facial – 70 minutes",
+        "amount": 67,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Cryogenic Facial - 60 minutes",
+        "amount": 67,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.pamperroom.co.uk/facials",
+    "sourceUrls": [
+      "https://www.pamperroom.co.uk/",
+      "https://www.instagram.com/pamperroomleics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.697582,
+    "lng": -1.074655,
+    "facebook": "https://www.facebook.com/pamperroomleicester"
+  },
+  {
+    "id": "the-revival-pod-leicester",
+    "name": "The Revival Pod",
+    "area": "leicester",
+    "address": "187 Green Lane Road, Leicester LE5 4PD",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "http://www.therevivalpod.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7835 484747",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Relaxation Massage 60 Minutes",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Bio-Energetic Massage 60 Minutes",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep Tissue Massage 50 Minutes",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.therevivalpod.co.uk/prices.html",
+    "sourceUrls": [
+      "http://www.therevivalpod.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.636967,
+    "lng": -1.098596,
+    "facebook": "https://www.facebook.com/massagencupping"
+  },
+  {
+    "id": "afterglow-skin-room-leicester",
+    "name": "Afterglow skin room",
+    "area": "leicester",
+    "address": "44 Meadowcourt Road, Leicester LE2 2PB",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.afterglowskinroom.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 116 271 6911",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Sculpting Facials 1 hour",
+        "amount": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://afterglowskinroom.co.uk/skin-treatments",
+    "sourceUrls": [
+      "https://afterglowskinroom.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.605194,
+    "lng": -1.084191,
+    "facebook": "https://www.facebook.com/168853963217376"
+  },
+  {
+    "id": "the-beauty-refinery-leicester",
+    "name": "The Beauty Refinery",
+    "area": "leicester",
+    "address": "First Floor, 101 London Road, Leicester LE2 0PF",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "hairdressers",
+      "massage"
+    ],
+    "website": "https://thebeautyrefinery.co.uk/",
+    "bookingUrl": "https://www.fresha.com/a/the-beauty-refinery-leicester-first-floor-101-london-road-xwl97vxh",
+    "bookingPlatform": "fresha",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "BIAB Nail Manicure",
+        "amount": 24,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Nail Manicure",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Halal Manicure With Halal Gel Nail Varnish",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thebeautyrefinery.co.uk/nails/",
+    "sourceUrls": [
+      "https://thebeautyrefinery.co.uk/",
+      "https://www.instagram.com/the.beauty.refinery",
+      "https://www.tiktok.com/@thebeautyrefinery"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.628838,
+    "lng": -1.121833,
+    "facebook": "https://www.facebook.com/TheBeautyRefinery",
+    "embed": false
+  },
+  {
+    "id": "edit-beauty-and-skincare-leicester",
+    "name": "Edit Beauty And Skincare",
+    "area": "leicester",
+    "address": "151 Avebury Avenue, Leicester LE4 0HF",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.editholisticbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7858 354691",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Basic manicure",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure with nail polish",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://editholisticbeauty.com/pricing",
+    "sourceUrls": [
+      "https://editholisticbeauty.com/",
+      "https://www.instagram.com/EDITholisticbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.651424,
+    "lng": -1.146573,
+    "facebook": "https://www.facebook.com/EDITholisticbeauty"
+  },
+  {
+    "id": "natural-beauty-leicester",
+    "name": "Natural Beauty",
+    "area": "leicester",
+    "address": "9 Cross Street, Leicester LE8 4FD",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.naturalbeautyblaby.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning 45 mins",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermalux LED facial 40 mins",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Swedish Body Massage 60 mins",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep Tissue Body Massage 60 mins",
+        "amount": 48,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.naturalbeautyblaby.co.uk/page_4771848",
+    "sourceUrls": [
+      "https://www.naturalbeautyblaby.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.575771,
+    "lng": -1.162834,
+    "facebook": "https://www.facebook.com/516457101763698"
+  },
+  {
+    "id": "lindo-aesthetics-leicester",
+    "name": "Lindo Aesthetics",
+    "area": "leicester",
+    "address": "29c Knighton Lane, Leicester LE2 8BG",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "http://www.lindoaestheticsltd.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7921 330779",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Classic Dermaplaning",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Deluxe Dermaplaning",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Luxury Coolgun Facial",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.lindoaestheticsltd.co.uk/price-list.html",
+    "sourceUrls": [
+      "http://www.lindoaestheticsltd.co.uk/",
+      "https://www.instagram.com/lindoaesthetics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.609619,
+    "lng": -1.141592,
+    "facebook": "https://www.facebook.com/LindoAestheticsLtd"
+  },
+  {
+    "id": "shafs-beauty-laser-clinic-leicester",
+    "name": "Shafs Beauty & Laser Clinic",
+    "area": "leicester",
+    "address": "237 Goodwood Road, Leicester LE5 6TR",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.shafsbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7830 074089",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Hydra Facial",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "4 Ever Glow Facial",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Medical microneedling",
+        "amount": 175,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.shafsbeauty.co.uk/page/our-price-list-facials.html",
+    "sourceUrls": [
+      "https://www.shafsbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.630466,
+    "lng": -1.074513,
+    "facebook": "https://www.facebook.com/219804264720163"
+  },
+  {
+    "id": "ellies-beauty-skin-clinic-leicester",
+    "name": "Ellies Beauty Skin Clinic",
+    "area": "leicester",
+    "address": "4 Amyson Road, Leicester LE5 2EA",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "hairdressers",
+      "makeup-artists"
+    ],
+    "website": "https://elliesbeautyskinclinic.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7828 798530",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Individual lash extensions",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Triple lash extensions",
+        "amount": 40,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://elliesbeautyskinclinic.co.uk/beauty/",
+    "sourceUrls": [
+      "https://elliesbeautyskinclinic.co.uk/",
+      "https://www.instagram.com/ellies_beauty_skinclinic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.637905,
+    "lng": -1.068657,
+    "facebook": "https://www.facebook.com/Ellietattoo2"
+  },
+  {
+    "id": "the-beauty-haven-leicester",
+    "name": "The Beauty Haven",
+    "area": "leicester",
+    "address": "39 Francis Street, Leicester LE2 2BE",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "https://www.thebeautyhavenleics.co.uk",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=31a19744-6a70-461a-99bb-16b5c1edeee7&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 116 270 5374",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thebeautyhavenleics.co.uk/",
+      "https://www.instagram.com/thebeautyhavenleics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.616909,
+    "lng": -1.101072,
+    "facebook": "https://www.facebook.com/thebeautyhavenleics",
+    "embed": false
+  },
+  {
+    "id": "man-made-gentlemens-barbers-leicester",
+    "name": "Man.Made Gentlemens Barbers",
+    "area": "leicester",
+    "address": "344 Welford Road, Leicester LE2 6EH",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.manmadebarbers.co.uk/",
+    "bookingUrl": "https://booksy.com/en-gb/43872_man-made-barbers-syston_barber-shop_69578_syston",
+    "bookingPlatform": "booksy",
+    "phone": "+44 116 332 9973",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.manmadebarbers.co.uk/",
+      "https://www.instagram.com/manmade_barbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.611721,
+    "lng": -1.123421,
+    "facebook": "https://www.facebook.com/manmadebarbers",
+    "embed": false
+  },
+  {
+    "id": "novo-barbershop-leicester",
+    "name": "Novo Barbershop",
+    "area": "leicester",
+    "address": "119 Clarendon Park Road, Leicester LE2 3AH",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.novobarbershop.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7493 292704",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircut",
+        "amount": 29,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://novobarbershop.com/services",
+    "sourceUrls": [
+      "https://novobarbershop.com/",
+      "https://www.instagram.com/novobarbershop"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.617092,
+    "lng": -1.116702
+  },
+  {
+    "id": "chaplins-leicester",
+    "name": "Chaplins",
+    "area": "leicester",
+    "address": "71a Braunstone Gate, Leicester LE3 5LH",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.chaplinshair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 116 222 3680",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Gents Haircut",
+        "amount": 20,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.chaplinshair.co.uk/",
+    "sourceUrls": [
+      "https://www.chaplinshair.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.630859,
+    "lng": -1.146839
+  },
+  {
+    "id": "here-come-the-blondes-leicester",
+    "name": "Here Come The Blondes",
+    "area": "leicester",
+    "address": "30 Laundon Close, Groby, Leicester LE6 0YZ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.herecometheblondes.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Partial Highlights",
+        "amount": 250,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Half Highlights",
+        "amount": 300,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut and Blow Dry",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.herecometheblondes.co.uk/",
+    "sourceUrls": [
+      "https://www.herecometheblondes.co.uk/",
+      "https://www.instagram.com/herecometheblondes"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.655399,
+    "lng": -1.22298,
+    "facebook": "https://www.facebook.com/herecometheblondes"
+  },
+  {
+    "id": "fearless-barber-in-glenfield-leicester",
+    "name": "Fearless Barber - in Glenfield",
+    "area": "leicester",
+    "address": "4 Clovelly Road, Leicester LE3 8AA",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.fearlessbarbers.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/fearless-barbers-s051aqnv/services?lid=406101&eid=1189038&pId=378950",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7505 013089",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.fearlessbarbers.co.uk/",
+      "https://www.instagram.com/fearlessbarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.649284,
+    "lng": -1.190671,
+    "facebook": "https://www.facebook.com/fearlessbarbers",
+    "embed": false
+  },
+  {
+    "id": "morellis-barber-shop-leicester",
+    "name": "Morellis Barber Shop",
+    "area": "leicester",
+    "address": "61 Queens Road, Leicester LE2 1TT",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.morellisbarbers.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 116 270 4247",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Gentlemen's Hair Cut",
+        "amount": 16,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.morellisbarbers.com/",
+    "sourceUrls": [
+      "https://www.morellisbarbers.com/",
+      "https://www.instagram.com/morellis_barber_shop"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.618481,
+    "lng": -1.11756,
+    "facebook": "https://www.facebook.com/Morellis-Barber-Shop-105783720902844"
+  },
+  {
+    "id": "victoria-nails-and-spa-leicester",
+    "name": "Victoria Nails And Spa",
+    "area": "leicester",
+    "address": "18 High Street, Leicester LE1 5YN",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.victorianailspa.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 116 251 1255",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Acrylic with Gel Colour",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure with Gel colour",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.victorianailspa.co.uk/index.php/price-list",
+    "sourceUrls": [
+      "https://www.victorianailspa.co.uk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.635506,
+    "lng": -1.135565
+  },
+  {
+    "id": "okioki-doki-nail-bar-leicester",
+    "name": "OkiOki Doki nail bar",
+    "area": "leicester",
+    "address": "320A Welford Road, Leicester LE2 6EG",
+    "services": [
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "http://www.okioki-doki.co.uk/",
+    "bookingUrl": "http://okiokidoki.setmore.com",
+    "bookingPlatform": "setmore",
+    "phone": "+44 116 296 7339",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Powder",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Colour Manicure",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://Www.okioki-doki.co.uk/",
+    "sourceUrls": [
+      "http://Www.okioki-doki.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.612823,
+    "lng": -1.123762,
+    "facebook": "https://www.facebook.com/OkiOki-Doki-nail-bar-571399386347835",
+    "embed": true
+  },
+  {
+    "id": "just-nails-leicester",
+    "name": "Just Nails",
+    "area": "leicester",
+    "address": "83 Sibson Road, Leicester LE4 4NB",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.just-nails.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 116 319 5959",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Acrylic full set",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Powder full set",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Hand shape Gel/Shellac polish",
+        "amount": 22,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.just-nails.uk/services.html",
+    "sourceUrls": [
+      "http://www.just-nails.uk/",
+      "https://www.instagram.com/justnails.birstall"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.678413,
+    "lng": -1.122661,
+    "facebook": "https://www.facebook.com/justnails.birstall"
+  },
+  {
+    "id": "natalie-nail-and-spa-leicester",
+    "name": "Natalie Nail And Spa",
+    "area": "leicester",
+    "address": "24 High Street, Leicester LE1 5YN",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://natalienailspa.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 116 251 8899",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Acrylic with Gel colour",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure with Gel colour",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://natalienailspa.co.uk/price/",
+    "sourceUrls": [
+      "https://natalienailspa.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.635746,
+    "lng": -1.134989,
+    "facebook": "https://www.facebook.com/Natalie-Nail-Spa-205612076915001"
+  },
+  {
+    "id": "natural-wellbeing-leicester",
+    "name": "Natural Wellbeing Leicester",
+    "area": "leicester",
+    "address": "16 High Street, Syston, Leicester LE7 1GP",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.naturalwellbeing-leicester.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7415 898886",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Deep tissue & sports massage 60 minutes",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://naturalwellbeing-leicester.co.uk/massages",
+    "sourceUrls": [
+      "https://naturalwellbeing-leicester.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.699715,
+    "lng": -1.073851
+  },
+  {
+    "id": "oriental-therapy-centre-leicester",
+    "name": "Oriental Therapy Centre",
+    "area": "leicester",
+    "address": "9 Belgrave Boulevard, Leicester LE4 2JD",
+    "services": [
+      "massage"
+    ],
+    "website": "https://orientalmassageleicester.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7551 500885",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Full Body Relaxing Massage 60 Minute",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "massage",
+        "label": "Deep Tissue Massage 60 Minute",
+        "amount": 30,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://orientalmassageleicester.co.uk/",
+    "sourceUrls": [
+      "https://orientalmassageleicester.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.665977,
+    "lng": -1.137665
+  },
+  {
+    "id": "massage-for-health-leicester",
+    "name": "Massage for Health Leicester",
+    "area": "leicester",
+    "address": "220 London Road, Leicester LE2 1NE",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "http://www.massageforhealthleicester.co.uk/how-to-find-us/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7947 741791",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Aromatherapy Facial Treatment",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.massageforhealthleicester.co.uk/massage-therapy-leicester/",
+    "sourceUrls": [
+      "http://www.massageforhealthleicester.co.uk/how-to-find-us/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.62352,
+    "lng": -1.11445,
+    "facebook": "https://www.facebook.com/Massage-For-Health-Leicester-105704798922395"
+  }
+]

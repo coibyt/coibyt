@@ -1,0 +1,1000 @@
+[
+  {
+    "id": "trio-worcester",
+    "name": "Trio",
+    "area": "worcester",
+    "address": "39 Friar Street, Worcester WR1 2NA",
+    "services": [
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.trioworcester.co.uk/",
+    "bookingUrl": "https://www.fresha.com/trio-worcester-iqx5q7wk/booking?menu=true&pId=48661",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1905 29814",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel polish",
+        "amount": 44,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB (builder in a bottle)",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning",
+        "amount": 67,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.trioworcester.co.uk/treatmentlist",
+    "sourceUrls": [
+      "https://www.trioworcester.co.uk/",
+      "https://www.instagram.com/trioworcester"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.189178,
+    "lng": -2.218688,
+    "facebook": "https://www.facebook.com/1871126436502505",
+    "embed": false
+  },
+  {
+    "id": "beautique-worcester",
+    "name": "Beautique",
+    "area": "worcester",
+    "address": "18A Friar Street, Worcester WR1 2LZ",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.beautiqueworcester.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=2fde1b2e-aeb9-4207-af52-5b11caf1dfa0&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1905 612588",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Équilibre Pureté Facial",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Rose Vitality Facial",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Classic Manicure",
+        "amount": 48,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautiqueworcester.co.uk/pricing/",
+    "sourceUrls": [
+      "https://beautiqueworcester.co.uk/",
+      "https://www.instagram.com/beautiqueworcester"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.190464,
+    "lng": -2.218922,
+    "facebook": "https://www.facebook.com/pages/Beautique/179421965474023",
+    "embed": false
+  },
+  {
+    "id": "the-cosmetic-lab-worcester",
+    "name": "The Cosmetic Lab",
+    "area": "worcester",
+    "address": "7a Severn Street, Worcester WR1 2ND",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.thecosmeticlab.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/the-cosmetic-lab-xx2e5tm6/services?lid=1218630&eid=2845545&pId=1156320",
+    "bookingPlatform": "fresha",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thecosmeticlab.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.187592,
+    "lng": -2.218963,
+    "embed": false
+  },
+  {
+    "id": "natures-way-beauty-salon-worcester",
+    "name": "Nature's Way Beauty Salon",
+    "area": "worcester",
+    "address": "14 Foregate Street, Worcester WR1 1DB",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://natureswayworcester.co.uk/",
+    "bookingUrl": "https://squareup.com/appointments/book/dyfybs47imp7ho/BDXEB2A377NCB/start",
+    "bookingPlatform": "square",
+    "phone": "+44 1905 726358",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Microdermabrasion",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Deep cleanse facial",
+        "amount": 57,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://natureswayworcester.co.uk/treatments/",
+    "sourceUrls": [
+      "https://natureswayworcester.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.195263,
+    "lng": -2.221879,
+    "facebook": "https://www.facebook.com/natureswayworcesterbeauty",
+    "embed": true
+  },
+  {
+    "id": "bijou-beauty-room-worcester",
+    "name": "Bijou Beauty Room",
+    "area": "worcester",
+    "address": "9A Lechmere Crescent, Worcester WR2 6ED",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://bijoubeautyworcester.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7718 489734",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.bijoubeautyworcester.co.uk/",
+      "https://www.instagram.com/bijoubeautyroom"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.204235,
+    "lng": -2.243383,
+    "facebook": "https://www.facebook.com/bijoubeautyroom"
+  },
+  {
+    "id": "beauty-by-tabitha-worcester",
+    "name": "Beauty by Tabitha",
+    "area": "worcester",
+    "address": "2 St Johns, Worcester WR2 5AH",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "hairdressers",
+      "massage"
+    ],
+    "website": "https://www.beautybytabitha.co.uk/",
+    "bookingUrl": "https://www.phorest.com/salon/beautybytabitha",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1905 748877",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Standard Dermaplaning",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Advanced Dermaplaning",
+        "amount": 84,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermalogica Glass Nano Infusion Facial",
+        "amount": 94,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautybytabitha.co.uk/skin-services",
+    "sourceUrls": [
+      "https://www.beautybytabitha.co.uk/",
+      "https://www.instagram.com/beautybytabithasalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.188774,
+    "lng": -2.233301,
+    "facebook": "https://www.facebook.com/www.beautybytabitha.co.uk",
+    "embed": true
+  },
+  {
+    "id": "simply-beautiful-worcester",
+    "name": "Simply Beautiful",
+    "area": "worcester",
+    "address": "3 St Swithin's Street, Worcester WR1 2PY",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.simplybeautifulworcester.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1905 731178",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.simplybeautifulworcester.co.uk/",
+      "https://www.instagram.com/simplybeautifulworcester"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.192806,
+    "lng": -2.220606,
+    "facebook": "https://www.facebook.com/Simply-Beautiful-175110162527372"
+  },
+  {
+    "id": "prestige-brows-worcester",
+    "name": "Prestige Brows",
+    "area": "worcester",
+    "address": "76 Liverpool Road, Worcester WR5 1QH",
+    "services": [
+      "beauty-salons",
+      "eyelash-extensions"
+    ],
+    "website": "https://www.prestigebrows.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Microneedling",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Volume lashes",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Hybrid lashes",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Classic lashes",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://prestigebrows.com/pages/services-prices",
+    "sourceUrls": [
+      "https://prestigebrows.com/",
+      "https://www.instagram.com/prestigebrows"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.187191,
+    "lng": -2.198358,
+    "facebook": "https://www.facebook.com/prestigebrows"
+  },
+  {
+    "id": "flow-holistic-therapy-worcester",
+    "name": "Flow Holistic Therapy",
+    "area": "worcester",
+    "address": "32 Foregate Street, Worcester WR1 1EE",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.flowholistictherapy.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7875 261096",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://flowholistictherapy.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.195835,
+    "lng": -2.222821,
+    "facebook": "https://www.facebook.com/FlowHolisticTherapyWorcester"
+  },
+  {
+    "id": "revive-skin-and-laser-centre-worcester",
+    "name": "Revive Skin and Laser Centre",
+    "area": "worcester",
+    "address": "25 Reindeer Court, Worcester WR1 2DS",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.reviveskinandlaser.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7944 057751",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://reviveskinandlaser.co.uk/",
+      "https://www.instagram.com/reviveskinandlasercentre"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.192406,
+    "lng": -2.218832,
+    "facebook": "https://www.facebook.com/ReviveWorcesterclinic"
+  },
+  {
+    "id": "the-face-worcester",
+    "name": "The Face",
+    "area": "worcester",
+    "address": "Moorcroft Green, Broomhall, Worcester WR5 2GY",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.4theface.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7595 333503",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.4theface.co.uk/",
+      "https://www.instagram.com/theface_worcester"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.164443,
+    "lng": -2.206878,
+    "approx": true,
+    "facebook": "https://www.facebook.com/4theface"
+  },
+  {
+    "id": "amore-dagmara-worcester",
+    "name": "Amore Dagmara",
+    "area": "worcester",
+    "address": "Checketts Lane, Worcester WR3 7JW",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://amoredagmara.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7648 455059",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://amoredagmara.co.uk/",
+      "https://www.instagram.com/amore_dagmara",
+      "https://www.tiktok.com/@amore_dagmara"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.215843,
+    "lng": -2.222049,
+    "facebook": "https://www.facebook.com/111013201833904"
+  },
+  {
+    "id": "scamps-barbers-worcester",
+    "name": "Scamps Barbers",
+    "area": "worcester",
+    "address": "38 Astwood Road, Worcester WR3 8EZ",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.scamps-barbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7496 624999",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Skin fades",
+        "amount": 15,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.scamps-barbers.co.uk/prices/",
+    "sourceUrls": [
+      "https://www.scamps-barbers.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.202774,
+    "lng": -2.208488
+  },
+  {
+    "id": "barbertown-worcester",
+    "name": "Barbertown Worcester",
+    "area": "worcester",
+    "address": "54 St John's, Worcester WR2 5AJ",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.barbertown.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1905 420463",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircut",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skinfade",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.barbertown.co.uk/services/",
+    "sourceUrls": [
+      "https://www.barbertown.co.uk/",
+      "https://www.instagram.com/barbertownworcs"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.187271,
+    "lng": -2.235431,
+    "facebook": "https://www.facebook.com/jonsbarbertown"
+  },
+  {
+    "id": "blow-your-top-worcester",
+    "name": "Blow Your Top",
+    "area": "worcester",
+    "address": "Flat 2, 24 Friar Street, Worcester WR1 2LZ",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.blowyourtop-worcester.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7794 086403",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Skin fade",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.blowyourtop-worcester.co.uk/",
+    "sourceUrls": [
+      "https://www.blowyourtop-worcester.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.190289,
+    "lng": -2.219035,
+    "facebook": "https://www.facebook.com/profile.php?id=100083110887265"
+  },
+  {
+    "id": "journey-hair-beauty-aesthetics-worcester",
+    "name": "Journey Hair Beauty Aesthetics",
+    "area": "worcester",
+    "address": "11 Copenhagen Street, Worcester WR1 2HB",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.journeyworcester.com/",
+    "bookingUrl": "https://www.phorest.com/salon/journeyhairbeauty/book/service-selection?showSpecialOffers=false",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1905 330444",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and Finish – (Long Hair)",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry – (Short Hair)",
+        "amount": 20,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry – (Long Hair)",
+        "amount": 25,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.journeyworcester.com/hairdressers-worcester",
+    "sourceUrls": [
+      "https://www.journeyworcester.com/",
+      "https://www.instagram.com/journeyworcester"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.190857,
+    "lng": -2.221109,
+    "facebook": "https://www.facebook.com/journeyworcester",
+    "embed": true
+  },
+  {
+    "id": "sunrise-hair-and-beauty-worcester",
+    "name": "Sunrise Hair And Beauty",
+    "area": "worcester",
+    "address": "140 Monarch Drive, Worcester WR2 6EU",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.sunrisehairandbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1905 421534",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sunrisehairandbeauty.co.uk/",
+      "https://www.instagram.com/sunrisehairandbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.203419,
+    "lng": -2.24491,
+    "facebook": "https://www.facebook.com/sunrisesalonshairandbeauty"
+  },
+  {
+    "id": "all-about-me-worcester",
+    "name": "All About Me",
+    "area": "worcester",
+    "address": "Flat, 31 Sidbury, Worcester WR1 2HT",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://www.loveallaboutme.co.uk/",
+    "bookingUrl": "https://phorest.com/book/salons/allaboutmesidbury",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1905 700740",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel Manicure",
+        "amount": 42,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.loveallaboutme.co.uk/treatments/nails",
+    "sourceUrls": [
+      "https://www.loveallaboutme.co.uk/",
+      "https://www.instagram.com/loveallaboutme"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.188503,
+    "lng": -2.2184,
+    "facebook": "https://www.facebook.com/LoveAllAboutMe",
+    "embed": true
+  },
+  {
+    "id": "aphrodite-hair-and-beauty-salon-worcester",
+    "name": "Aphrodite-Hair and Beauty Salon Worcester",
+    "area": "worcester",
+    "address": "13 Trinity Street, Worcester WR1 2PW",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.aphrodite-worcester.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Dry Cut",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash, Cut and Finish",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash & Blow-dry",
+        "amount": 32.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.aphrodite-worcester.co.uk/pricing-services",
+    "sourceUrls": [
+      "https://www.aphrodite-worcester.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.193279,
+    "lng": -2.22002,
+    "facebook": "https://www.facebook.com/179613542096837"
+  },
+  {
+    "id": "no-12-hair-beauty-worcester",
+    "name": "No 12 Hair & Beauty",
+    "area": "worcester",
+    "address": "12 Ombersley Road, Worcester WR3 7ET",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.no12hairandbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1905 24900",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.no12hairandbeauty.com/",
+      "https://www.instagram.com/no12hairandbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.20826,
+    "lng": -2.226848,
+    "facebook": "https://www.facebook.com/no12hairandbeauty"
+  },
+  {
+    "id": "wicked-hair-worcester",
+    "name": "Wicked Hair",
+    "area": "worcester",
+    "address": "102 High Street, Worcester WR1 2HW",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.wicked-hair.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1905 26341",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://wicked-hair.com/",
+      "https://www.instagram.com/wickedhairworcester"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.189953,
+    "lng": -2.220585,
+    "facebook": "https://www.facebook.com/wickedhairsalonworcester"
+  },
+  {
+    "id": "inspirations-worcester",
+    "name": "Inspirations",
+    "area": "worcester",
+    "address": "6 College Street, Worcester WR1 2LU",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.inspirationhair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1905 25750",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Restyle/First Visit",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut And Finish",
+        "amount": 74,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Short Blowdry",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel nails",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.inspirationhair.co.uk/prices/",
+    "sourceUrls": [
+      "https://www.inspirationhair.co.uk/",
+      "https://www.instagram.com/inspiration_hairdressing"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.189407,
+    "lng": -2.219652,
+    "facebook": "https://www.facebook.com/inspirationworcester"
+  },
+  {
+    "id": "riah-hair-beauty-worcester",
+    "name": "RIAH Hair & Beauty",
+    "area": "worcester",
+    "address": "4 Pinkett Street, Worcester WR3 7EB",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "http://www.riahhairandbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1905 619700",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish",
+        "amount": 51,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish Long Hair",
+        "amount": 56,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure With Polish",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure With Gel Polish",
+        "amount": 32,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.riahhairandbeauty.co.uk/",
+    "sourceUrls": [
+      "http://www.riahhairandbeauty.co.uk/",
+      "https://www.instagram.com/RiahHairUK"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.214184,
+    "lng": -2.22705,
+    "facebook": "https://www.facebook.com/RiahHairBeauty"
+  },
+  {
+    "id": "the-italian-boy-worcester",
+    "name": "The Italian Boy",
+    "area": "worcester",
+    "address": "71 Sidbury, Worcester WR1 2HU",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.theitalianboy.com/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=0a5187f9-74fe-4029-a7e1-f08bc9b66794&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1905 863640",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry – Short",
+        "amount": 66,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry – Long",
+        "amount": 69,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry – Short",
+        "amount": 43,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.theitalianboy.com/",
+    "sourceUrls": [
+      "https://www.theitalianboy.com/",
+      "https://www.instagram.com/the_italian_boy_worcester"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.18766,
+    "lng": -2.217468,
+    "facebook": "https://www.facebook.com/TheItalianBoyWorcester",
+    "embed": false
+  },
+  {
+    "id": "clairestyle-award-winning-hairdresser-worcester",
+    "name": "ClaireStyle - Award Winning Hairdresser",
+    "area": "worcester",
+    "address": "39 Gresham Road, Worcester WR2 5QR",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.clairestyle.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1905 426286",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Dry Cut",
+        "amount": 27,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry",
+        "amount": 36,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 25,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.clairestyle.uk/pricing/",
+    "sourceUrls": [
+      "https://www.clairestyle.uk/",
+      "https://www.instagram.com/clairestyleuk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.193031,
+    "lng": -2.253755,
+    "facebook": "https://www.facebook.com/clairestyleuk"
+  },
+  {
+    "id": "perfect-nails-lashes-worcester",
+    "name": "Perfect Nails & Lashes",
+    "area": "worcester",
+    "address": "2 Queen Street, Worcester WR1 2PL",
+    "services": [
+      "nail-salons",
+      "eyelash-extensions",
+      "beauty-salons"
+    ],
+    "website": "https://www.perfectnailsandlashes.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1905 612444",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Fingernails Gel Polish",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Full Set with Gel Polish",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Overlay",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Hybrid Eyelashes",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Classic Eyelashes",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Volume Lashes",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.perfectnailsandlashes.co.uk/book-online-perfect-nails-and-lashes",
+    "sourceUrls": [
+      "https://www.perfectnailsandlashes.co.uk/",
+      "https://www.instagram.com/perfectnailslashes"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.193493,
+    "lng": -2.219273,
+    "facebook": "https://www.facebook.com/241738642532489"
+  },
+  {
+    "id": "escape-spa-and-massage-worcester",
+    "name": "Escape Spa and Massage",
+    "area": "worcester",
+    "address": "6 Sansome Walk, Worcester WR1 1LH",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "http://www.escapespaandmassage.co.uk/",
+    "bookingUrl": "https://app.shedul.com/online_bookings/155442/link",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1905 611415",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.escapespaandmassage.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.195797,
+    "lng": -2.220294,
+    "facebook": "https://www.facebook.com/escapespaandmassage",
+    "embed": false
+  },
+  {
+    "id": "worcester-thai-spa-worcester",
+    "name": "Worcester Thai Spa",
+    "area": "worcester",
+    "address": "8 London Road, Worcester WR5 2DL",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.worcesterthaispa.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7377 776596",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Deep Tissue Massage One hour",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aromatherapy Hot Oil Massage One hour",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai Massage One hour",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.worcesterthaispa.com/price-list",
+    "sourceUrls": [
+      "https://www.worcesterthaispa.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.186722,
+    "lng": -2.216084
+  }
+]

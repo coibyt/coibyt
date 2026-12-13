@@ -1,0 +1,844 @@
+[
+  {
+    "id": "impressions-high-wycombe",
+    "name": "Impressions",
+    "area": "high-wycombe",
+    "address": "190 Cressex Road, High Wycombe HP12 4UA",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.impressionshairdesign.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1494 761990",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 40.5,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish",
+        "amount": 46,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle & Finish",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.impressionshairdesign.co.uk/hair.aspx",
+    "sourceUrls": [
+      "https://www.impressionshairdesign.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.616718,
+    "lng": -0.782642,
+    "facebook": "https://www.facebook.com/impressions.hair.3"
+  },
+  {
+    "id": "serenity-lounge-high-wycombe",
+    "name": "Serenity Lounge",
+    "area": "high-wycombe",
+    "address": "4 The Green, High Wycombe HP10 0EE",
+    "services": [
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.serenitylounge.co/",
+    "bookingUrl": "https://www.fresha.com/book-now/serenity-lounge-ocif68wu/services?lid=296724&eid=879324&share&pId=276872",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7833 376958",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Jessica Manicure",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Jessica GELeration Manicure",
+        "amount": 38.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://serenitylounge.co/services",
+    "sourceUrls": [
+      "https://serenitylounge.co/",
+      "https://www.instagram.com/Serenitylounge"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.58868,
+    "lng": -0.682989,
+    "facebook": "https://www.facebook.com/serenitylounge",
+    "embed": false
+  },
+  {
+    "id": "josephine-health-beauty-studio-high-wycombe",
+    "name": "Josephine Health & Beauty Studio",
+    "area": "high-wycombe",
+    "address": "35 Park Parade Center, High Wycombe HP15 7AA",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "http://www.josephinebeauty.co.uk/",
+    "bookingUrl": "https://phorest.com/book/salons/josephinehealthandbeauty",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1494 711955",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://josephinehealthandbeautystudio.co.uk/",
+      "https://www.instagram.com/josephinebeautystudio"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.658298,
+    "lng": -0.7098,
+    "facebook": "https://www.facebook.com/JosephineHealthAndBeauty",
+    "embed": true
+  },
+  {
+    "id": "altea-beauty-rooms-high-wycombe",
+    "name": "Altea Beauty Rooms",
+    "area": "high-wycombe",
+    "address": "High Street, High Wycombe HP13 5XJ",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.annabelsacupuncture.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7506 313903",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.annabelsacupuncture.co.uk/",
+      "https://www.instagram.com/annabels_acupuncture"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.648861,
+    "lng": -0.775115,
+    "facebook": "https://www.facebook.com/Annabelsacupuncture"
+  },
+  {
+    "id": "summer-rocks-beauty-high-wycombe",
+    "name": "Summer Rocks Beauty",
+    "area": "high-wycombe",
+    "address": "21 Hammersley Lane, High Wycombe HP13 7BN",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.summerrocks.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7917 875111",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "1 hour facial 1 hr",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Skin calm facial 1 hr 15 mins",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Purifying facial 1 hr 15 mins",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Full body massage 1 hr",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://summerrocks.co.uk/price-list/",
+    "sourceUrls": [
+      "https://summerrocks.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.618824,
+    "lng": -0.705784,
+    "facebook": "https://www.facebook.com/365764113595296"
+  },
+  {
+    "id": "modern-alchemy-beauty-high-wycombe",
+    "name": "Modern Alchemy Beauty",
+    "area": "high-wycombe",
+    "address": "12 Pusey Way, High Wycombe HP14 3LG",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://modernalchemy.book.app/",
+    "bookingUrl": "https://www.ovatu.com?source=bookapp-site&business=modern-alchemy",
+    "bookingPlatform": "ovatu",
+    "phone": "+44 7745 330742",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://modernalchemy.book.app/",
+      "https://www.instagram.com/modern.alchemybeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.624249,
+    "lng": -0.826731,
+    "facebook": "https://www.facebook.com/112772040066376",
+    "embed": true
+  },
+  {
+    "id": "sunbodies-high-wycombe",
+    "name": "Sunbodies",
+    "area": "high-wycombe",
+    "address": "81 Main Road, High Wycombe HP14 4PZ",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "http://www.sunbodies.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1494 565619",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Dr. pen microneedling",
+        "amount": 85,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.vanitybeautynaphill.com/treatments",
+    "sourceUrls": [
+      "https://www.vanitybeautynaphill.com/",
+      "https://www.instagram.com/Vanitybeautynaphill"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.665195,
+    "lng": -0.777316,
+    "facebook": "https://www.facebook.com/vanitybeautynaphill"
+  },
+  {
+    "id": "the-beauty-retreat-high-wycombe",
+    "name": "The Beauty Retreat",
+    "area": "high-wycombe",
+    "address": "Juniper Cl, High Wycombe HP15 7RW",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.thebeautyretreat.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7790 512371",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Eve Taylor Essential Facial 55 mins",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Eve Taylor Intensive Facial 75 mins",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel polish",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Swedish Massage 55mins",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aromatherapy Massage 55mins",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep Tissue Massage 55mins",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thebeautyretreat.uk/",
+    "sourceUrls": [
+      "https://www.thebeautyretreat.uk/",
+      "https://www.instagram.com/thebeautyretreathazlemere"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.648338,
+    "lng": -0.705174,
+    "facebook": "https://www.facebook.com/beautyretreat2018"
+  },
+  {
+    "id": "rkbeautyboutique-high-wycombe",
+    "name": "Rkbeautyboutique",
+    "area": "high-wycombe",
+    "address": "61B Heath End Road, High Wycombe HP10 9EJ",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.rkbeautyboutique.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7940 351007",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.rkbeautyboutique.co.uk/copy-of-waxing",
+    "sourceUrls": [
+      "https://www.rkbeautyboutique.co.uk/",
+      "https://www.instagram.com/rkbeauty_boutique"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.603943,
+    "lng": -0.715052,
+    "facebook": "https://www.facebook.com/rkyourbeauty"
+  },
+  {
+    "id": "roccola-hair-high-wycombe",
+    "name": "Roccola Hair",
+    "area": "high-wycombe",
+    "address": "18 Crendon Street, High Wycombe HP13 6LS",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.roccolahair.com/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=415701cf-12b7-4424-b763-d004d452b40b&tab=book",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Longer Blow Dry/Re-Style",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 42,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.roccolahair.com/site/price-list/",
+    "sourceUrls": [
+      "https://www.roccolahair.com/site/",
+      "https://www.instagram.com/roccolahairinsta"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.628868,
+    "lng": -0.747007,
+    "facebook": "https://www.facebook.com/roccolahair",
+    "embed": false
+  },
+  {
+    "id": "elwoods-hair-beauty-high-wycombe",
+    "name": "Elwoods Hair & Beauty",
+    "area": "high-wycombe",
+    "address": "8a Church Street, High Wycombe HP11 2DE",
+    "services": [
+      "hairdressers",
+      "barbers",
+      "massage"
+    ],
+    "website": "https://www.elwoods-hair.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1494 525050",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut (Includes a rough dry)",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut and Finish",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish Long hair/Restyle",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Wet Cut (Includes a rough dry)",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Dry Cut",
+        "amount": 20,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.elwoods-hair.com/prices",
+    "sourceUrls": [
+      "https://www.elwoods-hair.com/",
+      "https://www.instagram.com/elwoods_hair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.630081,
+    "lng": -0.751016,
+    "facebook": "https://www.facebook.com/elwoods.hair"
+  },
+  {
+    "id": "optionz-hair-and-beauty-high-wycombe",
+    "name": "Optionz Hair And Beauty",
+    "area": "high-wycombe",
+    "address": "3, Plomer Green Avenue, High Wycombe HP13 5UW",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.optionzhairbeautylaser.co.uk/",
+    "bookingUrl": "http://optionzbeautysalon.booksy.com/a/",
+    "bookingPlatform": "booksy",
+    "phone": "+44 7983 645857",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.optionzhairbeautylaser.co.uk/",
+      "https://www.instagram.com/optionzbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.64439,
+    "lng": -0.774647,
+    "facebook": "https://www.facebook.com/optionzbeauty",
+    "embed": false
+  },
+  {
+    "id": "spirit-hair-company-high-wycombe",
+    "name": "Spirit Hair Company",
+    "area": "high-wycombe",
+    "address": "Kathleen Cottage, High Street, High Wycombe HP13 5XJ",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://www.spirithaircompany.com",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=7005081d-1f1b-4d00-bd1d-e34cd34b99af&tab=contact",
+    "bookingPlatform": "other",
+    "phone": "+44 1494 440132",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Long Blow Dry – (thick hair) 60 mins",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Long Blow Dry – (straight/irons/ waves) 45 mins",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Root Regrowth 30 mins",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://spirithaircompany.com/gender-neutral-prices/",
+    "sourceUrls": [
+      "https://spirithaircompany.com/",
+      "https://www.instagram.com/spirithairco"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.648735,
+    "lng": -0.775646,
+    "facebook": "https://www.facebook.com/spirithaircompany",
+    "embed": false
+  },
+  {
+    "id": "the-cutting-studio-high-wycombe",
+    "name": "The Cutting Studio",
+    "area": "high-wycombe",
+    "address": "5 Park Parade Center, High Wycombe HP15 7AA",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://thecuttingstudio.net/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=20e9e9ac-1202-4623-ada2-abab04bcc45c&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1494 714204",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Luxury Ladies Cut & Finish",
+        "amount": 82,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies Cut & Finish",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 42,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Wet Cut",
+        "amount": 42,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.thecuttingstudio.net/hair-prices-hazlemere-hair-salon/",
+    "sourceUrls": [
+      "https://www.thecuttingstudio.net/",
+      "https://www.instagram.com/thecuttingstudio"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.657459,
+    "lng": -0.7095,
+    "facebook": "https://www.facebook.com/yourhairourpassion",
+    "embed": false
+  },
+  {
+    "id": "the-salon-on-the-green-high-wycombe",
+    "name": "The Salon on the Green",
+    "area": "high-wycombe",
+    "address": "Church Street, High Wycombe HP14 3TH",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.thesalononthegreen.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1494 485183",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut, shampoo & set",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle & blow dry",
+        "amount": 70,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & blow dry",
+        "amount": 59,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thesalononthegreen.com/",
+    "sourceUrls": [
+      "https://www.thesalononthegreen.com/",
+      "https://www.instagram.com/thesalon_onthegreen"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.660973,
+    "lng": -0.90243,
+    "facebook": "https://www.facebook.com/thesalononthegreen"
+  },
+  {
+    "id": "bette-ros-hair-salon-high-wycombe",
+    "name": "Bette-Ro’s Hair Salon",
+    "area": "high-wycombe",
+    "address": "Hughenden Boulevard, High Wycombe HP13 5GD",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://bette-ros.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1494 928609",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry Short Hair",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry Medium Hair",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry Long Hair",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.bette-ros.co.uk/our-prices",
+    "sourceUrls": [
+      "https://www.bette-ros.co.uk/",
+      "https://www.instagram.com/bette_ros_salon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.639999,
+    "lng": -0.75298,
+    "facebook": "https://www.facebook.com/217332258123756"
+  },
+  {
+    "id": "hg-hair-high-wycombe",
+    "name": "HG hair",
+    "area": "high-wycombe",
+    "address": "1 Lynford Parade, High Wycombe HP15 6RW",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://holmergreenhair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1494 713580",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Dry Cut",
+        "amount": 29,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash & cut",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash, cut & blowdry",
+        "amount": 52,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://holmergreenhair.co.uk/pages/pricelists",
+    "sourceUrls": [
+      "https://holmergreenhair.co.uk/",
+      "https://www.instagram.com/jennies.unisex.hair.salon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.664764,
+    "lng": -0.694574,
+    "facebook": "https://www.facebook.com/profile.php?id=100057498106155"
+  },
+  {
+    "id": "lourenco-barbers-high-wycombe",
+    "name": "Lourenco Barbers",
+    "area": "high-wycombe",
+    "address": "52 Castle Street, High Wycombe HP13 6RG",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.lourencosbarbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7928 375143",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lourencosbarbers.co.uk/",
+      "https://www.instagram.com/lourencobarbers",
+      "https://www.tiktok.com/@allthingslourenco"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.629543,
+    "lng": -0.74772,
+    "facebook": "https://www.facebook.com/LourencoBarbers"
+  },
+  {
+    "id": "quinto-mario-high-wycombe",
+    "name": "Quinto & Mario",
+    "area": "high-wycombe",
+    "address": "64 Bridge Street, High Wycombe HP11 2EL",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://quintoandmario.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1494 533849",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.quintoandmario.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.631771,
+    "lng": -0.756533,
+    "facebook": "https://www.facebook.com/profile.php?id=100064134941107"
+  },
+  {
+    "id": "princess-nails-high-wycombe",
+    "name": "Princess Nails High Wycombe",
+    "area": "high-wycombe",
+    "address": "6 White Hart Street, High Wycombe HP11 2HL",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.princessnailssalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1494 258112",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "BIAB on natural",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB on extensions",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 15,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.princessnailssalon.co.uk/treatments.html",
+    "sourceUrls": [
+      "https://www.princessnailssalon.co.uk/",
+      "https://www.instagram.com/princessnail_high_wycombe"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.629608,
+    "lng": -0.751872,
+    "facebook": "https://www.facebook.com/pages/category/Nail-Salon/Princess-Nails-High-Wycombe-106040447963445"
+  },
+  {
+    "id": "thai-palm-massage-therapy-high-wycombe",
+    "name": "Thai Palm Massage Therapy",
+    "area": "high-wycombe",
+    "address": "37 Totteridge Road, High Wycombe HP13 6EB",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.thai-palm.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1494 256466",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Thai aromatherapy 60 min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Thai herbal compress 60 min",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thai-palm.com/",
+    "sourceUrls": [
+      "https://thai-palm.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.629723,
+    "lng": -0.742151
+  },
+  {
+    "id": "massage-high-wycombe",
+    "name": "Massage High Wycombe",
+    "area": "high-wycombe",
+    "address": "8 Dashwood Avenue, High Wycombe HP12 3DN",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.chinagirlsmassage4u.co.uk/index.html",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7876 323379",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.chinagirlsmassage4u.co.uk/index.html"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.633255,
+    "lng": -0.768485
+  },
+  {
+    "id": "cjs-muscle-therapy-high-wycombe",
+    "name": "Cjs Muscle Therapy",
+    "area": "high-wycombe",
+    "address": "5 Waterside, High Wycombe HP10 0HW",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.cjsmuscletherapy.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7743 950231",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.cjsmuscletherapy.co.uk/",
+      "https://www.instagram.com/cjsmtsportsmassage"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.595493,
+    "lng": -0.683894,
+    "facebook": "https://www.facebook.com/cjsmuscletherapy"
+  }
+]

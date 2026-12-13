@@ -1,0 +1,244 @@
+[
+  {
+    "id": "omeya-day-spa-bangor",
+    "name": "Omeya Day Spa, Bangor",
+    "area": "bangor",
+    "address": "44 High Street, Bangor BT20 5AZ",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.omeyadayspa.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 28 9145 2223",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.omeyadayspa.co.uk/",
+      "https://www.instagram.com/omeya_bangor"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.66338,
+    "lng": -5.665241,
+    "facebook": "https://www.facebook.com/omeyadayspa"
+  },
+  {
+    "id": "luxe-day-spa-bangor",
+    "name": "Luxe Day Spa",
+    "area": "bangor",
+    "address": "150 Crawfordsburn Road, Bangor BT19 1GB",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.luxedayspa.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 28 9185 2112",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Luxe Custom Facial 30mins",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Marine Glow Facial 45mins",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Prescription Facial 60mins",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Relaxing Well-Being Massage 60mins",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.luxedayspa.co.uk/treatment-menu/",
+    "sourceUrls": [
+      "https://www.luxedayspa.co.uk/",
+      "https://www.instagram.com/the_brow_mistress"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.630882,
+    "lng": -5.726424,
+    "facebook": "https://www.facebook.com/luxedayspabangor"
+  },
+  {
+    "id": "renew-beauty-studio-bangor",
+    "name": "Renew Beauty Studio",
+    "area": "bangor",
+    "address": "12 Balloo Avenue, Bangor BT19 7QT",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.renewbeautystudio.com/",
+    "bookingUrl": "https://www.fresha.com/a/renew-beauty-studio-bangor-12-balloo-avenue-xmsydygj/booking?menu=true",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7852 559617",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.renewbeautystudio.com/",
+      "https://www.instagram.com/renewbeautystudiobangor"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.642651,
+    "lng": -5.670963,
+    "facebook": "https://www.facebook.com/renewbeautystudiobangor",
+    "embed": false
+  },
+  {
+    "id": "studio-41-bangor",
+    "name": "Studio 41 Bangor",
+    "area": "bangor",
+    "address": "41 Brunswick Road, Bangor BT20 3DS",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.studio41bangor.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 28 9127 1173",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.studio41bangor.com/",
+      "https://www.instagram.com/studio41bangor"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.658569,
+    "lng": -5.680695,
+    "facebook": "https://www.facebook.com/studio41bangor"
+  },
+  {
+    "id": "harper-beauty-bangor",
+    "name": "Harper Beauty",
+    "area": "bangor",
+    "address": "7 Station Square, Bangor BT19 1TN",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.harperbeauty.co.uk/",
+    "bookingUrl": "https://phorest.com/book/salons/deborahharper",
+    "bookingPlatform": "phorest",
+    "phone": "+44 28 9185 2859",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.harperbeauty.co.uk/",
+      "https://www.instagram.com/harper_beauty_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.666603,
+    "lng": -5.740834,
+    "facebook": "https://www.facebook.com/harperbeautyHB",
+    "embed": true
+  },
+  {
+    "id": "absolute-face-body-bangor",
+    "name": "Absolute Face & Body",
+    "area": "bangor",
+    "address": "19 Thornleigh Gardens, Bangor BT20 4NW",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.absolutefaceandbody.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 28 9127 3304",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Pro 60 Micro-needling",
+        "amount": 155,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.absolutefaceandbody.co.uk/beauty-clinic-bangor-skin-clinic-bangor-dermalogica-treatment/",
+    "sourceUrls": [
+      "https://www.absolutefaceandbody.co.uk/",
+      "https://www.instagram.com/absolute_fb_bangor"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.660091,
+    "lng": -5.646467,
+    "facebook": "https://www.facebook.com/absoluteface"
+  },
+  {
+    "id": "js-aesthetics-beauty-lounge-bangor",
+    "name": "JS Aesthetics Beauty Lounge",
+    "area": "bangor",
+    "address": "4 Lord Warden's Court, Bangor BT19 1GJ",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.jsaestheticsbeautylounge.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7889 178320",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Microneedling",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Chemical Peel",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplane Facial",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://jsaestheticsbeautylounge.co.uk/treatments.html",
+    "sourceUrls": [
+      "https://jsaestheticsbeautylounge.co.uk/",
+      "https://www.instagram.com/jsaestheticsbeautylounge"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.641472,
+    "lng": -5.688353,
+    "facebook": "https://www.facebook.com/315447875553728"
+  },
+  {
+    "id": "muscleworks-sports-massage-therapy-bangor",
+    "name": "Muscleworks Sports Massage Therapy",
+    "area": "bangor",
+    "address": "12 Balloo Avenue, Bangor BT19 7QT",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.muscleworkssportsmassagebangor.com/",
+    "bookingUrl": "https://muscleworksonlinebooking.as.me/",
+    "bookingPlatform": "acuity",
+    "phone": "+44 7545 986890",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.muscleworkssportsmassagebangor.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 54.642612,
+    "lng": -5.670823,
+    "facebook": "https://www.facebook.com/muscleworksbangor",
+    "embed": true
+  }
+]

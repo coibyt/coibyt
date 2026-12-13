@@ -1,0 +1,589 @@
+[
+  {
+    "id": "blades-gents-barbers-wrexham",
+    "name": "Blades Gents Barbers",
+    "area": "wrexham",
+    "address": "6 Ruabon Road, Wrexham LL13 7PB",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://bladesgentsbarbers.book.app/",
+    "bookingUrl": "https://www.ovatu.com?source=bookapp-site&business=blades-gents-barbers-wrexham-",
+    "bookingPlatform": "ovatu",
+    "phone": "+44 1978 312915",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bladesgentsbarbers.book.app/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.041595,
+    "lng": -2.997633,
+    "facebook": "https://www.facebook.com/280992558764880",
+    "embed": true
+  },
+  {
+    "id": "henrys-barbers-wrexham",
+    "name": "Henry's Barbers",
+    "area": "wrexham",
+    "address": "15 Charles Street, Wrexham LL13 8BT",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.henrysbarberswrexham.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1978 502577",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.henrysbarberswrexham.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.045471,
+    "lng": -2.99034,
+    "facebook": "https://www.facebook.com/101318245815922"
+  },
+  {
+    "id": "elements-thai-massage-wrexham",
+    "name": "Elements Thai Massage",
+    "area": "wrexham",
+    "address": "21 Charles Street, Wrexham LL13 8BT",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.elementsthaimassage.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7946 733888",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Thai Oil Massage 30mins",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "massage",
+        "label": "Deep Tissue Massage 30mins",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "massage",
+        "label": "Therapeutic / Pain Relief Massage 30mins",
+        "amount": 45,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.elementsthaimassage.co.uk/copy-of-treatments",
+    "sourceUrls": [
+      "https://www.elementsthaimassage.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.045429,
+    "lng": -2.990541,
+    "facebook": "https://www.facebook.com/elementsthaimassage"
+  },
+  {
+    "id": "crystal-moonstones-wrexham",
+    "name": "Crystal Moonstones",
+    "area": "wrexham",
+    "address": "12 Whitegate Fields, Wrexham LL13 9JE",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.crystalmoonstones.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7837 618305",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.crystalmoonstones.co.uk/",
+      "https://www.instagram.com/crystalmoonstones"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.082302,
+    "lng": -2.882388,
+    "facebook": "https://www.facebook.com/Crystal-Moon-101385191470756"
+  },
+  {
+    "id": "ayutthaya-thai-massage-and-spa-wrexham",
+    "name": "Ayutthaya Thai Massage and Spa",
+    "area": "wrexham",
+    "address": "24 Ruabon Road, Wrexham LL13 7PB",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.thaimassagewrexham.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1978 449125",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "60 minutes Aromatherapy",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "60 minutes Deep Tissue",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thaimassagewrexham.co.uk/",
+    "sourceUrls": [
+      "https://www.thaimassagewrexham.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.041374,
+    "lng": -2.998106,
+    "facebook": "https://www.facebook.com/profile.php?id=100092832672573"
+  },
+  {
+    "id": "salon-one-20-wrexham",
+    "name": "Salon One 20",
+    "area": "wrexham",
+    "address": "120 Rhosddu Road, Wrexham LL11 2NG",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://salonone20.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1978 266000",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salonone20.co.uk/",
+      "https://www.instagram.com/salonone_20"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.054596,
+    "lng": -2.998546,
+    "facebook": "https://www.facebook.com/569469593158917"
+  },
+  {
+    "id": "be-beautiful-wrexham",
+    "name": "Be Beautiful",
+    "area": "wrexham",
+    "address": "12 High Street, Wrexham LL12 9ET",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://bebeautiful761685.book.app/",
+    "bookingUrl": "https://www.ovatu.com?source=bookapp-site&business=be-beautiful",
+    "bookingPlatform": "ovatu",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bebeautiful761685.book.app/",
+      "https://www.instagram.com/bebeautiful_beautysalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.109638,
+    "lng": -3.038796,
+    "facebook": "https://www.facebook.com/474816002572591",
+    "embed": true
+  },
+  {
+    "id": "glow-beauty-wrexham",
+    "name": "GLOW Beauty Wrexham",
+    "area": "wrexham",
+    "address": "3-4 Charles Street, Wrexham LL13 8BT",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://glow-beauty.com/",
+    "bookingUrl": "https://glowwrexham.phorest.me/locations/",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1978 357232",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://glow-beauty.com/",
+      "https://www.instagram.com/glow_beauty_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.045387,
+    "lng": -2.990442,
+    "facebook": "https://www.facebook.com/GLOWbeautysalons",
+    "embed": false
+  },
+  {
+    "id": "salon-l-a-wrexham",
+    "name": "Salon L A",
+    "area": "wrexham",
+    "address": "10 Pen Y Bryn, Wrexham LL13 7HY",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.salonlawrexham.co.uk/",
+    "bookingUrl": "https://www.vagaro.com/salonla/services",
+    "bookingPlatform": "vagaro",
+    "phone": "+44 7758 137108",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 20,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blowdry",
+        "amount": 25,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.salonlawrexham.co.uk/p-r-i-c-e-l-i-s-t",
+    "sourceUrls": [
+      "https://www.salonlawrexham.co.uk/",
+      "https://www.tiktok.com/@salonla"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.043198,
+    "lng": -2.995896,
+    "facebook": "https://www.facebook.com/lahair07",
+    "embed": false
+  },
+  {
+    "id": "the-beauty-hutt-wrexham",
+    "name": "The Beauty Hutt",
+    "area": "wrexham",
+    "address": "6 Hawarden Road, Wrexham LL12 9NW",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://thebeautyhutt.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7739 377934",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Luxury Microneedling Facial",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Luxury Dermaplane Facial",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Power Peptide Facial",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Manicure",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thebeautyhutt.uk/treatments",
+    "sourceUrls": [
+      "https://thebeautyhutt.uk/",
+      "https://www.instagram.com/the.beauty.hutt"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.117275,
+    "lng": -3.033779,
+    "facebook": "https://www.facebook.com/1664327990538732"
+  },
+  {
+    "id": "the-secret-spa-wrexham",
+    "name": "The Secret Spa",
+    "area": "wrexham",
+    "address": "3, The Cross, Wrexham LL13 9YG",
+    "services": [
+      "beauty-salons",
+      "massage",
+      "makeup-artists"
+    ],
+    "website": "https://www.thesecretspa.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/the-secret-spa-cjkjnthc/services?lid=429541&pId=400879",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1829 271693",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Glow Facial",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Skeyndor Facials",
+        "amount": 90,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Guinot Facials",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thesecretspa.co.uk/face",
+    "sourceUrls": [
+      "https://www.thesecretspa.co.uk/",
+      "https://www.instagram.com/thesecret.spa"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.079323,
+    "lng": -2.881513,
+    "approx": true,
+    "facebook": "https://www.facebook.com/thesecretspaholt",
+    "embed": false
+  },
+  {
+    "id": "gresford-skin-laser-clinic-wrexham",
+    "name": "Gresford Skin & Laser Clinic",
+    "area": "wrexham",
+    "address": "Gresford Skin & Laser Clinic, High Street, Gresford, Wrexham LL12 8PT",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.gresfordskincareclinic.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1978 854411",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.gresfordskincareclinic.co.uk/",
+      "https://www.instagram.com/gresford_laserclinic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.086682,
+    "lng": -2.974145,
+    "approx": true,
+    "facebook": "https://www.facebook.com/GresfordSkincareAndLaserClinic"
+  },
+  {
+    "id": "ivory-beauty-wrexham",
+    "name": "Ivory Beauty",
+    "area": "wrexham",
+    "address": "20 Temple Row, Wrexham LL13 8LY",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://ivorybeautywxm.book.app/",
+    "bookingUrl": "https://www.ovatu.com?source=bookapp-site&business=ivory-beauty",
+    "bookingPlatform": "ovatu",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ivorybeautywxm.book.app/",
+      "https://www.instagram.com/ivorybeauty1"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.044701,
+    "lng": -2.992351,
+    "facebook": "https://www.facebook.com/IVORYBeauty",
+    "embed": true
+  },
+  {
+    "id": "beauty-within-wrexham",
+    "name": "Beauty Within",
+    "area": "wrexham",
+    "address": "27 Chester Street, Wrexham LL13 8BG",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.beautywithinyourhome.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7940 964762",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautywithinyourhome.co.uk/",
+      "https://www.instagram.com/beautywithin_wrexham"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.047676,
+    "lng": -2.991912,
+    "facebook": "https://www.facebook.com/beautywithinwrexham"
+  },
+  {
+    "id": "styles-coedpoeth-wrexham",
+    "name": "Styles Coedpoeth",
+    "area": "wrexham",
+    "address": "17 Heol Maelor, Wrexham LL11 3LS",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://www.stylescoedpoeth.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1978 758070",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://new.stylescoedpoeth.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.051712,
+    "lng": -3.067103
+  },
+  {
+    "id": "elm-hair-beauty-wrexham",
+    "name": "Elm Hair & Beauty",
+    "area": "wrexham",
+    "address": "Unit 2, Chapter Court, 5 Queen Street, Wrexham LL11 1AP",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://elmhairandbeautywrexham.book.app/",
+    "bookingUrl": "https://www.ovatu.com?source=bookapp-site&business=elm-hair-and-beauty",
+    "bookingPlatform": "ovatu",
+    "phone": "+44 1978 263590",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://elmhairandbeautywrexham.book.app/",
+      "https://www.instagram.com/elmhairandbeautywrexham"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.0466,
+    "lng": -2.994013,
+    "facebook": "https://www.facebook.com/613749168771315",
+    "embed": true
+  },
+  {
+    "id": "ego-xcentric-hair-design-wrexham",
+    "name": "Ego Xcentric Hair Design",
+    "area": "wrexham",
+    "address": "3 Station Road, Wrexham LL13 0EF",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.ego-xcentric.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1978 710100",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ego-xcentric.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.9692,
+    "lng": -2.933861,
+    "facebook": "https://www.facebook.com/EgoXcentric"
+  },
+  {
+    "id": "new-wave-hair-wrexham",
+    "name": "New Wave Hair",
+    "area": "wrexham",
+    "address": "25 Charles Street, Wrexham LL13 8BT",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.newwavewrexham.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1978 290700",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.newwavewrexham.co.uk/",
+      "https://www.instagram.com/newwave.wrexham"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.045322,
+    "lng": -2.990931,
+    "facebook": "https://www.facebook.com/newwavewrexham"
+  },
+  {
+    "id": "studio-hair-wrexham",
+    "name": "Studio Hair",
+    "area": "wrexham",
+    "address": "2A Spring Road, Wrexham LL11 2LU",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://studiohairwrexham.book.app/",
+    "bookingUrl": "https://www.ovatu.com?source=bookapp-site&business=studio-hair",
+    "bookingPlatform": "ovatu",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://studiohairwrexham.book.app/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.052868,
+    "lng": -2.996416,
+    "facebook": "https://www.facebook.com/114396596601771",
+    "embed": true
+  },
+  {
+    "id": "fabulash-brow-and-aesthetics-wrexham",
+    "name": "Fabulash Brow and Aesthetics",
+    "area": "wrexham",
+    "address": "11 Norfolk Road, Borras Park Road, Wrexham LL12 7RS",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.fabulashbrowandaesthetics.com/",
+    "bookingUrl": "https://www.fresha.com/a/fabulash-brow-and-aesthetics-wrexham-uk-11-norfolk-road-rbnv5kwa",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7966 680214",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Essential Prescriptive Facial",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Ultra Bright Facial",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Winter Rescue Facial",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.fabulashbrowandaesthetics.com/facials/",
+    "sourceUrls": [
+      "https://www.fabulashbrowandaesthetics.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 53.060566,
+    "lng": -2.972621,
+    "facebook": "https://www.facebook.com/profile.php?id=100087323442277",
+    "embed": false
+  }
+]

@@ -1,0 +1,593 @@
+[
+  {
+    "id": "s11-spa-beauty-luton",
+    "name": "S11 Spa & Beauty",
+    "area": "luton",
+    "address": "68-72 George Street, Luton LU1 2BD",
+    "services": [
+      "beauty-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "https://www.s11spaandbeauty.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1582 722280",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Deep cleansing facial 1 hour",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "HydraFacial 1 hour",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "HydraFacial with LED 1 hour",
+        "amount": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://s11spaandbeauty.co.uk/facials/",
+    "sourceUrls": [
+      "https://s11spaandbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.879604,
+    "lng": -0.416892,
+    "facebook": "https://www.facebook.com/s11spa"
+  },
+  {
+    "id": "ultimate-beauty-salon-luton",
+    "name": "Ultimate Beauty Salon",
+    "area": "luton",
+    "address": "84 Wigmore Lane, Luton LU2 8AB",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://www.ultimatebeautyluton.co.uk/",
+    "bookingUrl": "https://phorest.com/book/salons/ultimatebeauty",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1582 480390",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Monu Facials",
+        "amount": 46,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.ultimatebeautyluton.co.uk/facials",
+    "sourceUrls": [
+      "https://www.ultimatebeautyluton.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.897587,
+    "lng": -0.389329,
+    "embed": true
+  },
+  {
+    "id": "marikas-beauty-room-luton",
+    "name": "Marika's Beauty Room",
+    "area": "luton",
+    "address": "62 The Belfry, Luton LU2 7GA",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.marikasbeautyroom.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7849 536393",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Facial cleansing - full treatment",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://marikasbeautyroom.co.uk/en/price-list/",
+    "sourceUrls": [
+      "https://marikasbeautyroom.co.uk/en/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.911633,
+    "lng": -0.412209,
+    "facebook": "https://www.facebook.com/Permanent-MakeUp-By-Marika-209740349578342"
+  },
+  {
+    "id": "jassi-beauty-parlour-luton",
+    "name": "Jassi Beauty Parlour",
+    "area": "luton",
+    "address": "16 West Way, Luton LU2 8DZ",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.jassibeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1582 512151",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://jassibeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.901245,
+    "lng": -0.382924
+  },
+  {
+    "id": "sopas-beauty-luton",
+    "name": "Sopa's Beauty",
+    "area": "luton",
+    "address": "24 Wellington Street, Luton LU1 2QH",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "https://www.sopasbeauty.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Natural tip Full Set",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Overlay",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Overlay UV",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://sopasbeauty.co.uk/nail-bar/",
+    "sourceUrls": [
+      "https://sopasbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.878979,
+    "lng": -0.418108,
+    "facebook": "https://www.facebook.com/profile.php?id=100063771871440"
+  },
+  {
+    "id": "cleopatra-beauty-lounge-luton",
+    "name": "Cleopatra Beauty Lounge",
+    "area": "luton",
+    "address": "95 Wodecroft Road, Luton LU3 2EZ",
+    "services": [
+      "beauty-salons",
+      "hairdressers"
+    ],
+    "website": "https://cleopatra4u.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7402 364425",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Simple Facial",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Herbal Facial",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Gold Facial",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Style",
+        "amount": 20,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash, Cut & Styling",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash & Blowdry",
+        "amount": 40,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://cleopatra4u.co.uk/",
+    "sourceUrls": [
+      "https://cleopatra4u.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.913151,
+    "lng": -0.432896
+  },
+  {
+    "id": "harveys-luton",
+    "name": "Harveys",
+    "area": "luton",
+    "address": "11 Eaton Green Road, Luton LU2 9HB",
+    "services": [
+      "barbers",
+      "hairdressers"
+    ],
+    "website": "https://www.hairdressersinluton.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1582 725193",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hairdressersinluton.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.883919,
+    "lng": -0.38368,
+    "facebook": "https://www.facebook.com/HarveysHairdressers"
+  },
+  {
+    "id": "xpressions-aesthetics-laser-clinic-luton",
+    "name": "Xpressions aesthetics & laser clinic",
+    "area": "luton",
+    "address": "8-10 Bute Street, Luton LU1 2BU",
+    "services": [
+      "beauty-salons",
+      "hairdressers",
+      "massage",
+      "makeup-artists"
+    ],
+    "website": "https://xpressionsesthetics.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1582 260726",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "GLOW FACIAL 25 Minutes",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "DEEP CLEANSE FACIAL 35 Minutes",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "MICRODERMABRASION 30 Minutes",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://xpressionsesthetics.com/facials/",
+    "sourceUrls": [
+      "https://xpressionsesthetics.com/",
+      "https://www.instagram.com/xpressions__aesthetics",
+      "https://www.tiktok.com/@xpressions_aesthetics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.879581,
+    "lng": -0.416296,
+    "facebook": "https://www.facebook.com/xpressionsaesthetics"
+  },
+  {
+    "id": "massaa-salon-luton",
+    "name": "Massaa Salon",
+    "area": "luton",
+    "address": "9 Upper George Street, Luton LU1 2RD",
+    "services": [
+      "nail-salons",
+      "eyelash-extensions",
+      "hairdressers",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://massaasalon.co.uk/booking/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7462 020365",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Acrylic with Gel Polish Full Set",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic with Gel Polish Overlay",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full Manicure",
+        "amount": 20,
+        "from": true
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Eyelash Extension",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Individual Eyelash Extension",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Top Highlights",
+        "amount": 75,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full Head Highlights",
+        "amount": 140,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full Head Roots",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Fruit Facial",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Whitening Facial",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Diamond Facial",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "massage",
+        "label": "Full Body Massage (1 Hour)",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://massaasalon.co.uk/booking/",
+    "sourceUrls": [
+      "https://massaasalon.co.uk/booking/",
+      "https://www.instagram.com/massaasaloon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.879635,
+    "lng": -0.419219
+  },
+  {
+    "id": "swish-locks-hair-studio-luton",
+    "name": "Swish Locks Hair Studio",
+    "area": "luton",
+    "address": "1, Ashwell Avenue, Luton LU3 3AZ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.swishlockshairstudio.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1582 596281",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://swishlockshairstudio.com/",
+      "https://www.instagram.com/gilucahairsalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.919937,
+    "lng": -0.471872,
+    "facebook": "https://www.facebook.com/gilucahairsalon"
+  },
+  {
+    "id": "amazing-hair-salon-luton",
+    "name": "Amazing Hair Salon",
+    "area": "luton",
+    "address": "68 High Town Road, Luton LU2 0DF",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.amazinghairsalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1582 486037",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash and Blowdry",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash, Cut and Res tyle",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full Head Short-medium",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.amazinghairsalon.co.uk/price-list",
+    "sourceUrls": [
+      "https://www.amazinghairsalon.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.884644,
+    "lng": -0.411883,
+    "facebook": "https://www.facebook.com/182733488441030"
+  },
+  {
+    "id": "tantu-the-hairdressers-luton",
+    "name": "Tantu The Hairdressers",
+    "area": "luton",
+    "address": "Salisbury Road, Luton LU1 5AP",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://tantuhairdressers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7788 589490",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.tantuhairdressers.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.87685,
+    "lng": -0.422459,
+    "facebook": "https://www.facebook.com/168999453787492"
+  },
+  {
+    "id": "strand-hair-salon-luton",
+    "name": "Strand Hair Salon",
+    "area": "luton",
+    "address": "3 Sundon Park Road, Luton LU3 3BH",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.strandhair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1582 597011",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.strandhair.co.uk/",
+      "https://www.instagram.com/strandhairsalon",
+      "https://www.tiktok.com/@strandhairsalonluton"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.916241,
+    "lng": -0.470353,
+    "facebook": "https://www.facebook.com/strandhairsalonluton"
+  },
+  {
+    "id": "barbergroup-luton",
+    "name": "Barbergroup",
+    "area": "luton",
+    "address": "20 Sundon Park Road, Luton LU3 3BJ",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://barbergroup.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1582 360461",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircut",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin fade",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://barbergroup.co.uk/",
+    "sourceUrls": [
+      "https://barbergroup.co.uk/",
+      "https://www.instagram.com/barbergroup"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.915981,
+    "lng": -0.469168,
+    "facebook": "https://www.facebook.com/barbergroup"
+  },
+  {
+    "id": "lisa-thai-chinese-massage-luton",
+    "name": "Lisa Thai - Chinese Massage",
+    "area": "luton",
+    "address": "27 Malzeard Road, Luton LU3 1BD",
+    "services": [
+      "massage"
+    ],
+    "website": "https://lisathaichinesemassage.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "massage",
+        "label": "60 minutes deep tissue massage",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.lisathaichinesemassage.co.uk/prices-packages",
+    "sourceUrls": [
+      "https://www.lisathaichinesemassage.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.887627,
+    "lng": -0.424654
+  },
+  {
+    "id": "handled-with-care-therapies-luton",
+    "name": "Handled With Care Therapies",
+    "area": "luton",
+    "address": "17 Lyneham Road, Luton LU2 9JS",
+    "services": [
+      "massage"
+    ],
+    "website": "https://handledwithcaretherapies.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1582 958848",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://handledwithcaretherapies.co.uk/",
+      "https://www.instagram.com/sportstherapyatbacktoback"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.887241,
+    "lng": -0.382392,
+    "facebook": "https://www.facebook.com/SportsTherapyatBacktoBack"
+  }
+]

@@ -1,0 +1,1593 @@
+[
+  {
+    "id": "flamingo-beauty-reading",
+    "name": "Flamingo Beauty",
+    "area": "reading",
+    "address": "7 Cheapside, Reading RG1 7AG",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://flamingobeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 118 206 9559",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://flamingobeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.455669,
+    "lng": -0.977573,
+    "facebook": "https://www.facebook.com/flamingobeautyreading"
+  },
+  {
+    "id": "carlys-cabin-reading",
+    "name": "Carly's Cabin",
+    "area": "reading",
+    "address": "53 Brooksby Road, Reading RG31 6LZ",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "http://www.carlyscabin.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Prescriptive facial",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Deep cleansing Facial",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.carlyscabin.co.uk/facials-1",
+    "sourceUrls": [
+      "http://www.carlyscabin.co.uk/",
+      "https://www.instagram.com/carlyscabin"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.46946,
+    "lng": -1.040009,
+    "facebook": "https://www.facebook.com/carlyscabin"
+  },
+  {
+    "id": "aphrodites-beauty-salon-reading",
+    "name": "Aphrodite's beauty salon",
+    "area": "reading",
+    "address": "3 Kidmore End Road, Reading RG4 8SD",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.aphroditesbeautysalon.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 118 947 3066",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://aphroditesbeautysalon.com/",
+      "https://www.instagram.com/aphroditesbeautys"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.48299,
+    "lng": -0.963615,
+    "facebook": "https://www.facebook.com/aphroditesbeauty2013"
+  },
+  {
+    "id": "uniquebeautyhouse-reading",
+    "name": "Uniquebeautyhouse",
+    "area": "reading",
+    "address": "14 Wokingham Road, Reading RG6 1JG",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage",
+      "makeup-artists"
+    ],
+    "website": "https://uniquebeautyhouse3.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7721 582629",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://uniquebeautyhouse3.co.uk/",
+      "https://www.instagram.com/uniquebeautyhouse_",
+      "https://www.tiktok.com/@uniquebeautyhouse3"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.452709,
+    "lng": -0.94827,
+    "facebook": "https://www.facebook.com/profile.php?id=61564970410548"
+  },
+  {
+    "id": "the-beauty-clinic-woodley-reading",
+    "name": "The Beauty Clinic - Woodley",
+    "area": "reading",
+    "address": "9 Headley Road, Reading RG5 4JB",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.thebeautyclinicwoodley.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 118 969 3535",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Aquapure Facial 45-55 mins",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "HydraFacial 45-55 mins",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "HydraDerm Facial 45-55 mins",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express Manicure",
+        "amount": 22.5,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Swedish Full Body Massage 55 mins",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aromatherapy Full Body Massage 55 mins",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thebeautyclinicwoodley.co.uk/pricing/",
+    "sourceUrls": [
+      "https://thebeautyclinicwoodley.co.uk/",
+      "https://www.instagram.com/thebeautyclinicwoodley"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.45385,
+    "lng": -0.905206,
+    "facebook": "https://www.facebook.com/TheBeautyClinicWoodley"
+  },
+  {
+    "id": "the-trilogy-salon-reading",
+    "name": "The Trilogy Salon",
+    "area": "reading",
+    "address": "94 Oxford Road, Reading RG1 7LJ",
+    "services": [
+      "barbers",
+      "hairdressers"
+    ],
+    "website": "https://www.thetrilogysalon.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 118 958 5277",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Highlights Full Head",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Highlights Half Head",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Balayage Colour",
+        "amount": 70,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://thetrilogysalon.com/price-list",
+    "sourceUrls": [
+      "https://thetrilogysalon.com/",
+      "https://www.instagram.com/thetrilogysalon",
+      "https://www.tiktok.com/@thetrilogysalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.455093,
+    "lng": -0.979951,
+    "facebook": "https://www.facebook.com/thetrilogysalon"
+  },
+  {
+    "id": "the-skin-center-reading",
+    "name": "The Skin Center",
+    "area": "reading",
+    "address": "53 London Street, Reading RG1 4PS",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "http://www.skincenter.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 118 344 3772",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Express Manicure",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Express Manicure",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB Express Manicure",
+        "amount": 56,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.skincenter.co.uk:443/nail-care",
+    "sourceUrls": [
+      "https://www.skincenter.co.uk:443/",
+      "https://www.instagram.com/theskincenterreading"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.4524,
+    "lng": -0.968101,
+    "facebook": "https://www.facebook.com/skincenterreading.co.uk"
+  },
+  {
+    "id": "jessicas-beauty-bar-reading",
+    "name": "Jessica's Beauty Bar",
+    "area": "reading",
+    "address": "The Hatch Gate, Reading RG30 3TH",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://www.jessicasbeautysalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 118 983 4224",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.jessicasbeautysalon.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.411728,
+    "lng": -1.041125,
+    "facebook": "https://www.facebook.com/518213011690126"
+  },
+  {
+    "id": "ushine-beauty-reading",
+    "name": "Ushine Beauty",
+    "area": "reading",
+    "address": "84 School Road, Reading RG31 5AW",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.ushinebeautysalon.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 118 437 1288",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ushinebeautysalon.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.458347,
+    "lng": -1.041202
+  },
+  {
+    "id": "the-h-room-beauty-express-reading",
+    "name": "The H Room Beauty Express",
+    "area": "reading",
+    "address": "14 Cross Street, Reading RG1 1SN",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "https://www.hroom.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 118 958 2112",
+    "prices": [
+      {
+        "service": "eyelash-extensions",
+        "label": "Hybrid Lashes - Natural",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Hybrid Lashes - Volume",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hroom.co.uk/price-list/",
+    "sourceUrls": [
+      "https://hroom.co.uk/",
+      "https://www.instagram.com/hroombeautysalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.456314,
+    "lng": -0.971237,
+    "facebook": "https://www.facebook.com/hroom.shop"
+  },
+  {
+    "id": "the-beauty-box-reading",
+    "name": "The Beauty Box",
+    "area": "reading",
+    "address": "Bourne House, Horseshoe Road, Reading RG8 7JQ",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.beautyboxpangbourne.co.uk/",
+    "bookingUrl": "https://thebeautyboxp.eu.zenoti.com/webstoreNew/a5485d35-de80-4075-b4c2-9bfaa23cad3d?CategoryId=a8a17151-ee61-45da-a5f0-c3925f2e3e8e",
+    "bookingPlatform": "other",
+    "phone": "+44 118 984 2299",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel Manicure 60 mins",
+        "amount": 49,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB Gel Manicure 60 mins",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Standard Manicure - Polish",
+        "amount": 42,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://beautyboxpangbourne.co.uk/nails/",
+    "sourceUrls": [
+      "https://beautyboxpangbourne.co.uk/",
+      "https://www.instagram.com/beautybox.pangbourne"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.483093,
+    "lng": -1.083913,
+    "facebook": "https://www.facebook.com/beautyboxpangbourne",
+    "embed": false
+  },
+  {
+    "id": "the-beauty-spot-salon-reading",
+    "name": "The Beauty Spot Salon",
+    "area": "reading",
+    "address": "26 Devonshire Park, Reading RG2 7DX",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://www.thebeautyspotsalon.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7944 860633",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Aromatherapy facial (60 mins)",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Prescriptive facial (60 mins)",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Hydrating Facial (60 mins)",
+        "amount": 50,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.thebeautyspotsalon.com/treatment-packages",
+    "sourceUrls": [
+      "https://www.thebeautyspotsalon.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.431858,
+    "lng": -0.945632,
+    "facebook": "https://www.facebook.com/247798408682362"
+  },
+  {
+    "id": "mona-beauty-clinic-reading",
+    "name": "MONA Beauty Clinic",
+    "area": "reading",
+    "address": "322 Oxford Road, Reading RG30 1AD",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.monabeautyclinic.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7716 024968",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Diamond Microdermabrasion",
+        "amount": 75,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "HydraFacial (Hydrogen)",
+        "amount": 120,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://monabeautyclinic.co.uk/price-list/",
+    "sourceUrls": [
+      "https://monabeautyclinic.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.456711,
+    "lng": -0.995295,
+    "facebook": "https://www.facebook.com/MONABeautyClinicLtd"
+  },
+  {
+    "id": "finn-hair-hairdressers-reading",
+    "name": "Finn Hair Hairdressers",
+    "area": "reading",
+    "address": "143 Loddon Bridge Road, Reading RG5 4AG",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.finnhair.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 118 969 0760",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish",
+        "amount": 48,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish (long hair)",
+        "amount": 58,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle & Finish",
+        "amount": 60,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://finnhair.co.uk/hair/",
+    "sourceUrls": [
+      "https://finnhair.co.uk/",
+      "https://www.instagram.com/finnhair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.445717,
+    "lng": -0.899623,
+    "facebook": "https://www.facebook.com/FinnHairHairdressers"
+  },
+  {
+    "id": "shotz-hair-beauty-reading",
+    "name": "Shotz Hair & Beauty",
+    "area": "reading",
+    "address": "8 Gun Street, Reading RG1 2JR",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "eyelash-extensions",
+      "beauty-salons"
+    ],
+    "website": "https://www.shotz.org.uk/",
+    "bookingUrl": "https://phorest.com/book/salons/shotzhairandbeauty",
+    "bookingPlatform": "phorest",
+    "phone": "+44 118 959 0030",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel Nail Polish (w/express Mani)",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express Manicure",
+        "amount": 15,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Eyelash Extensions",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Facial (60 mins)",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.shotz.org.uk/beauty-pricing.html",
+    "sourceUrls": [
+      "https://www.shotz.org.uk/",
+      "https://www.instagram.com/shotzsalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.453999,
+    "lng": -0.973029,
+    "facebook": "https://www.facebook.com/ShotzHair",
+    "embed": true
+  },
+  {
+    "id": "bloc-hair-reading",
+    "name": "Bloc. hair",
+    "area": "reading",
+    "address": "2 Gun Street, Reading RG1 2JR",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.bloc-hair.com/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=652d8f8e-7cba-465d-b20d-84a223ef2dd9&tab=book",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies cut & finish",
+        "amount": 88,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies restyle",
+        "amount": 98,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow dry",
+        "amount": 62,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.bloc-hair.com/price-service",
+    "sourceUrls": [
+      "https://www.bloc-hair.com/",
+      "https://www.instagram.com/bloc.hair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.453892,
+    "lng": -0.973446,
+    "facebook": "https://www.facebook.com/Alan.Bloc.Hair",
+    "embed": false
+  },
+  {
+    "id": "tjs-hair-designs-reading",
+    "name": "TJ's Hair Designs",
+    "area": "reading",
+    "address": "63 Grove Road, Reading RG4 8LJ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://tjhair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 118 947 5025",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry (long hair)",
+        "amount": 61,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 34.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://tjhair.co.uk/prices/",
+    "sourceUrls": [
+      "https://tjhair.co.uk/",
+      "https://www.instagram.com/tjshairdesigns"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.482368,
+    "lng": -0.968683,
+    "facebook": "https://www.facebook.com/tjshairdesigns"
+  },
+  {
+    "id": "nylon-hair-artists-reading",
+    "name": "Nylon Hair Artists",
+    "area": "reading",
+    "address": "7 Duke Street, Reading RG1 4SA",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.nylonhairartists.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 118 996 8897",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry Long",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://nylonhairartists.co.uk/price-guide/",
+    "sourceUrls": [
+      "https://nylonhairartists.co.uk/",
+      "https://www.instagram.com/nylonhairartists"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.454582,
+    "lng": -0.96875,
+    "facebook": "https://www.facebook.com/nylonhairartists"
+  },
+  {
+    "id": "mk-hair-art-salon-reading",
+    "name": "MK Hair Art Salon",
+    "area": "reading",
+    "address": "343A Wokingham Road, Reading RG6 7EB",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://mkhairartsalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Scissors Cut",
+        "amount": 23,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash & Cut",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 25,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://mkhairartsalon.co.uk/",
+    "sourceUrls": [
+      "https://mkhairartsalon.co.uk/",
+      "https://www.instagram.com/mk_hair_art_salon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.439137,
+    "lng": -0.914151,
+    "facebook": "https://www.facebook.com/profile.php?id=100085266942607"
+  },
+  {
+    "id": "blunt-lines-salon-reading",
+    "name": "BLUNT Lines Salon",
+    "area": "reading",
+    "address": "229 Peppard Road, Reading RG4 8UQ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://bluntlineshair.wordpress.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7938 639984",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Blowdry – Short",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blowdry – Medium",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blowdry – Long",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://bluntlineshair.wordpress.com/services/",
+    "sourceUrls": [
+      "https://bluntlineshair.wordpress.com/",
+      "https://www.instagram.com/blunt_lines"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.483315,
+    "lng": -0.96314,
+    "facebook": "https://www.facebook.com/bluntlines"
+  },
+  {
+    "id": "rolands-hair-salon-reading",
+    "name": "Roland's Hair Salon",
+    "area": "reading",
+    "address": "38C Church Street, Reading RG4 8AU",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.rolands-hairsalon.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 118 947 0444",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.rolands-hairsalon.com/",
+      "https://www.instagram.com/rolands.hairsalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.467552,
+    "lng": -0.973508,
+    "facebook": "https://www.facebook.com/Rolandshairsalon"
+  },
+  {
+    "id": "hair-by-indigo-rye-reading",
+    "name": "Hair by Indigo Rye",
+    "area": "reading",
+    "address": "9 Church Road, Reading RG4 7AA",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.indigorye.com/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=2497b845-0d45-4fb9-a6f4-e50a9af9ff1c&tab=book&showSalons=1",
+    "bookingPlatform": "other",
+    "phone": "+44 118 948 4888",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies cut and finish",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow dry",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.indigorye.com/prices",
+    "sourceUrls": [
+      "https://www.indigorye.com/",
+      "https://www.instagram.com/indigorye"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.467361,
+    "lng": -0.977225,
+    "facebook": "https://www.facebook.com/indigorye",
+    "embed": false
+  },
+  {
+    "id": "kool-kidz-kutz-reading",
+    "name": "Kool kidz kutz",
+    "area": "reading",
+    "address": "26 Wokingham Road, Reading RG6 1JQ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.koolkidzkutz.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=0d13b612-810f-40fc-82d7-e55d43a8edd0&tab=contact",
+    "bookingPlatform": "other",
+    "phone": "+44 118 926 9635",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash, Cut & Blow Dry",
+        "amount": 23,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Kool Dads Cut",
+        "amount": 28,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Kool Dads Wash & Cut",
+        "amount": 30,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.koolkidzkutz.co.uk/prices/",
+    "sourceUrls": [
+      "https://www.koolkidzkutz.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.452469,
+    "lng": -0.947236,
+    "facebook": "https://www.facebook.com/koolkidzkutz.co.uk",
+    "embed": false
+  },
+  {
+    "id": "albert-fields-reading",
+    "name": "Albert Fields",
+    "area": "reading",
+    "address": "8 High Street, Reading RG8 9AT",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.albertfields.co.uk",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=8bced887-9527-4b27-b556-fe5c65c76719&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1491 871141",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies cut & finish",
+        "amount": 68,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full head of highlights",
+        "amount": 126,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "1/2 head of highlights",
+        "amount": 84,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.albertfields.co.uk/price-guide",
+    "sourceUrls": [
+      "https://www.albertfields.co.uk/",
+      "https://www.instagram.com/albertfieldsgoring"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.52264,
+    "lng": -1.13762,
+    "facebook": "https://www.facebook.com/albert.fields.96",
+    "embed": false
+  },
+  {
+    "id": "london-street-barber-shop-reading",
+    "name": "London Street Barber Shop",
+    "area": "reading",
+    "address": "60 London Street, Reading RG1 4SQ",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.londonstreetbarbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 118 959 9661",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Mens Dry cut",
+        "amount": 16,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 18,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://londonstreetbarbers.co.uk/gents-prices/",
+    "sourceUrls": [
+      "https://londonstreetbarbers.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.452316,
+    "lng": -0.968432
+  },
+  {
+    "id": "sams-barbers-reading",
+    "name": "Sam's Barbers",
+    "area": "reading",
+    "address": "9-15 Blagrave Street, Reading RG1 1PJ",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://www.samsbarbersreading.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 118 348 4864",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Standard Haircut",
+        "amount": 19,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Scissor Cut",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 23,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.samsbarbersinreading.com/",
+    "sourceUrls": [
+      "https://www.samsbarbersinreading.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.457169,
+    "lng": -0.970512
+  },
+  {
+    "id": "hq-barbers-and-salon-reading",
+    "name": "HQ Barbers and Salon",
+    "area": "reading",
+    "address": "2a Northcourt Avenue, Reading RG2 7HA",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://hqsalonreading.net/",
+    "bookingUrl": "https://www.fresha.com/a/headquarters-salon-reading-2a-northcourt-avenue-fuxykkqs/booking?pId=221245",
+    "bookingPlatform": "fresha",
+    "phone": "+44 118 987 4387",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://hqsalonreading.net/",
+    "sourceUrls": [
+      "https://hqsalonreading.net/",
+      "https://www.instagram.com/hq_barbers_and_salon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.44265,
+    "lng": -0.955012,
+    "facebook": "https://www.facebook.com/dinamix",
+    "embed": false
+  },
+  {
+    "id": "hobson-quinn-reading",
+    "name": "Hobson & Quinn",
+    "area": "reading",
+    "address": "8 Cross Street, Reading RG1 1SN",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.hobson-quinn.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=ba037728-14ba-4b3a-be75-d9354627964d&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 118 950 5144",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hobson-quinn.co.uk/",
+      "https://www.instagram.com/hobsonandquinn"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.456516,
+    "lng": -0.971382,
+    "facebook": "https://www.facebook.com/hobsonandquinn",
+    "embed": false
+  },
+  {
+    "id": "woodley-barbers-reading",
+    "name": "Woodley Barbers",
+    "area": "reading",
+    "address": "164 Crockhamwell Road, Reading RG5 3JH",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.woodleybarbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 118 969 0007",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Gents cut",
+        "amount": 17,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Gents scissors cut",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin-fade",
+        "amount": 19,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://woodleybarbers.co.uk/gents-prices/",
+    "sourceUrls": [
+      "https://woodleybarbers.co.uk/",
+      "https://www.instagram.com/WoodleyBarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.453064,
+    "lng": -0.905202,
+    "facebook": "https://www.facebook.com/woodleybarbers"
+  },
+  {
+    "id": "58-barbershop-reading",
+    "name": "58 Barbershop",
+    "area": "reading",
+    "address": "58 Kings Road, Reading RG1 3AA",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.58barbershop.co.uk/",
+    "bookingUrl": "http://barbershop58.gettimely.com/book",
+    "bookingPlatform": "timely",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.58barbershop.co.uk/",
+      "https://www.instagram.com/58barbershop"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.454586,
+    "lng": -0.965531,
+    "facebook": "https://www.facebook.com/58barbershop",
+    "embed": true
+  },
+  {
+    "id": "barber-crew-reading",
+    "name": "Barber Crew",
+    "area": "reading",
+    "address": "60 High Street, Reading RG10 8BY",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://barbercrew.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 118 940 1688",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://barbercrew.co.uk/",
+      "https://www.instagram.com/barbercrewuk",
+      "https://www.tiktok.com/@barbercrew"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.501038,
+    "lng": -0.869992,
+    "facebook": "https://www.facebook.com/225564946077595"
+  },
+  {
+    "id": "barber-trevs-reading",
+    "name": "Barber Trev's",
+    "area": "reading",
+    "address": "934 Oxford Road, Reading RG30 6TJ",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.barbertrevs.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 118 942 5236",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.barbertrevs.com/",
+      "https://www.instagram.com/barbertrevs"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.465103,
+    "lng": -1.018472,
+    "facebook": "https://www.facebook.com/barbertrevs"
+  },
+  {
+    "id": "sonning-tonsorium-reading",
+    "name": "Sonning Tonsorium",
+    "area": "reading",
+    "address": "4 Skelmerdale Way, Reading RG6 7YB",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.sonningtonsorium.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7867 485542",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sonningtonsorium.co.uk/",
+      "https://www.instagram.com/sonning_tonsorium"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.435249,
+    "lng": -0.904027,
+    "facebook": "https://www.facebook.com/SonningTonsorium"
+  },
+  {
+    "id": "pangbourne-barbers-reading",
+    "name": "Pangbourne Barbers",
+    "area": "reading",
+    "address": "37 Reading Road, Reading RG8 7HY",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.pangbournebarbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7857 127742",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://pangbournebarbers.co.uk/",
+      "https://www.instagram.com/pangbournebarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.483692,
+    "lng": -1.083693,
+    "facebook": "https://www.facebook.com/pangbournebarbers"
+  },
+  {
+    "id": "oneills-barbers-reading",
+    "name": "O'Neills Barbers",
+    "area": "reading",
+    "address": "17 Church Street, Reading RG10 9DN",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.oneillsbarbers.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7523 632191",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Gent cut",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://oneillsbarbers.com/services%2Fprice-list",
+    "sourceUrls": [
+      "https://oneillsbarbers.com/",
+      "https://www.instagram.com/oneillsbarber21"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.477196,
+    "lng": -0.866115,
+    "facebook": "https://www.facebook.com/101344405292408"
+  },
+  {
+    "id": "m-m-barbers-reading",
+    "name": "M & M Barbers",
+    "area": "reading",
+    "address": "42A Oxford Road, Reading RG1 7LA",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://www.mmbarbers.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 118 959 7754",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Standard Cut",
+        "amount": 17,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Scissor Cut",
+        "amount": 19,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.mmbarbers.co.uk/price-list/",
+    "sourceUrls": [
+      "http://www.mmbarbers.co.uk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.455311,
+    "lng": -0.977404,
+    "facebook": "https://www.facebook.com/227859624057065"
+  },
+  {
+    "id": "amici-barbers-reading",
+    "name": "Amici Barbers",
+    "area": "reading",
+    "address": "12 Kings Road, Reading RG1 3AA",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.amicibarbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 118 958 4091",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Men's Standard Cut 35 Mins",
+        "amount": 12,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://amicibarbers.co.uk/walk-in-services-1",
+    "sourceUrls": [
+      "https://amicibarbers.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.454872,
+    "lng": -0.968069,
+    "facebook": "https://www.facebook.com/622524504513161"
+  },
+  {
+    "id": "chapz-barbers-reading",
+    "name": "CHAPZ Barbers",
+    "area": "reading",
+    "address": "141 Oxford Road, Reading RG1 7UU",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.chapzbarbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 118 958 9429",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircut",
+        "amount": 16,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Scissor cut",
+        "amount": 17,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.chapzbarbers.co.uk/",
+    "sourceUrls": [
+      "https://www.chapzbarbers.co.uk/",
+      "https://www.instagram.com/chapz_barbers",
+      "https://www.tiktok.com/@chapzbarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.454903,
+    "lng": -0.982198,
+    "facebook": "https://www.facebook.com/profile.php?id=100066508758102"
+  },
+  {
+    "id": "planet-nails-reading",
+    "name": "Planet Nails",
+    "area": "reading",
+    "address": "23 Church Street, Reading RG4 8BA",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.planetnails.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 118 947 8778",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Builder Gel Overlay",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder Gel",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.planetnails.co.uk/prices-nails-extensions/",
+    "sourceUrls": [
+      "http://www.planetnails.co.uk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.467609,
+    "lng": -0.974966,
+    "facebook": "https://www.facebook.com/140491732662279"
+  },
+  {
+    "id": "silkyskin-beauty-and-nails-reading",
+    "name": "SilkySkin Beauty and Nails",
+    "area": "reading",
+    "address": "24 Wickham Road, Reading RG6 3TE",
+    "services": [
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "http://www.silkyskinbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 118 987 1410",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Classic Manicure",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermalogica Prescription Facial",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermalogica Skin Brightening Facial",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermalogica Luxury Essential Facial",
+        "amount": 58,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.silkyskinbeauty.co.uk/price_list.html",
+    "sourceUrls": [
+      "http://www.silkyskinbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.427372,
+    "lng": -0.904554,
+    "facebook": "https://www.facebook.com/101202821389228"
+  },
+  {
+    "id": "pumpuy-thai-massage-therapy-reading",
+    "name": "Pumpuy Thai Massage Therapy",
+    "area": "reading",
+    "address": "51 Castle Street, Reading RG1 7SN",
+    "services": [
+      "massage"
+    ],
+    "website": "https://pumpuythaimassage.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7871 693164",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Aroma Massage 60 mins",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep Tissue Massage 60 mins",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Swedish Massage 60 mins",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://pumpuythaimassage.co.uk/",
+    "sourceUrls": [
+      "https://pumpuythaimassage.co.uk/",
+      "https://www.instagram.com/pumpuythaimassage"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.452633,
+    "lng": -0.976089,
+    "facebook": "https://www.facebook.com/pumpuythaimassage"
+  },
+  {
+    "id": "the-massage-company-reading",
+    "name": "The Massage Company",
+    "area": "reading",
+    "address": "43 Market Place, Reading RG1 2DE",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://reading.massagecompany.co.uk/",
+    "bookingUrl": "https://book.massagecompany.co.uk/webstoreNew/services/a2fb1323-2fa2-4f63-91ac-42641ff2dcfc",
+    "bookingPlatform": "other",
+    "phone": "+44 118 229 4440",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://reading.massagecompany.co.uk/",
+      "https://www.instagram.com/themassagecompany",
+      "https://www.tiktok.com/@massagecompany.co.uk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.455437,
+    "lng": -0.969906,
+    "facebook": "https://www.facebook.com/themassagecompanyreading",
+    "embed": false
+  },
+  {
+    "id": "the-little-massage-room-reading",
+    "name": "The Little Massage Room",
+    "area": "reading",
+    "address": "50 Selsdon Avenue, Reading RG5 4PG",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.thelittlemassageroom.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7709 364869",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Full body massage - 1hr",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Aromatherapy full body massage - 1 hr",
+        "amount": 53,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thelittlemassageroom.com/treatments.html",
+    "sourceUrls": [
+      "https://thelittlemassageroom.com/index.html"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.456459,
+    "lng": -0.89673,
+    "facebook": "https://www.facebook.com/thelittlemassageroom"
+  },
+  {
+    "id": "siboney-therapies-reading",
+    "name": "Siboney Therapies",
+    "area": "reading",
+    "address": "109A School Road, Reading RG31 5BH",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.siboney-therapies.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7985 408766",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.siboney-therapies.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.457634,
+    "lng": -1.041757,
+    "facebook": "https://www.facebook.com/siboneytherapies"
+  },
+  {
+    "id": "h-align-soft-tissue-therapy-reading",
+    "name": "H-align Soft Tissue Therapy",
+    "area": "reading",
+    "address": "30 Juniper Way, Reading RG31 6NB",
+    "services": [
+      "massage"
+    ],
+    "website": "https://h-align.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7748 277319",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://h-align.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.469765,
+    "lng": -1.04068,
+    "facebook": "https://www.facebook.com/H-Align-Soft-Tissue-Therapy-148218435859012"
+  }
+]

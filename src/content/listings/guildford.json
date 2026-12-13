@@ -1,0 +1,965 @@
+[
+  {
+    "id": "relaxation-rooms-guildford",
+    "name": "Relaxation Rooms",
+    "area": "guildford",
+    "address": "8a North Street, Guildford GU1 4AF",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.relaxationrooms.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1483 561110",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Relaxation Rooms Signature Facial Ritual",
+        "amount": 105,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Signature Deep Cleansing Facial",
+        "amount": 95,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://relaxationrooms.com/",
+    "sourceUrls": [
+      "https://relaxationrooms.com/",
+      "https://www.instagram.com/relaxation_rooms"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.237411,
+    "lng": -0.571765,
+    "facebook": "https://www.facebook.com/relaxationrooms"
+  },
+  {
+    "id": "dala-lounge-guildford",
+    "name": "Dala Lounge",
+    "area": "guildford",
+    "address": "3 St. Michaels Avenue, Guildford GU3 3LY",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.dalalounge.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/dala-lounge-r3jzmqm5/all-offer?share=true&pId=1379",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7495 980774",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Prescriptive Aromatherapy Facial",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.dalalounge.co.uk/facials",
+    "sourceUrls": [
+      "https://www.dalalounge.co.uk/",
+      "https://www.instagram.com/dalalounge"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.263889,
+    "lng": -0.61931,
+    "embed": false
+  },
+  {
+    "id": "illusion-art-beauty-guildford",
+    "name": "Illusion Art Beauty",
+    "area": "guildford",
+    "address": "229 High Street, Guildford GU1 3BJ",
+    "services": [
+      "beauty-salons",
+      "makeup-artists"
+    ],
+    "website": "https://www.illusionart.co.uk/",
+    "bookingUrl": "https://Illusionartappointmentbooking.as.me/",
+    "bookingPlatform": "acuity",
+    "phone": "+44 7403 968624",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplane",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.illusionart.co.uk/price-list",
+    "sourceUrls": [
+      "https://www.illusionart.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.237518,
+    "lng": -0.56746,
+    "facebook": "https://www.facebook.com/illusionartbeauty",
+    "embed": true
+  },
+  {
+    "id": "beaute-aesthetics-guildford",
+    "name": "Beaute Aesthetics",
+    "area": "guildford",
+    "address": "34 Rydes Hill Road, Guildford GU2 9SS",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.beauteaesthetics.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7939 089069",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Microneedling",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplane Facial",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Deluxe Facial",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish Manicure",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beauteaesthetics.co.uk/",
+    "sourceUrls": [
+      "https://beauteaesthetics.co.uk/",
+      "https://www.instagram.com/beaute_aesthetic_x",
+      "https://www.tiktok.com/@lizziegriffiths1977"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.253872,
+    "lng": -0.601253,
+    "facebook": "https://www.facebook.com/102543945091091"
+  },
+  {
+    "id": "peacock-beauty-lounge-guildford",
+    "name": "Peacock Beauty Lounge",
+    "area": "guildford",
+    "address": "1 Kings Road, Guildford GU4 8LE",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "https://www.peacockbeautylounge.co.uk/",
+    "bookingUrl": "https://www.fresha.com/providers/peacock-beauty-lounge-q9skbitf?pId=215266",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7788 682467",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning Facial (30 min)",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Deluxe Dermaplane Facial (60 min)",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Clinicare Hyperpigmentation Chemical Peel Facial",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac manicure",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "massage",
+        "label": "Equilibrium Massage (60 min)",
+        "amount": 85,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.peacockbeautylounge.co.uk/",
+    "sourceUrls": [
+      "https://www.peacockbeautylounge.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.213696,
+    "lng": -0.567577,
+    "facebook": "https://www.facebook.com/547401855607678",
+    "embed": false
+  },
+  {
+    "id": "beauty-addict-space-guildford",
+    "name": "Beauty Addict Space",
+    "area": "guildford",
+    "address": "2 Chertsey Street, Guildford GU1 4HD",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.baspace.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/beauty-addict-space-g6y33kqr/all-offer?id=1454761&pId=1381574&hl=uk-GB&gei=T8LvaKiaHquDhbIP9_iyMQ&rwg_token=ACgRB3d_BhLwsLfOt5cpbEB6IknEWPsbg00KY7gyd4f_psYGr-QsWXvadEvzTE0Q8vxJAsL31MY-WUCx1YhhlVKbUw2y90egjg%3D%3D",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7445 102206",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.baspace.uk/",
+      "https://www.instagram.com/beautyaddictspace"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.236668,
+    "lng": -0.570206,
+    "facebook": "https://www.facebook.com/people/Beauty-Addict-Space/61563994901897",
+    "embed": false
+  },
+  {
+    "id": "epic-wellness-beauty-guildford",
+    "name": "Epic Wellness & Beauty Guildford",
+    "area": "guildford",
+    "address": "39 High Street, Guildford GU1 3DY",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.epicbarbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1483 551601",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.epicbarbers.co.uk/",
+      "https://www.instagram.com/epicbarbersguildford"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.235241,
+    "lng": -0.575371,
+    "facebook": "https://www.facebook.com/epicbarbersguildford"
+  },
+  {
+    "id": "the-face-and-body-studio-guildford",
+    "name": "The Face And Body Studio",
+    "area": "guildford",
+    "address": "23 Gravetts Lane, Guildford GU3 3JR",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.thefaceandbodystudio.com/",
+    "bookingUrl": "https://bookings.gettimely.com/thefaceandbodystudio1/bb/book",
+    "bookingPlatform": "timely",
+    "phone": "+44 7956 349404",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Medik8 Expert Facial",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Lifting Facial",
+        "amount": 85,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thefaceandbodystudio.com/treatments",
+    "sourceUrls": [
+      "https://www.thefaceandbodystudio.com/",
+      "https://www.instagram.com/thefaceandbodystudio"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.261868,
+    "lng": -0.605053,
+    "facebook": "https://www.facebook.com/thefaceandbodystudio",
+    "embed": true
+  },
+  {
+    "id": "the-peaslake-beauty-room-guildford",
+    "name": "The Peaslake Beauty Room",
+    "area": "guildford",
+    "address": "Pursers Lane, Guildford GU5 9RG",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.thepeaslakebeautyroom.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7899 842727",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thepeaslakebeautyroom.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.195946,
+    "lng": -0.44435,
+    "facebook": "https://www.facebook.com/376359523104842"
+  },
+  {
+    "id": "aeon-aesthetics-guildford",
+    "name": "Aeon Aesthetics",
+    "area": "guildford",
+    "address": "54 Collingwood Crescent, Guildford GU1 2NU",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.aeonmedicalaesthetics.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7414 101367",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.aeonmedicalaesthetics.com/",
+      "https://www.instagram.com/aeon_aesthetics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.248184,
+    "lng": -0.546717,
+    "facebook": "https://www.facebook.com/aeon.aesthetics"
+  },
+  {
+    "id": "first-aesthetics-guildford",
+    "name": "First Aesthetics",
+    "area": "guildford",
+    "address": "97 Haydon Place, Guildford GU1 4LR",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://firstaesthetics.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1483 323979",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://firstaesthetics.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.239491,
+    "lng": -0.573264
+  },
+  {
+    "id": "m-m-beauty-aesthetic-guildford",
+    "name": "M & M Beauty & Aesthetic",
+    "area": "guildford",
+    "address": "3 Chapel Street, Guildford GU1 3UH",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://mmbeautyaesthetic.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1483 328046",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Aquapure Hydrating Facial",
+        "amount": 150,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Aquapure Diamond Hydrating Facial with LED",
+        "amount": 195,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Deep Cleanse Facial",
+        "amount": 85,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.mmbeautyaesthetic.co.uk/facial-hydrofacial-aquapurefacial",
+    "sourceUrls": [
+      "https://www.mmbeautyaesthetic.co.uk/",
+      "https://www.instagram.com/mmbeautyaesthetic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.234909,
+    "lng": -0.573612
+  },
+  {
+    "id": "the-foundation-beauty-studio-guildford",
+    "name": "The Foundation Beauty Studio",
+    "area": "guildford",
+    "address": "214 High Street, Guildford GU1 3JB",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://thefoundationbeautystudio.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7720 772978",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thefoundationbeautystudio.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.23666,
+    "lng": -0.569172,
+    "facebook": "https://www.facebook.com/thefoundationbeautystudio"
+  },
+  {
+    "id": "harringtons-hair-and-beauty-guildford",
+    "name": "Harringtons Hair And Beauty",
+    "area": "guildford",
+    "address": "85 Guildford Park Road, Guildford GU2 7ND",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "http://www.harringtonsofguildford.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1483 568656",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish",
+        "amount": 52.5,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 49.5,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Dry Cut",
+        "amount": 39.5,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Wet Cut",
+        "amount": 49.5,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Dry Cut",
+        "amount": 39.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.harringtonsofguildford.co.uk/prices",
+    "sourceUrls": [
+      "https://www.harringtonsofguildford.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.237404,
+    "lng": -0.583998,
+    "facebook": "https://www.facebook.com/Rharringtons"
+  },
+  {
+    "id": "koko-guildford",
+    "name": "Koko",
+    "area": "guildford",
+    "address": "14 Tunsgate, Guildford GU1 3QT",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.koko-hair.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1483 459059",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.koko-hair.com/",
+      "https://www.instagram.com/kokohairguildford"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.235344,
+    "lng": -0.571846,
+    "facebook": "https://www.facebook.com/kokohair"
+  },
+  {
+    "id": "the-hair-and-beauty-bar-guildford",
+    "name": "The Hair and Beauty Bar",
+    "area": "guildford",
+    "address": "5, The Hair and Beauty Bar, Dolphin House, Guildford GU1 4AA",
+    "services": [
+      "hairdressers",
+      "beauty-salons",
+      "massage",
+      "makeup-artists"
+    ],
+    "website": "https://www.thehairandbeautybar.co.uk",
+    "bookingUrl": "https://www.phorest.com/salon/thehairbeautybar/book",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1483 301200",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Full head highlights and tint",
+        "amount": 140,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Half head highlights and tint",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "T section highlights and tint",
+        "amount": 85,
+        "from": true
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microneedling Facial",
+        "amount": 160,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermalogica Prescriptive Facial min",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Miracle Facial 60 min",
+        "amount": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thehairandbeautybar.co.uk/pricing/",
+    "sourceUrls": [
+      "https://thehairandbeautybar.co.uk/",
+      "https://www.instagram.com/thehairandbeautybar_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.237053,
+    "lng": -0.571272,
+    "facebook": "https://www.facebook.com/hbbarguildford",
+    "embed": true
+  },
+  {
+    "id": "clip-curl-guildford",
+    "name": "Clip & Curl",
+    "area": "guildford",
+    "address": "1 Worplesdon Road, Guildford GU2 9RW",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.clipandcurl.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1483 504342",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Re-style, Wash & Blow-dry",
+        "amount": 66,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ombre",
+        "amount": 140,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Balayage",
+        "amount": 115,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.clipandcurl.co.uk/services",
+    "sourceUrls": [
+      "https://www.clipandcurl.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.249851,
+    "lng": -0.588552,
+    "facebook": "https://www.facebook.com/ClipandcurlGuildford"
+  },
+  {
+    "id": "beckingham-hair-guildford",
+    "name": "Beckingham Hair",
+    "area": "guildford",
+    "address": "64 Quarry Street, Guildford GU1 3UA",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://beckinghamhair.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1483 457715",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wash and blow dry",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "T-section",
+        "amount": 95,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Tint regrowth",
+        "amount": 70,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://beckinghamhair.com/Price-List",
+    "sourceUrls": [
+      "https://beckinghamhair.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.23484,
+    "lng": -0.574389
+  },
+  {
+    "id": "ds-hair-creations-guildford",
+    "name": "D's Hair Creations",
+    "area": "guildford",
+    "address": "2a Wilderness Road, Guildford GU2 7QR",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://dshaircreations.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1483 573588",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies' Dry Cut",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies' Wash & Cut",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies' Wash, Cut & Finish (long hair)",
+        "amount": 73,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://dshaircreations.co.uk/prices/",
+    "sourceUrls": [
+      "https://dshaircreations.co.uk",
+      "https://www.instagram.com/dshaircreation.s"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.234062,
+    "lng": -0.600003,
+    "approx": true,
+    "facebook": "https://www.facebook.com/deetaylorhair"
+  },
+  {
+    "id": "clean-cuts-barber-shop-guildford",
+    "name": "Clean Cuts Barber Shop",
+    "area": "guildford",
+    "address": "8-10 Bellfields Road, Guildford GU1 1QG",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://cleancuts.co.uk/",
+    "bookingUrl": "https://booksy.com/en-gb/42219_clean-cuts-barbershop_barber_956265_guildford",
+    "bookingPlatform": "booksy",
+    "phone": "+44 1483 578235",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.cleancuts.co.uk/",
+      "https://www.instagram.com/cleancutsbarbershop_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.253178,
+    "lng": -0.570996,
+    "facebook": "https://www.facebook.com/Clean-Cuts-Barbershop-192180158019240",
+    "embed": false
+  },
+  {
+    "id": "sharp-line-barbers-guildford",
+    "name": "Sharp Line Barbers",
+    "area": "guildford",
+    "address": "7-8 Angel Gate, Guildford GU1 4AE",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.sharplinebarbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1483 439283",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircut",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade ,Taper, mullet",
+        "amount": 26,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://sharplinebarbers.co.uk/",
+    "sourceUrls": [
+      "https://sharplinebarbers.co.uk/",
+      "https://www.tiktok.com/@sharplinebarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.236198,
+    "lng": -0.573913,
+    "facebook": "https://www.facebook.com/rebar.rachad"
+  },
+  {
+    "id": "the-boss-barbers-guildford",
+    "name": "The Boss Barbers",
+    "area": "guildford",
+    "address": "7 Jeffries Passage, Guildford GU1 4AP",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://thebossbarbers.co.uk/",
+    "bookingUrl": "https://booking.thebossbarbers.co.uk/book",
+    "bookingPlatform": "other",
+    "phone": "+44 1483 852645",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Hair Cut",
+        "amount": 19,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 23,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thebossbarbers.co.uk/our-services/",
+    "sourceUrls": [
+      "https://thebossbarbers.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.236729,
+    "lng": -0.57161,
+    "embed": true
+  },
+  {
+    "id": "the-barber-shop-guildford",
+    "name": "The Barber Shop",
+    "area": "guildford",
+    "address": "4 Grange Road, Guildford GU2 9PY",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.thebarbershopguildford.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7897 925675",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thebarbershopguildford.com/",
+      "https://www.instagram.com/the_barber_shop_guildford"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.254993,
+    "lng": -0.587224,
+    "facebook": "https://www.facebook.com/barbershopguildford"
+  },
+  {
+    "id": "dovecote-guildford",
+    "name": "Dovecote",
+    "area": "guildford",
+    "address": "25 Swan Lane, Guildford GU1 4EQ",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.mydovecote.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1483 495968",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Manicure",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Full Set (Hands)",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.mydovecote.com/manicure",
+    "sourceUrls": [
+      "http://www.mydovecote.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.23632,
+    "lng": -0.57447,
+    "facebook": "https://www.facebook.com/512635772470660"
+  },
+  {
+    "id": "caldwell-sports-massage-guildford",
+    "name": "Caldwell Sports Massage",
+    "area": "guildford",
+    "address": "10 Station Road, Guildford GU4 8HB",
+    "services": [
+      "massage"
+    ],
+    "website": "http://www.caldwellsportsmassage.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7722 559523",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://caldwellsportsmassage.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.213455,
+    "lng": -0.566343
+  },
+  {
+    "id": "laphin-thai-therapy-guildford",
+    "name": "Laphin Thai Therapy",
+    "area": "guildford",
+    "address": "13 Woodruff Avenue, Guildford GU1 1XS",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.laphinthaitherapy.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7785 935415",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.laphinthaitherapy.co.uk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.254326,
+    "lng": -0.546422,
+    "facebook": "https://www.facebook.com/laphinthaitherapy"
+  },
+  {
+    "id": "penapa-thai-therapeutic-massage-guildford",
+    "name": "Penapa Thai Therapeutic Massage",
+    "area": "guildford",
+    "address": "Laurel Cottage, Old Merrow Street, Guildford GU4 7AY",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.penapa.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7928 279776",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.penapa.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.252903,
+    "lng": -0.53206,
+    "facebook": "https://www.facebook.com/PenapaThaiMassageGuildford"
+  },
+  {
+    "id": "divine-treatments-guildford",
+    "name": "Divine Treatments",
+    "area": "guildford",
+    "address": "85 Guildford Park Road, Guildford GU2 7ND",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.divinetreatments.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7554 706475",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://divinetreatments.com/",
+      "https://www.instagram.com/divinetreatments"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.237461,
+    "lng": -0.583972,
+    "facebook": "https://www.facebook.com/186424252050920"
+  },
+  {
+    "id": "my-light-feet-guildford",
+    "name": "My Light Feet",
+    "area": "guildford",
+    "address": "35 Quarry Street, Guildford GU1 3XQ",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://mylightfeet.com/",
+    "bookingUrl": "https://calendly.com/mylightfeethttps://mylightfeet.com/booking-page",
+    "bookingPlatform": "other",
+    "phone": "+44 7472 839747",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mylightfeet.com/",
+      "https://www.instagram.com/mylightfeet",
+      "https://www.tiktok.com/@mylightfeet"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.232124,
+    "lng": -0.57262,
+    "facebook": "https://www.facebook.com/mylightfeet",
+    "embed": false
+  }
+]

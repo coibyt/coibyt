@@ -1,0 +1,973 @@
+[
+  {
+    "id": "eloquin-holistic-beauty-basingstoke",
+    "name": "Eloquin Holistic Beauty",
+    "area": "basingstoke",
+    "address": "23c Goat Lane, Basingstoke RG21 7PZ",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://eloquin.co.uk/",
+    "bookingUrl": "https://www.fresha.com/a/eloquin-basingstoke-uk-23c-goat-lane-ak0ng72c/booking?menu=true&fbclid=IwAR1U8P-BvgdWVmLMsTFwYRlrab2dN6__jXOX5nFdmzrjRqqz9yMXknQj4u0",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1256 818899",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Tropic facial 1 hour",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microdermabrasion 45 mins",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Divine Glow Facial",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Nails Hands 1 hour",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel nails",
+        "amount": 88,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Rungu / Bumba Massage 55 minutes",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.eloquin.co.uk/treatments",
+    "sourceUrls": [
+      "https://www.eloquin.co.uk/",
+      "https://www.instagram.com/eloquinhb"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.264603,
+    "lng": -1.083588,
+    "facebook": "https://www.facebook.com/people/Eloquin/100041166526177",
+    "embed": false
+  },
+  {
+    "id": "vis-a-vis-beauty-and-skin-clinic-basingstoke",
+    "name": "Vis-a-vis Beauty And Skin Clinic",
+    "area": "basingstoke",
+    "address": "75 Church Street, Basingstoke RG21 7QT",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.visavisbeauty.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1256 322226",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Facial",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Enhanced facial",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microdermabrasion",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 28,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.visavisbeauty.co.uk/male",
+    "sourceUrls": [
+      "https://www.visavisbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.265766,
+    "lng": -1.088839,
+    "facebook": "https://www.facebook.com/visavisbeautyandskinclinic"
+  },
+  {
+    "id": "laras-beauty-workshop-basingstoke",
+    "name": "Laras Beauty Workshop",
+    "area": "basingstoke",
+    "address": "17 Meon Road, Basingstoke RG23 7AL",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "http://www.larasbeautyworkshop.com/",
+    "bookingUrl": "https://www.fresha.com/a/laras-beauty-workshop-oakley-17-meon-road-xa34jt0g/all-offer?menu=true",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1256 781445",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.larasbeautyworkshop.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.248924,
+    "lng": -1.17431,
+    "embed": false
+  },
+  {
+    "id": "tstudio-basingstoke",
+    "name": "T'studio",
+    "area": "basingstoke",
+    "address": "45 Kings Road, Basingstoke RG22 6DJ",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.tstudiogem.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/tstudio-rlujl44c/all-offer?pId=619204",
+    "bookingPlatform": "fresha",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://tstudiogem.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.256916,
+    "lng": -1.110604,
+    "facebook": "https://www.facebook.com/thestudio.gem",
+    "embed": false
+  },
+  {
+    "id": "natural-beauty-basingstoke",
+    "name": "Natural Beauty",
+    "area": "basingstoke",
+    "address": "The Granary, Viables Craft Centre, The Harrow Way, Basingstoke RG22 4BJ",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.naturalbeautysalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1256 819586",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.naturalbeautysalon.co.uk/",
+      "https://www.instagram.com/naturalbeautybasingstoke_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.247936,
+    "lng": -1.097134,
+    "facebook": "https://www.facebook.com/naturalbeautybasingstoke"
+  },
+  {
+    "id": "trilbys-old-basing-basingstoke",
+    "name": "Trilbys Old Basing",
+    "area": "basingstoke",
+    "address": "44 Belle Vue Road, Basingstoke RG24 7JU",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://www.trilbys.co.uk/",
+    "bookingUrl": "https://trilbysbarbershop.nearcut.com/book",
+    "bookingPlatform": "nearcut",
+    "phone": "+44 1256 357333",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Skin fade/Skin taper fade",
+        "amount": 22,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://trilbys.co.uk/pricing/",
+    "sourceUrls": [
+      "http://trilbys.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.268532,
+    "lng": -1.039843,
+    "facebook": "https://www.facebook.com/338951346835493",
+    "embed": false
+  },
+  {
+    "id": "kam-beauty-basingstoke",
+    "name": "Kam Beauty",
+    "area": "basingstoke",
+    "address": "10 Meadow Road, Basingstoke RG21 3LL",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.kambeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7748 116086",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kambeauty.com/",
+      "https://www.instagram.com/kambeautyuk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.250389,
+    "lng": -1.096611,
+    "facebook": "https://www.facebook.com/kambeauty"
+  },
+  {
+    "id": "d-d-beauty-basingstoke",
+    "name": "D&D Beauty",
+    "area": "basingstoke",
+    "address": "Sunwood Drive, Basingstoke RG27 0FP",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.ddbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7538 547372",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Prescription Facial – 1 hour",
+        "amount": 53,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ddbeauty.co.uk/prices",
+    "sourceUrls": [
+      "https://www.ddbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.30262,
+    "lng": -1.049982,
+    "facebook": "https://www.facebook.com/DDbeautysalons"
+  },
+  {
+    "id": "sams-beauty-lodge-basingstoke",
+    "name": "Sam's Beauty Lodge",
+    "area": "basingstoke",
+    "address": "21 Augustus Drive, Basingstoke RG23 8HU",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.samsbeautylodge.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "SBL Classic Facial - 30 mins",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "SBL Luxury Facial - 45 mins",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "CND Shellac™ Dry Mani - 1hr 30 mins",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB Overlay - 2hrs",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "SBL Pure Mineral Manicure - 1hr 15",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://samsbeautylodge.com/treatments",
+    "sourceUrls": [
+      "https://samsbeautylodge.com/",
+      "https://www.instagram.com/samsbeautylodge"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.275845,
+    "lng": -1.12568,
+    "facebook": "https://www.facebook.com/176743474463228"
+  },
+  {
+    "id": "english-rose-salon-basingstoke",
+    "name": "English Rose Salon",
+    "area": "basingstoke",
+    "address": "2 Cross Street, Basingstoke RG21 7DQ",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://englishrosesalon.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=292dd62b-aca2-4489-a02e-4d3c0d0be099&tab=contact",
+    "bookingPlatform": "other",
+    "phone": "+44 1256 364706",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel manicures",
+        "amount": 42,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.englishrosesalon.co.uk/beauty/",
+    "sourceUrls": [
+      "https://www.englishrosesalon.co.uk/",
+      "https://www.instagram.com/englishroseskincare"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.26363,
+    "lng": -1.087609,
+    "facebook": "https://www.facebook.com/englishroseskincare",
+    "embed": false
+  },
+  {
+    "id": "dees-beauty-basingstoke",
+    "name": "Dee's Beauty",
+    "area": "basingstoke",
+    "address": "Juniper Cl, Basingstoke RG24 8XH",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.deesbeautysalon.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/dee-s-beauty-bllbmwr4/all-offer?pId=231230",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7342 970870",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Shellac Manicure",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Swedish Full Body Massage 60 minutes",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://deesbeautysalon.co.uk/prices/",
+    "sourceUrls": [
+      "https://deesbeautysalon.co.uk/",
+      "https://www.instagram.com/deesbeautysalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.297112,
+    "lng": -1.051322,
+    "facebook": "https://www.facebook.com/Dees-Beauty-101418667053669",
+    "embed": false
+  },
+  {
+    "id": "apple-nails-beauty-basingstoke",
+    "name": "Apple Nails & Beauty",
+    "area": "basingstoke",
+    "address": "Unit 2, Clapham House, Potters Walk, Basingstoke RG21 7BA",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.applenailandbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1256 869898",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full Set",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 15,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.applenailandbeauty.co.uk/treatments.html",
+    "sourceUrls": [
+      "https://www.applenailandbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.263714,
+    "lng": -1.0876,
+    "facebook": "https://www.facebook.com/Apple-Nails-Beauty-111274957331976"
+  },
+  {
+    "id": "usa-nails-basingstoke",
+    "name": "USA Nails",
+    "area": "basingstoke",
+    "address": "13 Church Street, Basingstoke RG21 7QG",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://usa-nails.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/usa-nails-basingstoke-jhsbnmey/services?lid=2764942&eid=4881334&share=true&pId=2674628",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1256 472715",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://usa-nails.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.263042,
+    "lng": -1.087661,
+    "facebook": "https://www.facebook.com/126279537424460",
+    "embed": false
+  },
+  {
+    "id": "chloes-nails-beauty-basingstoke",
+    "name": "Chloe's Nails & Beauty",
+    "area": "basingstoke",
+    "address": "14 Bermuda Cl, Basingstoke RG24 9PE",
+    "services": [
+      "nail-salons",
+      "eyelash-extensions"
+    ],
+    "website": "https://chloesnailsbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full set acrylic with shellac",
+        "amount": 48,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac gel colour (OPI)",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Russian Lashes Full Set",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Hybrid Lashes Full Set",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Classic Lashes Full Set",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://chloesnailsbeauty.co.uk/treatment-price-list",
+    "sourceUrls": [
+      "https://chloesnailsbeauty.co.uk/",
+      "https://www.instagram.com/chloes_beauty_basingstoke",
+      "https://www.tiktok.com/@www.tiktok.com"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.286362,
+    "lng": -1.083743,
+    "facebook": "https://www.facebook.com/profile.php?id=61559816403470"
+  },
+  {
+    "id": "queen-nails-basingstoke",
+    "name": "Queen Nails Basingstoke",
+    "area": "basingstoke",
+    "address": "10c Church Street, Basingstoke RG21 7QE",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://queennailsbasingstoke.co.uk/",
+    "bookingUrl": "https://www.fresha.com/a/queen-nails-basingstoke-uk-10c-church-street-oknil2vb/booking?pId=857671",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1256 700635",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://queennailsbasingstoke.co.uk/",
+      "https://www.instagram.com/queennails.basingstoke"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.263252,
+    "lng": -1.087451,
+    "facebook": "https://www.facebook.com/queennailsbasingstoke",
+    "embed": false
+  },
+  {
+    "id": "the-barbershop-basingstoke",
+    "name": "The Barbershop",
+    "area": "basingstoke",
+    "address": "44 Hackwood Road, Basingstoke RG21 3AE",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.the-barbershop.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7463 367536",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Standard Haircut",
+        "amount": 23,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 28,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.the-barbershop.co.uk/",
+    "sourceUrls": [
+      "https://www.the-barbershop.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.260616,
+    "lng": -1.084164,
+    "facebook": "https://www.facebook.com/174678925969307"
+  },
+  {
+    "id": "raggos-barbering-studio-basingstoke",
+    "name": "Raggos Barbering Studio",
+    "area": "basingstoke",
+    "address": "41 Shakespeare Road, Basingstoke RG24 9DH",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://www.raggos.co.uk/",
+    "bookingUrl": "https://booksy.com/en-gb/2071_raggos-barbering-studio_barber_818264_basingstoke",
+    "bookingPlatform": "booksy",
+    "phone": "+44 1256 470444",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.raggos.co.uk/",
+      "https://www.instagram.com/raggos_barbering"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.280205,
+    "lng": -1.083559,
+    "facebook": "https://www.facebook.com/RaggosBarberingStudio",
+    "embed": false
+  },
+  {
+    "id": "house-of-handsome-basingstoke",
+    "name": "House of Handsome",
+    "area": "basingstoke",
+    "address": "9, Market Place, Basingstoke RG21 7LZ",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://houseofhandsome.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1256 817577",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.houseofhandsome.co.uk/",
+      "https://www.instagram.com/house_of_handsome_uk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.262226,
+    "lng": -1.087372,
+    "facebook": "https://www.facebook.com/House-of-Handsome-UK-186615104851278"
+  },
+  {
+    "id": "3ks-afro-braiding-and-barbering-salon-basingstoke",
+    "name": "3K's Afro Braiding and Barbering Salon",
+    "area": "basingstoke",
+    "address": "8 Church Street, Basingstoke RG21 7QE",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.3ksafrohair.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7934 152376",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.3ksafrohair.com/",
+      "https://www.instagram.com/3ks_afrocaribbeanhair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.262924,
+    "lng": -1.085514,
+    "facebook": "https://www.facebook.com/3KsAfroCaribbeanHairExtensions"
+  },
+  {
+    "id": "mariannes-hair-salon-basingstoke",
+    "name": "Marianne's Hair Salon",
+    "area": "basingstoke",
+    "address": "2, Rucstall Centre, Holbein Cl, Basingstoke RG21 3EX",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.marianneshairsalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1256 363500",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.marianneshairsalon.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.258678,
+    "lng": -1.071642,
+    "facebook": "https://www.facebook.com/marianneshairsalon"
+  },
+  {
+    "id": "the-topiary-salon-basingstoke",
+    "name": "The Topiary Salon",
+    "area": "basingstoke",
+    "address": "Power House, 69a The Street, Basingstoke RG24 7BY",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.thetopiarysalon.co.uk/",
+    "bookingUrl": "https://phorest.com/book/salons/thetopiary",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1256 841381",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thetopiarysalon.co.uk/",
+      "https://www.instagram.com/thetopiarysalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.273621,
+    "lng": -1.046748,
+    "facebook": "https://www.facebook.com/113321705379150",
+    "embed": true
+  },
+  {
+    "id": "bombshell-hair-beauty-basingstoke",
+    "name": "Bombshell Hair & Beauty",
+    "area": "basingstoke",
+    "address": "4a Greenlands Road, Basingstoke RG24 9RD",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.bombshell.company/",
+    "bookingUrl": "https://bombshell.phorest.me/book",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1256 323000",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.bombshell.company/",
+      "https://www.instagram.com/bombshellbasingstoke"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.281422,
+    "lng": -1.119555,
+    "facebook": "https://www.facebook.com/pages/Bombshell-Hair-Beauty",
+    "embed": true
+  },
+  {
+    "id": "aviyshair-basingstoke",
+    "name": "Aviyshair",
+    "area": "basingstoke",
+    "address": "23b Goat Lane, Basingstoke RG21 7PZ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://aviyshair.com/",
+    "bookingUrl": "https://booksy.com/en-gb/54052_aviyshair_hair-salon_818264_basingstoke",
+    "bookingPlatform": "booksy",
+    "phone": "+44 1256 242413",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.aviyshair.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.264603,
+    "lng": -1.083588,
+    "embed": false
+  },
+  {
+    "id": "alchemy-organic-salons-basingstoke",
+    "name": "Alchemy Organic Salons",
+    "area": "basingstoke",
+    "address": "14 Winchester Street, Basingstoke RG21 7DZ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.alchemyorganicsalons.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1256 358609",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Style",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full Head Colour",
+        "amount": 95,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://alchemyorganicsalons.co.uk/services/",
+    "sourceUrls": [
+      "https://alchemyorganicsalons.co.uk/",
+      "https://www.instagram.com/alchemyorganicsalons"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.262661,
+    "lng": -1.087996,
+    "facebook": "https://www.facebook.com/alchemyorganicsalons"
+  },
+  {
+    "id": "hair-lab-basingstoke",
+    "name": "Hair Lab",
+    "area": "basingstoke",
+    "address": "16 Mayfair House Hollins Walk Festival place, Basingstoke RG21 7JT",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://www.hair-lab.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/hair-lab-bdgvr3xj/all-offer?share=true&pId=3029830",
+    "bookingPlatform": "fresha",
+    "phone": null,
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "T-Section",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Pre-lighten Full Head",
+        "amount": 85,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hair-lab.co.uk/prices/",
+    "sourceUrls": [
+      "https://www.hair-lab.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.264828,
+    "lng": -1.087076,
+    "facebook": "https://www.facebook.com/1666971726916555",
+    "embed": false
+  },
+  {
+    "id": "obsessive-hair-salon-basingstoke",
+    "name": "Obsessive Hair Salon",
+    "area": "basingstoke",
+    "address": "2 Feathers Lane, Basingstoke RG21 7AS",
+    "services": [
+      "hairdressers",
+      "beauty-salons"
+    ],
+    "website": "https://www.obsessivehair.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1256 356676",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Microneedling Facial",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.obsessivehair.com/beauty",
+    "sourceUrls": [
+      "https://www.obsessivehair.com/",
+      "https://www.instagram.com/obsessivehairsalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.263142,
+    "lng": -1.086184,
+    "facebook": "https://www.facebook.com/people/Obsessive-Hair-Salon/61562489094273"
+  },
+  {
+    "id": "pearls-hair-boutique-basingstoke",
+    "name": "Pearl's Hair Boutique",
+    "area": "basingstoke",
+    "address": "3 Winchester Street, Basingstoke RG25 3HR",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://pearlshairboutique.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1256 773355",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Standard manicure gel",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Intensive prescriptive facial 75 mins",
+        "amount": 78,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Essential prescriptive facial 60 mins",
+        "amount": 61,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Aroma spa signature facial 75 mins",
+        "amount": 76,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Bespoke full body massage 60 mins",
+        "amount": 62,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://pearlshairboutique.co.uk/beauty-treatments/",
+    "sourceUrls": [
+      "https://pearlshairboutique.co.uk/",
+      "https://www.instagram.com/Pearlshairboutique"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.24371,
+    "lng": -1.263006,
+    "facebook": "https://www.facebook.com/people/Pearls-Hair-Boutique/61552614599608"
+  },
+  {
+    "id": "acute-look-hair-beauty-basingstoke",
+    "name": "Acute Look Hair & Beauty",
+    "area": "basingstoke",
+    "address": "5, Brighton Hill Parade, Brighton Way, Basingstoke RG22 4EH",
+    "services": [
+      "hairdressers",
+      "beauty-salons"
+    ],
+    "website": "https://www.acutelook.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1256 350516",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.acutelook.com/",
+      "https://www.tiktok.com/@acutelook"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.245052,
+    "lng": -1.114276,
+    "facebook": "https://www.facebook.com/651671311661672"
+  },
+  {
+    "id": "wawa-massage-therapy-basingstoke",
+    "name": "Wawa Massage Therapy",
+    "area": "basingstoke",
+    "address": "3 New Street, Basingstoke RG21 7DE",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.wawamassagetherapy.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7460 227354",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Full Body Massage 1 hour",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep Tissue Massage 1 hour",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Sports Massage 1 hour",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.wawamassagetherapy.com/our-prices/",
+    "sourceUrls": [
+      "https://www.wawamassagetherapy.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.2631,
+    "lng": -1.088585,
+    "facebook": "https://www.facebook.com/wawamassagetherapy"
+  }
+]

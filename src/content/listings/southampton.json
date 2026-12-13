@@ -1,0 +1,1365 @@
+[
+  {
+    "id": "eden-beauty-hollybank-southampton",
+    "name": "Eden Beauty Hollybank",
+    "area": "southampton",
+    "address": "6 Ferry Road, Southampton SO45 5GD",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "https://www.edenbeautyhollybank.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7501 295295",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "ULTIMATE SKIN REJUVENATION FACIAL – 45 Minutes",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "CACI ORBITAL MICRODERMABRASION – 30 Minutes 30 Minutes",
+        "amount": 26,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://edenbeautyhollybank.co.uk/caci-treatments/",
+    "sourceUrls": [
+      "https://edenbeautyhollybank.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.865479,
+    "lng": -1.405486,
+    "facebook": "https://www.facebook.com/edenbeautyhollybank"
+  },
+  {
+    "id": "the-ocean-rooms-beauty-southampton",
+    "name": "The Ocean Rooms Beauty",
+    "area": "southampton",
+    "address": "Unit 5 The Blake Building, Ocean Way, Southampton SO14 3LN",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.theoceanroomsbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 23 8178 3993",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "FULL BODY drift away massage 55 minutes",
+        "amount": 68,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Full body bliss massage 55 minutes",
+        "amount": 68,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Full body anti-stress massage 55 minutes",
+        "amount": 68,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.theoceanroomsbeauty.co.uk/massage",
+    "sourceUrls": [
+      "https://www.theoceanroomsbeauty.co.uk/",
+      "https://www.instagram.com/theoceanrooms",
+      "https://www.tiktok.com/@theoceanroomsbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.896858,
+    "lng": -1.391924,
+    "facebook": "https://www.facebook.com/TheOceanRoomsBeauty"
+  },
+  {
+    "id": "beauty-enhanced-southampton",
+    "name": "Beauty Enhanced",
+    "area": "southampton",
+    "address": "33-35 Victoria Road, Southampton SO19 9DY",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage",
+      "makeup-artists"
+    ],
+    "website": "https://www.beautyenhancedwoolston.co.uk/",
+    "bookingUrl": "https://www.fresha.com/a/beauty-enhanced-2-southampton-victoria-road-rwnyvpr5/booking",
+    "bookingPlatform": "fresha",
+    "phone": "+44 23 8178 1108",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Jessica prescriptive manicure",
+        "amount": 23,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Nail Extensions",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Coloured Quick Dip nails with tips",
+        "amount": 28,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautyenhancedwoolston.co.uk/prices-1",
+    "sourceUrls": [
+      "https://www.beautyenhancedwoolston.co.uk/",
+      "https://www.instagram.com/beautyenhanced2woolston"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.896942,
+    "lng": -1.379587,
+    "embed": false
+  },
+  {
+    "id": "ohitslailak-southampton",
+    "name": "Ohitslailak",
+    "area": "southampton",
+    "address": "Flat, 6a Shirley High Street, Southampton SO15 3LR",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.ohitslailak.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7925 832212",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel/ shellac",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB/ builder gel",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://ohitslailak.com/",
+    "sourceUrls": [
+      "https://ohitslailak.com/",
+      "https://www.instagram.com/ohitslailak1"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.92078,
+    "lng": -1.431973,
+    "facebook": "https://www.facebook.com/ohitslailak"
+  },
+  {
+    "id": "beauty-enhanced-southampton-2",
+    "name": "Beauty Enhanced",
+    "area": "southampton",
+    "address": "52 Park Road, Southampton SO15 3BB",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.beautyenhancedsouthampton.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/beauty-enhanced-de24ddff/all-offer?pId=148889",
+    "bookingPlatform": "fresha",
+    "phone": "+44 23 8063 0650",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Nail extensions",
+        "amount": 40,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.beautyenhancedsouthampton.co.uk/nail-treatments",
+    "sourceUrls": [
+      "https://www.beautyenhancedsouthampton.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.912231,
+    "lng": -1.423372,
+    "facebook": "https://www.facebook.com/beautyenhanced2008",
+    "embed": false
+  },
+  {
+    "id": "hq-unisex-salon-southampton",
+    "name": "HQ Unisex Salon",
+    "area": "southampton",
+    "address": "25 Portswood Road, Southampton SO17 2ES",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.hqsalonsouthampton.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 23 8178 4141",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hqsalonsouthampton.com/",
+      "https://www.instagram.com/michdavesvinyl"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.920605,
+    "lng": -1.395517,
+    "facebook": "https://www.facebook.com/145518588807624"
+  },
+  {
+    "id": "prescents-health-and-beauty-salon-southampton",
+    "name": "Prescents Health and Beauty Salon",
+    "area": "southampton",
+    "address": "22-24 High Street, Southampton SO45 6AH",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.prescents.co.uk/",
+    "bookingUrl": "https://ovatu.com/sites/prescents-health-beauty-salon-ltd/20957",
+    "bookingPlatform": "ovatu",
+    "phone": "+44 23 8084 7600",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "75 minutes with Shellac",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac 40 minutes",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pretty Hand Manicure 40 minutes",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Top to Toe Full Body Massage 60 minutes",
+        "amount": 57,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://prescents.co.uk/treatments",
+    "sourceUrls": [
+      "https://prescents.co.uk/",
+      "https://www.instagram.com/prescents_salon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.869869,
+    "lng": -1.398587,
+    "facebook": "https://www.facebook.com/87946124294",
+    "embed": true
+  },
+  {
+    "id": "cja-aesthetics-southampton",
+    "name": "Cja Aesthetics",
+    "area": "southampton",
+    "address": "2 Canute Road, Southampton SO14 3FH",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.cja-aesthetics.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 23 8033 2429",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.cja-aesthetics.co.uk/",
+      "https://www.instagram.com/arcclinics_uk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.897163,
+    "lng": -1.39437
+  },
+  {
+    "id": "star-advanced-beauty-southampton",
+    "name": "Star Advanced Beauty",
+    "area": "southampton",
+    "address": "53d Manor Road North, Southampton SO19 2DT",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.staradvancedbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7541 257351",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.staradvancedbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.901691,
+    "lng": -1.37339,
+    "facebook": "https://www.facebook.com/semipermanentmakeupbynicolasoutar"
+  },
+  {
+    "id": "the-salon-hamble-southampton",
+    "name": "The Salon Hamble",
+    "area": "southampton",
+    "address": "2 The Square, Southampton SO31 4LS",
+    "services": [
+      "beauty-salons",
+      "massage",
+      "makeup-artists"
+    ],
+    "website": "https://www.thesalonhamble.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 23 8045 8458",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Katherine Daniels Bespoke Facial",
+        "amount": 56.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thesalonhamble.co.uk/facials/",
+    "sourceUrls": [
+      "https://thesalonhamble.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.858868,
+    "lng": -1.314714,
+    "facebook": "https://www.facebook.com/TheSalonHamble"
+  },
+  {
+    "id": "double-beauty-4u-southampton",
+    "name": "Double Beauty 4u",
+    "area": "southampton",
+    "address": "First Floor Flat, 44 St. Mary Street, Southampton SO14 1NR",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "http://www.doublebeauty4u.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7463 041376",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.doublebeauty4u.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.903122,
+    "lng": -1.396514,
+    "facebook": "https://www.facebook.com/DoubleBeauty4u"
+  },
+  {
+    "id": "the-botley-sanctuary-southampton",
+    "name": "The Botley Sanctuary",
+    "area": "southampton",
+    "address": "16 High Street, Southampton SO30 2EA",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.thebotleysanctuary.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Image Energising Vital C Facial",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "SAE Skin’ergy Lift Facial",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning Facial",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full Gel Manicure",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full Gel Manicure with BIAB Underlay",
+        "amount": 41.5,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.thebotleysanctuary.com/",
+    "sourceUrls": [
+      "https://www.thebotleysanctuary.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.914429,
+    "lng": -1.270748,
+    "facebook": "https://www.facebook.com/2308943276003372"
+  },
+  {
+    "id": "pure-holistic-beauty-southampton",
+    "name": "PURE Holistic Beauty",
+    "area": "southampton",
+    "address": "29c Station Road, Southampton SO31 5AE",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.pureholisticbeauty.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7387 003503",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.pureholisticbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.873573,
+    "lng": -1.351933,
+    "facebook": "https://www.facebook.com/purenetleyabbey"
+  },
+  {
+    "id": "tyme4u-beauty-treatments-and-male-grooming-southampton",
+    "name": "Tyme4u Beauty Treatments and Male Grooming",
+    "area": "southampton",
+    "address": "5B Rumbridge Street, Southampton SO40 9DQ",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.tyme4u.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=6787f2a4-a788-4654-8edc-d3d9e5ac18b0",
+    "bookingPlatform": "other",
+    "phone": "+44 7825 135813",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.tyme4u.co.uk/",
+      "https://www.instagram.com/tyme4ubeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.915913,
+    "lng": -1.485248,
+    "facebook": "https://www.facebook.com/Tyme4u",
+    "embed": false
+  },
+  {
+    "id": "skin-laser-clinic-southampton",
+    "name": "Skin & Laser Clinic",
+    "area": "southampton",
+    "address": "Utilita Bowl, Botley Road, Southampton SO30 3XH",
+    "services": [
+      "beauty-salons",
+      "eyelash-extensions"
+    ],
+    "website": "https://www.skin-laser-clinic.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 23 8202 7115",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Million Dollar Facial",
+        "amount": 125,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://skin-laser-clinic.co.uk/our-pricing/",
+    "sourceUrls": [
+      "https://skin-laser-clinic.co.uk/",
+      "https://www.instagram.com/skinandlaserclinicc"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.924614,
+    "lng": -1.320266,
+    "facebook": "https://www.facebook.com/skinandlaserclinicsouthampton"
+  },
+  {
+    "id": "oska-hair-southampton",
+    "name": "Oska Hair",
+    "area": "southampton",
+    "address": "20 Middle Road, Southampton SO31 7GH",
+    "services": [
+      "hairdressers",
+      "nail-salons"
+    ],
+    "website": "https://www.oskahair.co.uk/",
+    "bookingUrl": "https://salonbookings.saloniq.co.uk/Login/Index/OSK001",
+    "bookingPlatform": "other",
+    "phone": "+44 1489 565456",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 75,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Finish",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow Dry",
+        "amount": 42,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://oskahair.co.uk/price-list",
+    "sourceUrls": [
+      "https://oskahair.co.uk/",
+      "https://www.instagram.com/oskahair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.87236,
+    "lng": -1.267965,
+    "facebook": "https://www.facebook.com/216658231796037",
+    "embed": true
+  },
+  {
+    "id": "cutting-edge-southampton",
+    "name": "Cutting Edge",
+    "area": "southampton",
+    "address": "103 Rownhams Road, Southampton SO16 5EB",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://cuttingedgehairsalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 23 8077 9801",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Shampoo, cut and a styled blow dry finish",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Hand-painted balayage for a soft, sun-kissed grow-out",
+        "amount": 72,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://cuttingedgehairsalon.co.uk/services",
+    "sourceUrls": [
+      "http://cuttingedgehairsalon.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.936207,
+    "lng": -1.447109,
+    "facebook": "https://www.facebook.com/cuttingedgesouthampton"
+  },
+  {
+    "id": "tlc-hair-beauty-southampton",
+    "name": "TLC Hair & Beauty",
+    "area": "southampton",
+    "address": "28 Salisbury Road, Southampton SO40 3PZ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "http://www.tlc-hairandbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 23 8178 4227",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blowdry",
+        "amount": 45,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle cut & Finish",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wash & Cut",
+        "amount": 35,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://tlchairbeauty.weebly.com/hair-services.html",
+    "sourceUrls": [
+      "https://tlchairbeauty.weebly.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.920361,
+    "lng": -1.491788,
+    "facebook": "https://www.facebook.com/326189500809289"
+  },
+  {
+    "id": "ak-grooming-room-southampton",
+    "name": "AK Grooming Room",
+    "area": "southampton",
+    "address": "127d Above Bar Street, Southampton SO14 7FN",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.akgroomingroom.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 23 8178 1670",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://akgroomingroom.co.uk/",
+      "https://www.instagram.com/akgroomingroom"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.907314,
+    "lng": -1.404666,
+    "facebook": "https://www.facebook.com/akgroomingroom"
+  },
+  {
+    "id": "gentlemens-league-southampton",
+    "name": "Gentlemen's League",
+    "area": "southampton",
+    "address": "18 Rumbridge Street, Southampton SO40 9DP",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://gentlemensleaguebarbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 23 8184 5217",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://gentlemensleaguebarbers.co.uk/",
+      "https://www.instagram.com/_gentlemensleague",
+      "https://www.tiktok.com/@gentlemensleague18"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.915691,
+    "lng": -1.485969,
+    "facebook": "https://www.facebook.com/GentsLeagueno18"
+  },
+  {
+    "id": "craddocks-traditional-barbers-southampton",
+    "name": "Craddocks Traditional Barbers",
+    "area": "southampton",
+    "address": "85A Junction Road, Southampton SO40 3BU",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.craddocksbarbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7715 093130",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.craddocksbarbers.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.918415,
+    "lng": -1.487317,
+    "facebook": "https://www.facebook.com/679209355462498"
+  },
+  {
+    "id": "rebel-male-grooming-and-styling-southampton",
+    "name": "Rebel male grooming and styling",
+    "area": "southampton",
+    "address": "25 Hanover Buildings, Southampton SO14 1JU",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://rebelmalegrooming.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 23 8063 0117",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 27.5,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Gent's Cut",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Gents Haircut",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://rebelmalegrooming.com/",
+    "sourceUrls": [
+      "https://rebelmalegrooming.com/",
+      "https://www.instagram.com/rebelmalegrooming"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.902966,
+    "lng": -1.402916,
+    "facebook": "https://www.facebook.com/rebelsouthampton"
+  },
+  {
+    "id": "loula-barbers-southampton",
+    "name": "Loula Barbers",
+    "area": "southampton",
+    "address": "231A Swanwick Lane, Southampton SO31 7GT",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.loulabarbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1489 807233",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.loulabarbers.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.884529,
+    "lng": -1.293406,
+    "facebook": "https://www.facebook.com/107564528513503"
+  },
+  {
+    "id": "iron-born-barbershop-southampton",
+    "name": "Iron Born Barbershop",
+    "area": "southampton",
+    "address": "164 Windermere Avenue, Southampton SO16 9GA",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.ironborn.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Haircut",
+        "amount": 21,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skinfade",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ironborn.co.uk/",
+    "sourceUrls": [
+      "https://www.ironborn.co.uk/",
+      "https://www.instagram.com/ironbornltd",
+      "https://www.tiktok.com/@ironbornltd"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.930302,
+    "lng": -1.4587,
+    "facebook": "https://www.facebook.com/ironbornltd"
+  },
+  {
+    "id": "scoundrels-barbershop-southampton",
+    "name": "Scoundrels Barbershop",
+    "area": "southampton",
+    "address": "37 Middle Road, Southampton SO31 7GH",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.scoundrels.info/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7528 753699",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Standard cut",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin fade",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.scoundrels.info/",
+    "sourceUrls": [
+      "https://www.scoundrels.info/",
+      "https://www.instagram.com/scoundrelsbarbers37"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.872948,
+    "lng": -1.268057,
+    "facebook": "https://www.facebook.com/scoundrelsbarbers"
+  },
+  {
+    "id": "jez-n-ness-southampton",
+    "name": "Jez 'N' Ness",
+    "area": "southampton",
+    "address": "86 Waterhouse Lane, Southampton SO15 8QS",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.jezandness.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7737 367330",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.jezandness.co.uk/",
+      "https://www.instagram.com/jez_n_ness"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.917042,
+    "lng": -1.436772,
+    "facebook": "https://www.facebook.com/Jez-n-Ness-Barbers-1139388696077040"
+  },
+  {
+    "id": "barber-lab-co-southampton",
+    "name": "Barber Lab & Co",
+    "area": "southampton",
+    "address": "18 London Road, Southampton SO15 2AF",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.barberlab.co/",
+    "bookingUrl": "https://booksy.com/en-gb/112492_barber-lab-co_barber_794909_southampton?do=invite&_branch_match_id=1184094169772065152&utm_medium=merchant_customer_invite&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXT07J0UvKz88urtRLzs%2FVNwkPrvBINkmvcEoCADPUsRMiAAAA",
+    "bookingPlatform": "booksy",
+    "phone": "+44 23 8112 0100",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Clean skin-to-length fade",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "No-fuss all-over clipper cut",
+        "amount": 18,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.barberlab.co/services",
+    "sourceUrls": [
+      "https://www.barberlab.co/",
+      "https://www.instagram.com/barberlab_co"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.910976,
+    "lng": -1.404386,
+    "facebook": "https://www.facebook.com/profile.php?id=100095297354471",
+    "embed": false
+  },
+  {
+    "id": "toca-hedge-end-southampton",
+    "name": "TOCA Hedge End",
+    "area": "southampton",
+    "address": "19 Bursledon Road, Hedge End, Southampton SO30 0BP",
+    "services": [
+      "hairdressers",
+      "nail-salons"
+    ],
+    "website": "https://tocasalon.group/hedge-end",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=04ea5f09-fbde-477a-ab18-4947e28b4798",
+    "bookingPlatform": "other",
+    "phone": "+44 1489 787545",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Wet Cut",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "T-Section Slices",
+        "amount": 67,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "T-Section Highlights",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express Gel Manicure",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Build in Bottle Full Set",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://tocasalon.group/hedge-end/",
+    "sourceUrls": [
+      "https://tocasalon.group/hedge-end/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.91095,
+    "lng": -1.304791,
+    "facebook": "https://www.facebook.com/TOCASalonGroup",
+    "embed": false
+  },
+  {
+    "id": "va-nails-southampton",
+    "name": "VA Nails",
+    "area": "southampton",
+    "address": "105 East Street, Southampton SO14 3HH",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://vanailssouthampton.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7480 671822",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Acrylics with Gel PolishSignature",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder Gel / BIABMost booked no extension",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder Gel / BIABwith extension",
+        "amount": 43,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.vanailssouthampton.com/services",
+    "sourceUrls": [
+      "https://www.vanailssouthampton.com/",
+      "https://www.instagram.com/va_nails_105"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.901745,
+    "lng": -1.401727,
+    "facebook": "https://www.facebook.com/VANAILS.105"
+  },
+  {
+    "id": "unique-beauty-nails-southampton",
+    "name": "Unique Beauty & Nails",
+    "area": "southampton",
+    "address": "367 Winchester Road, Southampton SO16 7DJ",
+    "services": [
+      "nail-salons",
+      "eyelash-extensions"
+    ],
+    "website": "https://www.uniquebeautynails.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7415 222398",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.uniquebeautynails.co.uk/",
+      "https://www.instagram.com/unique_beauty_nails"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.934902,
+    "lng": -1.417616,
+    "facebook": "https://www.facebook.com/ubandnails"
+  },
+  {
+    "id": "the-nail-rooms-southampton",
+    "name": "The Nail Rooms",
+    "area": "southampton",
+    "address": "24 High Street, Southampton SO30 2EA",
+    "services": [
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.thenailroomsbotley.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1489 790290",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Luxury Facial (50 Minutes)",
+        "amount": 40.5,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Ultimate Facial (1 hour 15 minutes)",
+        "amount": 50.5,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Dermaplaning Facial (30 minutes)",
+        "amount": 42.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thenailroomsbotley.co.uk/treatments/facials/",
+    "sourceUrls": [
+      "https://www.thenailroomsbotley.co.uk/",
+      "https://www.instagram.com/thenailroomsbotley"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.914383,
+    "lng": -1.271233,
+    "facebook": "https://www.facebook.com/The-Nail-Rooms-Botley-283540090405"
+  },
+  {
+    "id": "halo-co-southampton",
+    "name": "Halo & Co",
+    "area": "southampton",
+    "address": "26 The Avenue, Southampton SO17 1XL",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://halonails.book.app/",
+    "bookingUrl": "https://www.ovatu.com?source=bookapp-site&business=halo-co",
+    "bookingPlatform": "ovatu",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://halonails.book.app/",
+      "https://www.instagram.com/halonailssouth",
+      "https://www.tiktok.com/@halonails04"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.91724,
+    "lng": -1.402558,
+    "facebook": "https://www.facebook.com/halonails04",
+    "embed": true
+  },
+  {
+    "id": "new-sky-thai-massage-southampton",
+    "name": "New Sky Thai Massage",
+    "area": "southampton",
+    "address": "92 Howard Road, Southampton SO15 5BH",
+    "services": [
+      "massage"
+    ],
+    "website": "https://newskythaimassage.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 23 8063 7588",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://newskythaimassage.co.uk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.914516,
+    "lng": -1.423137,
+    "facebook": "https://www.facebook.com/1404080546523346"
+  },
+  {
+    "id": "meridian-massage-bodywork-southampton",
+    "name": "Meridian Massage & Bodywork",
+    "area": "southampton",
+    "address": "The White Building, Cumberland Place, Southampton SO15 2NP",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.meridianmassage.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7388 875914",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://meridianmassage.co.uk/",
+      "https://www.instagram.com/meridian_massage"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.909767,
+    "lng": -1.408654,
+    "facebook": "https://www.facebook.com/meridianmassagecouk"
+  },
+  {
+    "id": "phelan-well-southampton",
+    "name": "Phelan Well",
+    "area": "southampton",
+    "address": "18-20 Millbrook Road East, Southampton SO15 1HH",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.phelanwell.co.uk/",
+    "bookingUrl": "https://www.fresha.com/en-GB/a/phelan-well-southampton-18-20-millbrook-road-east-veritech-z9iy2wwg",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7401 334585",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Sports massage (60 min)",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.phelanwell.co.uk/",
+    "sourceUrls": [
+      "https://www.phelanwell.co.uk/",
+      "https://www.instagram.com/phelan_well"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.908733,
+    "lng": -1.418924,
+    "facebook": "https://www.facebook.com/phelannwell",
+    "embed": false
+  },
+  {
+    "id": "pampering-palms-massage-southampton",
+    "name": "Pampering Palms Massage",
+    "area": "southampton",
+    "address": "59 Devonshire Gardens, Southampton SO31 8HE",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.pamperingpalms.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7786 431187",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.pamperingpalms.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.893368,
+    "lng": -1.318615
+  },
+  {
+    "id": "sustain-therapy-southampton",
+    "name": "Sustain therapy",
+    "area": "southampton",
+    "address": "27 Salisbury Road, Southampton SO40 3HX",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.sustaintherapy.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7500 807697",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sustaintherapy.co.uk/",
+      "https://www.instagram.com/sustaintherapy"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.919521,
+    "lng": -1.491419,
+    "facebook": "https://www.facebook.com/sustainmassageandnutrition"
+  },
+  {
+    "id": "new-begonia-therapy-southampton",
+    "name": "New Begonia Therapy",
+    "area": "southampton",
+    "address": "6 New Road, Southampton SO14 0AA",
+    "services": [
+      "massage"
+    ],
+    "website": "https://newbegoniatherapy.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7542 367850",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Deep tissue 60 min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Relaxing massage 60 min",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.newbegoniatherapy.com/treatments",
+    "sourceUrls": [
+      "https://www.newbegoniatherapy.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.907043,
+    "lng": -1.401032
+  },
+  {
+    "id": "jryan-sports-and-remedial-massage-therapy-southampton",
+    "name": "JRyan Sports and Remedial Massage Therapy",
+    "area": "southampton",
+    "address": "451 Winchester Road, Southampton SO16 7BH",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.jryansportsmassage.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7447 078924",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.jryansportsmassage.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.937832,
+    "lng": -1.412068,
+    "facebook": "https://www.facebook.com/JRyanmassage"
+  },
+  {
+    "id": "bee-elevated-holistic-health-southampton",
+    "name": "Bee Elevated Holistic Health",
+    "area": "southampton",
+    "address": "61 Manor Road, Southampton SO45 2NQ",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.bee-elevated.life/cancellations",
+    "bookingUrl": "https://www.fresha.com/a/bee-elevated-holistic-health-holbury-southampton-61-manor-road-fxdnxfmy?pId=2643790",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7821 560231",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.bee-elevated.life/cancellations",
+      "https://www.instagram.com/beeelevatedholistichealth"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.831612,
+    "lng": -1.389539,
+    "facebook": "https://www.facebook.com/BeeElevatedHolisticHealth",
+    "embed": false
+  },
+  {
+    "id": "lashd-southampton",
+    "name": "Lashd",
+    "area": "southampton",
+    "address": "82 Ticonderoga Gardens, Southampton SO19 9HD",
+    "services": [
+      "eyelash-extensions"
+    ],
+    "website": "https://www.lashd.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7771 927361",
+    "prices": [
+      {
+        "service": "eyelash-extensions",
+        "label": "Classic Full set",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Russian volume",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Hybrid",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.lashd.co.uk/prices.php",
+    "sourceUrls": [
+      "https://www.lashd.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.889305,
+    "lng": -1.370795
+  },
+  {
+    "id": "lashkara-west-end-southampton",
+    "name": "Lashkara West End",
+    "area": "southampton",
+    "address": "61a High Street, Southampton SO30 3DQ",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.lashkara.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 23 8051 8407",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lashkara.co.uk/",
+      "https://www.instagram.com/lashkara_westend"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.927692,
+    "lng": -1.335301,
+    "facebook": "https://www.facebook.com/102251349383011"
+  },
+  {
+    "id": "eye-candy-hair-and-makeup-southampton",
+    "name": "Eye Candy Hair And Makeup",
+    "area": "southampton",
+    "address": "71 Fleet End Road, Southampton SO31 9JH",
+    "services": [
+      "makeup-artists"
+    ],
+    "website": "https://www.eyecandyhairandmakeup.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7791 308628",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://eyecandyhairandmakeup.co.uk/",
+      "https://www.instagram.com/sharon_denahy_mua"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.852501,
+    "lng": -1.279356,
+    "facebook": "https://www.facebook.com/SharonDawsonMua"
+  }
+]

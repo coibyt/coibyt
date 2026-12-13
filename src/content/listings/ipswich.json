@@ -1,0 +1,1024 @@
+[
+  {
+    "id": "image-beauty-salon-ipswich",
+    "name": "Image Beauty Salon",
+    "area": "ipswich",
+    "address": "16 Old Foundry Road, Ipswich IP4 2AS",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.imagesalon.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/image-salon-bot1gtge/all-offer?pId=528981",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1473 222188",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.imagesalon.co.uk/",
+      "https://www.instagram.com/imagebeautysalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.058167,
+    "lng": 1.158462,
+    "facebook": "https://www.facebook.com/imagebeautysalonipswich",
+    "embed": false
+  },
+  {
+    "id": "salon-central-ipswich",
+    "name": "Salon Central Ipswich",
+    "area": "ipswich",
+    "address": "7 Carr Street, Ipswich IP4 1ER",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://saloncentralipswich.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=8681a430-65ed-40e5-bd9b-d5e0f4a7cb11&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1473 806434",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies cut & finish",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle cut & finish",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow-dry",
+        "amount": 21,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://saloncentralipswich.co.uk/services-price-list/",
+    "sourceUrls": [
+      "https://saloncentralipswich.co.uk/",
+      "https://www.instagram.com/salon_central_ipswich",
+      "https://www.tiktok.com/@salon_central_ips"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.057709,
+    "lng": 1.156715,
+    "facebook": "https://www.facebook.com/saloncentralipswich",
+    "embed": false
+  },
+  {
+    "id": "marcellas-beauty-studio-ipswich",
+    "name": "Marcellas Beauty Studio",
+    "area": "ipswich",
+    "address": "48 Woodbridge Road East, Ipswich IP4 5PG",
+    "services": [
+      "beauty-salons",
+      "hairdressers"
+    ],
+    "website": "https://marcellasbeautystudio.co.uk/",
+    "bookingUrl": "https://bookings.gettimely.com/marcellasbeautystudio/bb/book?location=290559&staff=510544",
+    "bookingPlatform": "timely",
+    "phone": "+44 7491 993250",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://marcellasbeautystudio.co.uk/",
+      "https://www.instagram.com/marcellas_beautystudio"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.061028,
+    "lng": 1.198469,
+    "facebook": "https://www.facebook.com/marcellaspmuandtanningstudio",
+    "embed": true
+  },
+  {
+    "id": "lift-beauty-clinic-ipswich",
+    "name": "Lift Beauty Clinic",
+    "area": "ipswich",
+    "address": "15 Fore Street, Ipswich IP4 1JW",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.liftbeauty.co.uk/",
+    "bookingUrl": "https://phorest.com/book/salons/carolynhammond",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1473 226900",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.liftbeauty.co.uk/",
+      "https://www.instagram.com/liftbeautyipswich"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.055,
+    "lng": 1.159364,
+    "facebook": "https://www.facebook.com/pages/Lift-Beauty-Clinic/157002461024721",
+    "embed": true
+  },
+  {
+    "id": "revolution-aesthetic-laser-beauty-clinic-ipswich",
+    "name": "Revolution Aesthetic Laser & Beauty Clinic",
+    "area": "ipswich",
+    "address": "210 Rosehill Road, Ipswich IP3 8HG",
+    "services": [
+      "beauty-salons",
+      "nail-salons"
+    ],
+    "website": "https://www.revolutionbeautyclinic.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1473 208082",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.revolutionbeautyclinic.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.049969,
+    "lng": 1.18176
+  },
+  {
+    "id": "hadleigh-beauty-hut-ipswich",
+    "name": "Hadleigh Beauty Hut",
+    "area": "ipswich",
+    "address": "5-7 Long Bessels, Ipswich IP7 5DB",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.hadleighbeautyhut.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1473 871800",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hadleighbeautyhut.co.uk/",
+      "https://www.instagram.com/hadleighbeautyhut"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.046986,
+    "lng": 0.959499,
+    "facebook": "https://www.facebook.com/hadleighbeautyhut"
+  },
+  {
+    "id": "pretty-like-you-ipswich",
+    "name": "Pretty Like You",
+    "area": "ipswich",
+    "address": "67 Bramford Road, Ipswich IP1 2LT",
+    "services": [
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.prettylikeyou.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1473 805978",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Biab",
+        "amount": 41.5,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Biab with extensions",
+        "amount": 43.5,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full set with LED lamp curing (2 hr)",
+        "amount": 62,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://prettylikeyou.co.uk/price-list/",
+    "sourceUrls": [
+      "https://prettylikeyou.co.uk/",
+      "https://www.instagram.com/prettylikeyouipswich"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.062195,
+    "lng": 1.140127,
+    "facebook": "https://www.facebook.com/prettylikeyouipswich"
+  },
+  {
+    "id": "aspects-health-beauty-ipswich",
+    "name": "Aspects Health & Beauty",
+    "area": "ipswich",
+    "address": "43 St Nicholas Street, Ipswich IP1 1TW",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.aspects-online.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1473 222215",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.aspects-online.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.054958,
+    "lng": 1.152733,
+    "facebook": "https://www.facebook.com/Aspects.Health.Beauty.Ipswich"
+  },
+  {
+    "id": "hadleigh-beauty-rooms-ipswich",
+    "name": "Hadleigh Beauty Rooms",
+    "area": "ipswich",
+    "address": "13 Meadows Way, Ipswich IP7 5DX",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://beautyroomshadleigh.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1473 828888",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautyroomshadleigh.com/",
+      "https://www.instagram.com/hadleigh_beauty__rooms__"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.04607,
+    "lng": 0.952869,
+    "facebook": "https://www.facebook.com/THE-BEAUTY-ROOMS-328109226035"
+  },
+  {
+    "id": "the-beauty-place-ipswich",
+    "name": "The Beauty Place",
+    "area": "ipswich",
+    "address": "97 Cliff Lane, Ipswich IP3 0PQ",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://thebeauty.place/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=18425513-fa1e-4439-bc15-3fdf5b75204a&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1473 232353",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Essential Prescriptive Facial (60 mins)",
+        "amount": 52.5,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Intensive Prescriptive Facial (75 mins)",
+        "amount": 72,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thebeauty.place/facials/",
+    "sourceUrls": [
+      "https://thebeauty.place/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.0448,
+    "lng": 1.172163,
+    "facebook": "https://www.facebook.com/thebeautyplace",
+    "embed": false
+  },
+  {
+    "id": "beauty-at-the-grange-ipswich",
+    "name": "Beauty at the grange",
+    "area": "ipswich",
+    "address": "6, Grange Business Park, Ipswich IP5 2BY",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://beautyatthegrangekesgrave.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1473 636069",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full set colour extensions",
+        "amount": 49.5,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full set clear overlays",
+        "amount": 31,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full set colour overlays",
+        "amount": 39,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautyatthegrangekesgrave.co.uk/prices",
+    "sourceUrls": [
+      "https://www.beautyatthegrangekesgrave.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.061943,
+    "lng": 1.256423,
+    "facebook": "https://www.facebook.com/beautyatthegrangekesgrave"
+  },
+  {
+    "id": "the-gentle-touch-ipswich",
+    "name": "The Gentle Touch",
+    "area": "ipswich",
+    "address": "30 Crown Street, Ipswich IP1 3LD",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://thegentletouch.net/",
+    "bookingUrl": "https://phorest.com/book/salons/thegentletouch",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1473 217604",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "ESPA Inner Beauty Facial (1hr 15mins)",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "ESPA Advanced Skin Radiance Facial (1hr 30mins)",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Microdermabrasion",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "OPI Manicure (1hr)",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "OPI Express Manicure (30mins)",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Colour (1hr)",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "ESPA Inner Calm Massage (1 hr 15mins)",
+        "amount": 46,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thegentletouch.net/treatments",
+    "sourceUrls": [
+      "https://thegentletouch.net/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.059246,
+    "lng": 1.150666,
+    "facebook": "https://www.facebook.com/TheGentleTouch",
+    "embed": true
+  },
+  {
+    "id": "tranquillity-therapies-ipswich",
+    "name": "Tranquillity Therapies",
+    "area": "ipswich",
+    "address": "Khartoum House, 361 Woodbridge Road, Ipswich IP4 4ET",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://tranquillity-therapies.book.app/",
+    "bookingUrl": "https://www.ovatu.com?source=bookapp-site&business=tranquillity-therapies",
+    "bookingPlatform": "ovatu",
+    "phone": "+44 7825 182107",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://tranquillity-therapies.book.app/",
+      "https://www.instagram.com/tranquillity_therapies"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.061592,
+    "lng": 1.175949,
+    "facebook": "https://www.facebook.com/TranquillityTherapiesCJ",
+    "embed": true
+  },
+  {
+    "id": "encore-wellness-ipswich",
+    "name": "Encore Wellness",
+    "area": "ipswich",
+    "address": "20 High Street, Ipswich IP6 8AP",
+    "services": [
+      "nail-salons",
+      "hairdressers",
+      "beauty-salons"
+    ],
+    "website": "https://encorewellness.co.uk/",
+    "bookingUrl": "https://www.fresha.com/a/cdc-beauty-needham-market-20-high-street-fza50oj8?pId=2501425&fbclid=PAQ0xDSwLd7YtleHRuA2FlbQIxMQABpw2AfXJXpqQO5zoYC76hAppidj3Bthx1wXjo1b1ckaVWys_UoklRWcGn30zP_aem_BShkUdnQE0FBstBzwyssHg",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1449 721747",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Signature Manicure",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express Manicure",
+        "amount": 15,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.encorewellness.co.uk/hannah-faye-beauty",
+    "sourceUrls": [
+      "https://www.encorewellness.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.152538,
+    "lng": 1.053154,
+    "facebook": "https://www.facebook.com/1866388320310391",
+    "embed": false
+  },
+  {
+    "id": "rugged-bear-barber-shack-ipswich",
+    "name": "Rugged Bear Barber Shack",
+    "area": "ipswich",
+    "address": "12 Elm Road, Ipswich IP5 1AJ",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://ruggedbear.book.app/",
+    "bookingUrl": "https://www.ovatu.com?source=bookapp-site&business=rugged-bear",
+    "bookingPlatform": "ovatu",
+    "phone": "+44 7515 932073",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ruggedbear.book.app/",
+      "https://www.instagram.com/ruggedbear_barber"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.063435,
+    "lng": 1.218533,
+    "facebook": "https://www.facebook.com/https",
+    "embed": true
+  },
+  {
+    "id": "fishers-barbershop-ipswich",
+    "name": "Fishers Barbershop",
+    "area": "ipswich",
+    "address": "326 Spring Road, Ipswich IP4 5NG",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.fishersbarbershop.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1473 713100",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Gents Hair Cut",
+        "amount": 14.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.fishersbarbershop.co.uk/fishers-barbershop-price-list/",
+    "sourceUrls": [
+      "https://www.fishersbarbershop.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.058926,
+    "lng": 1.182869
+  },
+  {
+    "id": "slog-and-hustle-ipswich",
+    "name": "Slog And Hustle",
+    "area": "ipswich",
+    "address": "5 Great Colman Street, Ipswich IP4 2AA",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.slogandhustle.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1473 212222",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://slogandhustle.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.058319,
+    "lng": 1.156985
+  },
+  {
+    "id": "mens-inc-barbering-ipswich",
+    "name": "Mens Inc. Barbering",
+    "area": "ipswich",
+    "address": "22A Fore Street, Ipswich IP4 1JU",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://mensincbarbering.com/",
+    "bookingUrl": "https://www.fresha.com/a/mens-inc-barbering-ipswich-22a-fore-street-0qiiv3kz/reviews",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7301 260991",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mensincbarbering.com/",
+      "https://www.instagram.com/mensincbarbering"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.054493,
+    "lng": 1.159264,
+    "facebook": "https://www.facebook.com/127173271213287",
+    "embed": false
+  },
+  {
+    "id": "friends-of-the-mens-room-ipswich",
+    "name": "Friends of The Men's Room",
+    "area": "ipswich",
+    "address": "46 High Street, Ipswich IP7 5AL",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://themensroomhadleigh.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1473 708532",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Clipper Cut",
+        "amount": 8,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Hair Cut",
+        "amount": 16,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://themensroomhadleigh.co.uk/pricing",
+    "sourceUrls": [
+      "https://themensroomhadleigh.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.043297,
+    "lng": 0.954295,
+    "facebook": "https://www.facebook.com/140079373181141"
+  },
+  {
+    "id": "cambios-barbers-ipswich",
+    "name": "Cambio's Barbers",
+    "area": "ipswich",
+    "address": "11 Orwell Place, Ipswich IP4 1BD",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.cambios.me.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1473 806167",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://cambios.me.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.055511,
+    "lng": 1.159019,
+    "facebook": "https://www.facebook.com/pages/Cambios-Hairdressers/467648926602215"
+  },
+  {
+    "id": "clipper-talk-ipswich",
+    "name": "Clipper Talk",
+    "area": "ipswich",
+    "address": "767 Woodbridge Road, Ipswich IP4 4NE",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://clippertalk.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 23,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Hair Cut",
+        "amount": 20.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://clippertalk.co.uk/",
+    "sourceUrls": [
+      "https://clippertalk.co.uk/",
+      "https://www.instagram.com/clippertalkhs"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.061298,
+    "lng": 1.185783,
+    "facebook": "https://www.facebook.com/101097809764676"
+  },
+  {
+    "id": "francesco-hair-salon-ipswich",
+    "name": "Francesco Hair Salon",
+    "area": "ipswich",
+    "address": "61 St Matthew's Street, Ipswich IP1 3EW",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://www.francescohairsalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1473 400034",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.francescohairsalon.co.uk/",
+      "https://www.instagram.com/francescohairsalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.059975,
+    "lng": 1.14714,
+    "facebook": "https://www.facebook.com/francescohairsalonipswich"
+  },
+  {
+    "id": "adam-and-eve-hairdressers-ipswich",
+    "name": "Adam and Eve Hairdressers",
+    "area": "ipswich",
+    "address": "71-73 Bramford Road, Ipswich IP1 2LT",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.adamandeve-hair.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1473 219510",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.adamandeve-hair.co.uk/",
+      "https://www.tiktok.com/@adamandevebarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.062305,
+    "lng": 1.140089,
+    "facebook": "https://www.facebook.com/profile.php?id=100063700027410"
+  },
+  {
+    "id": "luxurious-nails-ipswich",
+    "name": "Luxurious Nails",
+    "area": "ipswich",
+    "address": "9 Margate Road, Ipswich IP3 9DE",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.luxuriousnailsandbeauty.co.uk/",
+    "bookingUrl": "https://app.shedul.com/online_bookings/109283/link",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7812 161802",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel Manicure",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full set soft gel extensions",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full Set of Bubblegum Extensions",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://luxuriousnailsandbeauty.co.uk/prices",
+    "sourceUrls": [
+      "https://luxuriousnailsandbeauty.co.uk/",
+      "https://www.instagram.com/luxuriousnails_atthebridge"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.044815,
+    "lng": 1.192305,
+    "facebook": "https://www.facebook.com/luxuriousnailsbeauty",
+    "embed": false
+  },
+  {
+    "id": "elishas-nails-and-beauty-ipswich",
+    "name": "Elisha's Nails and Beauty",
+    "area": "ipswich",
+    "address": "35 High Street, Ipswich IP7 5AF",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.elishasnailsandbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1473 829762",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish",
+        "amount": 28,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish Re-application",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish with Manicure",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.elishasnailsandbeauty.com/services",
+    "sourceUrls": [
+      "https://www.elishasnailsandbeauty.com/",
+      "https://www.instagram.com/elisha.nailsbeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.042835,
+    "lng": 0.954443,
+    "facebook": "https://www.facebook.com/elisha.nailsbeauty"
+  },
+  {
+    "id": "abs-fab-beauty-nails-ipswich",
+    "name": "Abs Fab Beauty & Nails",
+    "area": "ipswich",
+    "address": "4 Lummis Vale, Ipswich IP5 2FJ",
+    "services": [
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.absfabbeautyandnails.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7762 050047",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel Hands",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.absfabbeautyandnails.co.uk/about-4",
+    "sourceUrls": [
+      "https://www.absfabbeautyandnails.co.uk/",
+      "https://www.instagram.com/abs_fab_beauty_and_nails"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.059299,
+    "lng": 1.241413,
+    "facebook": "https://www.facebook.com/absfabbeauty"
+  },
+  {
+    "id": "fleur-nails-and-beauty-ipswich",
+    "name": "Fleur Nails and Beauty",
+    "area": "ipswich",
+    "address": "4A High Street, Ipswich IP7 5AP",
+    "services": [
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "http://bestnails.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1473 822332",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://bestnails.co.uk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.041702,
+    "lng": 0.955494,
+    "facebook": "https://www.facebook.com/960318597370600"
+  },
+  {
+    "id": "refresh-wellness-ipswich",
+    "name": "Refresh Wellness",
+    "area": "ipswich",
+    "address": "5, Hill Farm Barns Ashbocking Road, Ipswich IP6 0SA",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.refreshwellness.org.uk/",
+    "bookingUrl": "https://app.acuityscheduling.com/schedule.php?owner=14047969",
+    "bookingPlatform": "acuity",
+    "phone": "+44 1473 561008",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Sports Massage (60 minutes)",
+        "amount": 58,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.refreshwellness.org.uk/our-prices/",
+    "sourceUrls": [
+      "https://www.refreshwellness.org.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.125992,
+    "lng": 1.161893,
+    "facebook": "https://www.facebook.com/refreshwellnessuk",
+    "embed": true
+  },
+  {
+    "id": "chinese-wellness-centre-ipswich",
+    "name": "Chinese Wellness Centre",
+    "area": "ipswich",
+    "address": "15 High Street, Ipswich IP1 3JZ",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.chinesewellnesscentre-ipswich.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7770 403585",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Full Body Massage 60 minutes",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.chinesewellnesscentre-ipswich.co.uk/",
+    "sourceUrls": [
+      "https://www.chinesewellnesscentre-ipswich.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.059132,
+    "lng": 1.150779,
+    "facebook": "https://www.facebook.com/368782703949127"
+  },
+  {
+    "id": "the-wellness-sanctuary-ipswich",
+    "name": "The Wellness Sanctuary",
+    "area": "ipswich",
+    "address": "31 High Street, Ipswich IP6 8AL",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "http://www.thewellnesssanctuary.co.uk/",
+    "bookingUrl": "https://bookings.gettimely.com/thewellnesssanctuary/bb/purchase",
+    "bookingPlatform": "timely",
+    "phone": "+44 1449 523032",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://z-overton.co.uk/",
+      "https://www.instagram.com/thewellnesssanctuary"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.152546,
+    "lng": 1.052942,
+    "facebook": "https://www.facebook.com/thewellnesssanctuary.needham",
+    "embed": true
+  },
+  {
+    "id": "the-r-r-center-massage-therapy-ipswich",
+    "name": "The R&r Center. Massage Therapy",
+    "area": "ipswich",
+    "address": "5 Maiden Way, Ipswich IP7 5EH",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.randrcenter.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7515 146379",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.randrcenter.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.044769,
+    "lng": 0.953577
+  },
+  {
+    "id": "cf-massage-ipswich",
+    "name": "Cf Massage",
+    "area": "ipswich",
+    "address": "2 Compair Crescent, Ipswich IP2 0EH",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.cfmassage.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7799 427140",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://cfmassage.com/",
+      "https://www.instagram.com/cfmassage"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.052467,
+    "lng": 1.140339,
+    "facebook": "https://www.facebook.com/cfmassage"
+  },
+  {
+    "id": "meow-thai-massage-therapy-ipswich",
+    "name": "Meow Thai Massage Therapy",
+    "area": "ipswich",
+    "address": "66 Henniker Road, Ipswich IP1 5HG",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.meowthaimassagetherapy.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7891 879973",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Traditional Thai Yoga Massage 60 MINS",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.meowthaimassagetherapy.co.uk/",
+    "sourceUrls": [
+      "https://www.meowthaimassagetherapy.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.069733,
+    "lng": 1.11866,
+    "facebook": "https://www.facebook.com/profile.php?id=61557576060210"
+  },
+  {
+    "id": "brook-house-massage-therapy-ipswich",
+    "name": "Brook House Massage Therapy",
+    "area": "ipswich",
+    "address": "Suite 1, 25 St. Margarets Green, Ipswich IP4 2BN",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.brookhousemassage.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1473 875152",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.brookhousemassage.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 52.059219,
+    "lng": 1.158379
+  }
+]

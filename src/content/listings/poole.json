@@ -1,0 +1,610 @@
+[
+  {
+    "id": "beautifully-gorgeous-hair-beauty-poole",
+    "name": "Beautifully Gorgeous Hair & Beauty",
+    "area": "poole",
+    "address": "418 Ashley Road, Poole BH14 0AA",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "http://www.beautifullygorgeous.net",
+    "bookingUrl": "https://phorest.com/book/salons/beautifullygorgeous",
+    "bookingPlatform": "phorest",
+    "phone": "+44 1202 734161",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautifullygorgeous.co.uk/",
+      "https://www.instagram.com/bgsalons"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.729088,
+    "lng": -1.941035,
+    "facebook": "https://www.facebook.com/bgsalons",
+    "embed": true
+  },
+  {
+    "id": "maddisons-hair-design-poole",
+    "name": "Maddisons Hair design",
+    "area": "poole",
+    "address": "Maddisons Hairdressers, 24 High Street, Poole BH15 1BP",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.maddison-hairdressers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1202 681289",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and blow-dry",
+        "amount": 54,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow-dry",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Long hair blow-dry",
+        "amount": 38,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://maddison-hairdressers.co.uk/services-and-prices-hair-design-poole/",
+    "sourceUrls": [
+      "https://maddison-hairdressers.co.uk/",
+      "https://www.instagram.com/maddisons_hair_design"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.712894,
+    "lng": -1.988293,
+    "facebook": "https://www.facebook.com/Maddisons-Hair-Design-Poole-154988531217453"
+  },
+  {
+    "id": "dune-hair-and-beauty-poole",
+    "name": "Dune Hair and Beauty",
+    "area": "poole",
+    "address": "29 Haven Road, Poole BH13 7LE",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.dunehairandbeauty.co.uk/",
+    "bookingUrl": "https://s-iq.co/BookingPortal/dist/?salonid=cd5ffa80-af85-47b1-ac71-26a1873c63e5&tab=book",
+    "bookingPlatform": "other",
+    "phone": "+44 1202 706661",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Root colour",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full head colour",
+        "amount": 68,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "T-section Hightlights",
+        "amount": 68,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://dunehairandbeauty.co.uk/pricelist/",
+    "sourceUrls": [
+      "https://dunehairandbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.70528,
+    "lng": -1.921742,
+    "facebook": "https://www.facebook.com/DuneHairAndBeauty",
+    "embed": false
+  },
+  {
+    "id": "topline-hair-design-poole",
+    "name": "Topline Hair Design",
+    "area": "poole",
+    "address": "159 Alder Road, Poole BH12 4AA",
+    "services": [
+      "hairdressers",
+      "nail-salons"
+    ],
+    "website": "https://www.toplinehairdesign.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1202 748998",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Blow dry",
+        "amount": 27,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Dry cut",
+        "amount": 28.5,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet cut",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac",
+        "amount": 26,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://toplinehairdesign.co.uk/prices/",
+    "sourceUrls": [
+      "https://toplinehairdesign.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.73597,
+    "lng": -1.919225,
+    "facebook": "https://www.facebook.com/204949742862481"
+  },
+  {
+    "id": "jps-style-poole",
+    "name": "JP's Style",
+    "area": "poole",
+    "address": "92 Ringwood Road, Poole BH14 0RW",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://www.jps-style.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1202 677286",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://jps-style.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.72884,
+    "lng": -1.963784,
+    "facebook": "https://www.facebook.com/111560468928696"
+  },
+  {
+    "id": "duo-hair-design-poole",
+    "name": "Duo hair design",
+    "area": "poole",
+    "address": "24 Station Road, Poole BH14 8UB",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.duohairdesign.co.uk/",
+    "bookingUrl": "https://bookings.gettimely.com/duo/book",
+    "bookingPlatform": "timely",
+    "phone": "+44 7393 621638",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.duohairdesign.co.uk/",
+      "https://www.instagram.com/duohairdesign_"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.723015,
+    "lng": -1.950873,
+    "facebook": "https://www.facebook.com/108578131619595",
+    "embed": true
+  },
+  {
+    "id": "the-industry-poole",
+    "name": "The Industry",
+    "area": "poole",
+    "address": "97 Commercial Road, Poole BH14 0JD",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://www.theindustryashleycross.co.uk/",
+    "bookingUrl": "https://salonbookings.saloniq.co.uk/Login/Index/TIP002?sid=93df811a-3b7b-4bad-86f0-27e2629047b9",
+    "bookingPlatform": "other",
+    "phone": "+44 1202 734333",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut and blow dry",
+        "amount": 63,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Re-style",
+        "amount": 68,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Wet cut",
+        "amount": 56.5,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Wet cut",
+        "amount": 56.5,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Clipper cut",
+        "amount": 15,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://theindustryashleycross.co.uk/",
+    "sourceUrls": [
+      "https://theindustryashleycross.co.uk/",
+      "https://www.instagram.com/theindustryashleycross"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.723175,
+    "lng": -1.952864,
+    "facebook": "https://www.facebook.com/theindustryashleycross",
+    "embed": true
+  },
+  {
+    "id": "wild-and-co-grooming-salon-poole",
+    "name": "Wild And Co Grooming Salon",
+    "area": "poole",
+    "address": "240 Ashley Road, Poole BH14 9BZ",
+    "services": [
+      "barbers",
+      "hairdressers"
+    ],
+    "website": "http://www.wildandcobarbers.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1202 730111",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Skinfade",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Scissor Cut",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Dry Cut",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut, Style & Finish",
+        "amount": 22,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Shampoo & Cut",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Scissor Cut",
+        "amount": 25,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://smartscheduling.com/wildandco",
+    "sourceUrls": [
+      "https://smartscheduling.com/wildandco"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.728645,
+    "lng": -1.932835
+  },
+  {
+    "id": "skin-id-poole",
+    "name": "Skin Id",
+    "area": "poole",
+    "address": "296 Sandbanks Road, Poole BH14 8HX",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.skinid.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1202 137070",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.skinid.co.uk/",
+      "https://www.instagram.com/_skinid"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.70771,
+    "lng": -1.945391,
+    "facebook": "https://www.facebook.com/SkinIDDorset"
+  },
+  {
+    "id": "bh-beauty-room-poole",
+    "name": "Bh Beauty Room",
+    "area": "poole",
+    "address": "125 Parkstone Avenue, Poole BH14 9LP",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.bhbeautyroom.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7854 111372",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Delux Manicure",
+        "amount": 52,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.bhbeautyroom.co.uk/nails",
+    "sourceUrls": [
+      "https://www.bhbeautyroom.co.uk/",
+      "https://www.instagram.com/bhbeautyroom"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.723618,
+    "lng": -1.930737,
+    "facebook": "https://www.facebook.com/bhbeautyroom"
+  },
+  {
+    "id": "skincare-cafe-poole",
+    "name": "Skincare cafe",
+    "area": "poole",
+    "address": "6 High Street Mews, Poole BH15 1AH",
+    "services": [
+      "beauty-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "https://www.skincarecafe.uk.com/",
+    "bookingUrl": "https://www.fresha.com/skincare-cafe-map8mzj4",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1202 676808",
+    "prices": [
+      {
+        "service": "eyelash-extensions",
+        "label": "Full Classic Lash Extentions",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://skincarecafe.uk.com/portfolio-item/eye-treatments/",
+    "sourceUrls": [
+      "https://www.skincarecafe.uk.com/",
+      "https://www.instagram.com/skinfixer22"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.714413,
+    "lng": -1.984955,
+    "facebook": "https://www.facebook.com/skinfixer22",
+    "embed": false
+  },
+  {
+    "id": "barnet-boatrace-poole",
+    "name": "Barnet & Boatrace",
+    "area": "poole",
+    "address": "13a Sandringham Road, Poole BH14 8TH",
+    "services": [
+      "makeup-artists"
+    ],
+    "website": "https://www.barnetandboatrace.com/contact.html",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7787 566564",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.barnetandboatrace.com/contact.html",
+      "https://www.instagram.com/barnetandboatrace"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.723068,
+    "lng": -1.944651,
+    "facebook": "https://www.facebook.com/barnetandboatrace"
+  },
+  {
+    "id": "parisian-beauty-poole",
+    "name": "Parisian Beauty",
+    "area": "poole",
+    "address": "45 Commercial Road, Poole BH14 0HU",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.sandbanks-clinic.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1202 748899",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sandbanks-clinic.com/",
+      "https://www.instagram.com/sandbanksclinic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.723602,
+    "lng": -1.957003,
+    "facebook": "https://www.facebook.com/sandbanksclinic"
+  },
+  {
+    "id": "preerati-massage-poole",
+    "name": "Preerati Massage",
+    "area": "poole",
+    "address": "29 Haven Road, Poole BH13 7LE",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.preeratimassage.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7481 626566",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.preeratimassage.com/",
+      "https://www.instagram.com/preerati_boonma"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.705204,
+    "lng": -1.921756,
+    "facebook": "https://www.facebook.com/Mobile-MassagePampering-By-Preerati-111329031348416"
+  },
+  {
+    "id": "touch-of-thai-massage-poole",
+    "name": "Touch Of Thai Massage",
+    "area": "poole",
+    "address": "1 Ashmore Avenue, Poole BH15 4DF",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.touchofthai.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7471 766592",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.touchofthai.co.uk/",
+      "https://www.instagram.com/baanthaitreatments"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.713917,
+    "lng": -2.004215,
+    "facebook": "https://www.facebook.com/baanthaitreatments"
+  },
+  {
+    "id": "the-massage-room-poole",
+    "name": "The Massage Room",
+    "area": "poole",
+    "address": "24 Archway Road, Poole BH14 9AZ",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.massageroom.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7757 808608",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.massageroom.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.725006,
+    "lng": -1.925075,
+    "facebook": "https://www.facebook.com/massageroompoole"
+  },
+  {
+    "id": "dorset-bowen-poole",
+    "name": "Dorset Bowen",
+    "area": "poole",
+    "address": "9 Upwey Avenue, Poole BH15 4HU",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://www.dorsetbowen.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/holistic-beauty-with-dawn-holland-ytxvn8cf/all-offer?pId=114146",
+    "bookingPlatform": "fresha",
+    "phone": "+44 7745 186238",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Antipodes Organic Facial",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.dorsetbowen.co.uk/",
+    "sourceUrls": [
+      "https://www.dorsetbowen.co.uk/",
+      "https://www.instagram.com/dorsetbowen"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.721504,
+    "lng": -2.013226,
+    "facebook": "https://www.facebook.com/Dorset-Bowen-107453791523613",
+    "embed": false
+  },
+  {
+    "id": "breeze-thai-massage-and-spa-poole",
+    "name": "Breeze Thai Massage And Spa",
+    "area": "poole",
+    "address": "237 Ashley Road, Poole BH14 9DS",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://breezethaimassageandspa.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1202 131718",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Thai Massage (Tiger balm mixing with oil) 60mins",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep Tissue Massage 60mins",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Sport Massage 60mins",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://breezethaimassageandspa.com/",
+    "sourceUrls": [
+      "https://breezethaimassageandspa.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 50.728531,
+    "lng": -1.9361
+  }
+]

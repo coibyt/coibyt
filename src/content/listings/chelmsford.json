@@ -1,0 +1,1431 @@
+[
+  {
+    "id": "westwood-hairdressing-chelmsford",
+    "name": "Westwood Hairdressing",
+    "area": "chelmsford",
+    "address": "3 Can Bridge Way, Chelmsford CM2 0WP",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://www.westwoodhair.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1245 251111",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Full Head Regrowth",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Half Head Highlights",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Full Head Highlights",
+        "amount": 115,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.westwoodhair.com/price-list",
+    "sourceUrls": [
+      "https://www.westwoodhair.com/",
+      "https://www.instagram.com/westwood_hairdressing"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.730648,
+    "lng": 0.475604,
+    "facebook": "https://www.facebook.com/WestwoodHairdressing"
+  },
+  {
+    "id": "rehab-hair-studio-chelmsford",
+    "name": "Rehab Hair Studio",
+    "area": "chelmsford",
+    "address": "3 Broomfield Road, Chelmsford CM1 1SY",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.rehabhairstudio.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1245 348787",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Restyle Cut and Finish",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle Cut and Finish (1 hr)",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Balayage freehand work",
+        "amount": 130,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://rehabhairstudio.co.uk/services",
+    "sourceUrls": [
+      "https://rehabhairstudio.co.uk/",
+      "https://www.instagram.com/rehabhairstudio"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.737297,
+    "lng": 0.465501,
+    "facebook": "https://www.facebook.com/311413295575723"
+  },
+  {
+    "id": "peaches-hair-chelmsford",
+    "name": "Peaches Hair",
+    "area": "chelmsford",
+    "address": "121 Main Road, Chelmsford CM3 4DL",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.peaches-hair.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1245 227789",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ladies blowdry",
+        "amount": 29,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies long/thick blowdry",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Ladies wet cut",
+        "amount": 34,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://peaches-hair.co.uk/hairdressing-services-prices/",
+    "sourceUrls": [
+      "https://peaches-hair.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.718693,
+    "lng": 0.56967,
+    "facebook": "https://www.facebook.com/peachesatdanbury"
+  },
+  {
+    "id": "simply-hair-chelmsford",
+    "name": "Simply Hair",
+    "area": "chelmsford",
+    "address": "15 The Vineyards, Chelmsford CM2 7QS",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.simplyhairchelmsford.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1245 472787",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.simplyhairchelmsford.co.uk/",
+      "https://www.instagram.com/simplyhairchelmsford"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.71735,
+    "lng": 0.501599,
+    "facebook": "https://www.facebook.com/SimplyHairChelmsford"
+  },
+  {
+    "id": "nubian-hair-salon-chelmsford",
+    "name": "Nubian Hair Salon",
+    "area": "chelmsford",
+    "address": "35 Broomfield Road, Chelmsford CM1 1SY",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.nubianhairsalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1245 355633",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nubianhairsalon.co.uk/",
+      "https://www.instagram.com/nubianhairsalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.738052,
+    "lng": 0.46589,
+    "facebook": "https://www.facebook.com/pg/NubianHairSalon/photos"
+  },
+  {
+    "id": "north-36-salon-chelmsford",
+    "name": "North 36 Salon",
+    "area": "chelmsford",
+    "address": "36 Bond Street, Chelmsford CM1 1GH",
+    "services": [
+      "hairdressers",
+      "barbers"
+    ],
+    "website": "https://www.north36.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1245 697290",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blowdry - Long",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blowdry - Short",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 62,
+        "from": true
+      },
+      {
+        "service": "barbers",
+        "label": "Dry/Wet Cut",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Gents Cut",
+        "amount": 34,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Dry Curly Cut",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.north36.co.uk/services",
+    "sourceUrls": [
+      "https://www.north36.co.uk/",
+      "https://www.instagram.com/north.36"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.734653,
+    "lng": 0.475547,
+    "facebook": "https://www.facebook.com/north.36"
+  },
+  {
+    "id": "his-and-hers-chelmsford",
+    "name": "His and Hers",
+    "area": "chelmsford",
+    "address": "17, Melbourne Parade, Chelmsford CM1 2DW",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.hisandherschelmsford.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1245 346500",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hisandherschelmsford.co.uk/",
+      "https://www.instagram.com/hisandherschelmsford"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.749012,
+    "lng": 0.452776,
+    "facebook": "https://www.facebook.com/hisandherschelmsford"
+  },
+  {
+    "id": "the-blowout-bar-chelmsford",
+    "name": "The Blowout Bar",
+    "area": "chelmsford",
+    "address": "5 Wharf Road, Chelmsford CM2 6YQ",
+    "services": [
+      "hairdressers",
+      "nail-salons",
+      "eyelash-extensions"
+    ],
+    "website": "https://www.theblowoutbar.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/the-blowout-bar-tx19a28z/all-offer?pId=669914",
+    "bookingPlatform": "fresha",
+    "phone": "+44 1245 963849",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Blow-dry",
+        "amount": 33,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow-dry (long)",
+        "amount": 43,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Classic Gel manicure",
+        "amount": 30,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB Manicure",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full set extensions",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Full set extensions",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Mega Volume",
+        "amount": 65,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.theblowoutbar.uk/services",
+    "sourceUrls": [
+      "https://www.theblowoutbar.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.732819,
+    "lng": 0.479897,
+    "facebook": "https://www.facebook.com/102534358678805",
+    "embed": false
+  },
+  {
+    "id": "moda-hair-and-beauty-chelmsford",
+    "name": "Moda Hair and Beauty",
+    "area": "chelmsford",
+    "address": "176 Moulsham Street, Chelmsford CM2 0LD",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.modahairsalon.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7465 959656",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Ombré",
+        "amount": 48,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.modahairsalon.co.uk/",
+    "sourceUrls": [
+      "https://www.modahairsalon.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.729107,
+    "lng": 0.470916,
+    "facebook": "https://www.facebook.com/modasalonchelmsford"
+  },
+  {
+    "id": "empire-salons-chelmsford",
+    "name": "Empire Salons",
+    "area": "chelmsford",
+    "address": "55-57 New London Road, Chelmsford CM2 0ND",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.empiresalons.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1245 352962",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Restyle",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Roots Regrowth",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow Dry",
+        "amount": 52,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://empiresalons.co.uk/prices/",
+    "sourceUrls": [
+      "https://empiresalons.co.uk/",
+      "https://www.instagram.com/empiresalonchelmsford"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.731518,
+    "lng": 0.47263,
+    "facebook": "https://www.facebook.com/Empire-Salon-119390041578509"
+  },
+  {
+    "id": "the-studios-chelmsford",
+    "name": "The Studios",
+    "area": "chelmsford",
+    "address": "8 Moulsham Street, Chelmsford CM2 0HR",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.thestudios.salon/",
+    "bookingUrl": "https://www.vagaro.com/pro/booking-website-builder",
+    "bookingPlatform": "vagaro",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thestudios.salon/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.73101,
+    "lng": 0.474261,
+    "facebook": "https://www.facebook.com/126190394090656",
+    "embed": false
+  },
+  {
+    "id": "axis-hair-studio-chelmsford",
+    "name": "Axis Hair Studio",
+    "area": "chelmsford",
+    "address": "8 Wells Street, Chelmsford CM1 1HZ",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.axisstudio.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1245 284444",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://axisstudio.co.uk/",
+      "https://www.instagram.com/axis.studio.chelmsford"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.736984,
+    "lng": 0.46734,
+    "facebook": "https://www.facebook.com/axisstudiochelmsford"
+  },
+  {
+    "id": "frosts-chelmsford",
+    "name": "Frosts Chelmsford",
+    "area": "chelmsford",
+    "address": "61 Moulsham Street, Chelmsford CM2 0JA",
+    "services": [
+      "hairdressers"
+    ],
+    "website": "https://www.frosthairdressing.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1245 261111",
+    "prices": [
+      {
+        "service": "hairdressers",
+        "label": "Cut & Blow-dry",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Blow-dry",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "hairdressers",
+        "label": "Roots",
+        "amount": 48,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.frosthairdressing.com/menu",
+    "sourceUrls": [
+      "https://www.frosthairdressing.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.728649,
+    "lng": 0.470498
+  },
+  {
+    "id": "bare-all-chelmsford",
+    "name": "Bare All",
+    "area": "chelmsford",
+    "address": "176 Moulsham Street, Chelmsford CM2 0LD",
+    "services": [
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://bareall.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7775 643894",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.bareall.co.uk/",
+      "https://www.instagram.com/bareallbeautybar"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.729153,
+    "lng": 0.470834,
+    "facebook": "https://www.facebook.com/bareallbeautybar"
+  },
+  {
+    "id": "the-chelmsford-skin-clinic-chelmsford",
+    "name": "The Chelmsford Skin Clinic",
+    "area": "chelmsford",
+    "address": "41-45 New London Road, Chelmsford CM2 0ND",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.thechelmsfordskinclinic.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1245 690118",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thechelmsfordskinclinic.co.uk/",
+      "https://www.instagram.com/chelmsfordskinclinic",
+      "https://www.tiktok.com/@thechelmsfordskinclinic"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.731728,
+    "lng": 0.472825,
+    "facebook": "https://www.facebook.com/TheChelmsfordSkinClinic"
+  },
+  {
+    "id": "mimosa-beauty-chelmsford",
+    "name": "Mimosa Beauty",
+    "area": "chelmsford",
+    "address": "67 Broomfield Road, Chelmsford CM1 1RY",
+    "services": [
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.mimosabeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7719 305574",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Relax and reset back massage 25 mins",
+        "amount": 49,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mimosabeauty.co.uk/treatments/body-massage/",
+    "sourceUrls": [
+      "https://mimosabeauty.co.uk/",
+      "https://www.instagram.com/mimosabeautysalon"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.741306,
+    "lng": 0.466473,
+    "facebook": "https://www.facebook.com/mimosabeauty"
+  },
+  {
+    "id": "the-luxe-studio-chelmsford",
+    "name": "The Luxe Studio",
+    "area": "chelmsford",
+    "address": "70 Wharf Road, Chelmsford CM2 6LU",
+    "services": [
+      "nail-salons",
+      "eyelash-extensions",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://www.theluxestudio.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1245 260260",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.theluxestudio.co.uk/",
+      "https://www.instagram.com/luxechelmsford"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.73291,
+    "lng": 0.47979,
+    "facebook": "https://www.facebook.com/luxechelmsford"
+  },
+  {
+    "id": "the-beauty-rooms-chelmsford",
+    "name": "The Beauty Rooms",
+    "area": "chelmsford",
+    "address": "12 Wells Street, Chelmsford CM1 1HZ",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.the-beauty-rooms.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7834 740471",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "30 Minute Personalised Facial",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "45 Minute Personalised Facial",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "60 Minute Personalised Facial",
+        "amount": 68,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Manicure",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB manicure",
+        "amount": 48,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.the-beauty-rooms.co.uk/price-list/",
+    "sourceUrls": [
+      "https://www.the-beauty-rooms.co.uk/",
+      "https://www.instagram.com/thebeautyroomschelmsford",
+      "https://www.tiktok.com/@beautyrooms12"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.737041,
+    "lng": 0.4673,
+    "facebook": "https://www.facebook.com/TheBeautyRoomschelmsford"
+  },
+  {
+    "id": "eves-corner-images-of-beauty-chelmsford",
+    "name": "Eve's Corner Images Of Beauty",
+    "area": "chelmsford",
+    "address": "14 Maldon Road, Chelmsford CM3 4QQ",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.imagesofbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7876 714014",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.imagesofbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.716274,
+    "lng": 0.5819
+  },
+  {
+    "id": "just-pampered-chelmsford",
+    "name": "Just Pampered",
+    "area": "chelmsford",
+    "address": "19 Church Street, Chelmsford CM2 7HX",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.justpampered.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1245 471888",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "NEW Introducing Imedpen Microneedling",
+        "amount": 110,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.justpampered.co.uk/",
+    "sourceUrls": [
+      "https://www.justpampered.co.uk/",
+      "https://www.instagram.com/justpamperedsalons"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.71497,
+    "lng": 0.503248,
+    "facebook": "https://www.facebook.com/justpamperedbaddow"
+  },
+  {
+    "id": "acacia-beauty-aesthetics-chelmsford",
+    "name": "Acacia Beauty & Aesthetics",
+    "area": "chelmsford",
+    "address": "7a The Vineyards, Chelmsford CM2 7QS",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "hairdressers",
+      "massage",
+      "makeup-artists"
+    ],
+    "website": "https://www.acaciabeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1245 478620",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Facial lifting enhanced with deep hydration therapy",
+        "amount": 96,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://acaciabeauty.com/price-list/",
+    "sourceUrls": [
+      "https://acaciabeauty.com/",
+      "https://www.instagram.com/acaciabeautyandaesthetics",
+      "https://www.tiktok.com/@acaciabeauty_aesthetics"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.717548,
+    "lng": 0.501262,
+    "facebook": "https://www.facebook.com/AcaciaBeautyAesthetics"
+  },
+  {
+    "id": "the-beauty-bar-chelmsford",
+    "name": "The Beauty Bar",
+    "area": "chelmsford",
+    "address": "20 Rainsford Road, Chelmsford CM1 2QD",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "hairdressers",
+      "massage",
+      "makeup-artists"
+    ],
+    "website": "https://www.thebeautybar-essex.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1245 931933",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thebeautybar-essex.co.uk/",
+      "https://www.instagram.com/beautybar_chelmsford",
+      "https://www.tiktok.com/@beautybar_chelmsford"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.737469,
+    "lng": 0.464597,
+    "facebook": "https://www.facebook.com/thebeautybarchelmsford"
+  },
+  {
+    "id": "the-glamour-room-chelmsford",
+    "name": "The Glamour Room",
+    "area": "chelmsford",
+    "address": "4 Can Bridge Way, Chelmsford CM2 0WP",
+    "services": [
+      "nail-salons",
+      "beauty-salons"
+    ],
+    "website": "https://www.theglamourroom.co.uk/academy",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1245 355508",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Bespoke facials",
+        "amount": 85,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.theglamourroom.co.uk/menu",
+    "sourceUrls": [
+      "https://www.theglamourroom.co.uk/academy",
+      "https://www.instagram.com/the_glamour_room"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.730629,
+    "lng": 0.475423,
+    "facebook": "https://www.facebook.com/RoomGlamour"
+  },
+  {
+    "id": "skin-revolution-chelmsford",
+    "name": "Skin Revolution",
+    "area": "chelmsford",
+    "address": "the old coal yard, Little Waltham Road, Chelmsford CM1 7TG",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.skinrevolution.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1245 440094",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Bespoke caci and full environ electro-sonic facial",
+        "amount": 169,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Obagi antioxidant force field facial",
+        "amount": 88,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.skinrevolution.co.uk/price-list",
+    "sourceUrls": [
+      "https://www.skinrevolution.co.uk/",
+      "https://www.instagram.com/skin_revolution_uk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.765755,
+    "lng": 0.48756,
+    "facebook": "https://www.facebook.com/skinrevolutionuk"
+  },
+  {
+    "id": "edit-wellness-chelmsford",
+    "name": "EDIT Wellness",
+    "area": "chelmsford",
+    "address": "39 Baddow Road, Chelmsford CM2 0DA",
+    "services": [
+      "nail-salons",
+      "beauty-salons",
+      "massage"
+    ],
+    "website": "https://editwellness.co.uk/",
+    "bookingUrl": "https://go.mindbodyonline.com/book/app/classes/5741998?mbo_src=links-shortcuts",
+    "bookingPlatform": "mindbody",
+    "phone": "+44 7562 414026",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.editwellness.co.uk/",
+      "https://www.instagram.com/editwellnessuk",
+      "https://www.tiktok.com/@editwellnessuk"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.729645,
+    "lng": 0.477514,
+    "facebook": "https://www.facebook.com/137190463520387",
+    "embed": true
+  },
+  {
+    "id": "the-beauty-yard-chelmsford",
+    "name": "The Beauty Yard",
+    "area": "chelmsford",
+    "address": "324 Broomfield Road, Chelmsford CM1 4DZ",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "eyelash-extensions",
+      "massage"
+    ],
+    "website": "https://www.thebeautyyard.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1245 440582",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Eve Taylor Essential Facial",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Eve Taylor Intensive Facial",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Ultimate Facial",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder Gel with Tips",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder Gel (No Gel Colour)",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder Gel with Colour Gel",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "eyelash-extensions",
+        "label": "Classic Full Set",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thebeautyyard.co.uk/prices/",
+    "sourceUrls": [
+      "https://www.thebeautyyard.co.uk/",
+      "https://www.instagram.com/the_beauty_yard"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.754284,
+    "lng": 0.473072,
+    "facebook": "https://www.facebook.com/thebeautyyard"
+  },
+  {
+    "id": "beyond-beauty-chelmsford",
+    "name": "Beyond Beauty",
+    "area": "chelmsford",
+    "address": "41 Honey Cl, Chelmsford CM2 9SP",
+    "services": [
+      "beauty-salons",
+      "nail-salons",
+      "massage"
+    ],
+    "website": "https://www.beyond-beauty.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1245 830093",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Thalgo Signature - Essential Marine Facial 60 mins",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Thalgo Source Marine Facial 60 mins",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Thalgo Hyalu-ProCollagen Facial 60 mins",
+        "amount": 67,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beyond-beauty.uk/facials.html",
+    "sourceUrls": [
+      "https://www.beyond-beauty.uk/",
+      "https://www.instagram.com/beyondbeautycm2"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.714615,
+    "lng": 0.480432,
+    "facebook": "https://www.facebook.com/1574703099242450"
+  },
+  {
+    "id": "victoria-jane-beauty-chelmsford",
+    "name": "Victoria Jane Beauty",
+    "area": "chelmsford",
+    "address": "Holly House, 220-224 New London Road, Chelmsford CM2 9AE",
+    "services": [
+      "beauty-salons"
+    ],
+    "website": "https://www.victoriajanebeauty.com/",
+    "bookingUrl": "https://bookings.gettimely.com/victoriajanebeauty/bb/book",
+    "bookingPlatform": "timely",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.victoriajanebeauty.com/",
+      "https://www.instagram.com/victoriajanebeauty"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.723137,
+    "lng": 0.460974,
+    "embed": true
+  },
+  {
+    "id": "peejays-barbers-chelmsford",
+    "name": "Peejays Barbers",
+    "area": "chelmsford",
+    "address": "Barber, Peejays, 161 Springfield Road, Chelmsford CM2 6JP",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.peejayshair.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1245 905225",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.peejayshair.com/",
+      "https://www.instagram.com/peejayshair"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.735733,
+    "lng": 0.481882,
+    "facebook": "https://www.facebook.com/193033294058804"
+  },
+  {
+    "id": "man-about-town-barbers-chelmsford",
+    "name": "Man About Town Barbers",
+    "area": "chelmsford",
+    "address": "62 New London Road, Chelmsford CM2 0PD",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.manabouttownbarbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1245 354333",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://manabouttownbarbers.co.uk/",
+      "https://www.instagram.com/manabouttownbarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.731823,
+    "lng": 0.47272,
+    "facebook": "https://www.facebook.com/Man-About-Town-Barbers-410331605694829"
+  },
+  {
+    "id": "ruthless-barbershop-chelmsford",
+    "name": "Ruthless Barbershop",
+    "area": "chelmsford",
+    "address": "18 Baddow Road, Chelmsford CM2 0DG",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.ruthlesshair.co.uk/",
+    "bookingUrl": "https://booksy.com/en-gb/32893_ruthless-barbershop_barber_188507_chelmsford",
+    "bookingPlatform": "booksy",
+    "phone": "+44 1245 210923",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Classic Cut",
+        "amount": 27,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade / Skin Taper",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 25,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://ruthlesshair.co.uk/",
+    "sourceUrls": [
+      "https://ruthlesshair.co.uk/",
+      "https://www.tiktok.com/@toms.cuts"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.730461,
+    "lng": 0.474703,
+    "facebook": "https://www.facebook.com/Ruthless.hair2021",
+    "embed": false
+  },
+  {
+    "id": "empire-barbershop-chelmsford",
+    "name": "Empire Barbershop",
+    "area": "chelmsford",
+    "address": "13-15 Broomfield Road, Chelmsford CM1 1SY",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.empirebarbershop.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1245 269678",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.empirebarbershop.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.737621,
+    "lng": 0.465704,
+    "facebook": "https://www.facebook.com/empirebarbershopchelmsford"
+  },
+  {
+    "id": "bearded-dragon-barbers-chelmsford",
+    "name": "Bearded Dragon Barbers",
+    "area": "chelmsford",
+    "address": "153 Springfield Road, Chelmsford CM2 6JP",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.beardeddragonbarbers.co.uk/",
+    "bookingUrl": "https://www.fresha.com/book-now/bearded-dragon-barbers-nhzlxpht/services?lid=546771&pId=511218",
+    "bookingPlatform": "fresha",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beardeddragonbarbers.co.uk/",
+      "https://www.instagram.com/beardeddragonbarbers",
+      "https://www.tiktok.com/@beardeddragonbarbers"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.735584,
+    "lng": 0.481682,
+    "facebook": "https://www.facebook.com/Bearded-Dragon-Barbers-287041749772496",
+    "embed": false
+  },
+  {
+    "id": "mitchells-chelmsford",
+    "name": "Mitchells",
+    "area": "chelmsford",
+    "address": "Essex County, 73 Moulsham Street, Chelmsford CM2 0JA",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.mitchellsbarbers.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1245 356986",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Skin fade crop",
+        "amount": 24,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.mitchellsbarbers.co.uk/",
+    "sourceUrls": [
+      "https://www.mitchellsbarbers.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.728317,
+    "lng": 0.469939,
+    "facebook": "https://www.facebook.com/154143814613021"
+  },
+  {
+    "id": "head-hunters-barber-shop-chelmsford",
+    "name": "Head Hunters Barber Shop",
+    "area": "chelmsford",
+    "address": "138-142 Springfield Road, Chelmsford CM2 6LF",
+    "services": [
+      "barbers"
+    ],
+    "website": "http://headhunters-barbers.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1245 265256",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Gent's Cut",
+        "amount": 18,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Clipper Cut",
+        "amount": 13,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://headhunters-barbers.co.uk/",
+    "sourceUrls": [
+      "http://headhunters-barbers.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.735603,
+    "lng": 0.481912,
+    "facebook": "https://www.facebook.com/172767372799856"
+  },
+  {
+    "id": "great-baddow-barbershop-chelmsford",
+    "name": "Great Baddow Barbershop",
+    "area": "chelmsford",
+    "address": "11 Maldon Road, Chelmsford CM2 7DW",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://www.greatbaddowbarbershop.co.uk",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1245 476975",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Gents Haircut",
+        "amount": 12,
+        "from": false
+      },
+      {
+        "service": "barbers",
+        "label": "Skin Fade",
+        "amount": 18,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://greatbaddowbarbershop.co.uk/prices/",
+    "sourceUrls": [
+      "https://greatbaddowbarbershop.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.718449,
+    "lng": 0.500931,
+    "facebook": "https://www.facebook.com/1720623581515617"
+  },
+  {
+    "id": "wilsons-barber-shop-chelmsford",
+    "name": "Wilsons Barber Shop",
+    "area": "chelmsford",
+    "address": "Unit 2, The Signal Yard, Chelmsford CM1 1QS",
+    "services": [
+      "barbers"
+    ],
+    "website": "https://wilsonsbarbershop.co.uk/locations/barbers-chelmsford/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1245 266838",
+    "prices": [
+      {
+        "service": "barbers",
+        "label": "Clippers With Fade",
+        "amount": 23,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://wilsonsbarbershop.co.uk/locations/barbers-chelmsford/?utm_source=bing&utm_medium=organic&utm_campaign=bp-che",
+    "sourceUrls": [
+      "https://wilsonsbarbershop.co.uk/locations/barbers-chelmsford/?utm_source=bing&utm_medium=organic&utm_campaign=bp-che",
+      "https://www.instagram.com/wilsons_barber_shop"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.737354,
+    "lng": 0.466904,
+    "facebook": "https://www.facebook.com/wilsonsbarbershops"
+  },
+  {
+    "id": "nail-addict-chelmsford",
+    "name": "Nail Addict",
+    "area": "chelmsford",
+    "address": "39 New London Road, Chelmsford CM2 0ND",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nailaddict.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1245 348016",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nailaddict.co.uk/",
+      "https://www.instagram.com/nailaddict39"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.731647,
+    "lng": 0.472839,
+    "facebook": "https://www.facebook.com/Nail-Addict-133929884066475"
+  },
+  {
+    "id": "tranquility-nail-beauty-salon-chelmsford",
+    "name": "Tranquility Nail & Beauty Salon",
+    "area": "chelmsford",
+    "address": "The Street, Chelmsford CM3 2EA",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.tranquilitynailsandbeauty.co.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1245 382042",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.tranquilitynailsandbeauty.co.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.777126,
+    "lng": 0.598448,
+    "facebook": "https://www.facebook.com/media/set"
+  },
+  {
+    "id": "body-benefits-deep-tissue-and-hot-stones-massage-chelmsford",
+    "name": "Body Benefits Deep Tissue And Hot Stones Massage",
+    "area": "chelmsford",
+    "address": "1 Albra Mead, Chelmsford CM2 6YG",
+    "services": [
+      "massage",
+      "beauty-salons"
+    ],
+    "website": "https://bodybenefits.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7835 346476",
+    "prices": [
+      {
+        "service": "beauty-salons",
+        "label": "Facial 45 minutes",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Facial 1 hour",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "beauty-salons",
+        "label": "Aromatherapy facial 45 minutes",
+        "amount": 37,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://bodybenefits.uk/prices-discounts/",
+    "sourceUrls": [
+      "https://bodybenefits.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.742767,
+    "lng": 0.513622
+  },
+  {
+    "id": "essex-sports-massage-chelmsford",
+    "name": "Essex Sports Massage",
+    "area": "chelmsford",
+    "address": "5 Baron Road, Chelmsford CM3 5XQ",
+    "services": [
+      "massage"
+    ],
+    "website": "https://www.essexsportsmassage.com/",
+    "bookingUrl": "https://www.fresha.com/book-now/essex-sports-massage-v7xtd5ug/all-offer?id=1154048&pId=1094514",
+    "bookingPlatform": "fresha",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.essexsportsmassage.com/",
+      "https://www.instagram.com/essexsportsmassage"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.645424,
+    "lng": 0.617012,
+    "approx": true,
+    "facebook": "https://www.facebook.com/profile.php?id=61553921375693",
+    "embed": false
+  },
+  {
+    "id": "francos-massage-chelmsford",
+    "name": "Franco's Massage",
+    "area": "chelmsford",
+    "address": "31 Braemar Avenue, Chelmsford CM2 9PW",
+    "services": [
+      "massage"
+    ],
+    "website": "https://francosmassage.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 7765 124781",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://francosmassage.com/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.725651,
+    "lng": 0.468405
+  },
+  {
+    "id": "thai-orchid-massage-chelmsford",
+    "name": "Thai Orchid Massage",
+    "area": "chelmsford",
+    "address": "10a Baddow Road, Chelmsford CM2 0DG",
+    "services": [
+      "massage"
+    ],
+    "website": "https://thaiorchidmassage.uk/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+44 1245 493002",
+    "prices": [
+      {
+        "service": "massage",
+        "label": "Traditional Thai Massage 60 minutes",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Relaxing Massage 60 minutes",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "massage",
+        "label": "Deep Tissue Massage 60 minutes",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://thaiorchidmassage.uk/pricing/",
+    "sourceUrls": [
+      "https://thaiorchidmassage.uk/"
+    ],
+    "checkedAt": "2026-12-13",
+    "lat": 51.73045,
+    "lng": 0.474586
+  }
+]
