@@ -10,10 +10,14 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: toan3-smoke
+  cancel-in-progress: true
+
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 50
     defaults: { run: { working-directory: toan-lop-3 } }
     steps:
       - uses: actions/checkout@v4

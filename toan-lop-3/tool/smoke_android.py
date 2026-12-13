@@ -8,8 +8,19 @@ os.makedirs("smoke", exist_ok=True)
 log = open("smoke/cac-buoc.txt", "w", encoding="utf-8")
 
 
-def sh(*a, **k):
-    return subprocess.run(["adb", *a], capture_output=True, **k)
+START = time.time()
+
+
+def sh(*a, t=40):
+    """Chạy adb, không bao giờ chờ quá t giây (uiautomator hay treo khi màn hình đang chuyển động)."""
+    if time.time() - START > 1500:
+        note("HẾT GIỜ: dừng ở đây")
+        sys.exit(0)
+    try:
+        return subprocess.run(["adb", *a], capture_output=True, timeout=t)
+    except subprocess.TimeoutExpired:
+        note(f"  (quá {t}s: {' '.join(a)[:60]})")
+        return subprocess.CompletedProcess(a, 1, b"", b"")
 
 
 def note(s):
@@ -19,7 +30,7 @@ def note(s):
 
 
 def nodes():
-    sh("shell", "uiautomator", "dump", "/sdcard/u.xml")
+    sh("shell", "rm -f /sdcard/u.xml; timeout 20 uiautomator dump /sdcard/u.xml", t=30)
     raw = sh("exec-out", "cat", "/sdcard/u.xml").stdout.decode("utf-8", "replace")
     try:
         root = ET.fromstring(raw)
@@ -73,7 +84,7 @@ def alive():
     return bool(sh("shell", "pidof", P).stdout.strip())
 
 
-r = sh("install", "build/app/outputs/flutter-apk/app-release.apk")
+r = sh("install", "build/app/outputs/flutter-apk/app-release.apk", t=300)
 note(r.stdout.decode() + r.stderr.decode())
 sh("shell", "cmd", "connectivity", "airplane-mode", "enable")
 sh("logcat", "-c")
@@ -123,7 +134,7 @@ if tap("Dành cho bố mẹ", scrolls=1):
             shot("chinh-sach")
 ok = alive()
 note("SỐNG" if ok else "ĐÃ VĂNG")
-lc = sh("logcat", "-d").stdout.decode("utf-8", "replace").splitlines()
+lc = sh("logcat", "-d", t=90).stdout.decode("utf-8", "replace").splitlines()
 keep = [l for l in lc if re.search(r"flutter|FATAL|E AndroidRuntime|ANR in", l)]
 open("smoke/logcat.txt", "w", encoding="utf-8").write("\n".join(keep[-300:]))
 sys.exit(0)
