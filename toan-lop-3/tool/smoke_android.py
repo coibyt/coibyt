@@ -50,6 +50,8 @@ def tap(text, wait=5, scrolls=6):
     for _ in range(scrolls):
         hit = [n for n in nodes() if text.lower() in n[0].lower()]
         hit = [n for n in hit if 150 < n[2] < 2200]
+        # Ưu tiên đúng nguyên chữ của nút, rồi mới tới câu có chứa chữ đó (lời cô giáo).
+        hit = [n for n in hit if n[0].lower() == text.lower()] or hit
         if hit:
             n = min(hit, key=lambda n: n[3])
             sh("shell", "input", "tap", str(n[1]), str(n[2]))
@@ -80,28 +82,44 @@ time.sleep(3)
 shot("mo-app")
 time.sleep(12)
 shot("trang-chu")
-if tap("Học bài"):
-    shot("chu-de")
-    if tap("Phép nhân, phép chia trong phạm vi 100") or tap("Ôn tập"):
-        shot("bai-hoc")
-        if tap("Nhân số có hai chữ số"):
-            shot("mo-bai")
-            if tap("Luyện tập", wait=7):
-                shot("luyen-tap")
-sh("shell", "am", "force-stop", P)
-sh("shell", "am", "start", "-W", "-n", f"{P}/vn.ongvang.toan_lop_3.MainActivity")
-time.sleep(9)
-shot("mo-lai")
+
+
+def restart():
+    sh("shell", "am", "force-stop", P)
+    sh("shell", "am", "start", "-W", "-n", f"{P}/vn.ongvang.toan_lop_3.MainActivity")
+    time.sleep(9)
+
+
+def lesson():
+    return tap("Học bài") and tap("4 / Phép nhân, phép chia trong phạm vi 100") and tap("1 / Nhân số có hai chữ số với số có một chữ số")
+
+
+if lesson():
+    if tap("Luyện tập", wait=7):
+        shot("luyen-tap")
+        tap("6", scrolls=1, wait=1)
+        tap("3", scrolls=1, wait=1)
+        tap("Kiểm tra", scrolls=1, wait=3)
+        shot("cham-bai")
+restart()
+if lesson() and tap("Video bài giảng", wait=12):
+    shot("video")
+restart()
+if tap("Kiểm tra năng lực", wait=6):
+    shot("gameshow")
+restart()
+if tap("Luyện thi", wait=6):
+    shot("luyen-thi")
+restart()
 if tap("Dành cho bố mẹ", scrolls=1):
-    shot("cong-phu-huynh")
-    q = next((re.search(r"(\d+)\s*[×x]\s*(\d+)", n[0]) for n in nodes() if re.search(r"\d+\s*[×x]\s*\d+", n[0])), None)
+    q = next((m for n in nodes() for m in [re.search(r"(\d+)\s*[×x]\s*(\d+)", n[0])] if m), None)
     if q:
-        sh("shell", "input", "text", str(int(q[1]) * int(q[2])))
-        time.sleep(1)
+        for d in str(int(q[1]) * int(q[2])):
+            tap(d, scrolls=1, wait=1)
         shot("tra-loi-cong")
         tap("Vào", scrolls=1)
         shot("khu-phu-huynh")
-        if tap("Xem chính sách", scrolls=10):
+        if tap("Xem chính sách", scrolls=12):
             shot("chinh-sach")
 ok = alive()
 note("SỐNG" if ok else "ĐÃ VĂNG")

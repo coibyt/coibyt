@@ -5,7 +5,7 @@ name: Toan lop 3 Android
 on:
   push:
     branches: [toan3-ch-play]
-    paths: ["toan-lop-3/**", ".github/workflows/toan3-android.yml"]
+    paths: ["toan-lop-3/**", "!toan-lop-3/store/**", "!toan-lop-3/tool/smoke_android.py", "!toan-lop-3/tool/sign_aab.py"]
 
 permissions:
   contents: write
