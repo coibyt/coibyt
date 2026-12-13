@@ -12,7 +12,8 @@ import { quickSignupStrings, type QuickSignupStrings } from "@/lib/business-land
 import { PREVIEW_KINDS, previewStrings, type PreviewKind } from "@/lib/business-landing/preview-strings";
 import { BUSINESS_SIGNUP_EVENT, BUSINESS_SIGNUP_HASH } from "@/lib/business-landing/signup-link";
 import { setupStrings, type SetupStrings } from "@/lib/business-landing/setup-strings";
-import { SUPPORT_WHATSAPP, SUPPORT_ZALO, whatsappHref, zaloHref } from "@/lib/support-contact";
+import { whatsappText } from "@/lib/support-contact";
+import { WhatsAppIcon, ZaloIcon, ownerContact } from "@/components/owner-contact";
 import { OPEN_SUPPORT_EVENT } from "@/components/support-launcher";
 import { visitorId } from "@/components/listings/track-link";
 
@@ -328,30 +329,17 @@ function SignupBox({ locale, t, s, autoFocus, self }: { locale: string; t: Quick
   );
 }
 
-const ZaloIcon = () => (
-  <span aria-hidden className="flex h-5 w-5 items-center justify-center rounded-md bg-white text-[9px] font-black leading-none text-[#0068ff]">
-    Zalo
-  </span>
-);
-
-const WhatsAppIcon = () => (
-  <svg aria-hidden viewBox="0 0 24 24" className="h-5 w-5 fill-current">
-    <path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.4-1.5-.9-.8-1.5-1.8-1.6-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.5.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm0-21.6A11.8 11.8 0 0 0 1.9 18l-1.7 6 6.2-1.6A11.8 11.8 0 1 0 12 .2z" />
-  </svg>
-);
-
 /** "Not good with computers? Message us": Zalo and WhatsApp for Vietnamese
- * visitors, WhatsApp for the rest; the site's chat while no number is set. */
+ * visitors, WhatsApp for the rest, and the site's chat. */
 function HelpLine({ locale, t, dark }: { locale: string; t: QuickSignupStrings; dark: boolean }) {
-  const zalo = locale === "vi" && SUPPORT_ZALO ? zaloHref(SUPPORT_ZALO) : null;
-  const wa = SUPPORT_WHATSAPP ? whatsappHref(SUPPORT_WHATSAPP) : null;
+  const { zalo, wa } = ownerContact(locale);
   const pill = "inline-flex items-center gap-2 rounded-full px-4 py-2.5 text-sm font-bold text-white transition-transform hover:scale-[1.03]";
   return (
     <div className={`flex flex-col items-center gap-3 rounded-2xl px-4 py-3.5 text-center sm:flex-row sm:justify-between sm:text-left ${dark ? "bg-white/[0.06] ring-1 ring-white/15" : "bg-[#faf6ee] ring-1 ring-[#e8d3a6]"}`}>
       <p className={`text-sm leading-snug ${dark ? "text-white/80" : "text-ink-700"}`}>
         <span className={`font-bold ${dark ? "text-[#e8d3a6]" : "text-ink-900"}`}>{t.helpTitle}</span> {t.helpBody}
       </p>
-      <div className="flex shrink-0 gap-2">
+      <div className="flex shrink-0 flex-wrap justify-center gap-2">
         {zalo && (
           <a href={zalo} target="_blank" rel="noopener noreferrer" onClick={() => track("zalo")} className={`${pill} bg-[#0068ff]`}>
             <ZaloIcon />
@@ -364,19 +352,17 @@ function HelpLine({ locale, t, dark }: { locale: string; t: QuickSignupStrings; 
             WhatsApp
           </a>
         )}
-        {!zalo && !wa && (
-          <button
-            type="button"
-            onClick={() => {
-              track("chat");
-              window.dispatchEvent(new Event(OPEN_SUPPORT_EVENT));
-            }}
-            className={`${pill} bg-primary-600`}
-          >
-            <MessageCircle className="h-4 w-4" />
-            {t.chat}
-          </button>
-        )}
+        <button
+          type="button"
+          onClick={() => {
+            track("chat");
+            window.dispatchEvent(new Event(OPEN_SUPPORT_EVENT));
+          }}
+          className={`${pill} bg-primary-600`}
+        >
+          <MessageCircle className="h-4 w-4" />
+          {t.chat}
+        </button>
       </div>
     </div>
   );
@@ -446,7 +432,28 @@ export function BusinessQuickSignup({ locale }: { locale: string }) {
             onClose={closePreview}
             onStep={track}
             onSelf={showSelf}
-            form={(name) => <SetupForm locale={locale} s={s} initialName={name} />}
+            form={(name) => {
+              const { zalo, wa } = ownerContact(locale, whatsappText(locale, name));
+              const link = "flex flex-1 items-center justify-center gap-2 rounded-full border-2 px-4 py-3.5 font-bold";
+              return (
+                <>
+                  <SetupForm locale={locale} s={s} initialName={name} />
+                  <div className="mt-5 flex gap-2.5">
+                    {zalo && (
+                      <a href={zalo} target="_blank" rel="noopener noreferrer" onClick={() => track("zalo")} className={`${link} border-[#0068ff] text-[#0058d8] hover:bg-[#eef5ff]`}>
+                        Zalo
+                      </a>
+                    )}
+                    {wa && (
+                      <a href={wa} target="_blank" rel="noopener noreferrer" onClick={() => track("wa")} className={`${link} border-[#1fa855] text-[#12703a] hover:bg-[#effaf3]`}>
+                        <WhatsAppIcon />
+                        {zalo ? "WhatsApp" : t.waButton}
+                      </a>
+                    )}
+                  </div>
+                </>
+              );
+            }}
           />,
           document.body,
         )}
