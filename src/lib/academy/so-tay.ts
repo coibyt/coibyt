@@ -1,6 +1,6 @@
-/** "Sổ tay chủ tiệm" / "The Salon Owner's Notebook" (owner, 2026-12-12): twenty short vertical videos that follow one
+/** "Sổ tay chủ tiệm" / "The Salon Owner's Notebook" (owner, 2026-12-12; season two from 2026-12-13): short vertical videos that follow one
  * salon owner (chị Thu in Vietnamese, Hanna in English and Finnish) through pricing, pay, bookings, reviews and staff.
- * A standalone course in the Academy's "owner" tab, numbered 1…20 on its own; every lesson has a wiki article.
+ * A standalone course in the Academy's "owner" tab, numbered from 1 on its own; every lesson has a wiki article.
  *
  * Videos are made outside this repo (C:\\Users\\thehi\\video-use\\area-videos, so-tay-chu-tiem-NN[-fi|-en]); they are
  * 1080×1920. The characters are illustrative and every figure in them is an example. Finnish and English recordings:
@@ -31,6 +31,16 @@ const VIDEOS: Record<string, [number, string]> = {
   "thang-dong-thang-vang": [60, "2026-12-12"],
   "lam-tho-hay-mo-tiem": [66, "2026-12-12"],
   "nghi-mot-tuan-tiem-van-chay": [58, "2026-12-12"],
+  "dang-tin-tuyen-tho-nail": [61, "2026-12-13"],
+  "phong-van-tho-nail": [60, "2026-12-13"],
+  "tuan-dau-cua-tho-moi": [63, "2026-12-13"],
+  "tho-lam-dep-ma-cham": [66, "2026-12-13"],
+  "hai-tho-gian-nhau": [61, "2026-12-13"],
+  "khach-tre-hen": [66, "2026-12-13"],
+  "khach-xin-bot-gia": [63, "2026-12-13"],
+  "khach-dua-hinh-mau": [64, "2026-12-13"],
+  "mong-co-dau-hieu-la": [67, "2026-12-13"],
+  "khach-dan-con-nho": [61, "2026-12-13"],
 };
 
 const video = (slug: string): LessonVideo => ({
@@ -48,11 +58,11 @@ export const SO_TAY_COURSES: Course[] = [
     audience: "owner",
     icon: "briefcase",
     standalone: true,
-    title: l3("Sổ tay chủ tiệm: 20 chuyện chủ salon nào cũng gặp", "The Salon Owner's Notebook: 20 situations every owner meets", "Salonkiyrittäjän muistikirja: 20 tilannetta salongin arjesta"),
+    title: l3("Sổ tay chủ tiệm: 30 chuyện chủ salon nào cũng gặp", "The Salon Owner's Notebook: 30 situations every owner meets", "Salonkiyrittäjän muistikirja: 30 tilannetta salongin arjesta"),
     body: l3(
-      "Hai mươi video ngắn kể chuyện một chủ tiệm nail: tăng giá, trả lương, chia khách, giữ thợ, đặt cọc, đánh giá xấu. Nhân vật và con số là ví dụ.",
-      "Twenty short videos about one nail salon owner: raising prices, paying and keeping techs, sharing clients, deposits, bad reviews. Characters and figures are examples.",
-      "Kaksikymmentä lyhyttä videota kynsisalongin omistajasta: hinnat, palkat, asiakkaiden jako, ennakkomaksut ja huonot arvostelut. Hahmot ja luvut ovat esimerkkejä."
+      "Ba mươi video ngắn kể chuyện một chủ tiệm nail: tăng giá, trả lương, tuyển thợ, giữ thợ, đặt cọc, khách trễ giờ. Nhân vật và con số là ví dụ.",
+      "Thirty short videos about one nail salon owner: raising prices, hiring, paying and keeping techs, deposits, late clients. Characters and figures are examples.",
+      "Kolmekymmentä lyhyttä videota kynsisalongin omistajasta: hinnat, palkat, rekrytointi, ennakkomaksut ja myöhästyvät asiakkaat. Hahmot ja luvut ovat esimerkkejä."
     ),
   },
 ];
