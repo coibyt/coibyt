@@ -857,7 +857,7 @@ export function directorySeo(m: Market, path: string, locale: string, full = tru
         ...alternates?.languages,
         ...(own ? { [own]: localizedUrl(own, path) } : {}),
         // Visitors of any other language: English, except for the salons in Vietnam.
-        ...(m.currency === "VND" ? {} : { "x-default": localizedUrl("en", path) }),
+        "x-default": localizedUrl(m.currency === "VND" ? "vi" : "en", path),
       },
     },
     robots: { index: full && (locale === own || (locale !== "de" && locale !== "pl" && locale !== "cs")), follow: true },

@@ -104,7 +104,7 @@ export function articleAlternates(article: WikiArticle): Metadata["alternates"] 
   const t = translations(article);
   const languages: Record<string, string> = {};
   for (const l of WIKI_LANGS) if (t[l]) languages[l] = localizedUrl(l, wikiPath(t[l]));
-  const fallback = t.vi ?? t.en ?? article;
+  const fallback = t.en ?? t.vi ?? article;
   languages["x-default"] = localizedUrl(fallback.locale, wikiPath(fallback));
   return { canonical: localizedUrl(article.locale, wikiPath(article)), languages };
 }
@@ -114,7 +114,8 @@ export function sectionAlternates(locale: string, path: (l: WikiLocale) => strin
   const own = contentLocale(locale);
   const languages: Record<string, string> = {};
   for (const l of langs) languages[l] = localizedUrl(l, path(l));
-  languages["x-default"] = localizedUrl(languages.vi ? "vi" : own, path(languages.vi ? "vi" : own));
+  const fallback: WikiLocale = languages.en ? "en" : languages.vi ? "vi" : own;
+  languages["x-default"] = localizedUrl(fallback, path(fallback));
   return { canonical: localizedUrl(own, path(own)), languages };
 }
 

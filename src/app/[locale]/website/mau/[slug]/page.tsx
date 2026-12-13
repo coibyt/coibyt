@@ -36,7 +36,7 @@ const path = (slug: string) => `/website/mau/${slug}`;
 
 /** hreflang for a page in every SEO language. */
 function languages(p: string) {
-  return { ...Object.fromEntries(SEO_LOCALES.map((l) => [l, localizedUrl(l, p)])), "x-default": localizedUrl("vi", p) };
+  return { ...Object.fromEntries(SEO_LOCALES.map((l) => [l, localizedUrl(l, p)])), "x-default": localizedUrl("en", p) };
 }
 
 function counts(all: LibraryWebsite[]) {

@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
     description: seo.description,
     alternates: {
       canonical: url(locale),
-      languages: { ...Object.fromEntries(routing.locales.map((l) => [l, url(l)])), "x-default": url(routing.defaultLocale) },
+      languages: { ...Object.fromEntries(routing.locales.map((l) => [l, url(l)])), "x-default": url("en") },
     },
     openGraph: { title: seo.title, description: seo.description, url: url(locale), siteName: "VaraaAi", type: "website", images: [ogImage(locale)] },
     twitter: { card: "summary_large_image", title: seo.title, description: seo.description },

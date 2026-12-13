@@ -45,6 +45,22 @@ async function slugForHost(host: string): Promise<{ slug: string | null; paused:
   return found;
 }
 
+/** The visitor's languages with English added as the last choice, so someone whose
+ * language we don't have gets English instead of Vietnamese. Null when there is nothing
+ * to change: a link with a language, a language already chosen, or a robot that names
+ * none (Google must keep getting Vietnamese at the unprefixed addresses). */
+function withEnglishLast(req: NextRequest): string | null {
+  if (req.method !== "GET" && req.method !== "HEAD") return null;
+  const first = req.nextUrl.pathname.split("/")[1];
+  if ((routing.locales as readonly string[]).includes(first) || req.cookies.has("NEXT_LOCALE")) return null;
+  // "*" (any language) makes the matcher give up, so it is left out.
+  const named = (req.headers.get("accept-language") ?? "")
+    .split(",")
+    .map((l) => l.trim())
+    .filter((l) => l && !l.startsWith("*"));
+  return named.length ? [...named, "en;q=0.001"].join(",") : null;
+}
+
 export default async function middleware(req: NextRequest) {
   const { pathname, searchParams } = req.nextUrl;
   const skipped = SKIP.test(pathname) || pathname.includes(".");
@@ -115,6 +131,12 @@ export default async function middleware(req: NextRequest) {
   if (PREVIEW_BOTS.test(req.headers.get("user-agent") ?? "")) {
     const headers = new Headers(req.headers);
     headers.delete("accept-language");
+    return intl(new NextRequest(req.url, { headers }));
+  }
+  const languages = withEnglishLast(req);
+  if (languages) {
+    const headers = new Headers(req.headers);
+    headers.set("accept-language", languages);
     return intl(new NextRequest(req.url, { headers }));
   }
   return intl(req);
