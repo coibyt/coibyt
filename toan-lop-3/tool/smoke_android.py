@@ -29,6 +29,20 @@ def note(s):
     log.flush()
 
 
+def health():
+    """Máy ảo còn trả lời không, app dùng bao nhiêu bộ nhớ."""
+    if sh("shell", "echo", "ok", t=15).stdout.strip() != b"ok":
+        return "MÁY ẢO KHÔNG TRẢ LỜI"
+    pid = sh("shell", "pidof", P, t=15).stdout.decode().strip()
+    if not pid:
+        return "app không chạy"
+    rss = sh("shell", "cat", f"/proc/{pid.split()[0]}/status", t=15).stdout.decode()
+    free = sh("shell", "cat", "/proc/meminfo", t=15).stdout.decode()
+    a = re.search(r"VmRSS:\s*(\d+)", rss)
+    b = re.search(r"MemAvailable:\s*(\d+)", free)
+    return f"app {int(a[1]) // 1024 if a else '?'} MB, máy còn {int(b[1]) // 1024 if b else '?'} MB"
+
+
 def nodes():
     sh("shell", "rm -f /sdcard/u.xml; timeout 20 uiautomator dump /sdcard/u.xml", t=30)
     raw = sh("exec-out", "cat", "/sdcard/u.xml").stdout.decode("utf-8", "replace")
@@ -54,7 +68,7 @@ def shot(name):
     k += 1
     with open(f"smoke/{k:02d}-{name}.png", "wb") as f:
         f.write(sh("exec-out", "screencap", "-p").stdout)
-    note(f"[{k:02d}-{name}] " + " | ".join(n[0][:60] for n in nodes()[:14]))
+    note(f"[{k:02d}-{name}] ({health()}) " + " | ".join(n[0][:60] for n in nodes()[:14]))
 
 
 def tap(text, wait=5, scrolls=6):
@@ -66,12 +80,13 @@ def tap(text, wait=5, scrolls=6):
         if hit:
             n = min(hit, key=lambda n: n[3])
             sh("shell", "input", "tap", str(n[1]), str(n[2]))
-            note(f"  bấm: {n[0][:60]}")
             time.sleep(wait)
+            note(f"  bấm: {n[0][:60]}  ({health()})")
             return True
         sh("shell", "input", "swipe", "540", "1700", "540", "800", "400")
         time.sleep(1.5)
-    note(f"  KHÔNG THẤY: {text}")
+    note(f"  KHÔNG THẤY: {text}  ({health()})")
+    shot("khong-thay")
     return False
 
 
@@ -87,7 +102,9 @@ def alive():
 r = sh("install", "build/app/outputs/flutter-apk/app-release.apk", t=300)
 note(r.stdout.decode() + r.stderr.decode())
 sh("shell", "cmd", "connectivity", "airplane-mode", "enable")
+sh("logcat", "-G", "8M")
 sh("logcat", "-c")
+live = subprocess.Popen(["adb", "logcat", "-v", "time"], stdout=open("smoke/logcat-day-du.txt", "wb"), stderr=subprocess.DEVNULL)
 note(sh("shell", "am", "start", "-W", "-n", f"{P}/vn.ongvang.toan_lop_3.MainActivity").stdout.decode())
 time.sleep(3)
 shot("mo-app")
@@ -134,7 +151,8 @@ if tap("Dành cho bố mẹ", scrolls=1):
             shot("chinh-sach")
 ok = alive()
 note("SỐNG" if ok else "ĐÃ VĂNG")
-lc = sh("logcat", "-d", t=90).stdout.decode("utf-8", "replace").splitlines()
-keep = [l for l in lc if re.search(r"flutter|FATAL|E AndroidRuntime|ANR in", l)]
+live.kill()
+lc = open("smoke/logcat-day-du.txt", encoding="utf-8", errors="replace").read().splitlines()
+keep = [l for l in lc if re.search(r"flutter|FATAL|E/AndroidRuntime|ANR in|lowmemorykiller|am_kill|has died|DEBUG   |Watchdog", l)]
 open("smoke/logcat.txt", "w", encoding="utf-8").write("\n".join(keep[-300:]))
 sys.exit(0)

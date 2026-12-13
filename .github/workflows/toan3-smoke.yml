@@ -18,6 +18,12 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 50
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { ten: may-moi, api: 34, ram: 4096M, profile: pixel_6 }
+          - { ten: may-yeu, api: 30, ram: 2048M, profile: pixel_3a }
     defaults: { run: { working-directory: toan-lop-3 } }
     steps:
       - uses: actions/checkout@v4
@@ -44,9 +50,13 @@ jobs:
         uses: reactivecircus/android-emulator-runner@v2
         continue-on-error: true
         with:
-          api-level: 34
+          api-level: ${{ matrix.api }}
+          target: google_apis
+          ram-size: ${{ matrix.ram }}
+          cores: 3
+          disable-animations: true
           arch: x86_64
-          profile: pixel_6
+          profile: ${{ matrix.profile }}
           working-directory: toan-lop-3
           script: python3 tool/smoke_android.py
       - name: Dua file ra
@@ -54,5 +64,5 @@ jobs:
         run: |
           mkdir -p smoke; cp badging.txt smoke/
           (cd smoke && zip -qr ../smoke.zip .)
-          gh release delete toan3-smoke -y --cleanup-tag 2>/dev/null || true
-          gh release create toan3-smoke smoke.zip --prerelease --target "$GITHUB_SHA" --title "Toan lop 3 - anh chay thu" --notes "Anh chup man hinh khi chay thu."
+          gh release delete toan3-smoke-${{ matrix.ten }} -y --cleanup-tag 2>/dev/null || true
+          gh release create toan3-smoke-${{ matrix.ten }} smoke.zip --prerelease --target "$GITHUB_SHA" --title "Toan lop 3 - anh chay thu" --notes "Anh chup man hinh khi chay thu."
