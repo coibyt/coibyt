@@ -2,7 +2,7 @@ import type { Prisma } from "@prisma/client";
 import { prisma } from "@/lib/prisma";
 
 // Words people actually type, per category, in the platform's main
-// languages (Vietnamese with and without accents, English, Finnish, Polish, Czech).
+// languages (Vietnamese with and without accents, English, Finnish, German, Polish, Czech).
 // Salons name their services in their own language — a Finnish salon's
 // "Geelilakkaus" never contains "nail" — so a query is also matched to
 // categories through these lists, not just to literal service names.
@@ -10,20 +10,23 @@ const CATEGORY_KEYWORDS: Record<string, string[]> = {
   nails: [
     "nail", "nails", "móng", "mong", "sơn gel", "son gel", "gel", "manicure", "pedicure", "nối móng",
     "kynsi", "kynnet", "kynsien", "rakennekynnet", "geelilakka", "geelilakkaus", "manikyyri", "jalkahoito", "pedikyyri",
+    "geelikynnet", "geelikynsi", "jalkahoidot", "kestolakkaus",
+    "nagel", "nägel", "naegel", "fingernägel", "gelnägel", "gelnaegel", "gellack", "shellac", "maniküre", "manikuere", "pediküre", "pedikuere", "fußpflege", "fusspflege", "neumodellage",
     "paznokcie", "paznokci", "hybryda", "hybrydowy", "hybrydowe",
-    "nehty", "nehtů", "nehtu", "nehtové studio", "manikúra", "manikura", "pedikúra", "pedikura",
+    "nehty", "nehtů", "nehtu", "nehtové studio", "gelové", "gelove", "manikúra", "manikura", "pedikúra", "pedikura",
   ],
   "eyebrows-lashes": [
     "lash", "lashes", "brow", "brows", "eyelash", "mi", "nối mi", "noi mi", "lông mi", "chân mày", "lông mày",
     "ripset", "ripsi", "ripsien", "ripsienpidennys", "pidennys", "kulmat", "kulmien",
+    "wimper", "wimpern", "wimpernverlängerung", "augenbrauen", "brauen",
     "rzęsy", "rzęs", "rzesy", "rzes", "brwi",
     "řasy", "řas", "rasy", "prodloužení řas", "obočí", "oboci",
   ],
-  "hair-salon": ["hair", "haircut", "tóc", "toc", "cắt tóc", "cat toc", "nhuộm", "uốn", "kampaamo", "hius", "hiukset", "hiustenleikkaus", "fryzjer", "włosy", "włosów", "wlosy", "strzyżenie", "strzyzenie", "kadeřnictví", "kadernictvi", "kadeřník", "vlasy", "střih", "strih"],
-  barber: ["barber", "cắt tóc nam", "râu", "parturi", "parta", "broda", "brody", "holičství", "holicstvi", "vousy"],
-  "spa-massage": ["spa", "massage", "mát xa", "mat xa", "matxa", "hieronta", "hierova", "masaż", "masaz", "masáž", "masáže", "masaze"],
-  skincare: ["facial", "skincare", "da mặt", "chăm sóc da", "kasvohoito", "ihonhoito", "kosmetyczny", "kosmetyczka", "twarz", "kosmetika", "pleť", "čištění pleti"],
-  makeup: ["makeup", "make-up", "trang điểm", "trang diem", "meikki", "ehostus", "makijaż", "makijaz", "líčení", "liceni"],
+  "hair-salon": ["hair", "haircut", "tóc", "toc", "cắt tóc", "cat toc", "nhuộm", "uốn", "kampaamo", "hius", "hiukset", "hiustenleikkaus", "parturi-kampaamo", "friseur", "frisör", "frisoer", "damenfriseur", "haare", "haarschnitt", "haarverlängerung", "strähnen", "balayage", "fryzjer", "włosy", "włosów", "wlosy", "strzyżenie", "strzyzenie", "kadeřnictví", "kadernictvi", "kadeřník", "vlasy", "střih", "strih"],
+  barber: ["barber", "cắt tóc nam", "râu", "parturi", "parta", "barbier", "herrenfriseur", "bart", "bartpflege", "broda", "brody", "holičství", "holicstvi", "vousy"],
+  "spa-massage": ["spa", "spas", "massage", "thaimassage", "mát xa", "mat xa", "matxa", "hieronta", "hierova", "hieroja", "masaż", "masaz", "masáž", "masáže", "masaze"],
+  skincare: ["facial", "skincare", "da mặt", "chăm sóc da", "kasvohoito", "kasvohoidot", "ihonhoito", "kosmetologi", "kosmetik", "gesichtsbehandlung", "gesichtspflege", "gesichtsreinigung", "hautpflege", "kosmetyczny", "kosmetyczka", "twarz", "kosmetika", "pleť", "čištění pleti"],
+  makeup: ["makeup", "make-up", "trang điểm", "trang diem", "meikki", "meikkaus", "ehostus", "schminken", "visagist", "brautstyling", "makijaż", "makijaz", "líčení", "liceni"],
   wellness: ["wellness", "thư giãn", "hyvinvointi", "rentoutus"],
 };
 
@@ -34,12 +37,16 @@ function normalize(s: string) {
   return s.toLowerCase().normalize("NFC").trim();
 }
 
-/** Category slugs a free-text term points at (e.g. "kynnet" → nails). */
+/** Category slugs a free-text term points at (e.g. "kynnet" → nails). Keywords
+ * under 4 letters only match whole: "mi" must not claim "Mitte", nor "gel" "Gelsenkirchen". */
 export function categoriesForTerm(term: string): string[] {
   const t = normalize(term);
   if (t.length < 2) return [];
+  // A whole keyword beats a beginning: "nối mi" is lashes only, "parturi-kampaamo" hair only.
+  const exact = Object.entries(CATEGORY_KEYWORDS).filter(([, words]) => words.includes(t));
+  if (exact.length) return exact.map(([slug]) => slug);
   return Object.entries(CATEGORY_KEYWORDS)
-    .filter(([, words]) => words.some((w) => w === t || (t.length >= 3 && (w.startsWith(t) || t.startsWith(w)))))
+    .filter(([, words]) => words.some((w) => w === t || (t.length >= 3 && w.startsWith(t)) || (w.length >= 4 && t.startsWith(w))))
     .map(([slug]) => slug);
 }
 

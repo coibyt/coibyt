@@ -9,7 +9,7 @@ import { searchSeo } from "@/lib/search-seo";
 import { categoryName } from "@/lib/category-names";
 import { formatMoney } from "@/lib/money";
 import { ogImage } from "@/lib/og-image";
-import { directoryPins, directoryTwinSeo, langOf, matchArea, varaaaiSlugsFor } from "@/lib/listings";
+import { directoryPins, directoryTwinSeo, langOf, matchArea, placeInQuery, varaaaiSlugsFor } from "@/lib/listings";
 import { categoriesForTerm } from "@/lib/business-search";
 
 type Params = Promise<{ locale: string }>;
@@ -38,14 +38,15 @@ async function resolveCountry(sp: Awaited<SearchQuery>) {
   const picked = sp.country?.trim().toUpperCase() || null;
   const chosen = picked && available.includes(picked) ? picked : null;
   const country = chosen ?? (detected && available.includes(detected) ? detected : null);
-  return { country, chosen, available };
+  // The directory also covers countries without VaraaAi salons (Germany, Poland…).
+  return { country, chosen, available, directoryCountry: picked ?? detected };
 }
 
 async function loadPage(locale: string, sp: Awaited<SearchQuery>) {
   const q = sp.q?.trim() || null;
   const city = sp.city?.trim() || null;
   const categorySlug = sp.category?.trim() || null;
-  const { country, chosen, available } = await resolveCountry(sp);
+  const { country, chosen, available, directoryCountry } = await resolveCountry(sp);
   // An area ("Kamppi", "Quận 1") rather than a city: salons' addresses don't
   // name it, so take that area's VaraaAi salons by slug instead.
   const area = city ? matchArea(city) : null;
@@ -65,7 +66,7 @@ async function loadPage(locale: string, sp: Awaited<SearchQuery>) {
     resultCount: results.length,
     fromPrice: cheapest ? formatMoney(cheapest.minPriceCents!, cheapest.currency, locale) : null,
   });
-  return { q, city, category, results, seo, country, chosen, available };
+  return { q, city, category, results, seo, country, chosen, available, directoryCountry };
 }
 
 export async function generateMetadata({
@@ -104,7 +105,7 @@ export async function generateMetadata({
 export default async function SearchPage({ params, searchParams }: { params: Params; searchParams: SearchQuery }) {
   const { locale } = await params;
   const sp = await searchParams;
-  const { q, city, category, results, seo, country, chosen, available } = await loadPage(locale, sp);
+  const { q, city, category, results, seo, country, chosen, available, directoryCountry } = await loadPage(locale, sp);
   const [allCategories, cities] = await Promise.all([
     prisma.category.findMany({ orderBy: { createdAt: "asc" } }),
     citiesWithSalons(category?.slug, country),
@@ -116,9 +117,13 @@ export default async function SearchPage({ params, searchParams }: { params: Par
   // Salons of the directory (not on VaraaAi) of the same city and service,
   // on the map and under the list. A one-word query like "nail" counts as
   // its category; other free-text searches show VaraaAi salons only.
-  const qCats = q ? [...new Set(q.split(/\s+/).flatMap((w) => categoriesForTerm(w)))] : [];
+  // A place typed in the same box ("nagelstudio berlin") picks the area, as the city box would.
+  const named = q && !city ? placeInQuery(q) : null;
+  const words = named ? named.rest : (q ?? "");
+  const phrase = categoriesForTerm(words);
+  const qCats = phrase.length === 1 ? phrase : [...new Set(words.split(/\s+/).flatMap((w) => categoriesForTerm(w)))];
   const pinCategory = category?.slug ?? (qCats.length === 1 ? qCats[0] : null);
-  const directory = !q || pinCategory ? directoryPins({ country, city, category: pinCategory, lang: langOf(locale) }) : null;
+  const directory = !words || pinCategory ? directoryPins({ country: directoryCountry, city: city ?? named?.place ?? null, category: pinCategory, lang: langOf(locale) }) : null;
 
   const jsonLd = [
     {

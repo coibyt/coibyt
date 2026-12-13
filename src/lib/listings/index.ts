@@ -1758,6 +1758,20 @@ export function matchArea(text: string): { market: Market; area: string } | null
   return null;
 }
 
+/** The place named inside a free-text search ("nagelstudio berlin", "paznokcie
+ * kraków") and the words left over. The longest name wins ("berlin mitte" before "berlin"). */
+export function placeInQuery(text: string): { place: string; rest: string } | null {
+  const words = text.trim().split(/\s+/).slice(0, 8);
+  for (let n = Math.min(3, words.length); n > 0; n--) {
+    const at = words.slice(0, words.length - n + 1).map((_, i) => ({ i, name: words.slice(i, i + n).join(" ") }));
+    const hit =
+      at.find(({ name }) => Object.values(CITY_MATCH).some((re) => re.exec(name)?.[0].length === name.length)) ??
+      at.find(({ name }) => name.length > 2 && matchArea(name));
+    if (hit) return { place: hit.name, rest: [...words.slice(0, hit.i), ...words.slice(hit.i + n)].join(" ") };
+  }
+  return null;
+}
+
 /** "Message on Zalo" (Vietnam) / "Message on WhatsApp" (elsewhere) for a
  * salon's mobile number, opening the app straight on that number. Landlines,
  * hotlines and service numbers get none: they can't be on either app. */
