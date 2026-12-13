@@ -30,23 +30,26 @@ function searchHref(params: { category?: string | null; city?: string | null; co
   return `/search${s ? `?${s}` : ""}`;
 }
 
+/** Where a visitor most likely is when their country can't be told. */
+const LANGUAGE_COUNTRY: Record<string, string> = { vi: "VN", fi: "FI", de: "DE", pl: "PL", cs: "CZ" };
+
 /** Which country's salons to show: one the visitor picked (?country=), else
  * the country they're in. Null — show every country — when that country has
  * no salons at all (or can't be told), since an empty page helps nobody. */
-async function resolveCountry(sp: Awaited<SearchQuery>) {
+async function resolveCountry(locale: string, sp: Awaited<SearchQuery>) {
   const [available, detected] = await Promise.all([countriesWithSalons(), visitorCountry()]);
   const picked = sp.country?.trim().toUpperCase() || null;
   const chosen = picked && available.includes(picked) ? picked : null;
   const country = chosen ?? (detected && available.includes(detected) ? detected : null);
   // The directory also covers countries without VaraaAi salons (Germany, Poland…).
-  return { country, chosen, available, directoryCountry: picked ?? detected };
+  return { country, chosen, available, directoryCountry: picked ?? detected ?? LANGUAGE_COUNTRY[locale] ?? null };
 }
 
 async function loadPage(locale: string, sp: Awaited<SearchQuery>) {
   const q = sp.q?.trim() || null;
   const city = sp.city?.trim() || null;
   const categorySlug = sp.category?.trim() || null;
-  const { country, chosen, available, directoryCountry } = await resolveCountry(sp);
+  const { country, chosen, available, directoryCountry } = await resolveCountry(locale, sp);
   // An area ("Kamppi", "Quận 1") rather than a city: salons' addresses don't
   // name it, so take that area's VaraaAi salons by slug instead.
   const area = city ? matchArea(city) : null;
