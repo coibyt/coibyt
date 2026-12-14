@@ -1,4 +1,4 @@
-/** "Sổ tay chủ tiệm" / "The Salon Owner's Notebook" (owner, 2026-12-12; season two from 2026-12-13): short vertical videos that follow one
+/** "Sổ tay chủ tiệm" / "The Salon Owner's Notebook" (owner, 2026-12-12; season two from 2026-12-13, episodes 31-50 from 2026-12-14): short vertical videos that follow one
  * salon owner (chị Thu in Vietnamese, Hanna in English and Finnish) through pricing, pay, bookings, reviews and staff.
  * A standalone course in the Academy's "owner" tab, numbered from 1 on its own; every lesson has a wiki article.
  *
@@ -41,6 +41,26 @@ const VIDEOS: Record<string, [number, string]> = {
   "khach-dua-hinh-mau": [64, "2026-12-13"],
   "mong-co-dau-hieu-la": [67, "2026-12-13"],
   "khach-dan-con-nho": [61, "2026-12-13"],
+  "moi-them-dich-vu": [48, "2026-12-14"],
+  "the-tich-diem-co-loi": [48, "2026-12-14"],
+  "ban-phieu-qua-tang": [49, "2026-12-14"],
+  "khach-3-thang-khong-toi": [44, "2026-12-14"],
+  "nam-con-so-moi-tuan": [42, "2026-12-14"],
+  "chup-anh-mong-dien-thoai": [50, "2026-12-14"],
+  "lich-dang-bai-7-ngay": [47, "2026-12-14"],
+  "quang-cao-500-nghin": [50, "2026-12-14"],
+  "xin-khach-danh-gia": [48, "2026-12-14"],
+  "khach-gioi-thieu-ban": [48, "2026-12-14"],
+  "tach-tien-tiem-tien-nha": [52, "2026-12-14"],
+  "thue-tiem-nail-chuan-bi": [46, "2026-12-14"],
+  "tu-son-80-mau": [53, "2026-12-14"],
+  "mua-may-gia-re": [47, "2026-12-14"],
+  "hop-dong-thue-mat-bang": [50, "2026-12-14"],
+  "tiem-moi-mo-ben-canh": [50, "2026-12-14"],
+  "them-dich-vu-moi": [49, "2026-12-14"],
+  "mo-tiem-thu-hai": [49, "2026-12-14"],
+  "chon-nguoi-quan-ly": [50, "2026-12-14"],
+  "mot-nam-cua-chi-thu": [50, "2026-12-14"],
 };
 
 const video = (slug: string): LessonVideo => ({
@@ -58,11 +78,11 @@ export const SO_TAY_COURSES: Course[] = [
     audience: "owner",
     icon: "briefcase",
     standalone: true,
-    title: l3("Sổ tay chủ tiệm: 30 chuyện chủ salon nào cũng gặp", "The Salon Owner's Notebook: 30 situations every owner meets", "Salonkiyrittäjän muistikirja: 30 tilannetta salongin arjesta"),
+    title: l3("Sổ tay chủ tiệm: 50 chuyện chủ salon nào cũng gặp", "The Salon Owner's Notebook: 50 situations every owner meets", "Salonkiyrittäjän muistikirja: 50 tilannetta salongin arjesta"),
     body: l3(
-      "Ba mươi video ngắn kể chuyện một chủ tiệm nail: tăng giá, trả lương, tuyển thợ, giữ thợ, đặt cọc, khách trễ giờ. Nhân vật và con số là ví dụ.",
-      "Thirty short videos about one nail salon owner: raising prices, hiring, paying and keeping techs, deposits, late clients. Characters and figures are examples.",
-      "Kolmekymmentä lyhyttä videota kynsisalongin omistajasta: hinnat, palkat, rekrytointi, ennakkomaksut ja myöhästyvät asiakkaat. Hahmot ja luvut ovat esimerkkejä."
+      "Năm mươi video ngắn kể chuyện một chủ tiệm nail: tăng giá, trả lương, tuyển và giữ thợ, đặt cọc, quảng cáo, thuế, mặt bằng. Nhân vật và con số là ví dụ.",
+      "Fifty short videos about one nail salon owner: prices, hiring and keeping techs, deposits, ads, taxes, the lease. Characters and figures are examples.",
+      "Viisikymmentä lyhyttä videota kynsisalongin omistajasta: hinnat, palkat, rekrytointi, ennakkomaksut, mainonta, verot ja vuokrasopimus. Hahmot ja luvut ovat esimerkkejä."
     ),
   },
 ];
