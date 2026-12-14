@@ -166,6 +166,12 @@ export function isNowChange(r: { weekStart: string; sentAt: Date | null }, tz: s
   return !!r.sentAt && formatInTimeZone(r.sentAt, tz, "yyyy-MM-dd") >= r.weekStart;
 }
 
+/** The owner changed the hours themselves (nothing was sent for approval):
+ * such a row is filed as sent and decided at the same moment. */
+export function isOwnerEdit(r: { status: string; sentAt: Date | null; decidedAt: Date | null }) {
+  return r.status === "APPROVED" && !!r.sentAt && r.sentAt.getTime() === r.decidedAt?.getTime();
+}
+
 /** How far ahead a change of the current hours looks for bookings. */
 const NOW_BOOKING_DAYS = 28;
 
@@ -360,6 +366,7 @@ export async function notifyStaffDecision(requestId: string) {
       staffName: p.name,
       weekStart: r.weekStart,
       approved: r.status === "APPROVED",
+      byOwner: isOwnerEdit(r),
       ownerNote: r.ownerNote,
       days: (r.days as unknown as Week) ?? [],
       branchNames: p.rows.length > 1 && !p.sync ? branchNames(p) : null,
@@ -447,6 +454,7 @@ function requestView(r: Req) {
     previous: (r.previous as unknown as Week | null) ?? null,
     note: r.note,
     ownerNote: r.ownerNote,
+    byOwner: isOwnerEdit(r),
     sentAt: r.sentAt?.toISOString() ?? null,
     decidedAt: r.decidedAt?.toISOString() ?? null,
   };
@@ -511,7 +519,15 @@ export async function ownerWeekBoard(ownerId: string) {
     ? await prisma.staffWeekSchedule.findMany({ where: { ownerId, staffId: { in: ids } }, orderBy: { weekStart: "desc" }, take: 400 })
     : [];
 
-  const pending = [];
+  const pending: (WeekRequestView & {
+    staffId: string;
+    name: string;
+    branches: { id: string; name: string }[];
+    sync: boolean;
+    now: boolean;
+    laterFrom: string | null;
+    bookings: WeekBooking[];
+  })[] = [];
   for (const r of requests) {
     if (r.status !== "PENDING") continue;
     const p = people.find((x) => x.staffId === r.staffId)!;
@@ -555,7 +571,28 @@ export async function ownerWeekBoard(ownerId: string) {
     }),
   );
 
-  return { on: await scheduleIsOn(ownerId), pending, team };
+  // The hours in force now, which the owner can change on the spot.
+  const thisWeek = await Promise.all(
+    people.map(async (p) => {
+      const hours = await currentHoursNow(p);
+      const waiting = pending.find((x) => x.staffId === p.staffId && x.weekStart <= weeks.get(p.staffId)!.thisWeek);
+      return {
+        staffId: p.staffId,
+        name: p.name,
+        branchNames: p.rows.map((x) => x.businessName),
+        weekStart: weeks.get(p.staffId)!.thisWeek,
+        week: hours.week,
+        laterFrom: hours.laterFrom,
+        pendingId: waiting?.id ?? null,
+        sent: waiting?.days ?? null,
+        branches: branchOptions(p),
+        sync: p.sync,
+        bookings: await weekBookings(p, weeks.get(p.staffId)!.today, hours.bookingDays),
+      };
+    }),
+  );
+
+  return { on: await scheduleIsOn(ownerId), pending, thisWeek, team };
 }
 
 /** For the Telegram reminder: people with a login at these branches (and,
@@ -583,7 +620,7 @@ export type WeekBanner =
   | { kind: "owner"; n: number }
   | { kind: "ask"; week: string }
   | { kind: "pending"; week: string }
-  | { kind: "approved" | "rejected"; week: string; id: string };
+  | { kind: "approved" | "rejected" | "changed"; week: string; id: string };
 
 /** The notice at the top of every dashboard page, if any. */
 export async function weekScheduleBanner(userId: string, isOwner: boolean, business: { ownerId: string; timezone: string }): Promise<WeekBanner | null> {
@@ -602,12 +639,13 @@ export async function weekScheduleBanner(userId: string, isOwner: boolean, busin
   }
   const p = await personForUser(userId);
   if (!p || !(await scheduleIsOn(p.ownerId))) return null;
-  const { nextWeek } = salonWeeks(p.timezone);
+  const { thisWeek, nextWeek } = salonWeeks(p.timezone);
+  const now = await prisma.staffWeekSchedule.findUnique({ where: { staffId_weekStart: { staffId: p.staffId, weekStart: thisWeek } } });
+  // The owner changed their hours: that comes before anything else.
+  if (now && isOwnerEdit(now) && !now.staffSeenAt) return { kind: "changed", week: thisWeek, id: now.id };
   const r = await prisma.staffWeekSchedule.findUnique({ where: { staffId_weekStart: { staffId: p.staffId, weekStart: nextWeek } } });
   if (!r || r.status === "ASKED") return { kind: "ask", week: nextWeek };
   if (r.status === "PENDING") return { kind: "pending", week: nextWeek };
-  const { thisWeek } = salonWeeks(p.timezone);
-  const now = await prisma.staffWeekSchedule.findUnique({ where: { staffId_weekStart: { staffId: p.staffId, weekStart: thisWeek } } });
   if (now?.status === "PENDING" && isNowChange(now, p.timezone)) return { kind: "pending", week: thisWeek };
   const decided = await prisma.staffWeekSchedule.findFirst({
     where: { staffId: p.staffId, status: { in: ["APPROVED", "REJECTED"] }, staffSeenAt: null, decidedAt: { gt: new Date(Date.now() - 14 * 24 * HOUR) } },

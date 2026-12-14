@@ -262,7 +262,7 @@ function CurrentHours({ data, locale }: { data: StaffWeekData; locale: string })
   const status = pending
     ? { tone: "bg-amber-50 text-amber-900 ring-amber-200", icon: <Clock3 className="h-5 w-5" />, text: S.nowPending }
     : r?.status === "APPROVED"
-      ? { tone: "bg-emerald-50 text-emerald-800 ring-emerald-200", icon: <CalendarCheck2 className="h-5 w-5" />, text: S.nowApproved }
+      ? { tone: "bg-emerald-50 text-emerald-800 ring-emerald-200", icon: <CalendarCheck2 className="h-5 w-5" />, text: r.byOwner ? S.nowChanged : S.nowApproved }
       : r?.status === "REJECTED"
         ? { tone: "bg-rose-50 text-rose-800 ring-rose-200", icon: <X className="h-5 w-5" />, text: S.nowRejected }
         : null;

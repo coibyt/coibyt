@@ -53,10 +53,10 @@ export function WeekBanner({ banner, locale }: { banner: Banner; locale: string 
     );
   }
 
-  const ok = banner.kind === "approved";
+  const ok = banner.kind !== "rejected";
   function close() {
     setHidden(true);
-    if (banner.kind === "approved" || banner.kind === "rejected") {
+    if (banner.kind === "approved" || banner.kind === "rejected" || banner.kind === "changed") {
       fetch("/api/business/week-schedule", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -68,7 +68,7 @@ export function WeekBanner({ banner, locale }: { banner: Banner; locale: string 
     <div className={`mb-4 flex items-center gap-3 rounded-2xl px-4 py-3 text-sm font-semibold ring-1 ${ok ? "bg-emerald-50 text-emerald-900 ring-emerald-200" : "bg-rose-50 text-rose-800 ring-rose-200"}`}>
       {ok ? <CalendarCheck2 className="h-5 w-5 shrink-0" /> : <CalendarClock className="h-5 w-5 shrink-0" />}
       <Link href={HREF} onClick={close} className="min-w-0 flex-1 hover:underline">
-        {fill(ok ? S.bannerApproved : S.bannerRejected, { week: weekLabel(banner.week) })}
+        {banner.kind === "changed" ? S.bannerChanged : fill(ok ? S.bannerApproved : S.bannerRejected, { week: weekLabel(banner.week) })}
       </Link>
       <button type="button" aria-label={S.close} title={S.close} onClick={close} className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full hover:bg-black/5">
         <X className="h-4 w-4" />

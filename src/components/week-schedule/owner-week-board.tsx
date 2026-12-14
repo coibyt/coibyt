@@ -4,7 +4,7 @@ import { useState } from "react";
 import { AlertTriangle, CalendarClock, Check, ChevronDown, Loader2, PencilLine, Send, Users, X } from "lucide-react";
 import { Link, useRouter } from "@/i18n/navigation";
 import { fill } from "@/lib/shop-strings";
-import { dayLabel, uncoveredBookings, weekLabel, weekMinutes, type Week, type WeekBooking } from "@/lib/week-schedule-shared";
+import { dayLabel, sameWeek, uncoveredBookings, weekLabel, weekMinutes, type Week, type WeekBooking } from "@/lib/week-schedule-shared";
 import { weekScheduleStrings } from "@/lib/week-schedule-strings";
 import type { WeekRequestView } from "@/lib/week-schedule";
 import { BookingList, StatusChip, WeekEditor, WeekTable, weekProblems, type BranchOption } from "@/components/week-schedule/week-parts";
@@ -12,6 +12,19 @@ import { BookingList, StatusChip, WeekEditor, WeekTable, weekProblems, type Bran
 export interface OwnerWeekData {
   on: boolean;
   pending: (WeekRequestView & { staffId: string; name: string; branches: BranchOption[]; sync: boolean; bookings: WeekBooking[]; now: boolean; laterFrom: string | null })[];
+  thisWeek: {
+    staffId: string;
+    name: string;
+    branchNames: string[];
+    weekStart: string;
+    week: Week;
+    laterFrom: string | null;
+    pendingId: string | null;
+    sent: Week | null;
+    branches: BranchOption[];
+    sync: boolean;
+    bookings: WeekBooking[];
+  }[];
   team: {
     staffId: string;
     name: string;
@@ -74,7 +87,7 @@ function PendingCard({ item, locale }: { item: OwnerWeekData["pending"][number];
   }
 
   return (
-    <article className="overflow-hidden rounded-3xl bg-white shadow-[0_20px_44px_-34px_rgba(59,42,99,0.7)] ring-1 ring-[#e8d3a6]">
+    <article id={`week-${item.id}`} className="scroll-mt-28 overflow-hidden rounded-3xl bg-white shadow-[0_20px_44px_-34px_rgba(59,42,99,0.7)] ring-1 ring-[#e8d3a6]">
       <div className="flex items-center gap-3 bg-gradient-to-r from-[#fbf6ec] to-white px-5 py-4">
         <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[#5b3d8f] to-[#3b2a63] text-sm font-bold text-white">
           {initials(item.name)}
@@ -204,8 +217,161 @@ function PendingCard({ item, locale }: { item: OwnerWeekData["pending"][number];
   );
 }
 
+/** One person's hours in force: read them, or change them on the spot. */
+function ThisWeekRow({ item, locale }: { item: OwnerWeekData["thisWeek"][number]; locale: string }) {
+  const S = weekScheduleStrings(locale);
+  const router = useRouter();
+  const [open, setOpen] = useState(false);
+  const [editing, setEditing] = useState(false);
+  const [draft, setDraft] = useState<Week>(item.week);
+  const [note, setNote] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);
+
+  const branches = item.sync ? item.branches.map((b) => ({ ...b, name: S.allBranches })) : item.branches;
+  const same = sameWeek(draft, item.week);
+  const problems = weekProblems(draft, S);
+  const already = new Set(uncoveredBookings(item.week, item.bookings).map((b) => b.id));
+  const lost = editing ? uncoveredBookings(draft, item.bookings).filter((b) => !already.has(b.id)) : [];
+  const hours = weekMinutes(editing ? draft : item.week);
+
+  async function save() {
+    setBusy(true);
+    setMsg(null);
+    const res = await fetch("/api/business/week-schedule/now", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ staffId: item.staffId, days: draft, ownerNote: note || undefined }),
+    }).catch(() => null);
+    setBusy(false);
+    if (!res?.ok) {
+      const d = await res?.json().catch(() => ({}));
+      setMsg({ ok: false, text: d?.error === "PENDING" ? S.thisPending : S.errGeneric });
+      if (d?.error === "PENDING") router.refresh();
+      return;
+    }
+    setMsg({ ok: true, text: S.thisSaved });
+    setEditing(false);
+    setNote("");
+    router.refresh();
+  }
+
+  return (
+    <li className="py-1">
+      <button
+        type="button"
+        onClick={() => setOpen(!open)}
+        aria-expanded={open}
+        className="flex w-full items-center gap-3 rounded-2xl px-1 py-2 text-left transition hover:bg-mist-50"
+      >
+        <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-primary-50 text-xs font-bold text-primary-700">{initials(item.name)}</span>
+        <div className="min-w-0 flex-1">
+          <p className="truncate text-sm font-semibold text-ink-900">{item.name}</p>
+          {item.branchNames.length > 1 && <p className="truncate text-xs text-ink-500">{item.branchNames.join(" · ")}</p>}
+        </div>
+        {item.pendingId ? (
+          <StatusChip status="PENDING" locale={locale} />
+        ) : (
+          <span className="shrink-0 text-xs font-semibold tabular-nums text-ink-600">{fill(S.hoursTotal, { h: Math.round((hours / 60) * 10) / 10 })}</span>
+        )}
+        <ChevronDown className={`h-4 w-4 shrink-0 text-ink-400 transition-transform ${open ? "rotate-180" : ""}`} />
+      </button>
+
+      {open && (
+        <div className="mb-3 mt-1 space-y-3">
+          {msg && (
+            <p className={`flex items-start gap-2 rounded-2xl px-4 py-3 text-sm font-semibold ${msg.ok ? "bg-emerald-50 text-emerald-800" : "bg-rose-50 text-rose-700"}`}>
+              {msg.ok && <Check className="mt-0.5 h-4 w-4 shrink-0" />}
+              {msg.text}
+            </p>
+          )}
+
+          {item.pendingId && item.sent ? (
+            <>
+              <p className="rounded-2xl bg-amber-50 px-4 py-3 text-sm font-semibold text-amber-900 ring-1 ring-amber-200">{S.thisPending}</p>
+              <WeekTable week={item.sent} previous={item.week} branches={branches} locale={locale} />
+              <a
+                href={`#week-${item.pendingId}`}
+                className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#5b3d8f] to-[#3b2a63] px-5 py-3 text-sm font-bold text-white hover:brightness-110"
+              >
+                <Check className="h-4 w-4" />
+                {S.bannerOwnerCta}
+              </a>
+            </>
+          ) : editing ? (
+            <>
+              <p className="px-1 text-sm leading-relaxed text-ink-600">{S.thisEditLead}</p>
+              <WeekEditor value={draft} onChange={setDraft} branches={item.branches} locale={locale} allBranchesLabel={item.sync ? S.allBranches : undefined} />
+              {lost.length > 0 && (
+                <div className="rounded-2xl bg-rose-50 p-4 ring-1 ring-rose-200">
+                  <p className="flex items-center gap-2 text-sm font-bold text-rose-800">
+                    <AlertTriangle className="h-4 w-4 shrink-0" />
+                    {lost.length === 1 ? S.conflictTitleOne : fill(S.conflictTitle, { n: lost.length })}
+                  </p>
+                  <BookingList list={lost} branches={branches} locale={locale} />
+                  <Link href="/business/dashboard/bookings" className="mt-2 inline-block text-xs font-bold text-rose-800 underline-offset-4 hover:underline">
+                    {S.openBookings} →
+                  </Link>
+                </div>
+              )}
+              <label className="block">
+                <span className="text-sm font-semibold text-ink-700">{S.ownerNoteOpt}</span>
+                <textarea
+                  value={note}
+                  onChange={(e) => setNote(e.target.value)}
+                  maxLength={500}
+                  rows={2}
+                  className="mt-1.5 w-full rounded-2xl border border-ink-200 px-4 py-3 text-sm focus:border-primary-400 focus:outline-none focus:ring-2 focus:ring-primary-100"
+                />
+              </label>
+              <div className="flex flex-wrap gap-2">
+                <button
+                  type="button"
+                  disabled={busy || same || problems.size > 0}
+                  onClick={save}
+                  className="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#5b3d8f] to-[#3b2a63] px-5 py-3 text-sm font-bold text-white shadow-[0_14px_28px_-14px_rgba(59,42,99,0.9)] hover:brightness-110 disabled:opacity-50"
+                >
+                  {busy ? <Loader2 className="h-4 w-4 animate-spin" /> : <Check className="h-4 w-4" />}
+                  {S.thisSave}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setMsg(null);
+                    setEditing(false);
+                  }}
+                  className="rounded-full px-5 py-3 text-sm font-semibold text-ink-600 ring-1 ring-ink-200 hover:bg-ink-50"
+                >
+                  {S.cancel}
+                </button>
+              </div>
+            </>
+          ) : (
+            <>
+              <WeekTable week={item.week} branches={branches} locale={locale} />
+              <button
+                type="button"
+                onClick={() => {
+                  setDraft(item.week);
+                  setMsg(null);
+                  setEditing(true);
+                }}
+                className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-gradient-to-br from-[#fbf6ec] to-white px-5 py-3 text-sm font-bold text-[#8a6a2f] ring-1 ring-[#e8d3a6] transition hover:ring-[#b08a3e]"
+              >
+                <PencilLine className="h-4 w-4" />
+                {S.thisEdit}
+              </button>
+            </>
+          )}
+          {item.laterFrom && <p className="px-1 text-xs leading-relaxed text-ink-500">{fill(S.nowLater, { date: dayLabel(item.laterFrom) })}</p>}
+        </div>
+      )}
+    </li>
+  );
+}
+
 /** The owner's weekly schedule page: the switch, the weeks waiting for
- * approval, and everyone's answer for next week. */
+ * approval, everyone's hours now, and their answer for next week. */
 export function OwnerWeekBoard({ data, locale }: { data: OwnerWeekData; locale: string }) {
   const S = weekScheduleStrings(locale);
   const router = useRouter();
@@ -271,6 +437,21 @@ export function OwnerWeekBoard({ data, locale }: { data: OwnerWeekData; locale: 
           data.pending.map((p) => <PendingCard key={p.id} item={p} locale={locale} />)
         )}
       </section>
+
+      {data.thisWeek.length > 0 && (
+        <section className="rounded-3xl bg-white p-5 ring-1 ring-ink-100">
+          <h2 className="flex items-center gap-2 font-bold text-ink-900">
+            <CalendarClock className="h-4 w-4 text-[#b08a3e]" />
+            {fill(S.thisWeekTitle, { week: weekLabel(data.thisWeek[0].weekStart) })}
+          </h2>
+          <p className="mt-1 text-xs text-ink-500">{S.thisTap}</p>
+          <ul className="mt-2 divide-y divide-ink-100">
+            {data.thisWeek.map((t) => (
+              <ThisWeekRow key={t.staffId} item={t} locale={locale} />
+            ))}
+          </ul>
+        </section>
+      )}
 
       <section className="rounded-3xl bg-white p-5 ring-1 ring-ink-100">
         <h2 className="flex items-center gap-2 font-bold text-ink-900">

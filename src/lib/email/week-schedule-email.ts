@@ -28,6 +28,9 @@ const T = {
     nowDecidedSubjectNo: "Lịch làm việc mới của bạn chưa được duyệt",
     nowDecidedIntroOk: (n: string) => `Chào ${n}, chủ salon đã duyệt thay đổi lịch làm việc của bạn. Lịch dưới đây áp dụng từ hôm nay, khách đặt online sẽ thấy giờ mới.`,
     nowDecidedIntroNo: (n: string) => `Chào ${n}, chủ salon chưa duyệt thay đổi lịch làm việc của bạn. Lịch cũ vẫn được giữ. Bạn có thể sửa và gửi lại.`,
+    changedTitle: "Lịch làm việc của bạn đã thay đổi",
+    changedPush: "Chủ salon đã đổi lịch làm việc của bạn. Bấm để xem.",
+    changedIntro: (n: string) => `Chào ${n}, chủ salon đã đổi lịch làm việc của bạn. Lịch dưới đây áp dụng từ hôm nay. Nếu có giờ chưa phù hợp, bạn có thể sửa và gửi lại để chủ salon duyệt.`,
     note: "Ghi chú của nhân viên",
     ownerCta: "Xem và duyệt",
     decidedSubjectOk: (w: string) => `Lịch làm việc tuần ${w} đã được duyệt`,
@@ -63,6 +66,9 @@ const T = {
     nowDecidedSubjectNo: "Your new hours were not approved",
     nowDecidedIntroOk: (n: string) => `Hi ${n}, the owner approved the change to your hours. The schedule below applies from today and online booking shows the new times.`,
     nowDecidedIntroNo: (n: string) => `Hi ${n}, the owner didn't approve the change to your hours. Your current hours stay. You can edit them and send again.`,
+    changedTitle: "Your working hours have changed",
+    changedPush: "The owner changed your working hours. Tap to see them.",
+    changedIntro: (n: string) => `Hi ${n}, the owner changed your working hours. The schedule below applies from today. If something doesn't suit you, you can edit it and send it to the owner for approval.`,
     note: "Note from the staff member",
     ownerCta: "Review and approve",
     decidedSubjectOk: (w: string) => `Your schedule for ${w} is approved`,
@@ -98,6 +104,9 @@ const T = {
     nowDecidedSubjectNo: "Uusia työvuorojasi ei hyväksytty",
     nowDecidedIntroOk: (n: string) => `Hei ${n}, omistaja hyväksyi työvuorojesi muutoksen. Alla oleva lista on voimassa tästä päivästä alkaen, ja verkkovaraus näyttää uudet ajat.`,
     nowDecidedIntroNo: (n: string) => `Hei ${n}, omistaja ei hyväksynyt työvuorojesi muutosta. Nykyiset vuorosi pysyvät. Voit muokata niitä ja lähettää uudelleen.`,
+    changedTitle: "Työvuorosi ovat muuttuneet",
+    changedPush: "Omistaja muutti työvuorojasi. Katso napauttamalla.",
+    changedIntro: (n: string) => `Hei ${n}, omistaja muutti työvuorojasi. Alla oleva lista on voimassa tästä päivästä alkaen. Jos jokin ei sovi, voit muokata vuoroja ja lähettää ne omistajan hyväksyttäväksi.`,
     note: "Työntekijän viesti",
     ownerCta: "Tarkista ja hyväksy",
     decidedSubjectOk: (w: string) => `Viikon ${w} vuorosi on hyväksytty`,
@@ -207,6 +216,8 @@ export function weekDecisionEmail(p: {
   staffName: string;
   weekStart: string;
   approved: boolean;
+  /** The owner changed the hours themselves. */
+  byOwner: boolean;
   ownerNote: string | null;
   days: Week;
   branchNames: Record<string, string> | null;
@@ -217,22 +228,24 @@ export function weekDecisionEmail(p: {
   const t = strings(p.locale);
   const w = weekLabel(p.weekStart);
   return {
-    subject: p.now ? (p.approved ? t.nowDecidedSubjectOk : t.nowDecidedSubjectNo) : p.approved ? t.decidedSubjectOk(w) : t.decidedSubjectNo(w),
-    pushBody: p.approved ? t.decidedPushOk : t.decidedPushNo,
+    subject: p.byOwner ? t.changedTitle : p.now ? (p.approved ? t.nowDecidedSubjectOk : t.nowDecidedSubjectNo) : p.approved ? t.decidedSubjectOk(w) : t.decidedSubjectNo(w),
+    pushBody: p.byOwner ? t.changedPush : p.approved ? t.decidedPushOk : t.decidedPushNo,
     html: emailLayout({
       locale: p.locale,
-      preheader: p.approved ? t.decidedPushOk : t.decidedPushNo,
+      preheader: p.byOwner ? t.changedPush : p.approved ? t.decidedPushOk : t.decidedPushNo,
       brand: { name: p.salon.name, logoUrl: p.salon.logoUrl, subline: p.salon.city },
       hero: {
         eyebrow: esc(t.askEyebrow),
-        title: esc(p.approved ? t.decidedTitleOk : t.decidedTitleNo),
+        title: esc(p.byOwner ? t.changedTitle : p.approved ? t.decidedTitleOk : t.decidedTitleNo),
         tone: p.approved ? "success" : "gold",
         badge: p.approved ? "✓" : "!",
       },
       body: [
         para(
           esc(
-            p.now
+            p.byOwner
+              ? t.changedIntro(p.staffName)
+              : p.now
               ? p.approved
                 ? t.nowDecidedIntroOk(p.staffName)
                 : t.nowDecidedIntroNo(p.staffName)
