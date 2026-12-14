@@ -36,7 +36,18 @@ export function InstallAppBanner({ locale }: { locale: string }) {
     }
   }, []);
 
-  if (installed || dismissed || HIDE_ON.some((re) => re.test(pathname))) return null;
+  const hidden = installed || dismissed || HIDE_ON.some((re) => re.test(pathname));
+  // Floating buttons move up while the bar is there (owner-contact.tsx).
+  useEffect(() => {
+    if (hidden) return;
+    const root = document.documentElement;
+    root.dataset.installBar = "1";
+    return () => {
+      delete root.dataset.installBar;
+    };
+  }, [hidden]);
+
+  if (hidden) return null;
 
   function dismiss() {
     setDismissed(true);

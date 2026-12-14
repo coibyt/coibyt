@@ -5,6 +5,7 @@ import { prisma } from "@/lib/prisma";
 import { redirect } from "@/i18n/navigation";
 import { getTranslations } from "next-intl/server";
 import { BusinessApplyForm } from "@/components/business-apply-form";
+import { OwnerContactRow } from "@/components/owner-contact";
 import { PendingBanner } from "@/components/pending-banner";
 import { PlatformAffiliateCookieSetter } from "@/components/platform-affiliate-cookie-setter";
 import { businessMetadata } from "@/lib/business-og";
@@ -55,6 +56,7 @@ export default async function BusinessApplyPage({
       </Suspense>
       <h1 className="mb-1 text-2xl font-bold text-ink-900">{t("applyTitle")}</h1>
       <p className="mb-6 text-sm text-ink-400">{t("applySubtitle")}</p>
+      <OwnerContactRow locale={locale} page="apply" className="mb-6" />
       <BusinessApplyForm
         categories={categories.map((c) => ({
           id: c.id,

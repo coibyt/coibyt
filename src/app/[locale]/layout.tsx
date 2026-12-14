@@ -17,6 +17,7 @@ import "../globals.css";
 import { ogImage } from "@/lib/og-image";
 import { siteThemeFor } from "@/lib/platform-season";
 import { SiteSeasonStrip } from "@/components/site-season-strip";
+import { OwnerContactFloat } from "@/components/owner-contact";
 import { CookieConsent } from "@/components/cookie-consent";
 import { CONSENT_BOOT_SCRIPT } from "@/lib/consent";
 
@@ -123,6 +124,7 @@ fbq('track', 'PageView');`,
             <SiteSeasonStrip locale={locale} site={season.site} dashboard={season.dashboard} />
             <main className="flex-1">{children}</main>
             <Footer />
+            <OwnerContactFloat locale={locale} />
             <InstallAppBanner locale={locale} />
             <BookingAlarm locale={locale} global />
             <CookieConsent locale={locale} />

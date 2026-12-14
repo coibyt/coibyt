@@ -7,11 +7,12 @@ import { BUSINESS_SIGNUP_EVENT, BUSINESS_SIGNUP_HREF } from "@/lib/business-land
 // sign-up. It used to open the customers' form, so an owner who came from an ad
 // made a customer account. The last one is the comparison page (COMPARE_PATH,
 // written out so its strings don't load on every page).
-const OWNER_PAGES = ["/business", "/website", "/website-service", "/loyalty-lite", "/salon-check", "/salon-quiz", "/tools", "/invoice", "/ajanvarausjarjestelma-vertailu"];
+const OWNER_PAGES = ["/business", "/website", "/website-service", "/loyalty-lite", "/salon-check", "/salon-quiz", "/tools", "/ajanvarausjarjestelma-vertailu"];
 
 export function NavSignUp({ className, children }: { className?: string; children: React.ReactNode }) {
   const path = usePathname();
-  const owner = OWNER_PAGES.some((p) => path === p || path.startsWith(`${p}/`));
+  // A customer's own loyalty card (/loyalty-lite/c/…) is not an owner page.
+  const owner = !path.startsWith("/loyalty-lite/c/") && OWNER_PAGES.some((p) => path === p || path.startsWith(`${p}/`));
   return (
     <Link
       href={owner ? BUSINESS_SIGNUP_HREF : "/auth/sign-up"}
