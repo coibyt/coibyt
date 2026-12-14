@@ -6,7 +6,7 @@ import { sendPushToUser } from "@/lib/push";
 import { SITE_URL } from "@/lib/email/ui";
 import { activeStaffPeriod, groupStaffHours } from "@/lib/staff-hours";
 import { weekAskEmail, weekDecisionEmail, weekOwnerEmail } from "@/lib/email/week-schedule-email";
-import { addDays, cleanWeek, WEEK_ORDER, type Week, type WeekBooking } from "@/lib/week-schedule-shared";
+import { addDays, changedDays, cleanWeek, WEEK_ORDER, type Week, type WeekBooking } from "@/lib/week-schedule-shared";
 
 /** Weekly schedule (owner's request, 2026-12-10). When the owner turns it on
  * (Business.weeklyScheduleOn, all branches at once), every staff member with
@@ -14,7 +14,11 @@ import { addDays, cleanWeek, WEEK_ORDER, type Week, type WeekBooking } from "@/l
  * they have (no approval needed) or send new ones. A new week waits for the
  * owner; once approved it becomes the person's schedule from that Monday on,
  * at every branch they work at (one StaffHours period per branch row). No
- * answer by Sunday simply means the schedule stays as it is. */
+ * answer by Sunday simply means the schedule stays as it is.
+ *
+ * They can also ask to change the hours they have NOW (owner's request,
+ * 2026-12-14). That request sits on the row of the week it was sent in, and
+ * once approved applies from that very day on (see isNowChange). */
 
 export const WEEK_SCHEDULE_PATH = "/business/dashboard/schedule";
 const HOUR = 60 * 60 * 1000;
@@ -156,23 +160,98 @@ export async function clearWeekChanges(p: Person, weekStart: string) {
   if (ids.length) await prisma.staffHours.deleteMany({ where: { id: { in: ids } } });
 }
 
+/** A request to change the hours in force, not next week's: next week's are
+ * always sent before their Monday, these in the week they're filed under. */
+export function isNowChange(r: { weekStart: string; sentAt: Date | null }, tz: string) {
+  return !!r.sentAt && formatInTimeZone(r.sentAt, tz, "yyyy-MM-dd") >= r.weekStart;
+}
+
+/** How far ahead a change of the current hours looks for bookings. */
+const NOW_BOOKING_DAYS = 28;
+
+/** The hours in force from today on: days of this week already gone show
+ * what they'll be next time. `laterFrom` is the day another schedule already
+ * takes over (next week's, approved earlier), which a change leaves alone. */
+export async function currentHoursNow(p: Person): Promise<{ week: Week; laterFrom: string | null; bookingDays: number }> {
+  const { today, thisWeek } = salonWeeks(p.timezone);
+  const future = await prisma.staffHours.findMany({
+    where: { staffId: { in: p.rows.map((r) => r.id) }, validFrom: { gt: today } },
+    select: { validFrom: true, validUntil: true },
+  });
+  const laterFrom = future.filter((x) => !isShortChange(x)).map((x) => x.validFrom!).sort()[0] ?? null;
+  const [thisOne, following] = await Promise.all([currentWeek(p, thisWeek), currentWeek(p, addDays(thisWeek, 7))]);
+  const week = thisOne.map((d, i) => {
+    const date = addDays(thisWeek, i);
+    return date < today && (!laterFrom || addDays(date, 7) < laterFrom) ? following[i] : d;
+  });
+  let bookingDays = NOW_BOOKING_DAYS;
+  if (laterFrom) while (bookingDays > 1 && addDays(today, bookingDays) > laterFrom) bookingDays--;
+  return { week, laterFrom, bookingDays };
+}
+
+/** Writes an approved change of the current hours, from today on. A schedule
+ * already set to start later stays, and so do one-off changes on the
+ * calendar for the weekdays that aren't changing. */
+export async function applyNow(p: Person, week: Week) {
+  const { today, thisWeek } = salonWeeks(p.timezone);
+  const weekEnd = addDays(thisWeek, 6);
+  const changed = changedDays((await currentHoursNow(p)).week, week);
+  const rows = await prisma.staffHours.findMany({
+    where: { staffId: { in: p.rows.map((r) => r.id) }, OR: [{ validUntil: null }, { validUntil: { gte: today } }] },
+  });
+  const touches = (from: string, until: string) => {
+    for (let d = from < today ? today : from; d <= until; d = addDays(d, 1)) {
+      if (changed.has(new Date(`${d}T00:00:00Z`).getUTCDay())) return true;
+    }
+    return false;
+  };
+  const drop: string[] = [];
+  const end: string[] = [];
+  const create: Prisma.StaffHoursCreateManyInput[] = [];
+  for (const h of rows) {
+    const from = h.validFrom ?? "";
+    const short = isShortChange(h);
+    const keep = short && !touches(from, h.validUntil!);
+    if (from > today) {
+      if (short && !keep && from <= weekEnd) drop.push(h.id);
+    } else if (from === today) {
+      if (!keep) drop.push(h.id);
+    } else {
+      end.push(h.id);
+      // Started earlier and still running: carry it on over the new schedule.
+      if (keep) create.push({ staffId: h.staffId, weekday: h.weekday, openMinute: h.openMinute, closeMinute: h.closeMinute, validFrom: today, validUntil: h.validUntil });
+    }
+  }
+  for (const r of p.rows) create.push(...scheduleRows(p, r, week, today));
+  await prisma.$transaction([
+    prisma.staffHours.deleteMany({ where: { id: { in: drop } } }),
+    prisma.staffHours.updateMany({ where: { id: { in: end } }, data: { validUntil: addDays(today, -1) } }),
+    prisma.staffHours.createMany({ data: create }),
+  ]);
+}
+
+/** One branch row's StaffHours for a week, from `from` on. */
+function scheduleRows(p: Person, r: Person["rows"][number], week: Week, from: string) {
+  const windows = week.flatMap((d) =>
+    d.shifts
+      .filter((s) => p.sync || s.businessId === r.businessId)
+      .map((s) => ({ weekday: d.weekday, openMinute: s.open, closeMinute: s.close })),
+  );
+  // A period needs a row to exist; an empty window keeps every day closed.
+  return (windows.length ? windows : [{ weekday: 1, openMinute: 0, closeMinute: 0 }]).map((w) => ({
+    ...w,
+    staffId: r.id,
+    validFrom: from,
+    validUntil: null,
+  }));
+}
+
 export async function applyWeek(p: Person, week: Week, from: string) {
   const weekEnd = addDays(mondayOf(from), 6);
   const dayBefore = addDays(from, -1);
   const ops: Prisma.PrismaPromise<unknown>[] = [];
   for (const r of p.rows) {
-    const windows = week.flatMap((d) =>
-      d.shifts
-        .filter((s) => p.sync || s.businessId === r.businessId)
-        .map((s) => ({ weekday: d.weekday, openMinute: s.open, closeMinute: s.close })),
-    );
-    // A period needs a row to exist; an empty window keeps every day closed.
-    const data = (windows.length ? windows : [{ weekday: 1, openMinute: 0, closeMinute: 0 }]).map((w) => ({
-      ...w,
-      staffId: r.id,
-      validFrom: from,
-      validUntil: null,
-    }));
+    const data = scheduleRows(p, r, week, from);
     ops.push(
       prisma.staffHours.deleteMany({ where: { staffId: r.id, validFrom: { gte: from, lte: weekEnd } } }),
       prisma.staffHours.updateMany({
@@ -188,14 +267,15 @@ export async function applyWeek(p: Person, week: Week, from: string) {
   await prisma.$transaction(ops);
 }
 
-/** The person's live bookings in the week (from now on), in salon time, for
- * spotting the ones a new week leaves without them. */
-export async function weekBookings(p: Person, weekStart: string): Promise<WeekBooking[]> {
+/** The person's live bookings in the week, or the `days` days from that date
+ * (never before now), in salon time, for spotting the ones a new week leaves
+ * without them. */
+export async function weekBookings(p: Person, weekStart: string, days = 7): Promise<WeekBooking[]> {
   const tzOf = new Map<string, string>();
   const businesses = await prisma.business.findMany({ where: { id: { in: p.rows.map((r) => r.businessId) } }, select: { id: true, timezone: true } });
   for (const b of businesses) tzOf.set(b.id, b.timezone);
   const start = fromZonedTime(`${weekStart}T00:00:00`, p.timezone);
-  const end = fromZonedTime(`${addDays(weekStart, 7)}T00:00:00`, p.timezone);
+  const end = fromZonedTime(`${addDays(weekStart, days)}T00:00:00`, p.timezone);
   const now = new Date();
   const list = await prisma.booking.findMany({
     where: {
@@ -253,6 +333,7 @@ export async function notifyOwnerNewWeek(requestId: string) {
       days: (r.days as unknown as Week) ?? [],
       previous: (r.previous as unknown as Week) ?? [],
       branchNames: p.rows.length > 1 && !p.sync ? branchNames(p) : null,
+      now: isNowChange(r, p.timezone),
       url: `${SITE_URL}${WEEK_SCHEDULE_PATH}`,
     });
     await sendMail({ to: owner.email, subject: mail.subject, html: mail.html }).catch((e) => console.error("[week-schedule] owner mail", e));
@@ -282,6 +363,7 @@ export async function notifyStaffDecision(requestId: string) {
       ownerNote: r.ownerNote,
       days: (r.days as unknown as Week) ?? [],
       branchNames: p.rows.length > 1 && !p.sync ? branchNames(p) : null,
+      now: isNowChange(r, p.timezone),
       url: `${SITE_URL}${WEEK_SCHEDULE_PATH}`,
     });
     await sendMail({ to: user.email, subject: mail.subject, html: mail.html }).catch((e) => console.error("[week-schedule] staff mail", e));
@@ -377,26 +459,41 @@ function branchOptions(p: Person) {
 
 /** What the staff member's page shows. */
 export async function staffWeekPage(p: Person) {
-  const { nextWeek } = salonWeeks(p.timezone);
-  const [current, request, bookings, history] = await Promise.all([
+  const { today, thisWeek, nextWeek } = salonWeeks(p.timezone);
+  const hours = await currentHoursNow(p);
+  const [current, request, bookings, history, recent, nowBookings] = await Promise.all([
     currentWeek(p, nextWeek),
     prisma.staffWeekSchedule.findUnique({ where: { staffId_weekStart: { staffId: p.staffId, weekStart: nextWeek } } }),
     weekBookings(p, nextWeek),
     prisma.staffWeekSchedule.findMany({
       where: { staffId: p.staffId, weekStart: { lt: nextWeek }, status: { not: "ASKED" } },
       orderBy: { weekStart: "desc" },
-      take: 8,
+      take: 9,
     }),
+    // The latest request up to this week: shown with the current hours when
+    // it's a change of those.
+    prisma.staffWeekSchedule.findFirst({
+      where: { staffId: p.staffId, weekStart: { lte: thisWeek }, status: { in: ["PENDING", "APPROVED", "REJECTED"] } },
+      orderBy: { weekStart: "desc" },
+    }),
+    weekBookings(p, today, hours.bookingDays),
   ]);
+  const nowRequest = recent && isNowChange(recent, p.timezone) && (recent.status === "PENDING" || recent.weekStart === thisWeek) ? recent : null;
   return {
+    now: { week: hours.week, laterFrom: hours.laterFrom, request: nowRequest ? requestView(nowRequest) : null, bookings: nowBookings },
     weekStart: nextWeek,
     current,
     request: request ? requestView(request) : null,
     bookings,
-    history: history.map(requestView),
+    history: history.filter((h) => h.id !== nowRequest?.id).slice(0, 8).map(requestView),
     branches: branchOptions(p),
     sync: p.sync,
   };
+}
+
+/** A waiting change of the current hours that a newer request has replaced. */
+export async function supersededNow(r: { staffId: string; weekStart: string }) {
+  return (await prisma.staffWeekSchedule.count({ where: { staffId: r.staffId, weekStart: { gt: r.weekStart }, status: { in: ["PENDING", "APPROVED"] } } })) > 0;
 }
 
 /** What the owner's board shows: requests waiting, and everyone's answer for
@@ -418,15 +515,21 @@ export async function ownerWeekBoard(ownerId: string) {
   for (const r of requests) {
     if (r.status !== "PENDING") continue;
     const p = people.find((x) => x.staffId === r.staffId)!;
-    // A week already over can't be applied; it just drops off the list.
-    if (addDays(r.weekStart, 6) < weeks.get(p.staffId)!.today) continue;
+    const now = isNowChange(r, p.timezone);
+    const { today } = weeks.get(p.staffId)!;
+    // A week already over can't be applied; it just drops off the list. A
+    // change of the current hours stays until something newer replaces it.
+    if (addDays(r.weekStart, 6) < today && (!now || (await supersededNow(r)))) continue;
+    const hours = now ? await currentHoursNow(p) : null;
     pending.push({
       ...requestView(r),
       staffId: p.staffId,
       name: p.name,
       branches: branchOptions(p),
       sync: p.sync,
-      bookings: await weekBookings(p, r.weekStart),
+      now,
+      laterFrom: hours?.laterFrom ?? null,
+      bookings: hours ? await weekBookings(p, today, hours.bookingDays) : await weekBookings(p, r.weekStart),
     });
   }
   pending.sort((a, b) => (a.sentAt ?? "").localeCompare(b.sentAt ?? ""));
@@ -487,7 +590,14 @@ export async function weekScheduleBanner(userId: string, isOwner: boolean, busin
   if (isOwner) {
     if (!(await scheduleIsOn(business.ownerId))) return null;
     const { today } = salonWeeks(business.timezone);
-    const n = await prisma.staffWeekSchedule.count({ where: { ownerId: business.ownerId, status: "PENDING", weekStart: { gte: addDays(today, -6) } } });
+    const waiting = await prisma.staffWeekSchedule.findMany({
+      where: { ownerId: business.ownerId, status: "PENDING" },
+      select: { staffId: true, weekStart: true, sentAt: true },
+    });
+    let n = 0;
+    for (const r of waiting) {
+      if (r.weekStart >= addDays(today, -6) || (isNowChange(r, business.timezone) && !(await supersededNow(r)))) n++;
+    }
     return n > 0 ? { kind: "owner", n } : null;
   }
   const p = await personForUser(userId);
@@ -496,6 +606,9 @@ export async function weekScheduleBanner(userId: string, isOwner: boolean, busin
   const r = await prisma.staffWeekSchedule.findUnique({ where: { staffId_weekStart: { staffId: p.staffId, weekStart: nextWeek } } });
   if (!r || r.status === "ASKED") return { kind: "ask", week: nextWeek };
   if (r.status === "PENDING") return { kind: "pending", week: nextWeek };
+  const { thisWeek } = salonWeeks(p.timezone);
+  const now = await prisma.staffWeekSchedule.findUnique({ where: { staffId_weekStart: { staffId: p.staffId, weekStart: thisWeek } } });
+  if (now?.status === "PENDING" && isNowChange(now, p.timezone)) return { kind: "pending", week: thisWeek };
   const decided = await prisma.staffWeekSchedule.findFirst({
     where: { staffId: p.staffId, status: { in: ["APPROVED", "REJECTED"] }, staffSeenAt: null, decidedAt: { gt: new Date(Date.now() - 14 * 24 * HOUR) } },
     orderBy: { decidedAt: "desc" },

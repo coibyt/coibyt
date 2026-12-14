@@ -4,14 +4,14 @@ import { useState } from "react";
 import { AlertTriangle, CalendarClock, Check, ChevronDown, Loader2, PencilLine, Send, Users, X } from "lucide-react";
 import { Link, useRouter } from "@/i18n/navigation";
 import { fill } from "@/lib/shop-strings";
-import { uncoveredBookings, weekLabel, weekMinutes, type Week, type WeekBooking } from "@/lib/week-schedule-shared";
+import { dayLabel, uncoveredBookings, weekLabel, weekMinutes, type Week, type WeekBooking } from "@/lib/week-schedule-shared";
 import { weekScheduleStrings } from "@/lib/week-schedule-strings";
 import type { WeekRequestView } from "@/lib/week-schedule";
 import { BookingList, StatusChip, WeekEditor, WeekTable, weekProblems, type BranchOption } from "@/components/week-schedule/week-parts";
 
 export interface OwnerWeekData {
   on: boolean;
-  pending: (WeekRequestView & { staffId: string; name: string; branches: BranchOption[]; sync: boolean; bookings: WeekBooking[] })[];
+  pending: (WeekRequestView & { staffId: string; name: string; branches: BranchOption[]; sync: boolean; bookings: WeekBooking[]; now: boolean; laterFrom: string | null })[];
   team: {
     staffId: string;
     name: string;
@@ -46,7 +46,9 @@ function PendingCard({ item, locale }: { item: OwnerWeekData["pending"][number];
 
   const branches = item.sync ? item.branches.map((b) => ({ ...b, name: S.allBranches })) : item.branches;
   const shown = mode === "edit" ? draft : (item.days ?? []);
-  const lost = uncoveredBookings(shown, item.bookings);
+  // For a change of the current hours, only bookings this change takes out.
+  const already = new Set(item.now ? uncoveredBookings(item.previous ?? [], item.bookings).map((b) => b.id) : []);
+  const lost = uncoveredBookings(shown, item.bookings).filter((b) => !already.has(b.id));
   const problems = weekProblems(draft, S);
   const sentAt = item.sentAt
     ? new Intl.DateTimeFormat(locale, { weekday: "short", day: "numeric", month: "numeric", hour: "2-digit", minute: "2-digit" }).format(new Date(item.sentAt))
@@ -80,7 +82,7 @@ function PendingCard({ item, locale }: { item: OwnerWeekData["pending"][number];
         <div className="min-w-0 flex-1">
           <p className="truncate font-bold text-ink-900">{item.name}</p>
           <p className="text-xs font-semibold text-[#8a6a2f]">
-            {fill(S.weekOf, { week: weekLabel(item.weekStart) })}
+            {item.now ? S.nowOwner : fill(S.weekOf, { week: weekLabel(item.weekStart) })}
             {sentAt && <span className="font-normal text-ink-500"> · {fill(S.sentAt, { at: sentAt })}</span>}
           </p>
         </div>
@@ -97,6 +99,8 @@ function PendingCard({ item, locale }: { item: OwnerWeekData["pending"][number];
         ) : (
           <WeekTable week={item.days} previous={item.previous} branches={branches} locale={locale} />
         )}
+
+        {item.laterFrom && <p className="text-xs text-ink-500">{fill(S.nowLater, { date: dayLabel(item.laterFrom) })}</p>}
 
         {lost.length > 0 && (
           <div className="rounded-2xl bg-rose-50 p-4 ring-1 ring-rose-200">

@@ -109,6 +109,11 @@ export function weekLabel(weekStart: string) {
   return `${f(start)} – ${f(end)}`;
 }
 
+/** "21.12" for a YYYY-MM-DD. */
+export function dayLabel(date: string) {
+  return `${Number(date.slice(8, 10))}.${Number(date.slice(5, 7))}`;
+}
+
 /** The YYYY-MM-DD `n` days after `date`. */
 export function addDays(date: string, n: number) {
   const [y, m, d] = date.split("-").map(Number);

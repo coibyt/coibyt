@@ -22,6 +22,12 @@ const T = {
     ownerEyebrow: "Chờ duyệt",
     ownerTitle: (n: string) => `Lịch mới của ${n}`,
     ownerIntro: (n: string, w: string) => `${n} gửi lịch làm việc mới cho tuần ${w}. Khi bạn duyệt, lịch sẽ tự áp dụng ở mọi chi nhánh của nhân viên này.`,
+    nowOwnerSubject: (n: string) => `${n} muốn đổi lịch làm việc hiện tại`,
+    nowOwnerIntro: (n: string) => `${n} muốn đổi lịch làm việc hiện tại. Khi bạn duyệt, lịch mới áp dụng từ hôm đó ở mọi chi nhánh của nhân viên này.`,
+    nowDecidedSubjectOk: "Lịch làm việc mới của bạn đã được duyệt",
+    nowDecidedSubjectNo: "Lịch làm việc mới của bạn chưa được duyệt",
+    nowDecidedIntroOk: (n: string) => `Chào ${n}, chủ salon đã duyệt thay đổi lịch làm việc của bạn. Lịch dưới đây áp dụng từ hôm nay, khách đặt online sẽ thấy giờ mới.`,
+    nowDecidedIntroNo: (n: string) => `Chào ${n}, chủ salon chưa duyệt thay đổi lịch làm việc của bạn. Lịch cũ vẫn được giữ. Bạn có thể sửa và gửi lại.`,
     note: "Ghi chú của nhân viên",
     ownerCta: "Xem và duyệt",
     decidedSubjectOk: (w: string) => `Lịch làm việc tuần ${w} đã được duyệt`,
@@ -51,6 +57,12 @@ const T = {
     ownerEyebrow: "Waiting for you",
     ownerTitle: (n: string) => `New hours from ${n}`,
     ownerIntro: (n: string, w: string) => `${n} sent new working hours for ${w}. Once you approve, they apply at every branch this person works at.`,
+    nowOwnerSubject: (n: string) => `${n} wants to change their current hours`,
+    nowOwnerIntro: (n: string) => `${n} wants to change their current working hours. Once you approve, the new hours apply from that day at every branch this person works at.`,
+    nowDecidedSubjectOk: "Your new hours are approved",
+    nowDecidedSubjectNo: "Your new hours were not approved",
+    nowDecidedIntroOk: (n: string) => `Hi ${n}, the owner approved the change to your hours. The schedule below applies from today and online booking shows the new times.`,
+    nowDecidedIntroNo: (n: string) => `Hi ${n}, the owner didn't approve the change to your hours. Your current hours stay. You can edit them and send again.`,
     note: "Note from the staff member",
     ownerCta: "Review and approve",
     decidedSubjectOk: (w: string) => `Your schedule for ${w} is approved`,
@@ -80,6 +92,12 @@ const T = {
     ownerEyebrow: "Odottaa sinua",
     ownerTitle: (n: string) => `Uudet vuorot: ${n}`,
     ownerIntro: (n: string, w: string) => `${n} lähetti uudet työajat viikolle ${w}. Kun hyväksyt, ne tulevat voimaan kaikissa tämän henkilön toimipisteissä.`,
+    nowOwnerSubject: (n: string) => `${n} haluaa muuttaa nykyisiä työvuorojaan`,
+    nowOwnerIntro: (n: string) => `${n} haluaa muuttaa nykyisiä työaikojaan. Kun hyväksyt, uudet vuorot ovat voimassa siitä päivästä alkaen kaikissa tämän henkilön toimipisteissä.`,
+    nowDecidedSubjectOk: "Uudet työvuorosi on hyväksytty",
+    nowDecidedSubjectNo: "Uusia työvuorojasi ei hyväksytty",
+    nowDecidedIntroOk: (n: string) => `Hei ${n}, omistaja hyväksyi työvuorojesi muutoksen. Alla oleva lista on voimassa tästä päivästä alkaen, ja verkkovaraus näyttää uudet ajat.`,
+    nowDecidedIntroNo: (n: string) => `Hei ${n}, omistaja ei hyväksynyt työvuorojesi muutosta. Nykyiset vuorosi pysyvät. Voit muokata niitä ja lähettää uudelleen.`,
     note: "Työntekijän viesti",
     ownerCta: "Tarkista ja hyväksy",
     decidedSubjectOk: (w: string) => `Viikon ${w} vuorosi on hyväksytty`,
@@ -159,12 +177,14 @@ export function weekOwnerEmail(p: {
   days: Week;
   previous: Week;
   branchNames: Record<string, string> | null;
+  /** A change of the hours in force, not next week's. */
+  now: boolean;
   url: string;
 }) {
   const t = strings(p.locale);
   const w = weekLabel(p.weekStart);
   return {
-    subject: t.ownerSubject(p.staffName, w),
+    subject: p.now ? t.nowOwnerSubject(p.staffName) : t.ownerSubject(p.staffName, w),
     pushBody: t.ownerPush(p.staffName),
     html: emailLayout({
       locale: p.locale,
@@ -172,7 +192,7 @@ export function weekOwnerEmail(p: {
       brand: { name: p.salon.name, logoUrl: p.salon.logoUrl, subline: p.salon.city },
       hero: { eyebrow: esc(t.ownerEyebrow), title: esc(t.ownerTitle(p.staffName)), tone: "gold", badge: "!" },
       body: [
-        para(esc(t.ownerIntro(p.staffName, w))),
+        para(esc(p.now ? t.nowOwnerIntro(p.staffName) : t.ownerIntro(p.staffName, w))),
         p.note ? notice(esc(t.note), esc(p.note), "gold") : "",
         weekTable(p.locale, p.days, p.previous, p.branchNames),
         button(p.url, esc(t.ownerCta), { variant: "gold" }),
@@ -190,12 +210,14 @@ export function weekDecisionEmail(p: {
   ownerNote: string | null;
   days: Week;
   branchNames: Record<string, string> | null;
+  /** A change of the hours in force, not next week's. */
+  now: boolean;
   url: string;
 }) {
   const t = strings(p.locale);
   const w = weekLabel(p.weekStart);
   return {
-    subject: p.approved ? t.decidedSubjectOk(w) : t.decidedSubjectNo(w),
+    subject: p.now ? (p.approved ? t.nowDecidedSubjectOk : t.nowDecidedSubjectNo) : p.approved ? t.decidedSubjectOk(w) : t.decidedSubjectNo(w),
     pushBody: p.approved ? t.decidedPushOk : t.decidedPushNo,
     html: emailLayout({
       locale: p.locale,
@@ -208,7 +230,17 @@ export function weekDecisionEmail(p: {
         badge: p.approved ? "✓" : "!",
       },
       body: [
-        para(esc(p.approved ? t.decidedIntroOk(p.staffName, w) : t.decidedIntroNo(p.staffName, w))),
+        para(
+          esc(
+            p.now
+              ? p.approved
+                ? t.nowDecidedIntroOk(p.staffName)
+                : t.nowDecidedIntroNo(p.staffName)
+              : p.approved
+                ? t.decidedIntroOk(p.staffName, w)
+                : t.decidedIntroNo(p.staffName, w),
+          ),
+        ),
         p.ownerNote ? notice(esc(t.ownerNote), esc(p.ownerNote), p.approved ? "success" : "alert") : "",
         p.approved ? sectionTitle(esc(t.yourWeek), 24) + weekTable(p.locale, p.days, null, p.branchNames) : "",
         button(p.url, esc(t.decidedCta), { variant: "gold" }),
