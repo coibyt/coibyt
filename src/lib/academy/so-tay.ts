@@ -1,4 +1,4 @@
-/** "Sổ tay chủ tiệm" / "The Salon Owner's Notebook" (owner, 2026-12-12; season two from 2026-12-13, episodes 31-50 from 2026-12-14): short vertical videos that follow one
+/** "Sổ tay chủ tiệm" / "The Salon Owner's Notebook" (owner, 2026-12-12; season two from 2026-12-13, episodes 31-50 from 2026-12-14, 51-60 from 2026-12-16): short vertical videos that follow one
  * salon owner (chị Thu in Vietnamese, Hanna in English and Finnish) through pricing, pay, bookings, reviews and staff.
  * A standalone course in the Academy's "owner" tab, numbered from 1 on its own; every lesson has a wiki article.
  *
@@ -61,6 +61,16 @@ const VIDEOS: Record<string, [number, string]> = {
   "mo-tiem-thu-hai": [49, "2026-12-14"],
   "chon-nguoi-quan-ly": [50, "2026-12-14"],
   "mot-nam-cua-chi-thu": [50, "2026-12-14"],
+  "mo-tiem-can-bao-nhieu-tien": [57, "2026-12-16"],
+  "vay-tien-mo-tiem": [51, "2026-12-16"],
+  "hun-von-voi-ban": [55, "2026-12-16"],
+  "chon-mat-bang-mo-tiem": [57, "2026-12-16"],
+  "sang-lai-tiem-cu": [56, "2026-12-16"],
+  "sua-tiem-doi-gia": [55, "2026-12-16"],
+  "xep-cho-lam-trong-tiem": [51, "2026-12-16"],
+  "dat-ten-tiem": [55, "2026-12-16"],
+  "gia-tiem-moi": [55, "2026-12-16"],
+  "ngay-khai-truong": [55, "2026-12-16"],
 };
 
 const video = (slug: string): LessonVideo => ({
@@ -78,11 +88,11 @@ export const SO_TAY_COURSES: Course[] = [
     audience: "owner",
     icon: "briefcase",
     standalone: true,
-    title: l3("Sổ tay chủ tiệm: 50 chuyện chủ salon nào cũng gặp", "The Salon Owner's Notebook: 50 situations every owner meets", "Salonkiyrittäjän muistikirja: 50 tilannetta salongin arjesta"),
+    title: l3("Sổ tay chủ tiệm: 60 chuyện chủ salon nào cũng gặp", "The Salon Owner's Notebook: 60 situations every owner meets", "Salonkiyrittäjän muistikirja: 60 tilannetta salongin arjesta"),
     body: l3(
-      "Năm mươi video ngắn kể chuyện một chủ tiệm nail: tăng giá, trả lương, tuyển và giữ thợ, đặt cọc, quảng cáo, thuế, mặt bằng. Nhân vật và con số là ví dụ.",
-      "Fifty short videos about one nail salon owner: prices, hiring and keeping techs, deposits, ads, taxes, the lease. Characters and figures are examples.",
-      "Viisikymmentä lyhyttä videota kynsisalongin omistajasta: hinnat, palkat, rekrytointi, ennakkomaksut, mainonta, verot ja vuokrasopimus. Hahmot ja luvut ovat esimerkkejä."
+      "Sáu mươi video ngắn kể chuyện một chủ tiệm nail: tăng giá, trả lương, tuyển và giữ thợ, đặt cọc, quảng cáo, thuế, mở tiệm thứ hai. Nhân vật và con số là ví dụ.",
+      "Sixty short videos about one nail salon owner: prices, hiring and keeping techs, deposits, ads, taxes, opening a second salon. Characters and figures are examples.",
+      "Kuusikymmentä lyhyttä videota kynsisalongin omistajasta: hinnat, palkat, rekrytointi, ennakkomaksut, mainonta, verot ja toisen salongin avaaminen. Hahmot ja luvut ovat esimerkkejä."
     ),
   },
 ];
