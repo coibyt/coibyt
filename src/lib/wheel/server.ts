@@ -118,11 +118,11 @@ export async function spinWheel(token: string, config: WheelConfig): Promise<Spi
   const took = await prisma.wheelPlayer.updateMany({ where: { id: player.id, blocked: false, spinsLeft: { gt: 0 } }, data: { spinsLeft: { decrement: 1 } } });
   if (!took.count) return { ok: false, error: "NO_SPINS" };
 
+  let prize: Prize | null = null;
   try {
-    // "Spin again" once at most: the second turn always wins something.
+    // "Spin again" once at most.
     const usedAgain = player.spins.some((s) => s.kind === "again");
     let left = config.prizes.filter((p) => p.on && p.odds > 0 && !(usedAgain && p.kind === "again"));
-    let prize: Prize | null = null;
     while (left.length) {
       const p = pickPrize(left, randomInt(2 ** 32) / 2 ** 32);
       if (!p) break;
@@ -141,14 +141,14 @@ export async function spinWheel(token: string, config: WheelConfig): Promise<Spi
     if (!prize) throw new Error("no prize left");
 
     const again = prize.kind === "again";
-    const rewardCode = await rewardFor(prize, `spin:${player.id}:${player.spins.length}`);
+    const rewardCode = await rewardFor(prize, `spin:${player.id}:${randomCode(8)}`);
     const [spin] = await prisma.$transaction([
       prisma.wheelSpin.create({ data: { playerId: player.id, prizeId: prize.id, kind: prize.kind, name: pick(prize.name, player.locale), valueCents: prize.kind === "cash" ? prize.value * 100 : 0, rewardCode } }),
       prisma.wheelPlayer.update({ where: { id: player.id }, data: { playedAt: now, ...(again ? { spinsLeft: { increment: 1 } } : {}) } }),
     ]);
     // Without opening the email first, the spin counts for the friend once they do (confirmByMail).
     if (!player.spins.length && player.confirmedAt) await countReferral(player, config).catch((err) => console.error("[wheel] referral", err));
-    if (!again) {
+    if (!again && prize.kind !== "none") {
       const mail = wheelPrizeEmail({ player, spin, withCourses: prize.kind === "pro" && prize.value >= 12, url: playerUrl(player), rewardUrl: rewardCode ? rewardUrl(player.locale, prize.kind, rewardCode) : null });
       // The wheel doesn't wait for the email.
       after(() => sendMail({ to: player.email, ...mail }).catch((err) => console.error("[wheel] prize email", err)));
@@ -157,6 +157,8 @@ export async function spinWheel(token: string, config: WheelConfig): Promise<Spi
   } catch (err) {
     console.error("[wheel] spin", err);
     await prisma.wheelPlayer.update({ where: { id: player.id }, data: { spinsLeft: { increment: 1 } } }).catch(() => {});
+    // Nobody got it, so a limited prize goes back too.
+    if (prize && prize.stock !== null) await prisma.wheelPrizeCount.updateMany({ where: { prizeId: prize.id, won: { gt: 0 } }, data: { won: { decrement: 1 } } }).catch(() => {});
     return { ok: false, error: "ERROR" };
   }
 }
@@ -196,6 +198,16 @@ export async function board(): Promise<BoardRow[]> {
     .map((g) => ({ id: g.referredById!, name: shownName(people.get(g.referredById!)!), count: g._count._all }));
 }
 
+export interface PlayerPrize {
+  id: string;
+  kind: string;
+  name: string;
+  rewardCode: string | null;
+  rewardUrl: string | null;
+  /** The same code also opens all the courses. */
+  coursesUrl: string | null;
+}
+
 export interface PlayerState {
   locale: string;
   code: string;
@@ -205,7 +217,8 @@ export interface PlayerState {
   spinsLeft: number;
   /** Invited by a friend, who gets the point when this person opens their email. */
   confirmForFriend: boolean;
-  prize: { id: string; kind: string; name: string; rewardCode: string | null; rewardUrl: string | null; /** The same code also opens all the courses. */ coursesUrl: string | null } | null;
+  /** Everything they have won, newest first. */
+  prizes: PlayerPrize[];
   friends: number;
   rank: number | null;
   cards: { code: string; used: boolean; all: boolean; url: string }[];
@@ -214,15 +227,15 @@ export interface PlayerState {
 
 /** Everything the person's own page shows. */
 export async function playerState(token: string): Promise<PlayerState | null> {
-  const p = await prisma.wheelPlayer.findUnique({ where: { token }, include: { spins: { orderBy: { createdAt: "desc" }, take: 1 } } });
+  const p = await prisma.wheelPlayer.findUnique({ where: { token }, include: { spins: { where: { kind: { notIn: ["again", "none"] } }, orderBy: { createdAt: "desc" } } } });
   if (!p || p.blocked) return null;
   const [rows, cards] = await Promise.all([
     board(),
     prisma.courseCode.findMany({ where: { active: true, OR: [{ sourceRef: { startsWith: `friends:${p.id}:` } }, { sourceRef: `top:${p.id}` }] }, orderBy: { createdAt: "asc" } }),
   ]);
   const at = rows.findIndex((r) => r.id === p.id);
-  const spin = p.spins[0];
-  const withCourses = spin?.kind === "pro" && !!spin.rewardCode && (await prisma.courseCode.count({ where: { code: spin.rewardCode } })) > 0;
+  const pro = p.spins.flatMap((s) => (s.kind === "pro" && s.rewardCode ? [s.rewardCode] : []));
+  const withCourses = new Set(pro.length ? (await prisma.courseCode.findMany({ where: { code: { in: pro } }, select: { code: true } })).map((c) => c.code) : []);
   return {
     locale: p.locale,
     code: p.code,
@@ -231,7 +244,7 @@ export async function playerState(token: string): Promise<PlayerState | null> {
     displayName: p.displayName,
     spinsLeft: p.spinsLeft,
     confirmForFriend: !!p.referredById && !p.confirmedAt,
-    prize: spin && spin.kind !== "again" ? { id: spin.prizeId, kind: spin.kind, name: spin.name, rewardCode: spin.rewardCode, rewardUrl: spin.rewardCode ? rewardUrl(p.locale, spin.kind, spin.rewardCode) : null, coursesUrl: withCourses ? rewardUrl(p.locale, "course", spin.rewardCode!) : null } : null,
+    prizes: p.spins.map((s) => ({ id: s.id, kind: s.kind, name: s.name, rewardCode: s.rewardCode, rewardUrl: s.rewardCode ? rewardUrl(p.locale, s.kind, s.rewardCode) : null, coursesUrl: s.rewardCode && withCourses.has(s.rewardCode) ? rewardUrl(p.locale, "course", s.rewardCode) : null })),
     friends: at < 0 ? 0 : rows[at].count,
     rank: at < 0 ? null : at + 1,
     cards: cards.map((c) => ({ code: c.code, used: c.uses >= c.maxUses, all: c.courseId === "all", url: rewardUrl(p.locale, "course", c.code) })),

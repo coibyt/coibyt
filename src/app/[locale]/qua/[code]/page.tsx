@@ -19,7 +19,7 @@ const inviter = async (code: string) => {
 export async function generateMetadata({ params }: { params: Params }): Promise<Metadata> {
   const { locale, code } = await params;
   const config = await getWheel();
-  const s = wheelTexts(locale, config.texts);
+  const s = wheelTexts(locale, config);
   const name = config.on ? (await inviter(code))?.displayName : null;
   const title = name ? s.friendTitle(name) : s.title;
   return { title: `${title} | VaraaAi`, description: s.intro, robots: { index: false }, openGraph: { title, description: s.intro, url: localizedUrl(locale, `/qua/${code}`), siteName: "VaraaAi" } };

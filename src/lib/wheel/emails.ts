@@ -9,7 +9,7 @@ const T = {
   vi: {
     codeSubject: (c: string) => `Mã may mắn của bạn: ${c}`,
     codeTitle: "Mã may mắn của bạn",
-    codeBody: "Bấm nút dưới đây để xác nhận email và quay. Mỗi người có một lượt.",
+    codeBody: (n: number) => `Bấm nút dưới đây để xác nhận email và quay. Bạn có ${n} lượt.`,
     codeCta: "Quay ngay",
     codeNot: "Bạn không đăng ký? Cứ bỏ qua email này, chúng tôi sẽ không viết thêm.",
     playedSubject: "Trang vòng quay của bạn",
@@ -38,7 +38,7 @@ const T = {
   en: {
     codeSubject: (c: string) => `Your lucky code: ${c}`,
     codeTitle: "Your lucky code",
-    codeBody: "Press the button below to confirm your email and spin. One turn per person.",
+    codeBody: (n: number) => `Press the button below to confirm your email and spin. You have ${n === 1 ? "1 turn" : `${n} turns`}.`,
     codeCta: "Spin now",
     codeNot: "Didn't sign up? Just ignore this email, we won't write again.",
     playedSubject: "Your lucky wheel page",
@@ -67,7 +67,7 @@ const T = {
   fi: {
     codeSubject: (c: string) => `Onnenkoodisi: ${c}`,
     codeTitle: "Onnenkoodisi",
-    codeBody: "Vahvista sähköpostisi ja pyöräytä painamalla alla olevaa painiketta. Yksi pyöräytys henkilöä kohden.",
+    codeBody: (n: number) => `Vahvista sähköpostisi ja pyöräytä painamalla alla olevaa painiketta. Sinulla on ${n === 1 ? "1 pyöräytys" : `${n} pyöräytystä`}.`,
     codeCta: "Pyöräytä nyt",
     codeNot: "Etkö ilmoittautunut? Voit jättää viestin huomiotta, emme lähetä enempää.",
     playedSubject: "Onnenpyöräsi sivu",
@@ -109,10 +109,10 @@ export function wheelCodeEmail(p: { player: WheelPlayer; url: string }) {
     subject: t.codeSubject(p.player.code),
     html: emailLayout({
       locale: l,
-      preheader: t.codeBody,
+      preheader: t.codeBody(p.player.spinsLeft),
       brand: null,
       hero: { eyebrow: esc(t.prizeEyebrow), title: esc(t.codeTitle), tone: "gold", badge: "★" },
-      body: [para(esc(t.codeBody)), codeTicket(esc(wheelStrings(l).yourCode), esc(p.player.code)), button(p.url, esc(t.codeCta), { variant: "gold" }), para(esc(t.codeNot), { muted: true, small: true, mt: 18 })].join(""),
+      body: [para(esc(t.codeBody(p.player.spinsLeft))), codeTicket(esc(wheelStrings(l).yourCode), esc(p.player.code)), button(p.url, esc(t.codeCta), { variant: "gold" }), para(esc(t.codeNot), { muted: true, small: true, mt: 18 })].join(""),
     }),
   };
 }

@@ -21,7 +21,7 @@ export default async function AdminLuckyWheelPage({ params }: { params: Promise<
     prisma.wheelPlayer.count({ where: { marketingOk: true, playedAt: { not: null } } }),
     prisma.wheelSpin.findMany({ where: { kind: "cash" }, orderBy: { createdAt: "desc" }, include: { player: { select: { email: true } } } }),
     board(),
-    prisma.wheelPlayer.findMany({ orderBy: { createdAt: "desc" }, take: 60, include: { spins: { orderBy: { createdAt: "desc" }, take: 1 } } }),
+    prisma.wheelPlayer.findMany({ orderBy: { createdAt: "desc" }, take: 60, include: { spins: { orderBy: { createdAt: "asc" } } } }),
     prisma.wheelPlayer.groupBy({ by: ["referredById", "ipHash"], where: { countedAt: { not: null }, referredById: { not: null } }, _count: { _all: true } }),
   ]);
   const won = Object.fromEntries(counts.map((c) => [c.prizeId, c._count._all]));
@@ -107,7 +107,7 @@ export default async function AdminLuckyWheelPage({ params }: { params: Promise<
                 <span className="min-w-0">
                   <span className="break-all font-semibold">{p.email}</span>
                   <span className="block text-sm text-ink-700">
-                    {day.format(p.createdAt)} · {p.spins[0] ? p.spins[0].name : L("chưa quay", "hasn't spun")}
+                    {day.format(p.createdAt)} · {p.spins.length ? p.spins.map((s) => s.name).join(", ") : L("chưa quay", "hasn't spun")}
                     {p.notCounted ? ` · ${L("không tính giới thiệu", "referral not counted")}` : ""}
                     {p.blocked ? ` · ${L("đã loại", "excluded")}` : ""}
                   </span>

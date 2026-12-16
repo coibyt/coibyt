@@ -6,14 +6,14 @@ import { WhatsAppIcon } from "@/components/owner-contact";
 import { useHydrated } from "@/components/academy/use-progress";
 import type { PublicWheel } from "@/lib/wheel/config";
 import type { PlayerState } from "@/lib/wheel/server";
-import { cardName, placeName, wheelStrings } from "@/lib/wheel/strings";
+import { cardName, placeName, wheelStrings, wheelTexts } from "@/lib/wheel/strings";
 
 const H2 = "text-xl font-extrabold text-ink-900 sm:text-2xl";
 const PILL = "inline-flex min-h-[46px] items-center justify-center gap-2 rounded-full px-5 text-sm font-bold transition hover:brightness-105";
 
 /** The person's own link, the friends it has brought, the study cards and the TOP 10. */
 export function WheelInvite({ wheel, locale, state, token, onState }: { wheel: PublicWheel; locale: string; state: PlayerState; token: string; onState: (s: PlayerState) => void }) {
-  const s = wheelStrings(locale);
+  const s = wheelTexts(locale, wheel);
   const hydrated = useHydrated();
   const canShare = hydrated && typeof navigator.share === "function";
   const [open, setOpen] = useState(state.friends > 0);

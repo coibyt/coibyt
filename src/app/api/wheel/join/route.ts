@@ -46,6 +46,7 @@ export async function POST(req: Request) {
           email,
           emailKey: key,
           locale,
+          spinsLeft: open.config.spins,
           token: randomBytes(24).toString("hex"),
           code: `VARA-${randomCode(6)}`,
           refCode: randomCode(6),

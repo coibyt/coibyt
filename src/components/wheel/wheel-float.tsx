@@ -13,6 +13,13 @@ import { wheelStrings } from "@/lib/wheel/strings";
 const HIDE = [/^\/(b|booking|auth|admin|business|account|loyalty|loyalty-lite|support|waitlist|invoice|invite|privacy|terms|vong-quay|qua|help|salon-check)(\/|$)/, /^\/academy\/khoa-hoc-cua-toi/];
 const DAY = 864e5;
 
+/** Opens it at the top: the browser scrolls to what it focuses. */
+const openDialog = (d: HTMLDialogElement | null) => {
+  if (!d || d.open) return;
+  d.showModal();
+  requestAnimationFrame(() => d.scrollTo(0, 0));
+};
+
 /** The gift button on public pages, and the wheel that opens by itself once: after a while, or when the visitor is about to leave. */
 export function WheelFloat({ wheel, locale }: { wheel: PublicWheel; locale: string }) {
   const s = wheelStrings(locale);
@@ -27,7 +34,7 @@ export function WheelFloat({ wheel, locale }: { wheel: PublicWheel; locale: stri
   const show = useCallback(() => {
     setOpen(true);
     writeWheel({ shownAt: Date.now() });
-    if (dialog.current && !dialog.current.open) dialog.current.showModal();
+    openDialog(dialog.current);
   }, []);
 
   const played = useCallback(() => {
@@ -64,9 +71,9 @@ function WheelDialog({ dialogRef, children, onClose, label }: { dialogRef: React
         if (e.target === e.currentTarget) e.currentTarget.close();
       }}
       aria-labelledby="wheel-title"
-      className="m-auto max-h-[calc(100dvh-20px)] w-[min(440px,calc(100vw-20px))] overflow-y-auto overscroll-contain rounded-[28px] bg-[#2f2544] p-0 backdrop:bg-[#120c1c]/80"
+      className="m-auto max-h-[calc(100dvh-20px)] w-[min(440px,calc(100vw-20px))] overflow-y-auto overscroll-contain rounded-[28px] bg-white p-0 backdrop:bg-[#120c1c]/80"
     >
-      <button type="button" onClick={() => dialogRef.current?.close()} aria-label={label} className="sticky top-3 z-10 float-right -mb-14 mr-3 mt-3 grid h-11 w-11 place-items-center rounded-full bg-white/15 text-white hover:bg-white/25">
+      <button type="button" onClick={() => dialogRef.current?.close()} aria-label={label} className="sticky top-3 z-20 float-right -mb-14 mr-3 mt-3 grid h-11 w-11 place-items-center rounded-full bg-[#1f182d]/80 text-white ring-1 ring-white/40 hover:bg-[#1f182d]">
         <X className="h-5 w-5" />
       </button>
       {children}
@@ -84,9 +91,9 @@ export function WheelPopupPreview({ wheel, locale, label }: { wheel: PublicWheel
         type="button"
         onClick={() => {
           setOpen(true);
-          dialog.current?.showModal();
+          openDialog(dialog.current);
         }}
-        className="mx-auto mb-6 flex min-h-[44px] items-center gap-2 rounded-full bg-white px-5 text-sm font-bold text-primary-700 ring-1 ring-primary-200"
+        className="mx-auto flex min-h-[44px] items-center gap-2 rounded-full bg-white px-5 text-sm font-bold text-primary-700 ring-1 ring-primary-200"
       >
         {label}
       </button>

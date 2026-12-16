@@ -1,4 +1,4 @@
-import { WHEEL_TEXTS, type TopPrize, type WheelTextKey, type WheelTexts } from "@/lib/wheel/config";
+import { WHEEL_TEXTS, canLose, type PrizeKind, type TopPrize, type WheelTextKey, type WheelTexts } from "@/lib/wheel/config";
 
 /** Texts of the lucky wheel and the invite page: Vietnamese, English, Finnish (others get English). */
 
@@ -34,6 +34,16 @@ const vi = {
   errClosed: "Chương trình chưa mở hoặc đã kết thúc.",
   errAny: "Chưa gửi được. Bạn thử lại giúp nhé.",
   ready: "Chúc bạn may mắn",
+  titleLuck: "Thử vận may của bạn",
+  shareLuck: "Mình tặng bạn một lượt quay may mắn của VaraaAi. Vào quay thử nhé:",
+  lost: "Chúc bạn may mắn lần sau",
+  lostBody: "Lần này chưa có quà.",
+  lostMore: "Lần này chưa có quà, nhưng bạn vẫn còn lượt quay.",
+  turns: (n: number) => `Bạn có ${n} lượt quay`,
+  left: (n: number) => `Bạn còn ${n} lượt quay`,
+  nextSpin: "Quay tiếp",
+  hub: "QUAY",
+  myPrizes: "Quà của bạn",
   againTitle: "Quay thêm lần nữa",
   againBody: "Lượt này chắc chắn có quà.",
   yourCode: "Mã may mắn",
@@ -84,10 +94,10 @@ const vi = {
   count: "Số bạn",
   rulesTitle: "Thể lệ và tỷ lệ trúng",
   odds: (p: string, o: string, stock: number | null) => `${p}: ${o}${stock === null ? "" : `, có ${stock} giải`}`,
-  rules: (from: string, to: string, n: number) => [
+  rules: (from: string, to: string, n: number, t: number) => [
     "Bên tổ chức: Moja Investors Oy (VaraaAi), mã số doanh nghiệp 3555331-8, Helsinki. Liên hệ: info@varaaai.com.",
     `Thời gian: từ ${dmy(from)} đến hết ${dmy(to)}, giờ Helsinki. Tham gia miễn phí, không cần mua gì.`,
-    "Mỗi người một lượt, bằng email của chính mình. Nếu máy đã dùng một email khác thì quay bằng link trong email. Ô “Quay thêm lần nữa” cho thêm đúng một lượt.",
+    `Mỗi người ${t === 1 ? "một" : t} lượt, bằng email của chính mình.${t === 1 ? "" : " Trúng lượt nào nhận quà lượt đó."} Nếu máy đã dùng một email khác thì quay bằng link trong email. Ô “Quay thêm lần nữa” cho thêm đúng một lượt.`,
     "Máy chủ chọn giải ngẫu nhiên theo tỷ lệ ở trên. Giải có số lượng mà đã hết thì phần tỷ lệ của nó chia cho các giải còn lại.",
     "Một lượt giới thiệu được tính khi bạn của bạn mở link, quay và xác nhận email. Không tính tự giới thiệu mình, và nhiều email trên cùng một máy chỉ tính một.",
     `Cứ ${n} lượt giới thiệu được tính thì có một thẻ học. Bằng số bạn thì ai đạt trước xếp trên.`,
@@ -95,7 +105,9 @@ const vi = {
     "Email của bạn chỉ dùng để tổ chức chương trình này, trừ khi bạn chọn nhận ưu đãi. Dữ liệu được xóa trong 6 tháng sau khi kết thúc.",
     "Chương trình không do Apple, Google, Meta hay Zalo tài trợ hoặc tổ chức.",
   ],
-  preview: "Bản xem thử, chỉ admin thấy. Vòng quay đang tắt với khách.",
+  preview: "Bản xem thử, chỉ admin thấy. Quay bao nhiêu lần cũng được, không lưu và không gửi email.",
+  previewCode: "Đây là mã mẫu. Mã thật chỉ có khi khách quay.",
+  previewAgain: "Thử lại từ đầu",
 };
 
 type S = typeof vi;
@@ -125,6 +137,16 @@ const en: S = {
   errClosed: "The campaign hasn't started yet or has ended.",
   errAny: "That didn't send. Please try again.",
   ready: "Good luck",
+  titleLuck: "Try your luck",
+  shareLuck: "Here's a lucky spin from me on VaraaAi. Give it a go:",
+  lost: "Better luck next time",
+  lostBody: "No prize this time.",
+  lostMore: "No prize this time, but you still have spins left.",
+  turns: (n) => (n === 1 ? "You have 1 spin" : `You have ${n} spins`),
+  left: (n) => (n === 1 ? "You have 1 spin left" : `You have ${n} spins left`),
+  nextSpin: "Spin again",
+  hub: "SPIN",
+  myPrizes: "Your prizes",
   againTitle: "Spin again",
   againBody: "This turn is sure to win.",
   yourCode: "Lucky code",
@@ -174,10 +196,10 @@ const en: S = {
   count: "Friends",
   rulesTitle: "Rules and odds",
   odds: (p, o, stock) => `${p}: ${o}${stock === null ? "" : `, ${stock} available`}`,
-  rules: (from, to, n) => [
+  rules: (from, to, n, t) => [
     "Organiser: Moja Investors Oy (VaraaAi), business ID 3555331-8, Helsinki. Contact: info@varaaai.com.",
     `Dates: ${dmy(from)} to the end of ${dmy(to)}, Helsinki time. Free to enter, no purchase needed.`,
-    "One turn per person, with your own email. If another email has been used on the device, you spin from a link in your email. The “Spin again” slice gives exactly one more turn.",
+    `${t === 1 ? "One turn" : `${t} turns`} per person, with your own email.${t === 1 ? "" : " You keep every prize you win."} If another email has been used on the device, you spin from a link in your email. The “Spin again” slice gives exactly one more turn.`,
     "Our server draws the prize at random with the odds above. When a limited prize has run out, its share goes to the prizes that are left.",
     "A referral counts when your friend opens your link, spins and confirms their email. Inviting yourself doesn't count, and several emails on one device count as one.",
     `Every ${n} counted referrals give one study card. With equal numbers, whoever got there first is placed higher.`,
@@ -185,7 +207,9 @@ const en: S = {
     "Your email is used only to run this campaign, unless you chose to get offers. The data is deleted within 6 months of the end.",
     "The campaign is not sponsored or run by Apple, Google, Meta or Zalo.",
   ],
-  preview: "Preview, only admins see this. The wheel is off for visitors.",
+  preview: "Preview, only admins see this. Spin as often as you like: nothing is saved or emailed.",
+  previewCode: "This is a sample code. Real codes come only when a visitor spins.",
+  previewAgain: "Start over",
 };
 
 const fi: S = {
@@ -213,6 +237,16 @@ const fi: S = {
   errClosed: "Kampanja ei ole vielä alkanut tai se on päättynyt.",
   errAny: "Lähetys ei onnistunut. Yritä uudelleen.",
   ready: "Onnea matkaan",
+  titleLuck: "Kokeile onneasi",
+  shareLuck: "Annan sinulle pyöräytyksen VaraaAi:n onnenpyörässä. Käy kokeilemassa:",
+  lost: "Parempi onni ensi kerralla",
+  lostBody: "Tällä kertaa ei tullut palkintoa.",
+  lostMore: "Tällä kertaa ei tullut palkintoa, mutta sinulla on vielä pyöräytyksiä.",
+  turns: (n) => (n === 1 ? "Sinulla on 1 pyöräytys" : `Sinulla on ${n} pyöräytystä`),
+  left: (n) => (n === 1 ? "Sinulla on 1 pyöräytys jäljellä" : `Sinulla on ${n} pyöräytystä jäljellä`),
+  nextSpin: "Pyöräytä lisää",
+  hub: "PYÖRÄYTÄ",
+  myPrizes: "Palkintosi",
   againTitle: "Pyöräytä uudelleen",
   againBody: "Tällä kerralla voitat varmasti.",
   yourCode: "Onnenkoodi",
@@ -262,10 +296,10 @@ const fi: S = {
   count: "Ystäviä",
   rulesTitle: "Säännöt ja voittomahdollisuudet",
   odds: (p, o, stock) => `${p}: ${o}${stock === null ? "" : `, jaossa ${stock} kpl`}`,
-  rules: (from, to, n) => [
+  rules: (from, to, n, t) => [
     "Järjestäjä: Moja Investors Oy (VaraaAi), Y-tunnus 3555331-8, Helsinki. Yhteys: info@varaaai.com.",
     `Aika: ${dmy(from)}–${dmy(to)} (viimeisen päivän loppuun), Helsingin aikaa. Osallistuminen on maksutonta eikä vaadi ostoa.`,
-    "Yksi pyöräytys henkilöä kohden omalla sähköpostilla. Jos laitteella on jo käytetty toista osoitetta, pyöräytys tehdään sähköpostissa olevasta linkistä. Lohko ”Pyöräytä uudelleen” antaa tasan yhden lisäkerran.",
+    `${t === 1 ? "Yksi pyöräytys" : `${t} pyöräytystä`} henkilöä kohden omalla sähköpostilla.${t === 1 ? "" : " Saat pitää kaikki voittamasi palkinnot."} Jos laitteella on jo käytetty toista osoitetta, pyöräytys tehdään sähköpostissa olevasta linkistä. Lohko ”Pyöräytä uudelleen” antaa tasan yhden lisäkerran.`,
     "Palvelimemme arpoo palkinnon satunnaisesti yllä olevilla todennäköisyyksillä. Kun rajattu palkinto on loppunut, sen osuus jakautuu jäljellä oleville palkinnoille.",
     "Suosittelu lasketaan, kun ystäväsi avaa linkkisi, pyöräyttää ja vahvistaa sähköpostinsa. Itsensä kutsumista ei lasketa, ja samalla laitteella käytetyt useat osoitteet lasketaan yhdeksi.",
     `Aina ${n} lasketusta suosittelusta saa yhden opiskelukortin. Tasatilanteessa ylemmäs sijoittuu se, joka ehti ensin.`,
@@ -273,17 +307,22 @@ const fi: S = {
     "Sähköpostiasi käytetään vain tämän kampanjan järjestämiseen, ellet valinnut tarjousten vastaanottamista. Tiedot poistetaan 6 kuukauden kuluessa kampanjan päättymisestä.",
     "Apple, Google, Meta tai Zalo ei sponsoroi eikä järjestä kampanjaa.",
   ],
-  preview: "Esikatselu, vain ylläpito näkee tämän. Onnenpyörä on pois päältä kävijöiltä.",
+  preview: "Esikatselu, vain ylläpito näkee tämän. Pyöräytä niin monta kertaa kuin haluat: mitään ei tallenneta eikä lähetetä.",
+  previewCode: "Tämä on mallikoodi. Oikean koodin saa vasta, kun kävijä pyöräyttää.",
+  previewAgain: "Aloita alusta",
 };
 
 export type WheelStrings = S;
 export const wheelStrings = (locale: string): S => (locale === "vi" ? vi : locale === "fi" ? fi : en);
 
-/** The built-in texts, with what the admin wrote in Admin › Vòng quay in their place. */
-export function wheelTexts(locale: string, texts: WheelTexts): S & { moreRules: string[] } {
+/** The built-in texts, with what the admin wrote in Admin › Vòng quay in their place.
+ * With a slice without a prize they no longer say that every spin wins. */
+export function wheelTexts(locale: string, { texts, prizes }: { texts: WheelTexts; prizes: { kind: PrizeKind; odds: number; on?: boolean }[] }): S & { moreRules: string[] } {
   const lang = locale === "vi" || locale === "fi" ? locale : "en";
+  const base = wheelStrings(locale);
+  const luck = canLose(prizes) ? { title: base.titleLuck, shareText: base.shareLuck, againBody: "" } : {};
   const own = Object.fromEntries((Object.keys(WHEEL_TEXTS) as WheelTextKey[]).flatMap((k) => (k !== "moreRules" && texts[k][lang] ? [[k, texts[k][lang]]] : [])));
-  return { ...wheelStrings(locale), ...own, moreRules: texts.moreRules[lang].split("\n").map((r) => r.trim()).filter(Boolean) };
+  return { ...base, ...luck, ...own, moreRules: texts.moreRules[lang].split("\n").map((r) => r.trim()).filter(Boolean) };
 }
 
 export const cardName = (s: S, c: TopPrize["card"]) => (c === "all" ? s.cardAll : c === "one" ? s.cardOne : "–");

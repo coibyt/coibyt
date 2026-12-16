@@ -3,6 +3,7 @@ import { prisma } from "@/lib/prisma";
 import { requireAdmin } from "@/lib/require-admin";
 import { sendMail } from "@/lib/mailer";
 import { cleanWheel, wheelProblem } from "@/lib/wheel/config";
+import { WHEEL_STYLE_IDS, wheelStyleId } from "@/lib/wheel/styles";
 import { wheelTopEmail } from "@/lib/wheel/emails";
 import { board, getWheel, rewardUrl, saveWheel, studyCard } from "@/lib/wheel/server";
 
@@ -16,12 +17,17 @@ export async function PUT(req: Request) {
   return NextResponse.json({ ok: true });
 }
 
-/** Admin: { action, id }: mark a cash prize as paid, block someone, remove a trial entry, or give a TOP prize. */
+/** Admin: { action, id }: choose the look (id = its name), mark a cash prize as paid, block someone, remove a trial entry, or give a TOP prize. */
 export async function POST(req: Request) {
   if (!(await requireAdmin())) return NextResponse.json({ error: "FORBIDDEN" }, { status: 403 });
   const { action, id } = (await req.json().catch(() => ({}))) as { action?: unknown; id?: unknown };
   if (typeof id !== "string") return NextResponse.json({ error: "INVALID" }, { status: 400 });
 
+  if (action === "style") {
+    if (!WHEEL_STYLE_IDS.some((s) => s === id)) return NextResponse.json({ error: "INVALID" }, { status: 400 });
+    await saveWheel({ ...(await getWheel(true)), style: wheelStyleId(id) });
+    return NextResponse.json({ ok: true });
+  }
   if (action === "paid") {
     await prisma.wheelSpin.updateMany({ where: { id, kind: "cash", paidAt: null }, data: { paidAt: new Date() } });
     return NextResponse.json({ ok: true });

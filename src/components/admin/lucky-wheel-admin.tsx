@@ -2,9 +2,11 @@
 
 import { useState } from "react";
 import { useRouter } from "@/i18n/navigation";
-import { PRIZE_KINDS, WHEEL_TEXTS, oddsTotal, pickPrize, wheelProblem, type Prize, type PrizeKind, type WheelConfig, type WheelTextKey } from "@/lib/wheel/config";
+import { WheelDisc } from "@/components/wheel/wheel-disc";
+import { DEFAULT_WHEEL, MAX_SPINS, PRIZE_KINDS, WHEEL_TEXTS, canLose, oddsTotal, pickPrize, wheelProblem, type Prize, type PrizeKind, type WheelConfig, type WheelTextKey } from "@/lib/wheel/config";
 import { NOTEBOOK, euros, type PaidConfig } from "@/lib/academy/paid";
-import { wheelStrings } from "@/lib/wheel/strings";
+import { wheelTexts } from "@/lib/wheel/strings";
+import { WHEEL_STYLE_IDS, wheelStyle } from "@/lib/wheel/styles";
 
 const IN = "mt-1 block min-h-[44px] w-full rounded-xl border border-ink-200 bg-white px-3 text-base text-ink-900";
 const LB = "block text-[13px] font-semibold text-ink-700";
@@ -20,7 +22,9 @@ const KIND: Record<PrizeKind, [string, string]> = {
   pro: ["Tháng Pro", "Pro months"],
   again: ["Quay thêm", "Spin again"],
   cash: ["Tiền mặt", "Cash"],
+  none: ["Không có quà", "No prize"],
 };
+const NO_VALUE: PrizeKind[] = ["course", "again", "none"];
 
 const TEXT_FIELDS: [WheelTextKey, string, string][] = [
   ["title", "Tiêu đề", "Title"],
@@ -84,14 +88,18 @@ export function WheelSettings({ initial, vi, won }: { initial: WheelConfig; vi: 
   const simulate = () => {
     const left = new Map(c.prizes.map((p) => [p.id, p.stock ?? Infinity]));
     const n = new Map<string, number>();
-    const draw = (again: boolean) => {
+    const draw = (again: boolean): boolean => {
       const p = pickPrize(c.prizes.filter((x) => x.on && x.odds > 0 && left.get(x.id)! > 0 && (again || x.kind !== "again")), Math.random());
-      if (!p) return;
+      if (!p) return again;
       left.set(p.id, left.get(p.id)! - 1);
       n.set(p.id, (n.get(p.id) ?? 0) + 1);
-      if (p.kind === "again" && again) draw(false);
+      return p.kind === "again" ? draw(false) : again;
     };
-    for (let i = 0; i < 1000; i++) draw(true);
+    for (let i = 0; i < 1000; i++) {
+      // "Spin again" comes once at most for one person.
+      let again = true;
+      for (let k = 0; k < c.spins; k++) again = draw(again);
+    }
     setSim({ rows: c.prizes.filter((p) => p.on).map((p) => [vi ? p.name.vi : p.name.en, n.get(p.id) ?? 0]), cash: c.prizes.reduce((t, p) => t + (p.kind === "cash" ? p.value * (n.get(p.id) ?? 0) : 0), 0) });
   };
 
@@ -106,13 +114,46 @@ export function WheelSettings({ initial, vi, won }: { initial: WheelConfig; vi: 
           <p className={`text-[15px] ${initial.on ? "text-emerald-900" : "text-[#d9cdee]"}`}>{initial.on ? L("Khách thấy hộp quà trong thời gian đã cài.", "Visitors see the gift button during the dates below.") : L("Khách chưa thấy gì. Chỉ admin chơi thử được.", "Visitors see nothing. Only admins can try it.")}</p>
         </div>
         <div className="flex flex-wrap gap-2">
-          <a href={vi ? "/vong-quay" : "/en/vong-quay"} target="_blank" rel="noopener noreferrer" className={PLAIN}>
+          <a href={vi ? "/vong-quay?thu" : "/en/vong-quay?thu"} target="_blank" rel="noopener noreferrer" className={PLAIN}>
             {L("Chơi thử", "Try it")}
           </a>
           <button type="button" disabled={busy || (!initial.on && !!problem)} onClick={() => void save(!initial.on)} className={initial.on ? PLAIN : `${BTN} bg-gradient-to-b from-[#f3e3bd] to-[#d9b977] text-[#2f2544]`}>
             {initial.on ? L("Tắt vòng quay", "Switch off") : L("Bật cho khách", "Switch on")}
           </button>
         </div>
+      </section>
+
+      <section className={CARD}>
+        <h2 className={H2}>{L("Mẫu vòng quay", "Look of the wheel")}</h2>
+        <p className="mt-1 text-[15px] text-ink-700">{L("Bấm chọn một mẫu rồi bấm Lưu cài đặt. Nút Chơi thử cho bạn quay thử từng mẫu bao nhiêu lần cũng được.", "Pick a look, then save. With Try it you can spin each look as often as you like.")}</p>
+        <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3">
+          {WHEEL_STYLE_IDS.map((id) => {
+            const t = wheelStyle(id);
+            const name = vi ? t.name.vi : t.name.en;
+            return (
+              <button key={id} type="button" aria-pressed={c.style === id} onClick={() => set("style", id)} className={`flex flex-col justify-start overflow-hidden rounded-2xl text-left ${c.style === id ? "outline outline-[3px] outline-offset-2 outline-primary-500" : "ring-1 ring-ink-100"}`}>
+                <span className="block w-full p-3" style={{ background: t.bg }}>
+                  <WheelDisc names={c.prizes.filter((p) => p.on && p.odds > 0).map((p) => p.name[vi ? "vi" : "en"])} label={name} theme={t.disc} hubText={vi ? "QUAY" : "SPIN"} />
+                </span>
+                <span className="block px-3 py-2.5 text-[15px] font-bold text-ink-900">
+                  {name}
+                  {initial.style === id && <span className="block text-[13px] font-semibold text-emerald-700">{L("Đang dùng", "In use")}</span>}
+                </span>
+              </button>
+            );
+          })}
+        </div>
+        <label className={`${LB} mt-5 max-w-xs`}>
+          {L("Mỗi khách được quay mấy lượt", "Turns for each visitor")}
+          <select value={c.spins} onChange={(e) => set("spins", Number(e.target.value))} className={IN}>
+            {Array.from({ length: MAX_SPINS }, (_, i) => (
+              <option key={i} value={i + 1}>
+                {i + 1}
+              </option>
+            ))}
+          </select>
+        </label>
+        <p className="mt-2 text-sm leading-relaxed text-ink-700">{L("Trúng lượt nào khách nhận quà lượt đó, nên nhiều lượt thì tốn nhiều giải hơn. Số lượt mới tính cho khách tham gia sau khi lưu.", "Visitors keep every prize they win, so more turns cost more prizes. A new number counts for people who join after you save.")}</p>
       </section>
 
       <section className={CARD}>
@@ -146,7 +187,7 @@ export function WheelSettings({ initial, vi, won }: { initial: WheelConfig; vi: 
                 </label>
                 <label className={LB}>
                   {p.kind === "coupon" ? L("Giảm mấy %", "Percent off") : p.kind === "pro" ? L("Mấy tháng", "Months") : p.kind === "cash" ? L("Số tiền €", "Amount €") : L("Giá trị", "Value")}
-                  <input type="number" min={0} value={p.kind === "course" || p.kind === "again" ? "" : p.value} disabled={p.kind === "course" || p.kind === "again"} onChange={(e) => prize(i, { value: num(e.target.value) })} className={`${IN} disabled:bg-ink-50`} />
+                  <input type="number" min={0} value={NO_VALUE.includes(p.kind) ? "" : p.value} disabled={NO_VALUE.includes(p.kind)} onChange={(e) => prize(i, { value: num(e.target.value) })} className={`${IN} disabled:bg-ink-50`} />
                 </label>
                 <label className={LB}>
                   {L("Tỷ lệ %", "Odds %")}
@@ -171,6 +212,15 @@ export function WheelSettings({ initial, vi, won }: { initial: WheelConfig; vi: 
             </li>
           ))}
         </ul>
+        {c.prizes.length < 12 && !c.prizes.some((p) => p.kind === "none") && (
+          <button
+            type="button"
+            onClick={() => setC((x) => ({ ...x, prizes: [...x.prizes, { id: `p${Date.now().toString(36)}`, kind: "none", name: { vi: "May mắn lần sau", en: "Next time", fi: "Ensi kerralla" }, odds: 0, stock: null, on: true, value: 0 }] }))}
+            className={`${PLAIN} mr-2 mt-4`}
+          >
+            {L("Thêm ô không có quà", "Add a slice without a prize")}
+          </button>
+        )}
         {c.prizes.length < 12 && (
           <button
             type="button"
@@ -180,11 +230,18 @@ export function WheelSettings({ initial, vi, won }: { initial: WheelConfig; vi: 
             {L("Thêm giải", "Add a prize")}
           </button>
         )}
+        {c.prizes.some((p) => p.kind === "none") && (
+          <p className="mt-3 rounded-2xl bg-[#fbf4e2] px-4 py-3 text-[15px] leading-relaxed text-ink-900">
+            {canLose(c.prizes)
+              ? L("Vòng quay có ô không có quà, nên câu “Quay là có quà” tự đổi thành “Thử vận may của bạn”. Nếu bạn đã tự viết tiêu đề hay lời giới thiệu, hãy xem lại để không hứa lượt nào cũng có quà.", "With a slice without a prize, “Every spin wins” becomes “Try your luck” by itself. If you wrote your own title or introduction, check that it doesn't promise a prize every time.")
+              : L("Ô không có quà đang ở 0% nên chưa hiện trên vòng quay. Ghi tỷ lệ cho ô đó và giảm ô khác để tổng vẫn là 100%.", "The slice without a prize is at 0%, so it isn't on the wheel yet. Give it odds and lower another so the total stays 100%.")}
+          </p>
+        )}
         <div className="mt-6 border-t border-ink-100 pt-5">
           <button type="button" onClick={simulate} className={PLAIN}>
-            {L("Quay thử 1.000 lượt", "Try 1,000 spins")}
+            {L("Thử với 1.000 khách", "Try with 1,000 visitors")}
           </button>
-          <p className="mt-2 text-sm text-ink-700">{L("Máy quay ngẫu nhiên theo số liệu đang nhập, không ghi vào đâu cả.", "A random trial with the numbers above. Nothing is saved.")}</p>
+          <p className="mt-2 text-sm text-ink-700">{L(`Máy quay ngẫu nhiên, mỗi khách ${c.spins} lượt, theo số liệu đang nhập. Không ghi vào đâu cả.`, `A random trial with the numbers above, ${c.spins} ${c.spins === 1 ? "turn" : "turns"} each. Nothing is saved.`)}</p>
           {sim && (
             <table className="mt-3 w-full max-w-md text-[15px] tabular-nums">
               <tbody>
@@ -216,7 +273,7 @@ export function WheelSettings({ initial, vi, won }: { initial: WheelConfig; vi: 
         </div>
         <div className="mt-4 space-y-3">
           {TEXT_FIELDS.map(([k, a, b]) => {
-            const built = k === "moreRules" ? "" : wheelStrings(lang)[k];
+            const built = k === "moreRules" ? "" : wheelTexts(lang, { texts: DEFAULT_WHEEL.texts, prizes: c.prizes })[k];
             const field = {
               value: c.texts[k][lang],
               maxLength: WHEEL_TEXTS[k],

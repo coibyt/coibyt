@@ -3,9 +3,11 @@
  * "luckyWheel"; everything starts switched off. No database code here, so the
  * admin form and the wheel itself can share it. */
 import { l3, type L3 } from "@/lib/academy/types";
+import { wheelStyleId, type WheelStyleId } from "@/lib/wheel/styles";
 
-export type PrizeKind = "coupon" | "course" | "pro" | "again" | "cash";
-export const PRIZE_KINDS: PrizeKind[] = ["coupon", "course", "pro", "again", "cash"];
+/** "none" is the slice without a prize ("better luck next time"). */
+export type PrizeKind = "coupon" | "course" | "pro" | "again" | "cash" | "none";
+export const PRIZE_KINDS: PrizeKind[] = ["coupon", "course", "pro", "again", "cash", "none"];
 
 export interface Prize {
   id: string;
@@ -36,6 +38,10 @@ const NO_TEXTS = Object.fromEntries(Object.keys(WHEEL_TEXTS).map((k) => [k, l3("
 
 export interface WheelConfig {
   on: boolean;
+  /** Which look the wheel and the prize card have. */
+  style: WheelStyleId;
+  /** Turns each person gets; every prize they win is theirs. */
+  spins: number;
   /** First and last day, Helsinki time (yyyy-mm-dd). */
   from: string;
   to: string;
@@ -56,8 +62,12 @@ export interface WheelConfig {
   texts: WheelTexts;
 }
 
+export const MAX_SPINS = 10;
+
 export const DEFAULT_WHEEL: WheelConfig = {
   on: false,
+  style: "royal",
+  spins: 1,
   from: "2027-01-01",
   to: "2027-01-31",
   finlandOnly: true,
@@ -131,6 +141,8 @@ export function cleanWheel(raw: unknown): WheelConfig {
     : d.top;
   return {
     on: bool(r.on, d.on),
+    style: wheelStyleId(r.style),
+    spins: int(r.spins, d.spins, 1, MAX_SPINS),
     from: date(r.from, d.from),
     to: date(r.to, d.to),
     finlandOnly: bool(r.finlandOnly, d.finlandOnly),
@@ -155,12 +167,15 @@ export type WheelProblem = "ODDS" | "NO_SAFE_PRIZE" | "DATES" | "VALUE";
 /** Why these settings can't be switched on yet, or null. */
 export function wheelProblem(c: WheelConfig): WheelProblem | null {
   if (Math.abs(oddsTotal(c) - 100) > 0.001) return "ODDS";
-  // Someone must always be able to win, also when the limited prizes are gone and after "spin again".
+  // Every turn must be able to stop somewhere, also when the limited prizes are gone and after "spin again".
   if (!c.prizes.some((p) => p.on && p.odds > 0 && p.stock === null && p.kind !== "again")) return "NO_SAFE_PRIZE";
   if (c.to < c.from) return "DATES";
   if (c.prizes.some((p) => p.on && p.value < 1 && (p.kind === "coupon" || p.kind === "pro" || p.kind === "cash"))) return "VALUE";
   return null;
 }
+
+/** The wheel has a slice without a prize, so it must not promise that every spin wins. */
+export const canLose = (prizes: { kind: PrizeKind; odds: number; on?: boolean }[]) => prizes.some((p) => p.kind === "none" && p.odds > 0 && p.on !== false);
 
 /** Today in Helsinki, yyyy-mm-dd. */
 export const helsinkiDay = (d = new Date()) => new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Helsinki" }).format(d);
@@ -168,7 +183,7 @@ export const helsinkiDay = (d = new Date()) => new Intl.DateTimeFormat("sv-SE", 
 export const wheelRunning = (c: WheelConfig, day = helsinkiDay()) => c.on && day >= c.from && day <= c.to;
 
 /** Picks one prize by its odds among those given. `roll` is 0…1. */
-export function pickPrize(prizes: Prize[], roll: number): Prize | null {
+export function pickPrize<P extends { odds: number }>(prizes: P[], roll: number): P | null {
   const total = prizes.reduce((n, p) => n + p.odds, 0);
   if (total <= 0) return null;
   let at = roll * total;
@@ -181,6 +196,8 @@ export function pickPrize(prizes: Prize[], roll: number): Prize | null {
 
 /** What the browser may know. */
 export interface PublicWheel {
+  style: WheelStyleId;
+  spins: number;
   from: string;
   to: string;
   finlandOnly: boolean;
@@ -189,17 +206,19 @@ export interface PublicWheel {
   showExit: boolean;
   exitSeconds: number;
   againDays: number;
-  prizes: { id: string; name: L3; odds: number; stock: number | null }[];
+  prizes: { id: string; kind: PrizeKind; name: L3; odds: number; stock: number | null }[];
   friendsPerCard: number;
   top: TopPrize[];
   texts: WheelTexts;
   /** New entries are taken today. */
   running: boolean;
-  /** An admin trying it out while it is switched off. */
+  /** An admin trying it out: any number of turns, nothing saved or sent. */
   preview: boolean;
 }
 
 export const publicWheel = (c: WheelConfig, preview: boolean): PublicWheel => ({
+  style: c.style,
+  spins: c.spins,
   from: c.from,
   to: c.to,
   finlandOnly: c.finlandOnly,
@@ -208,7 +227,7 @@ export const publicWheel = (c: WheelConfig, preview: boolean): PublicWheel => ({
   showExit: c.showExit,
   exitSeconds: c.exitSeconds,
   againDays: c.againDays,
-  prizes: c.prizes.filter((p) => p.on && p.odds > 0).map((p) => ({ id: p.id, name: p.name, odds: p.odds, stock: p.stock })),
+  prizes: c.prizes.filter((p) => p.on && p.odds > 0).map((p) => ({ id: p.id, kind: p.kind, name: p.name, odds: p.odds, stock: p.stock })),
   friendsPerCard: c.friendsPerCard,
   top: c.top,
   texts: c.texts,
