@@ -3,7 +3,7 @@ import type { CourseCode, CourseGrant } from "@prisma/client";
 import { auth } from "@/auth";
 import { prisma } from "@/lib/prisma";
 import { anyCourse, findLesson, lessonsOfCourse } from "@/lib/academy";
-import { ALL, NOTEBOOK, OFFER_IDS, cleanPaid, covers, discounted, euros, inNotebook, type PaidConfig } from "@/lib/academy/paid";
+import { ALL, NOTEBOOK, OFFER_IDS, cleanPaid, codeFits, covers, discounted, euros, inNotebook, type PaidConfig } from "@/lib/academy/paid";
 import { paidStrings } from "@/lib/academy/paid-strings";
 import { ensureAcademyTables } from "@/lib/academy/setup";
 import { pick } from "@/lib/academy/types";
@@ -157,11 +157,10 @@ export async function createCourseCheckout(p: { userId: string; email: string; c
   if (opens((await activeGrants(p.userId)).filter((g) => !g.expiresAt), p.courseId)) return { ok: false, error: "OWNED" };
   let amount = full;
   let codeId = "";
-  // A discount code is for one course, not for the bundle.
-  if (p.code && p.courseId !== ALL) {
+  if (p.code) {
     const found = await findCourseCode(p.code);
     if (!found.ok) return found;
-    if (found.code.percentOff >= 100) return { ok: false, error: "NOT_FOUND" };
+    if (found.code.percentOff >= 100 || !codeFits(found.code.courseId, p.courseId)) return { ok: false, error: "NOT_FOUND" };
     amount = discounted(full, found.code.percentOff);
     codeId = found.code.id;
   }

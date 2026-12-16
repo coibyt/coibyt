@@ -4,7 +4,7 @@ import { WheelPlay } from "@/components/wheel/wheel-play";
 import { WheelPopupPreview } from "@/components/wheel/wheel-float";
 import { publicWheel, wheelRunning } from "@/lib/wheel/config";
 import { getWheel } from "@/lib/wheel/server";
-import { wheelStrings } from "@/lib/wheel/strings";
+import { wheelTexts } from "@/lib/wheel/strings";
 import { requireAdmin } from "@/lib/require-admin";
 import { localizedUrl } from "@/lib/seo";
 
@@ -12,7 +12,7 @@ type Params = Promise<{ locale: string }>;
 
 export async function generateMetadata({ params }: { params: Params }): Promise<Metadata> {
   const { locale } = await params;
-  const s = wheelStrings(locale);
+  const s = wheelTexts(locale, (await getWheel()).texts);
   const title = `${s.wheelLabel} | VaraaAi`;
   return { title, description: s.intro, alternates: { canonical: localizedUrl(locale, "/vong-quay") }, robots: { index: false }, openGraph: { title, description: s.intro, siteName: "VaraaAi" } };
 }

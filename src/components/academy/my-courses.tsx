@@ -5,7 +5,7 @@ import Image from "next/image";
 import { Check } from "lucide-react";
 import { Link, useRouter } from "@/i18n/navigation";
 import { useAcademyProgress, useHydrated } from "@/components/academy/use-progress";
-import { NOTEBOOK, discounted, euros, inNotebook } from "@/lib/academy/paid";
+import { ALL, NOTEBOOK, codeFits, discounted, euros, inNotebook } from "@/lib/academy/paid";
 import { paidStrings } from "@/lib/academy/paid-strings";
 
 export interface MyCourse {
@@ -40,9 +40,13 @@ export function MyCourses({ courses, bundleCents, notebookCents, sell, locale, i
   const [buyError, setBuyError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
 
+  /** The first lesson not done yet. */
+  const nextOf = (lessons: string[]) => lessons.find((l) => !(hydrated && state.lessons[l]?.done)) ?? lessons[0];
   const mine = courses.filter((c) => c.grant);
   const open = courses.filter((c) => !c.grant);
   const off = found && found.percentOff < 100 ? found : null;
+  /** What this one costs with the code that was entered, or null when the code doesn't change it. */
+  const cut = (id: string, cents: number) => (off && codeFits(off.courseId, id) ? discounted(cents, off.percentOff) : null);
   // The six notebook courses are also sold and given as one set, while none of them is open yet.
   const notebook = courses.filter((c) => inNotebook(c.id));
   const set = notebook.length && notebook.every((c) => !c.grant) ? { id: NOTEBOOK, title: s.notebookSet, lessons: notebook.flatMap((c) => c.lessons), free: 0, cents: notebookCents } : null;
@@ -79,7 +83,7 @@ export function MyCourses({ courses, bundleCents, notebookCents, sell, locale, i
   const buy = async (courseId: string) => {
     setBuyError(null);
     if (!waiver) return setBuyError(s.errors.WAIVER);
-    const { data, error } = await send("/api/academy/checkout", { courseId, code: off && courseId !== "all" ? off.code : null, waiver, locale });
+    const { data, error } = await send("/api/academy/checkout", { courseId, code: off && codeFits(off.courseId, courseId) ? off.code : null, waiver, locale });
     if (error || !data?.url) return setBuyError(error ?? s.errors.ERROR);
     window.location.assign(data.url);
   };
@@ -96,7 +100,6 @@ export function MyCourses({ courses, bundleCents, notebookCents, sell, locale, i
         <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {mine.map((c) => {
             const done = hydrated ? c.lessons.filter((l) => state.lessons[l]?.done).length : 0;
-            const next = c.lessons.find((l) => !(hydrated && state.lessons[l]?.done)) ?? c.lessons[0];
             return (
               <li key={c.id} className="flex flex-col overflow-hidden rounded-3xl bg-white shadow-card ring-1 ring-ink-100">
                 <Image src={c.image} alt="" width={640} height={360} className="aspect-video w-full object-cover" />
@@ -109,7 +112,7 @@ export function MyCourses({ courses, bundleCents, notebookCents, sell, locale, i
                     <span className="block h-full bg-[#b08a3e]" style={{ width: `${c.lessons.length ? (done / c.lessons.length) * 100 : 0}%` }} />
                   </div>
                   <p className="mb-4 mt-2 text-sm text-ink-700">{s.progress(done, c.lessons.length)}</p>
-                  <Link href={`/academy/${next}`} className={`${BTN} mt-auto bg-primary-500 text-white`}>
+                  <Link href={`/academy/${nextOf(c.lessons)}`} className={`${BTN} mt-auto bg-primary-500 text-white`}>
                     {s.learn}
                   </Link>
                 </div>
@@ -134,7 +137,7 @@ export function MyCourses({ courses, bundleCents, notebookCents, sell, locale, i
             value={code}
             onChange={(e) => setCode(e.target.value.toUpperCase())}
             aria-label={s.codeLabel}
-            placeholder="QUA-XXXXXXXX"
+            placeholder="ABC-12345"
             autoComplete="off"
             maxLength={40}
             className="min-h-[48px] min-w-0 flex-1 rounded-2xl border border-primary-200 bg-white px-4 text-base font-bold tracking-wide"
@@ -185,8 +188,11 @@ export function MyCourses({ courses, bundleCents, notebookCents, sell, locale, i
                 <p className="text-[15px] text-[#d9cdee]">{s.buyBundleBody(euros(courses.reduce((n, c) => n + c.cents, 0), locale))}</p>
               </div>
               <div className="flex flex-wrap items-center gap-4">
-                <span className="text-3xl font-extrabold">{euros(bundleCents, locale)}</span>
-                <button type="button" disabled={busy} onClick={() => void buy("all")} className={`${BTN} ${GOLD}`}>
+                <span className="text-3xl font-extrabold">
+                  {cut(ALL, bundleCents) !== null && <s className="mr-2 text-lg font-semibold text-[#d9cdee]">{euros(bundleCents, locale)}</s>}
+                  {euros(cut(ALL, bundleCents) ?? bundleCents, locale)}
+                </span>
+                <button type="button" disabled={busy} onClick={() => void buy(ALL)} className={`${BTN} ${GOLD}`}>
                   {s.buyAll}
                 </button>
               </div>
@@ -200,11 +206,16 @@ export function MyCourses({ courses, bundleCents, notebookCents, sell, locale, i
                   <p className="text-sm text-ink-700">
                     {c.free ? `${s.lessons(c.lessons.length)}, ${s.freeFirst(c.free).toLowerCase()}` : s.buyBundleBody(euros(notebook.reduce((n, k) => n + k.cents, 0), locale))}
                   </p>
+                  {c.free > 0 && (
+                    <Link href={`/academy/${nextOf(c.lessons.slice(0, c.free))}`} aria-label={`${s.tryFree}: ${c.title}`} className="inline-flex min-h-[40px] items-center text-sm font-bold text-primary-700 underline underline-offset-4">
+                      {s.tryFree}
+                    </Link>
+                  )}
                 </div>
                 <div className="flex items-center gap-4">
                   <span className="whitespace-nowrap text-xl font-extrabold text-ink-900">
-                    {off && <s className="mr-2 text-base font-semibold text-ink-400">{euros(c.cents, locale)}</s>}
-                    {euros(off ? discounted(c.cents, off.percentOff) : c.cents, locale)}
+                    {cut(c.id, c.cents) !== null && <s className="mr-2 text-base font-semibold text-ink-400">{euros(c.cents, locale)}</s>}
+                    {euros(cut(c.id, c.cents) ?? c.cents, locale)}
                   </span>
                   <button type="button" disabled={busy} onClick={() => void buy(c.id)} className={`${BTN} bg-primary-500 text-white`}>
                     {c.id === NOTEBOOK ? s.buyAll : s.buy}

@@ -28,6 +28,12 @@ export interface TopPrize {
   card: "one" | "all" | "none";
 }
 
+/** Texts the admin can write over (owner, 2026-12-16). Empty in a language = the built-in text of that language. */
+export const WHEEL_TEXTS = { title: 80, intro: 300, email: 60, consent: 400, send: 40, who: 300, rulesTitle: 60, moreRules: 2000 } as const;
+export type WheelTextKey = keyof typeof WHEEL_TEXTS;
+export type WheelTexts = Record<WheelTextKey, L3>;
+const NO_TEXTS = Object.fromEntries(Object.keys(WHEEL_TEXTS).map((k) => [k, l3("", "", "")])) as WheelTexts;
+
 export interface WheelConfig {
   on: boolean;
   /** First and last day, Helsinki time (yyyy-mm-dd). */
@@ -47,6 +53,7 @@ export interface WheelConfig {
   /** A study card for every n friends. */
   friendsPerCard: number;
   top: TopPrize[];
+  texts: WheelTexts;
 }
 
 export const DEFAULT_WHEEL: WheelConfig = {
@@ -77,6 +84,7 @@ export const DEFAULT_WHEEL: WheelConfig = {
     { from: 3, to: 3, euros: 20, card: "all" },
     { from: 4, to: 10, euros: 10, card: "one" },
   ],
+  texts: NO_TEXTS,
 };
 
 const num = (v: unknown, fallback: number, min: number, max: number) => {
@@ -87,6 +95,16 @@ const int = (v: unknown, fallback: number, min: number, max: number) => Math.rou
 const bool = (v: unknown, fallback: boolean) => (typeof v === "boolean" ? v : fallback);
 const date = (v: unknown, fallback: string) => (typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v) && !Number.isNaN(Date.parse(v)) ? v : fallback);
 const text = (v: unknown) => (typeof v === "string" ? v.trim().slice(0, 60) : "");
+
+const cleanTexts = (raw: unknown) => {
+  const r = (raw && typeof raw === "object" ? raw : {}) as Partial<Record<WheelTextKey, Partial<L3>>>;
+  return Object.fromEntries(
+    (Object.entries(WHEEL_TEXTS) as [WheelTextKey, number][]).map(([k, max]) => {
+      const one = (v: unknown) => (typeof v === "string" ? v.trim().slice(0, max) : "");
+      return [k, l3(one(r[k]?.vi), one(r[k]?.en), one(r[k]?.fi))];
+    }),
+  ) as WheelTexts;
+};
 
 /** Any stored or posted value turned into complete, safe settings. */
 export function cleanWheel(raw: unknown): WheelConfig {
@@ -126,6 +144,7 @@ export function cleanWheel(raw: unknown): WheelConfig {
     inviteMinutes: int(r.inviteMinutes, d.inviteMinutes, 0, 1440),
     friendsPerCard: int(r.friendsPerCard, d.friendsPerCard, 1, 100),
     top,
+    texts: cleanTexts(r.texts),
   };
 }
 
@@ -173,6 +192,7 @@ export interface PublicWheel {
   prizes: { id: string; name: L3; odds: number; stock: number | null }[];
   friendsPerCard: number;
   top: TopPrize[];
+  texts: WheelTexts;
   /** New entries are taken today. */
   running: boolean;
   /** An admin trying it out while it is switched off. */
@@ -191,6 +211,7 @@ export const publicWheel = (c: WheelConfig, preview: boolean): PublicWheel => ({
   prizes: c.prizes.filter((p) => p.on && p.odds > 0).map((p) => ({ id: p.id, name: p.name, odds: p.odds, stock: p.stock })),
   friendsPerCard: c.friendsPerCard,
   top: c.top,
+  texts: c.texts,
   running: preview || wheelRunning(c),
   preview,
 });

@@ -212,8 +212,13 @@ export default async function CoursePage({ params }: { params: Params }) {
           {s.start}
         </Link>
         {paid && (
-          <Link href={`/academy/khoa-hoc-cua-toi?khoa=${d.course.id}`} className="mt-2 flex w-full items-center justify-center gap-2 rounded-2xl bg-primary-600 px-5 py-3 text-sm font-bold text-white transition hover:bg-primary-700">
-            {price ? ps.buy : ps.lockCode}
+          <Link href={`/academy/khoa-hoc-cua-toi?khoa=${d.course.id}${price ? "#mua" : ""}`} className="mt-2 flex w-full items-center justify-center gap-2 rounded-2xl bg-primary-600 px-5 py-3 text-sm font-bold text-white transition hover:bg-primary-700">
+            {price ? `${ps.buy}, ${paid.label}` : ps.lockCode}
+          </Link>
+        )}
+        {price && (
+          <Link href={`/academy/khoa-hoc-cua-toi?khoa=${d.course.id}`} className="mt-1 flex min-h-[44px] w-full items-center justify-center text-center text-sm font-bold text-primary-700 underline underline-offset-4">
+            {ps.lockCode}
           </Link>
         )}
         <a

@@ -5,7 +5,7 @@ import { WheelPlay } from "@/components/wheel/wheel-play";
 import { prisma } from "@/lib/prisma";
 import { publicWheel, wheelRunning } from "@/lib/wheel/config";
 import { getWheel } from "@/lib/wheel/server";
-import { wheelStrings } from "@/lib/wheel/strings";
+import { wheelStrings, wheelTexts } from "@/lib/wheel/strings";
 import { requireAdmin } from "@/lib/require-admin";
 import { localizedUrl } from "@/lib/seo";
 
@@ -18,8 +18,9 @@ const inviter = async (code: string) => {
 
 export async function generateMetadata({ params }: { params: Params }): Promise<Metadata> {
   const { locale, code } = await params;
-  const s = wheelStrings(locale);
-  const name = (await getWheel()).on ? (await inviter(code))?.displayName : null;
+  const config = await getWheel();
+  const s = wheelTexts(locale, config.texts);
+  const name = config.on ? (await inviter(code))?.displayName : null;
   const title = name ? s.friendTitle(name) : s.title;
   return { title: `${title} | VaraaAi`, description: s.intro, robots: { index: false }, openGraph: { title, description: s.intro, url: localizedUrl(locale, `/qua/${code}`), siteName: "VaraaAi" } };
 }

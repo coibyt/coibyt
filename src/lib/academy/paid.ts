@@ -56,6 +56,9 @@ export const OFFER_IDS = [...PAID_IDS, NOTEBOOK];
 /** Does having `owned` open `courseId`? */
 export const covers = (owned: string, courseId: string) => owned === ALL || owned === courseId || (owned === NOTEBOOK && inNotebook(courseId));
 
+/** May a discount code made for `codeCourse` be used on `courseId`? "any" = any course but not everything at once; "all" = that too. */
+export const codeFits = (codeCourse: string, courseId: string) => (codeCourse === "any" ? courseId !== ALL : covers(codeCourse, courseId));
+
 const int = (v: unknown, fallback: number, min: number, max: number) => {
   const n = Math.round(Number(v));
   return v != null && v !== "" && Number.isFinite(n) ? Math.min(max, Math.max(min, n)) : fallback;

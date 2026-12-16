@@ -1,4 +1,5 @@
-import { createHash, randomInt } from "node:crypto";
+import { createHash, createHmac, randomInt, timingSafeEqual } from "node:crypto";
+import { after } from "next/server";
 import type { WheelPlayer, WheelSpin } from "@prisma/client";
 import { prisma } from "@/lib/prisma";
 import { requireAdmin } from "@/lib/require-admin";
@@ -59,8 +60,21 @@ export const wheelLocale = (l: unknown) => (l === "vi" || l === "fi" ? l : "en")
 const path = (locale: string, p: string) => `${SITE_URL}${locale === "vi" ? "" : `/${locale}`}${p}`;
 /** The link a person shares. */
 export const inviteUrl = (p: Pick<WheelPlayer, "refCode" | "locale">) => path(p.locale, `/qua/${p.refCode}`);
-/** The person's own page. The key is after the #, so it never reaches logs or statistics. */
-export const playerUrl = (p: Pick<WheelPlayer, "token" | "locale">) => path(p.locale, `/vong-quay#k=${p.token}`);
+/** Only in links we email: shows that the person can read that mailbox. The browser that spun never gets it. */
+const mailProof = (token: string) => createHmac("sha256", process.env.APP_SECRET || process.env.AUTH_SECRET || "").update(`wheel-mail:${token}`).digest("hex").slice(0, 24);
+/** The person's own page, for emails. The key is after the #, so it never reaches logs or statistics. */
+export const playerUrl = (p: Pick<WheelPlayer, "token" | "locale">) => path(p.locale, `/vong-quay#k=${p.token}&m=${mailProof(p.token)}`);
+
+/** The person came from a link in their email: the address is theirs, and their spin now counts for the friend who invited them. */
+export async function confirmByMail(token: string, proof: string) {
+  const want = Buffer.from(mailProof(token));
+  const got = Buffer.from(proof);
+  if (want.length !== got.length || !timingSafeEqual(want, got)) return;
+  const first = await prisma.wheelPlayer.updateMany({ where: { token, blocked: false, confirmedAt: null }, data: { confirmedAt: new Date() } });
+  if (!first.count) return;
+  const player = await prisma.wheelPlayer.findUnique({ where: { token } });
+  if (player?.playedAt) await countReferral(player, await getWheel()).catch((err) => console.error("[wheel] referral", err));
+}
 export const unsubscribeUrl = (p: Pick<WheelPlayer, "token">) => `${SITE_URL}/api/wheel/unsubscribe?k=${p.token}`;
 /** Where a prize code is used. */
 export const rewardUrl = (locale: string, kind: string, code: string) => (kind === "pro" ? path(locale, "/business/dashboard/website") : path(locale, `/academy/khoa-hoc-cua-toi?ma=${encodeURIComponent(code)}`));
@@ -130,10 +144,15 @@ export async function spinWheel(token: string, config: WheelConfig): Promise<Spi
     const rewardCode = await rewardFor(prize, `spin:${player.id}:${player.spins.length}`);
     const [spin] = await prisma.$transaction([
       prisma.wheelSpin.create({ data: { playerId: player.id, prizeId: prize.id, kind: prize.kind, name: pick(prize.name, player.locale), valueCents: prize.kind === "cash" ? prize.value * 100 : 0, rewardCode } }),
-      prisma.wheelPlayer.update({ where: { id: player.id }, data: { playedAt: now, confirmedAt: player.confirmedAt ?? now, ...(again ? { spinsLeft: { increment: 1 } } : {}) } }),
+      prisma.wheelPlayer.update({ where: { id: player.id }, data: { playedAt: now, ...(again ? { spinsLeft: { increment: 1 } } : {}) } }),
     ]);
-    if (!player.spins.length) await countReferral(player, config).catch((err) => console.error("[wheel] referral", err));
-    if (!again) await sendMail({ to: player.email, ...wheelPrizeEmail({ player, spin, withCourses: prize.kind === "pro" && prize.value >= 12, url: playerUrl(player), rewardUrl: rewardCode ? rewardUrl(player.locale, prize.kind, rewardCode) : null }) }).catch((err) => console.error("[wheel] prize email", err));
+    // Without opening the email first, the spin counts for the friend once they do (confirmByMail).
+    if (!player.spins.length && player.confirmedAt) await countReferral(player, config).catch((err) => console.error("[wheel] referral", err));
+    if (!again) {
+      const mail = wheelPrizeEmail({ player, spin, withCourses: prize.kind === "pro" && prize.value >= 12, url: playerUrl(player), rewardUrl: rewardCode ? rewardUrl(player.locale, prize.kind, rewardCode) : null });
+      // The wheel doesn't wait for the email.
+      after(() => sendMail({ to: player.email, ...mail }).catch((err) => console.error("[wheel] prize email", err)));
+    }
     return { ok: true, spin, again };
   } catch (err) {
     console.error("[wheel] spin", err);
@@ -142,7 +161,7 @@ export async function spinWheel(token: string, config: WheelConfig): Promise<Spi
   }
 }
 
-/** Counts a person who has just confirmed their email and spun for the friend who invited them. */
+/** Counts a person who has confirmed their email and spun for the friend who invited them. */
 async function countReferral(player: WheelPlayer, config: WheelConfig) {
   if (!player.referredById) return;
   const friend = await prisma.wheelPlayer.findUnique({ where: { id: player.referredById } });
@@ -184,6 +203,8 @@ export interface PlayerState {
   inviteUrl: string;
   displayName: string | null;
   spinsLeft: number;
+  /** Invited by a friend, who gets the point when this person opens their email. */
+  confirmForFriend: boolean;
   prize: { id: string; kind: string; name: string; rewardCode: string | null; rewardUrl: string | null; /** The same code also opens all the courses. */ coursesUrl: string | null } | null;
   friends: number;
   rank: number | null;
@@ -209,6 +230,7 @@ export async function playerState(token: string): Promise<PlayerState | null> {
     inviteUrl: inviteUrl(p),
     displayName: p.displayName,
     spinsLeft: p.spinsLeft,
+    confirmForFriend: !!p.referredById && !p.confirmedAt,
     prize: spin && spin.kind !== "again" ? { id: spin.prizeId, kind: spin.kind, name: spin.name, rewardCode: spin.rewardCode, rewardUrl: spin.rewardCode ? rewardUrl(p.locale, spin.kind, spin.rewardCode) : null, coursesUrl: withCourses ? rewardUrl(p.locale, "course", spin.rewardCode!) : null } : null,
     friends: at < 0 ? 0 : rows[at].count,
     rank: at < 0 ? null : at + 1,

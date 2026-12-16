@@ -9,7 +9,7 @@ import { inFinland, readWheel, timeZone, writeWheel } from "@/components/wheel/s
 import { pick } from "@/lib/academy/types";
 import type { PublicWheel } from "@/lib/wheel/config";
 import type { PlayerState } from "@/lib/wheel/server";
-import { pct, wheelStrings } from "@/lib/wheel/strings";
+import { pct, wheelStrings, wheelTexts } from "@/lib/wheel/strings";
 
 type Step = "loading" | "form" | "sent" | "ready" | "done";
 const BIG =
@@ -18,7 +18,7 @@ const SECOND = "mt-3 flex min-h-[48px] w-full items-center justify-center rounde
 
 const post = (path: string, body: unknown) => fetch(path, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }).catch(() => null);
 
-/** The lucky wheel: email, code by email, spin, prize and invite link. Used in the pop-up and on /vong-quay and /qua/<code>. */
+/** The lucky wheel: email, spin at once, prize code on the screen (and by email) and invite link. Used in the pop-up and on /vong-quay and /qua/<code>. */
 export function WheelPlay({
   wheel,
   locale,
@@ -32,13 +32,14 @@ export function WheelPlay({
   friendName?: string | null;
   inPopup?: boolean;
 }) {
-  const s = wheelStrings(locale);
+  const s = wheelTexts(locale, wheel.texts);
   const [step, setStep] = useState<Step>(inPopup ? "form" : "loading");
   const [email, setEmail] = useState("");
   const [ok, setOk] = useState(false);
   const [trap, setTrap] = useState("");
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
+  const [played, setPlayed] = useState(false);
   const [again, setAgain] = useState(false);
   const [state, setState] = useState<PlayerState | null>(null);
   const token = useRef<string | null>(null);
@@ -50,7 +51,8 @@ export function WheelPlay({
   useEffect(() => {
     if (inPopup) return;
     const load = async () => {
-      const fromLink = new URLSearchParams(window.location.hash.slice(1)).get("k");
+      const link = new URLSearchParams(window.location.hash.slice(1));
+      const fromLink = link.get("k");
       if (fromLink) {
         // Remembered before anything else, so a reload while the page is loading doesn't lose it.
         writeWheel({ token: fromLink });
@@ -58,7 +60,7 @@ export function WheelPlay({
       }
       const key = fromLink ?? readWheel().token;
       if (!key) return setStep("form");
-      const res = await post("/api/wheel/me", { token: key });
+      const res = await post("/api/wheel/me", { token: key, proof: link.get("m") });
       if (!res?.ok) {
         if (fromLink) setError(s.badKey);
         if (res?.status === 404) writeWheel({ token: undefined });
@@ -87,20 +89,30 @@ export function WheelPlay({
     if (wheel.finlandOnly && !wheel.preview && !inFinland()) return setError(s.errRegion);
     setBusy(true);
     const res = await post("/api/wheel/join", { email, marketing: ok, website: trap, locale, ref: refCode, deviceId: visitorId(), tz: timeZone(), page: window.location.pathname });
+    const data = (await res?.json().catch(() => null)) as { token?: string; state?: PlayerState; played?: boolean; error?: string } | null;
     setBusy(false);
+    if (res?.ok && data?.token && data.state) {
+      writeWheel({ token: data.token, joined: true });
+      token.current = data.token;
+      setState(data.state);
+      setStep("ready");
+      return spin();
+    }
     if (res?.ok) {
       writeWheel({ joined: true });
+      setPlayed(!!data?.played);
       return setStep("sent");
     }
-    const code = ((await res?.json().catch(() => null)) as { error?: string } | null)?.error;
+    const code = data?.error;
     setError(code === "EMAIL" ? s.errEmail : code === "LIMIT" ? s.errLimit : code === "REGION" ? s.errRegion : code === "CLOSED" ? s.errClosed : s.errAny);
   };
 
   const spin = async () => {
     const g = turn.current;
-    if (busy || !token.current || !g) return;
+    if (!token.current || !g) return;
     setBusy(true);
     setError(null);
+    g.ownerSVGElement?.scrollIntoView({ behavior: "smooth", block: "center" });
     const res = await post("/api/wheel/spin", { token: token.current });
     const data = (await res?.json().catch(() => null)) as { prizeId?: string; again?: boolean; state?: PlayerState; error?: string } | null;
     if (!res?.ok || !data?.state) {
@@ -123,7 +135,9 @@ export function WheelPlay({
   const Title = inPopup ? "h2" : "h1";
   const heading =
     step === "sent"
-      ? s.sentTitle
+      ? played
+        ? s.playedTitle
+        : s.sentTitle
       : step === "ready"
         ? again
           ? s.againTitle
@@ -135,7 +149,7 @@ export function WheelPlay({
           : friendName
             ? s.friendTitle(friendName)
             : s.title;
-  const body = step === "sent" ? s.sentBody(email.trim()) : step === "ready" ? (again ? s.againBody : null) : step === "done" ? null : s.intro;
+  const body = step === "sent" ? (played ? s.playedBody : s.sentBody)(email.trim()) : step === "ready" ? (again ? s.againBody : null) : step === "done" ? null : s.intro;
 
   return (
     <div>
@@ -193,15 +207,13 @@ export function WheelPlay({
 
         {step === "ready" && state && (
           <>
-            <p className="mt-4 text-sm text-[#d9cdee]">{s.yourCode}</p>
-            <p className="text-2xl font-extrabold tracking-wide text-[#e8d3a6]">{state.code}</p>
-            <button type="button" onClick={spin} disabled={busy} className={`${BIG} mt-4`}>
+            <button type="button" onClick={() => void spin()} disabled={busy} className={`${BIG} mt-4`}>
               {busy ? s.spinning : s.spin}
             </button>
           </>
         )}
 
-        {step === "done" && state?.prize && <PrizeBox state={state} locale={locale} />}
+        {step === "done" && state?.prize && <PrizeBox state={state} locale={locale} inPopup={inPopup} />}
 
         <p role="alert" className="text-sm font-semibold text-[#ffc9d4] [&:not(:empty)]:mt-4">
           {error}
@@ -215,12 +227,13 @@ export function WheelPlay({
   );
 }
 
-function PrizeBox({ state, locale }: { state: PlayerState; locale: string }) {
+function PrizeBox({ state, locale, inPopup }: { state: PlayerState; locale: string; inPopup: boolean }) {
   const s = wheelStrings(locale);
   const prize = state.prize!;
   const [copied, setCopied] = useState(false);
   const text = prize.kind === "pro" && prize.coursesUrl ? s.prizeBody.proYear : s.prizeBody[prize.kind as keyof typeof s.prizeBody];
-  const toInvite = () => document.getElementById("moi-ban")?.scrollIntoView({ behavior: "smooth", block: "start" });
+  // The pop-up has no invite part; the person's own page does.
+  const toInvite = () => (inPopup ? window.location.assign(`${locale === "vi" ? "" : `/${locale}`}/vong-quay`) : document.getElementById("moi-ban")?.scrollIntoView({ behavior: "smooth", block: "start" }));
   return (
     <>
       <p className="mt-3 text-[15px] leading-relaxed text-[#d9cdee]">{text}</p>
@@ -241,6 +254,7 @@ function PrizeBox({ state, locale }: { state: PlayerState; locale: string }) {
           </button>
         </div>
       )}
+      <p className="mt-3 text-sm leading-relaxed text-[#d9cdee]">{state.confirmForFriend ? s.mailedFriend : s.mailed}</p>
       {prize.rewardUrl && (
         <a href={prize.rewardUrl} className={`${BIG} mt-5`}>
           {s.useCode}
@@ -259,7 +273,7 @@ function PrizeBox({ state, locale }: { state: PlayerState; locale: string }) {
 }
 
 function Rules({ wheel, locale }: { wheel: PublicWheel; locale: string }) {
-  const s = wheelStrings(locale);
+  const s = wheelTexts(locale, wheel.texts);
   const total = wheel.prizes.reduce((n, p) => n + p.odds, 0) || 1;
   return (
     <details className="mt-4 text-left text-sm leading-relaxed text-[#d9cdee]">
@@ -270,7 +284,7 @@ function Rules({ wheel, locale }: { wheel: PublicWheel; locale: string }) {
         ))}
       </ul>
       <ul className="mt-4 list-disc space-y-1.5 pl-5">
-        {s.rules(wheel.from, wheel.to, wheel.friendsPerCard).map((r) => (
+        {[...s.rules(wheel.from, wheel.to, wheel.friendsPerCard), ...s.moreRules].map((r) => (
           <li key={r}>{r}</li>
         ))}
       </ul>

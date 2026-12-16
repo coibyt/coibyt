@@ -2,8 +2,9 @@
 
 import { useState } from "react";
 import { useRouter } from "@/i18n/navigation";
-import { PRIZE_KINDS, oddsTotal, pickPrize, wheelProblem, type Prize, type PrizeKind, type WheelConfig } from "@/lib/wheel/config";
+import { PRIZE_KINDS, WHEEL_TEXTS, oddsTotal, pickPrize, wheelProblem, type Prize, type PrizeKind, type WheelConfig, type WheelTextKey } from "@/lib/wheel/config";
 import { NOTEBOOK, euros, type PaidConfig } from "@/lib/academy/paid";
+import { wheelStrings } from "@/lib/wheel/strings";
 
 const IN = "mt-1 block min-h-[44px] w-full rounded-xl border border-ink-200 bg-white px-3 text-base text-ink-900";
 const LB = "block text-[13px] font-semibold text-ink-700";
@@ -20,6 +21,17 @@ const KIND: Record<PrizeKind, [string, string]> = {
   again: ["Quay thêm", "Spin again"],
   cash: ["Tiền mặt", "Cash"],
 };
+
+const TEXT_FIELDS: [WheelTextKey, string, string][] = [
+  ["title", "Tiêu đề", "Title"],
+  ["intro", "Lời giới thiệu", "Introduction"],
+  ["email", "Chữ trên ô email", "Label of the email field"],
+  ["consent", "Câu bên ô đồng ý nhận ưu đãi", "Text next to the offers box"],
+  ["send", "Chữ trên nút", "Button"],
+  ["who", "Dòng điều kiện dưới nút", "Who can enter, under the button"],
+  ["rulesTitle", "Chữ của link thể lệ", "Rules link"],
+  ["moreRules", "Thêm điều khoản vào thể lệ (mỗi dòng một điều)", "More rules (one per line)"],
+];
 
 async function call(url: string, method: string, body: unknown) {
   const res = await fetch(url, { method, headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }).catch(() => null);
@@ -41,6 +53,7 @@ export function WheelSettings({ initial, vi, won }: { initial: WheelConfig; vi: 
   const L = (a: string, b: string) => (vi ? a : b);
   const router = useRouter();
   const [c, setC] = useState(initial);
+  const [lang, setLang] = useState<"vi" | "en" | "fi">(vi ? "vi" : "en");
   const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);
   const [busy, setBusy] = useState(false);
   const [sim, setSim] = useState<{ rows: [string, number][]; cash: number } | null>(null);
@@ -189,6 +202,45 @@ export function WheelSettings({ initial, vi, won }: { initial: WheelConfig; vi: 
             </table>
           )}
         </div>
+      </section>
+
+      <section className={CARD}>
+        <h2 className={H2}>{L("Chữ trên vòng quay", "Texts on the wheel")}</h2>
+        <p className="mt-1 text-[15px] text-ink-700">{L("Ô để trống thì dùng câu có sẵn, là chữ mờ trong ô.", "An empty box uses the built-in text, shown in grey.")}</p>
+        <div className="mt-4 flex gap-2">
+          {(["vi", "en", "fi"] as const).map((l) => (
+            <button key={l} type="button" aria-pressed={lang === l} onClick={() => setLang(l)} className={`${BTN} ${lang === l ? "bg-primary-500 text-white" : "bg-white text-primary-700 ring-1 ring-primary-200"}`}>
+              {{ vi: "Tiếng Việt", en: "English", fi: "Suomi" }[l]}
+            </button>
+          ))}
+        </div>
+        <div className="mt-4 space-y-3">
+          {TEXT_FIELDS.map(([k, a, b]) => {
+            const built = k === "moreRules" ? "" : wheelStrings(lang)[k];
+            const field = {
+              value: c.texts[k][lang],
+              maxLength: WHEEL_TEXTS[k],
+              placeholder: built,
+              onChange: (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => set("texts", { ...c.texts, [k]: { ...c.texts[k], [lang]: e.target.value } }),
+            };
+            return (
+              <div key={`${k}-${lang}`}>
+                <label className={LB}>
+                  {L(a, b)}
+                  {WHEEL_TEXTS[k] > 100 ? <textarea rows={k === "moreRules" ? 4 : 3} {...field} className={`${IN} py-2.5 leading-relaxed`} /> : <input {...field} className={IN} />}
+                </label>
+                {built && (
+                  <button type="button" onClick={() => set("texts", { ...c.texts, [k]: { ...c.texts[k], [lang]: c.texts[k][lang] ? "" : built } })} className="min-h-[40px] text-sm font-bold text-primary-700 underline underline-offset-4">
+                    {c.texts[k][lang] ? L("Về câu có sẵn", "Back to the built-in text") : L("Sửa từ câu có sẵn", "Edit the built-in text")}
+                  </button>
+                )}
+              </div>
+            );
+          })}
+        </div>
+        <p className="mt-3 text-sm leading-relaxed text-ink-700">
+          {L("Ô đồng ý phải nói rõ là nhận quảng cáo qua email và hủy được. Tên giải sửa ở phần Giải thưởng; ngày, tỷ lệ và bên tổ chức trong thể lệ tự lấy theo cài đặt.", "The offers box must say it is about offers by email and that people can stop. Prize names are edited under Prizes; the dates, odds and organiser in the rules follow the settings.")}
+        </p>
       </section>
 
       <section className={CARD}>
