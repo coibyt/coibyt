@@ -31,8 +31,10 @@ export type WebsiteTier = "PRO" | "FREE" | "LEGACY";
 /** The end of a salon's Pro time: its plan's, or for a new salon that has not
  * picked a website yet the trial from its first day. Null = from before the plan. */
 export function planEnd(b: { createdAt: Date; landingPage: { planUntil: Date | null } | null }): Date | null {
-  if (b.landingPage?.planUntil) return b.landingPage.planUntil;
-  return b.createdAt < PLAN_SINCE ? null : new Date(b.createdAt.getTime() + TRIAL_DAYS * 86400_000);
+  // Pro for good, also when the salon later picked a website template and got
+  // that trial's end date (owner, 2026-12-16).
+  if (b.createdAt < PLAN_SINCE) return null;
+  return b.landingPage?.planUntil ?? new Date(b.createdAt.getTime() + TRIAL_DAYS * 86400_000);
 }
 
 export function websiteTier(planUntil: Date | string | null | undefined, now = new Date()): WebsiteTier {

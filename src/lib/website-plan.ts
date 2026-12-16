@@ -74,14 +74,13 @@ async function ownerPlans(businessId: string) {
 /** The day Pro ends for this salon (the latest among the owner's branches), past or coming; null with no end. */
 export async function proUntil(businessId: string): Promise<Date | null> {
   const ends = (await ownerPlans(businessId)).map(planEnd);
-  if (!ends.length || ends[0] === null) return null;
-  return ends.reduce((a, b) => (b && (!a || b > a) ? b : a), null);
+  return ends.reduce((a, b) => (a && b ? (b > a ? b : a) : null), ends[0] ?? null);
 }
 
 /** The salon's plan. One Pro plan covers all the owner's branches, so the best one counts. */
 export async function businessWebsiteTier(businessId: string): Promise<WebsiteTier> {
   const tiers = (await ownerPlans(businessId)).map((b) => websiteTier(planEnd(b)));
-  return tiers.includes("PRO") ? "PRO" : tiers.includes("LEGACY") ? "LEGACY" : "FREE";
+  return tiers.includes("LEGACY") ? "LEGACY" : tiers.includes("PRO") ? "PRO" : "FREE";
 }
 
 /** Basic is one salon; more branches need Pro. Owners from before the plan add them as before. */

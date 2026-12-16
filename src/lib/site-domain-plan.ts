@@ -5,7 +5,7 @@ import { PLAN_SINCE } from "@/lib/website-plan-constants";
 
 /** An own domain is a paid Pro feature: it is connected and served only
  * while the website plan is paid (a Stripe payment or a gift code, not the
- * free trial), or for websites from before the plan (Pro for good). A plan
+ * free trial), or for salons from before the plan (Pro for good). A plan
  * paid for one branch covers the owner's others. */
 const PLAN = { createdAt: true, landingPage: { select: { planUntil: true, planCode: true } } } as const;
 export const DOMAIN_PLAN_SELECT = { ...PLAN, owner: { select: { businesses: { where: { isDemo: false }, select: PLAN } } } } as const;
@@ -15,7 +15,7 @@ export function domainPlanOk(business: Plan & { owner: { businesses: Plan[] } },
   const landing = business.landingPage;
   if (!landing) return false;
   const all = [business, ...business.owner.businesses];
-  if (!landing.planUntil && all.some((b) => b.createdAt < PLAN_SINCE)) return true;
+  if (all.some((b) => b.createdAt < PLAN_SINCE)) return true;
   return all.some(({ landingPage: l }) => !!l?.planUntil && l.planUntil > now && !!l.planCode);
 }
 
