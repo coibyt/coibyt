@@ -7,6 +7,9 @@ import { coursePageStrings } from "@/lib/academy/course-page-strings";
 import { academyStrings } from "@/lib/academy/strings";
 import { academyMainImage, academyTabOg, isAudience } from "@/lib/academy/og";
 import { AcademyShareLinks } from "@/components/academy/academy-share-links";
+import { getPaid, lockedCourse, paidLabels } from "@/lib/academy/access";
+import { paidText } from "@/lib/academy/paid";
+import { paidStrings } from "@/lib/academy/paid-strings";
 import { SITE, alternatesFor, jsonLd, localizedUrl } from "@/lib/seo";
 import { ArrowRight, BookOpen } from "lucide-react";
 import { Link } from "@/i18n/navigation";
@@ -19,11 +22,12 @@ type Search = Promise<{ tab?: string | string[] }>;
 
 export async function generateMetadata({ params, searchParams }: { params: Params; searchParams: Search }): Promise<Metadata> {
   const { locale } = await params;
-  const s = academyStrings(locale);
+  const paid = (await getPaid()).on;
+  const s = paid ? paidText(academyStrings(locale)) : academyStrings(locale);
   // A shared ?tab= link previews with that tab's own banner, title and text.
   const { tab } = await searchParams;
   if (isAudience(tab)) {
-    const og = academyTabOg(tab, locale);
+    const og = paid && tab !== "customer" ? paidText(academyTabOg(tab, locale)) : academyTabOg(tab, locale);
     return {
       title: og.title,
       description: og.description,
@@ -49,6 +53,8 @@ export default async function AcademyPage({ params }: { params: Params }) {
   const s = academyStrings(locale);
   const cs = coursePageStrings(locale);
   const courses = courseCards(locale);
+  const [config, paid] = await Promise.all([getPaid(), paidLabels(locale)]);
+  const cards = catalogue(locale).map((c) => (paid?.[c.id] ? paidText(c) : c));
   const live = liveLessons();
   const wikiLang = contentLocale(locale);
   const ws = wikiStrings(wikiLang);
@@ -57,8 +63,8 @@ export default async function AcademyPage({ params }: { params: Params }) {
   const list = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    name: s.metaTitle,
-    itemListElement: catalogue(locale).map((c, i) => ({ "@type": "ListItem", position: i + 1, url: localizedUrl(locale, `/academy/khoa-hoc/${c.slug}`), name: c.headline })),
+    name: paid ? paidText(s.metaTitle) : s.metaTitle,
+    itemListElement: cards.map((c, i) => ({ "@type": "ListItem", position: i + 1, url: localizedUrl(locale, `/academy/khoa-hoc/${c.slug}`), name: c.headline })),
     publisher: { "@type": "Organization", name: "VaraaAi", url: SITE },
   };
 
@@ -66,7 +72,7 @@ export default async function AcademyPage({ params }: { params: Params }) {
     <div className="overflow-x-clip bg-mist-50/60">
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(list)} />
       {/* Course catalogue first, like a course marketplace (owner, 2026-11-19); every card opens the course page. */}
-      <AcademyCatalogue courses={catalogue(locale)} locale={locale} lessons={live.length} seconds={live.reduce((a, l) => a + (l.video?.seconds ?? 0), 0)} />
+      <AcademyCatalogue paid={paid} myCourses={paid ? paidStrings(locale).title : null} freeLessons={live.filter((l) => !lockedCourse(config, l.slug)).length} courses={cards} locale={locale} lessons={live.length} seconds={live.reduce((a, l) => a + (l.video?.seconds ?? 0), 0)} />
 
       {/* The lessons written out as articles (owner, 2026-11-26). */}
       {wikiChapters.length > 0 && (
@@ -78,7 +84,7 @@ export default async function AcademyPage({ params }: { params: Params }) {
                   <BookOpen className="h-6 w-6 shrink-0 text-[#e8d3a6]" />
                   {ws.hubTitle}
                 </h2>
-                <p className="mt-2 text-sm leading-relaxed text-white/75 sm:text-base">{ws.hubLead}</p>
+                <p className="mt-2 text-sm leading-relaxed text-white/75 sm:text-base">{paid ? paidText(ws.hubLead) : ws.hubLead}</p>
               </div>
               <Link href="/wiki" className="inline-flex shrink-0 items-center gap-2 rounded-2xl bg-gradient-to-r from-[#f0d9a0] via-[#e8d3a6] to-[#c9a25a] px-5 py-3 text-sm font-extrabold text-primary-900 transition hover:brightness-105">
                 {ws.nav}

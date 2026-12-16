@@ -13,6 +13,7 @@ import { bookingProtectStrings } from "@/lib/booking-protect-strings";
 import { sendRebookReminders } from "@/lib/recurring";
 import { sendAcademyUpdates } from "@/lib/academy/notify";
 import { notifyClassWaitlists } from "@/lib/life/class-waitlist";
+import { sendWheelInvites } from "@/lib/wheel/server";
 
 const HOUR_MS = 60 * 60 * 1000;
 const MIN_MS = 60 * 1000;
@@ -249,5 +250,10 @@ export async function GET(req: Request) {
     console.error("[cron] notifyClassWaitlists", err);
     return 0;
   });
-  return NextResponse.json({ ok: true, classWaitlist, reminder24h, autoCancelled, reminder2h, reminder15min, reviewRequests, rebookReminders, campaigns, referrals, incomeReminders, weekScheduleAsks, telegramReminders, telegramSchedule, academyUpdates });
+  const wheelInvites = await sendWheelInvites(now).catch((err) => {
+    console.error("[cron] wheel invites", err);
+    return 0;
+  });
+
+  return NextResponse.json({ ok: true, wheelInvites, classWaitlist, reminder24h, autoCancelled, reminder2h, reminder15min, reviewRequests, rebookReminders, campaigns, referrals, incomeReminders, weekScheduleAsks, telegramReminders, telegramSchedule, academyUpdates });
 }

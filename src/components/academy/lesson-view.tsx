@@ -49,7 +49,8 @@ export interface LessonViewData {
 const GOLD = "bg-gradient-to-br from-[#f0d9a0] to-[#b08a3e]";
 const SPEEDS = [0.75, 1, 1.25, 1.5];
 
-export function LessonView({ lesson, locale }: { lesson: LessonViewData; locale: string }) {
+/** `locked` is shown in place of the video when the visitor does not have the paid course. */
+export function LessonView({ lesson, locale, locked }: { lesson: LessonViewData; locale: string; locked?: React.ReactNode }) {
   const s = academyStrings(locale);
   const cs = craftStrings(locale);
   const home = `/academy${lesson.audience === "customer" ? "" : `#${lesson.audience}`}`;
@@ -121,9 +122,15 @@ export function LessonView({ lesson, locale }: { lesson: LessonViewData; locale:
       </div>
 
       <div className="container -mt-24 max-w-5xl pb-20 sm:-mt-32">
-        <Player lesson={lesson} locale={locale} onComplete={complete} onQuiz={lesson.quiz.length ? toQuiz : null} celebrate={celebrate} />
-        <LessonActions lesson={lesson} locale={locale} />
-        <p className="mt-3 px-1 text-center text-xs text-ink-400 sm:text-sm">{s.subtitleNote}</p>
+        {locked ? (
+          locked
+        ) : (
+          <>
+            <Player lesson={lesson} locale={locale} onComplete={complete} onQuiz={lesson.quiz.length ? toQuiz : null} celebrate={celebrate} />
+            <LessonActions lesson={lesson} locale={locale} />
+            <p className="mt-3 px-1 text-center text-xs text-ink-400 sm:text-sm">{s.subtitleNote}</p>
+          </>
+        )}
 
         <div className="mt-8 grid gap-6 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]">
           <div className="min-w-0 space-y-6">

@@ -22,6 +22,9 @@ import {
 } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { coursePageData, coursePageSlugs } from "@/lib/academy";
+import { getPaid, paidLabels } from "@/lib/academy/access";
+import { paidText } from "@/lib/academy/paid";
+import { paidStrings } from "@/lib/academy/paid-strings";
 import { coursePageStrings } from "@/lib/academy/course-page-strings";
 import { fmtDuration } from "@/lib/academy/progress";
 import { pick, type Audience } from "@/lib/academy/types";
@@ -44,14 +47,16 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   const { locale, course } = await params;
   const d = coursePageData(course, locale);
   if (!d) return {};
-  const title = pick(d.seo.metaTitle, locale);
-  const description = metaDescription(pick(d.seo.metaDescription, locale), 160);
+  const paid = !!(await paidLabels(locale))?.[d.course.id];
+  const seo = paid ? paidText(d.seo) : d.seo;
+  const title = pick(seo.metaTitle, locale);
+  const description = metaDescription(pick(seo.metaDescription, locale), 160);
   const path = `/academy/khoa-hoc/${d.seo.slug}`;
-  const og = { url: absoluteUrl(d.og)!, width: 1200, height: 630, alt: pick(d.seo.headline, locale) };
+  const og = { url: absoluteUrl(d.og)!, width: 1200, height: 630, alt: pick(seo.headline, locale) };
   return {
     title: { absolute: title },
     description,
-    keywords: d.seo.keywords,
+    keywords: seo.keywords,
     alternates: alternatesFor(path, locale),
     openGraph: { title, description, url: localizedUrl(locale, path), siteName: "VaraaAi", type: "website", images: [og] },
     twitter: { card: "summary_large_image", title, description, images: [og.url] },
@@ -80,7 +85,14 @@ export default async function CoursePage({ params }: { params: Params }) {
   if (!d) notFound();
   const s = coursePageStrings(locale);
   const as = accountStrings(locale);
-  const seo = d.seo;
+  // Once courses are sold, the part after the free lessons is locked and the texts stop saying it is all free.
+  const [labels, paidConfig] = await Promise.all([paidLabels(locale), getPaid()]);
+  const paid = labels?.[d.course.id] ?? null;
+  const price = paid && paidConfig.sell ? paidConfig.courses.find((c) => c.id === d.course.id)!.cents / 100 : null;
+  const ps = paidStrings(locale);
+  const order = d.topics.flatMap((t) => t.lessons.map((l) => l.slug));
+  const closed = (slug: string) => !!paid && order.indexOf(slug) >= paid.free;
+  const seo = paid ? paidText(d.seo) : d.seo;
   const rated = await courseReviews(d.course.id);
   const { summary } = rated;
   const headline = pick(seo.headline, locale);
@@ -101,11 +113,11 @@ export default async function CoursePage({ params }: { params: Params }) {
     url: localizedUrl(locale, path),
     image: [absoluteUrl(d.image)],
     inLanguage: courseLang,
-    isAccessibleForFree: true,
+    isAccessibleForFree: !paid,
     educationalLevel: pick(seo.level, locale),
     keywords: seo.keywords.join(", "),
     provider: { "@type": "Organization", name: "VaraaAi Academy", url: SITE, sameAs: SITE },
-    offers: [{ "@type": "Offer", category: "Free", price: 0, priceCurrency: "EUR", availability: "https://schema.org/InStock", url: localizedUrl(locale, path) }],
+    offers: [{ "@type": "Offer", category: paid ? "Partially Free" : "Free", price: price ?? 0, priceCurrency: "EUR", availability: "https://schema.org/InStock", url: localizedUrl(locale, path) }],
     hasCourseInstance: [
       {
         "@type": "CourseInstance",
@@ -189,9 +201,9 @@ export default async function CoursePage({ params }: { params: Params }) {
       )}
       <div className="p-5 sm:p-6">
         <p className="flex items-baseline gap-2">
-          <span className="text-3xl font-extrabold text-emerald-600">{s.free}</span>
+          <span className={`font-extrabold text-emerald-600 ${paid && !price ? "text-2xl" : "text-3xl"}`}>{paid?.label ?? s.free}</span>
         </p>
-        <p className="mt-1 text-sm text-ink-500">{s.freeNote}</p>
+        <p className="mt-1 text-sm text-ink-500">{paid ? (price ? `${ps.freeFirst(paid.free)}. ${ps.onceNote}` : ps.lockCode) : s.freeNote}</p>
         <Link
           href={startHref}
           className={`mt-4 flex w-full items-center justify-center gap-2 rounded-2xl ${GOLD} px-5 py-3.5 text-base font-extrabold text-primary-900 shadow-card transition hover:brightness-105`}
@@ -199,6 +211,11 @@ export default async function CoursePage({ params }: { params: Params }) {
           <PlayCircle className="h-5 w-5" />
           {s.start}
         </Link>
+        {paid && (
+          <Link href={`/academy/khoa-hoc-cua-toi?khoa=${d.course.id}`} className="mt-2 flex w-full items-center justify-center gap-2 rounded-2xl bg-primary-600 px-5 py-3 text-sm font-bold text-white transition hover:bg-primary-700">
+            {price ? ps.buy : ps.lockCode}
+          </Link>
+        )}
         <a
           href="#noi-dung"
           className="mt-2 flex w-full items-center justify-center gap-2 rounded-2xl bg-primary-50 px-5 py-3 text-sm font-bold text-primary-800 ring-1 ring-primary-100 transition hover:bg-primary-100"
@@ -259,7 +276,7 @@ export default async function CoursePage({ params }: { params: Params }) {
             <h1 className="mt-4 text-3xl font-extrabold leading-tight tracking-tight sm:text-5xl">{headline}</h1>
             <p className="mt-4 text-base leading-relaxed text-white/80 sm:text-lg">{pick(seo.tagline, locale)}</p>
             <ul className="mt-6 flex flex-wrap gap-2 text-sm font-semibold">
-              <li className="rounded-full bg-emerald-500/90 px-3 py-1 text-white">{s.free}</li>
+              <li className="rounded-full bg-emerald-500/90 px-3 py-1 text-white">{paid ? ps.freeFirst(paid.free) : s.free}</li>
               {summary.count > 0 && (
                 <li>
                   <a href="#danh-gia" className="flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1 ring-1 ring-[#e8d3a6]/40 hover:bg-white/15">
@@ -354,7 +371,7 @@ export default async function CoursePage({ params }: { params: Params }) {
                       <li key={l.slug}>
                         {l.live ? (
                           <Link href={`/academy/${l.slug}`} className="flex items-center gap-3 px-4 py-3 transition hover:bg-primary-50/50">
-                            <PlayCircle className="h-5 w-5 shrink-0 text-primary-600" />
+                            {closed(l.slug) ? <Lock className="h-5 w-5 shrink-0 text-[#b08a3e]" /> : <PlayCircle className="h-5 w-5 shrink-0 text-primary-600" />}
                             <span className="min-w-0 flex-1">
                               <span className="block text-sm font-semibold text-ink-900 sm:text-[15px]">{l.title}</span>
                               {l.style && (
@@ -399,7 +416,7 @@ export default async function CoursePage({ params }: { params: Params }) {
               </span>
               <div className="min-w-0">
                 <h2 className="text-xl font-extrabold tracking-tight sm:text-2xl">{s.aboutUsTitle}</h2>
-                <p className="mt-2 text-sm leading-relaxed text-white/80 sm:text-base">{s.aboutUs}</p>
+                <p className="mt-2 text-sm leading-relaxed text-white/80 sm:text-base">{labels ? paidText(s.aboutUs) : s.aboutUs}</p>
                 <ul className="mt-4 space-y-2 text-sm">
                   {s.aboutUsPoints.map((p) => (
                     <li key={p} className="flex items-start gap-2">
@@ -476,12 +493,12 @@ export default async function CoursePage({ params }: { params: Params }) {
                     </span>
                     <span className="block p-4">
                       <span className="text-xs font-bold uppercase tracking-wider text-[#b08a3e]">{trackName[c.audience]}</span>
-                      <span className="mt-1 line-clamp-2 block font-extrabold text-ink-900">{c.name}</span>
+                      <span className="mt-1 line-clamp-2 block font-extrabold text-ink-900">{labels?.[c.id] ? paidText(c.name) : c.name}</span>
                       <span className="mt-2 flex items-center justify-between text-xs font-semibold text-ink-400">
                         <span>
                           {s.lessons(c.live)} · {longDuration(c.seconds, locale)}
                         </span>
-                        <span className="text-emerald-600">{s.free}</span>
+                        <span className="text-emerald-600">{labels?.[c.id]?.label ?? s.free}</span>
                       </span>
                     </span>
                   </Link>

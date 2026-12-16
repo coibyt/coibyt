@@ -2,6 +2,8 @@ import Image from "next/image";
 import { ArrowRight, Clock, Globe, GraduationCap, PlayCircle } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { catalogue, liveLessons } from "@/lib/academy";
+import { getPaid } from "@/lib/academy/access";
+import { paidText } from "@/lib/academy/paid";
 
 const TEXT = {
   vi: {
@@ -46,8 +48,9 @@ const TILE_IDS = ["p-nail", "p-lash", "p-hair", "p-spa"] as const;
 
 /** Home page banner for the Academy (owner, 2026-11-25): a premium dark card with
  * the course numbers, four craft course pictures and a link to /academy. */
-export function AcademyHomeBanner({ locale }: { locale: string }) {
-  const s = TEXT[locale as keyof typeof TEXT] ?? TEXT.en;
+export async function AcademyHomeBanner({ locale }: { locale: string }) {
+  const text = TEXT[locale as keyof typeof TEXT] ?? TEXT.en;
+  const s = (await getPaid()).on ? paidText(text) : text;
   const courses = catalogue(locale);
   const live = liveLessons();
   const hours = Math.max(1, Math.round(live.reduce((a, l) => a + (l.video?.seconds ?? 0), 0) / 3600));

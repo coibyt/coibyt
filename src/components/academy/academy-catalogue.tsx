@@ -5,6 +5,7 @@ import Image from "next/image";
 import { ArrowRight, ChevronLeft, ChevronRight, Clock, Eye, GraduationCap, PlayCircle, Scissors, Search, ShieldCheck, Sparkles, Store, User, Flower2, Globe } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import type { CatalogueCourse } from "@/lib/academy";
+import { paidText } from "@/lib/academy/paid";
 import { coursePageStrings } from "@/lib/academy/course-page-strings";
 import type { Audience } from "@/lib/academy/types";
 
@@ -22,11 +23,13 @@ function longDuration(seconds: number, locale: string) {
 const fold = (t: string) => t.normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/đ/gi, "d").toLowerCase();
 
 type Lang = "all" | "vi" | "en";
+/** Course id → its price or "first 12 lessons free"; null while every lesson is free. */
+type PaidLabels = Record<string, { label: string }> | null;
 
 /** The Academy front page as a course catalogue (owner, 2026-11-19): search,
  * a featured slider, the course groups and the courses in English. Every
  * card opens the course's own page (/academy/khoa-hoc/<slug>). */
-export function AcademyCatalogue({ courses, locale, lessons, seconds }: { courses: CatalogueCourse[]; locale: string; lessons: number; seconds: number }) {
+export function AcademyCatalogue({ courses, locale, lessons, seconds, paid, freeLessons, myCourses }: { myCourses: string | null; courses: CatalogueCourse[]; locale: string; lessons: number; seconds: number; paid: PaidLabels; freeLessons: number }) {
   const s = coursePageStrings(locale);
   const [q, setQ] = useState("");
   const [lang, setLang] = useState<Lang>("all");
@@ -78,7 +81,7 @@ export function AcademyCatalogue({ courses, locale, lessons, seconds }: { course
               <GraduationCap className="h-8 w-8 shrink-0 text-[#e8d3a6] sm:h-11 sm:w-11" />
               {s.catHeroTitle}
             </h1>
-            <p className="mt-3 text-sm text-white/75 sm:text-lg">{s.catHeroBody}</p>
+            <p className="mt-3 text-sm text-white/75 sm:text-lg">{paid ? paidText(s.catHeroBody) : s.catHeroBody}</p>
             <label className="relative mx-auto mt-6 flex max-w-2xl items-center">
               <Search className="pointer-events-none absolute left-4 h-5 w-5 text-ink-400" />
               <input
@@ -109,12 +112,18 @@ export function AcademyCatalogue({ courses, locale, lessons, seconds }: { course
                 {s.trackCustomer}
               </a>
             </div>
+            {myCourses && (
+              <Link href="/academy/khoa-hoc-cua-toi" className={`mt-5 inline-flex min-h-[44px] items-center gap-2 rounded-full ${GOLD} px-6 text-sm font-extrabold text-primary-900`}>
+                {myCourses}
+                <ArrowRight className="h-4 w-4" />
+              </Link>
+            )}
           </div>
         </div>
       </section>
 
       <div className="container pt-8">
-        <Featured courses={courses} locale={locale} />
+        <Featured courses={courses} locale={locale} paid={paid} />
 
         {/* the academy in numbers (real counts) */}
         <ul className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
@@ -122,7 +131,7 @@ export function AcademyCatalogue({ courses, locale, lessons, seconds }: { course
             [String(courses.length), s.catStatsCourses],
             [String(lessons), s.catStatsLessons],
             [String(Math.round(seconds / 3600)), s.catStatsHours],
-            ["100%", s.catStatsFree],
+            [paid ? String(freeLessons) : "100%", s.catStatsFree],
           ].map(([n, label]) => (
             <li key={label} className="rounded-2xl bg-white px-4 py-3 text-center shadow-card ring-1 ring-ink-100">
               <span className="block text-2xl font-extrabold tabular-nums text-primary-900">{n}</span>
@@ -165,7 +174,7 @@ export function AcademyCatalogue({ courses, locale, lessons, seconds }: { course
                 <ul className="-mx-4 mt-5 flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-px-4 px-4 pb-3 [scrollbar-width:none] sm:mx-0 sm:grid sm:snap-none sm:grid-cols-2 sm:gap-5 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-3 xl:grid-cols-4 [&::-webkit-scrollbar]:hidden">
                   {g.list.map((c) => (
                     <li key={g.id + c.id} className="w-[80%] max-w-[320px] shrink-0 snap-start sm:w-auto sm:max-w-none">
-                      <CourseCardView c={c} locale={locale} trackName={track[c.audience]} english={!!g.enLink} />
+                      <CourseCardView paid={paid} c={c} locale={locale} trackName={track[c.audience]} english={!!g.enLink} />
                     </li>
                   ))}
                 </ul>
@@ -177,7 +186,7 @@ export function AcademyCatalogue({ courses, locale, lessons, seconds }: { course
   );
 }
 
-function CourseCardView({ c, locale, trackName, english }: { c: CatalogueCourse; locale: string; trackName: string; english: boolean }) {
+function CourseCardView({ c, locale, trackName, english, paid }: { paid: PaidLabels; c: CatalogueCourse; locale: string; trackName: string; english: boolean }) {
   const s = coursePageStrings(english ? "en" : locale);
   const lang = english ? "en" : locale;
   const seconds = english ? c.secondsEn : c.seconds;
@@ -214,7 +223,7 @@ function CourseCardView({ c, locale, trackName, english }: { c: CatalogueCourse;
         </span>
         {c.live < c.total && !english && <span className="mt-1.5 text-[11px] font-semibold text-[#b08a3e]">{s.catMore}</span>}
         <span className="mt-auto flex items-center justify-between pt-3">
-          <span className="text-lg font-extrabold text-emerald-600">{s.free}</span>
+          <span className="text-lg font-extrabold text-emerald-600">{paid?.[c.id]?.label ?? s.free}</span>
           <span className="inline-flex items-center gap-1 text-sm font-bold text-primary-700 group-hover:text-primary-900">
             {s.catView}
             <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" />
@@ -226,7 +235,7 @@ function CourseCardView({ c, locale, trackName, english }: { c: CatalogueCourse;
 }
 
 /** Big rotating banner of the trade courses and the first owner course. */
-function Featured({ courses, locale }: { courses: CatalogueCourse[]; locale: string }) {
+function Featured({ courses, locale, paid }: { courses: CatalogueCourse[]; locale: string; paid: PaidLabels }) {
   const s = coursePageStrings(locale);
   const slides = useMemo(() => {
     const order = ["p-nail", "p-lash", "p-hair", "p-spa", "o-start", "p-safety"];
@@ -267,7 +276,7 @@ function Featured({ courses, locale }: { courses: CatalogueCourse[]; locale: str
                   <ArrowRight className="h-4 w-4" />
                 </Link>
                 <span className="text-sm font-semibold text-white/75">
-                  {s.lessons(c.live)} · {longDuration(c.seconds, locale)} · <span className="text-emerald-300">{s.free}</span>
+                  {s.lessons(c.live)} · {longDuration(c.seconds, locale)} · <span className="text-emerald-300">{paid?.[c.id]?.label ?? s.free}</span>
                 </span>
               </span>
             </div>

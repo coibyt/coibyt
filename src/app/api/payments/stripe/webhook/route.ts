@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { verifyStripeWebhook } from "@/lib/payments/stripe";
 import { markBookingPaid, sendBookingConfirmationEmail } from "@/lib/booking-service";
 import { activatePaidPlan } from "@/lib/website-plan-checkout";
+import { activatePaidCourse } from "@/lib/academy/access";
 import type Stripe from "stripe";
 
 export async function POST(req: Request) {
@@ -29,6 +30,10 @@ export async function POST(req: Request) {
     // Website plan paid by card (src/lib/website-plan-checkout.ts).
     if (session.metadata?.kind === "website_plan") {
       await activatePaidPlan(session.id).catch((err) => console.error("[stripe webhook] website plan", err));
+    }
+    // An Academy course paid by card (src/lib/academy/access.ts).
+    if (session.metadata?.kind === "academy_course") {
+      await activatePaidCourse(session.id).catch((err) => console.error("[stripe webhook] academy course", err));
     }
   }
 

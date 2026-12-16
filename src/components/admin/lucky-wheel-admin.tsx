@@ -1,0 +1,433 @@
+"use client";
+
+import { useState } from "react";
+import { useRouter } from "@/i18n/navigation";
+import { PRIZE_KINDS, oddsTotal, pickPrize, wheelProblem, type Prize, type PrizeKind, type WheelConfig } from "@/lib/wheel/config";
+import { euros, type PaidConfig } from "@/lib/academy/paid";
+
+const IN = "mt-1 block min-h-[44px] w-full rounded-xl border border-ink-200 bg-white px-3 text-base text-ink-900";
+const LB = "block text-[13px] font-semibold text-ink-700";
+const CARD = "rounded-3xl bg-white p-5 shadow-card ring-1 ring-ink-100 sm:p-6";
+const H2 = "text-lg font-extrabold text-ink-900 sm:text-xl";
+const BTN = "inline-flex min-h-[46px] items-center justify-center rounded-full px-5 text-sm font-bold transition disabled:opacity-50";
+const MAIN = `${BTN} bg-primary-500 text-white hover:bg-primary-600`;
+const PLAIN = `${BTN} bg-white text-primary-700 ring-1 ring-primary-200 hover:bg-primary-50`;
+
+const KIND: Record<PrizeKind, [string, string]> = {
+  coupon: ["Giảm giá khóa học", "Course discount"],
+  course: ["Tặng khóa học", "Free course"],
+  pro: ["Tháng Pro", "Pro months"],
+  again: ["Quay thêm", "Spin again"],
+  cash: ["Tiền mặt", "Cash"],
+};
+
+async function call(url: string, method: string, body: unknown) {
+  const res = await fetch(url, { method, headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }).catch(() => null);
+  const data = (await res?.json().catch(() => null)) as { error?: string; code?: string | null } | null;
+  return { ok: !!res?.ok, data };
+}
+
+function Toggle({ on, onChange, label }: { on: boolean; onChange: (v: boolean) => void; label: string }) {
+  return (
+    <label className="flex min-h-[44px] cursor-pointer items-center gap-3 text-[15px] font-semibold text-ink-900">
+      <input type="checkbox" checked={on} onChange={(e) => onChange(e.target.checked)} className="h-6 w-6 shrink-0 accent-[#624f89]" />
+      {label}
+    </label>
+  );
+}
+
+/** Admin › Vòng quay: prizes, odds, when it shows, referrals, and a trial of 1,000 spins. */
+export function WheelSettings({ initial, vi, won }: { initial: WheelConfig; vi: boolean; won: Record<string, number> }) {
+  const L = (a: string, b: string) => (vi ? a : b);
+  const router = useRouter();
+  const [c, setC] = useState(initial);
+  const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);
+  const [busy, setBusy] = useState(false);
+  const [sim, setSim] = useState<{ rows: [string, number][]; cash: number } | null>(null);
+
+  const set = <K extends keyof WheelConfig>(k: K, v: WheelConfig[K]) => setC((x) => ({ ...x, [k]: v }));
+  const prize = (i: number, patch: Partial<Prize>) => setC((x) => ({ ...x, prizes: x.prizes.map((p, j) => (j === i ? { ...p, ...patch } : p)) }));
+  const total = oddsTotal(c);
+  const problem = wheelProblem(c);
+  const why: Record<string, string> = {
+    ODDS: L("Tổng tỷ lệ phải đúng 100%.", "The odds must add up to 100%."),
+    NO_SAFE_PRIZE: L("Cần ít nhất một giải không giới hạn số lượng (không tính ô Quay thêm).", "At least one prize needs no limit (not counting Spin again)."),
+    DATES: L("Ngày kết thúc phải sau ngày bắt đầu.", "The end date must be after the start."),
+    VALUE: L("Có giải chưa ghi giá trị.", "A prize has no value yet."),
+  };
+
+  const save = async (on = c.on) => {
+    if (on && !initial.on && !window.confirm(L("Bật vòng quay cho khách? Khách sẽ thấy hộp quà trên web trong thời gian đã cài.", "Switch the wheel on for visitors?"))) return;
+    setBusy(true);
+    setMsg(null);
+    const r = await call("/api/admin/lucky-wheel", "PUT", { ...c, on });
+    setBusy(false);
+    if (!r.ok) return setMsg({ ok: false, text: why[r.data?.error ?? ""] ?? L("Chưa lưu được. Bạn thử lại giúp nhé.", "Couldn't save. Please try again.") });
+    setC((x) => ({ ...x, on }));
+    setMsg({ ok: true, text: L("Đã lưu.", "Saved.") });
+    router.refresh();
+  };
+
+  const simulate = () => {
+    const left = new Map(c.prizes.map((p) => [p.id, p.stock ?? Infinity]));
+    const n = new Map<string, number>();
+    const draw = (again: boolean) => {
+      const p = pickPrize(c.prizes.filter((x) => x.on && x.odds > 0 && left.get(x.id)! > 0 && (again || x.kind !== "again")), Math.random());
+      if (!p) return;
+      left.set(p.id, left.get(p.id)! - 1);
+      n.set(p.id, (n.get(p.id) ?? 0) + 1);
+      if (p.kind === "again" && again) draw(false);
+    };
+    for (let i = 0; i < 1000; i++) draw(true);
+    setSim({ rows: c.prizes.filter((p) => p.on).map((p) => [vi ? p.name.vi : p.name.en, n.get(p.id) ?? 0]), cash: c.prizes.reduce((t, p) => t + (p.kind === "cash" ? p.value * (n.get(p.id) ?? 0) : 0), 0) });
+  };
+
+  const topCash = c.top.reduce((t, x) => t + x.euros * (x.to - x.from + 1), 0);
+  const num = (v: string) => (v === "" ? 0 : Number(v));
+
+  return (
+    <div className="space-y-6">
+      <section className={`flex flex-wrap items-center justify-between gap-4 rounded-3xl p-5 sm:p-6 ${initial.on ? "bg-emerald-50 ring-1 ring-emerald-200" : "bg-[#2f2544] text-white"}`}>
+        <div>
+          <h2 className={`text-lg font-extrabold sm:text-xl ${initial.on ? "text-emerald-900" : ""}`}>{initial.on ? L("Vòng quay đang bật", "The wheel is on") : L("Vòng quay đang tắt", "The wheel is off")}</h2>
+          <p className={`text-[15px] ${initial.on ? "text-emerald-900" : "text-[#d9cdee]"}`}>{initial.on ? L("Khách thấy hộp quà trong thời gian đã cài.", "Visitors see the gift button during the dates below.") : L("Khách chưa thấy gì. Chỉ admin chơi thử được.", "Visitors see nothing. Only admins can try it.")}</p>
+        </div>
+        <div className="flex flex-wrap gap-2">
+          <a href={vi ? "/vong-quay" : "/en/vong-quay"} target="_blank" rel="noopener noreferrer" className={PLAIN}>
+            {L("Chơi thử", "Try it")}
+          </a>
+          <button type="button" disabled={busy || (!initial.on && !!problem)} onClick={() => void save(!initial.on)} className={initial.on ? PLAIN : `${BTN} bg-gradient-to-b from-[#f3e3bd] to-[#d9b977] text-[#2f2544]`}>
+            {initial.on ? L("Tắt vòng quay", "Switch off") : L("Bật cho khách", "Switch on")}
+          </button>
+        </div>
+      </section>
+
+      <section className={CARD}>
+        <div className="flex flex-wrap items-baseline justify-between gap-2">
+          <h2 className={H2}>{L("Giải thưởng", "Prizes")}</h2>
+          <p className={`text-[15px] font-bold ${Math.abs(total - 100) < 0.001 ? "text-emerald-700" : "text-berry-600"}`} role="status">
+            {L("Tổng tỷ lệ", "Total odds")}: {total.toLocaleString("fi-FI")}%
+          </p>
+        </div>
+        <ul className="mt-4 space-y-4">
+          {c.prizes.map((p, i) => (
+            <li key={p.id} className={`rounded-2xl p-4 ring-1 ring-ink-100 ${p.on ? "bg-mist-50" : "bg-white opacity-70"}`}>
+              <div className="grid gap-3 sm:grid-cols-3">
+                {(["vi", "en", "fi"] as const).map((l) => (
+                  <label key={l} className={LB}>
+                    {L("Tên", "Name")} ({{ vi: "Tiếng Việt", en: "English", fi: "Suomi" }[l]})
+                    <input value={p.name[l]} maxLength={60} onChange={(e) => prize(i, { name: { ...p.name, [l]: e.target.value } })} className={IN} />
+                  </label>
+                ))}
+              </div>
+              <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-4">
+                <label className={LB}>
+                  {L("Loại", "Kind")}
+                  <select value={p.kind} onChange={(e) => prize(i, { kind: e.target.value as PrizeKind })} className={IN}>
+                    {PRIZE_KINDS.map((k) => (
+                      <option key={k} value={k}>
+                        {vi ? KIND[k][0] : KIND[k][1]}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+                <label className={LB}>
+                  {p.kind === "coupon" ? L("Giảm mấy %", "Percent off") : p.kind === "pro" ? L("Mấy tháng", "Months") : p.kind === "cash" ? L("Số tiền €", "Amount €") : L("Giá trị", "Value")}
+                  <input type="number" min={0} value={p.kind === "course" || p.kind === "again" ? "" : p.value} disabled={p.kind === "course" || p.kind === "again"} onChange={(e) => prize(i, { value: num(e.target.value) })} className={`${IN} disabled:bg-ink-50`} />
+                </label>
+                <label className={LB}>
+                  {L("Tỷ lệ %", "Odds %")}
+                  <input type="number" min={0} max={100} step="0.1" value={p.odds} onChange={(e) => prize(i, { odds: num(e.target.value) })} className={IN} />
+                </label>
+                <label className={LB}>
+                  {L("Số lượng", "How many")}
+                  <input type="number" min={0} value={p.stock ?? ""} placeholder={L("Không giới hạn", "No limit")} onChange={(e) => prize(i, { stock: e.target.value === "" ? null : num(e.target.value) })} className={IN} />
+                </label>
+              </div>
+              <div className="mt-2 flex flex-wrap items-center justify-between gap-3">
+                <Toggle on={p.on} onChange={(on) => prize(i, { on })} label={L("Có trên vòng quay", "On the wheel")} />
+                <span className="flex items-center gap-4 text-sm text-ink-700">
+                  {L("Đã trúng", "Won")}: {won[p.id] ?? 0}
+                  {!won[p.id] && (
+                    <button type="button" onClick={() => setC((x) => ({ ...x, prizes: x.prizes.filter((_, j) => j !== i) }))} className="min-h-[44px] font-bold text-berry-600 underline underline-offset-4">
+                      {L("Xóa giải", "Remove")}
+                    </button>
+                  )}
+                </span>
+              </div>
+            </li>
+          ))}
+        </ul>
+        {c.prizes.length < 12 && (
+          <button
+            type="button"
+            onClick={() => setC((x) => ({ ...x, prizes: [...x.prizes, { id: `p${Date.now().toString(36)}`, kind: "cash", name: { vi: "Giải mới", en: "New prize", fi: "Uusi palkinto" }, odds: 0, stock: 1, on: false, value: 10 }] }))}
+            className={`${PLAIN} mt-4`}
+          >
+            {L("Thêm giải", "Add a prize")}
+          </button>
+        )}
+        <div className="mt-6 border-t border-ink-100 pt-5">
+          <button type="button" onClick={simulate} className={PLAIN}>
+            {L("Quay thử 1.000 lượt", "Try 1,000 spins")}
+          </button>
+          <p className="mt-2 text-sm text-ink-700">{L("Máy quay ngẫu nhiên theo số liệu đang nhập, không ghi vào đâu cả.", "A random trial with the numbers above. Nothing is saved.")}</p>
+          {sim && (
+            <table className="mt-3 w-full max-w-md text-[15px] tabular-nums">
+              <tbody>
+                {sim.rows.map(([name, n], i) => (
+                  <tr key={i} className="border-b border-ink-100">
+                    <td className="py-2 pr-3">{name}</td>
+                    <td className="py-2 text-right font-bold">{n}</td>
+                  </tr>
+                ))}
+                <tr>
+                  <td className="py-2 pr-3 font-bold">{L("Tiền mặt phải trả", "Cash to pay")}</td>
+                  <td className="py-2 text-right font-bold">{sim.cash} €</td>
+                </tr>
+              </tbody>
+            </table>
+          )}
+        </div>
+      </section>
+
+      <section className={CARD}>
+        <h2 className={H2}>{L("Thời gian và cách hiện", "Dates and showing")}</h2>
+        <div className="mt-4 grid gap-3 sm:grid-cols-2">
+          <label className={LB}>
+            {L("Ngày bắt đầu", "First day")}
+            <input type="date" value={c.from} onChange={(e) => set("from", e.target.value)} className={IN} />
+          </label>
+          <label className={LB}>
+            {L("Ngày kết thúc", "Last day")}
+            <input type="date" value={c.to} onChange={(e) => set("to", e.target.value)} className={IN} />
+          </label>
+        </div>
+        <div className="mt-3 space-y-1">
+          <Toggle on={c.finlandOnly} onChange={(v) => set("finlandOnly", v)} label={L("Chỉ cho người ở Phần Lan", "Only for people in Finland")} />
+          <Toggle on={c.showTimer} onChange={(v) => set("showTimer", v)} label={L("Tự hiện khi khách ở lại đủ lâu", "Open by itself after a while")} />
+          <Toggle on={c.showExit} onChange={(v) => set("showExit", v)} label={L("Tự hiện khi khách sắp thoát", "Open when the visitor is leaving")} />
+        </div>
+        <div className="mt-3 grid gap-3 sm:grid-cols-3">
+          <label className={LB}>
+            {L("Hiện sau mấy giây", "Seconds before it opens")}
+            <input type="number" min={5} max={900} value={c.seconds} onChange={(e) => set("seconds", num(e.target.value))} className={IN} />
+          </label>
+          <label className={LB}>
+            {L("Canh lúc thoát sau mấy giây", "Seconds before leaving counts")}
+            <input type="number" min={0} max={300} value={c.exitSeconds} onChange={(e) => set("exitSeconds", num(e.target.value))} className={IN} />
+          </label>
+          <label className={LB}>
+            {L("Khách tắt thì mấy ngày sau hiện lại", "Days until it opens again")}
+            <input type="number" min={1} max={90} value={c.againDays} onChange={(e) => set("againDays", num(e.target.value))} className={IN} />
+          </label>
+        </div>
+      </section>
+
+      <section className={CARD}>
+        <h2 className={H2}>{L("Giới thiệu bạn bè", "Inviting friends")}</h2>
+        <div className="mt-3">
+          <Toggle on={c.inviteEmail} onChange={(v) => set("inviteEmail", v)} label={L("Gửi email mời chia sẻ (chỉ khách đã chọn nhận ưu đãi)", "Send the invite email (only to people who chose offers)")} />
+        </div>
+        <div className="mt-3 grid gap-3 sm:grid-cols-2">
+          <label className={LB}>
+            {L("Gửi sau mấy phút", "Minutes after the spin")}
+            <input type="number" min={0} max={1440} value={c.inviteMinutes} onChange={(e) => set("inviteMinutes", num(e.target.value))} className={IN} />
+          </label>
+          <label className={LB}>
+            {L("Đủ mấy bạn thì có thẻ học", "Friends for a study card")}
+            <input type="number" min={1} max={100} value={c.friendsPerCard} onChange={(e) => set("friendsPerCard", num(e.target.value))} className={IN} />
+          </label>
+        </div>
+        <h3 className="mt-6 font-extrabold text-ink-900">{L("Quà TOP", "TOP prizes")}</h3>
+        <ul className="mt-2 divide-y divide-ink-100">
+          {c.top.map((t, i) => (
+            <li key={i} className="grid grid-cols-[84px_1fr_1.4fr] items-end gap-3 py-3">
+              <b className="pb-3 text-[15px]">{t.from === t.to ? `TOP ${t.from}` : `TOP ${t.from}–${t.to}`}</b>
+              <label className={LB}>
+                {L("Tiền €", "Cash €")}
+                <input type="number" min={0} value={t.euros} onChange={(e) => set("top", c.top.map((x, j) => (j === i ? { ...x, euros: num(e.target.value) } : x)))} className={IN} />
+              </label>
+              <label className={LB}>
+                {L("Thẻ học 1 năm", "Study card, 1 year")}
+                <select value={t.card} onChange={(e) => set("top", c.top.map((x, j) => (j === i ? { ...x, card: e.target.value as "one" | "all" | "none" } : x)))} className={IN}>
+                  <option value="all">{L("Trọn 5 khóa", "All 5 courses")}</option>
+                  <option value="one">{L("1 khóa tự chọn", "1 course")}</option>
+                  <option value="none">{L("Không có", "None")}</option>
+                </select>
+              </label>
+            </li>
+          ))}
+        </ul>
+        <p className="mt-2 text-[15px] font-semibold text-ink-900">
+          {L("Tổng tiền mặt cho TOP", "Cash for the TOP list")}: {topCash} €
+        </p>
+      </section>
+
+      <div className="sticky bottom-3 z-10 flex flex-wrap items-center gap-3 rounded-3xl bg-white/95 p-3 shadow-popover ring-1 ring-ink-100">
+        <button type="button" disabled={busy} onClick={() => void save()} className={MAIN}>
+          {L("Lưu cài đặt", "Save settings")}
+        </button>
+        <span role="status" className={`min-w-0 flex-1 text-[15px] font-semibold ${msg ? (msg.ok ? "text-emerald-700" : "text-berry-600") : "text-berry-600"}`}>
+          {msg?.text ?? (problem ? why[problem] : "")}
+        </span>
+      </div>
+    </div>
+  );
+}
+
+/** One button that asks the admin API to do something, after a question. */
+export function WheelAction({ body, label, ask, done, danger }: { body: Record<string, unknown>; label: string; ask: string; done?: string; danger?: boolean }) {
+  const router = useRouter();
+  const [busy, setBusy] = useState(false);
+  const [text, setText] = useState("");
+  return (
+    <span className="inline-flex flex-col items-start">
+      <button
+        type="button"
+        disabled={busy}
+        onClick={async () => {
+          if (!window.confirm(ask)) return;
+          setBusy(true);
+          const r = await call("/api/admin/lucky-wheel", "POST", body);
+          setBusy(false);
+          setText(r.ok ? (done ?? "") : "Lỗi, thử lại. / Error, try again.");
+          if (r.ok) router.refresh();
+        }}
+        className={`min-h-[40px] text-left text-sm font-bold underline underline-offset-4 disabled:opacity-50 ${danger ? "text-berry-600" : "text-primary-700"}`}
+      >
+        {label}
+      </button>
+      {text && <span className="text-[13px] text-ink-700">{text}</span>}
+    </span>
+  );
+}
+
+/** Admin › Học viện trả phí: the lock, the prices, and giving someone a course. */
+export function PaidSettings({ initial, titles, vi, stripe }: { initial: PaidConfig; titles: Record<string, string>; vi: boolean; stripe: boolean }) {
+  const L = (a: string, b: string) => (vi ? a : b);
+  const router = useRouter();
+  const [c, setC] = useState(initial);
+  const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);
+  const [gift, setGift] = useState({ email: "", courseId: "all", months: "", locale: "vi" });
+  const [giftMsg, setGiftMsg] = useState<{ ok: boolean; text: string } | null>(null);
+  const [busy, setBusy] = useState(false);
+  const course = (id: string, patch: Partial<PaidConfig["courses"][number]>) => setC((x) => ({ ...x, courses: x.courses.map((k) => (k.id === id ? { ...k, ...patch } : k)) }));
+
+  const save = async () => {
+    if (c.on && !initial.on && !window.confirm(L("Khóa phần cuối của 5 khóa học và 18 bài wiki? Người học cũ vẫn học miễn phí.", "Lock the last part of the 5 courses and 18 articles? Earlier learners keep free access."))) return;
+    setBusy(true);
+    const r = await call("/api/admin/paid-academy", "PUT", c);
+    setBusy(false);
+    setMsg({ ok: r.ok, text: r.ok ? L("Đã lưu.", "Saved.") : L("Chưa lưu được.", "Couldn't save.") });
+    if (r.ok) router.refresh();
+  };
+  const give = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setBusy(true);
+    const r = await call("/api/admin/paid-academy", "POST", { ...gift, months: gift.months === "" ? null : Number(gift.months) });
+    setBusy(false);
+    setGiftMsg({ ok: r.ok, text: r.ok ? (r.data?.code ? L(`Email này chưa có tài khoản. Đã gửi mã ${r.data.code}.`, `No account yet. Code ${r.data.code} was emailed.`) : L("Đã tặng và gửi email.", "Given, and emailed.")) : L("Chưa tặng được. Kiểm tra email giúp nhé.", "Couldn't give it. Check the email.") });
+    if (r.ok) {
+      setGift((g) => ({ ...g, email: "" }));
+      router.refresh();
+    }
+  };
+
+  return (
+    <div className="space-y-6">
+      <section className={CARD}>
+        <h2 className={H2}>{L("Khóa học trả phí", "Paid courses")}</h2>
+        <div className="mt-3 space-y-1">
+          <Toggle on={c.on} onChange={(on) => setC({ ...c, on, sell: on && c.sell })} label={L("Khóa các bài sau phần miễn phí", "Lock the lessons after the free part")} />
+          <Toggle on={c.sell} onChange={(sell) => setC({ ...c, sell, on: sell || c.on })} label={L("Bán khóa học bằng thẻ", "Sell courses by card")} />
+        </div>
+        {!stripe && <p className="mt-2 text-[15px] font-semibold text-berry-600">{L("Máy chủ chưa có khóa Stripe nên chưa thu tiền được.", "Stripe isn't set up on the server, so nothing can be sold yet.")}</p>}
+        <ul className="mt-4 divide-y divide-ink-100">
+          {c.courses.map((k) => (
+            <li key={k.id} className="grid gap-x-4 gap-y-2 py-3 sm:grid-cols-[1fr_130px_130px] sm:items-end">
+              <b className="text-[15px] sm:pb-3">{titles[k.id]}</b>
+              <span className="contents max-sm:grid max-sm:grid-cols-2 max-sm:gap-3">
+                <label className={LB}>
+                  {L("Mấy bài miễn phí", "Free lessons")}
+                  <input type="number" min={1} value={k.free} onChange={(e) => course(k.id, { free: Number(e.target.value) })} className={IN} />
+                </label>
+                <label className={LB}>
+                  {L("Giá €", "Price €")}
+                  <input type="number" min={1} step="0.5" value={k.cents / 100} onChange={(e) => course(k.id, { cents: Math.round(Number(e.target.value) * 100) })} className={IN} />
+                </label>
+              </span>
+            </li>
+          ))}
+          <li className="grid gap-x-4 gap-y-2 py-3 sm:grid-cols-[1fr_130px] sm:items-end">
+            <b className="text-[15px] sm:pb-3">{L("Trọn bộ 5 khóa", "All 5 courses")}</b>
+            <label className={LB}>
+              {L("Giá €", "Price €")}
+              <input type="number" min={1} step="0.5" value={c.bundleCents / 100} onChange={(e) => setC({ ...c, bundleCents: Math.round(Number(e.target.value) * 100) })} className={IN} />
+            </label>
+          </li>
+        </ul>
+        <p className="text-sm text-ink-700">{L(`Mua lẻ cả 5 khóa: ${euros(c.courses.reduce((n, k) => n + k.cents, 0), "fi")}.`, `One by one: ${euros(c.courses.reduce((n, k) => n + k.cents, 0), "fi")}.`)}</p>
+        <div className="mt-4 flex flex-wrap items-center gap-3">
+          <button type="button" disabled={busy} onClick={() => void save()} className={MAIN}>
+            {L("Lưu", "Save")}
+          </button>
+          <span role="status" className={`text-[15px] font-semibold ${msg?.ok ? "text-emerald-700" : "text-berry-600"}`}>
+            {msg?.text}
+          </span>
+        </div>
+        <p className="mt-4 text-sm leading-relaxed text-ink-700">
+          {L("Xem trước ổ khóa:", "See the lock:")}{" "}
+          <a className="font-bold text-primary-700 underline" href="/academy/ngay-khai-truong?xem-khoa" target="_blank" rel="noopener noreferrer">
+            {L("bài học", "lesson")}
+          </a>
+          ,{" "}
+          <a className="font-bold text-primary-700 underline" href="/academy/khoa-hoc-cua-toi" target="_blank" rel="noopener noreferrer">
+            {L("Khóa học của tôi", "My courses")}
+          </a>
+        </p>
+      </section>
+
+      <section className={CARD}>
+        <h2 className={H2}>{L("Tặng khóa học", "Give a course")}</h2>
+        <form onSubmit={give} className="mt-4 grid gap-3 sm:grid-cols-2">
+          <label className={`${LB} sm:col-span-2`}>
+            {L("Email người nhận", "Their email")}
+            <input type="email" required value={gift.email} onChange={(e) => setGift({ ...gift, email: e.target.value })} className={IN} />
+          </label>
+          <label className={LB}>
+            {L("Khóa học", "Course")}
+            <select value={gift.courseId} onChange={(e) => setGift({ ...gift, courseId: e.target.value })} className={IN}>
+              <option value="all">{L("Trọn bộ 5 khóa", "All 5 courses")}</option>
+              {c.courses.map((k) => (
+                <option key={k.id} value={k.id}>
+                  {titles[k.id]}
+                </option>
+              ))}
+            </select>
+          </label>
+          <label className={LB}>
+            {L("Học trong mấy tháng (để trống là mãi)", "Months (empty = for good)")}
+            <input type="number" min={1} max={60} value={gift.months} onChange={(e) => setGift({ ...gift, months: e.target.value })} className={IN} />
+          </label>
+          <label className={LB}>
+            {L("Ngôn ngữ email", "Email language")}
+            <select value={gift.locale} onChange={(e) => setGift({ ...gift, locale: e.target.value })} className={IN}>
+              <option value="vi">Tiếng Việt</option>
+              <option value="fi">Suomi</option>
+              <option value="en">English</option>
+            </select>
+          </label>
+          <div className="flex items-end">
+            <button type="submit" disabled={busy} className={MAIN}>
+              {L("Tặng và gửi email", "Give and email")}
+            </button>
+          </div>
+        </form>
+        <p role="status" className={`text-[15px] font-semibold [&:not(:empty)]:mt-3 ${giftMsg?.ok ? "text-emerald-700" : "text-berry-600"}`}>
+          {giftMsg?.text}
+        </p>
+      </section>
+    </div>
+  );
+}

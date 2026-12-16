@@ -18,6 +18,9 @@ import { ogImage } from "@/lib/og-image";
 import { siteThemeFor } from "@/lib/platform-season";
 import { SiteSeasonStrip } from "@/components/site-season-strip";
 import { OwnerContactFloat } from "@/components/owner-contact";
+import { WheelFloat } from "@/components/wheel/wheel-float";
+import { publicWheel, wheelRunning } from "@/lib/wheel/config";
+import { getWheel } from "@/lib/wheel/server";
 import { CookieConsent } from "@/components/cookie-consent";
 import { CONSENT_BOOT_SCRIPT } from "@/lib/consent";
 
@@ -78,7 +81,7 @@ export default async function LocaleLayout({
 
   const messages = await getMessages();
   // Admin › Giao diện mùa lễ: the holiday strip, for public pages and dashboards.
-  const [seasonSite, seasonDashboard] = await Promise.all([siteThemeFor("site"), siteThemeFor("dashboard")]);
+  const [seasonSite, seasonDashboard, wheel] = await Promise.all([siteThemeFor("site"), siteThemeFor("dashboard"), getWheel()]);
   const season = { site: seasonSite, dashboard: seasonDashboard };
 
   return (
@@ -127,6 +130,8 @@ fbq('track', 'PageView');`,
             <OwnerContactFloat locale={locale} />
             <InstallAppBanner locale={locale} />
             <BookingAlarm locale={locale} global />
+            {/* The lucky wheel, only while the admin has it switched on. */}
+            {wheelRunning(wheel) && <WheelFloat wheel={publicWheel(wheel, false)} locale={locale} />}
             <CookieConsent locale={locale} />
           </SessionProvider>
         </NextIntlClientProvider>

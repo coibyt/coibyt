@@ -4,6 +4,8 @@ import Image from "next/image";
 import { ArrowRight, ChevronRight, GraduationCap, Search, Store } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { pick } from "@/lib/academy/types";
+import { getPaid } from "@/lib/academy/access";
+import { paidText } from "@/lib/academy/paid";
 import { SITE, absoluteUrl, jsonLd, localizedUrl } from "@/lib/seo";
 import { categorySlug, contentLocale, englishChapters, latestArticles, liveCategories, searchArticles, sectionAlternates, wikiArticles, wikiPath } from "@/lib/wiki";
 import { liveAreaPosts } from "@/lib/wiki-areas";
@@ -106,7 +108,7 @@ export default async function WikiHubPage({ params, searchParams }: { params: Pa
             <div className="min-w-0">
               <p className="text-sm font-bold text-[#e8d3a6]">VaraaAi Wiki</p>
               <h1 className={`${SERIF} mt-3 text-[2.35rem] font-bold leading-[1.12] sm:text-6xl sm:leading-[1.08]`}>{s.hubTitle}</h1>
-              <p className="mt-5 max-w-xl text-base leading-relaxed text-white/75 sm:text-lg">{s.hubLead}</p>
+              <p className="mt-5 max-w-xl text-base leading-relaxed text-white/75 sm:text-lg">{(await getPaid()).on ? paidText(s.hubLead) : s.hubLead}</p>
 
               <form action={formAction} method="get" role="search" className="mt-7 flex max-w-xl items-center gap-2 rounded-2xl bg-white p-1.5 shadow-[0_24px_60px_-20px_rgba(0,0,0,0.6)] ring-1 ring-[#e8d3a6]/50">
                 <label htmlFor="wiki-q" className="sr-only">

@@ -1,4 +1,5 @@
 import { createHash } from "node:crypto";
+import { grantPlanCourses } from "@/lib/academy/access";
 import { prisma } from "@/lib/prisma";
 import { getStripe } from "@/lib/payments/stripe";
 import { FOUNDING_CODE_PREFIX, PRO_PRICES, foundingSeatsLeft, startWebsitePlan, type PlanCurrency } from "@/lib/website-plan";
@@ -72,5 +73,7 @@ export async function activatePaidPlan(sessionId: string, expectBusinessId?: str
     return "ALREADY"; // the code exists: this payment was already added
   }
   const result = await startWebsitePlan(meta.businessId, code);
+  // A year of Pro comes with all the Academy courses for that year, once they are paid ones.
+  if (result.ok && MONTHS[period] === 12) await grantPlanCourses(meta.businessId, session.id).catch((err) => console.error("[website plan] courses", err));
   return result.ok ? "ACTIVATED" : "ALREADY";
 }

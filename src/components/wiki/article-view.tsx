@@ -1,3 +1,4 @@
+import { paidText } from "@/lib/academy/paid";
 import Image from "next/image";
 import { catText } from "@/lib/wiki/categories";
 import { ArrowLeft, ArrowRight, BookOpen, CalendarDays, Check, ChevronDown, ChevronRight, GraduationCap, ListOrdered, PlayCircle, ShieldAlert } from "lucide-react";
@@ -19,14 +20,15 @@ function H2({ id, children }: { id: string; children: React.ReactNode }) {
   );
 }
 
-/** One wiki article: the written lesson with its video, steps and FAQ. No client code. */
-export function ArticleView({ article }: { article: WikiArticle }) {
+/** One wiki article: the written lesson with its video, steps and FAQ. No client code.
+ * `locked`: the article has been cut (src/lib/wiki/lock.ts) and this stands in for the rest. */
+export function ArticleView({ article, locked, paid, videoSrc }: { article: WikiArticle; paid?: boolean; locked?: React.ReactNode; videoSrc?: string }) {
   const lang = article.locale;
   const s = wikiStrings(lang);
   const category = wikiCategory(article.category);
   const media = articleVideo(article);
   const lesson = media?.lesson ?? null;
-  const video = media?.video ?? null;
+  const video = locked ? null : (media?.video ?? null);
   const pair = pairedArticle(article);
   const { prev, next } = neighbours(article);
   const related = relatedArticles(article, 3);
@@ -207,7 +209,7 @@ export function ArticleView({ article }: { article: WikiArticle }) {
                   poster={video.portrait?.poster ?? video.poster}
                   aria-label={pick(lesson.title, lang)}
                 >
-                  <source src={video.src} type="video/mp4" />
+                  <source src={videoSrc ?? video.src} type="video/mp4" />
                   <track kind="subtitles" src={video.captions} srcLang={video.lang} label={video.lang === "vi" ? "Tiếng Việt" : video.lang === "fi" ? "Suomi" : "English"} />
                 </video>
               </div>
@@ -254,6 +256,8 @@ export function ArticleView({ article }: { article: WikiArticle }) {
               {stepsAfter === sec.id && steps}
             </div>
           ))}
+
+          {locked && <div className="phan-khoa mt-10">{locked}</div>}
 
           {/* questions people ask */}
           {article.faq.length > 0 && (
@@ -310,7 +314,7 @@ export function ArticleView({ article }: { article: WikiArticle }) {
             {lesson && (
               <div className="flex flex-col items-start rounded-3xl bg-white p-5 shadow-card ring-1 ring-[#e8d3a6] sm:p-6">
                 <h2 className={`${SERIF} text-xl font-bold text-ink-900`}>{s.lessonCtaTitle}</h2>
-                <p className="mt-2 flex-1 text-sm leading-relaxed text-ink-400">{s.lessonCtaBody}</p>
+                <p className="mt-2 flex-1 text-sm leading-relaxed text-ink-400">{paid ? paidText(s.lessonCtaBody) : s.lessonCtaBody}</p>
                 <Link href={`/academy/${lesson.slug}`} className="mt-4 inline-flex items-center gap-2 rounded-2xl bg-primary-600 px-5 py-3 text-sm font-extrabold text-white transition hover:bg-primary-700">
                   <PlayCircle className="h-4 w-4" aria-hidden />
                   {s.lessonCta}
@@ -362,7 +366,7 @@ export function ArticleView({ article }: { article: WikiArticle }) {
                 </span>
                 <span className="block p-4">
                   <span className="block text-sm font-extrabold">{s.lessonCtaTitle}</span>
-                  <span className="mt-1 block text-xs leading-relaxed text-white/65">{s.lessonCtaBody}</span>
+                  <span className="mt-1 block text-xs leading-relaxed text-white/65">{paid ? paidText(s.lessonCtaBody) : s.lessonCtaBody}</span>
                 </span>
               </Link>
             )}

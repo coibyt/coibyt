@@ -60,6 +60,8 @@ export async function sendMail(opts: {
   fromName?: string;
   /** Where the recipient's reply goes, e.g. the salon's own address. */
   replyTo?: string | null;
+  /** Extra mail headers, e.g. List-Unsubscribe. */
+  headers?: Record<string, string>;
 }) {
   // In local dev without SMTP configured, log instead of throwing so the
   // booking flow can still be exercised end-to-end.

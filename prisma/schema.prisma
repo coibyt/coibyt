@@ -3508,3 +3508,103 @@ model BrokerLog {
   @@index([firmId, createdAt])
   @@index([listingId])
 }
+
+// ── Lucky wheel, referrals and paid Academy courses (owner, 2026-12-16) ──
+// The settings (odds, stock, dates, prices, on/off) are PlatformSetting rows
+// "luckyWheel" and "paidAcademy"; see src/lib/wheel and src/lib/academy/access.ts.
+
+/// One person in the lucky-wheel campaign: an email address, its private link
+/// (token), its lucky code and its own invite link (refCode).
+model WheelPlayer {
+  id            String    @id @default(cuid())
+  email         String    @unique
+  /// The mailbox behind the address (no +tag, no Gmail dots): one person, one entry.
+  emailKey      String    @unique
+  locale        String    @default("fi") @db.VarChar(8)
+  token         String    @unique @db.VarChar(64)
+  code          String    @unique @db.VarChar(24)
+  refCode       String    @unique @db.VarChar(16)
+  displayName   String?   @db.VarChar(40)
+  /// Set when the person spins from the link in their email.
+  confirmedAt   DateTime?
+  marketingOk   Boolean   @default(false)
+  marketingAt   DateTime?
+  spinsLeft     Int       @default(1)
+  playedAt      DateTime?
+  deviceId      String?   @db.VarChar(64)
+  ipHash        String?   @db.VarChar(64)
+  page          String?   @db.VarChar(190)
+  referredById  String?
+  /// When this person was counted for the friend who invited them, or why not.
+  countedAt     DateTime?
+  notCounted    String?   @db.VarChar(24)
+  inviteSentAt  DateTime?
+  blocked       Boolean   @default(false)
+  createdAt     DateTime  @default(now())
+  spins         WheelSpin[]
+
+  @@index([referredById, countedAt])
+  @@index([deviceId])
+  @@index([playedAt])
+}
+
+/// One turn of the wheel and what it gave (a snapshot, so later changes to the prize list don't touch it).
+model WheelSpin {
+  id         String      @id @default(cuid())
+  playerId   String
+  player     WheelPlayer @relation(fields: [playerId], references: [id], onDelete: Cascade)
+  prizeId    String      @db.VarChar(40)
+  kind       String      @db.VarChar(16)
+  name       String      @db.VarChar(190)
+  valueCents Int         @default(0)
+  /// The code that gives the prize (course, discount or Pro months); null for cash and "spin again".
+  rewardCode String?     @db.VarChar(40)
+  paidAt     DateTime?
+  note       String?     @db.VarChar(500)
+  createdAt  DateTime    @default(now())
+
+  @@index([playerId])
+  @@index([prizeId])
+}
+
+/// How many of each limited prize are gone.
+model WheelPrizeCount {
+  prizeId String @id @db.VarChar(40)
+  won     Int    @default(0)
+}
+
+/// A course (or "all" five) a learner may open: bought, won, given or from a card.
+model CourseGrant {
+  id          String    @id @default(cuid())
+  userId      String
+  courseId    String    @db.VarChar(40)
+  /// BUY, CODE, GIFT, PRO or LEARNER
+  source      String    @db.VarChar(16)
+  expiresAt   DateTime?
+  amountCents Int?
+  currency    String?   @db.VarChar(3)
+  /// What gave it (Stripe session, code, …): the same thing never gives twice.
+  sourceRef   String    @unique @db.VarChar(190)
+  note        String?   @db.VarChar(190)
+  revokedAt   DateTime?
+  createdAt   DateTime  @default(now())
+
+  @@index([userId])
+}
+
+/// A code for the Academy: a course ("any" = the learner picks, "all" = the five) or money off.
+model CourseCode {
+  id         String    @id @default(cuid())
+  code       String    @unique @db.VarChar(40)
+  courseId   String    @default("any") @db.VarChar(40)
+  percentOff Int       @default(100)
+  /// How long the course stays open; null = for good.
+  months     Int?
+  maxUses    Int       @default(1)
+  uses       Int       @default(0)
+  expiresAt  DateTime?
+  active     Boolean   @default(true)
+  note       String?   @db.VarChar(190)
+  sourceRef  String?   @unique @db.VarChar(190)
+  createdAt  DateTime  @default(now())
+}

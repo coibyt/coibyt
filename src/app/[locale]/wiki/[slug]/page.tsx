@@ -6,6 +6,9 @@ import { SITE, absoluteUrl, faqJsonLd, jsonLd, localizedUrl, metaDescription } f
 import { articleAlternates, articleVideo, categoryArticles, categorySlug, chapterLocale, contentLocale, findArticle, findCategory, sectionAlternates, slugInLocale, wikiCategory, wikiLocales, wikiPath } from "@/lib/wiki";
 import { wikiStrings } from "@/lib/wiki/strings";
 import { ArticleView } from "@/components/wiki/article-view";
+import { LockedPanel } from "@/components/academy/locked-panel";
+import { getPaid, lessonLock, lockedCourse, protectedSrc } from "@/lib/academy/access";
+import { lockArticle } from "@/lib/wiki/lock";
 import { CategoryView } from "@/components/wiki/category-view";
 import { plain } from "@/components/wiki/parts";
 import { AreaHubView } from "@/components/wiki/area-views";
@@ -76,7 +79,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
 const isoDuration = (seconds: number) => `PT${Math.floor(seconds / 60)}M${Math.round(seconds % 60)}S`;
 
 /** /wiki/<slug>: a chapter (category) page or one article. Chapter slugs are few and fixed, so they are looked up first. */
-export default async function WikiSlugPage({ params }: { params: Params }) {
+export default async function WikiSlugPage({ params, searchParams }: { params: Params; searchParams: Promise<Record<string, unknown>> }) {
   const { locale, slug } = await params;
   const lang = contentLocale(locale);
   const s = wikiStrings(lang);
@@ -130,18 +133,23 @@ export default async function WikiSlugPage({ params }: { params: Params }) {
     );
   }
 
-  const article = findArticle(locale, slug);
-  if (!article) {
+  const full = findArticle(locale, slug);
+  if (!full) {
     const other = slugInLocale(locale, slug);
     if (other) permanentRedirect(`${lang === "vi" ? "" : `/${lang}`}/wiki/${other}`);
     notFound();
   }
+  // An article of a locked lesson shows its first ~70%; the rest opens with the course.
+  const paidArticle = !!lockedCourse(await getPaid(), full.lesson);
+  const { lock, videoKey } = await lessonLock(full.lesson, locale, "xem-khoa" in (await searchParams));
+  const article = lock ? lockArticle(full) : full;
+  const closed = paidArticle || !!lock;
   const cat = wikiCategory(article.category);
   const url = localizedUrl(article.locale, wikiPath(article));
   const media = articleVideo(article);
   const images = [article.hero, ...article.sections.flatMap((x) => x.blocks.flatMap((b) => ("img" in b ? [b.img] : []))), ...(article.howTo?.steps.flatMap((st) => (st.image ? [st.image] : [])) ?? [])];
 
-  const videoLd = media && {
+  const videoLd = media && !closed && !videoKey && {
     "@type": "VideoObject",
     name: pick(media.lesson.title, article.locale),
     description: pick(media.lesson.summary, article.locale),
@@ -166,14 +174,16 @@ export default async function WikiSlugPage({ params }: { params: Params }) {
     keywords: [article.keyword, ...article.keywords].join(", "),
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
     url,
-    isAccessibleForFree: true,
+    isAccessibleForFree: !closed,
+    // Tells search engines that the hidden part is a paid one, not a trick.
+    ...(closed ? { hasPart: { "@type": "WebPageElement", isAccessibleForFree: false, cssSelector: ".phan-khoa" } } : {}),
     author: { "@type": "Organization", name: "VaraaAi Academy", url: localizedUrl(article.locale, "/academy") },
     publisher: PUBLISHER,
     ...(videoLd ? { video: videoLd } : {}),
     // The lesson page of the Academy teaches the same thing as a video with a quiz.
     ...(media ? { isBasedOn: localizedUrl(article.locale, `/academy/${media.lesson.slug}`) } : {}),
   };
-  const howToLd = article.howTo && {
+  const howToLd = article.howTo && !closed && {
     "@context": "https://schema.org",
     "@type": "HowTo",
     name: article.howTo.title,
@@ -206,9 +216,14 @@ export default async function WikiSlugPage({ params }: { params: Params }) {
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(articleLd)} />
       {videoLd && <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd({ "@context": "https://schema.org", ...videoLd })} />}
       {howToLd && <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(howToLd)} />}
-      {article.faq.length > 0 && <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(faqJsonLd(article.faq.map((f) => [f.q, plain(f.a)] as const)))} />}
+      {article.faq.length > 0 && !closed && <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(faqJsonLd(article.faq.map((f) => [f.q, plain(f.a)] as const)))} />}
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(crumbs)} />
-      <ArticleView article={article} />
+      <ArticleView
+        article={article}
+        paid={closed}
+        locked={lock && <LockedPanel lock={lock} locale={article.locale} kind="article" path={wikiPath(article)} />}
+        videoSrc={media ? protectedSrc(media.video.src, videoKey) : undefined}
+      />
     </>
   );
 }

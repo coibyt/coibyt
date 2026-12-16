@@ -265,4 +265,6 @@ export function coursePageData(slug: string, locale: string) {
 
 /** A course that has a landing page (only those can be rated or followed). */
 export const pageCourse = (id: string) => (courseSeoById(id) ? (COURSES.find((c) => c.id === id) ?? null) : null);
+/** Any course, also one without a landing page of its own. */
+export const anyCourse = (id: string) => COURSES.find((c) => c.id === id) ?? null;
 export const lessonsOfCourse = (id: string) => LESSONS.filter((l) => l.course === id);
