@@ -6,6 +6,7 @@ import {
   Check,
   Crown,
   Gift,
+  Minus,
   ShoppingBag,
   Smartphone,
   Sparkles,
@@ -286,12 +287,17 @@ export default async function WebsitePlanPage({
                     {t.planFreeSub}
                   </p>
                   <ul className="mt-6 flex-1 space-y-3">
-                    {t.planFreeFeatures.map((f) => (
+                    {t.planFreeFeatures.map((f, i) => (
                       <li
                         key={f}
                         className="flex items-start gap-2.5 text-sm text-ink-700"
                       >
-                        <Check className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600" />
+                        {/* The last two lines say what Basic doesn't have. */}
+                        {i < t.planFreeFeatures.length - 2 ? (
+                          <Check className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600" />
+                        ) : (
+                          <Minus className="mt-0.5 h-4 w-4 shrink-0 text-ink-400" />
+                        )}
                         {fillIn(f, p.vars)}
                       </li>
                     ))}

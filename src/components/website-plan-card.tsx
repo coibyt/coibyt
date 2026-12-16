@@ -8,11 +8,11 @@ import { PRO_PRICES, type PlanCurrency } from "@/lib/website-plan-constants";
 
 const T = {
   vi: {
-    title: "Gói website",
+    title: "Gói của tiệm",
     pro: "Đang dùng gói Pro đến {date}. Sau đó website vẫn chạy miễn phí mãi mãi.",
-    free: "Đang dùng gói Miễn phí (Pro đã hết ngày {date}).",
+    free: "Đang dùng gói Cơ bản miễn phí (Pro đã hết ngày {date}).",
     hint: "Bấm vào một gói để xem chi tiết.",
-    tabFree: "Miễn phí",
+    tabFree: "Cơ bản",
     founding: "Giá sáng lập",
     year: "Theo năm",
     month: "Theo tháng",
@@ -23,9 +23,9 @@ const T = {
     yearNote: "Trả một lần cho 12 tháng, tiết kiệm {pct}% so với trả theo tháng",
     monthNote: "Trả từng tháng, dừng lúc nào cũng được",
     freeNote: "Website vẫn chạy mãi mãi, không cần thanh toán",
-    freeHave: ["Website đầy đủ và đặt lịch online", "Dịch vụ, sản phẩm, ưu đãi, thẻ quà tặng", "Quản lý lịch hẹn, khách, nhân viên"],
-    freeNot: ["Không có chat AI", "Có dòng “Website tạo bởi VaraaAi” cuối trang", "Không có email marketing, tiếp thị liên kết, tên miền riêng"],
-    proHave: ["Mọi thứ của gói Miễn phí", "Chat AI trả lời khách 24/7", "Email marketing", "Tiếp thị liên kết, tính hoa hồng", "Tên miền riêng (tentiem.com)", "Bỏ dòng VaraaAi"],
+    freeHave: ["Cho 1 tiệm", "Website đầy đủ và đặt lịch online", "Dịch vụ, sản phẩm, ưu đãi, thẻ quà tặng", "Quản lý lịch hẹn, khách, nhân viên"],
+    freeNot: ["Không thêm được chi nhánh", "Không có chat AI và mini game", "Có dòng “Website tạo bởi VaraaAi” cuối trang", "Không có email marketing, tiếp thị liên kết, tên miền riêng"],
+    proHave: ["Mọi thứ của gói Cơ bản", "Không giới hạn chi nhánh, một gói cho tất cả", "Chat AI trả lời khách 24/7", "Mini game quay thưởng trên website", "Email marketing", "Tiếp thị liên kết, tính hoa hồng", "Tên miền riêng (tentiem.com)", "Bỏ dòng VaraaAi"],
     current: "Gói đang dùng",
     pay: "Thanh toán để kích hoạt",
     payNote: "Thanh toán bằng thẻ qua Stripe, an toàn. Trả xong gói Pro tự bật ngay.",
@@ -39,11 +39,11 @@ const T = {
     error: "Có lỗi, vui lòng thử lại.",
   },
   en: {
-    title: "Website plan",
+    title: "Your plan",
     pro: "You're on Pro until {date}. After that your website stays online for free.",
-    free: "You're on the Free plan (Pro ended on {date}).",
+    free: "You're on the free Basic plan (Pro ended on {date}).",
     hint: "Tap a plan to see what's in it.",
-    tabFree: "Free",
+    tabFree: "Basic",
     founding: "Founding price",
     year: "Yearly",
     month: "Monthly",
@@ -54,9 +54,9 @@ const T = {
     yearNote: "Pay once for 12 months, {pct}% less than monthly",
     monthNote: "Pay month by month, stop any time",
     freeNote: "Your website stays online for good, no payment needed",
-    freeHave: ["A complete website with online booking", "Services, products, offers, gift cards", "Bookings, clients and staff management"],
-    freeNot: ["No AI chat", "“Free website by VaraaAi” at the bottom", "No email marketing, affiliate links or own domain"],
-    proHave: ["Everything in Free", "AI chat answering clients 24/7", "Email marketing", "Affiliate links with commissions", "Your own domain (yoursalon.com)", "No VaraaAi badge"],
+    freeHave: ["For one salon", "A complete website with online booking", "Services, products, offers, gift cards", "Bookings, clients and staff management"],
+    freeNot: ["No more branches", "No AI chat or prize wheel", "“Free website by VaraaAi” at the bottom", "No email marketing, affiliate links or own domain"],
+    proHave: ["Everything in Basic", "Unlimited branches, one plan for them all", "AI chat answering clients 24/7", "A prize wheel on your website", "Email marketing", "Affiliate links with commissions", "Your own domain (yoursalon.com)", "No VaraaAi badge"],
     current: "Your current plan",
     pay: "Pay to activate",
     payNote: "Secure card payment with Stripe. Pro switches on as soon as you have paid.",
@@ -70,11 +70,11 @@ const T = {
     error: "Something went wrong. Please try again.",
   },
   fi: {
-    title: "Verkkosivupaketti",
+    title: "Pakettisi",
     pro: "Pro on käytössä {date} asti. Sen jälkeen sivusi pysyvät verkossa ilmaiseksi.",
-    free: "Käytössä on ilmainen paketti (Pro päättyi {date}).",
+    free: "Käytössä on ilmainen Perus-paketti (Pro päättyi {date}).",
     hint: "Napauta pakettia nähdäksesi sen sisällön.",
-    tabFree: "Ilmainen",
+    tabFree: "Perus",
     founding: "Perustajahinta",
     year: "Vuosittain",
     month: "Kuukausittain",
@@ -85,9 +85,9 @@ const T = {
     yearNote: "Maksa kerran 12 kuukaudesta, {pct} % halvempi kuin kuukausittain",
     monthNote: "Maksa kuukausi kerrallaan, lopeta milloin vain",
     freeNote: "Sivusi pysyvät verkossa aina, ei maksua",
-    freeHave: ["Täydet verkkosivut ja ajanvaraus", "Palvelut, tuotteet, tarjoukset, lahjakortit", "Varausten, asiakkaiden ja työntekijöiden hallinta"],
-    freeNot: ["Ei AI-chattia", "“VaraaAi”-merkki sivun alalaidassa", "Ei sähköpostimarkkinointia, kumppanilinkkejä eikä omaa verkkotunnusta"],
-    proHave: ["Kaikki ilmaisen paketin ominaisuudet", "AI-chat vastaa asiakkaille ympäri vuorokauden", "Sähköpostimarkkinointi", "Kumppanilinkit ja provisiot", "Oma verkkotunnus (salonki.fi)", "Ei VaraaAi-merkkiä"],
+    freeHave: ["Yhdelle salongille", "Täydet verkkosivut ja ajanvaraus", "Palvelut, tuotteet, tarjoukset, lahjakortit", "Varausten, asiakkaiden ja työntekijöiden hallinta"],
+    freeNot: ["Ei lisää toimipisteitä", "Ei AI-chattia eikä onnenpyörää", "“VaraaAi”-merkki sivun alalaidassa", "Ei sähköpostimarkkinointia, kumppanilinkkejä eikä omaa verkkotunnusta"],
+    proHave: ["Kaikki Perus-paketin ominaisuudet", "Rajattomasti toimipisteitä yhdellä paketilla", "AI-chat vastaa asiakkaille ympäri vuorokauden", "Onnenpyörä verkkosivuilla", "Sähköpostimarkkinointi", "Kumppanilinkit ja provisiot", "Oma verkkotunnus (salonki.fi)", "Ei VaraaAi-merkkiä"],
     current: "Nykyinen paketti",
     pay: "Maksa ja ota käyttöön",
     payNote: "Turvallinen korttimaksu Stripen kautta. Pro aktivoituu heti maksun jälkeen.",
@@ -207,7 +207,7 @@ export function WebsitePlanCard({
       <h2 className="flex items-center gap-2 text-base font-extrabold text-ink-900">
         <Gift className="h-5 w-5 text-[#b08a3e]" />
         {t.title}
-        <span className={`ml-1 rounded-full px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider ${isPro ? "bg-[#b08a3e] text-white" : "bg-ink-100 text-ink-700"}`}>{isPro ? "Pro" : "Free"}</span>
+        <span className={`ml-1 rounded-full px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider ${isPro ? "bg-[#b08a3e] text-white" : "bg-ink-100 text-ink-700"}`}>{isPro ? "Pro" : t.tabFree}</span>
       </h2>
       <p className="mt-1.5 text-sm text-ink-700">{fill(isPro ? t.pro : t.free, { date })}</p>
 

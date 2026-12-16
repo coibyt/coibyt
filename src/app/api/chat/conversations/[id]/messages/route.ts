@@ -4,7 +4,7 @@ import { prisma } from "@/lib/prisma";
 import { sendMail, newChatMessageEmail } from "@/lib/mailer";
 import { localeForCountry } from "@/lib/countries";
 import { generateChatReply, getAiAssistantUserId } from "@/lib/chat-ai";
-import { websiteTier } from "@/lib/website-plan-constants";
+import { businessWebsiteTier } from "@/lib/website-plan";
 
 const MAX_IMAGE_BYTES = 5 * 1024 * 1024; // 5MB
 const ALLOWED_IMAGE_TYPES = new Set(["image/jpeg", "image/png", "image/webp", "image/gif"]);
@@ -178,12 +178,12 @@ export async function POST(
 async function triggerAiReply(params: { conversationId: string; businessId: string; customerMessage: string }) {
   const business = await prisma.business.findUnique({
     where: { id: params.businessId },
-    select: { name: true, aiChatEnabled: true, timezone: true, landingPage: { select: { planUntil: true } } },
+    select: { name: true, aiChatEnabled: true, timezone: true },
   });
   if (!business?.aiChatEnabled) return;
   // Free website plan: no AI chat (owner's decision 2026-12-10); messages
   // wait for the salon, as with the AI off. Pro and older salons keep it.
-  if (websiteTier(business.landingPage?.planUntil) === "FREE") return;
+  if ((await businessWebsiteTier(params.businessId)) === "FREE") return;
 
   const recent = await prisma.message.findMany({
     where: { conversationId: params.conversationId, content: { not: null } },

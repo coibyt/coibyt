@@ -10,11 +10,12 @@ import { siteSerif } from "@/lib/site-fonts";
 import { MarketingStudio } from "@/components/marketing-studio";
 import { VaraPointsPanel } from "@/components/vara-points-panel";
 import { ReadOnlyBanner } from "@/components/read-only-banner";
-import { Users } from "lucide-react";
+import { Gift, Users } from "lucide-react";
 import { profileChecklist } from "@/lib/profile-completeness";
 import { ProfileLock } from "@/components/profile-lock";
 import { emailDailyLimitFor } from "@/lib/email-daily-limit";
 import { brandNameFor } from "@/lib/marketing-send";
+import { gameAdminStrings } from "@/lib/site-game/admin-strings";
 import { auth } from "@/auth";
 
 export default async function MarketingDashboardPage({
@@ -55,7 +56,10 @@ export default async function MarketingDashboardPage({
   return (
     <div className={`${siteSerif.variable} space-y-6`}>
       {!owned.isOwner && <ReadOnlyBanner locale={locale} />}
-      <div className="flex justify-end">
+      <div className="flex flex-wrap justify-end gap-2">
+        <Link href="/business/dashboard/marketing/game" className="btn-outline !px-3 !py-1.5 text-xs">
+          <Gift className="h-3.5 w-3.5" /> {gameAdminStrings(locale).nav}
+        </Link>
         <Link href="/business/dashboard/marketing/affiliates" className="btn-outline !px-3 !py-1.5 text-xs">
           <Users className="h-3.5 w-3.5" /> {t("affiliatesPage.title")}
         </Link>

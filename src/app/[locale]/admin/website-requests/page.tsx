@@ -1,4 +1,4 @@
-import { domainPlanOk } from "@/lib/site-domain-plan";
+import { DOMAIN_PLAN_SELECT, domainPlanOk } from "@/lib/site-domain-plan";
 import { cookies } from "next/headers";
 import { prisma } from "@/lib/prisma";
 import { ADMIN_ACT_COOKIE } from "@/lib/current-business";
@@ -19,7 +19,7 @@ export default async function AdminWebsiteRequestsPage() {
     prisma.siteDomain.findMany({
       orderBy: { createdAt: "desc" },
       take: 200,
-      include: { business: { select: { slug: true, name: true, landingPage: { select: { planUntil: true, planCode: true } } } } },
+      include: { business: { select: { slug: true, name: true, ...DOMAIN_PLAN_SELECT } } },
     }),
     (async () => (await cookies()).get(ADMIN_ACT_COOKIE)?.value ?? null)(),
     prisma.websiteGiftCode.findMany({ orderBy: { createdAt: "desc" }, take: 200 }),
@@ -60,7 +60,7 @@ export default async function AdminWebsiteRequestsPage() {
         hostname: d.hostname,
         status: d.status,
         createdAt: d.createdAt.toISOString(),
-        paid: domainPlanOk(d.business.landingPage),
+        paid: domainPlanOk(d.business),
         business: { slug: d.business.slug, name: d.business.name },
       }))}
     />

@@ -9,6 +9,7 @@ import { clientIp, rateLimit } from "@/lib/rate-limit";
 import { currencyForCountry, timezoneForCountry } from "@/lib/countries";
 import { slugify } from "@/lib/slugify";
 import { sendVerificationEmail } from "@/lib/email-verification";
+import { canAddBranch } from "@/lib/website-plan";
 import { approveBusiness } from "@/lib/approve-business";
 import { awardSignupBonusIfFirstBusiness, checkAndAwardReferralBonus } from "@/lib/vara-points";
 import type { z } from "zod";
@@ -34,6 +35,7 @@ export async function POST(req: Request) {
     if (existing.some((b) => b.status !== "APPROVED")) {
       return NextResponse.json({ error: "ALREADY_APPLIED" }, { status: 409 });
     }
+    if (!(await canAddBranch(session.user.id))) return NextResponse.json({ error: "PRO_REQUIRED" }, { status: 403 });
 
     const parsed = businessApplicationSchema.safeParse(body);
     if (!parsed.success) {

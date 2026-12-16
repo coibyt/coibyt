@@ -8,7 +8,11 @@ import { LandingEditor } from "@/components/landing-editor";
 import { ReadOnlyBanner } from "@/components/read-only-banner";
 import { LandingTemplatePicker } from "@/components/offers/landing-template-picker";
 import { WebsiteExtrasCard } from "@/components/offers/website-extras-card";
+import { SalonGameCard } from "@/components/site-game/game-card";
 import { WebsitePagesCard } from "@/components/website-pages-card";
+import { WebsitePlanCard } from "@/components/website-plan-card";
+import { businessWebsiteTier, foundingSeatsLeft, proUntil } from "@/lib/website-plan";
+import { stripeReady } from "@/lib/website-plan-checkout";
 import { safeBack } from "@/lib/site-page-editors";
 
 const INVITE = {
@@ -33,12 +37,14 @@ export default async function LandingDashboardPage({
     redirect({ href: "/business/dashboard", locale });
     return null;
   }
-  const business = await prisma.business.findUniqueOrThrow({ where: { id: owned.businessId }, select: { slug: true } });
+  const business = await prisma.business.findUniqueOrThrow({ where: { id: owned.businessId }, select: { slug: true, defaultCurrency: true } });
   const { landing, data } = await loadLandingEditor(owned.businessId);
   if (landing.planUntil) {
     redirect({ href: back ? `/business/dashboard/website?back=${encodeURIComponent(back)}` : "/business/dashboard/website", locale });
     return null;
   }
+  // A salon from after the plan began, without a website template: its plan shows here.
+  const [tier, until] = await Promise.all([businessWebsiteTier(owned.businessId), proUntil(owned.businessId)]);
   const [inviteTitle, inviteText, inviteButton] = INVITE[locale as keyof typeof INVITE] ?? INVITE.en;
 
   return (
@@ -46,6 +52,10 @@ export default async function LandingDashboardPage({
       {!owned.isOwner && <ReadOnlyBanner locale={locale} />}
       <LandingPublishCard slug={business.slug} initialPublished={landing.published} readOnly={!owned.isOwner} />
       {owned.isOwner && <WebsitePagesCard businessId={owned.businessId} slug={business.slug} locale={locale} />}
+      {owned.isOwner && until && tier !== "LEGACY" && (
+        <WebsitePlanCard locale={locale} until={until.toISOString()} currency={business.defaultCurrency === "VND" ? "VND" : "EUR"} seatsLeft={await foundingSeatsLeft()} canPayOnline={stripeReady()} />
+      )}
+      {owned.isOwner && <SalonGameCard businessId={owned.businessId} locale={locale} />}
       {owned.isOwner && (
         <section className="flex flex-wrap items-center justify-between gap-4 rounded-3xl border border-[#e8d3a6] bg-gradient-to-br from-[#fbf6ea] to-white p-5 sm:p-6">
           <div className="max-w-xl">

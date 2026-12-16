@@ -1,19 +1,27 @@
 import { prisma } from "@/lib/prisma";
 import { sendMail } from "@/lib/mailer";
 import { esc } from "@/lib/email/ui";
+import { PLAN_SINCE } from "@/lib/website-plan-constants";
 
 /** An own domain is a paid Pro feature: it is connected and served only
  * while the website plan is paid (a Stripe payment or a gift code, not the
- * free trial), or for websites from before the plan (Pro for good). */
-export function domainPlanOk(landing: { planUntil: Date | null; planCode: string | null } | null | undefined, now = new Date()) {
+ * free trial), or for websites from before the plan (Pro for good). A plan
+ * paid for one branch covers the owner's others. */
+const PLAN = { createdAt: true, landingPage: { select: { planUntil: true, planCode: true } } } as const;
+export const DOMAIN_PLAN_SELECT = { ...PLAN, owner: { select: { businesses: { where: { isDemo: false }, select: PLAN } } } } as const;
+type Plan = { createdAt: Date; landingPage: { planUntil: Date | null; planCode: string | null } | null };
+
+export function domainPlanOk(business: Plan & { owner: { businesses: Plan[] } }, now = new Date()) {
+  const landing = business.landingPage;
   if (!landing) return false;
-  if (!landing.planUntil) return true;
-  return landing.planUntil > now && !!landing.planCode;
+  const all = [business, ...business.owner.businesses];
+  if (!landing.planUntil && all.some((b) => b.createdAt < PLAN_SINCE)) return true;
+  return all.some(({ landingPage: l }) => !!l?.planUntil && l.planUntil > now && !!l.planCode);
 }
 
 export async function businessDomainPlanOk(businessId: string) {
-  const landing = await prisma.landingPage.findUnique({ where: { businessId }, select: { planUntil: true, planCode: true } });
-  return domainPlanOk(landing);
+  const business = await prisma.business.findUnique({ where: { id: businessId }, select: DOMAIN_PLAN_SELECT });
+  return !!business && domainPlanOk(business);
 }
 
 /** Tells the VaraaAi admins to add the salon's waiting domains on the

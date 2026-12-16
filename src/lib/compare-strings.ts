@@ -225,7 +225,7 @@ const en: CompareStrings = {
       reminders: "By email, free. No text messages.",
       terminal: "No. Customers pay at the salon.",
       marketplace: "Yes, new and still small",
-      website: "Free website. An own domain is part of Pro, €15 a month.",
+      website: "Free website. An own domain is part of Pro, €20 a month.",
     },
     timma: {
       price: "From €22 per user",
@@ -291,7 +291,7 @@ const en: CompareStrings = {
     ["What is the best free booking system for a salon?", "Booking with VaraaAi is free, with no limit on bookings, services or staff. Vello's free plan suits one person with up to 5 services and 50 customers. If you need text messages and a card terminal, a paid service is the better choice."],
     ["How much does Timma cost?", "Timma Pro costs from €22 a month per user plus VAT according to Timma's price list, with no extra cost above five users. For a new customer from the marketplace Timma charges 20% of the first booking. Checked on 12 December 2026."],
     ["What is a good alternative to Timma without commission?", "VaraaAi takes no commission and has no monthly fee. Timma's marketplace is much larger, though, so a salon can keep both: Timma for new customers and its own booking link for regulars."],
-    ["How can VaraaAi be free?", "Booking, the calendar, reminders and loyalty cards are free. Income comes from the optional Pro version of the website (€15 a month), which includes an own domain, email marketing and an AI chat."],
+    ["How can VaraaAi be free?", "Booking, the calendar, reminders and loyalty cards are free. Income comes from the optional Pro version of the website (€20 a month), which includes an own domain, email marketing and an AI chat."],
     ["How long does switching take?", "Signing up to VaraaAi takes about five minutes, and you then add your services and staff. You can run the old and new systems side by side until the old bookings are done."],
   ],
   ctaTitle: "Try free online booking",

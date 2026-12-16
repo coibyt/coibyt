@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { visitorId } from "@/components/listings/track-link";
+import { spinTo } from "@/components/wheel/spin";
 import { WheelDisc } from "@/components/wheel/wheel-disc";
 import { WheelInvite } from "@/components/wheel/wheel-invite";
 import { inFinland, readWheel, timeZone, writeWheel } from "@/components/wheel/store";
@@ -115,28 +116,8 @@ export function WheelPlay({
       else setStep("done");
     };
     // The server has drawn the prize; the wheel now turns until the pointer is on it.
-    const n = wheel.prizes.length;
-    const j = Math.max(0, wheel.prizes.findIndex((p) => p.id === data.prizeId));
-    const aim = 360 - ((j + 0.5) * 360) / n + (Math.random() - 0.5) * (360 / n) * 0.6;
-    const to = angle.current - (angle.current % 360) + 360 * 6 + aim;
-    angle.current = to;
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      g.style.transition = "none";
-      g.style.transform = `rotate(${to}deg)`;
-      return void setTimeout(show, 900);
-    }
-    let shown = false;
-    const end = () => {
-      if (shown) return;
-      shown = true;
-      // A moment to see where it stopped.
-      setTimeout(show, 800);
-    };
-    g.addEventListener("transitionend", end, { once: true });
-    setTimeout(end, 7000);
-    g.style.transition = "transform 4.8s cubic-bezier(.12,.7,.1,1)";
-    g.getBoundingClientRect();
-    g.style.transform = `rotate(${to}deg)`;
+    const at = Math.max(0, wheel.prizes.findIndex((p) => p.id === data.prizeId));
+    angle.current = spinTo(g, angle.current, wheel.prizes.length, at, show);
   };
 
   const Title = inPopup ? "h2" : "h1";

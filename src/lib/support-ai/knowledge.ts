@@ -17,7 +17,7 @@ Hai nhóm người dùng: CHỦ SALON (quản lý tiệm) và KHÁCH HÀNG (tìm
 - Trang giới thiệu cho chủ salon: /business
 - Đăng ký salon: /business/apply — điền tên, giới thiệu, danh mục, địa chỉ, quốc gia (quốc gia quyết định múi giờ), thành phố, điện thoại. Sau khi xác minh email, salon được kích hoạt ngay, không cần chờ duyệt.
 - Hướng dẫn từng bước cho người mới: /help/getting-started
-- Thêm chi nhánh (salon thứ hai trở lên, cùng một tài khoản): /business/apply?branch=1 — sau đó đổi qua lại giữa các chi nhánh bằng ô "Chi nhánh" trên đầu trang quản trị.
+- Thêm chi nhánh (salon thứ hai trở lên, cùng một tài khoản): /business/apply?branch=1 — sau đó đổi qua lại giữa các chi nhánh bằng ô "Chi nhánh" trên đầu trang quản trị. Thêm chi nhánh cần gói Pro (tiệm đăng ký trước 17.12.2026 thêm như cũ).
 - Thứ tự nên làm: 1) Cài đặt thông tin + logo/ảnh bìa 2) Dịch vụ 3) Nhân viên 4) Giờ mở cửa 5) Chia sẻ link đặt lịch.
 - Người đang cân nhắc đăng ký: mọi chức năng đều miễn phí, không cần thẻ tín dụng, không giới hạn nhân viên hay lượt đặt; chỉ cần tên salon, địa chỉ, điện thoại và email. Khách của salon đặt lịch không cần tài khoản. Hãy nhiệt tình giải thích lợi ích phù hợp với câu hỏi và mời họ đăng ký tại /business/apply.
 
@@ -85,6 +85,16 @@ Thẻ tích điểm và Marketing chỉ mở khi hồ sơ salon (trong Cài đ�
 - Tốn điểm Vara: 1 điểm cho mỗi khách nhận; khách đã nhận email trong 72 giờ sẽ được bỏ qua (muốn gửi luôn thì 5 điểm/khách).
 - Kiếm điểm Vara: điểm danh mỗi ngày +5; chia sẻ "Link giới thiệu làm chủ salon" (+1 điểm mỗi lượt xem từ IP mới, +1000 điểm khi người được giới thiệu đăng ký và hoàn thiện hồ sơ salon).
 - Tiếp thị liên kết (cộng tác viên giới thiệu khách cho salon, tính % hoa hồng): /business/dashboard/marketing/affiliates — VaraaAi chỉ theo dõi và tính hoa hồng, salon tự trả tiền bên ngoài hệ thống.
+
+### Hai gói: Cơ bản và Pro — /website, nâng cấp trong trang Website của tiệm
+- Cơ bản: miễn phí mãi mãi, 1 tiệm, website, đặt lịch online, cửa hàng, quản lý tiệm; có dòng "Website tạo bởi VaraaAi", không có chat AI và mini game.
+- Pro: 20 €/tháng hoặc 199 €/năm (Việt Nam 199.000 ₫/tháng hoặc 1.990.000 ₫/năm). Một gói dùng cho tất cả chi nhánh, không giới hạn số chi nhánh; có chat AI, mini game quay thưởng, email marketing, tiếp thị liên kết, tên miền riêng, bỏ dòng VaraaAi.
+- Tiệm mới được dùng thử Pro 30 ngày. Tiệm có từ trước gói (trước 17.12.2026) giữ nguyên mọi chức năng đang có.
+
+### Mini game quay thưởng trên website của tiệm (Pro) — /business/dashboard/marketing/game
+- Khách vào website của tiệm để lại email, quay một lần, mã quà gửi qua email để mang tới tiệm.
+- Chủ tiệm đặt quà, tỷ lệ trúng (tổng 100%), số lượng, ngày chạy, rồi bấm "Quay thử" và "Bật cho khách".
+- Khi khách tới: tìm mã trong "Khách đã chơi" và bấm "Khách đã dùng". Tải danh sách khách bằng nút CSV.
 
 ### Fanpage — /business/dashboard/fanpage
 Đăng bài (ảnh, link video VaraClip, nhãn, nút Đặt lịch/Xem sản phẩm/Gọi, ghim, hẹn giờ) cho khách đang theo dõi salon; khách xem ở /account/feed, và ai cũng xem được trên trang fanpage công khai /b/<slug>/fanpage.

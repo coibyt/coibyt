@@ -9,7 +9,9 @@ import { DemoTemplateBar } from "@/components/demo-template-bar";
 import type { SiteNavKey } from "@/components/site-brand";
 import { SiteFooter, minutesToTime, type SiteBranch } from "@/components/site-footer";
 import { WhatsAppIcon, whatsAppHref } from "@/components/site-social";
-import { websiteTier } from "@/lib/website-plan-constants";
+import { businessWebsiteTier } from "@/lib/website-plan";
+import { SiteGame } from "@/components/site-game/site-game";
+import { siteGame } from "@/lib/site-game/server";
 import { SiteOwnerBar } from "@/components/site-owner-bar";
 import { siteExtraStrings } from "@/lib/site-extra-strings";
 
@@ -34,7 +36,7 @@ export function siteStatusLabel(locale: string, business: SiteBusiness) {
 
 /** Header, colours, footer and the phone's bottom action bar around every
  * page of a salon's public website. */
-export function SiteShell({
+export async function SiteShell({
   locale,
   business,
   branches,
@@ -68,6 +70,8 @@ export function SiteShell({
   const hasNews = business._count.articles > 0;
   const address = siteAddress(business);
   const { status, label } = siteStatusLabel(locale, business);
+  // The prize wheel never gets in the way of booking.
+  const [tier, game] = await Promise.all([businessWebsiteTier(business.id), hideMobileBar || preview ? null : siteGame(business.id, locale)]);
   const bookingHref = bookHref ?? `/site/${business.slug}/booking?locale=${locale}`;
 
   return (
@@ -113,11 +117,12 @@ export function SiteShell({
         hasShop={hasShop}
         hasOffers={hasOffers}
         hasNews={hasNews}
-        tier={websiteTier(business.landingPage?.planUntil)}
+        tier={tier}
       />
 
       {/* Thumb-reach actions on phones: book, call, WhatsApp. */}
       <SiteChatBubble slug={business.slug} locale={locale} raised={!hideMobileBar} />
+      {game && <SiteGame game={game} locale={locale} raised />}
       {!hideMobileBar && (
       <div className="fixed inset-x-0 bottom-0 z-40 border-t border-lp-line bg-lp-bg/95 px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 backdrop-blur-xl sm:hidden">
         <div className="flex items-center gap-3">

@@ -5,7 +5,7 @@ import { X } from "lucide-react";
 import { usePathname } from "@/i18n/navigation";
 import { WheelPlay } from "@/components/wheel/wheel-play";
 import { inFinland, readWheel, writeWheel } from "@/components/wheel/store";
-import { consentNeedsAsking } from "@/lib/consent";
+import { useAutoOpen } from "@/components/wheel/use-auto-open";
 import type { PublicWheel } from "@/lib/wheel/config";
 import { wheelStrings } from "@/lib/wheel/strings";
 
@@ -30,57 +30,11 @@ export function WheelFloat({ wheel, locale }: { wheel: PublicWheel; locale: stri
     if (dialog.current && !dialog.current.open) dialog.current.showModal();
   }, []);
 
-  const { showTimer, seconds, showExit, exitSeconds, againDays } = wheel;
-  useEffect(() => {
-    if (hidden || !ready) return;
-    const start = Date.now();
-    let off = false;
-    const auto = () => {
-      const m = readWheel();
-      if (off || m.joined || m.token || (m.shownAt && Date.now() - m.shownAt < againDays * DAY)) return;
-      // Not while the cookie question waits, another window is open, or someone is typing.
-      const el = document.activeElement;
-      const typing = el instanceof HTMLElement && /^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName);
-      const playing = Array.from(document.querySelectorAll("video")).some((v) => !v.paused);
-      if (typing || playing || consentNeedsAsking() || document.querySelector("dialog[open],[aria-modal=true]")) return;
-      off = true;
-      show();
-    };
-    const leaving = () => {
-      if (showExit && Date.now() - start > exitSeconds * 1000) auto();
-    };
-    const timer = showTimer
-      ? setInterval(() => {
-          if (document.visibilityState === "visible" && Date.now() - start > seconds * 1000) auto();
-        }, 1000)
-      : undefined;
-    // Computer: the mouse goes out through the top. Phone: coming back to the tab, or a quick scroll up.
-    const out = (e: MouseEvent) => {
-      if (!e.relatedTarget && e.clientY <= 0) leaving();
-    };
-    const back = () => {
-      if (document.visibilityState === "visible") leaving();
-    };
-    let y0 = window.scrollY;
-    let t0 = 0;
-    const scroll = () => {
-      const now = Date.now();
-      if (now - t0 < 90) return;
-      if (y0 - window.scrollY > 260 && window.scrollY < 500 && now - t0 < 400) leaving();
-      y0 = window.scrollY;
-      t0 = now;
-    };
-    document.addEventListener("mouseout", out);
-    document.addEventListener("visibilitychange", back);
-    window.addEventListener("scroll", scroll, { passive: true });
-    return () => {
-      off = true;
-      clearInterval(timer);
-      document.removeEventListener("mouseout", out);
-      document.removeEventListener("visibilitychange", back);
-      window.removeEventListener("scroll", scroll);
-    };
-  }, [hidden, ready, show, showTimer, seconds, showExit, exitSeconds, againDays]);
+  const played = useCallback(() => {
+    const m = readWheel();
+    return !!(m.joined || m.token || (m.shownAt && Date.now() - m.shownAt < wheel.againDays * DAY));
+  }, [wheel.againDays]);
+  useAutoOpen({ enabled: !hidden && ready, rules: wheel, done: played, open: show });
 
   if (hidden || !ready) return null;
   return (

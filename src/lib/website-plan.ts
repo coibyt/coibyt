@@ -4,7 +4,7 @@ import { notifyAdminsOfDomains } from "@/lib/site-domain-plan";
 /** The self-serve website plan sold on /website: free forever, PRO for a
  * price (see website-plan-constants.ts). A gift code adds PRO months; with
  * no code a new website gets PRO for TRIAL_DAYS, then stays on FREE. */
-import { FOUNDING_CODE_PREFIX, FOUNDING_SLOTS, TRIAL_DAYS, websiteTier, type WebsiteTier } from "@/lib/website-plan-constants";
+import { FOUNDING_CODE_PREFIX, FOUNDING_SLOTS, PLAN_SINCE, TRIAL_DAYS, planEnd, websiteTier, type WebsiteTier } from "@/lib/website-plan-constants";
 export * from "@/lib/website-plan-constants";
 
 export type CodeError = "NOT_FOUND" | "USED_UP" | "EXPIRED" | "ALREADY_USED";
@@ -41,12 +41,13 @@ export async function startWebsitePlan(businessId: string, rawCode: string | nul
     select: { id: true, planUntil: true, planCode: true },
   });
   const now = new Date();
+  const ends = await proUntil(businessId);
 
   if (rawCode && normalizeCode(rawCode)) {
     const check = await checkGiftCode(rawCode);
     if (!check.ok) return check;
     if (landing.planCode === check.code) return { ok: false, error: "ALREADY_USED" };
-    const base = landing.planUntil && landing.planUntil > now ? landing.planUntil : now;
+    const base = ends && ends > now ? ends : now;
     const until = addMonths(base, check.months);
     await prisma.$transaction([
       prisma.websiteGiftCode.update({ where: { code: check.code }, data: { uses: { increment: 1 } } }),
@@ -69,8 +70,28 @@ export async function foundingSeatsLeft(): Promise<number> {
   return Math.max(0, FOUNDING_SLOTS - taken);
 }
 
-/** The salon's website plan tier (LEGACY when it never joined the self-serve plan). */
+const PLAN = { createdAt: true, landingPage: { select: { planUntil: true } } } as const;
+/** The plans of all the owner's salons, this one first. */
+async function ownerPlans(businessId: string) {
+  const b = await prisma.business.findUnique({ where: { id: businessId }, select: { ...PLAN, owner: { select: { businesses: { where: { isDemo: false, id: { not: businessId } }, select: PLAN } } } } });
+  return b ? [b, ...b.owner.businesses] : [];
+}
+
+/** The day Pro ends for this salon (the latest among the owner's branches), past or coming; null with no end. */
+export async function proUntil(businessId: string): Promise<Date | null> {
+  const ends = (await ownerPlans(businessId)).map(planEnd);
+  if (!ends.length || ends[0] === null) return null;
+  return ends.reduce((a, b) => (b && (!a || b > a) ? b : a), null);
+}
+
+/** The salon's plan. One Pro plan covers all the owner's branches, so the best one counts. */
 export async function businessWebsiteTier(businessId: string): Promise<WebsiteTier> {
-  const landing = await prisma.landingPage.findUnique({ where: { businessId }, select: { planUntil: true } });
-  return websiteTier(landing?.planUntil);
+  const tiers = (await ownerPlans(businessId)).map((b) => websiteTier(planEnd(b)));
+  return tiers.includes("PRO") ? "PRO" : tiers.includes("LEGACY") ? "LEGACY" : "FREE";
+}
+
+/** Basic is one salon; more branches need Pro. Owners from before the plan add them as before. */
+export async function canAddBranch(ownerId: string): Promise<boolean> {
+  const owned = await prisma.business.findMany({ where: { ownerId }, select: PLAN });
+  return !owned.length || owned.some((b) => b.createdAt < PLAN_SINCE || websiteTier(planEnd(b)) !== "FREE");
 }

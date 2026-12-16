@@ -3,13 +3,14 @@ import { requireOwnerOrReadOnlyViewer } from "@/lib/current-business";
 import { prisma } from "@/lib/prisma";
 import { loadLandingEditor } from "@/lib/landing-editor-data";
 import { listLibraryWebsites, salonLibraryGroup } from "@/lib/website-library";
-import { foundingSeatsLeft } from "@/lib/website-plan";
+import { businessWebsiteTier, foundingSeatsLeft, proUntil } from "@/lib/website-plan";
 import { LandingPublishCard } from "@/components/landing-publish-card";
 import { LandingEditor } from "@/components/landing-editor";
 import { ReadOnlyBanner } from "@/components/read-only-banner";
 import { WebsiteExtrasCard } from "@/components/offers/website-extras-card";
 import { WebsiteLibraryPicker } from "@/components/offers/website-library-picker";
 import { WebsitePlanCard } from "@/components/website-plan-card";
+import { SalonGameCard } from "@/components/site-game/game-card";
 import { WebsitePagesCard } from "@/components/website-pages-card";
 import { activatePaidPlan, stripeReady } from "@/lib/website-plan-checkout";
 import { CheckCircle2 } from "lucide-react";
@@ -49,6 +50,7 @@ export default async function MyWebsitePage({
     redirect({ href: back ? `/business/dashboard/landing?back=${encodeURIComponent(back)}` : "/business/dashboard/landing", locale });
     return null;
   }
+  const [tier, until] = await Promise.all([businessWebsiteTier(owned.businessId), proUntil(owned.businessId)]);
   const library = owned.isOwner ? await listLibraryWebsites() : [];
 
   // For the template library: does the website already have words or
@@ -68,10 +70,11 @@ export default async function MyWebsitePage({
       )}
       <LandingPublishCard slug={business.slug} initialPublished={landing.published} readOnly={!owned.isOwner} />
       {owned.isOwner && <WebsitePagesCard businessId={owned.businessId} slug={business.slug} locale={locale} />}
-      {owned.isOwner && (
+      {owned.isOwner && <SalonGameCard businessId={owned.businessId} locale={locale} />}
+      {owned.isOwner && tier !== "LEGACY" && (
         <WebsitePlanCard
           locale={locale}
-          until={landing.planUntil.toISOString()}
+          until={(until ?? landing.planUntil).toISOString()}
           currency={business.defaultCurrency === "VND" ? "VND" : "EUR"}
           seatsLeft={await foundingSeatsLeft()}
           canPayOnline={stripeReady()}

@@ -381,6 +381,8 @@ model Business {
   services                Service[]
   serviceGroups           ServiceGroup[]
   landingPage             LandingPage?
+  salonGame               SalonGame?
+  salonGameEntries        SalonGameEntry[]
   offerPages              OfferPage[]
   siteDomains             SiteDomain[]
   websiteRequests         WebsiteRequest[]
@@ -3607,4 +3609,38 @@ model CourseCode {
   note       String?   @db.VarChar(190)
   sourceRef  String?   @unique @db.VarChar(190)
   createdAt  DateTime  @default(now())
+}
+
+// ── The prize wheel on a salon's own website (Pro plan; src/lib/site-game) ──
+
+model SalonGame {
+  businessId String   @id
+  business   Business @relation(fields: [businessId], references: [id], onDelete: Cascade)
+  on         Boolean  @default(false)
+  /// Prizes, odds, dates and texts as JSON (SalonGameConfig).
+  config     String   @db.Text
+  updatedAt  DateTime @updatedAt
+}
+
+/// One visitor's turn: one mailbox, one turn per salon.
+model SalonGameEntry {
+  id          String    @id @default(cuid())
+  businessId  String
+  business    Business  @relation(fields: [businessId], references: [id], onDelete: Cascade)
+  email       String
+  emailKey    String
+  name        String?   @db.VarChar(80)
+  locale      String    @default("en") @db.VarChar(8)
+  marketingOk Boolean   @default(false)
+  prizeId     String    @db.VarChar(40)
+  prize       String    @db.VarChar(190)
+  /// Null when the slice gave nothing.
+  code        String?   @unique @db.VarChar(24)
+  expiresAt   DateTime?
+  usedAt      DateTime?
+  createdAt   DateTime  @default(now())
+
+  @@unique([businessId, emailKey])
+  @@index([businessId, createdAt])
+  @@index([businessId, prizeId])
 }
