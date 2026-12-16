@@ -17,8 +17,6 @@ import { formatMoney } from "@/lib/money";
 import { listLibraryWebsites } from "@/lib/website-library";
 import {
   checkGiftCode,
-  FOUNDING_SLOTS,
-  foundingSeatsLeft,
   FREE_AI_CUSTOMERS_PER_MONTH,
   PRO_PRICES,
   TRIAL_DAYS,
@@ -67,7 +65,7 @@ export async function generateMetadata({
 }
 
 /** The self-serve website offer: every template free forever, a Pro plan by
- * the month or year, a founding price for the first salons, and a Pro trial
+ * the month or year, and a Pro trial
  * (longer with a gift code from an ad: ?ma=CODE fills it in). */
 export default async function WebsitePlanPage({
   params,
@@ -81,12 +79,11 @@ export default async function WebsitePlanPage({
   const t = websitePlanStrings(locale);
 
   const rawCode = (ma ?? codeParam ?? "").slice(0, 40);
-  const [templates, session, gift, country, seatsLeft] = await Promise.all([
+  const [templates, session, gift, country] = await Promise.all([
     listLibraryWebsites(),
     auth(),
     rawCode ? checkGiftCode(rawCode) : Promise.resolve(null),
     visitorCountry(),
-    foundingSeatsLeft(),
   ]);
 
   // The Vietnamese page (the default, no prefix) opened from Europe on a
@@ -130,11 +127,8 @@ export default async function WebsitePlanPage({
     const savePct = Math.round((1 - prices.year / (prices.month * 12)) * 100);
     const vars = {
       month: money(prices.month),
-      founding: money(prices.founding),
       days: TRIAL_DAYS,
       ai: FREE_AI_CUSTOMERS_PER_MONTH,
-      slots: FOUNDING_SLOTS,
-      left: seatsLeft,
     };
     return { prices, money, savePct, vars };
   };
@@ -261,7 +255,7 @@ export default async function WebsitePlanPage({
           </div>
         </section>
 
-        {/* Price: Free forever and Pro, plus the founding seats */}
+        {/* Price: Free forever and Pro */}
         {perMarket((p) => (
           <section id="gia" className="scroll-mt-20 bg-white py-14 sm:py-20">
             <div className="container max-w-5xl">
@@ -351,44 +345,6 @@ export default async function WebsitePlanPage({
                   >
                     {fillIn(t.tryPro, p.vars)}
                   </a>
-                </div>
-              </div>
-
-              {/* Founding seats */}
-              <div className="mx-auto mt-6 max-w-4xl overflow-hidden rounded-[28px] border border-[#e8d3a6] bg-gradient-to-r from-[#fdf6e7] via-[#fdf9f0] to-white p-6 sm:p-7">
-                <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-                  <div className="min-w-0">
-                    <p className="flex items-center gap-2 text-base font-extrabold text-ink-900">
-                      <Sparkles className="h-5 w-5 shrink-0 text-[#b08a3e]" />
-                      {fillIn(t.foundingTitle, p.vars)}
-                    </p>
-                    <p className="mt-1 text-sm text-ink-600">
-                      {fillIn(t.foundingText, {
-                        price: p.money(p.prices.founding),
-                      })}
-                    </p>
-                  </div>
-                  <div className="shrink-0 text-left sm:text-right">
-                    {seatsLeft > 0 ? (
-                      <>
-                        <p className="text-2xl font-extrabold text-[#8a6a2a]">
-                          {fillIn(t.foundingLeft, p.vars)}
-                        </p>
-                        <div className="mt-2 h-2 w-full overflow-hidden rounded-full bg-[#efe2c4] sm:w-48">
-                          <div
-                            className="h-full rounded-full bg-gradient-to-r from-[#d9b25c] to-[#b9852d]"
-                            style={{
-                              width: `${Math.max(4, ((FOUNDING_SLOTS - seatsLeft) / FOUNDING_SLOTS) * 100)}%`,
-                            }}
-                          />
-                        </div>
-                      </>
-                    ) : (
-                      <p className="text-sm font-bold text-ink-500">
-                        {t.foundingGone}
-                      </p>
-                    )}
-                  </div>
                 </div>
               </div>
 

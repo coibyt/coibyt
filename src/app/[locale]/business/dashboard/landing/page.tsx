@@ -11,7 +11,7 @@ import { WebsiteExtrasCard } from "@/components/offers/website-extras-card";
 import { SalonGameCard } from "@/components/site-game/game-card";
 import { WebsitePagesCard } from "@/components/website-pages-card";
 import { WebsitePlanCard } from "@/components/website-plan-card";
-import { businessWebsiteTier, foundingSeatsLeft, proUntil } from "@/lib/website-plan";
+import { businessWebsiteTier, proUntil } from "@/lib/website-plan";
 import { stripeReady } from "@/lib/website-plan-checkout";
 import { safeBack } from "@/lib/site-page-editors";
 
@@ -53,7 +53,7 @@ export default async function LandingDashboardPage({
       <LandingPublishCard slug={business.slug} initialPublished={landing.published} readOnly={!owned.isOwner} />
       {owned.isOwner && <WebsitePagesCard businessId={owned.businessId} slug={business.slug} locale={locale} />}
       {owned.isOwner && until && tier !== "LEGACY" && (
-        <WebsitePlanCard locale={locale} until={until.toISOString()} currency={business.defaultCurrency === "VND" ? "VND" : "EUR"} seatsLeft={await foundingSeatsLeft()} canPayOnline={stripeReady()} />
+        <WebsitePlanCard locale={locale} until={until.toISOString()} currency={business.defaultCurrency === "VND" ? "VND" : "EUR"} canPayOnline={stripeReady()} />
       )}
       {owned.isOwner && <SalonGameCard businessId={owned.businessId} locale={locale} />}
       {owned.isOwner && (

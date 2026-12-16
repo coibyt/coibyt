@@ -4,7 +4,7 @@ import { notifyAdminsOfDomains } from "@/lib/site-domain-plan";
 /** The self-serve website plan sold on /website: free forever, PRO for a
  * price (see website-plan-constants.ts). A gift code adds PRO months; with
  * no code a new website gets PRO for TRIAL_DAYS, then stays on FREE. */
-import { FOUNDING_CODE_PREFIX, FOUNDING_SLOTS, PLAN_SINCE, TRIAL_DAYS, planEnd, websiteTier, type WebsiteTier } from "@/lib/website-plan-constants";
+import { PLAN_SINCE, TRIAL_DAYS, planEnd, websiteTier, type WebsiteTier } from "@/lib/website-plan-constants";
 export * from "@/lib/website-plan-constants";
 
 export type CodeError = "NOT_FOUND" | "USED_UP" | "EXPIRED" | "ALREADY_USED";
@@ -62,12 +62,6 @@ export async function startWebsitePlan(businessId: string, rawCode: string | nul
   const until = new Date(now.getTime() + TRIAL_DAYS * 24 * 60 * 60 * 1000);
   await prisma.landingPage.update({ where: { id: landing.id }, data: { planUntil: until } });
   return { ok: true, until, months: null };
-}
-
-/** How many founding-price seats are still open (salons on a FOUNDER… code count as taken). */
-export async function foundingSeatsLeft(): Promise<number> {
-  const taken = await prisma.landingPage.count({ where: { planCode: { startsWith: FOUNDING_CODE_PREFIX } } });
-  return Math.max(0, FOUNDING_SLOTS - taken);
 }
 
 const PLAN = { createdAt: true, landingPage: { select: { planUntil: true } } } as const;

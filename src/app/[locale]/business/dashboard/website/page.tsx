@@ -3,7 +3,7 @@ import { requireOwnerOrReadOnlyViewer } from "@/lib/current-business";
 import { prisma } from "@/lib/prisma";
 import { loadLandingEditor } from "@/lib/landing-editor-data";
 import { listLibraryWebsites, salonLibraryGroup } from "@/lib/website-library";
-import { businessWebsiteTier, foundingSeatsLeft, proUntil } from "@/lib/website-plan";
+import { businessWebsiteTier, proUntil } from "@/lib/website-plan";
 import { LandingPublishCard } from "@/components/landing-publish-card";
 import { LandingEditor } from "@/components/landing-editor";
 import { ReadOnlyBanner } from "@/components/read-only-banner";
@@ -76,7 +76,6 @@ export default async function MyWebsitePage({
           locale={locale}
           until={(until ?? landing.planUntil).toISOString()}
           currency={business.defaultCurrency === "VND" ? "VND" : "EUR"}
-          seatsLeft={await foundingSeatsLeft()}
           canPayOnline={stripeReady()}
         />
       )}

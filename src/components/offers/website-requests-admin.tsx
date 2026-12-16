@@ -6,7 +6,7 @@ import { Link } from "@/i18n/navigation";
 import { ExternalLink, Globe, Loader2, LogIn, LogOut, RefreshCw } from "lucide-react";
 import { PACKAGE_PRICES, packageText, type WebsitePackage } from "@/lib/website-service";
 
-const PLAN_LABELS: Record<string, string> = { PLAN_MONTH: "Pro theo tháng", PLAN_YEAR: "Pro theo năm", PLAN_FOUNDING: "Pro giá sáng lập (năm)" };
+const PLAN_LABELS: Record<string, string> = { PLAN_MONTH: "Pro theo tháng", PLAN_YEAR: "Pro theo năm", PLAN_FOUNDING: "Pro giá sáng lập (đã bỏ)" };
 
 type Req = {
   id: string;
@@ -114,7 +114,7 @@ export function WebsiteRequestsAdmin({ requests, domains, actingBusinessId }: { 
                     </p>
                   ) : r.package.startsWith("PLAN_") ? (
                     <p className="mt-1 text-sm">
-                      Nâng cấp website <b>{PLAN_LABELS[r.package] ?? r.package}</b>. Thu tiền xong, tạo mã quà tặng cho tiệm (giá sáng lập: mã bắt đầu bằng FOUNDER).
+                      Nâng cấp website <b>{PLAN_LABELS[r.package] ?? r.package}</b>. Thu tiền xong, tạo mã quà tặng cho tiệm.
                     </p>
                   ) : (
                     <p className="mt-1 text-sm">

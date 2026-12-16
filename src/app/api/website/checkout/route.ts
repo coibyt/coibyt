@@ -3,7 +3,7 @@ import { auth } from "@/auth";
 import { getBusinessAccess } from "@/lib/current-business";
 import { createPlanCheckout, stripeReady, type PlanPeriod } from "@/lib/website-plan-checkout";
 
-const PERIODS = ["founding", "year", "month"] as const;
+const PERIODS = ["year", "month"] as const;
 
 /** Pay for the website plan by card: returns a Stripe Checkout URL. */
 export async function POST(req: Request) {
@@ -29,7 +29,6 @@ export async function POST(req: Request) {
     if (!url) return NextResponse.json({ error: "NO_URL" }, { status: 502 });
     return NextResponse.json({ url });
   } catch (err) {
-    if (err instanceof Error && err.message === "SOLD_OUT") return NextResponse.json({ error: "SOLD_OUT" }, { status: 409 });
     console.error("[POST /api/website/checkout]", err);
     return NextResponse.json({ error: "STRIPE_ERROR" }, { status: 502 });
   }

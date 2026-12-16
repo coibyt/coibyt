@@ -13,13 +13,11 @@ const T = {
     free: "Đang dùng gói Cơ bản miễn phí (Pro đã hết ngày {date}).",
     hint: "Bấm vào một gói để xem chi tiết.",
     tabFree: "Cơ bản",
-    founding: "Giá sáng lập",
     year: "Theo năm",
     month: "Theo tháng",
     perYear: "/năm",
     perMonth: "/tháng",
     forever: "mãi mãi",
-    foundingNote: "Giữ giá này mãi mãi · còn {left} suất",
     yearNote: "Trả một lần cho 12 tháng, tiết kiệm {pct}% so với trả theo tháng",
     monthNote: "Trả từng tháng, dừng lúc nào cũng được",
     freeNote: "Website vẫn chạy mãi mãi, không cần thanh toán",
@@ -30,7 +28,6 @@ const T = {
     pay: "Thanh toán để kích hoạt",
     payNote: "Thanh toán bằng thẻ qua Stripe, an toàn. Trả xong gói Pro tự bật ngay.",
     sent: "Đã gửi yêu cầu. VaraaAi sẽ gửi cách thanh toán cho bạn và bật gói trong vòng 24 giờ.",
-    soldOut: "Đã hết suất giá sáng lập.",
     tooMany: "Bạn đã gửi yêu cầu rồi, VaraaAi sẽ liên hệ sớm.",
     code: "Có mã quà tặng? Nhập vào đây",
     apply: "Dùng mã",
@@ -44,13 +41,11 @@ const T = {
     free: "You're on the free Basic plan (Pro ended on {date}).",
     hint: "Tap a plan to see what's in it.",
     tabFree: "Basic",
-    founding: "Founding price",
     year: "Yearly",
     month: "Monthly",
     perYear: "/year",
     perMonth: "/month",
     forever: "forever",
-    foundingNote: "Yours for good · {left} seats left",
     yearNote: "Pay once for 12 months, {pct}% less than monthly",
     monthNote: "Pay month by month, stop any time",
     freeNote: "Your website stays online for good, no payment needed",
@@ -61,7 +56,6 @@ const T = {
     pay: "Pay to activate",
     payNote: "Secure card payment with Stripe. Pro switches on as soon as you have paid.",
     sent: "Request sent. VaraaAi will send you the payment details and switch on the plan within 24 hours.",
-    soldOut: "The founding seats are gone.",
     tooMany: "You've already sent a request; we'll be in touch soon.",
     code: "Have a gift code? Enter it here",
     apply: "Apply",
@@ -75,13 +69,11 @@ const T = {
     free: "Käytössä on ilmainen Perus-paketti (Pro päättyi {date}).",
     hint: "Napauta pakettia nähdäksesi sen sisällön.",
     tabFree: "Perus",
-    founding: "Perustajahinta",
     year: "Vuosittain",
     month: "Kuukausittain",
     perYear: "/vuosi",
     perMonth: "/kk",
     forever: "aina",
-    foundingNote: "Hinta pysyy aina · {left} paikkaa jäljellä",
     yearNote: "Maksa kerran 12 kuukaudesta, {pct} % halvempi kuin kuukausittain",
     monthNote: "Maksa kuukausi kerrallaan, lopeta milloin vain",
     freeNote: "Sivusi pysyvät verkossa aina, ei maksua",
@@ -92,7 +84,6 @@ const T = {
     pay: "Maksa ja ota käyttöön",
     payNote: "Turvallinen korttimaksu Stripen kautta. Pro aktivoituu heti maksun jälkeen.",
     sent: "Pyyntö lähetetty. VaraaAi lähettää maksuohjeet ja avaa paketin 24 tunnin sisällä.",
-    soldOut: "Perustajapaikat on jo varattu.",
     tooMany: "Olet jo lähettänyt pyynnön, otamme pian yhteyttä.",
     code: "Onko sinulla lahjakoodi? Syötä se tähän",
     apply: "Käytä",
@@ -104,7 +95,7 @@ const T = {
 
 const fill = (s: string, v: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (_, k: string) => String(v[k] ?? ""));
 
-type Period = "founding" | "year" | "month";
+type Period = "year" | "month";
 type Tab = "free" | Period;
 
 /** Website editor: which plan the salon's website is on (Pro until a date, or
@@ -115,13 +106,11 @@ export function WebsitePlanCard({
   locale,
   until,
   currency,
-  seatsLeft,
   canPayOnline = false,
 }: {
   locale: string;
   until: string;
   currency: PlanCurrency;
-  seatsLeft: number;
   /** Stripe is set up: "pay to activate" opens card payment; otherwise it sends a request. */
   canPayOnline?: boolean;
 }) {
@@ -175,11 +164,6 @@ export function WebsitePlanCard({
         window.location.href = out.url;
         return;
       }
-      if (out?.error === "SOLD_OUT") {
-        setAsking(null);
-        setUpMsg({ ok: false, text: t.soldOut });
-        return;
-      }
       // Card payment not available right now: fall back to a request.
     }
     const res = await fetch("/api/website/upgrade", {
@@ -190,13 +174,12 @@ export function WebsitePlanCard({
     const data = (await res?.json().catch(() => null)) as { ok?: boolean; error?: string } | null;
     setAsking(null);
     if (res?.ok && data?.ok) setUpMsg({ ok: true, text: t.sent });
-    else setUpMsg({ ok: false, text: data?.error === "SOLD_OUT" ? t.soldOut : data?.error === "TOO_MANY" ? t.tooMany : t.error });
+    else setUpMsg({ ok: false, text: data?.error === "TOO_MANY" ? t.tooMany : t.error });
   }
 
   const tabs: { key: Tab; label: string; price: string; note: string; best?: boolean }[] = [
     { key: "free", label: t.tabFree, price: `${money(0)} ${t.forever}`, note: t.freeNote },
-    ...(seatsLeft > 0 ? [{ key: "founding" as const, label: t.founding, price: money(prices.founding) + t.perYear, note: fill(t.foundingNote, { left: seatsLeft }), best: true }] : []),
-    { key: "year", label: t.year, price: money(prices.year) + t.perYear, note: fill(t.yearNote, { pct: savePct }) },
+    { key: "year", label: t.year, price: money(prices.year) + t.perYear, note: fill(t.yearNote, { pct: savePct }), best: true },
     { key: "month", label: t.month, price: money(prices.month) + t.perMonth, note: t.monthNote },
   ];
   const open = tabs.find((x) => x.key === tab) ?? null;

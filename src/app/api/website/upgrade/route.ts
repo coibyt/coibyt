@@ -5,9 +5,9 @@ import { prisma } from "@/lib/prisma";
 import { sendMail } from "@/lib/mailer";
 import { esc } from "@/lib/email/ui";
 import { formatMoney } from "@/lib/money";
-import { foundingSeatsLeft, PRO_PRICES } from "@/lib/website-plan";
+import { PRO_PRICES } from "@/lib/website-plan";
 
-const PERIODS = { month: "PLAN_MONTH", year: "PLAN_YEAR", founding: "PLAN_FOUNDING" } as const;
+const PERIODS = { month: "PLAN_MONTH", year: "PLAN_YEAR" } as const;
 
 /** An owner asks to move the salon's website to PRO. Until online payment is
  * wired up, this records a request for the admin (Admin → Website hộ) and
@@ -18,7 +18,6 @@ export async function POST(req: Request) {
   const body = (await req.json().catch(() => ({}))) as { period?: unknown; phone?: unknown; locale?: unknown };
   const period = typeof body.period === "string" && body.period in PERIODS ? (body.period as keyof typeof PERIODS) : null;
   if (!period) return NextResponse.json({ error: "INVALID" }, { status: 400 });
-  if (period === "founding" && (await foundingSeatsLeft()) === 0) return NextResponse.json({ error: "SOLD_OUT" }, { status: 409 });
 
   const business = access.business;
   const since = new Date(Date.now() - 24 * 3600 * 1000);
@@ -54,7 +53,7 @@ export async function POST(req: Request) {
       to: a.email,
       replyTo: email || undefined,
       subject: `Nâng cấp website Pro (${price}): ${business.name}`,
-      html: `<p><b>${esc(business.name)}</b>${business.city ? `, ${esc(business.city)}` : ""} muốn nâng cấp website lên <b>Pro</b>: ${esc(price)}${period === "founding" ? " (giá sáng lập)" : ""}.</p><p>${esc(email)}${phone ? ` · ${esc(phone)}` : ""}</p><p>Thu tiền xong, tạo mã quà tặng ở Admin → Website hộ và gửi cho tiệm${period === "founding" ? " (mã bắt đầu bằng FOUNDER để tính suất sáng lập)" : ""}.</p>`,
+      html: `<p><b>${esc(business.name)}</b>${business.city ? `, ${esc(business.city)}` : ""} muốn nâng cấp website lên <b>Pro</b>: ${esc(price)}.</p><p>${esc(email)}${phone ? ` · ${esc(phone)}` : ""}</p><p>Thu tiền xong, tạo mã quà tặng ở Admin → Website hộ và gửi cho tiệm.</p>`,
     }).catch(() => {});
   }
   return NextResponse.json({ ok: true });

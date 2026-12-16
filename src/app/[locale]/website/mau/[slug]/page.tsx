@@ -8,8 +8,7 @@ import { adminShots, industryBySlug, industryCopy } from "@/lib/template-seo";
 import { demoLang, relatedTemplates, templateDetail } from "@/lib/template-detail";
 import { templatePageStrings } from "@/lib/template-page-strings";
 import { fillIn, websitePlanStrings } from "@/lib/website-plan-strings";
-import { FOUNDING_SLOTS, FREE_AI_CUSTOMERS_PER_MONTH, PRO_PRICES, TRIAL_DAYS } from "@/lib/website-plan-constants";
-import { foundingSeatsLeft } from "@/lib/website-plan";
+import { FREE_AI_CUSTOMERS_PER_MONTH, PRO_PRICES, TRIAL_DAYS } from "@/lib/website-plan-constants";
 import { formatMoney } from "@/lib/money";
 import { SalonReviews } from "@/components/listings/salon-reviews";
 import { SEO_LOCALES, absoluteUrl, faqJsonLd, jsonLd, localizedUrl, metaDescription } from "@/lib/seo";
@@ -93,7 +92,7 @@ export default async function TemplatePage({ params }: Props) {
   const currency = t.currency === "VND" ? "VND" : "EUR";
   const prices = PRO_PRICES[currency];
   const money = (n: number) => formatMoney(n, currency, locale);
-  const vars = { month: money(prices.month), founding: money(prices.founding), days: TRIAL_DAYS, ai: FREE_AI_CUSTOMERS_PER_MONTH, slots: FOUNDING_SLOTS, left: await foundingSeatsLeft() };
+  const vars = { month: money(prices.month), days: TRIAL_DAYS, ai: FREE_AI_CUSTOMERS_PER_MONTH };
   const faqs: [string, string][] = [...s.faqTpl(t.name), ...w.faqs.map(([q, a]) => [fillIn(q, vars), fillIn(a, vars)] as [string, string])];
   const kinds = t.kinds.slice(0, 4).join(", ").toLowerCase();
   // Screenshots of the demo's pages (public/website-shots, taken from the live demo).
@@ -264,7 +263,7 @@ async function IndustryPage({ locale, cat }: { locale: string; cat: LibraryWebsi
   const currency = locale === "vi" ? "VND" : "EUR";
   const prices = PRO_PRICES[currency];
   const money = (n: number) => formatMoney(n, currency, locale);
-  const vars = { month: money(prices.month), founding: money(prices.founding), days: TRIAL_DAYS, ai: FREE_AI_CUSTOMERS_PER_MONTH, slots: FOUNDING_SLOTS, left: await foundingSeatsLeft() };
+  const vars = { month: money(prices.month), days: TRIAL_DAYS, ai: FREE_AI_CUSTOMERS_PER_MONTH };
   const faqs = w.faqs.map(([q, a]) => [fillIn(q, vars), fillIn(a, vars)] as [string, string]);
   const ld = {
     "@context": "https://schema.org",
