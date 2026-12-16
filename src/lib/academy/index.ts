@@ -36,12 +36,14 @@ export function videoFor(lesson: Lesson, locale: string): (LessonVideo & { lang:
 
 const audienceOf = (lesson: Lesson): Audience => COURSES.find((c) => c.id === lesson.course)?.audience ?? "customer";
 
-/** Lesson numbers run 1…n within each audience, in curriculum order; a standalone course numbers its own lessons 1…n. */
+/** Lesson numbers run 1…n within each audience, in curriculum order; a standalone course numbers its own lessons 1…n, a series of them runs on from course to course. */
 function numbers() {
   const no = new Map<string, number>();
   const count: Record<Audience, number> = { customer: 0, owner: 0, pro: 0 };
+  const series: Record<string, number> = {};
   for (const c of COURSES) {
     LESSONS.filter((x) => x.course === c.id).forEach((l, i) => {
+      if (c.series) return void no.set(l.slug, (series[c.series] = (series[c.series] ?? 0) + 1));
       if (c.standalone) return void no.set(l.slug, i + 1);
       count[c.audience] += 1;
       no.set(l.slug, count[c.audience]);
@@ -101,9 +103,10 @@ export function lessonPageData(slug: string, locale: string) {
   const { no, count } = numbers();
   const audience = audienceOf(lesson);
   const course = COURSES.find((c) => c.id === lesson.course)!;
-  // A standalone course is its own path; the track is every other course of the audience.
+  // A standalone course (or series) is its own path; the track is every other course of the audience.
+  const path = course.series ? COURSES.filter((c) => c.series === course.series) : [course];
   const track = course.standalone
-    ? LESSONS.filter((l) => l.course === course.id)
+    ? path.flatMap((c) => LESSONS.filter((l) => l.course === c.id))
     : COURSES.filter((c) => c.audience === audience && !c.standalone).flatMap((c) => LESSONS.filter((l) => l.course === c.id));
   const at = track.findIndex((l) => l.slug === slug);
   // Next lesson with a video — wrapping round, so the last lesson leads back to the first one not on screen.

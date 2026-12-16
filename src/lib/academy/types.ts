@@ -33,6 +33,8 @@ export interface Course {
   /** A course about another product (Tositeo, tositeo.ts; Babelisa, babelisa.ts): its lessons are numbered 1…n on their own
    * and do not count toward the track's certificate. */
   standalone?: boolean;
+  /** Standalone courses that follow each other (so-tay.ts): lesson numbers and "next lesson" run on from one to the next. */
+  series?: string;
 }
 
 export interface QuizQuestion {

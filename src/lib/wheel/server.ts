@@ -79,14 +79,14 @@ async function rewardFor(prize: Pick<Prize, "kind" | "value">, ref: string): Pro
   if (prize.kind === "pro") {
     const code = `PRO-${randomCode(8)}`;
     await prisma.websiteGiftCode.create({ data: { code, months: prize.value, maxUses: 1, expiresAt: new Date(Date.now() + 90 * day), note: "Vòng quay" } });
-    // A year of Pro comes with the five courses: the same code opens them in the Academy.
+    // A year of Pro comes with all the courses: the same code opens them in the Academy.
     if (prize.value >= 12) await prisma.courseCode.create({ data: { code, courseId: "all", expiresAt: new Date(Date.now() + 90 * day), note: "Vòng quay, kèm Pro 1 năm", sourceRef: ref } });
     return code;
   }
   return null;
 }
 
-/** A study card: one course of your choice, or all five, for a year. */
+/** A study card: one course of your choice, or all of them, for a year. */
 export async function studyCard(kind: "one" | "all", ref: string, note: string) {
   const had = await prisma.courseCode.findUnique({ where: { sourceRef: ref } });
   if (had) return had;
@@ -184,7 +184,7 @@ export interface PlayerState {
   inviteUrl: string;
   displayName: string | null;
   spinsLeft: number;
-  prize: { id: string; kind: string; name: string; rewardCode: string | null; rewardUrl: string | null; /** The same code also opens the five courses. */ coursesUrl: string | null } | null;
+  prize: { id: string; kind: string; name: string; rewardCode: string | null; rewardUrl: string | null; /** The same code also opens all the courses. */ coursesUrl: string | null } | null;
   friends: number;
   rank: number | null;
   cards: { code: string; used: boolean; all: boolean; url: string }[];

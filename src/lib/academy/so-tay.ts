@@ -1,11 +1,11 @@
 /** "Sổ tay chủ tiệm" / "The Salon Owner's Notebook" (owner, 2026-12-12; season two from 2026-12-13, episodes 31-50 from 2026-12-14, 51-60 from 2026-12-16): short vertical videos that follow one
  * salon owner (chị Thu in Vietnamese, Hanna in English and Finnish) through pricing, pay, bookings, reviews and staff.
- * A standalone course in the Academy's "owner" tab, numbered from 1 on its own; every lesson has a wiki article.
+ * Six small standalone courses in the Academy's "owner" tab, numbered 1-60 as one series; every lesson has a wiki article.
  *
  * Videos are made outside this repo (C:\\Users\\thehi\\video-use\\area-videos, so-tay-chu-tiem-NN[-fi|-en]); they are
  * 1080×1920. The characters are illustrative and every figure in them is an example. Finnish and English recordings:
  * dubs.ts. Lesson texts: so-tay-lessons.json (built by hocvien/build.py there). */
-import { l3, type Course, type L3, type Lesson, type LessonVideo, type QuizQuestion } from "@/lib/academy/types";
+import { l3, type Course, type CourseIcon, type L3, type Lesson, type LessonVideo, type QuizQuestion } from "@/lib/academy/types";
 import { videoUrl } from "@/lib/media";
 import TEXTS from "./so-tay-lessons.json";
 
@@ -82,20 +82,75 @@ const video = (slug: string): LessonVideo => ({
   portrait: { poster: `/academy/${slug}-v.jpg` },
 });
 
-export const SO_TAY_COURSES: Course[] = [
-  {
-    id: "o-so-tay",
-    audience: "owner",
-    icon: "briefcase",
-    standalone: true,
-    title: l3("Sổ tay chủ tiệm: 60 chuyện chủ salon nào cũng gặp", "The Salon Owner's Notebook: 60 situations every owner meets", "Salonkiyrittäjän muistikirja: 60 tilannetta salongin arjesta"),
-    body: l3(
-      "Sáu mươi video ngắn kể chuyện một chủ tiệm nail: tăng giá, trả lương, tuyển và giữ thợ, đặt cọc, quảng cáo, thuế, mở tiệm thứ hai. Nhân vật và con số là ví dụ.",
-      "Sixty short videos about one nail salon owner: prices, hiring and keeping techs, deposits, ads, taxes, opening a second salon. Characters and figures are examples.",
-      "Kuusikymmentä lyhyttä videota kynsisalongin omistajasta: hinnat, palkat, rekrytointi, ennakkomaksut, mainonta, verot ja toisen salongin avaaminen. Hahmot ja luvut ovat esimerkkejä."
+/** Ten episodes each, in the order of the story (owner, 2026-12-16: small courses, each with its own price; paid.ts locks
+ * the last three of each). [icon, title, body] */
+const PARTS: [CourseIcon, L3, L3][] = [
+  [
+    "trending",
+    l3("Giá, lương và lịch hẹn", "Prices, pay and bookings", "Hinnat, palkat ja varaukset"),
+    l3(
+      "Khách chỉ chọn chủ, tăng giá, tiền lời một bộ móng, lương thợ, đặt cọc và giữ thợ giỏi.",
+      "Clients who only want the owner, raising prices, what a set really earns, pay, deposits and keeping a good tech.",
+      "Asiakkaat haluavat vain omistajan, hinnankorotus, yhden työn tuotto, palkat, ennakkomaksut ja hyvän tekijän pitäminen."
     ),
-  },
+  ],
+  [
+    "heart",
+    l3("Khách quay lại, tiệm tự chạy", "Clients come back, the salon runs", "Asiakkaat palaavat, salonki pyörii"),
+    l3(
+      "Chia khách, giao việc, khách mới, đánh giá 1 sao, giảm giá, tháng vắng và một tuần nghỉ của chủ.",
+      "Sharing clients, delegating, new clients, 1-star reviews, discounts, slow months and a week off for the owner.",
+      "Asiakkaiden jako, tehtävien siirto, uudet asiakkaat, yhden tähden arviot, alennukset, hiljaiset kuukaudet ja omistajan lomaviikko."
+    ),
+  ],
+  [
+    "briefcase",
+    l3("Tuyển thợ và chuyện khó xử", "Hiring and awkward moments", "Rekrytointi ja hankalat tilanteet"),
+    l3(
+      "Đăng tin, phỏng vấn, tuần đầu của thợ mới, thợ giận nhau, khách trễ hẹn, khách xin bớt giá.",
+      "Job ads, interviews, a new tech's first week, staff quarrels, late clients and clients who ask for a lower price.",
+      "Työpaikkailmoitus, haastattelu, uuden tekijän ensimmäinen viikko, tiimin riidat, myöhästyvät asiakkaat ja tinkiminen."
+    ),
+  ],
+  [
+    "megaphone",
+    l3("Khách quen và quảng cáo", "Regulars and marketing", "Vakioasiakkaat ja markkinointi"),
+    l3(
+      "Thẻ tích điểm, phiếu quà, nhắn khách cũ, chụp ảnh móng, lịch đăng bài, quảng cáo và xin đánh giá.",
+      "Loyalty cards, gift cards, messages to old clients, nail photos, a posting plan, ads and asking for reviews.",
+      "Leimakortti, lahjakortit, viestit vanhoille asiakkaille, kynsikuvat, julkaisuaikataulu, mainokset ja arvioiden pyytäminen."
+    ),
+  ],
+  [
+    "receipt",
+    l3("Tiền, thuế và lớn thêm", "Money, tax and growing", "Raha, verot ja kasvu"),
+    l3(
+      "Tách tiền tiệm và tiền nhà, thuế, tủ sơn, máy móc, hợp đồng thuê, tiệm mới bên cạnh, chọn người quản lý.",
+      "Salon money and home money, tax, polish stock, machines, the lease, a new salon next door and choosing a manager.",
+      "Salongin ja kodin rahat erilleen, verot, lakkavarasto, laitteet, vuokrasopimus, uusi naapurisalonki ja esihenkilön valinta."
+    ),
+  ],
+  [
+    "rocket",
+    l3("Mở tiệm thứ hai", "Opening a second salon", "Toisen salongin avaaminen"),
+    l3(
+      "Cần bao nhiêu tiền, vay, hùn vốn, chọn mặt bằng, sang tiệm cũ, sửa tiệm, đặt tên và ngày khai trương.",
+      "How much money, a loan, a partner, the place, taking over an old salon, renovation, the name and opening day.",
+      "Paljonko rahaa, laina, yhtiökumppani, tila, vanhan salongin osto, remontti, nimi ja avajaispäivä."
+    ),
+  ],
 ];
+const PART_SIZE = 10;
+
+export const SO_TAY_COURSES: Course[] = PARTS.map(([icon, title, body], i) => ({
+  id: `o-so-tay-${i + 1}`,
+  audience: "owner",
+  icon,
+  standalone: true,
+  series: "so-tay",
+  title: l3(`Sổ tay chủ tiệm ${i + 1}: ${title.vi}`, `The Salon Owner's Notebook ${i + 1}: ${title.en}`, `Salonkiyrittäjän muistikirja ${i + 1}: ${title.fi}`),
+  body: l3(`${body.vi} Nhân vật và con số là ví dụ.`, `${body.en} Characters and figures are examples.`, `${body.fi} Hahmot ja luvut ovat esimerkkejä.`),
+}));
 
 interface LessonText {
   slug: string;
@@ -105,9 +160,9 @@ interface LessonText {
   quiz: QuizQuestion[];
 }
 
-export const SO_TAY_LESSONS: Lesson[] = (TEXTS as LessonText[]).map((t) => ({
+export const SO_TAY_LESSONS: Lesson[] = (TEXTS as LessonText[]).map((t, i) => ({
   ...t,
-  course: "o-so-tay",
+  course: `o-so-tay-${Math.floor(i / PART_SIZE) + 1}`,
   video: video(t.slug),
   href: "/business",
   hrefLabel: l3("Mở salon miễn phí trên VaraaAi", "Open your salon on VaraaAi for free", "Avaa salonki VaraaAissa maksutta"),

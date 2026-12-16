@@ -3,7 +3,7 @@ import type { CourseCode, CourseGrant } from "@prisma/client";
 import { auth } from "@/auth";
 import { prisma } from "@/lib/prisma";
 import { anyCourse, findLesson, lessonsOfCourse } from "@/lib/academy";
-import { ALL, PAID_IDS, cleanPaid, discounted, euros, type PaidConfig } from "@/lib/academy/paid";
+import { ALL, NOTEBOOK, OFFER_IDS, cleanPaid, covers, discounted, euros, inNotebook, type PaidConfig } from "@/lib/academy/paid";
 import { paidStrings } from "@/lib/academy/paid-strings";
 import { ensureAcademyTables } from "@/lib/academy/setup";
 import { pick } from "@/lib/academy/types";
@@ -55,7 +55,7 @@ export function lockedCourse(config: PaidConfig, slug: string) {
 }
 
 export const activeGrants = (userId: string) => prisma.courseGrant.findMany({ where: { userId, revokedAt: null, OR: [{ expiresAt: null }, { expiresAt: { gt: new Date() } }] }, orderBy: { createdAt: "asc" } });
-export const opens = (grants: Pick<CourseGrant, "courseId">[], courseId: string) => grants.some((g) => g.courseId === ALL || g.courseId === courseId);
+export const opens = (grants: Pick<CourseGrant, "courseId">[], courseId: string) => grants.some((g) => covers(g.courseId, courseId));
 
 export interface Lock {
   courseId: string;
@@ -63,6 +63,8 @@ export interface Lock {
   free: number;
   price: string | null;
   bundle: string | null;
+  /** Price of the six notebook courses together, on a notebook lesson. */
+  notebook: string | null;
   signedIn: boolean;
 }
 
@@ -83,6 +85,7 @@ export async function lessonLock(slug: string, locale: string, preview = false):
       free: course.free,
       price: config.sell || preview ? euros(course.cents, locale) : null,
       bundle: config.sell || preview ? euros(config.bundleCents, locale) : null,
+      notebook: (config.sell || preview) && inNotebook(course.id) ? euros(config.notebookCents, locale) : null,
       signedIn: !!userId,
     },
     videoKey: null,
@@ -117,12 +120,12 @@ const addMonths = (months: number) => {
   return d;
 };
 
-/** Opens a course (or all five) with a code that covers the whole price. */
+/** Opens a course (or all of them) with a code that covers the whole price. */
 export async function redeemCode(userId: string, raw: unknown, wanted: unknown): Promise<{ ok: true } | { ok: false; error: CodeProblem }> {
   const found = await findCourseCode(raw);
   if (!found.ok) return found;
   const { code } = found;
-  const courseId = code.courseId === "any" ? PAID_IDS.find((id) => id === wanted) : code.courseId;
+  const courseId = code.courseId === "any" ? OFFER_IDS.find((id) => id === wanted) : code.courseId;
   if (!courseId || code.percentOff < 100) return { ok: false, error: "NOT_FOUND" };
   // Don't let a code go to waste on something already open for good.
   const own = (await activeGrants(userId)).filter((g) => !g.expiresAt);
@@ -143,13 +146,13 @@ export const newCourseCode = (prefix: string) => `${prefix}-${randomBytes(5).toS
 
 // ── Buying ──
 
-export const courseName = (courseId: string, locale: string) => (courseId === ALL ? paidStrings(locale).allCourses : anyCourse(courseId) ? pick(anyCourse(courseId)!.title, locale) : courseId);
+export const courseName = (courseId: string, locale: string) => (courseId === ALL ? paidStrings(locale).allCourses : courseId === NOTEBOOK ? paidStrings(locale).notebookSet : anyCourse(courseId) ? pick(anyCourse(courseId)!.title, locale) : courseId);
 const myCourses = (locale: string) => `${SITE_URL}${locale === "vi" ? "" : `/${locale}`}/academy/khoa-hoc-cua-toi`;
 
 export async function createCourseCheckout(p: { userId: string; email: string; courseId: string; code: unknown; locale: string }): Promise<{ ok: true; url: string } | { ok: false; error: string }> {
   const config = await getPaid(true);
   if (!config.on || !config.sell || !process.env.STRIPE_SECRET_KEY) return { ok: false, error: "NO_SELL" };
-  const full = p.courseId === ALL ? config.bundleCents : config.courses.find((c) => c.id === p.courseId)?.cents;
+  const full = p.courseId === ALL ? config.bundleCents : p.courseId === NOTEBOOK ? config.notebookCents : config.courses.find((c) => c.id === p.courseId)?.cents;
   if (!full) return { ok: false, error: "ERROR" };
   if (opens((await activeGrants(p.userId)).filter((g) => !g.expiresAt), p.courseId)) return { ok: false, error: "OWNED" };
   let amount = full;

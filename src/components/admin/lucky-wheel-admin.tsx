@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { useRouter } from "@/i18n/navigation";
 import { PRIZE_KINDS, oddsTotal, pickPrize, wheelProblem, type Prize, type PrizeKind, type WheelConfig } from "@/lib/wheel/config";
-import { euros, type PaidConfig } from "@/lib/academy/paid";
+import { NOTEBOOK, euros, type PaidConfig } from "@/lib/academy/paid";
 
 const IN = "mt-1 block min-h-[44px] w-full rounded-xl border border-ink-200 bg-white px-3 text-base text-ink-900";
 const LB = "block text-[13px] font-semibold text-ink-700";
@@ -251,7 +251,7 @@ export function WheelSettings({ initial, vi, won }: { initial: WheelConfig; vi: 
               <label className={LB}>
                 {L("Thẻ học 1 năm", "Study card, 1 year")}
                 <select value={t.card} onChange={(e) => set("top", c.top.map((x, j) => (j === i ? { ...x, card: e.target.value as "one" | "all" | "none" } : x)))} className={IN}>
-                  <option value="all">{L("Trọn 5 khóa", "All 5 courses")}</option>
+                  <option value="all">{L("Tất cả khóa học", "All courses")}</option>
                   <option value="one">{L("1 khóa tự chọn", "1 course")}</option>
                   <option value="none">{L("Không có", "None")}</option>
                 </select>
@@ -315,7 +315,7 @@ export function PaidSettings({ initial, titles, vi, stripe }: { initial: PaidCon
   const course = (id: string, patch: Partial<PaidConfig["courses"][number]>) => setC((x) => ({ ...x, courses: x.courses.map((k) => (k.id === id ? { ...k, ...patch } : k)) }));
 
   const save = async () => {
-    if (c.on && !initial.on && !window.confirm(L("Khóa phần cuối của 5 khóa học và 18 bài wiki? Người học cũ vẫn học miễn phí.", "Lock the last part of the 5 courses and 18 articles? Earlier learners keep free access."))) return;
+    if (c.on && !initial.on && !window.confirm(L(`Khóa phần cuối của ${c.courses.length} khóa học và các bài wiki đi kèm? Người học cũ vẫn học miễn phí.`, `Lock the last part of the ${c.courses.length} courses and their articles? Earlier learners keep free access.`))) return;
     setBusy(true);
     const r = await call("/api/admin/paid-academy", "PUT", c);
     setBusy(false);
@@ -360,14 +360,21 @@ export function PaidSettings({ initial, titles, vi, stripe }: { initial: PaidCon
             </li>
           ))}
           <li className="grid gap-x-4 gap-y-2 py-3 sm:grid-cols-[1fr_130px] sm:items-end">
-            <b className="text-[15px] sm:pb-3">{L("Trọn bộ 5 khóa", "All 5 courses")}</b>
+            <b className="text-[15px] sm:pb-3">{L("Trọn bộ Sổ tay chủ tiệm (6 khóa)", "All 6 Notebook courses")}</b>
+            <label className={LB}>
+              {L("Giá €", "Price €")}
+              <input type="number" min={1} step="0.5" value={c.notebookCents / 100} onChange={(e) => setC({ ...c, notebookCents: Math.round(Number(e.target.value) * 100) })} className={IN} />
+            </label>
+          </li>
+          <li className="grid gap-x-4 gap-y-2 py-3 sm:grid-cols-[1fr_130px] sm:items-end">
+            <b className="text-[15px] sm:pb-3">{L("Tất cả khóa học", "All courses")}</b>
             <label className={LB}>
               {L("Giá €", "Price €")}
               <input type="number" min={1} step="0.5" value={c.bundleCents / 100} onChange={(e) => setC({ ...c, bundleCents: Math.round(Number(e.target.value) * 100) })} className={IN} />
             </label>
           </li>
         </ul>
-        <p className="text-sm text-ink-700">{L(`Mua lẻ cả 5 khóa: ${euros(c.courses.reduce((n, k) => n + k.cents, 0), "fi")}.`, `One by one: ${euros(c.courses.reduce((n, k) => n + k.cents, 0), "fi")}.`)}</p>
+        <p className="text-sm text-ink-700">{L(`Mua lẻ từng khóa: ${euros(c.courses.reduce((n, k) => n + k.cents, 0), "fi")}.`, `One by one: ${euros(c.courses.reduce((n, k) => n + k.cents, 0), "fi")}.`)}</p>
         <div className="mt-4 flex flex-wrap items-center gap-3">
           <button type="button" disabled={busy} onClick={() => void save()} className={MAIN}>
             {L("Lưu", "Save")}
@@ -398,7 +405,8 @@ export function PaidSettings({ initial, titles, vi, stripe }: { initial: PaidCon
           <label className={LB}>
             {L("Khóa học", "Course")}
             <select value={gift.courseId} onChange={(e) => setGift({ ...gift, courseId: e.target.value })} className={IN}>
-              <option value="all">{L("Trọn bộ 5 khóa", "All 5 courses")}</option>
+              <option value="all">{L("Tất cả khóa học", "All courses")}</option>
+              <option value={NOTEBOOK}>{L("Trọn bộ Sổ tay chủ tiệm (6 khóa)", "All 6 Notebook courses")}</option>
               {c.courses.map((k) => (
                 <option key={k.id} value={k.id}>
                   {titles[k.id]}

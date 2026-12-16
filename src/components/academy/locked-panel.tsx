@@ -27,7 +27,8 @@ export function LockedPanel({ lock, locale, kind, path }: { lock: Lock; locale: 
           {s.lockCode}
         </Link>
       </div>
-      {lock.bundle && <p className="mt-4 text-sm font-semibold text-[#e8d3a6]">{s.lockBundle(lock.bundle)}</p>}
+      {lock.notebook && <p className="mt-4 text-sm font-semibold text-[#e8d3a6]">{s.lockNotebook(lock.notebook)}</p>}
+      {lock.bundle && <p className={lock.notebook ? "mt-1 text-sm font-semibold text-[#e8d3a6]" : "mt-4 text-sm font-semibold text-[#e8d3a6]"}>{s.lockBundle(lock.bundle)}</p>}
       {lock.price && <p className="mt-1 text-sm text-[#d9cdee]">{s.onceNote}</p>}
       {!lock.signedIn && (
         <Link href={`/auth/sign-in?callbackUrl=${encodeURIComponent(path)}`} className="mt-3 inline-flex min-h-[44px] items-center text-sm font-bold text-white underline underline-offset-4">

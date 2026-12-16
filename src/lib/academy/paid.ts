@@ -17,8 +17,10 @@ export interface PaidConfig {
   /** Courses can be bought by card. Off = only codes and gifts open them. */
   sell: boolean;
   courses: PaidCourse[];
-  /** All five together. */
+  /** All the courses together. */
   bundleCents: number;
+  /** The six Salon Owner's Notebook courses together. */
+  notebookCents: number;
   /** Secret part of the address of the locked videos, once they have been moved there. */
   videoKey: string | null;
   /** Lessons whose videos have been moved there (scripts/paid-videos.ts). */
@@ -35,9 +37,10 @@ export const DEFAULT_PAID: PaidConfig = {
     { id: "p-lash", free: 12, cents: 1900 },
     { id: "p-hair", free: 12, cents: 1900 },
     { id: "p-spa", free: 8, cents: 1500 },
-    { id: "o-so-tay", free: 42, cents: 1500 },
+    ...[1, 2, 3, 4, 5, 6].map((n) => ({ id: `o-so-tay-${n}`, free: 7, cents: 500 })),
   ],
   bundleCents: 4900,
+  notebookCents: 1500,
   videoKey: null,
   moved: [],
   learnersAt: null,
@@ -45,6 +48,13 @@ export const DEFAULT_PAID: PaidConfig = {
 
 export const ALL = "all";
 export const PAID_IDS = DEFAULT_PAID.courses.map((c) => c.id);
+/** The six notebook courses as one thing to buy or give. Until 2026-12-16 they were one course with this id, so older grants and codes keep working. */
+export const NOTEBOOK = "o-so-tay";
+export const inNotebook = (courseId: string) => courseId.startsWith(`${NOTEBOOK}-`);
+/** What can be bought, given or chosen with a code, apart from everything at once. */
+export const OFFER_IDS = [...PAID_IDS, NOTEBOOK];
+/** Does having `owned` open `courseId`? */
+export const covers = (owned: string, courseId: string) => owned === ALL || owned === courseId || (owned === NOTEBOOK && inNotebook(courseId));
 
 const int = (v: unknown, fallback: number, min: number, max: number) => {
   const n = Math.round(Number(v));
@@ -62,6 +72,7 @@ export function cleanPaid(raw: unknown): PaidConfig {
       return { id: d.id, free: int(g?.free, d.free, 1, 500), cents: int(g?.cents, d.cents, 100, 100_000) };
     }),
     bundleCents: int(r.bundleCents, DEFAULT_PAID.bundleCents, 100, 100_000),
+    notebookCents: int(r.notebookCents, DEFAULT_PAID.notebookCents, 100, 100_000),
     videoKey: typeof r.videoKey === "string" && /^[a-z0-9]{16,64}$/.test(r.videoKey) ? r.videoKey : null,
     moved: Array.isArray(r.moved) ? r.moved.filter((m): m is string => typeof m === "string" && /^[a-z0-9-]{1,120}$/.test(m)).slice(0, 500) : [],
     learnersAt: typeof r.learnersAt === "string" ? r.learnersAt : null,

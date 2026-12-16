@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { requireAdmin } from "@/lib/require-admin";
 import { getPaid, giftCourse, savePaid } from "@/lib/academy/access";
-import { ALL, PAID_IDS, cleanPaid } from "@/lib/academy/paid";
+import { ALL, OFFER_IDS, cleanPaid } from "@/lib/academy/paid";
 
 /** Admin: save which lessons are locked and what the courses cost. */
 export async function PUT(req: Request) {
@@ -18,7 +18,7 @@ export async function POST(req: Request) {
   if (!(await requireAdmin())) return NextResponse.json({ error: "FORBIDDEN" }, { status: 403 });
   const b = (await req.json().catch(() => ({}))) as Record<string, unknown>;
   const email = typeof b.email === "string" ? b.email.trim().toLowerCase().slice(0, 190) : "";
-  const courseId = b.courseId === ALL ? ALL : PAID_IDS.find((id) => id === b.courseId);
+  const courseId = b.courseId === ALL ? ALL : OFFER_IDS.find((id) => id === b.courseId);
   const months = b.months == null ? null : Math.round(Number(b.months));
   if (!/^\S+@\S+\.\S{2,}$/.test(email) || !courseId || (months !== null && !(months >= 1 && months <= 60))) return NextResponse.json({ error: "INVALID" }, { status: 400 });
   const locale = b.locale === "fi" || b.locale === "en" ? b.locale : "vi";

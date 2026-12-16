@@ -3,11 +3,11 @@ import { notFound } from "next/navigation";
 import { auth } from "@/auth";
 import { MyCourses, type MyCourse } from "@/components/academy/my-courses";
 import { Link } from "@/i18n/navigation";
-import { anyCourse, lessonsOfCourse } from "@/lib/academy";
+import { anyCourse, lessonsOfCourse, videoFor } from "@/lib/academy";
 import { activatePaidCourse, activeGrants, getPaid } from "@/lib/academy/access";
 import { courseImage } from "@/lib/academy/course-media";
 import { courseSeoById } from "@/lib/academy/course-pages";
-import { ALL, PAID_IDS } from "@/lib/academy/paid";
+import { OFFER_IDS, covers } from "@/lib/academy/paid";
 import { paidStrings } from "@/lib/academy/paid-strings";
 import { pick } from "@/lib/academy/types";
 import { getWheel } from "@/lib/wheel/server";
@@ -30,7 +30,7 @@ export default async function MyCoursesPage({ params, searchParams }: Props) {
   if (!config.on && !wheel.on && !admin) notFound();
   const userId = session?.user?.id;
   const code = one("ma").slice(0, 40);
-  const course = PAID_IDS.includes(one("khoa")) ? one("khoa") : null;
+  const course = OFFER_IDS.includes(one("khoa")) ? one("khoa") : null;
 
   let paid: string | null = null;
   if (userId && one("paid")) paid = await activatePaidCourse(one("paid").slice(0, 120), userId).catch(() => "NOT_PAID");
@@ -39,12 +39,12 @@ export default async function MyCoursesPage({ params, searchParams }: Props) {
 
   const courses: MyCourse[] = config.courses.map((c) => {
     // The grant that lasts longest is the one shown.
-    const own = grants.filter((g) => g.courseId === ALL || g.courseId === c.id).sort((a, b) => (b.expiresAt?.getTime() ?? Infinity) - (a.expiresAt?.getTime() ?? Infinity))[0];
+    const own = grants.filter((g) => covers(g.courseId, c.id)).sort((a, b) => (b.expiresAt?.getTime() ?? Infinity) - (a.expiresAt?.getTime() ?? Infinity))[0];
     const seo = courseSeoById(c.id);
     return {
       id: c.id,
       title: pick(anyCourse(c.id)!.title, locale),
-      image: seo ? courseImage(seo.slug) : (lessonsOfCourse(c.id)[0]?.video?.poster ?? ""),
+      image: seo ? courseImage(seo.slug) : (videoFor(lessonsOfCourse(c.id)[0], locale)?.poster ?? ""),
       lessons: lessonsOfCourse(c.id).filter((l) => l.video).map((l) => l.slug),
       free: c.free,
       cents: c.cents,
@@ -61,7 +61,7 @@ export default async function MyCoursesPage({ params, searchParams }: Props) {
         {paid && paid !== "IGNORED" && <p className={`mt-5 rounded-2xl px-5 py-4 font-bold ${paid === "OPEN" ? "bg-emerald-50 text-emerald-900" : "bg-[#fbf4e2] text-ink-900"}`}>{paid === "OPEN" ? s.paid : s.paidWait}</p>}
         <div className="mt-8">
           {userId ? (
-            <MyCourses courses={courses} bundleCents={config.bundleCents} sell={config.on && config.sell} locale={locale} initialCode={code} initialCourse={course} />
+            <MyCourses courses={courses} bundleCents={config.bundleCents} notebookCents={config.notebookCents} sell={config.on && config.sell} locale={locale} initialCode={code} initialCourse={course} />
           ) : (
             <section className="max-w-xl rounded-3xl bg-[#2f2544] p-6 text-white sm:p-8">
               <h2 className="text-xl font-extrabold sm:text-2xl">{s.signInTitle}</h2>

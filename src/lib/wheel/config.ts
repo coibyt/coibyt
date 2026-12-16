@@ -24,7 +24,7 @@ export interface TopPrize {
   from: number;
   to: number;
   euros: number;
-  /** Study card: one course of your choice, or all five, for a year. */
+  /** Study card: one course of your choice, or all of them, for a year. */
   card: "one" | "all" | "none";
 }
 

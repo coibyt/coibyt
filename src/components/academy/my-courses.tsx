@@ -5,7 +5,7 @@ import Image from "next/image";
 import { Check } from "lucide-react";
 import { Link, useRouter } from "@/i18n/navigation";
 import { useAcademyProgress, useHydrated } from "@/components/academy/use-progress";
-import { discounted, euros } from "@/lib/academy/paid";
+import { NOTEBOOK, discounted, euros, inNotebook } from "@/lib/academy/paid";
 import { paidStrings } from "@/lib/academy/paid-strings";
 
 export interface MyCourse {
@@ -27,7 +27,7 @@ const H2 = "text-xl font-extrabold text-ink-900 sm:text-2xl";
 type Found = { courseId: string; percentOff: number; code: string };
 
 /** "My courses": what this person may study, a box for gift codes, and the courses they can buy. */
-export function MyCourses({ courses, bundleCents, sell, locale, initialCode, initialCourse }: { courses: MyCourse[]; bundleCents: number; sell: boolean; locale: string; initialCode: string; initialCourse: string | null }) {
+export function MyCourses({ courses, bundleCents, notebookCents, sell, locale, initialCode, initialCourse }: { courses: MyCourse[]; bundleCents: number; notebookCents: number; sell: boolean; locale: string; initialCode: string; initialCourse: string | null }) {
   const s = paidStrings(locale);
   const router = useRouter();
   const { state } = useAcademyProgress();
@@ -43,6 +43,13 @@ export function MyCourses({ courses, bundleCents, sell, locale, initialCode, ini
   const mine = courses.filter((c) => c.grant);
   const open = courses.filter((c) => !c.grant);
   const off = found && found.percentOff < 100 ? found : null;
+  // The six notebook courses are also sold and given as one set, while none of them is open yet.
+  const notebook = courses.filter((c) => inNotebook(c.id));
+  const set = notebook.length && notebook.every((c) => !c.grant) ? { id: NOTEBOOK, title: s.notebookSet, lessons: notebook.flatMap((c) => c.lessons), free: 0, cents: notebookCents } : null;
+  const picks = [...open, ...(set ? [set] : [])];
+  // For sale: the set right above its own courses.
+  const at = open.findIndex((c) => inNotebook(c.id));
+  const sale = set ? [...open.slice(0, at), set, ...open.slice(at)] : open;
 
   const send = async (path: string, body: unknown) => {
     setBusy(true);
@@ -142,10 +149,10 @@ export function MyCourses({ courses, bundleCents, sell, locale, initialCode, ini
         {off && <p className="mt-3 text-[15px] font-semibold text-emerald-700">{s.codeOff(off.percentOff)}</p>}
         {found && !off && (
           <div className="mt-4">
-            <p className="text-[15px] font-semibold text-emerald-700">{found.courseId === "any" ? s.codePick : found.courseId === "all" ? s.codeAll : courses.find((c) => c.id === found.courseId)?.title}</p>
+            <p className="text-[15px] font-semibold text-emerald-700">{found.courseId === "any" ? s.codePick : found.courseId === "all" ? s.codeAll : found.courseId === NOTEBOOK ? s.notebookSet : courses.find((c) => c.id === found.courseId)?.title}</p>
             {found.courseId === "any" && (
               <div className="mt-3 grid gap-2 sm:grid-cols-2" role="radiogroup" aria-label={s.codePick}>
-                {open.map((c) => (
+                {picks.map((c) => (
                   <label key={c.id} className={`flex min-h-[48px] cursor-pointer items-center gap-3 rounded-2xl bg-white px-4 py-2 text-[15px] font-semibold ring-1 ${choice === c.id ? "ring-2 ring-primary-500" : "ring-primary-200"}`}>
                     <input type="radio" name="khoa" value={c.id} checked={choice === c.id} onChange={() => setChoice(c.id)} className="h-5 w-5 accent-[#624f89]" />
                     {c.title}
@@ -153,7 +160,7 @@ export function MyCourses({ courses, bundleCents, sell, locale, initialCode, ini
                 ))}
               </div>
             )}
-            <button type="button" onClick={() => void redeem()} disabled={busy || (found.courseId === "any" && !open.some((c) => c.id === choice))} className={`${BTN} ${GOLD} mt-4`}>
+            <button type="button" onClick={() => void redeem()} disabled={busy || (found.courseId === "any" && !picks.some((c) => c.id === choice))} className={`${BTN} ${GOLD} mt-4`}>
               {s.codeOpen}
             </button>
           </div>
@@ -186,12 +193,12 @@ export function MyCourses({ courses, bundleCents, sell, locale, initialCode, ini
             </div>
           )}
           <ul className="mt-5 divide-y divide-ink-100 rounded-3xl bg-white px-5 shadow-card ring-1 ring-ink-100">
-            {[...open].sort((a, b) => Number(b.id === initialCourse) - Number(a.id === initialCourse)).map((c) => (
+            {[...sale].sort((a, b) => Number(b.id === initialCourse) - Number(a.id === initialCourse)).map((c) => (
               <li key={c.id} className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3 py-5">
                 <div className="min-w-0 flex-1 basis-52">
                   <h3 className="text-base font-extrabold text-ink-900">{c.title}</h3>
                   <p className="text-sm text-ink-700">
-                    {s.lessons(c.lessons.length)}, {s.freeFirst(c.free).toLowerCase()}
+                    {c.free ? `${s.lessons(c.lessons.length)}, ${s.freeFirst(c.free).toLowerCase()}` : s.buyBundleBody(euros(notebook.reduce((n, k) => n + k.cents, 0), locale))}
                   </p>
                 </div>
                 <div className="flex items-center gap-4">
@@ -200,7 +207,7 @@ export function MyCourses({ courses, bundleCents, sell, locale, initialCode, ini
                     {euros(off ? discounted(c.cents, off.percentOff) : c.cents, locale)}
                   </span>
                   <button type="button" disabled={busy} onClick={() => void buy(c.id)} className={`${BTN} bg-primary-500 text-white`}>
-                    {s.buy}
+                    {c.id === NOTEBOOK ? s.buyAll : s.buy}
                   </button>
                 </div>
               </li>
