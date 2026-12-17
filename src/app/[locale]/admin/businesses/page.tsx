@@ -4,6 +4,7 @@ import { startOfDay, endOfDay, startOfWeek, endOfWeek, startOfMonth, endOfMonth,
 import { AdminBusinessActions } from "@/components/admin-business-actions";
 import { AdminBusinessAnalyticsFilter } from "@/components/admin-business-analytics-filter";
 import { formatMoney } from "@/lib/money";
+import { adminOnly } from "@/lib/admin-only";
 
 const STATUS_COLORS: Record<string, string> = {
   APPROVED: "bg-sage-50 text-sage-500",
@@ -45,6 +46,7 @@ export default async function AdminAllBusinessesPage({
   params: Promise<{ locale: string }>;
   searchParams: Promise<{ preset?: string; from?: string; to?: string }>;
 }) {
+  await adminOnly();
   const { locale } = await params;
   const sp = await searchParams;
   const t = await getTranslations("admin");

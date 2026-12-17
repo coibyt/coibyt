@@ -1,7 +1,9 @@
 import { getMarketingSmtp } from "@/lib/marketing-mailer";
 import { MarketingEmailAdmin } from "@/components/marketing-email-admin";
+import { adminOnly } from "@/lib/admin-only";
 
 export default async function AdminMarketingEmailPage() {
+  await adminOnly();
   const smtp = await getMarketingSmtp();
   return (
     <MarketingEmailAdmin

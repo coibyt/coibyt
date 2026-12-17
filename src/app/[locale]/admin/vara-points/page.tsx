@@ -2,10 +2,12 @@ import { Coins, Mail, Search, Users } from "lucide-react";
 import { prisma } from "@/lib/prisma";
 import { EMAIL_QUOTA_WINDOW_MS, getDefaultEmailDailyLimit } from "@/lib/email-daily-limit";
 import { AdminVaraManager, type AdminVaraOwner } from "@/components/admin-vara-manager";
+import { adminOnly } from "@/lib/admin-only";
 
 /** Admin: salon owners' Vara points (add / take by hand) and how many
  * marketing emails each salon may send per day. */
 export default async function AdminVaraPointsPage({ searchParams }: { searchParams: Promise<{ q?: string }> }) {
+  await adminOnly();
   const { q = "" } = await searchParams;
   const search = q.trim();
   const since = new Date(Date.now() - EMAIL_QUOTA_WINDOW_MS);

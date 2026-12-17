@@ -8,11 +8,13 @@ import { paidStrings } from "@/lib/academy/paid-strings";
 import { pick } from "@/lib/academy/types";
 import { prisma } from "@/lib/prisma";
 import { stripeReady } from "@/lib/website-plan-checkout";
+import { adminOnly } from "@/lib/admin-only";
 
 /** Admin › Học viện trả phí: the lock, prices, gifts, and who has which course. */
 export const dynamic = "force-dynamic";
 
 export default async function AdminPaidAcademyPage({ params }: { params: Promise<{ locale: string }> }) {
+  await adminOnly();
   const { locale } = await params;
   const vi = locale === "vi";
   const L = (a: string, b: string) => (vi ? a : b);

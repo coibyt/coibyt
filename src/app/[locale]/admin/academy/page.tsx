@@ -3,6 +3,7 @@ import { liveLessons, pageCourse } from "@/lib/academy";
 import { AcademyReviewToggle } from "@/components/admin/academy-review-toggle";
 import { pick } from "@/lib/academy/types";
 import { ensureAcademyTables } from "@/lib/academy/setup";
+import { adminOnly } from "@/lib/admin-only";
 
 /** Admin › Học viện: how many people study, how often they come back and how
  * long they watch (owner, 2026-11-19). Data comes from /api/academy/track:
@@ -12,6 +13,7 @@ export const dynamic = "force-dynamic";
 const TZ = "Europe/Helsinki";
 
 export default async function AdminAcademyPage({ params }: { params: Promise<{ locale: string }> }) {
+  await adminOnly();
   const { locale } = await params;
   const vi = locale === "vi";
   const fi = locale === "fi";

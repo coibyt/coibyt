@@ -2,11 +2,13 @@ import { Link } from "@/i18n/navigation";
 import { prisma } from "@/lib/prisma";
 import { MARKETS, profilePath } from "@/lib/listings";
 import { ReportHandledButton } from "@/components/listings/report-handled-button";
+import { adminOnly } from "@/lib/admin-only";
 
 export const dynamic = "force-dynamic";
 
 /** Admin: salons that visitors of the directory say have closed. */
 export default async function AdminListingReportsPage() {
+  await adminOnly();
   const [open, withPhoto] = await Promise.all([
     prisma.listingReport.findMany({
       where: { handledAt: null },

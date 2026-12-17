@@ -6,6 +6,7 @@ import { AdminBusinessApprovalRow } from "@/components/admin-business-approval-r
 import { StatCard } from "@/components/stat-card";
 import { AdminAppLinkCard } from "@/components/admin-app-link-card";
 import { routing } from "@/i18n/routing";
+import { adminOnly } from "@/lib/admin-only";
 
 // Traffic stats are platform-wide (every business, every timezone), so
 // "today" needs one fixed reference point rather than each visitor's own
@@ -18,6 +19,7 @@ export default async function AdminPendingPage({
 }: {
   params: Promise<{ locale: string }>;
 }) {
+  await adminOnly();
   const { locale } = await params;
   const t = await getTranslations("admin");
 

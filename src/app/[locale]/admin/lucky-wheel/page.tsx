@@ -2,6 +2,7 @@ import { WheelAction, WheelSettings } from "@/components/admin/lucky-wheel-admin
 import { prisma } from "@/lib/prisma";
 import { board, getWheel } from "@/lib/wheel/server";
 import { getPaid } from "@/lib/academy/access";
+import { adminOnly } from "@/lib/admin-only";
 
 /** Admin › Vòng quay: settings, who played, what they won, what must be paid, and the TOP 10. */
 export const dynamic = "force-dynamic";
@@ -9,6 +10,7 @@ export const dynamic = "force-dynamic";
 const CARD = "rounded-3xl bg-white p-5 shadow-card ring-1 ring-ink-100 sm:p-6";
 
 export default async function AdminLuckyWheelPage({ params }: { params: Promise<{ locale: string }> }) {
+  await adminOnly();
   const { locale } = await params;
   const vi = locale === "vi";
   const L = (a: string, b: string) => (vi ? a : b);

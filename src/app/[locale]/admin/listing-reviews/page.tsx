@@ -3,11 +3,13 @@ import { prisma } from "@/lib/prisma";
 import { MARKETS, profilePath } from "@/lib/listings";
 import { REVIEW_STICKERS, type ReviewSticker } from "@/lib/listings/review-stickers";
 import { ReviewStatusButtons } from "@/components/listings/review-status-buttons";
+import { adminOnly } from "@/lib/admin-only";
 
 export const dynamic = "force-dynamic";
 
 /** Admin: visitors' reviews of directory salons — hide them, and check reported ones. */
 export default async function AdminListingReviewsPage() {
+  await adminOnly();
   const include = { photos: { select: { id: true } }, video: { select: { id: true } }, parent: { select: { nickname: true, comment: true } } } as const;
   const [flagged, latest] = await Promise.all([
     prisma.listingReview.findMany({ where: { flaggedAt: { not: null } }, include, orderBy: { flaggedAt: "asc" }, take: 200 }),

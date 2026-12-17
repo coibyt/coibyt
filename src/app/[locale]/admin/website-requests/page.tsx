@@ -4,12 +4,14 @@ import { prisma } from "@/lib/prisma";
 import { ADMIN_ACT_COOKIE } from "@/lib/current-business";
 import { WebsiteRequestsAdmin } from "@/components/offers/website-requests-admin";
 import { WebsiteCodesAdmin } from "@/components/website-codes-admin";
+import { adminOnly } from "@/lib/admin-only";
 
 export const dynamic = "force-dynamic";
 
 /** Admin › Làm website hộ: build requests, and salon domains waiting to be
  * added on the hosting. */
 export default async function AdminWebsiteRequestsPage() {
+  await adminOnly();
   const [requests, domains, acting, codes] = await Promise.all([
     prisma.websiteRequest.findMany({
       orderBy: { createdAt: "desc" },

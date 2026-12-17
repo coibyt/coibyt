@@ -2,12 +2,14 @@ import { ArrowUpRight, CreditCard, Crown, Search, Stamp, Store, Users } from "lu
 import { Link } from "@/i18n/navigation";
 import { prisma } from "@/lib/prisma";
 import { LiteAdminTraffic } from "@/components/loyalty-lite/admin-traffic";
+import { adminOnly } from "@/lib/admin-only";
 
 const DAY = 24 * 60 * 60 * 1000;
 
 /** Admin: the salons trying Loyalty Lite (/loyalty-lite) — how many, their
  * customers' cards and staff logins, and who has upgraded. */
 export default async function AdminLoyaltyLitePage({ searchParams }: { searchParams: Promise<{ q?: string }> }) {
+  await adminOnly();
   const { q = "" } = await searchParams;
   const search = q.trim();
   const since30 = new Date(Date.now() - 30 * DAY);

@@ -3,10 +3,12 @@ import { ArrowLeft, Download, ExternalLink } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { prisma } from "@/lib/prisma";
 import { liteCardUrl } from "@/lib/loyalty-lite";
+import { adminOnly } from "@/lib/admin-only";
 
 /** Admin: one Loyalty Lite salon — its program, staff logins and every
  * customer card with the customer's email. */
 export default async function AdminLoyaltyLiteSalonPage({ params }: { params: Promise<{ id: string }> }) {
+  await adminOnly();
   const { id } = await params;
   const salon = await prisma.liteSalon.findUnique({
     where: { id },

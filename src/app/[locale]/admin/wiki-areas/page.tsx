@@ -1,11 +1,13 @@
 import { prisma } from "@/lib/prisma";
 import { getAreaSchedule } from "@/lib/wiki-areas/schedule";
 import { WikiAreasAdmin } from "@/components/wiki-areas-admin";
+import { adminOnly } from "@/lib/admin-only";
 
 export const dynamic = "force-dynamic";
 
 /** Admin › Bài viết theo khu vực: queue, schedule and what has gone out. */
 export default async function AdminWikiAreasPage() {
+  await adminOnly();
   const now = new Date();
   const select = { id: true, locale: true, slug: true, title: true, publishAt: true } as const;
   const [schedule, queued, published, publishedCount] = await Promise.all([

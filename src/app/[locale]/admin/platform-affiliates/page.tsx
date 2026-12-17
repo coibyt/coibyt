@@ -3,12 +3,14 @@ import { getTranslations } from "next-intl/server";
 import { auth } from "@/auth";
 import { prisma } from "@/lib/prisma";
 import { PlatformAffiliatesManager } from "@/components/platform-affiliates-manager";
+import { adminOnly } from "@/lib/admin-only";
 
 export default async function AdminPlatformAffiliatesPage({
   params,
 }: {
   params: Promise<{ locale: string }>;
 }) {
+  await adminOnly();
   const { locale } = await params;
   const session = await auth();
   if (session?.user?.role !== "ADMIN") {

@@ -1,11 +1,13 @@
 import { prisma } from "@/lib/prisma";
 import { estateTier } from "@/lib/estate/plan";
 import { EstateAdmin } from "@/components/estate/estate-admin";
+import { adminOnly } from "@/lib/admin-only";
 
 export const dynamic = "force-dynamic";
 
 /** Admin: every Estate project, its plan, and buttons to confirm a payment. */
 export default async function AdminEstate() {
+  await adminOnly();
   const projects = await prisma.estateProject.findMany({
     where: { isDemo: false },
     orderBy: { createdAt: "desc" },

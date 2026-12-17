@@ -3,6 +3,7 @@ import { prisma } from "@/lib/prisma";
 import { AdminSupportInbox } from "@/components/admin-support-inbox";
 import { AdminTrainingManager } from "@/components/admin-training-manager";
 import { AdminAnnouncementManager } from "@/components/admin-announcement-manager";
+import { adminOnly } from "@/lib/admin-only";
 
 type Tab = "inbox" | "training" | "announcements";
 
@@ -17,6 +18,7 @@ export default async function AdminSupportPage({
 }: {
   searchParams: Promise<{ tab?: string }>;
 }) {
+  await adminOnly();
   const { tab: rawTab } = await searchParams;
   const tab: Tab = rawTab === "training" || rawTab === "announcements" ? rawTab : "inbox";
 
