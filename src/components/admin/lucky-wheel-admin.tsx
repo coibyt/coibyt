@@ -5,7 +5,7 @@ import { useRouter } from "@/i18n/navigation";
 import { WheelDisc } from "@/components/wheel/wheel-disc";
 import { DEFAULT_WHEEL, type Opening, type Suspense, MAX_SPINS, PRIZE_KINDS, WHEEL_TEXTS, canLose, helsinkiDay, oddsTotal, pickPrize, wheelProblem, type Prize, type PrizeKind, type WheelConfig, type WheelTextKey } from "@/lib/wheel/config";
 import { NOTEBOOK, euros, type PaidConfig } from "@/lib/academy/paid";
-import { wheelTexts } from "@/lib/wheel/strings";
+import { rulesDraft, wheelTexts } from "@/lib/wheel/strings";
 import { WHEEL_STYLE_IDS, wheelStyle } from "@/lib/wheel/styles";
 
 const IN = "mt-1 block min-h-[44px] w-full rounded-xl border border-ink-200 bg-white px-3 text-base text-ink-900";
@@ -34,6 +34,7 @@ const TEXT_FIELDS: [WheelTextKey, string, string][] = [
   ["send", "Chữ trên nút", "Button"],
   ["who", "Dòng điều kiện dưới nút", "Who can enter, under the button"],
   ["rulesTitle", "Chữ của link thể lệ", "Rules link"],
+  ["rulesText", "Các điều trong thể lệ (mỗi dòng một điều)", "The rules (one per line)"],
   ["moreRules", "Thêm điều khoản vào thể lệ (mỗi dòng một điều)", "More rules (one per line)"],
 ];
 
@@ -315,7 +316,7 @@ export function WheelSettings({ initial, vi, won }: { initial: WheelConfig; vi: 
         </div>
         <div className="mt-4 space-y-3">
           {TEXT_FIELDS.map(([k, a, b]) => {
-            const built = k === "moreRules" ? "" : wheelTexts(lang, { texts: DEFAULT_WHEEL.texts, prizes: c.prizes })[k];
+            const built = k === "moreRules" ? "" : k === "rulesText" ? rulesDraft(lang, c.spins) : wheelTexts(lang, { texts: DEFAULT_WHEEL.texts, prizes: c.prizes })[k];
             const field = {
               value: c.texts[k][lang],
               maxLength: WHEEL_TEXTS[k],
@@ -326,8 +327,13 @@ export function WheelSettings({ initial, vi, won }: { initial: WheelConfig; vi: 
               <div key={`${k}-${lang}`}>
                 <label className={LB}>
                   {L(a, b)}
-                  {WHEEL_TEXTS[k] > 100 ? <textarea rows={k === "moreRules" ? 4 : 3} {...field} className={`${IN} py-2.5 leading-relaxed`} /> : <input {...field} className={IN} />}
+                  {WHEEL_TEXTS[k] > 100 ? <textarea rows={k === "rulesText" ? 12 : k === "moreRules" ? 4 : 3} {...field} className={`${IN} py-2.5 leading-relaxed`} /> : <input {...field} className={IN} />}
                 </label>
+                {k === "rulesText" && (
+                  <p className="mt-1 text-sm leading-relaxed text-ink-700">
+                    {L("Giữ nguyên {from}, {to} và {friends}: web tự điền ngày bắt đầu, ngày kết thúc và số bạn cần mời. Nếu bạn đổi số lượt quay, nhớ sửa cả dòng nói về số lượt. Sửa riêng cho từng ngôn ngữ.", "Keep {from}, {to} and {friends}: the site fills in the dates and the number of friends. If you change the number of turns, change that line too. Each language is edited on its own.")}
+                  </p>
+                )}
                 {built && (
                   <button type="button" onClick={() => set("texts", { ...c.texts, [k]: { ...c.texts[k], [lang]: c.texts[k][lang] ? "" : built } })} className="min-h-[40px] text-sm font-bold text-primary-700 underline underline-offset-4">
                     {c.texts[k][lang] ? L("Về câu có sẵn", "Back to the built-in text") : L("Sửa từ câu có sẵn", "Edit the built-in text")}
@@ -338,7 +344,7 @@ export function WheelSettings({ initial, vi, won }: { initial: WheelConfig; vi: 
           })}
         </div>
         <p className="mt-3 text-sm leading-relaxed text-ink-700">
-          {L("Ô đồng ý phải nói rõ là nhận quảng cáo qua email và hủy được. Tên giải sửa ở phần Giải thưởng; ngày, tỷ lệ và bên tổ chức trong thể lệ tự lấy theo cài đặt.", "The offers box must say it is about offers by email and that people can stop. Prize names are edited under Prizes; the dates, odds and organiser in the rules follow the settings.")}
+          {L("Ô đồng ý phải nói rõ là nhận quảng cáo qua email và hủy được. Danh sách giải, tỷ lệ và số giải trong thể lệ tự lấy từ phần Giải thưởng, ngày lấy từ phần Thời gian và cách hiện.", "The offers box must say it is about offers by email and that people can stop. The prizes, odds and amounts in the rules come from Prizes, the dates from Dates and showing.")}
         </p>
       </section>
 

@@ -31,7 +31,7 @@ export interface TopPrize {
 }
 
 /** Texts the admin can write over (owner, 2026-12-16). Empty in a language = the built-in text of that language. */
-export const WHEEL_TEXTS = { title: 80, intro: 300, email: 60, consent: 400, send: 40, who: 300, rulesTitle: 60, moreRules: 2000 } as const;
+export const WHEEL_TEXTS = { title: 80, intro: 300, email: 60, consent: 400, send: 40, who: 300, rulesTitle: 60, rulesText: 5000, moreRules: 2000 } as const;
 export type WheelTextKey = keyof typeof WHEEL_TEXTS;
 export type WheelTexts = Record<WheelTextKey, L3>;
 const NO_TEXTS = Object.fromEntries(Object.keys(WHEEL_TEXTS).map((k) => [k, l3("", "", "")])) as WheelTexts;

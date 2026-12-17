@@ -3,6 +3,7 @@ import { WHEEL_TEXTS, canLose, type PrizeKind, type TopPrize, type WheelTextKey,
 /** Texts of the lucky wheel and the invite page: Vietnamese, English, Finnish (others get English). */
 
 const dmy = (iso: string) => {
+  if (!iso.includes("-")) return iso;
   const [y, m, d] = iso.split("-").map(Number);
   return `${d}.${m}.${y}`;
 };
@@ -100,7 +101,7 @@ const vi = {
   count: "Số bạn",
   rulesTitle: "Thể lệ và tỷ lệ trúng",
   odds: (p: string, o: string, stock: number | null) => `${p}: ${o}${stock === null ? "" : `, có ${stock} giải`}`,
-  rules: (from: string, to: string, n: number, t: number) => [
+  rules: (from: string, to: string, n: number | string, t: number) => [
     "Bên tổ chức: Moja Investors Oy (VaraaAi), mã số doanh nghiệp 3555331-8, Helsinki. Liên hệ: info@varaaai.com.",
     `Thời gian: từ ${dmy(from)} đến hết ${dmy(to)}, giờ Helsinki. Tham gia miễn phí, không cần mua gì.`,
     `Mỗi người ${t === 1 ? "một" : t} lượt, bằng email của chính mình.${t === 1 ? "" : " Trúng lượt nào nhận quà lượt đó."} Nếu máy đã dùng một email khác thì quay bằng link trong email. Ô “Quay thêm lần nữa” cho thêm đúng một lượt.`,
@@ -333,14 +334,20 @@ const fi: S = {
 export type WheelStrings = S;
 export const wheelStrings = (locale: string): S => (locale === "vi" ? vi : locale === "fi" ? fi : en);
 
+const lines = (t: string) => t.split("\n").map((r) => r.trim()).filter(Boolean);
+/** The built-in rules as text to edit. {from}, {to} and {friends} stay tied to the settings. */
+export const rulesDraft = (locale: string, spins: number) => wheelStrings(locale).rules("{from}", "{to}", "{friends}", spins).join("\n");
+
 /** The built-in texts, with what the admin wrote in Admin › Vòng quay in their place.
  * With a slice without a prize they no longer say that every spin wins. */
 export function wheelTexts(locale: string, { texts, prizes }: { texts: WheelTexts; prizes: { kind: PrizeKind; odds: number; on?: boolean }[] }): S & { moreRules: string[] } {
   const lang = locale === "vi" || locale === "fi" ? locale : "en";
   const base = wheelStrings(locale);
   const luck = canLose(prizes) ? { title: base.titleLuck, shareText: base.shareLuck, againBody: "" } : {};
-  const own = Object.fromEntries((Object.keys(WHEEL_TEXTS) as WheelTextKey[]).flatMap((k) => (k !== "moreRules" && texts[k][lang] ? [[k, texts[k][lang]]] : [])));
-  return { ...base, ...luck, ...own, moreRules: texts.moreRules[lang].split("\n").map((r) => r.trim()).filter(Boolean) };
+  const own = Object.fromEntries((Object.keys(WHEEL_TEXTS) as WheelTextKey[]).flatMap((k) => (k !== "moreRules" && k !== "rulesText" && texts[k][lang] ? [[k, texts[k][lang]]] : [])));
+  const written = texts.rulesText[lang];
+  const rules: S["rules"] = written ? (from, to, n) => lines(written.replaceAll("{from}", dmy(from)).replaceAll("{to}", dmy(to)).replaceAll("{friends}", String(n))) : base.rules;
+  return { ...base, ...luck, ...own, rules, moreRules: lines(texts.moreRules[lang]) };
 }
 
 export const cardName = (s: S, c: TopPrize["card"]) => (c === "all" ? s.cardAll : c === "one" ? s.cardOne : "–");
