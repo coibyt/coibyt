@@ -36,8 +36,20 @@ export type WheelTextKey = keyof typeof WHEEL_TEXTS;
 export type WheelTexts = Record<WheelTextKey, L3>;
 const NO_TEXTS = Object.fromEntries(Object.keys(WHEEL_TEXTS).map((k) => [k, l3("", "", "")])) as WheelTexts;
 
+/** How the prize comes out after the wheel has stopped. */
+export type Opening = "egg" | "box" | "none";
+export const OPENINGS: Opening[] = ["egg", "box", "none"];
+/** How slowly the last slices pass: degrees of the turn that go at a crawl. */
+export const CRAWL = { 1: 0, 2: 140, 3: 300 } as const;
+export type Suspense = keyof typeof CRAWL;
+
 export interface WheelConfig {
   on: boolean;
+  opening: Opening;
+  /** Music and sounds; a visitor can always switch them off. */
+  sound: boolean;
+  spinSeconds: number;
+  suspense: Suspense;
   /** Which look the wheel and the prize card have. */
   style: WheelStyleId;
   /** Turns each person gets; every prize they win is theirs. */
@@ -67,6 +79,10 @@ export const MAX_SPINS = 10;
 export const DEFAULT_WHEEL: WheelConfig = {
   on: false,
   style: "royal",
+  opening: "egg",
+  sound: true,
+  spinSeconds: 10,
+  suspense: 3,
   spins: 1,
   from: "2027-01-01",
   to: "2027-01-31",
@@ -116,6 +132,8 @@ const cleanTexts = (raw: unknown) => {
   ) as WheelTexts;
 };
 
+export const openingOf = (v: unknown): Opening => OPENINGS.find((o) => o === v) ?? DEFAULT_WHEEL.opening;
+
 /** Any stored or posted value turned into complete, safe settings. */
 export function cleanWheel(raw: unknown): WheelConfig {
   const r = (raw && typeof raw === "object" ? raw : {}) as Partial<Record<keyof WheelConfig, unknown>>;
@@ -142,6 +160,10 @@ export function cleanWheel(raw: unknown): WheelConfig {
   return {
     on: bool(r.on, d.on),
     style: wheelStyleId(r.style),
+    opening: openingOf(r.opening),
+    sound: bool(r.sound, d.sound),
+    spinSeconds: int(r.spinSeconds, d.spinSeconds, 4, 20),
+    suspense: int(r.suspense, d.suspense, 1, 3) as Suspense,
     spins: int(r.spins, d.spins, 1, MAX_SPINS),
     from: date(r.from, d.from),
     to: date(r.to, d.to),
@@ -197,6 +219,10 @@ export function pickPrize<P extends { odds: number }>(prizes: P[], roll: number)
 /** What the browser may know. */
 export interface PublicWheel {
   style: WheelStyleId;
+  opening: Opening;
+  sound: boolean;
+  spinSeconds: number;
+  suspense: Suspense;
   spins: number;
   from: string;
   to: string;
@@ -218,6 +244,10 @@ export interface PublicWheel {
 
 export const publicWheel = (c: WheelConfig, preview: boolean): PublicWheel => ({
   style: c.style,
+  opening: c.opening,
+  sound: c.sound,
+  spinSeconds: c.spinSeconds,
+  suspense: c.suspense,
   spins: c.spins,
   from: c.from,
   to: c.to,

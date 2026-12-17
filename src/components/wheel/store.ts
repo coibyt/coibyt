@@ -10,6 +10,8 @@ export interface WheelMemory {
   joined?: boolean;
   /** Last time it opened by itself or was opened. */
   shownAt?: number;
+  /** Switched the music off. */
+  muted?: boolean;
 }
 
 export function readWheel(): WheelMemory {

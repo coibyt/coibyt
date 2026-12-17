@@ -93,7 +93,7 @@ export function WheelPopupPreview({ wheel, locale, label }: { wheel: PublicWheel
           setOpen(true);
           openDialog(dialog.current);
         }}
-        className="mx-auto flex min-h-[44px] items-center gap-2 rounded-full bg-white px-5 text-sm font-bold text-primary-700 ring-1 ring-primary-200"
+        className="flex min-h-[44px] items-center gap-2 rounded-full bg-white px-5 text-sm font-bold text-primary-700 ring-1 ring-primary-200"
       >
         {label}
       </button>

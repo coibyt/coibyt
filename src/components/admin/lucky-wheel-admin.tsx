@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { useRouter } from "@/i18n/navigation";
 import { WheelDisc } from "@/components/wheel/wheel-disc";
-import { DEFAULT_WHEEL, MAX_SPINS, PRIZE_KINDS, WHEEL_TEXTS, canLose, oddsTotal, pickPrize, wheelProblem, type Prize, type PrizeKind, type WheelConfig, type WheelTextKey } from "@/lib/wheel/config";
+import { DEFAULT_WHEEL, type Opening, type Suspense, MAX_SPINS, PRIZE_KINDS, WHEEL_TEXTS, canLose, oddsTotal, pickPrize, wheelProblem, type Prize, type PrizeKind, type WheelConfig, type WheelTextKey } from "@/lib/wheel/config";
 import { NOTEBOOK, euros, type PaidConfig } from "@/lib/academy/paid";
 import { wheelTexts } from "@/lib/wheel/strings";
 import { WHEEL_STYLE_IDS, wheelStyle } from "@/lib/wheel/styles";
@@ -143,7 +143,36 @@ export function WheelSettings({ initial, vi, won }: { initial: WheelConfig; vi: 
             );
           })}
         </div>
-        <label className={`${LB} mt-5 max-w-xs`}>
+        <div className="mt-5 grid gap-3 sm:grid-cols-3">
+          <label className={LB}>
+            {L("Cách mở quà", "How the prize opens")}
+            <select value={c.opening} onChange={(e) => set("opening", e.target.value as Opening)} className={IN}>
+              <option value="egg">{L("Đập trứng vàng", "Golden egg")}</option>
+              <option value="box">{L("Mở hộp quà", "Gift box")}</option>
+              <option value="none">{L("Hiện quà ngay", "Show it at once")}</option>
+            </select>
+          </label>
+          <label className={LB}>
+            {L("Quay trong mấy giây", "Seconds the wheel turns")}
+            <select value={c.spinSeconds} onChange={(e) => set("spinSeconds", Number(e.target.value))} className={IN}>
+              {Array.from({ length: 17 }, (_, i) => (
+                <option key={i} value={i + 4}>
+                  {i + 4}
+                </option>
+              ))}
+            </select>
+          </label>
+          <label className={LB}>
+            {L("Chậm lại ở cuối", "Slowing down at the end")}
+            <select value={c.suspense} onChange={(e) => set("suspense", Number(e.target.value) as Suspense)} className={IN}>
+              <option value={1}>{L("Ít", "A little")}</option>
+              <option value={2}>{L("Vừa", "More")}</option>
+              <option value={3}>{L("Nhiều, hồi hộp nhất", "Most")}</option>
+            </select>
+          </label>
+        </div>
+        <Toggle on={c.sound} onChange={(v) => set("sound", v)} label={L("Có nhạc khi quay và khi trúng quà", "Music while spinning and when someone wins")} />
+        <label className={`${LB} mt-3 max-w-xs`}>
           {L("Mỗi khách được quay mấy lượt", "Turns for each visitor")}
           <select value={c.spins} onChange={(e) => set("spins", Number(e.target.value))} className={IN}>
             {Array.from({ length: MAX_SPINS }, (_, i) => (

@@ -108,6 +108,7 @@ const config: Config = {
         popover: "0 12px 32px -8px rgb(13 23 24 / 0.18)",
       },
       keyframes: {
+        wiggle: { "0%, 60%, 100%": { transform: "rotate(0)" }, "70%, 90%": { transform: "rotate(-3deg)" }, "80%": { transform: "rotate(3deg)" } },
         "fade-in": { from: { opacity: "0" }, to: { opacity: "1" } },
         "slide-up": {
           from: { opacity: "0", transform: "translateY(8px)" },

@@ -1,19 +1,23 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { Volume2, VolumeX } from "lucide-react";
 import { visitorId } from "@/components/listings/track-link";
-import { spinTo } from "@/components/wheel/spin";
+import { playAgain, playLost, playSpin, playTick, playWin, setMuted, stopSound, unlock } from "@/components/wheel/sound";
+import { lessMotion, spinTo } from "@/components/wheel/spin";
 import { WheelDisc } from "@/components/wheel/wheel-disc";
 import { Confetti, PrizeScene, WheelCorners } from "@/components/wheel/wheel-art";
+import { WheelReveal } from "@/components/wheel/wheel-reveal";
 import { WheelInvite } from "@/components/wheel/wheel-invite";
 import { inFinland, readWheel, timeZone, writeWheel } from "@/components/wheel/store";
 import { pick } from "@/lib/academy/types";
-import { pickPrize, type PublicWheel } from "@/lib/wheel/config";
+import { CRAWL, pickPrize, type PublicWheel } from "@/lib/wheel/config";
 import type { PlayerPrize, PlayerState } from "@/lib/wheel/server";
 import { cardVars, panelVars, wheelStyle } from "@/lib/wheel/styles";
 import { pct, wheelStrings, wheelTexts } from "@/lib/wheel/strings";
 
-type Step = "loading" | "form" | "sent" | "ready" | "done";
+/** "open": the wheel has stopped on a prize and the egg or box is being opened. */
+type Step = "loading" | "form" | "sent" | "ready" | "open" | "done";
 const BIG = "flex min-h-[52px] w-full flex-col items-center justify-center rounded-full bg-[image:var(--w-btn)] px-6 py-2.5 text-lg font-extrabold leading-tight text-[color:var(--w-btn-ink)] shadow-[0_12px_24px_-12px_rgba(0,0,0,0.6)] transition hover:brightness-105 disabled:opacity-60";
 const SECOND = "mt-3 flex min-h-[48px] w-full items-center justify-center rounded-full px-6 text-base font-bold text-[color:var(--w-ink)] ring-1 ring-[color:var(--w-soft)] hover:bg-black/5";
 const SOFT = "text-[color:var(--w-soft)]";
@@ -45,6 +49,9 @@ export function WheelPlay({
   const [played, setPlayed] = useState(false);
   const [again, setAgain] = useState(false);
   const [lost, setLost] = useState(false);
+  const [quiet, setQuiet] = useState(false);
+  const [opened, setOpened] = useState(false);
+  const alive = useRef(true);
   /** The wheel has just stopped on a prize: time for the paper shower. */
   const [fresh, setFresh] = useState(false);
   const [state, setState] = useState<PlayerState | null>(null);
@@ -91,9 +98,33 @@ export function WheelPlay({
     return () => window.removeEventListener("hashchange", changed);
   }, [inPopup, s.badKey, wheel.preview]);
 
+  useEffect(() => {
+    alive.current = true;
+    const off = !!readWheel().muted;
+    setQuiet(off);
+    setMuted(off);
+    const hide = () => document.hidden && stopSound();
+    document.addEventListener("visibilitychange", hide);
+    return () => {
+      alive.current = false;
+      document.removeEventListener("visibilitychange", hide);
+      stopSound();
+    };
+  }, []);
+  const mute = () => {
+    setQuiet(!quiet);
+    setMuted(!quiet);
+    writeWheel({ muted: !quiet });
+  };
+  /** Phones allow sound only from inside a tap, so this comes first in every handler that starts a turn. */
+  const wake = () => {
+    if (wheel.sound) unlock();
+  };
+
   const join = async (e: React.FormEvent) => {
     e.preventDefault();
     if (busy) return;
+    wake();
     setError(null);
     if (wheel.preview) {
       setState(trialState(locale, wheel.spins));
@@ -125,17 +156,23 @@ export function WheelPlay({
   /** Turns the wheel to the prize that was drawn, then shows it. */
   const turnTo = (g: SVGGElement, prizeId: string | undefined, after: PlayerState, isAgain: boolean, isLost: boolean) => {
     const at = Math.max(0, wheel.prizes.findIndex((p) => p.id === prizeId));
+    const loud = wheel.sound && !lessMotion();
+    if (loud) playSpin(wheel.spinSeconds);
     angle.current = spinTo(g, angle.current, wheel.prizes.length, at, () => {
+      if (!alive.current) return;
       setBusy(false);
       setState(after);
       setAgain(isAgain);
       setLost(isLost);
       setFresh(!isAgain && !isLost);
-      if (isAgain) return;
-      setStep("done");
+      if (isAgain) return wheel.sound ? playAgain() : undefined;
+      const unwrap = !isLost && wheel.opening !== "none" && !lessMotion();
+      if (wheel.sound && !unwrap) (isLost ? playLost : playWin)();
+      setOpened(false);
+      setStep(unwrap ? "open" : "done");
       // The prize card is shorter than the wheel: bring its top back into view.
       setTimeout(() => panel.current?.scrollIntoView({ behavior: "smooth", block: "start" }), 60);
-    });
+    }, { seconds: wheel.spinSeconds, crawl: CRAWL[wheel.suspense], onTick: loud ? playTick : undefined });
   };
 
   /** An admin's turn: drawn here in the browser, nothing is saved, sent or taken from the stock. */
@@ -158,6 +195,7 @@ export function WheelPlay({
 
   const spin = async () => {
     if (busy) return;
+    wake();
     if (trial && state) return trialSpin(state, again);
     const g = turn.current;
     if (!token.current || !g) return;
@@ -180,6 +218,7 @@ export function WheelPlay({
     setAgain(false);
     setLost(false);
     setFresh(false);
+    stopSound();
     setStep("ready");
   };
 
@@ -193,6 +232,10 @@ export function WheelPlay({
         ? again
           ? s.againTitle
           : s.ready
+        : step === "open"
+          ? opened
+            ? s.congrats
+            : s.gift
         : step === "done"
           ? lost
             ? s.lost
@@ -202,7 +245,7 @@ export function WheelPlay({
           : friendName
             ? s.friendTitle(friendName)
             : s.title;
-  const body = step === "sent" ? (played ? s.playedBody : s.sentBody)(email.trim()) : step === "ready" ? (again ? s.againBody : null) : step === "done" ? null : s.intro;
+  const body = step === "sent" ? (played ? s.playedBody : s.sentBody)(email.trim()) : step === "ready" ? (again ? s.againBody : null) : step === "open" ? (opened ? "\u00a0" : wheel.opening === "box" ? s.box : s.egg) : step === "done" ? null : s.intro;
   const left = state?.spinsLeft ?? 0;
   const card = step === "done" && look.deco !== "none";
   const won = state?.prizes ?? [];
@@ -213,7 +256,7 @@ export function WheelPlay({
   const toInvite = () => (inPopup ? window.location.assign(`${locale === "vi" ? "" : `/${locale}`}/vong-quay`) : document.getElementById("moi-ban")?.scrollIntoView({ behavior: "smooth", block: "start" }));
 
   const title = (
-    <Title id={inPopup ? "wheel-title" : undefined} role={step === "done" ? "status" : undefined} className={`${inPopup && !card ? "px-9" : ""} text-balance text-2xl font-extrabold leading-tight sm:text-3xl`}>
+    <Title id={inPopup ? "wheel-title" : undefined} role={step === "done" ? "status" : undefined} className={`${card ? "" : "px-9"} text-balance text-2xl font-extrabold leading-tight sm:text-3xl`}>
       {heading}
     </Title>
   );
@@ -225,14 +268,19 @@ export function WheelPlay({
         style={card ? cardVars(look) : panelVars(look)}
         className={`relative overflow-hidden text-center ${inPopup ? "" : "mx-auto max-w-lg scroll-mt-24 rounded-[28px] shadow-[0_40px_80px_-30px_rgba(31,24,45,0.85)] ring-1 ring-black/10"}`}
       >
+        {wheel.sound && step !== "sent" && (
+          <button type="button" onClick={mute} aria-label={quiet ? s.unmute : s.mute} title={quiet ? s.unmute : s.mute} className="absolute left-3 top-3 z-20 grid h-11 w-11 place-items-center rounded-full bg-[#1f182d]/80 text-white ring-1 ring-white/40 hover:bg-[#1f182d]">
+            {quiet ? <VolumeX className="h-5 w-5" /> : <Volume2 className="h-5 w-5" />}
+          </button>
+        )}
         {fresh && step === "done" && <Confetti />}
         {card && <PrizeScene look={look}>{title}</PrizeScene>}
         <div className={`relative px-5 pb-7 ${card ? "pt-5" : inPopup ? "pt-7" : "pt-8"} ${inPopup ? "" : "sm:px-8"}`}>
-        {wheel.preview && step !== "done" && <p className={`${inPopup ? "mt-12" : ""} mb-4 rounded-2xl bg-[#fff3cf] px-4 py-2 text-sm font-semibold text-[#2f2544]`}>{s.preview}</p>}
+        {wheel.preview && step !== "done" && step !== "open" && <p className="mb-4 mt-10 rounded-2xl bg-[#fff3cf] px-4 py-2 text-sm font-semibold text-[#2f2544]">{s.preview}</p>}
         {!card && title}
         {body && <p className={`mt-2 break-words text-[15px] leading-relaxed ${SOFT}`}>{body}</p>}
 
-        {step !== "done" && step !== "sent" && (
+        {step !== "done" && step !== "open" && step !== "sent" && (
           <div className="relative mx-auto mt-5 max-w-[350px]">
             <WheelCorners deco={look.deco} />
             <div className={`relative ${look.deco === "none" ? "" : "px-1"}`}>
@@ -286,6 +334,18 @@ export function WheelPlay({
             {busy ? s.spinning : s.spin}
             {!busy && (wheel.spins > 1 || left > 1) && <span className="text-sm font-semibold">{s.left(left)}</span>}
           </button>
+        )}
+
+        {step === "open" && won[0] && (
+          <WheelReveal
+            kind={wheel.opening === "box" ? "box" : "egg"}
+            look={look}
+            name={won[0].name}
+            hint={wheel.opening === "box" ? s.box : s.egg}
+            sound={wheel.sound}
+            onOpen={() => setOpened(true)}
+            onDone={() => setStep("done")}
+          />
         )}
 
         {step === "done" && state && (
@@ -350,7 +410,7 @@ export function WheelPlay({
           {error}
         </p>
 
-        {step !== "sent" && step !== "loading" && <Rules wheel={wheel} locale={locale} />}
+        {step !== "sent" && step !== "loading" && step !== "open" && <Rules wheel={wheel} locale={locale} />}
         </div>
       </div>
 
