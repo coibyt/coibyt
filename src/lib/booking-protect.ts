@@ -126,6 +126,7 @@ const bookingForPage = {
       addressLine: true,
       city: true,
       phone: true,
+      ownerId: true,
       owner: { select: { name: true, email: true } },
     },
   },
@@ -147,19 +148,43 @@ export async function confirmByCustomer(token: string) {
   return b;
 }
 
-/** The customer tapped "I can't make it" and confirmed on the page. Same
- * rules as /api/bookings/[id]/cancel: only inside the self-cancel window. */
-export async function cancelByCustomerToken(token: string): Promise<"ok" | "too_late" | "gone"> {
+/** Whether cancelling now is later than the salon's self-cancel window. */
+export function isPastCancelWindow(b: { startsAt: Date; business: { cancellationWindowHours: number } }) {
+  return b.startsAt.getTime() - Date.now() < b.business.cancellationWindowHours * 3_600_000;
+}
+
+/** The customer tapped "I can't make it" and confirmed on the page. Unlike
+ * /api/bookings/[id]/cancel this works right up to the appointment: the salon
+ * asked the question at most 24 hours before, so its self-cancel window
+ * (24 hours by default) has nearly always passed already, and a "no" that
+ * frees the slot beats a no-show. The window still counts: past it,
+ * isLateCancel records a late cancellation and the customer is told so. */
+export async function cancelByCustomerToken(token: string): Promise<"ok" | "gone"> {
   const b = await loadConfirmBooking(token);
-  if (!b || !["CONFIRMED", "PENDING_PAYMENT", "PENDING_APPROVAL"].includes(b.status)) return "gone";
-  const hoursLeft = (b.startsAt.getTime() - Date.now()) / 3_600_000;
-  if (hoursLeft < b.business.cancellationWindowHours) return "too_late";
-  await prisma.booking.update({
-    where: { id: b.id },
+  if (!b || b.startsAt <= new Date()) return "gone";
+  // Conditional, so a double tap never sends the emails twice.
+  const { count } = await prisma.booking.updateMany({
+    where: { id: b.id, status: { in: [...LIVE_STATUSES] } },
     data: { status: "CANCELLED", cancelReason: "CANCELLED_BY_CUSTOMER", cancelledAt: new Date() },
   });
+  if (count === 0) return "gone";
+  await pushOwnerCancelled(b).catch((err) => console.error("[booking-protect] owner cancel push", err));
   await afterCancellation(b, "customer");
   return "ok";
+}
+
+/** Tells the owner's phone right away: the appointment is at most a day off. */
+async function pushOwnerCancelled(b: ConfirmPageBooking) {
+  const locale = localeForCountry(b.business.country);
+  const S = bookingProtectStrings(locale);
+  const time = formatInTimeZone(b.startsAt, b.business.timezone, "HH:mm dd/MM");
+  await sendPushToUser(b.business.ownerId, {
+    title: S.pushCancelledTitle,
+    body: S.pushCancelledBody(b.customer.name, b.service.name, time),
+    url: `${siteUrl()}/${locale}/business/dashboard/bookings`,
+    tag: `cancelled-${b.id}`,
+    urgent: true,
+  });
 }
 
 /** Everything that follows a cancellation made outside the dashboard: the

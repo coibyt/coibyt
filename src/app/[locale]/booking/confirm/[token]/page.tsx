@@ -1,7 +1,7 @@
 import { formatInTimeZone } from "date-fns-tz";
 import { fi, vi } from "date-fns/locale";
 import { CalendarCheck2, CalendarX2, Clock, Scissors, UserRound } from "lucide-react";
-import { confirmByCustomer, loadConfirmBooking } from "@/lib/booking-protect";
+import { confirmByCustomer, isPastCancelWindow, loadConfirmBooking } from "@/lib/booking-protect";
 import { bookingProtectStrings } from "@/lib/booking-protect-strings";
 import { ConfirmCancelPanel } from "@/components/confirm-cancel-panel";
 import { Link } from "@/i18n/navigation";
@@ -90,6 +90,7 @@ export default async function ConfirmBookingPage({
       businessSlug={booking.business.slug}
       alreadyConfirmed={!!booking.confirmedAt}
       startCancel={a === "cancel"}
+      lateHours={isPastCancelWindow(booking) ? booking.business.cancellationWindowHours : null}
     >
       {card}
     </ConfirmCancelPanel>,

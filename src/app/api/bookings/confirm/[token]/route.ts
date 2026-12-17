@@ -19,6 +19,5 @@ export async function POST(req: Request, { params }: { params: Promise<{ token: 
 
   const result = await cancelByCustomerToken(token);
   if (result === "gone") return NextResponse.json({ error: "NOT_FOUND" }, { status: 404 });
-  if (result === "too_late") return NextResponse.json({ error: "CANCELLATION_WINDOW_PASSED" }, { status: 409 });
   return NextResponse.json({ ok: true });
 }

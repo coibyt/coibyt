@@ -83,7 +83,7 @@ const LOCALE_LABELS_FI: Record<string, string> = {
   pt: "Portugali",
 };
 
-const CANCEL_WINDOW_OPTIONS = [12, 24, 48, 72];
+const CANCEL_WINDOW_OPTIONS = [2, 6, 12, 24, 48, 72];
 
 export interface BusinessPreferences {
   defaultLocale: string;
@@ -162,6 +162,13 @@ export function PreferencesCard({ preferences }: { preferences: BusinessPreferen
               </option>
             ))}
           </select>
+          <p className="mt-1 text-xs text-ink-400">
+            {locale === "vi"
+              ? "Trễ hơn mốc này, khách vẫn báo hủy được từ email nhắc 24 giờ, và lần đó được tính là hủy trễ."
+              : locale === "fi"
+                ? "Tämän jälkeen asiakas voi vielä perua 24 tunnin muistutuksesta, ja se kirjataan myöhäiseksi perumiseksi."
+                : "After this, customers can still cancel from the 24-hour reminder, and it counts as a late cancellation."}
+          </p>
         </div>
       </div>
 
