@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { useRouter } from "@/i18n/navigation";
 import { WheelDisc } from "@/components/wheel/wheel-disc";
-import { DEFAULT_WHEEL, type Opening, type Suspense, MAX_SPINS, PRIZE_KINDS, WHEEL_TEXTS, canLose, oddsTotal, pickPrize, wheelProblem, type Prize, type PrizeKind, type WheelConfig, type WheelTextKey } from "@/lib/wheel/config";
+import { DEFAULT_WHEEL, type Opening, type Suspense, MAX_SPINS, PRIZE_KINDS, WHEEL_TEXTS, canLose, helsinkiDay, oddsTotal, pickPrize, wheelProblem, type Prize, type PrizeKind, type WheelConfig, type WheelTextKey } from "@/lib/wheel/config";
 import { NOTEBOOK, euros, type PaidConfig } from "@/lib/academy/paid";
 import { wheelTexts } from "@/lib/wheel/strings";
 import { WHEEL_STYLE_IDS, wheelStyle } from "@/lib/wheel/styles";
@@ -73,14 +73,22 @@ export function WheelSettings({ initial, vi, won }: { initial: WheelConfig; vi: 
     VALUE: L("Có giải chưa ghi giá trị.", "A prize has no value yet."),
   };
 
-  const save = async (on = c.on) => {
+  // Switched on does not mean visible: the dates decide.
+  const today = helsinkiDay();
+  const day = (d: string) => d.split("-").reverse().join(".");
+  const early = initial.on && today < initial.from;
+  const over = initial.on && today > initial.to;
+  const live = initial.on && !early && !over;
+
+  const save = async (on = c.on, from = c.from) => {
+    if (from !== c.from && !window.confirm(L("Cho khách thấy vòng quay ngay từ hôm nay?", "Show the wheel to visitors from today?"))) return;
     if (on && !initial.on && !window.confirm(L("Bật vòng quay cho khách? Khách sẽ thấy hộp quà trên web trong thời gian đã cài.", "Switch the wheel on for visitors?"))) return;
     setBusy(true);
     setMsg(null);
-    const r = await call("/api/admin/lucky-wheel", "PUT", { ...c, on });
+    const r = await call("/api/admin/lucky-wheel", "PUT", { ...c, on, from });
     setBusy(false);
     if (!r.ok) return setMsg({ ok: false, text: why[r.data?.error ?? ""] ?? L("Chưa lưu được. Bạn thử lại giúp nhé.", "Couldn't save. Please try again.") });
-    setC((x) => ({ ...x, on }));
+    setC((x) => ({ ...x, on, from }));
     setMsg({ ok: true, text: L("Đã lưu.", "Saved.") });
     router.refresh();
   };
@@ -108,12 +116,17 @@ export function WheelSettings({ initial, vi, won }: { initial: WheelConfig; vi: 
 
   return (
     <div className="space-y-6">
-      <section className={`flex flex-wrap items-center justify-between gap-4 rounded-3xl p-5 sm:p-6 ${initial.on ? "bg-emerald-50 ring-1 ring-emerald-200" : "bg-[#2f2544] text-white"}`}>
+      <section className={`flex flex-wrap items-center justify-between gap-4 rounded-3xl p-5 sm:p-6 ${live ? "bg-emerald-50 ring-1 ring-emerald-200" : initial.on ? "bg-amber-50 ring-1 ring-amber-300" : "bg-[#2f2544] text-white"}`}>
         <div>
-          <h2 className={`text-lg font-extrabold sm:text-xl ${initial.on ? "text-emerald-900" : ""}`}>{initial.on ? L("Vòng quay đang bật", "The wheel is on") : L("Vòng quay đang tắt", "The wheel is off")}</h2>
-          <p className={`text-[15px] ${initial.on ? "text-emerald-900" : "text-[#d9cdee]"}`}>{initial.on ? L("Khách thấy hộp quà trong thời gian đã cài.", "Visitors see the gift button during the dates below.") : L("Khách chưa thấy gì. Chỉ admin chơi thử được.", "Visitors see nothing. Only admins can try it.")}</p>
+          <h2 className={`text-lg font-extrabold sm:text-xl ${live ? "text-emerald-900" : initial.on ? "text-amber-950" : ""}`}>{early ? L("Đã bật, nhưng khách chưa thấy", "On, but visitors don't see it yet") : over ? L("Đã hết thời gian, khách không thấy", "The dates are over, visitors don't see it") : live ? L("Vòng quay đang hiện cho khách", "Visitors see the wheel now") : L("Vòng quay đang tắt", "The wheel is off")}</h2>
+          <p className={`text-[15px] ${live ? "text-emerald-900" : initial.on ? "text-amber-950" : "text-[#d9cdee]"}`}>{early ? L(`Vòng quay tự hiện từ ngày ${day(initial.from)}.`, `It appears by itself on ${day(initial.from)}.`) : over ? L(`Đã kết thúc ngày ${day(initial.to)}. Muốn chạy tiếp, bạn đổi ngày kết thúc ở phần Thời gian và cách hiện.`, `It ended on ${day(initial.to)}. Change the end date below to go on.`) : live ? L(`Hộp quà nằm ở góc dưới bên trái các trang công khai, đến hết ngày ${day(initial.to)}.`, `The gift button is at the bottom left of public pages until ${day(initial.to)}.`) : L("Khách chưa thấy gì. Chỉ admin chơi thử được.", "Visitors see nothing. Only admins can try it.")}</p>
         </div>
         <div className="flex flex-wrap gap-2">
+          {early && (
+            <button type="button" disabled={busy || !!problem} onClick={() => void save(true, today)} className={MAIN}>
+              {L("Cho hiện từ hôm nay", "Show it from today")}
+            </button>
+          )}
           <a href={vi ? "/vong-quay?thu" : "/en/vong-quay?thu"} target="_blank" rel="noopener noreferrer" className={PLAIN}>
             {L("Chơi thử", "Try it")}
           </a>
