@@ -147,11 +147,11 @@ export function lessonPageData(slug: string, locale: string) {
 
 // ── Course catalogue and course landing pages (/academy/khoa-hoc/<slug>) ──
 
-/** Languages a course can be watched in: Vietnamese always; English once every
- * lesson that has a video also has an English recording. */
+/** Languages a course can be watched in: Vietnamese always; English and Finnish once
+ * every lesson that has a video also has a recording in that language. */
 function courseLangs(id: string): string[] {
   const live = LESSONS.filter((l) => l.course === id && l.video);
-  return live.length > 0 && live.every((l) => DUBS.en?.[l.slug]) ? ["vi", "en"] : ["vi"];
+  return ["vi", ...["en", "fi"].filter((lang) => live.length > 0 && live.every((l) => DUBS[lang]?.[l.slug]))];
 }
 
 export interface CatalogueCourse {
@@ -177,6 +177,8 @@ export interface CatalogueCourse {
   first: string | null;
   /** Own lesson numbering, not part of a certificate track. */
   standalone: boolean;
+  /** Day its newest lesson came out (YYYY-MM-DD). */
+  updated: string;
 }
 
 /** Every visible course that has a landing page, in curriculum order. */
@@ -206,6 +208,7 @@ export function catalogue(locale: string): CatalogueCourse[] {
         secondsEn: live.reduce((a, l) => a + (DUBS.en?.[l.slug]?.seconds ?? 0), 0),
         first: live[0]?.slug ?? null,
         standalone: !!c.standalone,
+        updated: live.reduce((a, l) => (l.video!.published > a ? l.video!.published : a), ""),
       },
     ];
   });

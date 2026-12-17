@@ -226,6 +226,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...entry("/tools/qr-poster", 0.7, "monthly"),
     ...entry("/help/getting-started", 0.5, "monthly"),
     ...entry("/academy", 0.8, "weekly"),
+    ...entry("/academy/khoa-hoc", 0.7, "weekly"),
     ...coursePageSlugs().flatMap((slug) => entry(`/academy/khoa-hoc/${slug}`, 0.8, "weekly", undefined, [courseImage(slug)])),
     ...liveLessons().flatMap((l) => entry(`/academy/${l.slug}`, 0.6, "monthly", new Date(l.video!.published), [l.video!.poster])),
     // The Wiki: one written article per Academy lesson, only in the languages it is written in.

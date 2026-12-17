@@ -110,8 +110,8 @@ export function CourseReviews({
     <section id="danh-gia" className="scroll-mt-24 rounded-3xl bg-white p-5 shadow-card ring-1 ring-ink-100 sm:p-7">
       <h2 className="text-xl font-extrabold tracking-tight text-ink-900 sm:text-2xl">{s.reviewsTitle}</h2>
 
-      {/* summary */}
-      <div className="mt-5 grid gap-5 sm:grid-cols-[180px_1fr] sm:items-center">
+      {/* summary, once there is something to sum up */}
+      {summary.count > 0 && <div className="mt-5 grid gap-5 sm:grid-cols-[180px_1fr] sm:items-center">
         <div className="rounded-2xl bg-gradient-to-br from-[#2a1f3d] to-[#150f20] p-5 text-center text-white">
           <p className="text-5xl font-extrabold tabular-nums text-[#e8d3a6]">{summary.count ? summary.average.toFixed(1) : "—"}</p>
           <div className="mt-2 flex justify-center">
@@ -133,7 +133,7 @@ export function CourseReviews({
             );
           })}
         </ul>
-      </div>
+      </div>}
 
       {/* the learner's own review */}
       <div className="mt-6 rounded-2xl bg-mist-50 p-4 ring-1 ring-ink-100 sm:p-5">

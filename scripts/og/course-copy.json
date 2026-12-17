@@ -383,7 +383,7 @@
     "vi": {
       "eyebrow": "Học viện VaraaAi · Chủ salon",
       "title": "Tositeo cho chủ doanh nghiệp",
-      "accent": "Hóa đơn và kế toán online",
+      "accent": "Tositeo: hóa đơn và kế toán online",
       "chips": [
         "Miễn phí",
         "9 bài video",
@@ -394,7 +394,7 @@
     "en": {
       "eyebrow": "VaraaAi Academy · Salon owners",
       "title": "Tositeo for business owners",
-      "accent": "Receipts and bookkeeping online",
+      "accent": "Tositeo: receipts and bookkeeping online",
       "chips": [
         "Free",
         "9 video lessons",
@@ -405,7 +405,7 @@
     "fi": {
       "eyebrow": "VaraaAi Akatemia · Salongin omistajat",
       "title": "Tositeo yrittäjälle",
-      "accent": "Kuitit ja kirjanpito verkossa",
+      "accent": "Tositeo: kuitit ja kirjanpito verkossa",
       "chips": [
         "Maksuton",
         "9 videotuntia",
@@ -445,6 +445,41 @@
         "Maksuton",
         "10 videotuntia",
         "13 min"
+      ],
+      "cta": "Aloita opiskelu"
+    }
+  },
+  "kien-thuc-noi-mi-lam-mong": {
+    "vi": {
+      "eyebrow": "Học viện VaraaAi · Khách hàng",
+      "title": "Nối mi, làm móng, làm mày",
+      "accent": "Moja Beauty: mi, móng và mày đẹp",
+      "chips": [
+        "Miễn phí",
+        "17 bài video",
+        "17 phút"
+      ],
+      "cta": "Vào học ngay"
+    },
+    "en": {
+      "eyebrow": "VaraaAi Academy · Customers",
+      "title": "Lashes, nails and brows",
+      "accent": "Moja Beauty: lashes, nails and brows",
+      "chips": [
+        "Free",
+        "17 video lessons",
+        "17 min"
+      ],
+      "cta": "Start learning"
+    },
+    "fi": {
+      "eyebrow": "VaraaAi Akatemia · Asiakkaat",
+      "title": "Ripset, kynnet ja kulmat",
+      "accent": "Moja Beauty: ripset, kynnet ja kulmat",
+      "chips": [
+        "Maksuton",
+        "17 videotuntia",
+        "17 min"
       ],
       "cta": "Aloita opiskelu"
     }
@@ -563,37 +598,212 @@
       "cta": "Aloita opiskelu"
     }
   },
-  "kien-thuc-noi-mi-lam-mong": {
+  "gia-luong-lich-hen-tiem-nail": {
     "vi": {
-      "eyebrow": "Học viện VaraaAi · Khách hàng",
-      "title": "Nối mi, làm móng, làm mày",
-      "accent": "Moja Beauty: mi, móng và mày đẹp",
+      "eyebrow": "Học viện VaraaAi · Chủ salon",
+      "title": "Giá, lương và lịch hẹn",
+      "accent": "Sổ tay chủ tiệm 1",
       "chips": [
-        "Miễn phí",
-        "17 bài video",
-        "17 phút"
+        "Học thử 7 bài",
+        "10 bài video",
+        "11 phút"
       ],
       "cta": "Vào học ngay"
     },
     "en": {
-      "eyebrow": "VaraaAi Academy · Customers",
-      "title": "Lashes, nails and brows",
-      "accent": "Moja Beauty: lashes, nails and brows",
+      "eyebrow": "VaraaAi Academy · Salon owners",
+      "title": "Prices, pay and bookings",
+      "accent": "The Salon Owner's Notebook 1",
       "chips": [
-        "Free",
-        "17 video lessons",
-        "17 min"
+        "Try 7 lessons free",
+        "10 video lessons",
+        "11 min"
       ],
       "cta": "Start learning"
     },
     "fi": {
-      "eyebrow": "VaraaAi Akatemia · Asiakkaat",
-      "title": "Ripset, kynnet ja kulmat",
-      "accent": "Moja Beauty: ripset, kynnet ja kulmat",
+      "eyebrow": "VaraaAi Akatemia · Salongin omistajat",
+      "title": "Hinnat, palkat ja varaukset",
+      "accent": "Salonkiyrittäjän muistikirja 1",
       "chips": [
-        "Maksuton",
-        "17 videotuntia",
-        "17 min"
+        "Kokeile 7 oppituntia",
+        "10 videotuntia",
+        "11 min"
+      ],
+      "cta": "Aloita opiskelu"
+    }
+  },
+  "giu-khach-tiem-tu-chay": {
+    "vi": {
+      "eyebrow": "Học viện VaraaAi · Chủ salon",
+      "title": "Khách quay lại, tiệm tự chạy",
+      "accent": "Sổ tay chủ tiệm 2",
+      "chips": [
+        "Học thử 7 bài",
+        "10 bài video",
+        "10 phút"
+      ],
+      "cta": "Vào học ngay"
+    },
+    "en": {
+      "eyebrow": "VaraaAi Academy · Salon owners",
+      "title": "Clients come back, the salon runs",
+      "accent": "The Salon Owner's Notebook 2",
+      "chips": [
+        "Try 7 lessons free",
+        "10 video lessons",
+        "10 min"
+      ],
+      "cta": "Start learning"
+    },
+    "fi": {
+      "eyebrow": "VaraaAi Akatemia · Salongin omistajat",
+      "title": "Asiakkaat palaavat, salonki pyörii",
+      "accent": "Salonkiyrittäjän muistikirja 2",
+      "chips": [
+        "Kokeile 7 oppituntia",
+        "10 videotuntia",
+        "10 min"
+      ],
+      "cta": "Aloita opiskelu"
+    }
+  },
+  "tuyen-tho-quan-ly-tiem-nail": {
+    "vi": {
+      "eyebrow": "Học viện VaraaAi · Chủ salon",
+      "title": "Tuyển thợ và chuyện khó xử",
+      "accent": "Sổ tay chủ tiệm 3",
+      "chips": [
+        "Học thử 7 bài",
+        "10 bài video",
+        "11 phút"
+      ],
+      "cta": "Vào học ngay"
+    },
+    "en": {
+      "eyebrow": "VaraaAi Academy · Salon owners",
+      "title": "Hiring and awkward moments",
+      "accent": "The Salon Owner's Notebook 3",
+      "chips": [
+        "Try 7 lessons free",
+        "10 video lessons",
+        "11 min"
+      ],
+      "cta": "Start learning"
+    },
+    "fi": {
+      "eyebrow": "VaraaAi Akatemia · Salongin omistajat",
+      "title": "Rekrytointi ja hankalat tilanteet",
+      "accent": "Salonkiyrittäjän muistikirja 3",
+      "chips": [
+        "Kokeile 7 oppituntia",
+        "10 videotuntia",
+        "11 min"
+      ],
+      "cta": "Aloita opiskelu"
+    }
+  },
+  "khach-quen-quang-cao-tiem-nail": {
+    "vi": {
+      "eyebrow": "Học viện VaraaAi · Chủ salon",
+      "title": "Khách quen và quảng cáo",
+      "accent": "Sổ tay chủ tiệm 4",
+      "chips": [
+        "Học thử 7 bài",
+        "10 bài video",
+        "8 phút"
+      ],
+      "cta": "Vào học ngay"
+    },
+    "en": {
+      "eyebrow": "VaraaAi Academy · Salon owners",
+      "title": "Regulars and marketing",
+      "accent": "The Salon Owner's Notebook 4",
+      "chips": [
+        "Try 7 lessons free",
+        "10 video lessons",
+        "8 min"
+      ],
+      "cta": "Start learning"
+    },
+    "fi": {
+      "eyebrow": "VaraaAi Akatemia · Salongin omistajat",
+      "title": "Vakioasiakkaat ja markkinointi",
+      "accent": "Salonkiyrittäjän muistikirja 4",
+      "chips": [
+        "Kokeile 7 oppituntia",
+        "10 videotuntia",
+        "8 min"
+      ],
+      "cta": "Aloita opiskelu"
+    }
+  },
+  "tien-thue-tiem-nail": {
+    "vi": {
+      "eyebrow": "Học viện VaraaAi · Chủ salon",
+      "title": "Tiền, thuế và lớn thêm",
+      "accent": "Sổ tay chủ tiệm 5",
+      "chips": [
+        "Học thử 7 bài",
+        "10 bài video",
+        "8 phút"
+      ],
+      "cta": "Vào học ngay"
+    },
+    "en": {
+      "eyebrow": "VaraaAi Academy · Salon owners",
+      "title": "Money, tax and growing",
+      "accent": "The Salon Owner's Notebook 5",
+      "chips": [
+        "Try 7 lessons free",
+        "10 video lessons",
+        "8 min"
+      ],
+      "cta": "Start learning"
+    },
+    "fi": {
+      "eyebrow": "VaraaAi Akatemia · Salongin omistajat",
+      "title": "Raha, verot ja kasvu",
+      "accent": "Salonkiyrittäjän muistikirja 5",
+      "chips": [
+        "Kokeile 7 oppituntia",
+        "10 videotuntia",
+        "8 min"
+      ],
+      "cta": "Aloita opiskelu"
+    }
+  },
+  "mo-tiem-nail-thu-hai": {
+    "vi": {
+      "eyebrow": "Học viện VaraaAi · Chủ salon",
+      "title": "Mở tiệm",
+      "accent": "Sổ tay chủ tiệm 6",
+      "chips": [
+        "Học thử 7 bài",
+        "10 bài video",
+        "9 phút"
+      ],
+      "cta": "Vào học ngay"
+    },
+    "en": {
+      "eyebrow": "VaraaAi Academy · Salon owners",
+      "title": "Opening a salon",
+      "accent": "The Salon Owner's Notebook 6",
+      "chips": [
+        "Try 7 lessons free",
+        "10 video lessons",
+        "9 min"
+      ],
+      "cta": "Start learning"
+    },
+    "fi": {
+      "eyebrow": "VaraaAi Akatemia · Salongin omistajat",
+      "title": "Salongin avaaminen",
+      "accent": "Salonkiyrittäjän muistikirja 6",
+      "chips": [
+        "Kokeile 7 oppituntia",
+        "10 videotuntia",
+        "9 min"
       ],
       "cta": "Aloita opiskelu"
     }

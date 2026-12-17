@@ -200,7 +200,7 @@ export default async function SupportPage({
               <BookOpen className="h-4 w-4" />
               {S.allGuides}
             </Link>
-            <Link href="/academy#owner" className="inline-flex items-center gap-2 rounded-full bg-[#1f182d] px-5 py-3 text-sm font-bold text-white ring-1 ring-[#e8d3a6]/40 transition-transform hover:scale-[1.02]">
+            <Link href="/academy/lo-trinh?tab=owner" className="inline-flex items-center gap-2 rounded-full bg-[#1f182d] px-5 py-3 text-sm font-bold text-white ring-1 ring-[#e8d3a6]/40 transition-transform hover:scale-[1.02]">
               <PlayCircle className="h-4 w-4 text-[#e8d3a6]" />
               {academyOwnerNavLabel(locale)}
             </Link>

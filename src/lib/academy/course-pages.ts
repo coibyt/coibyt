@@ -1,5 +1,6 @@
 /** SEO landing pages of the Academy courses: /academy/khoa-hoc/<slug> (owner, 2026-11-19). */
 import { l3, type L3 } from "@/lib/academy/types";
+import { NOTEBOOK_SEO } from "@/lib/academy/course-pages-notebook";
 
 export interface CourseSeo {
   /** Course id in curriculum.ts / craft.ts. */
@@ -2583,6 +2584,7 @@ export const COURSE_SEO: CourseSeo[] = [
       "xem hoá đơn bằng mã QR",
     ],
   },
+  ...NOTEBOOK_SEO,
 ];
 
 export const courseSeoById = (id: string) => COURSE_SEO.find((c) => c.id === id) ?? null;

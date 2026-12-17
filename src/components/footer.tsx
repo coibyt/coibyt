@@ -137,7 +137,7 @@ export async function Footer() {
             { href: "/salon-check", label: locale === "vi" ? "Kiểm tra salon miễn phí" : locale === "fi" ? "Ilmainen salonkitarkistus" : locale === "de" ? "Kostenloser Salon-Check" : locale === "pl" ? "Bezpłatne sprawdzenie salonu" : locale === "cs" ? "Bezplatná kontrola salonu" : "Free salon check" },
             { href: "/tools/price-list", label: priceListNavLabel(locale) },
             { href: "/tools/qr-poster", label: posterNavLabel(locale) },
-            { href: "/academy#owner", label: academyOwnerNavLabel(locale) },
+            { href: "/academy/lo-trinh?tab=owner", label: academyOwnerNavLabel(locale) },
             // Sister service for receipts and bookkeeping (owner, 2026-11-19).
             {
               href: "https://tositeo.com/",

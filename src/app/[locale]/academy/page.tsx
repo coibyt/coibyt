@@ -1,20 +1,22 @@
 import type { Metadata } from "next";
-import { catText } from "@/lib/wiki/categories";
-import { AcademyHub } from "@/components/academy/academy-hub";
-import { bridgeCards, catalogue, courseCards, liveLessons } from "@/lib/academy";
-import { AcademyCatalogue } from "@/components/academy/academy-catalogue";
-import { coursePageStrings } from "@/lib/academy/course-page-strings";
-import { academyStrings } from "@/lib/academy/strings";
-import { academyMainImage, academyTabOg, isAudience } from "@/lib/academy/og";
-import { AcademyShareLinks } from "@/components/academy/academy-share-links";
-import { getPaid, lockedCourse, paidLabels } from "@/lib/academy/access";
-import { paidText } from "@/lib/academy/paid";
-import { paidStrings } from "@/lib/academy/paid-strings";
-import { SITE, alternatesFor, jsonLd, localizedUrl } from "@/lib/seo";
-import { ArrowRight, BookOpen } from "lucide-react";
+import Image from "next/image";
+import { ArrowRight, Route } from "lucide-react";
 import { Link } from "@/i18n/navigation";
-import { pick } from "@/lib/academy/types";
-import { categorySlug, contentLocale, liveCategories } from "@/lib/wiki";
+import { AcademyPath } from "@/components/academy/academy-path";
+import { AcademyBar, Shortcuts } from "@/components/academy/shop/academy-bar";
+import { Banner, type Slide } from "@/components/academy/shop/banner";
+import { AcademyVisit, ContinueLearning } from "@/components/academy/shop/home-client";
+import { SHELF, SHELF_ITEM, Shelf, ShelfHead } from "@/components/academy/shop/shelf";
+import { ArticleCard } from "@/components/wiki/parts";
+import { getPaid } from "@/lib/academy/access";
+import { academyMainImage, academyTabOg, isAudience } from "@/lib/academy/og";
+import { NOTEBOOK, euros, inNotebook, paidText } from "@/lib/academy/paid";
+import { topicLink, type ShopCourse } from "@/lib/academy/shop";
+import { mostWatched, shopCourses } from "@/lib/academy/shop-server";
+import { shopStrings } from "@/lib/academy/shop-strings";
+import { academyStrings } from "@/lib/academy/strings";
+import { SITE, alternatesFor, jsonLd, localizedUrl } from "@/lib/seo";
+import { contentLocale, latestArticles } from "@/lib/wiki";
 import { wikiStrings } from "@/lib/wiki/strings";
 
 type Params = Promise<{ locale: string }>;
@@ -46,76 +48,147 @@ export async function generateMetadata({ params, searchParams }: { params: Param
   };
 }
 
-/** VaraaAi Academy: narrated video lessons for customers and salon owners,
- * with progress, points, badges and a certificate kept in the browser. */
-export default async function AcademyPage({ params }: { params: Params }) {
+const capital = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
+
+/** "Học nail online: sơn gel, builder gel" → title and text of a banner. */
+function slideOf(c: ShopCourse): Slide {
+  const [title, ...rest] = c.name.split(":");
+  return { id: c.id, href: `/academy/khoa-hoc/${c.slug}`, image: c.image, title: title.trim(), text: capital(rest.join(":").trim()) || c.title, price: c.price };
+}
+
+/** VaraaAi Academy's front page, laid out like a course shop (owner, 2026-12-17):
+ * banner, shortcuts, what people watch most, sets, courses by topic, articles.
+ * Every course is on /academy/khoa-hoc; progress and badges on /academy/lo-trinh. */
+export default async function AcademyPage({ params, searchParams }: { params: Params; searchParams: Search }) {
   const { locale } = await params;
-  const s = academyStrings(locale);
-  const cs = coursePageStrings(locale);
-  const courses = courseCards(locale);
-  const [config, paid] = await Promise.all([getPaid(), paidLabels(locale)]);
-  const cards = catalogue(locale).map((c) => (paid?.[c.id] ? paidText(c) : c));
-  const live = liveLessons();
-  const wikiLang = contentLocale(locale);
-  const ws = wikiStrings(wikiLang);
-  const wikiChapters = liveCategories(locale);
+  // Shared /academy?tab=… links are about one learning path.
+  const { tab } = await searchParams;
+  if (isAudience(tab)) return <AcademyPath locale={locale} tab={tab} />;
+
+  const s = shopStrings(locale);
+  const [config, courses] = await Promise.all([getPaid(), shopCourses(locale)]);
+  const a = academyStrings(locale);
+  const more = { href: "/academy/khoa-hoc", label: s.more };
+  const inTopic = (t: ShopCourse["topic"]) => courses.filter((c) => c.topic === t);
+  const notebook = inTopic("notebook");
+  const sold = courses.filter((c) => c.cents > 0);
+  const soldNotebook = sold.filter((c) => inNotebook(c.id));
+  const selling = config.on && config.sell;
+
+  const slides: Slide[] = ["p-nail", "p-lash", NOTEBOOK, "p-hair", "p-spa", "o-start"].flatMap((id) => {
+    if (id === NOTEBOOK) {
+      const cover = notebook[notebook.length - 1];
+      if (!cover) return [];
+      return [{ id, href: topicLink("notebook"), image: cover.image, title: s.notebook, text: s.comboNotebookBody(notebook.length, notebook.reduce((n, c) => n + c.lessons.length, 0)), price: selling ? `${s.comboNotebook}: ${euros(config.notebookCents, locale)}` : cover.price }];
+    }
+    const c = courses.find((x) => x.id === id);
+    return c ? [slideOf(c)] : [];
+  });
+
+  // Sets cost less than their courses bought one by one; both sums come from the real prices.
+  const combos = !selling
+    ? []
+    : [
+        { href: "/academy/khoa-hoc-cua-toi#mua", title: s.comboAll, body: s.comboAllBody, list: sold, cents: config.bundleCents, images: [...sold.filter((c) => !inNotebook(c.id)).slice(0, 3), ...soldNotebook.slice(1, 2)] },
+        { href: `/academy/khoa-hoc-cua-toi?khoa=${NOTEBOOK}#mua`, title: s.comboNotebook, body: s.comboNotebookBody, list: soldNotebook, cents: config.notebookCents, images: soldNotebook.slice(0, 4) },
+      ]
+        .map((c) => ({ ...c, single: c.list.reduce((n, x) => n + x.cents, 0), lessons: c.list.reduce((n, x) => n + x.lessons.length, 0) }))
+        .filter((c) => c.list.length > 1 && c.cents < c.single);
+
+  const articles = latestArticles(locale).slice(0, 4);
+  const ws = wikiStrings(contentLocale(locale));
 
   const list = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    name: paid ? paidText(s.metaTitle) : s.metaTitle,
-    itemListElement: cards.map((c, i) => ({ "@type": "ListItem", position: i + 1, url: localizedUrl(locale, `/academy/khoa-hoc/${c.slug}`), name: c.headline })),
+    name: config.on ? paidText(a.metaTitle) : a.metaTitle,
+    itemListElement: courses.map((c, i) => ({ "@type": "ListItem", position: i + 1, url: localizedUrl(locale, `/academy/khoa-hoc/${c.slug}`), name: c.name })),
     publisher: { "@type": "Organization", name: "VaraaAi", url: SITE },
   };
 
   return (
-    <div className="overflow-x-clip bg-mist-50/60">
+    <div className="overflow-x-clip bg-white">
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(list)} />
-      {/* Course catalogue first, like a course marketplace (owner, 2026-11-19); every card opens the course page. */}
-      <AcademyCatalogue paid={paid} myCourses={paid ? paidStrings(locale).title : null} freeLessons={live.filter((l) => !lockedCourse(config, l.slug)).length} courses={cards} locale={locale} lessons={live.length} seconds={live.reduce((a, l) => a + (l.video?.seconds ?? 0), 0)} />
+      <AcademyVisit />
+      <AcademyBar courses={courses} locale={locale} home mine={config.on} />
 
-      {/* The lessons written out as articles (owner, 2026-11-26). */}
-      {wikiChapters.length > 0 && (
-        <section className="container pb-12">
-          <div className="rounded-3xl bg-gradient-to-br from-[#2a1f3d] via-primary-900 to-[#150f20] p-6 text-white ring-1 ring-[#e8d3a6]/30 sm:p-8">
-            <div className="flex flex-wrap items-center gap-x-6 gap-y-4">
-              <div className="min-w-0 flex-1 basis-72">
-                <h2 className="flex items-center gap-2.5 text-xl font-extrabold tracking-tight sm:text-2xl">
-                  <BookOpen className="h-6 w-6 shrink-0 text-[#e8d3a6]" />
-                  {ws.hubTitle}
-                </h2>
-                <p className="mt-2 text-sm leading-relaxed text-white/75 sm:text-base">{paid ? paidText(ws.hubLead) : ws.hubLead}</p>
-              </div>
-              <Link href="/wiki" className="inline-flex shrink-0 items-center gap-2 rounded-2xl bg-gradient-to-r from-[#f0d9a0] via-[#e8d3a6] to-[#c9a25a] px-5 py-3 text-sm font-extrabold text-primary-900 transition hover:brightness-105">
-                {ws.nav}
-                <ArrowRight className="h-4 w-4" />
-              </Link>
-            </div>
-            <ul className="mt-5 flex flex-wrap gap-2">
-              {wikiChapters.map(({ category, articles }) => (
-                <li key={category.id}>
-                  <Link href={`/wiki/${categorySlug(category, locale)}`} className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3.5 py-1.5 text-sm font-semibold ring-1 ring-white/15 transition hover:bg-white/20">
-                    {catText(category, "name", wikiLang)}
-                    <span className="text-xs text-[#e8d3a6]">{articles.length}</span>
-                  </Link>
+      <div className="container space-y-10 pb-20 pt-4 sm:space-y-14 sm:pt-6">
+        <div className="space-y-6 sm:space-y-8">
+          <Banner slides={slides} cta={s.slideCta} prev={s.prev} next={s.next} />
+          <Shortcuts courses={courses} locale={locale} />
+        </div>
+
+        <ContinueLearning courses={courses} locale={locale} />
+
+        <Shelf title={s.top} courses={mostWatched(courses).slice(0, 8)} locale={locale} more={more} />
+
+        {combos.length > 0 && (
+          <section>
+            <ShelfHead title={s.combos} />
+            <ul className="mt-3 grid gap-4 sm:mt-4 sm:gap-5 lg:grid-cols-2">
+              {combos.map((c) => (
+                <li key={c.href} className="group relative flex flex-col overflow-hidden rounded-3xl bg-[#2f2544] text-white sm:flex-row">
+                  <span className="grid shrink-0 grid-cols-4 sm:w-[44%] sm:grid-cols-2">
+                    {c.images.map((x) => (
+                      <span key={x.id} className="relative block aspect-[4/3] sm:aspect-auto sm:min-h-[110px]">
+                        <Image src={x.image} alt="" fill sizes="(min-width: 640px) 22vw, 25vw" className="object-cover object-[70%_center]" />
+                      </span>
+                    ))}
+                  </span>
+                  <div className="flex flex-1 flex-col p-5 sm:p-6">
+                    <h3 className="text-lg font-extrabold leading-snug sm:text-xl">
+                      <Link href={c.href} className="after:absolute after:inset-0 after:content-['']">
+                        {c.title}
+                      </Link>
+                    </h3>
+                    <p className="mt-1.5 text-[15px] leading-relaxed text-[#d9cdee]">{c.body(c.list.length, c.lessons)}</p>
+                    <div className="mt-auto flex flex-wrap items-center justify-between gap-3 pt-4">
+                      <p>
+                        <span className="flex items-center gap-2.5">
+                          <span className="text-2xl font-extrabold text-[#f0d9a0] sm:text-3xl">{euros(c.cents, locale)}</span>
+                          <span className="rounded-full bg-white/15 px-2.5 py-0.5 text-sm font-bold">−{Math.round((1 - c.cents / c.single) * 100)}%</span>
+                        </span>
+                        <span className="text-sm text-[#d9cdee]">{s.single(euros(c.single, locale))}</span>
+                      </p>
+                      <span className="inline-flex min-h-[44px] items-center rounded-full bg-gradient-to-b from-[#f3e3bd] to-[#d9b977] px-5 text-[15px] font-extrabold text-primary-900 transition group-hover:brightness-105">{s.comboCta}</span>
+                    </div>
+                  </div>
                 </li>
               ))}
             </ul>
-          </div>
-        </section>
-      )}
+          </section>
+        )}
 
-      {/* The learning path with progress, badges and the certificate. */}
-      <div id="lo-trinh" className="scroll-mt-20 border-t border-ink-100 bg-white">
-        <div className="container pb-14 pt-12 text-center sm:pb-16">
-          <h2 className="text-2xl font-extrabold tracking-tight text-ink-900 sm:text-3xl">{cs.catPathTitle}</h2>
-          <p className="mt-1 text-sm text-ink-400 sm:text-base">{cs.catPathBody}</p>
-        </div>
-        <AcademyHub courses={courses} bridge={bridgeCards(locale)} locale={locale} />
-      </div>
-      {/* Everyone can share the three tabs (owner, 2026-11-19). */}
-      <div className="container -mt-10 pb-20">
-        <AcademyShareLinks locale={locale} baseUrl={localizedUrl(locale, "/academy")} />
+        <Shelf title={s.notebook} courses={notebook.slice(0, 4)} locale={locale} more={{ href: topicLink("notebook"), label: s.more }} />
+        <Shelf title={s.owner} courses={inTopic("owner").slice(0, 4)} locale={locale} more={{ href: topicLink("owner"), label: s.more }} />
+        <Shelf title={s.customer} courses={inTopic("customer").slice(0, 4)} locale={locale} more={{ href: topicLink("customer"), label: s.more }} />
+
+        {articles.length > 0 && (
+          <section>
+            <ShelfHead title={s.reading} more={{ href: "/wiki", label: s.more }} />
+            <ul className={SHELF}>
+              {articles.map((x) => (
+                <li key={x.slug} className={SHELF_ITEM}>
+                  <ArticleCard a={x} s={ws} sizes="(min-width: 1024px) 25vw, 70vw" />
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
+        <section className="flex flex-col gap-5 rounded-3xl bg-[#fbf4e2] p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8">
+          <div className="max-w-2xl">
+            <h2 className="flex items-center gap-2.5 text-xl font-extrabold tracking-tight text-ink-900 sm:text-2xl">
+              <Route className="h-6 w-6 shrink-0 text-[#b08a3e]" aria-hidden />
+              {s.pathTitle}
+            </h2>
+            <p className="mt-1.5 text-[15px] leading-relaxed text-ink-700">{s.pathBody}</p>
+          </div>
+          <Link href="/academy/lo-trinh" className="inline-flex min-h-[48px] shrink-0 items-center justify-center gap-2 rounded-full bg-primary-500 px-6 text-[15px] font-extrabold text-white transition hover:bg-primary-600">
+            {s.pathCta}
+            <ArrowRight className="h-4 w-4" />
+          </Link>
+        </section>
       </div>
     </div>
   );

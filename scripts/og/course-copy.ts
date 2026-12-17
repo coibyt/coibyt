@@ -5,6 +5,8 @@ import path from "node:path";
 import { catalogue } from "../../src/lib/academy";
 import { COURSE_SEO } from "../../src/lib/academy/course-pages";
 import { coursePageStrings } from "../../src/lib/academy/course-page-strings";
+import { inNotebook } from "../../src/lib/academy/paid";
+import { shopStrings } from "../../src/lib/academy/shop-strings";
 import { pick } from "../../src/lib/academy/types";
 
 const hours = (seconds: number, locale: string) => {
@@ -29,9 +31,10 @@ for (const seo of COURSE_SEO) {
       eyebrow: `${s.academy} · ${track}`,
       title: title.trim(),
       // The course name as the gold second line, unless the title already says it.
-      accent: rest.length && !title.toLowerCase().includes(c.title.toLowerCase()) ? c.title : "",
+      accent: rest.length && !title.toLowerCase().includes(c.title.toLowerCase()) ? (inNotebook(c.id) ? c.title.split(":")[0] : c.title) : "",
       chips: [
-        s.free,
+        // The Salon Owner's Notebook is sold: 7 lessons of each course are free to try.
+        inNotebook(c.id) ? shopStrings(locale).tryN(7) : s.free,
         s.lessons(c.live),
         hours(c.seconds, locale),
         // A standalone course (e.g. Tositeo) is not part of a certificate track.

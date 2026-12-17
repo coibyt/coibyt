@@ -8,6 +8,7 @@ import {
   Briefcase,
   CalendarDays,
   Check,
+  ChevronDown,
   Compass,
   Eye,
   Flame,
@@ -127,7 +128,7 @@ export function AcademyHub({
   const choose = (a: Audience) => {
     setPicked(a);
     update((st) => ({ ...st, audience: a }));
-    if (window.location.hash || window.location.search.includes("tab=")) history.replaceState(null, "", window.location.pathname);
+    if (window.location.hash || window.location.search.includes("tab=")) history.replaceState(null, "", `${window.location.pathname}?tab=${a}`);
   };
 
   const live = useMemo(() => new Set(courses.flatMap((c) => c.lessons.filter((l) => l.live).map((l) => l.slug))), [courses]);
@@ -271,55 +272,51 @@ export function AcademyHub({
       )}
 
       {/* courses */}
-      <div className="mt-12 space-y-12">
+      <div className="mt-8 space-y-3">
         {mine.map((c) => {
           const Icon = COURSE_ICONS[c.icon];
           const p = courseProgress(c, state);
           return (
-            <section key={c.id} id={c.id} className="scroll-mt-24">
-              <div className="flex items-start gap-3">
-                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-primary-900 text-[#e8d3a6] shadow-card">
-                  <Icon className="h-6 w-6" />
+            // Only the course to go on with is open, so the page stays short.
+            <details key={c.id} id={c.id} open={c.id === (nextUp ?? mine[0]?.lessons[0])?.course} className="group/course scroll-mt-24 rounded-3xl bg-white ring-1 ring-ink-100">
+              <summary className="flex cursor-pointer list-none items-center gap-3 rounded-3xl p-3.5 transition hover:bg-primary-50/60 sm:p-4 [&::-webkit-details-marker]:hidden">
+                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#fbf4e2] text-[#8a6a2a]">
+                  <Icon className="h-5 w-5" />
                 </span>
-                <div className="min-w-0 flex-1">
-                  <h2 className="text-xl font-extrabold tracking-tight text-ink-900 sm:text-2xl">{c.title}</h2>
-                  <p className="mt-0.5 text-sm text-ink-400 sm:text-base">{c.body}</p>
-                  {c.page && (
-                    <Link href={`/academy/khoa-hoc/${c.page}`} className="mt-1 inline-flex items-center gap-1 text-sm font-bold text-primary-700 hover:text-primary-900">
-                      {coursePageStrings(locale).catView}
-                      <ArrowRight className="h-3.5 w-3.5" />
-                    </Link>
+                <span className="min-w-0 flex-1">
+                  <span className="block text-base font-extrabold leading-snug text-ink-900 sm:text-lg">{c.title}</span>
+                  {p.total > 0 && (
+                    <span className="mt-1.5 block h-1.5 max-w-xs overflow-hidden rounded-full bg-ink-100">
+                      <span className={`block h-full rounded-full ${GOLD} transition-[width] duration-500`} style={{ width: `${(p.done / p.total) * 100}%` }} />
+                    </span>
                   )}
-                </div>
-                {p.total > 0 && (
-                  <span
-                    className={`mt-1 shrink-0 rounded-full px-3 py-1 text-xs font-bold ${
-                      p.complete ? `${GOLD} text-primary-900` : "bg-primary-50 text-primary-700 ring-1 ring-primary-100"
-                    }`}
-                  >
-                    {p.done}/{p.total}
-                  </span>
+                </span>
+                {p.total > 0 && <span className={`shrink-0 rounded-full px-3 py-1 text-xs font-bold ${p.complete ? `${GOLD} text-primary-900` : "bg-primary-50 text-primary-700"}`}>{p.done}/{p.total}</span>}
+                <ChevronDown className="h-5 w-5 shrink-0 text-ink-400 transition group-open/course:rotate-180" />
+              </summary>
+              <div className="px-3.5 pb-4 sm:px-4 sm:pb-5">
+                <p className="text-sm text-ink-400 sm:text-base">{c.body}</p>
+                {c.page && (
+                  <Link href={`/academy/khoa-hoc/${c.page}`} className="mt-1 inline-flex min-h-[40px] items-center gap-1 text-sm font-bold text-primary-700 hover:text-primary-900">
+                    {coursePageStrings(locale).catView}
+                    <ArrowRight className="h-3.5 w-3.5" />
+                  </Link>
                 )}
+                <ul className="mt-3 grid gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
+                  {c.lessons.map((l) => (
+                    <li key={l.slug}>
+                      <LessonTile
+                        lesson={l}
+                        done={!!state.lessons[l.slug]?.done}
+                        pos={state.lessons[l.slug]?.pos ?? 0}
+                        s={s}
+                        styleText={l.style === "theory" ? cs.styleTheory : l.style === "practice" ? cs.stylePractice : undefined}
+                      />
+                    </li>
+                  ))}
+                </ul>
               </div>
-              {p.total > 0 && (
-                <div className="mt-3 h-1 overflow-hidden rounded-full bg-ink-100">
-                  <div className={`h-full rounded-full ${GOLD} transition-[width] duration-500`} style={{ width: `${(p.done / p.total) * 100}%` }} />
-                </div>
-              )}
-              <ul className="mt-5 grid gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
-                {c.lessons.map((l) => (
-                  <li key={l.slug}>
-                    <LessonTile
-                      lesson={l}
-                      done={!!state.lessons[l.slug]?.done}
-                      pos={state.lessons[l.slug]?.pos ?? 0}
-                      s={s}
-                      styleText={l.style === "theory" ? cs.styleTheory : l.style === "practice" ? cs.stylePractice : undefined}
-                    />
-                  </li>
-                ))}
-              </ul>
-            </section>
+            </details>
           );
         })}
       </div>
@@ -381,26 +378,6 @@ export function AcademyHub({
       </section>
 
       <AcademyCertificate locale={locale} audience={audience} done={track.done} total={track.total} />
-
-      {/* written guides */}
-      <section className="mt-16 overflow-hidden rounded-[2rem] bg-gradient-to-br from-primary-800 via-primary-700 to-primary-500 p-7 text-white sm:p-10">
-        <div className="flex flex-col items-start gap-5 sm:flex-row sm:items-center sm:justify-between">
-          <div className="max-w-xl">
-            <h2 className="text-2xl font-extrabold">{s.helpTitle}</h2>
-            <p className="mt-2 text-white/80">{s.helpBody}</p>
-          </div>
-          <div className="flex flex-wrap gap-3">
-            <Link href="/help/getting-started" className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-bold text-primary-700 shadow-lg transition-transform hover:scale-[1.02]">
-              <BookOpen className="h-4 w-4" />
-              {s.helpCta}
-            </Link>
-            <Link href="/support" className="inline-flex items-center gap-2 rounded-full bg-white/10 px-6 py-3 text-sm font-bold text-white ring-1 ring-white/30 transition-colors hover:bg-white/15">
-              {s.supportCta}
-              <ArrowRight className="h-4 w-4" />
-            </Link>
-          </div>
-        </div>
-      </section>
     </div>
   );
 }

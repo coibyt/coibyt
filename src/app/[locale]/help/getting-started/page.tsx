@@ -178,7 +178,7 @@ export default async function GettingStartedPage({ params }: { params: Params })
               {c.chat}
             </OpenSupportButton>
           </div>
-          <Link href="/academy#owner" className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-peach-200 underline-offset-4 hover:underline">
+          <Link href="/academy/lo-trinh?tab=owner" className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-peach-200 underline-offset-4 hover:underline">
             <PlayCircle className="h-4 w-4" />
             {c.videos}
           </Link>

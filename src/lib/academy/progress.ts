@@ -26,9 +26,21 @@ export interface AcademyState {
   days: string[];
   name?: string;
   audience?: Audience;
+  /** Courses kept with the heart: course id → when. Negative = taken out again at that time, so that
+   * merging two devices keeps the latest choice. */
+  saved?: Record<string, number>;
 }
 
 export const EMPTY: AcademyState = { v: 1, lessons: {}, days: [] };
+
+function cleanSaved(x: unknown) {
+  if (!x || typeof x !== "object") return undefined;
+  const list = Object.entries(x as Record<string, unknown>).filter((e): e is [string, number] => /^[a-z0-9-]{1,40}$/.test(e[0]) && typeof e[1] === "number" && Number.isFinite(e[1]));
+  return list.length ? Object.fromEntries(list.slice(0, 200)) : undefined;
+}
+
+export const isSaved = (s: AcademyState, courseId: string) => (s.saved?.[courseId] ?? 0) > 0;
+export const toggleSaved = (s: AcademyState, courseId: string): AcademyState => ({ ...s, saved: { ...s.saved, [courseId]: isSaved(s, courseId) ? -Date.now() : Date.now() } });
 
 export function parseState(raw: string | null): AcademyState {
   if (!raw) return EMPTY;
@@ -42,6 +54,7 @@ export function parseState(raw: string | null): AcademyState {
       days: Array.isArray(s.days) ? s.days.filter((d) => typeof d === "string").slice(-90) : [],
       name: typeof s.name === "string" ? s.name.slice(0, 60) : undefined,
       audience: s.audience === "owner" || s.audience === "customer" || s.audience === "pro" ? s.audience : undefined,
+      saved: cleanSaved(s.saved),
     };
   } catch {
     return EMPTY;
@@ -206,6 +219,8 @@ export function mergeStates(local: AcademyState, saved: AcademyState): AcademySt
     };
   }
   const days = [...new Set([...saved.days, ...local.days])].sort().slice(-90);
+  const kept = { ...saved.saved };
+  for (const [id, at] of Object.entries(local.saved ?? {})) if (Math.abs(at) > Math.abs(kept[id] ?? 0)) kept[id] = at;
   return {
     v: 1,
     lessons,
@@ -213,5 +228,6 @@ export function mergeStates(local: AcademyState, saved: AcademyState): AcademySt
     days,
     name: local.name ?? saved.name,
     audience: local.audience ?? saved.audience,
+    saved: Object.keys(kept).length ? kept : undefined,
   };
 }
