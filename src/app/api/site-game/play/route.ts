@@ -19,7 +19,7 @@ export async function POST(req: Request) {
   const ip = ipHash(await clientIp());
   // Several clients can share the salon's own Wi-Fi.
   if (!rateLimit(`site-game:${ip}`, 25, HOUR) || !rateLimit(`site-game-mail:${emailKey(email)}`, 3, HOUR) || !rateLimit(`site-game-salon:${slug}`, 200, HOUR)) return NextResponse.json({ error: "LIMIT" }, { status: 429 });
-  const r = await playGame({ slug, email, name: str(body.name, 80), marketing: body.marketing === true, locale: wheelLocale(body.locale), external: body.from === "embed" });
-  if (r.ok) return NextResponse.json({ prizeId: r.prizeId });
+  const r = await playGame({ slug, email, name: str(body.name, 80), marketing: body.marketing === true, locale: wheelLocale(body.locale), external: body.from === "embed", ref: str(body.ref, 16).replace(/[^A-Z0-9]/gi, "") || undefined });
+  if (r.ok) return NextResponse.json({ prizeId: r.prizeId, invite: r.invite });
   return NextResponse.json({ error: r.error }, { status: r.error === "PLAYED" ? 409 : r.error === "CLOSED" ? 403 : 502 });
 }

@@ -32,6 +32,24 @@ export default async function SalonGamePage({ params }: { params: Promise<{ loca
     prisma.salonGameEntry.count({ where: { businessId, usedAt: { not: null } } }),
     prisma.salonGameEntry.count({ where: { businessId, marketingOk: true } }),
   ]);
+  // Invite friends: who brought whom, and the thank-you codes.
+  const monthStart = new Date(Date.UTC(new Date().getUTCFullYear(), new Date().getUTCMonth(), 1));
+  const [playedBy, cameBy, rewards, cameMonth] = await Promise.all([
+    prisma.salonGameEntry.groupBy({ by: ["referredById"], where: { businessId, referredById: { not: null } }, _count: { _all: true } }),
+    prisma.salonGameEntry.groupBy({ by: ["referredById"], where: { businessId, referredById: { not: null }, countedAt: { not: null } }, _count: { _all: true } }),
+    prisma.salonGameReward.findMany({ where: { businessId }, orderBy: { createdAt: "asc" } }),
+    prisma.salonGameEntry.groupBy({ by: ["referredById"], where: { businessId, referredById: { not: null }, countedAt: { gte: monthStart } }, _count: { _all: true } }),
+  ]);
+  const count = (g: { referredById: string | null; _count: { _all: number } }[]) => new Map(g.map((x) => [x.referredById!, x._count._all]));
+  const playedOf = count(playedBy);
+  const cameOf = count(cameBy);
+  const inviterIds = [...new Set([...entries.map((e) => e.referredById), ...cameMonth.map((g) => g.referredById)].filter((x): x is string => !!x))];
+  const inviters = new Map((await prisma.salonGameEntry.findMany({ where: { id: { in: inviterIds }, businessId }, select: { id: true, name: true, email: true } })).map((x) => [x.id, x.name || x.email]));
+  const top = cameMonth
+    .filter((g) => inviters.has(g.referredById!))
+    .sort((a, b) => b._count._all - a._count._all)
+    .slice(0, 5)
+    .map((g) => ({ name: inviters.get(g.referredById!)!, count: g._count._all }));
   const t = gameAdminStrings(locale);
 
   return (
@@ -63,8 +81,14 @@ export default async function SalonGamePage({ params }: { params: Promise<{ loca
           createdAt: e.createdAt.toISOString(),
           expiresAt: e.expiresAt?.toISOString() ?? null,
           usedAt: e.usedAt?.toISOString() ?? null,
+          friendOf: e.referredById ? (inviters.get(e.referredById) ?? null) : null,
+          played: playedOf.get(e.id) ?? 0,
+          came: cameOf.get(e.id) ?? 0,
+          rewards: rewards.filter((w) => w.entryId === e.id).map((w) => ({ id: w.id, code: w.code, percent: w.percent, expiresAt: w.expiresAt.toISOString(), usedAt: w.usedAt?.toISOString() ?? null })),
         }))}
         stats={[played, coded, used, offers]}
+        invites={game.config.invite || rewards.length ? [[...cameOf.values()].reduce((a, b) => a + b, 0), rewards.length, rewards.filter((w) => w.usedAt).length] : null}
+        top={top}
         limit={LIMIT}
         locale={locale}
         readOnly={!owned.isOwner}

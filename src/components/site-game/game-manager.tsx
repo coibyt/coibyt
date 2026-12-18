@@ -24,6 +24,12 @@ export interface GameEntryRow {
   createdAt: string;
   expiresAt: string | null;
   usedAt: string | null;
+  /** Who invited this player, if they came through a link. */
+  friendOf: string | null;
+  /** Friends this player invited: how many spun, how many came to the salon. */
+  played: number;
+  came: number;
+  rewards: { id: string; code: string; percent: number; expiresAt: string; usedAt: string | null }[];
 }
 
 const call = async (method: string, body: unknown) => {
@@ -195,6 +201,7 @@ export function GameSettings({
       </section>
 
       <HolidayCard c={c} set={set} locale={locale} slug={salon.slug} />
+      <InviteCard c={c} set={set} locale={locale} />
 
       {!readOnly && (
         <div className="flex flex-wrap items-center gap-3">
@@ -287,15 +294,66 @@ function HolidayCard({ c, set, locale, slug }: { c: SalonGameConfig; set: (patch
   );
 }
 
+/** Invite friends: a friend counts once their own code is used at the salon. */
+function InviteCard({ c, set, locale }: { c: SalonGameConfig; set: (patch: Partial<SalonGameConfig>) => void; locale: string }) {
+  const t = gameAdminStrings(locale);
+  const n = (v: string) => (v === "" ? 0 : Number(v));
+  return (
+    <section className={CARD}>
+      <h2 className="text-lg font-bold text-ink-900">{t.inviteCard}</h2>
+      <p className="mt-1 text-[15px] leading-relaxed text-ink-600">{t.inviteText}</p>
+      <label className="mt-3 flex min-h-[44px] cursor-pointer items-center gap-3 text-[15px] font-semibold text-ink-800">
+        <input type="checkbox" checked={c.invite} onChange={(e) => set({ invite: e.target.checked })} className="h-5 w-5 shrink-0 accent-primary-700" />
+        {t.inviteOn}
+      </label>
+      <div className="mt-3 grid gap-3 sm:grid-cols-3">
+        <label className={LB}>
+          {t.inviteNeed}
+          <input type="number" inputMode="numeric" min={1} max={10} disabled={!c.invite} value={c.inviteNeed || ""} onChange={(e) => set({ inviteNeed: n(e.target.value) })} className={IN} />
+        </label>
+        <label className={LB}>
+          {t.invitePercent}
+          <input type="number" inputMode="numeric" min={5} max={50} disabled={!c.invite} value={c.invitePercent || ""} onChange={(e) => set({ invitePercent: n(e.target.value) })} className={IN} />
+        </label>
+        <label className={LB}>
+          {t.inviteMax}
+          <input type="number" inputMode="numeric" min={1} max={20} disabled={!c.invite} value={c.inviteMax || ""} onChange={(e) => set({ inviteMax: n(e.target.value) })} className={IN} />
+        </label>
+      </div>
+      <label className={`${LB} mt-3`}>
+        {t.homeUrl}
+        <input type="url" inputMode="url" maxLength={300} disabled={!c.invite} value={c.homeUrl} placeholder={t.homeUrlPh} onChange={(e) => set({ homeUrl: e.target.value.trim() })} className={IN} />
+      </label>
+    </section>
+  );
+}
+
 /** Who has played, with their prize codes; the salon marks a code used here. */
-export function GamePlayers({ rows, stats, limit, locale, readOnly }: { rows: GameEntryRow[]; stats: [number, number, number, number]; limit: number; locale: string; readOnly: boolean }) {
+export function GamePlayers({
+  rows,
+  stats,
+  invites,
+  top,
+  limit,
+  locale,
+  readOnly,
+}: {
+  rows: GameEntryRow[];
+  stats: [number, number, number, number];
+  /** Friends who came in, thank-you codes sent, of those used. */
+  invites: [number, number, number] | null;
+  top: { name: string; count: number }[];
+  limit: number;
+  locale: string;
+  readOnly: boolean;
+}) {
   const t = gameAdminStrings(locale);
   const router = useRouter();
   const [q, setQ] = useState("");
   const [busy, setBusy] = useState<string | null>(null);
   const [error, setError] = useState(false);
   const find = q.trim().toLowerCase();
-  const list = find ? rows.filter((r) => [r.code, r.name, r.email].some((x) => x?.toLowerCase().includes(find))) : rows;
+  const list = find ? rows.filter((r) => [r.code, r.name, r.email, ...r.rewards.map((w) => w.code)].some((x) => x?.toLowerCase().includes(find))) : rows;
   const day = (d: string) => new Date(d).toLocaleDateString(locale === "vi" ? "vi-VN" : locale === "fi" ? "fi-FI" : "en-GB");
   const act = async (id: string, method: string, body: unknown) => {
     setBusy(id);
@@ -311,6 +369,7 @@ export function GamePlayers({ rows, stats, limit, locale, readOnly }: { rows: Ga
         <div>
           <h2 className="text-lg font-bold text-ink-900">{t.players}</h2>
           <p className="mt-0.5 text-sm text-ink-600">{t.stats(...stats)}</p>
+          {invites && <p className="mt-0.5 text-sm text-ink-600">{t.inviteStats(...invites)}</p>}
         </div>
         {rows.length > 0 && (
           <a href="/api/business/game/export" download className={PLAIN}>
@@ -319,6 +378,18 @@ export function GamePlayers({ rows, stats, limit, locale, readOnly }: { rows: Ga
         )}
       </div>
       <p className="mt-2 text-sm text-ink-500">{t.mailNote}</p>
+      {top.length > 0 && (
+        <div className="mt-3 rounded-2xl bg-[#fbf6ea] px-4 py-3">
+          <p className="text-sm font-bold text-ink-800">{t.top}</p>
+          <ol className="mt-1 list-decimal pl-5 text-sm text-ink-700">
+            {top.map((x, i) => (
+              <li key={i}>
+                {x.name}: {x.count}
+              </li>
+            ))}
+          </ol>
+        </div>
+      )}
       {rows.length === 0 ? (
         <p className="mt-4 rounded-2xl bg-mist-50 px-4 py-6 text-center text-ink-600">{t.empty}</p>
       ) : (
@@ -343,8 +414,23 @@ export function GamePlayers({ rows, stats, limit, locale, readOnly }: { rows: Ga
                       {[r.name, r.email].filter(Boolean).join(" · ")}
                     </p>
                     <p className="text-xs text-ink-500">
-                      {[day(r.createdAt), r.usedAt ? t.used(day(r.usedAt)) : r.code && r.expiresAt ? (expired ? t.expired : t.until(day(r.expiresAt))) : null, r.marketingOk ? t.offers : null].filter(Boolean).join(" · ")}
+                      {[day(r.createdAt), r.usedAt ? t.used(day(r.usedAt)) : r.code && r.expiresAt ? (expired ? t.expired : t.until(day(r.expiresAt))) : null, r.marketingOk ? t.offers : null, r.friendOf ? t.friendOf(r.friendOf) : null]
+                        .filter(Boolean)
+                        .join(" · ")}
                     </p>
+                    {r.played > 0 && <p className="text-xs font-semibold text-primary-700">{t.friends(r.came, r.played)}</p>}
+                    {r.rewards.map((w) => (
+                      <div key={w.id} className="mt-1 flex flex-wrap items-center gap-2 text-sm">
+                        <span className="font-semibold text-ink-800">{t.reward(w.percent)}</span>
+                        <span className="font-mono text-primary-700">{w.code}</span>
+                        <span className="text-xs text-ink-500">{w.usedAt ? t.used(day(w.usedAt)) : new Date(w.expiresAt) < new Date() ? t.expired : t.until(day(w.expiresAt))}</span>
+                        {!readOnly && (
+                          <button type="button" disabled={busy === w.id} onClick={() => void act(w.id, "PATCH", { rewardId: w.id, used: !w.usedAt })} className="min-h-[36px] rounded-full px-3 text-xs font-bold text-primary-700 ring-1 ring-primary-200">
+                            {w.usedAt ? t.undo : t.markUsed}
+                          </button>
+                        )}
+                      </div>
+                    ))}
                   </div>
                   {!readOnly && (
                     <div className="flex items-center gap-1">

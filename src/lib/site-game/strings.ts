@@ -43,6 +43,19 @@ const vi = {
   mailBody: (d: string) => `Đưa mã này cho tiệm khi bạn tới. Dùng được đến hết ngày ${d}.`,
   mailCode: "Mã nhận quà",
   mailNot: "Bạn không chơi? Cứ bỏ qua email này.",
+  inviteTitle: "Mời bạn bè, nhận thêm quà",
+  inviteBody: (n: number, p: number) => `Gửi link của bạn cho bạn bè. Mỗi khi ${n} người bạn đến tiệm và dùng mã quà của họ, bạn nhận thêm mã giảm ${p}%.`,
+  inviteRule: (n: number, p: number) => `Mời bạn bè: mỗi ${n} người bạn đến tiệm và dùng mã quà của họ, người mời nhận mã giảm ${p}%. Bạn được tính khi tiệm xác nhận mã đã dùng.`,
+  share: "Gửi link cho bạn",
+  copy: "Sao chép link",
+  copied: "Đã sao chép",
+  shareText: (s: string) => `Quay vòng quay quà của ${s}, quà nào cũng có:`,
+  friendHi: "Bạn của bạn mời bạn quay thử!",
+  mailInvite: "Mời bạn bè",
+  rewardSubject: (p: number, s: string) => `Cảm ơn bạn đã giới thiệu ${s}: giảm ${p}%`,
+  rewardEyebrow: "Quà mời bạn bè",
+  rewardTitle: (p: number) => `Giảm ${p}%`,
+  rewardBody: (n: number, d: string) => `${n} người bạn bạn mời đã đến tiệm. Cảm ơn bạn! Đưa mã này cho tiệm khi bạn tới, dùng được đến hết ngày ${d}.`,
 };
 type S = typeof vi;
 
@@ -86,6 +99,19 @@ const en: S = {
   mailBody: (d) => `Show this code at the salon when you visit. Valid until the end of ${d}.`,
   mailCode: "Prize code",
   mailNot: "Didn't play? Just ignore this email.",
+  inviteTitle: "Invite friends, get more",
+  inviteBody: (n: number, p: number) => `Send your link to friends. Each time ${n} friends come to the salon and use their prize code, you get another ${p}% off.`,
+  inviteRule: (n: number, p: number) => `Invite friends: for every ${n} friends who come to the salon and use their prize code, the one who invited them gets ${p}% off. A friend counts once the salon marks their code used.`,
+  share: "Send the link",
+  copy: "Copy link",
+  copied: "Copied",
+  shareText: (s: string) => `Spin the prize wheel at ${s}, every spin wins:`,
+  friendHi: "A friend invited you to spin!",
+  mailInvite: "Invite friends",
+  rewardSubject: (p: number, s: string) => `Thank you for recommending ${s}: ${p}% off`,
+  rewardEyebrow: "Thanks for inviting friends",
+  rewardTitle: (p: number) => `${p}% off`,
+  rewardBody: (n: number, d: string) => `${n} friends you invited have come to the salon. Thank you! Show this code when you come in, valid until ${d}.`,
 };
 
 const fi: S = {
@@ -128,6 +154,19 @@ const fi: S = {
   mailBody: (d) => `Näytä tämä koodi salongissa. Voimassa ${d} asti.`,
   mailCode: "Palkintokoodi",
   mailNot: "Etkö pelannut? Voit jättää viestin huomiotta.",
+  inviteTitle: "Kutsu ystäviä, saat lisää",
+  inviteBody: (n: number, p: number) => `Lähetä linkkisi ystäville. Aina kun ${n} ystävää käy salongissa ja käyttää oman palkintokoodinsa, saat ${p} % alennuksen.`,
+  inviteRule: (n: number, p: number) => `Ystävien kutsuminen: jokaista ${n} ystävää kohden, jotka käyvät salongissa ja käyttävät palkintokoodinsa, kutsuja saa ${p} % alennuksen. Ystävä lasketaan, kun salonki merkitsee hänen koodinsa käytetyksi.`,
+  share: "Lähetä linkki",
+  copy: "Kopioi linkki",
+  copied: "Kopioitu",
+  shareText: (s: string) => `${s}: pyöräytä lahjapyörää, jokainen pyöräytys voittaa:`,
+  friendHi: "Ystäväsi kutsui sinut pyöräyttämään!",
+  mailInvite: "Kutsu ystäviä",
+  rewardSubject: (p: number, s: string) => `Kiitos suosittelusta, ${s}: ${p} % alennus`,
+  rewardEyebrow: "Kiitos ystävien kutsumisesta",
+  rewardTitle: (p: number) => `${p} % alennus`,
+  rewardBody: (n: number, d: string) => `${n} kutsumaasi ystävää on käynyt salongissa. Kiitos! Näytä koodi käydessäsi, voimassa ${d} asti.`,
 };
 
 export const gameStrings = (locale: string): S => (locale === "vi" ? vi : locale === "fi" ? fi : en);

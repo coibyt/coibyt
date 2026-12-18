@@ -1,5 +1,5 @@
 import { randomInt } from "node:crypto";
-import { Prisma, type SalonGameEntry } from "@prisma/client";
+import { Prisma, type SalonGameEntry, type SalonGameReward } from "@prisma/client";
 import { prisma } from "@/lib/prisma";
 import { SITE_URL, button, codeTicket, emailLayout, esc, notice, para } from "@/lib/email/ui";
 import { locationBlock, salonBrand, salonFooter, sendMail } from "@/lib/mailer";
@@ -77,26 +77,35 @@ export async function embedGame(slug: string, locale: string): Promise<PublicGam
   }
 }
 
-async function sendPrize(b: GameBusiness, e: SalonGameEntry, note: string, bookUrl: string) {
-  const s = gameStrings(e.locale);
-  const until = e.expiresAt!.toLocaleDateString(e.locale === "vi" ? "vi-VN" : e.locale === "fi" ? "fi-FI" : "en-GB", { timeZone: b.timezone });
+const until = (d: Date, locale: string, timezone: string) => d.toLocaleDateString(locale === "vi" ? "vi-VN" : locale === "fi" ? "fi-FI" : "en-GB", { timeZone: timezone });
+
+/** The player's own invite link: the salon's own website when it has one, else its VaraaAi website. */
+export function inviteLink(c: Pick<SalonGameConfig, "homeUrl">, slug: string, refCode: string) {
+  const u = new URL(c.homeUrl || `${SITE_URL}/site/${slug}`);
+  u.searchParams.set("qua", refCode);
+  return u.toString();
+}
+
+async function sendCode(b: GameBusiness, to: Pick<SalonGameEntry, "email" | "locale">, c: SalonGameConfig, mail: { subject: string; eyebrow: string; title: string; body: string; code: string; invite?: string | null }) {
+  const s = gameStrings(to.locale);
   const address = [b.addressLine, b.city].filter(Boolean).join(", ");
   await sendMail({
-    to: e.email,
+    to: to.email,
     fromName: b.name,
     replyTo: b.email,
-    subject: s.mailSubject(e.prize, b.name),
+    subject: mail.subject,
     html: emailLayout({
-      locale: e.locale,
-      preheader: s.mailBody(until),
+      locale: to.locale,
+      preheader: mail.body,
       brand: salonBrand(b.name, b.logoUrl, b.city),
-      hero: { eyebrow: esc(s.mailEyebrow), title: esc(e.prize), tone: "gold", badge: "★" },
+      hero: { eyebrow: esc(mail.eyebrow), title: esc(mail.title), tone: "gold", badge: "★" },
       body: [
-        para(esc(s.mailBody(until))),
-        codeTicket(esc(s.mailCode), e.code!),
-        button(bookUrl || `${SITE_URL}/site/${b.slug}/booking?locale=${e.locale}`, esc(s.book), { variant: "gold" }),
-        note ? notice(null, esc(note), "gold") : "",
-        locationBlock(e.locale, { businessName: b.name, address, phone: b.phone, mapsUrl: b.googleMapsUrl }),
+        para(esc(mail.body)),
+        codeTicket(esc(s.mailCode), mail.code),
+        button(c.bookUrl || `${SITE_URL}/site/${b.slug}/booking?locale=${to.locale}`, esc(s.book), { variant: "gold" }),
+        c.note ? notice(null, esc(c.note), "gold") : "",
+        mail.invite ? notice(esc(s.inviteTitle), esc(s.inviteBody(c.inviteNeed, c.invitePercent)), "gold") + button(mail.invite, esc(s.mailInvite)) : "",
+        locationBlock(to.locale, { businessName: b.name, address, phone: b.phone, mapsUrl: b.googleMapsUrl }),
         para(esc(s.mailNot), { muted: true, small: true, mt: 18 }),
       ].join(""),
       footerExtra: salonFooter(b.name, address, b.phone),
@@ -104,9 +113,56 @@ async function sendPrize(b: GameBusiness, e: SalonGameEntry, note: string, bookU
   });
 }
 
-export type PlayResult = { ok: true; prizeId: string } | { ok: false; error: "CLOSED" | "PLAYED" | "ERROR" };
+async function sendPrize(b: GameBusiness, e: SalonGameEntry, c: SalonGameConfig) {
+  const s = gameStrings(e.locale);
+  await sendCode(b, e, c, {
+    subject: s.mailSubject(e.prize, b.name),
+    eyebrow: s.mailEyebrow,
+    title: e.prize,
+    body: s.mailBody(until(e.expiresAt!, e.locale, b.timezone)),
+    code: e.code!,
+    invite: c.invite && e.refCode ? inviteLink(c, b.slug, e.refCode) : null,
+  });
+}
 
-export async function playGame(p: { slug: string; email: string; name: string; marketing: boolean; locale: string; external?: boolean }): Promise<PlayResult> {
+async function sendReward(b: GameBusiness, e: SalonGameEntry, r: SalonGameReward, c: SalonGameConfig) {
+  const s = gameStrings(e.locale);
+  await sendCode(b, e, c, {
+    subject: s.rewardSubject(r.percent, b.name),
+    eyebrow: s.rewardEyebrow,
+    title: s.rewardTitle(r.percent),
+    body: s.rewardBody(c.inviteNeed, until(r.expiresAt, e.locale, b.timezone)),
+    code: r.code,
+    invite: e.refCode ? inviteLink(c, b.slug, e.refCode) : null,
+  });
+}
+
+/** Run when the salon marks a code used: a friend who came through an invite link now counts for the one
+ * who invited them, and every `inviteNeed` such friends bring that person a thank-you code by email. */
+export async function countInvite(businessId: string, entryId: string) {
+  const friend = await prisma.salonGameEntry.findFirst({ where: { id: entryId, businessId, usedAt: { not: null }, countedAt: null, referredById: { not: null } } });
+  // Counted once: undoing "used" and marking it again changes nothing.
+  if (!friend || !(await prisma.salonGameEntry.updateMany({ where: { id: friend.id, countedAt: null }, data: { countedAt: new Date() } })).count) return;
+  const [{ config }, inviter, business] = await Promise.all([
+    loadGame(businessId),
+    prisma.salonGameEntry.findFirst({ where: { id: friend.referredById!, businessId } }),
+    prisma.business.findUnique({ where: { id: businessId }, select: GAME_BUSINESS }),
+  ]);
+  if (!config.invite || !inviter || !business) return;
+  const reward = await prisma.$transaction(async (tx) => {
+    await tx.$queryRaw`SELECT id FROM SalonGameEntry WHERE id = ${inviter.id} FOR UPDATE`;
+    const [came, given] = await Promise.all([tx.salonGameEntry.count({ where: { referredById: inviter.id, countedAt: { not: null } } }), tx.salonGameReward.count({ where: { entryId: inviter.id } })]);
+    if (given >= config.inviteMax || Math.floor(came / config.inviteNeed) <= given) return null;
+    return tx.salonGameReward.create({
+      data: { businessId, entryId: inviter.id, code: `QUA-${randomCode(7)}`, percent: config.invitePercent, expiresAt: new Date(Date.now() + config.validDays * 86400_000) },
+    });
+  });
+  if (reward) await sendReward(business, inviter, reward, config).catch((err) => console.error("[site game] reward email", err));
+}
+
+export type PlayResult = { ok: true; prizeId: string; invite: string | null } | { ok: false; error: "CLOSED" | "PLAYED" | "ERROR" };
+
+export async function playGame(p: { slug: string; email: string; name: string; marketing: boolean; locale: string; external?: boolean; ref?: string }): Promise<PlayResult> {
   const open = await openGame({ slug: p.slug }, p.external);
   if (!open) return { ok: false, error: "CLOSED" };
   const { business, config } = open;
@@ -115,10 +171,12 @@ export async function playGame(p: { slug: string; email: string; name: string; m
 
   const again = async (): Promise<PlayResult> => {
     const had = await prisma.salonGameEntry.findUnique({ where });
-    if (had?.code && !had.usedAt && had.expiresAt! > new Date()) await sendPrize(business, had, config.note, config.bookUrl).catch((err) => console.error("[site game] resend", err));
+    if (had?.code && !had.usedAt && had.expiresAt! > new Date()) await sendPrize(business, had, config).catch((err) => console.error("[site game] resend", err));
     return { ok: false, error: "PLAYED" };
   };
   if (await prisma.salonGameEntry.findUnique({ where, select: { id: true } })) return again();
+  // Came through a friend's invite link at this salon.
+  const inviter = p.ref ? await prisma.salonGameEntry.findUnique({ where: { refCode: p.ref }, select: { id: true, businessId: true } }) : null;
 
   let entry: SalonGameEntry;
   try {
@@ -146,6 +204,8 @@ export async function playGame(p: { slug: string; email: string; name: string; m
           prize: prizeName(prize, p.locale, business.defaultCurrency).slice(0, 190),
           code: none ? null : `QUA-${randomCode(7)}`,
           expiresAt: none ? null : new Date(Date.now() + config.validDays * 86400_000),
+          refCode: randomCode(10),
+          referredById: inviter?.businessId === business.id ? inviter.id : null,
         },
       });
     });
@@ -158,7 +218,7 @@ export async function playGame(p: { slug: string; email: string; name: string; m
 
   if (entry.code) {
     try {
-      await sendPrize(business, entry, config.note, config.bookUrl);
+      await sendPrize(business, entry, config);
     } catch (err) {
       // The code only travels by email, so without it there was no turn.
       console.error("[site game] email", err);
@@ -172,5 +232,5 @@ export async function playGame(p: { slug: string; email: string; name: string; m
       .upsert({ where: { businessId_email: { businessId: business.id, email: p.email } }, update: {}, create: { businessId: business.id, email: p.email, name: p.name || null } })
       .catch((err) => console.error("[site game] contact", err));
   }
-  return { ok: true, prizeId: entry.prizeId };
+  return { ok: true, prizeId: entry.prizeId, invite: config.invite && entry.refCode ? inviteLink(config, business.slug, entry.refCode) : null };
 }

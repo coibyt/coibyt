@@ -42,6 +42,13 @@ export interface SalonGameConfig {
   sound: boolean;
   /** The salon's own booking page (its own website); "" = the VaraaAi booking page. */
   bookUrl: string;
+  /** Invite friends: when `inviteNeed` friends have used their own code at the salon, the player gets `invitePercent` % off, at most `inviteMax` times. */
+  invite: boolean;
+  inviteNeed: number;
+  invitePercent: number;
+  inviteMax: number;
+  /** The salon's own website, where invite links lead (with ?qua=…); "" = the VaraaAi website. */
+  homeUrl: string;
 }
 
 export const GAME_OPENINGS = ["egg", "box", "none"] as const;
@@ -63,6 +70,11 @@ export function defaultGame(locale: string, currency: string): SalonGameConfig {
     opening: "egg",
     sound: true,
     bookUrl: "",
+    invite: false,
+    inviteNeed: 3,
+    invitePercent: 15,
+    inviteMax: 3,
+    homeUrl: "",
     prizes: [
       p("a", "percent", 10, 50),
       p("b", "gift", 0, 15, gift, 20),
@@ -130,6 +142,11 @@ export function cleanGame(raw: unknown, fallback: SalonGameConfig): SalonGameCon
     opening: GAME_OPENINGS.find((o) => o === r.opening) ?? (r.opening === undefined ? "none" : fallback.opening),
     sound: r.sound === undefined ? false : r.sound === true,
     bookUrl: bookUrl(r.bookUrl),
+    invite: r.invite === true,
+    inviteNeed: int(r.inviteNeed, fallback.inviteNeed, 1, 10),
+    invitePercent: int(r.invitePercent, fallback.invitePercent, 5, 50),
+    inviteMax: int(r.inviteMax, fallback.inviteMax, 1, 20),
+    homeUrl: bookUrl(r.homeUrl),
   };
 }
 
@@ -208,6 +225,8 @@ export interface PublicGame {
   look: HolidayId | null;
   opening: GameOpening;
   sound: boolean;
+  /** Friends needed and the percent off they bring, when inviting is on. */
+  invite: { need: number; percent: number } | null;
 }
 
 /** `day` (yyyy-mm-dd, the salon's today) picks the holiday look. */
@@ -227,5 +246,6 @@ export function publicGame(c: SalonGameConfig, b: { slug: string; name: string; 
     look: holidayOn(day, c.holidays)?.id ?? null,
     opening: c.opening,
     sound: c.sound,
+    invite: c.invite ? { need: c.inviteNeed, percent: c.invitePercent } : null,
   };
 }

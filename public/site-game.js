@@ -15,6 +15,8 @@
   var bottom = parseInt(me.getAttribute("data-bottom") || "20", 10);
   var wait = me.getAttribute("data-wait");
   var KEY = "varaaai_site_game_" + slug, DAY = 864e5;
+  // A friend's invite link: ?qua=CODE on the salon's page.
+  var ref = (new URLSearchParams(location.search).get("qua") || "").replace(/[^A-Za-z0-9]/g, "").slice(0, 16);
   var T = { fi: ["Avaa lahjapyörä", "Sulje"], vi: ["Mở vòng quay quà", "Đóng"], en: ["Open the prize wheel", "Close"] }[locale];
 
   function read() { try { return JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { return {}; } }
@@ -67,9 +69,9 @@
       if (dlg.open) return;
       if (!dlg.querySelector("iframe")) {
         var f = document.createElement("iframe");
-        f.src = base + "/embed/" + encodeURIComponent(slug) + "/game?locale=" + locale;
+        f.src = base + "/embed/" + encodeURIComponent(slug) + "/game?locale=" + locale + (ref ? "&ref=" + ref : "");
         f.title = T[0];
-        f.allow = "vibrate; clipboard-write";
+        f.allow = "vibrate; clipboard-write; web-share";
         dlg.appendChild(f);
       }
       var m = read(); m.shownAt = Date.now(); write(m);
@@ -81,8 +83,10 @@
     setInterval(function () { fab.hidden = blocked(); }, 800);
     fab.hidden = blocked();
     var m = read();
-    if (m.shownAt && Date.now() - m.shownAt < 7 * DAY) return;
     var auto = function () { if (!blocked() && !dlg.open) open(); };
+    // Came through a friend's link: open as soon as the cookie card is out of the way.
+    if (ref) return setTimeout(function first() { blocked() ? setTimeout(first, 1000) : auto(); }, 600);
+    if (m.shownAt && Date.now() - m.shownAt < 7 * DAY) return;
     if (g.showTimer) setTimeout(function again() { blocked() ? setTimeout(again, 3000) : auto(); }, (g.seconds || 30) * 1000);
     if (g.showExit) setTimeout(function () {
       document.addEventListener("mouseout", function leave(e) {

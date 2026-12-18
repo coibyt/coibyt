@@ -1,7 +1,7 @@
 "use client";
 
-import { useCallback, useRef, useState } from "react";
-import { Gift, Volume2, VolumeX, X } from "lucide-react";
+import { useCallback, useEffect, useRef, useState } from "react";
+import { Copy, Gift, Send, Volume2, VolumeX, X } from "lucide-react";
 import { playLost, playSpin, playTick, playWin, setMuted, unlock } from "@/components/wheel/sound";
 import { spinTo } from "@/components/wheel/spin";
 import { useAutoOpen } from "@/components/wheel/use-auto-open";
@@ -48,6 +48,13 @@ const openDialog = (d: HTMLDialogElement | null) => {
   requestAnimationFrame(() => d.scrollTo(0, 0));
 };
 const DAY = 864e5;
+/** A friend's invite code from the address: ?qua= on the salon's page, ?ref= inside the embed frame. */
+const friendCode = () => {
+  if (typeof window === "undefined") return null;
+  const q = new URLSearchParams(window.location.search);
+  const v = (q.get("qua") ?? q.get("ref") ?? "").replace(/[^A-Z0-9]/gi, "").slice(0, 16);
+  return v || null;
+};
 const AGAIN_DAYS = 7;
 
 type Memory = { joined?: boolean; shownAt?: number };
@@ -82,6 +89,10 @@ export function SiteGame({ game, locale, raised }: { game: PublicGame; locale: s
     openDialog(dialog.current);
   }, [slug]);
   useAutoOpen({ enabled: true, rules: { showTimer: game.showTimer, seconds: game.seconds, showExit: game.showExit, exitSeconds: 10 }, done, open: show });
+  // Someone who came through a friend's invite link sees the wheel at once.
+  useEffect(() => {
+    if (friendCode() && !read(slug).joined) show();
+  }, [slug, show]);
 
   return (
     <>
@@ -158,6 +169,10 @@ export function GamePlay({ game, locale, preview = false, top = false }: { game:
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [won, setWon] = useState<PublicGame["prizes"][number] | null>(null);
+  const [invite, setInvite] = useState<string | null>(null);
+  const [copied, setCopied] = useState(false);
+  const [friend, setFriend] = useState(false);
+  useEffect(() => setFriend(!!friendCode()), []);
   const turn = useRef<SVGGElement>(null);
   const input = "mt-1.5 block w-full rounded-2xl border border-lp-line bg-lp-card px-4 py-3 text-base font-medium text-lp-ink outline-none placeholder:text-lp-muted focus:border-lp-accent focus:ring-4 focus:ring-lp-accent/20";
   const big = "flex min-h-[52px] w-full items-center justify-center rounded-full bg-lp-accent px-6 py-3 text-base font-bold text-lp-accent-ink shadow-[0_10px_30px_-12px_rgb(var(--lp-accent)/0.8)] disabled:opacity-60";
@@ -172,15 +187,16 @@ export function GamePlay({ game, locale, preview = false, top = false }: { game:
     let id: string | undefined;
     if (preview) {
       id = drawPrize(game.prizes, Math.random())?.id;
+      if (game.invite) setInvite(`${window.location.origin}/?qua=EXAMPLE`);
     } else {
       if (!/^\S+@\S+\.\S{2,}$/.test(email.trim())) return setError(s.errEmail);
       setBusy(true);
       const res = await fetch("/api/site-game/play", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ slug: game.slug, email, name, marketing: ok, website: trap, locale, from: top ? "embed" : undefined }),
+        body: JSON.stringify({ slug: game.slug, email, name, marketing: ok, website: trap, locale, from: top ? "embed" : undefined, ref: friendCode() ?? undefined }),
       }).catch(() => null);
-      const data = (await res?.json().catch(() => null)) as { prizeId?: string; error?: string } | null;
+      const data = (await res?.json().catch(() => null)) as { prizeId?: string; invite?: string | null; error?: string } | null;
       if (!res?.ok || !data?.prizeId) {
         setBusy(false);
         if (data?.error === "PLAYED") write(game.slug, { joined: true });
@@ -188,6 +204,7 @@ export function GamePlay({ game, locale, preview = false, top = false }: { game:
       }
       write(game.slug, { joined: true });
       id = data.prizeId;
+      setInvite(data.invite ?? null);
     }
     setBusy(true);
     const at = Math.max(0, game.prizes.findIndex((p) => p.id === id));
@@ -208,6 +225,18 @@ export function GamePlay({ game, locale, preview = false, top = false }: { game:
     );
   };
 
+  const share = async () => {
+    if (!invite) return;
+    const data = { title: game.salon, text: s.shareText(game.salon), url: invite };
+    if (navigator.share && !preview) {
+      try {
+        return await navigator.share(data);
+      } catch (err) {
+        if ((err as Error).name === "AbortError") return;
+      }
+    }
+    await navigator.clipboard?.writeText(invite).then(() => setCopied(true), () => {});
+  };
   const total = game.prizes.reduce((n, p) => n + p.odds, 0) || 1;
   const pct = (n: number) => `${n.toLocaleString(locale === "vi" ? "vi-VN" : locale === "fi" ? "fi-FI" : "en-GB", { maximumFractionDigits: 2 })}${locale === "fi" ? " " : ""}%`;
 
@@ -229,6 +258,7 @@ export function GamePlay({ game, locale, preview = false, top = false }: { game:
         </button>
       )}
       {preview && <p className="relative mb-4 mt-9 rounded-2xl bg-lp-gold/20 px-4 py-2 text-sm font-semibold">{s.preview}</p>}
+      {friend && !won && !reveal && <p className="relative mx-auto mb-2 mt-9 w-fit rounded-full bg-lp-gold/25 px-4 py-1.5 text-sm font-bold">{s.friendHi}</p>}
       {look && <p className="relative mt-6 text-xs font-bold uppercase tracking-[0.18em] text-lp-accent">{l3(look.kick, locale)}</p>}
       <h2 id="site-game-title" className="relative text-balance px-9 font-serif text-2xl font-semibold leading-tight sm:text-3xl">
         {won ? (won.none ? s.lost : s.won(won.name)) : reveal ? s.tap : s.title}
@@ -243,6 +273,25 @@ export function GamePlay({ game, locale, preview = false, top = false }: { game:
           <a href={game.bookHref} target={top ? "_top" : undefined} className={`${big} relative mt-6`}>
             {s.book}
           </a>
+          {invite && game.invite && (
+            <div className="relative mt-5 rounded-2xl border border-lp-line bg-lp-card px-4 py-4 text-left">
+              <p className="font-bold">{s.inviteTitle}</p>
+              <p className="mt-1 text-sm leading-relaxed text-lp-muted">{s.inviteBody(game.invite.need, game.invite.percent)}</p>
+              <p className="mt-2 break-all rounded-xl bg-lp-surface px-3 py-2 font-mono text-xs">{invite}</p>
+              <div className="mt-3 grid grid-cols-2 gap-2">
+                <button type="button" onClick={() => void share()} className="inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-full bg-lp-deep px-3 text-sm font-bold text-lp-deep-ink">
+                  <Send className="h-4 w-4" /> {s.share}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => void navigator.clipboard?.writeText(invite).then(() => setCopied(true), () => {})}
+                  className="inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-full border border-lp-line px-3 text-sm font-bold"
+                >
+                  <Copy className="h-4 w-4" /> {copied ? s.copied : s.copy}
+                </button>
+              </div>
+            </div>
+          )}
         </>
       ) : reveal ? (
         <WheelReveal kind={game.opening === "box" ? "box" : "egg"} look={revealLook(look)} name={reveal.name} hint={s.tap} sound={sound} onOpen={() => {}} onDone={() => setWon(reveal)} />
@@ -292,6 +341,7 @@ export function GamePlay({ game, locale, preview = false, top = false }: { game:
               <li key={r}>{r}</li>
             ))}
           {game.note && <li>{game.note}</li>}
+          {game.invite && <li>{s.inviteRule(game.invite.need, game.invite.percent)}</li>}
         </ul>
       </details>
     </div>

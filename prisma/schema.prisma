@@ -383,6 +383,7 @@ model Business {
   landingPage             LandingPage?
   salonGame               SalonGame?
   salonGameEntries        SalonGameEntry[]
+  salonGameRewards        SalonGameReward[]
   offerPages              OfferPage[]
   siteDomains             SiteDomain[]
   websiteRequests         WebsiteRequest[]
@@ -3639,8 +3640,33 @@ model SalonGameEntry {
   expiresAt   DateTime?
   usedAt      DateTime?
   createdAt   DateTime  @default(now())
+  /// This player's own invite link (?qua=refCode).
+  refCode      String?   @unique @db.VarChar(16)
+  /// The player whose invite link brought this one, same salon.
+  referredById String?   @db.VarChar(191)
+  /// When this friend's code was used at the salon and counted for the one who invited them.
+  countedAt    DateTime?
+  rewards      SalonGameReward[]
 
   @@unique([businessId, emailKey])
   @@index([businessId, createdAt])
   @@index([businessId, prizeId])
+  @@index([referredById])
+}
+
+/// A thank-you code for a player whose invited friends came to the salon.
+model SalonGameReward {
+  id         String         @id @default(cuid())
+  businessId String
+  business   Business       @relation(fields: [businessId], references: [id], onDelete: Cascade)
+  entryId    String
+  entry      SalonGameEntry @relation(fields: [entryId], references: [id], onDelete: Cascade)
+  code       String         @unique @db.VarChar(24)
+  percent    Int
+  expiresAt  DateTime
+  usedAt     DateTime?
+  createdAt  DateTime       @default(now())
+
+  @@index([businessId, createdAt])
+  @@index([entryId])
 }

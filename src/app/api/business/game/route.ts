@@ -3,7 +3,7 @@ import { requireOwnerOnly } from "@/lib/current-business";
 import { prisma } from "@/lib/prisma";
 import { businessWebsiteTier } from "@/lib/website-plan";
 import { cleanGame, gameProblem } from "@/lib/site-game/config";
-import { loadGame } from "@/lib/site-game/server";
+import { countInvite, loadGame } from "@/lib/site-game/server";
 
 const no = (error: string, status: number) => NextResponse.json({ error }, { status });
 
@@ -23,17 +23,25 @@ export async function PUT(req: Request) {
   return NextResponse.json({ ok: true });
 }
 
-/** Marks a prize code used, or not used: { id, used }. */
+/** Marks a prize code used, or not used: { id, used }, or a thank-you code for inviting friends: { rewardId, used }. */
 export async function PATCH(req: Request) {
   const owned = await requireOwnerOnly();
   if (!owned) return no("FORBIDDEN", 403);
-  const { id, used } = (await req.json().catch(() => ({}))) as { id?: unknown; used?: unknown };
+  const { id, rewardId, used } = (await req.json().catch(() => ({}))) as { id?: unknown; rewardId?: unknown; used?: unknown };
+  const usedAt = used === true ? new Date() : null;
+  if (typeof rewardId === "string") {
+    const r = await prisma.salonGameReward.updateMany({ where: { id: rewardId, businessId: owned.businessId, usedAt: used === true ? null : { not: null } }, data: { usedAt } });
+    return r.count ? NextResponse.json({ ok: true }) : no("NOT_FOUND", 409);
+  }
   if (typeof id !== "string") return no("INVALID", 400);
   const r = await prisma.salonGameEntry.updateMany({
     where: { id, businessId: owned.businessId, code: { not: null }, usedAt: used === true ? null : { not: null } },
-    data: { usedAt: used === true ? new Date() : null },
+    data: { usedAt },
   });
-  return r.count ? NextResponse.json({ ok: true }) : no("NOT_FOUND", 409);
+  if (!r.count) return no("NOT_FOUND", 409);
+  // A friend who came through an invite link now counts for the one who invited them.
+  if (used === true) await countInvite(owned.businessId, id).catch((err) => console.error("[site game] invite", err));
+  return NextResponse.json({ ok: true });
 }
 
 /** Deletes one player, when a client asks for it: { id }. */
