@@ -1,6 +1,7 @@
 /** The prize wheel on a salon's own website (Pro plan): settings and their
  * rules. No database code here; the owner's form and the wheel share it. */
 import { formatMoney, toSmallestUnit } from "@/lib/money";
+import { HOLIDAY_IDS, holidayOn, type HolidayId } from "@/lib/site-game/holidays";
 
 export const GAME_KINDS = ["percent", "amount", "gift", "none"] as const;
 export type GameKind = (typeof GAME_KINDS)[number];
@@ -31,7 +32,20 @@ export interface SalonGameConfig {
   /** The salon's own conditions, shown in the rules and the prize email. */
   note: string;
   prizes: GamePrize[];
+  /** Holidays on which the wheel wears that holiday's colours (owner of Moja Beauty, 2026-12-18). */
+  holidays: HolidayId[];
+  /** Show the wheel only on those holidays: it appears and goes by itself. */
+  holidaysOnly: boolean;
+  /** After the wheel stops: knock an egg open, unwrap a box, or show the prize at once. */
+  opening: GameOpening;
+  /** Music while it turns and when the prize comes out; visitors can turn it off. */
+  sound: boolean;
+  /** The salon's own booking page (its own website); "" = the VaraaAi booking page. */
+  bookUrl: string;
 }
+
+export const GAME_OPENINGS = ["egg", "box", "none"] as const;
+export type GameOpening = (typeof GAME_OPENINGS)[number];
 
 export function defaultGame(locale: string, currency: string): SalonGameConfig {
   const gift = locale === "vi" ? "Tặng dưỡng tay" : locale === "fi" ? "Ilmainen käsihoito" : "Free hand treatment";
@@ -44,6 +58,11 @@ export function defaultGame(locale: string, currency: string): SalonGameConfig {
     showExit: true,
     validDays: 30,
     note: "",
+    holidays: [],
+    holidaysOnly: false,
+    opening: "egg",
+    sound: true,
+    bookUrl: "",
     prizes: [
       p("a", "percent", 10, 50),
       p("b", "gift", 0, 15, gift, 20),
@@ -62,6 +81,15 @@ const num = (v: unknown, fallback: number, min: number, max: number) => {
 const int = (v: unknown, fallback: number, min: number, max: number) => Math.round(num(v, fallback, min, max));
 const date = (v: unknown) => (typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v) && !Number.isNaN(Date.parse(v)) ? v : "");
 const text = (v: unknown, max: number) => (typeof v === "string" ? v.trim().slice(0, max) : "");
+/** Only a plain https address. */
+const bookUrl = (v: unknown) => {
+  const t = text(v, 300);
+  try {
+    return t && new URL(t).protocol === "https:" ? t : "";
+  } catch {
+    return "";
+  }
+};
 
 /** Any stored or posted value turned into complete, safe settings. */
 export function cleanGame(raw: unknown, fallback: SalonGameConfig): SalonGameConfig {
@@ -96,12 +124,18 @@ export function cleanGame(raw: unknown, fallback: SalonGameConfig): SalonGameCon
     validDays: int(r.validDays, fallback.validDays, 1, 365),
     note: text(r.note, 300),
     prizes,
+    holidays: Array.isArray(r.holidays) ? HOLIDAY_IDS.filter((id) => (r.holidays as unknown[]).includes(id)) : fallback.holidays,
+    holidaysOnly: r.holidaysOnly === undefined ? fallback.holidaysOnly : r.holidaysOnly === true,
+    // Settings saved before 2026-12-18 had none of these: those wheels keep working as they did.
+    opening: GAME_OPENINGS.find((o) => o === r.opening) ?? (r.opening === undefined ? "none" : fallback.opening),
+    sound: r.sound === undefined ? false : r.sound === true,
+    bookUrl: bookUrl(r.bookUrl),
   };
 }
 
 export const gameOdds = (c: SalonGameConfig) => Math.round(c.prizes.filter((p) => p.on).reduce((n, p) => n + p.odds, 0) * 100) / 100;
 
-export type GameProblem = "ODDS" | "NO_SAFE_PRIZE" | "DATES" | "VALUE" | "FEW";
+export type GameProblem = "ODDS" | "NO_SAFE_PRIZE" | "DATES" | "VALUE" | "FEW" | "NO_HOLIDAY";
 
 /** Why these settings can't be switched on yet, or null. */
 export function gameProblem(c: SalonGameConfig): GameProblem | null {
@@ -111,6 +145,7 @@ export function gameProblem(c: SalonGameConfig): GameProblem | null {
   // The wheel must always have somewhere to stop, also when the limited prizes are gone.
   if (!on.some((p) => p.odds > 0 && p.stock === null)) return "NO_SAFE_PRIZE";
   if (c.from && c.to && c.to < c.from) return "DATES";
+  if (c.holidaysOnly && !c.holidays.length) return "NO_HOLIDAY";
   if (on.some((p) => (p.kind === "gift" ? !p.text.trim() : p.kind !== "none" && p.value < 1))) return "VALUE";
   return null;
 }
@@ -130,14 +165,18 @@ export function prizeName(p: Pick<GamePrize, "kind" | "value" | "text">, locale:
   return n.amount(formatMoney(toSmallestUnit(p.value, currency), currency, locale).replace(currency === "VND" ? /$^/ : /[.,]00(?!\d)/, ""));
 }
 
-export function gameRunning(c: SalonGameConfig, timezone: string, now = new Date()) {
-  let day: string;
+/** Today in the salon's time zone, yyyy-mm-dd. */
+export function gameDay(timezone: string, now = new Date()) {
   try {
-    day = new Intl.DateTimeFormat("sv-SE", { timeZone: timezone }).format(now);
+    return new Intl.DateTimeFormat("sv-SE", { timeZone: timezone }).format(now);
   } catch {
-    day = now.toISOString().slice(0, 10);
+    return now.toISOString().slice(0, 10);
   }
-  return (!c.from || day >= c.from) && (!c.to || day <= c.to);
+}
+
+export function gameRunning(c: SalonGameConfig, timezone: string, now = new Date()) {
+  const day = gameDay(timezone, now);
+  return (!c.from || day >= c.from) && (!c.to || day <= c.to) && (!c.holidaysOnly || !!holidayOn(day, c.holidays));
 }
 
 /** Picks one by its odds among those given. `roll` is 0…1. */
@@ -165,9 +204,14 @@ export interface PublicGame {
   note: string;
   prizes: { id: string; name: string; odds: number; stock: number | null; none: boolean }[];
   bookHref: string;
+  /** Today's holiday look, if the salon switched that holiday on. */
+  look: HolidayId | null;
+  opening: GameOpening;
+  sound: boolean;
 }
 
-export function publicGame(c: SalonGameConfig, b: { slug: string; name: string; defaultCurrency: string }, locale: string): PublicGame {
+/** `day` (yyyy-mm-dd, the salon's today) picks the holiday look. */
+export function publicGame(c: SalonGameConfig, b: { slug: string; name: string; defaultCurrency: string }, locale: string, day = new Date().toISOString().slice(0, 10)): PublicGame {
   return {
     slug: b.slug,
     salon: b.name,
@@ -179,6 +223,9 @@ export function publicGame(c: SalonGameConfig, b: { slug: string; name: string; 
     validDays: c.validDays,
     note: c.note,
     prizes: c.prizes.filter((p) => p.on && p.odds > 0).map((p) => ({ id: p.id, name: prizeName(p, locale, b.defaultCurrency), odds: p.odds, stock: p.stock, none: p.kind === "none" })),
-    bookHref: `/site/${b.slug}/booking?locale=${locale}`,
+    bookHref: c.bookUrl || `/site/${b.slug}/booking?locale=${locale}`,
+    look: holidayOn(day, c.holidays)?.id ?? null,
+    opening: c.opening,
+    sound: c.sound,
   };
 }

@@ -5,7 +5,7 @@ import { SITE_URL, button, codeTicket, emailLayout, esc, notice, para } from "@/
 import { locationBlock, salonBrand, salonFooter, sendMail } from "@/lib/mailer";
 import { businessWebsiteTier } from "@/lib/website-plan";
 import { emailKey, randomCode } from "@/lib/wheel/server";
-import { cleanGame, defaultGame, drawPrize, gameProblem, gameRunning, prizeName, publicGame, type GamePrize, type PublicGame, type SalonGameConfig } from "@/lib/site-game/config";
+import { cleanGame, defaultGame, drawPrize, gameDay, gameProblem, gameRunning, prizeName, publicGame, type GamePrize, type PublicGame, type SalonGameConfig } from "@/lib/site-game/config";
 import { gameStrings } from "@/lib/site-game/strings";
 
 /** The prize wheel on a salon's website, server side. Every draw happens here. */
@@ -42,10 +42,11 @@ const GAME_BUSINESS = {
 } as const;
 type GameBusiness = Prisma.BusinessGetPayload<{ select: typeof GAME_BUSINESS }>;
 
-/** The salon and its settings while the game is open to visitors. */
-async function openGame(where: { id: string } | { slug: string }): Promise<{ business: GameBusiness; config: SalonGameConfig } | null> {
+/** The salon and its settings while the game is open to visitors. `external`: on the salon's own
+ * website (embedded from varaaai.com), which needs no published VaraaAi website. */
+async function openGame(where: { id: string } | { slug: string }, external = false): Promise<{ business: GameBusiness; config: SalonGameConfig } | null> {
   const business = await prisma.business.findUnique({ where, select: GAME_BUSINESS });
-  if (!business?.salonGame?.on || business.status !== "APPROVED" || !business.landingPage?.published) return null;
+  if (!business?.salonGame?.on || business.status !== "APPROVED" || (!external && !business.landingPage?.published)) return null;
   const config = cleanGame(parse(business.salonGame.config), defaultGame(business.defaultLocale, business.defaultCurrency));
   if (gameProblem(config) || !gameRunning(config, business.timezone)) return null;
   return (await businessWebsiteTier(business.id)) === "FREE" ? null : { business, config };
@@ -55,14 +56,28 @@ async function openGame(where: { id: string } | { slug: string }): Promise<{ bus
 export async function siteGame(businessId: string, locale: string): Promise<PublicGame | null> {
   try {
     const open = await openGame({ id: businessId });
-    return open && publicGame(open.config, open.business, locale);
+    return open && publicGame(open.config, open.business, locale, gameDay(open.business.timezone));
   } catch (err) {
     console.error("[site game]", err);
     return null;
   }
 }
 
-async function sendPrize(b: GameBusiness, e: SalonGameEntry, note: string) {
+/** For the embed on the salon's own website (varaaai.com/embed/<slug>/game). */
+export async function embedGame(slug: string, locale: string): Promise<PublicGame | null> {
+  try {
+    const open = await openGame({ slug }, true);
+    if (!open) return null;
+    const g = publicGame(open.config, open.business, locale, gameDay(open.business.timezone));
+    // Inside the frame a path would stay on varaaai.com: the salon's own page, or the full VaraaAi address.
+    return { ...g, bookHref: open.config.bookUrl || `${SITE_URL}/site/${slug}/booking?locale=${locale}` };
+  } catch (err) {
+    console.error("[site game] embed", err);
+    return null;
+  }
+}
+
+async function sendPrize(b: GameBusiness, e: SalonGameEntry, note: string, bookUrl: string) {
   const s = gameStrings(e.locale);
   const until = e.expiresAt!.toLocaleDateString(e.locale === "vi" ? "vi-VN" : e.locale === "fi" ? "fi-FI" : "en-GB", { timeZone: b.timezone });
   const address = [b.addressLine, b.city].filter(Boolean).join(", ");
@@ -79,7 +94,7 @@ async function sendPrize(b: GameBusiness, e: SalonGameEntry, note: string) {
       body: [
         para(esc(s.mailBody(until))),
         codeTicket(esc(s.mailCode), e.code!),
-        button(`${SITE_URL}/site/${b.slug}/booking?locale=${e.locale}`, esc(s.book), { variant: "gold" }),
+        button(bookUrl || `${SITE_URL}/site/${b.slug}/booking?locale=${e.locale}`, esc(s.book), { variant: "gold" }),
         note ? notice(null, esc(note), "gold") : "",
         locationBlock(e.locale, { businessName: b.name, address, phone: b.phone, mapsUrl: b.googleMapsUrl }),
         para(esc(s.mailNot), { muted: true, small: true, mt: 18 }),
@@ -91,8 +106,8 @@ async function sendPrize(b: GameBusiness, e: SalonGameEntry, note: string) {
 
 export type PlayResult = { ok: true; prizeId: string } | { ok: false; error: "CLOSED" | "PLAYED" | "ERROR" };
 
-export async function playGame(p: { slug: string; email: string; name: string; marketing: boolean; locale: string }): Promise<PlayResult> {
-  const open = await openGame({ slug: p.slug });
+export async function playGame(p: { slug: string; email: string; name: string; marketing: boolean; locale: string; external?: boolean }): Promise<PlayResult> {
+  const open = await openGame({ slug: p.slug }, p.external);
   if (!open) return { ok: false, error: "CLOSED" };
   const { business, config } = open;
   const key = emailKey(p.email);
@@ -100,7 +115,7 @@ export async function playGame(p: { slug: string; email: string; name: string; m
 
   const again = async (): Promise<PlayResult> => {
     const had = await prisma.salonGameEntry.findUnique({ where });
-    if (had?.code && !had.usedAt && had.expiresAt! > new Date()) await sendPrize(business, had, config.note).catch((err) => console.error("[site game] resend", err));
+    if (had?.code && !had.usedAt && had.expiresAt! > new Date()) await sendPrize(business, had, config.note, config.bookUrl).catch((err) => console.error("[site game] resend", err));
     return { ok: false, error: "PLAYED" };
   };
   if (await prisma.salonGameEntry.findUnique({ where, select: { id: true } })) return again();
@@ -143,7 +158,7 @@ export async function playGame(p: { slug: string; email: string; name: string; m
 
   if (entry.code) {
     try {
-      await sendPrize(business, entry, config.note);
+      await sendPrize(business, entry, config.note, config.bookUrl);
     } catch (err) {
       // The code only travels by email, so without it there was no turn.
       console.error("[site game] email", err);

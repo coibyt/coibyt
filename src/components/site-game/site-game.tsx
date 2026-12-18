@@ -1,11 +1,15 @@
 "use client";
 
 import { useCallback, useRef, useState } from "react";
-import { Gift, X } from "lucide-react";
+import { Gift, Volume2, VolumeX, X } from "lucide-react";
+import { playLost, playSpin, playTick, playWin, setMuted, unlock } from "@/components/wheel/sound";
 import { spinTo } from "@/components/wheel/spin";
 import { useAutoOpen } from "@/components/wheel/use-auto-open";
 import { WheelDisc, type DiscTheme } from "@/components/wheel/wheel-disc";
+import { WheelReveal } from "@/components/wheel/wheel-reveal";
 import { drawPrize, type PublicGame } from "@/lib/site-game/config";
+import { HOLIDAYS, holidayStyle, type HolidayLook } from "@/lib/site-game/holidays";
+import { WHEEL_STYLES, type WheelStyle } from "@/lib/wheel/styles";
 import { gameStrings } from "@/lib/site-game/strings";
 
 /** The wheel in the salon website's own colours (the --lp-* variables of its theme). */
@@ -18,6 +22,25 @@ const THEME: DiscTheme = {
   ],
   rim: "rgb(var(--lp-gold))",
 };
+/** The egg or box takes the holiday's colours; otherwise VaraaAi's gold. */
+const revealLook = (h: HolidayLook | null): WheelStyle => (h ? { ...WHEEL_STYLES.royal, deco: h.id === "tet" ? "tet" : "none", disc: h.disc, strong: h.accent } : WHEEL_STYLES.royal);
+const l3 = (t: { vi: string; en: string; fi: string }, locale: string) => (locale === "vi" ? t.vi : locale === "fi" ? t.fi : t.en);
+
+/** Snow, hearts, lanterns… drifting down behind the wheel on a holiday. */
+function Falling({ deco }: { deco: string[] }) {
+  if (!deco.length) return null;
+  return (
+    <div aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden motion-reduce:hidden">
+      <style>{"@keyframes sg-fall{to{transform:translateY(1100px) rotate(220deg)}}"}</style>
+      {Array.from({ length: 14 }, (_, i) => (
+        <span key={i} className="absolute -top-8 opacity-50" style={{ left: `${(i * 37) % 96}%`, fontSize: 12 + ((i * 7) % 14), animation: `sg-fall ${7 + ((i * 3) % 8)}s linear ${-((i * 5) % 12)}s infinite` }}>
+          {deco[i % deco.length]}
+        </span>
+      ))}
+    </div>
+  );
+}
+
 /** Opens it at the top: the browser scrolls to what it focuses. */
 const openDialog = (d: HTMLDialogElement | null) => {
   if (!d || d.open) return;
@@ -120,8 +143,14 @@ export function GamePreview({ game, locale, label, className, style }: { game: P
   );
 }
 
-function GamePlay({ game, locale, preview = false }: { game: PublicGame; locale: string; preview?: boolean }) {
+/** The wheel itself: form, spin, prize. Also the whole page of the embed on a salon's own website (`top`: links leave the frame). */
+export function GamePlay({ game, locale, preview = false, top = false }: { game: PublicGame; locale: string; preview?: boolean; top?: boolean }) {
   const s = gameStrings(locale);
+  const look = game.look ? HOLIDAYS[game.look] : null;
+  const [mute, setMute] = useState(false);
+  const sound = game.sound && !mute;
+  const fancy = game.opening !== "none" || game.sound;
+  const [reveal, setReveal] = useState<PublicGame["prizes"][number] | null>(null);
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [ok, setOk] = useState(false);
@@ -138,6 +167,8 @@ function GamePlay({ game, locale, preview = false }: { game: PublicGame; locale:
     const g = turn.current;
     if (busy || !g) return;
     setError(null);
+    // Phones only allow sound inside the tap.
+    if (sound) unlock();
     let id: string | undefined;
     if (preview) {
       id = drawPrize(game.prizes, Math.random())?.id;
@@ -147,7 +178,7 @@ function GamePlay({ game, locale, preview = false }: { game: PublicGame; locale:
       const res = await fetch("/api/site-game/play", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ slug: game.slug, email, name, marketing: ok, website: trap, locale }),
+        body: JSON.stringify({ slug: game.slug, email, name, marketing: ok, website: trap, locale, from: top ? "embed" : undefined }),
       }).catch(() => null);
       const data = (await res?.json().catch(() => null)) as { prizeId?: string; error?: string } | null;
       if (!res?.ok || !data?.prizeId) {
@@ -160,38 +191,67 @@ function GamePlay({ game, locale, preview = false }: { game: PublicGame; locale:
     }
     setBusy(true);
     const at = Math.max(0, game.prizes.findIndex((p) => p.id === id));
-    spinTo(g, 0, game.prizes.length, at, () => {
-      setBusy(false);
-      setWon(game.prizes[at]);
-    });
+    if (sound) playSpin(8);
+    spinTo(
+      g,
+      0,
+      game.prizes.length,
+      at,
+      () => {
+        setBusy(false);
+        const p = game.prizes[at];
+        if (!p.none && game.opening !== "none") return setReveal(p);
+        if (sound) (p.none ? playLost : playWin)();
+        setWon(p);
+      },
+      fancy ? { seconds: 8, crawl: 300, onTick: sound ? playTick : undefined } : undefined,
+    );
   };
 
   const total = game.prizes.reduce((n, p) => n + p.odds, 0) || 1;
   const pct = (n: number) => `${n.toLocaleString(locale === "vi" ? "vi-VN" : locale === "fi" ? "fi-FI" : "en-GB", { maximumFractionDigits: 2 })}${locale === "fi" ? " " : ""}%`;
 
   return (
-    <div className="px-5 pb-6 pt-7 text-center">
-      {preview && <p className="mb-4 mt-9 rounded-2xl bg-lp-gold/20 px-4 py-2 text-sm font-semibold">{s.preview}</p>}
-      <h2 id="site-game-title" className="text-balance px-9 font-serif text-2xl font-semibold leading-tight sm:text-3xl">
-        {won ? (won.none ? s.lost : s.won(won.name)) : s.title}
+    <div className={`relative overflow-hidden px-5 pb-6 pt-7 text-center ${look ? "bg-lp-bg text-lp-ink" : ""}`} style={look ? holidayStyle(look) : undefined}>
+      {look && <Falling deco={look.deco} />}
+      {game.sound && (
+        <button
+          type="button"
+          onClick={() => {
+            setMuted(!mute);
+            setMute(!mute);
+          }}
+          aria-label={s.sound}
+          aria-pressed={!mute}
+          className="absolute left-3 top-3 z-10 grid h-11 w-11 place-items-center rounded-full border border-lp-line bg-lp-card text-lp-ink"
+        >
+          {mute ? <VolumeX className="h-5 w-5" /> : <Volume2 className="h-5 w-5" />}
+        </button>
+      )}
+      {preview && <p className="relative mb-4 mt-9 rounded-2xl bg-lp-gold/20 px-4 py-2 text-sm font-semibold">{s.preview}</p>}
+      {look && <p className="relative mt-6 text-xs font-bold uppercase tracking-[0.18em] text-lp-accent">{l3(look.kick, locale)}</p>}
+      <h2 id="site-game-title" className="relative text-balance px-9 font-serif text-2xl font-semibold leading-tight sm:text-3xl">
+        {won ? (won.none ? s.lost : s.won(won.name)) : reveal ? s.tap : s.title}
       </h2>
-      <p role={won ? "status" : undefined} className="mt-2 break-words text-[15px] leading-relaxed text-lp-muted">
+      <p role={won ? "status" : undefined} className={`relative mt-2 break-words text-[15px] leading-relaxed text-lp-muted ${reveal && !won ? "hidden" : ""}`}>
         {won ? (won.none ? s.lostBody : s.wonBody(email.trim() || s.emailHint, game.validDays)) : s.intro}
       </p>
 
       {won ? (
         <>
           {game.note && !won.none && <p className="mt-4 rounded-2xl bg-lp-surface px-4 py-3 text-sm leading-relaxed">{game.note}</p>}
-          <a href={game.bookHref} className={`${big} mt-6`}>
+          <a href={game.bookHref} target={top ? "_top" : undefined} className={`${big} relative mt-6`}>
             {s.book}
           </a>
         </>
+      ) : reveal ? (
+        <WheelReveal kind={game.opening === "box" ? "box" : "egg"} look={revealLook(look)} name={reveal.name} hint={s.tap} sound={sound} onOpen={() => {}} onDone={() => setWon(reveal)} />
       ) : (
         <>
-          <div className="mx-auto mt-4 max-w-[270px] sm:max-w-[330px]">
-            <WheelDisc ref={turn} names={game.prizes.map((p) => p.name)} label={s.wheelLabel} theme={THEME} />
+          <div className="relative mx-auto mt-4 max-w-[270px] sm:max-w-[330px]">
+            <WheelDisc ref={turn} names={game.prizes.map((p) => p.name)} label={s.wheelLabel} theme={look ? look.disc : THEME} />
           </div>
-          <form onSubmit={spin} noValidate className="mt-5 text-left">
+          <form onSubmit={spin} noValidate className="relative mt-5 text-left">
             <label className="block text-sm font-semibold">
               {s.name}
               <input autoComplete="name" maxLength={80} value={name} onChange={(e) => setName(e.target.value)} className={input} />
@@ -217,7 +277,7 @@ function GamePlay({ game, locale, preview = false }: { game: PublicGame; locale:
         </>
       )}
 
-      <details className="mt-4 text-left text-sm leading-relaxed text-lp-muted">
+      <details className="relative mt-4 text-left text-sm leading-relaxed text-lp-muted">
         <summary className="flex min-h-[44px] cursor-pointer items-center justify-center underline underline-offset-4">{s.rulesTitle}</summary>
         <ul className="mt-1 list-disc space-y-1 pl-5">
           {game.prizes.map((p) => (

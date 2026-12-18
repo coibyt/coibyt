@@ -20,6 +20,8 @@ const vi = {
   lostBody: "Cảm ơn bạn đã chơi. Hẹn gặp bạn ở tiệm.",
   book: "Đặt lịch",
   wheelLabel: "Vòng quay quà tặng",
+  tap: "Chạm để mở quà!",
+  sound: "Âm thanh",
   rulesTitle: "Thể lệ và tỷ lệ trúng",
   odds: (n: string, p: string, s: number | null) => `${n}: ${p}${s === null ? "" : `, có ${s} phần`}`,
   rules: (s: string, from: string, to: string, n: number): (string | null)[] => [
@@ -61,6 +63,8 @@ const en: S = {
   lostBody: "Thank you for playing. See you at the salon.",
   book: "Book a visit",
   wheelLabel: "Prize wheel",
+  tap: "Tap to open your gift!",
+  sound: "Sound",
   rulesTitle: "Rules and odds",
   odds: (n, p, s) => `${n}: ${p}${s === null ? "" : `, ${s} available`}`,
   rules: (s, from, to, n) => [
@@ -101,6 +105,8 @@ const fi: S = {
   lostBody: "Kiitos, että pelasit. Nähdään salongissa.",
   book: "Varaa aika",
   wheelLabel: "Onnenpyörä",
+  tap: "Napauta ja avaa lahjasi!",
+  sound: "Ääni",
   rulesTitle: "Säännöt ja todennäköisyydet",
   odds: (n, p, s) => `${n}: ${p}${s === null ? "" : `, ${s} kpl`}`,
   rules: (s, from, to, n) => [

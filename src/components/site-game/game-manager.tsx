@@ -4,8 +4,9 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { Plus, Trash2 } from "lucide-react";
 import { GamePreview } from "@/components/site-game/site-game";
-import { GAME_KINDS, gameOdds, gameProblem, publicGame, type GameKind, type GamePrize, type SalonGameConfig } from "@/lib/site-game/config";
+import { GAME_KINDS, GAME_OPENINGS, gameOdds, gameProblem, publicGame, type GameKind, type GameOpening, type GamePrize, type SalonGameConfig } from "@/lib/site-game/config";
 import { gameAdminStrings } from "@/lib/site-game/admin-strings";
+import { HOLIDAYS, holidayDays } from "@/lib/site-game/holidays";
 
 const CARD = "rounded-3xl bg-white p-5 shadow-card ring-1 ring-ink-100 sm:p-6";
 const LB = "block text-sm font-semibold text-ink-700";
@@ -193,6 +194,8 @@ export function GameSettings({
         </p>
       </section>
 
+      <HolidayCard c={c} set={set} locale={locale} slug={salon.slug} />
+
       {!readOnly && (
         <div className="flex flex-wrap items-center gap-3">
           <button type="button" disabled={on && !!problem} onClick={() => void save(on)} className={MAIN}>
@@ -204,6 +207,83 @@ export function GameSettings({
         </div>
       )}
     </fieldset>
+  );
+}
+
+/** Holiday looks, how the prize comes out, sound, and the code for the salon's own website. */
+function HolidayCard({ c, set, locale, slug }: { c: SalonGameConfig; set: (patch: Partial<SalonGameConfig>) => void; locale: string; slug: string }) {
+  const t = gameAdminStrings(locale);
+  const [copied, setCopied] = useState(false);
+  const year = new Date().getFullYear();
+  // This year's days, and next year's for holidays already over.
+  const today = new Date().toISOString().slice(0, 10);
+  const next = new Map(holidayDays(year + 1).map((r) => [r.id, r]));
+  const rows = holidayDays(year).map((r) => (r.to < today ? (next.get(r.id) ?? r) : r)).sort((a, b) => a.from.localeCompare(b.from));
+  const day = (d: string) => `${Number(d.slice(8, 10))}.${Number(d.slice(5, 7))}.${d.slice(0, 4) === String(year) ? "" : d.slice(0, 4)}`;
+  const name = (n: { vi: string; en: string; fi: string }) => (locale === "vi" ? n.vi : locale === "fi" ? n.fi : n.en);
+  const code = `<script src="https://varaaai.com/site-game.js" data-salon="${slug}" async></script>`;
+  return (
+    <section className={CARD}>
+      <h2 className="text-lg font-bold text-ink-900">{t.look}</h2>
+      <p className="mt-1 text-sm text-ink-600">{t.lookText}</p>
+      <ul className="mt-3 grid gap-1 sm:grid-cols-2">
+        {rows.map((r) => {
+          const h = HOLIDAYS[r.id];
+          return (
+            <li key={r.id}>
+              <label className="flex min-h-[44px] cursor-pointer items-center gap-3 rounded-xl px-2 text-[15px] font-semibold text-ink-800 hover:bg-mist-50">
+                <input type="checkbox" checked={c.holidays.includes(r.id)} onChange={(e) => set({ holidays: e.target.checked ? [...c.holidays, r.id] : c.holidays.filter((x) => x !== r.id) })} className="h-5 w-5 shrink-0 accent-primary-700" />
+                <span aria-hidden className="grid h-7 w-7 shrink-0 place-items-center rounded-full text-sm" style={{ background: h.disc.slices[0].fill }}>
+                  {h.deco[0]}
+                </span>
+                <span className="min-w-0 flex-1">{name(h.name)}</span>
+                <span className="shrink-0 text-sm font-medium text-ink-500">
+                  {day(r.from)} – {day(r.to)}
+                </span>
+              </label>
+            </li>
+          );
+        })}
+      </ul>
+      <label className="mt-3 flex min-h-[44px] cursor-pointer items-center gap-3 text-[15px] font-semibold text-ink-800">
+        <input type="checkbox" checked={c.holidaysOnly} onChange={(e) => set({ holidaysOnly: e.target.checked })} className="h-5 w-5 shrink-0 accent-primary-700" />
+        {t.holidaysOnly}
+      </label>
+      <div className="mt-3 grid gap-3 sm:grid-cols-2">
+        <label className={LB}>
+          {t.opening}
+          <select value={c.opening} onChange={(e) => set({ opening: e.target.value as GameOpening })} className={IN}>
+            {GAME_OPENINGS.map((o) => (
+              <option key={o} value={o}>
+                {t.openings[o]}
+              </option>
+            ))}
+          </select>
+        </label>
+        <label className="flex min-h-[44px] cursor-pointer items-center gap-3 self-end text-[15px] font-semibold text-ink-800">
+          <input type="checkbox" checked={c.sound} onChange={(e) => set({ sound: e.target.checked })} className="h-5 w-5 shrink-0 accent-primary-700" />
+          {t.sound}
+        </label>
+      </div>
+      <h3 className="mt-6 text-base font-bold text-ink-900">{t.embed}</h3>
+      <label className={`${LB} mt-2`}>
+        {t.bookUrl}
+        <input type="url" inputMode="url" maxLength={300} value={c.bookUrl} placeholder={t.bookUrlPh} onChange={(e) => set({ bookUrl: e.target.value.trim() })} className={IN} />
+      </label>
+      <p className="mt-3 text-sm text-ink-600">{t.embedText}</p>
+      <div className="mt-2 flex flex-wrap items-center gap-2">
+        <code className="min-w-0 flex-1 break-all rounded-xl bg-ink-50 px-3 py-2 font-mono text-xs text-ink-800">{code}</code>
+        <button
+          type="button"
+          onClick={() => {
+            void navigator.clipboard?.writeText(code).then(() => setCopied(true));
+          }}
+          className={PLAIN}
+        >
+          {copied ? t.copied : t.copy}
+        </button>
+      </div>
+    </section>
   );
 }
 
