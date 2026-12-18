@@ -71,7 +71,7 @@ export async function SiteShell({
   const address = siteAddress(business);
   const { status, label } = siteStatusLabel(locale, business);
   // The prize wheel never gets in the way of booking.
-  const [tier, game] = await Promise.all([businessWebsiteTier(business.id), hideMobileBar || preview ? null : siteGame(business.id, locale)]);
+  const [tier, game] = await Promise.all([businessWebsiteTier(business.id), hideMobileBar || preview ? null : siteGame(business.id, locale, business.isDemo)]);
   const bookingHref = bookHref ?? `/site/${business.slug}/booking?locale=${locale}`;
 
   return (

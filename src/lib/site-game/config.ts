@@ -227,6 +227,8 @@ export interface PublicGame {
   sound: boolean;
   /** Friends needed and the percent off they bring, when inviting is on. */
   invite: { need: number; percent: number } | null;
+  /** On a template demo website: a try-out of the Pro feature, nothing sent or saved. */
+  demo?: boolean;
 }
 
 /** `day` (yyyy-mm-dd, the salon's today) picks the holiday look. */

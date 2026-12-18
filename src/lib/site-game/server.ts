@@ -54,9 +54,15 @@ async function openGame(where: { id: string } | { slug: string }, external = fal
   return (await businessWebsiteTier(business.id)) === "FREE" ? null : { business, config };
 }
 
-/** For the website's pages; a problem here must never take the website down. */
-export async function siteGame(businessId: string, locale: string): Promise<PublicGame | null> {
+/** For the website's pages; a problem here must never take the website down. `demo`: a template
+ * demo website, which always shows the wheel as a try-out of the Pro plan. */
+export async function siteGame(businessId: string, locale: string, demo = false): Promise<PublicGame | null> {
   try {
+    if (demo) {
+      const b = await prisma.business.findUniqueOrThrow({ where: { id: businessId }, select: { slug: true, name: true, defaultLocale: true, defaultCurrency: true } });
+      const c = { ...defaultGame(locale || b.defaultLocale, b.defaultCurrency), showTimer: false, showExit: false };
+      return { ...publicGame(c, b, locale), demo: true };
+    }
     const open = await openGame({ id: businessId });
     return open && publicGame(open.config, open.business, locale, gameDay(open.business.timezone));
   } catch (err) {

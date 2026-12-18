@@ -106,7 +106,7 @@ export function SiteGame({ game, locale, raised }: { game: PublicGame; locale: s
         <Gift className="h-6 w-6" />
       </button>
       <GameDialog dialogRef={dialog} label={s.close} onClose={() => setOpen(false)}>
-        {open && <GamePlay game={game} locale={locale} />}
+        {open && <GamePlay game={game} locale={locale} preview={!!game.demo} />}
       </GameDialog>
     </>
   );
@@ -257,7 +257,7 @@ export function GamePlay({ game, locale, preview = false, top = false }: { game:
           {mute ? <VolumeX className="h-5 w-5" /> : <Volume2 className="h-5 w-5" />}
         </button>
       )}
-      {preview && <p className="relative mb-4 mt-9 rounded-2xl bg-lp-gold/20 px-4 py-2 text-sm font-semibold">{s.preview}</p>}
+      {preview && <p className="relative mb-4 mt-9 rounded-2xl bg-lp-gold/20 px-4 py-2 text-sm font-semibold">{game.demo ? s.demo : s.preview}</p>}
       {friend && !won && !reveal && <p className="relative mx-auto mb-2 mt-9 w-fit rounded-full bg-lp-gold/25 px-4 py-1.5 text-sm font-bold">{s.friendHi}</p>}
       {look && <p className="relative mt-6 text-xs font-bold uppercase tracking-[0.18em] text-lp-accent">{l3(look.kick, locale)}</p>}
       <h2 id="site-game-title" className="relative text-balance px-9 font-serif text-2xl font-semibold leading-tight sm:text-3xl">
