@@ -6,6 +6,7 @@ import { locationBlock, salonBrand, salonFooter, sendMail } from "@/lib/mailer";
 import { businessWebsiteTier } from "@/lib/website-plan";
 import { emailKey, randomCode } from "@/lib/wheel/server";
 import { cleanGame, defaultGame, drawPrize, gameDay, gameProblem, gameRunning, prizeName, publicGame, type GamePrize, type PublicGame, type SalonGameConfig } from "@/lib/site-game/config";
+import { gameLocked } from "@/lib/site-game/lock";
 import { gameStrings } from "@/lib/site-game/strings";
 
 /** The prize wheel on a salon's website, server side. Every draw happens here. */
@@ -47,6 +48,7 @@ type GameBusiness = Prisma.BusinessGetPayload<{ select: typeof GAME_BUSINESS }>;
 async function openGame(where: { id: string } | { slug: string }, external = false): Promise<{ business: GameBusiness; config: SalonGameConfig } | null> {
   const business = await prisma.business.findUnique({ where, select: GAME_BUSINESS });
   if (!business?.salonGame?.on || business.status !== "APPROVED" || (!external && !business.landingPage?.published)) return null;
+  if (await gameLocked(business.id)) return null;
   const config = cleanGame(parse(business.salonGame.config), defaultGame(business.defaultLocale, business.defaultCurrency));
   if (gameProblem(config) || !gameRunning(config, business.timezone)) return null;
   return (await businessWebsiteTier(business.id)) === "FREE" ? null : { business, config };

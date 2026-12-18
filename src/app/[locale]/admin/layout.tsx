@@ -49,6 +49,7 @@ export default async function AdminLayout({
     { href: "/admin/academy", label: locale === "vi" ? "Học viện: người học" : locale === "fi" ? "Akatemian opiskelijat" : "Academy learners" },
     { href: "/admin/paid-academy", label: locale === "vi" ? "Học viện trả phí" : locale === "fi" ? "Maksulliset kurssit" : "Paid courses" },
     { href: "/admin/lucky-wheel", label: locale === "vi" ? "Vòng quay may mắn" : locale === "fi" ? "Onnenpyörä" : "Lucky wheel" },
+    { href: "/admin/salon-games", label: locale === "vi" ? "Mini game của tiệm" : locale === "fi" ? "Salonkien pelit" : "Salon games" },
     {
       href: "/admin/support",
       label: "Hỗ trợ",

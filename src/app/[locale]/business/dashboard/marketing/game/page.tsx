@@ -6,6 +6,7 @@ import { requireOwnerOrReadOnlyViewer } from "@/lib/current-business";
 import { prisma } from "@/lib/prisma";
 import { gameAdminStrings } from "@/lib/site-game/admin-strings";
 import { gameRunning } from "@/lib/site-game/config";
+import { gameLocked } from "@/lib/site-game/lock";
 import { loadGame } from "@/lib/site-game/server";
 import { siteThemeStyle } from "@/lib/site-theme";
 import { businessWebsiteTier } from "@/lib/website-plan";
@@ -59,6 +60,15 @@ export default async function SalonGamePage({ params }: { params: Promise<{ loca
         <h1 className="text-2xl font-extrabold text-ink-900">{t.nav}</h1>
         <p className="mt-1 max-w-2xl text-[15px] leading-relaxed text-ink-600">{t.cardText}</p>
       </div>
+      {(await gameLocked(businessId)) && (
+        <p className="rounded-2xl bg-[#fbf4e2] px-5 py-4 text-[15px] font-semibold text-ink-900">
+          {locale === "vi"
+            ? "VaraaAi đang tạm tắt mini game của tiệm, nên khách chưa thấy vòng quay. Cài đặt của bạn vẫn được giữ. Liên hệ VaraaAi nếu cần mở lại."
+            : locale === "fi"
+              ? "VaraaAi on sulkenut pelin toistaiseksi, joten asiakkaat eivät näe pyörää. Asetuksesi säilyvät. Ota yhteyttä VaraaAihin, jos haluat sen takaisin."
+              : "VaraaAi has paused your game for now, so clients do not see the wheel. Your settings are kept. Contact VaraaAi to have it turned back on."}
+        </p>
+      )}
       <GameSettings
         initial={game.config}
         on={game.on}
