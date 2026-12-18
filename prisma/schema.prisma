@@ -1140,6 +1140,16 @@ model Booking {
   // The ad landing page (OfferPage) this booking was made on, if any.
   offerPageId String?
 
+  // Share with friends (src/lib/share): the sharer's code this friend booked with, the split at
+  // booking time, what the friend got off, points paid with (priceCents is already after both),
+  // and when the sharer's points for this booking were given.
+  shareCodeId        String?
+  shareSharerPercent Int?
+  shareDiscountCents Int?
+  sharePointsCents   Int?
+  shareGiftId        String?
+  shareRewardAt      DateTime?
+
   // The campaign email (EmailCampaign) whose offer this booking used, and
   // how much it took off. priceCents is already after it.
   emailCampaignId       String?
@@ -3669,4 +3679,82 @@ model SalonGameReward {
 
   @@index([businessId, createdAt])
   @@index([entryId])
+}
+
+// ---------- Share with friends (owner, 2026-12-18; src/lib/share) ----------
+// A salon's settings: the total percent split between the sharer (as points) and the friend
+// (off the first visit), the friend's least share, and the small percent on the friend's later visits.
+model ShareProgram {
+  businessId    String   @id
+  on            Boolean  @default(false)
+  totalPercent  Int      @default(15)
+  friendMin     Int      @default(5)
+  friendDefault Int      @default(10)
+  allowSplit    Boolean  @default(true)
+  repeatPercent Float    @default(1)
+  repeatMonths  Int      @default(12)
+  updatedAt     DateTime @updatedAt
+}
+
+// One customer's code at one salon. linkKey goes in links and never changes, so renaming the
+// code never breaks a post; the old code still works until oldCodeUntil.
+model ShareCode {
+  id            String    @id @default(cuid())
+  businessId    String
+  userId        String
+  code          String    @unique @db.VarChar(16)
+  linkKey       String    @unique @db.VarChar(16)
+  sharerPercent Int?
+  oldCode       String?   @unique @db.VarChar(16)
+  oldCodeUntil  DateTime?
+  renames       Int       @default(0)
+  clicks        Int       @default(0)
+  reportEmails  Boolean   @default(true)
+  createdAt     DateTime  @default(now())
+
+  @@unique([businessId, userId])
+}
+
+// A friend who first booked with someone's code. Their later visits earn the sharer a little.
+model ShareFriend {
+  id             String   @id @default(cuid())
+  businessId     String
+  shareCodeId    String
+  friendUserId   String
+  firstBookingId String   @unique
+  createdAt      DateTime @default(now())
+
+  @@unique([businessId, friendUserId])
+  @@index([shareCodeId])
+}
+
+// The points ledger, in the salon's money (cents). The balance is the sum; a SPENT row whose
+// booking was cancelled does not count, so cancelling gives the points back by itself.
+model SharePoint {
+  id          String   @id @default(cuid())
+  businessId  String
+  userId      String
+  amountCents Int
+  // FIRST, REPEAT, SPENT, GIFT (a gift code made), GIFT_BACK (an unused gift taken back)
+  kind        String   @db.VarChar(12)
+  bookingId   String?
+  giftId      String?
+  createdAt   DateTime @default(now())
+
+  @@index([businessId, userId])
+  @@index([bookingId])
+}
+
+// Points given to someone else as a code they type when booking.
+model ShareGift {
+  id          String    @id @default(cuid())
+  businessId  String
+  fromUserId  String
+  code        String    @unique @db.VarChar(16)
+  amountCents Int
+  toName      String?   @db.VarChar(80)
+  cancelledAt DateTime?
+  createdAt   DateTime  @default(now())
+
+  @@index([businessId, fromUserId])
 }

@@ -17,19 +17,29 @@ import { AtHomeBooking } from "@/components/life/at-home-booking";
 import { sitePrefix } from "@/lib/site-content";
 import { ServiceGallery } from "@/components/service-gallery";
 import { AffiliateCookieSetter } from "@/components/affiliate-cookie-setter";
+import { cookies } from "next/headers";
+import { ShareLinkCatcher } from "@/components/share/share-link-catcher";
+import { codeFromLink } from "@/lib/share/server";
+import { SITE_URL } from "@/lib/email/ui";
 
 export async function generateMetadata({
   params,
+  searchParams,
 }: {
   params: Promise<{ slug: string; serviceId: string }>;
+  searchParams: Promise<{ r?: string; locale?: string }>;
 }): Promise<Metadata> {
   const { slug, serviceId } = await params;
+  const { r, locale } = await searchParams;
   const service = await prisma.service.findFirst({
     where: { id: serviceId, business: { slug }, active: true },
     select: { name: true, business: { select: { name: true } } },
   });
   if (!service) return {};
-  return { title: `${service.name} | ${service.business.name}`, robots: { index: false } };
+  const title = `${service.name} | ${service.business.name}`;
+  // A sharer's link shows the picture with the friend's discount and code.
+  const image = r && /^[A-Za-z0-9]{4,16}$/.test(r) ? `${SITE_URL}/api/share/image?k=${r}&s=${serviceId}${locale ? `&l=${encodeURIComponent(locale)}` : ""}` : null;
+  return { title, robots: { index: false }, ...(image ? { openGraph: { title, images: [{ url: image, width: 1200, height: 630 }] }, twitter: { card: "summary_large_image", images: [image] } } : {}) };
 }
 
 /** Booking inside the salon's own website: the same booking flow as the
@@ -39,10 +49,10 @@ export default async function SiteBookServicePage({
   searchParams,
 }: {
   params: Promise<{ slug: string; serviceId: string }>;
-  searchParams: Promise<{ locale?: string; extra?: string; date?: string; time?: string; staff?: string }>;
+  searchParams: Promise<{ locale?: string; extra?: string; date?: string; time?: string; staff?: string; r?: string }>;
 }) {
   const { slug, serviceId } = await params;
-  const { locale: rawLocale, extra, date, time, staff } = await searchParams;
+  const { locale: rawLocale, extra, date, time, staff, r } = await searchParams;
   const extraServiceIds = extra?.split(",").filter(Boolean) ?? [];
 
   const business = await prisma.business.findUnique({ where: { slug }, select: SITE_BUSINESS_SELECT });
@@ -82,6 +92,9 @@ export default async function SiteBookServicePage({
       : Promise.resolve([]),
   ]);
   if (!service || !booking) notFound();
+  // A friend's share link (or its cookie from an earlier page): the code is filled in.
+  const shareKey = r ?? (await cookies()).get(`varaaai_share_${b.id}`)?.value;
+  const shareCode = await codeFromLink(b.id, shareKey);
 
   const staffOptions = service.staff.filter((s) => s.staff.active);
   const back = locale === "vi" ? "Tất cả dịch vụ" : locale === "fi" ? "Kaikki palvelut" : "All services";
@@ -94,6 +107,7 @@ export default async function SiteBookServicePage({
             <Suspense fallback={null}>
               <AffiliateCookieSetter businessId={b.id} />
             </Suspense>
+            {r && shareCode && <ShareLinkCatcher businessId={b.id} linkKey={r} />}
             <a
               href={`/site/${slug}/booking?locale=${locale}`}
               className="mb-5 inline-flex items-center gap-1 text-sm font-medium text-lp-muted hover:text-lp-accent"
@@ -219,6 +233,7 @@ export default async function SiteBookServicePage({
               initialDate={date}
               initialTime={time}
               initialStaffId={staff}
+              initialDiscountCode={shareCode ?? undefined}
             />
             )}
           </div>

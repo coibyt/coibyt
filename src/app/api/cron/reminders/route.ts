@@ -5,6 +5,7 @@ import { sendMail, appointmentReminderEmail, reviewRequestEmail } from "@/lib/ma
 import { localeForCountry } from "@/lib/countries";
 import { sendDueCampaigns } from "@/lib/marketing-send";
 import { settleReferrals } from "@/lib/loyalty-referral";
+import { settleShareRewards } from "@/lib/share/server";
 import { sendTelegramIncomeReminders, sendTelegramScheduleReminders } from "@/lib/telegram";
 import { sendIncomeReminders } from "@/lib/income-reminders";
 import { sendWeekScheduleAsks } from "@/lib/week-schedule";
@@ -215,6 +216,9 @@ export async function GET(req: Request) {
     console.error("[cron] settleReferrals", err);
     return 0;
   });
+
+  // Share with friends: points for friends' visits that have now happened (src/lib/share).
+  await settleShareRewards().catch((err) => console.error("[cron] share rewards", err));
 
   // Staff who haven't reported a booking's income 24 hours after it ended —
   // a daily email + push, where the owner has turned reminders on.

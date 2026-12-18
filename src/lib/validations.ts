@@ -189,6 +189,7 @@ export const createBookingSchema = z.object({
   // A gift-card purchase code entered at checkout (see GiftCardPurchase) —
   // re-validated server-side in createBookingAndPayment, never trusted here.
   discountCode: z.string().max(40).optional(),
+  usePoints: z.boolean().optional(),
   // The offer page the booking was made on (OfferPage) — re-validated in
   // createBookingAndPayment.
   offerPageId: z.string().cuid().optional(),

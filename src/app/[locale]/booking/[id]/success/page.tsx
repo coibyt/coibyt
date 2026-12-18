@@ -9,6 +9,10 @@ import { FollowButton } from "@/components/follow-button";
 import { BusinessChatButton } from "@/components/business-chat-button";
 import { auth } from "@/auth";
 import { bookingProtectStrings } from "@/lib/booking-protect-strings";
+import { activeShare } from "@/lib/share/server";
+import { splitFor } from "@/lib/share/config";
+import { shareStrings } from "@/lib/share/strings";
+import { Share2 } from "lucide-react";
 
 export default async function BookingSuccessPage({
   params,
@@ -42,6 +46,10 @@ export default async function BookingSuccessPage({
           .then((f) => !!f)
       : false,
   ]);
+
+  // Share with friends: invite the customer to share, when the salon has it on.
+  const share = await activeShare(booking.businessId).catch(() => null);
+  const S = shareStrings(locale);
 
   return (
     <div className="container flex max-w-lg flex-col items-center gap-4 py-20 text-center">
@@ -129,6 +137,18 @@ export default async function BookingSuccessPage({
               )}
             </div>
           )}
+        </div>
+      )}
+      {share && (
+        <div className="w-full rounded-3xl bg-gradient-to-br from-primary-50 to-white p-5 text-left ring-1 ring-primary-100">
+          <p className="flex items-center gap-2 text-lg font-extrabold text-ink-900">
+            <Share2 className="h-5 w-5 text-primary-700" />
+            {S.successTitle}
+          </p>
+          <p className="mt-1 text-sm leading-relaxed text-ink-700">{S.successText(splitFor(share, null).friend)}</p>
+          <Link href={`/account/share?b=${booking.businessId}`} className="btn-primary mt-3 inline-flex">
+            {S.successCta}
+          </Link>
         </div>
       )}
       <Link href="/account/bookings" className="btn-primary">

@@ -5,6 +5,7 @@ import { useSession, signIn } from "next-auth/react";
 import { WaitlistJoin } from "@/components/waitlist-join";
 import { CampaignOfferNote, offerDay, useCampaignOffer } from "@/components/campaign-offer-banner";
 import { useTranslations } from "next-intl";
+import { shareStrings } from "@/lib/share/strings";
 import {
   addDays,
   addMonths,
@@ -151,6 +152,7 @@ export function BookingWidget({
   initialTime,
   initialStaffId,
   offer,
+  initialDiscountCode,
 }: {
   businessSlug: string;
   service: ServiceInfo;
@@ -180,6 +182,8 @@ export function BookingWidget({
    * hidden, and the page's tracking pixels hear about the booking through a
    * "varaaai:booking" window event before the browser moves on. */
   offer?: { id: string; discountPercent: number; label: string };
+  /** A friend's share code from their link (?r=…), filled in and applied by itself. */
+  initialDiscountCode?: string;
 }) {
   const t = useTranslations("service");
   const tPay = useTranslations("payment");
@@ -242,9 +246,9 @@ export function BookingWidget({
   // Discount code (redeems a GiftCardPurchase for this exact service) —
   // validated live here purely for preview; createBookingAndPayment
   // re-validates and redeems it server-side, never trusting this.
-  const [discountCode, setDiscountCode] = useState("");
+  const [discountCode, setDiscountCode] = useState(initialDiscountCode ?? "");
   const [discountChecking, setDiscountChecking] = useState(false);
-  const [typedDiscount, setDiscount] = useState<{ percent: number; name: string; until?: string } | null>(
+  const [typedDiscount, setDiscount] = useState<{ percent: number; name: string; until?: string; amountCents?: number; share?: boolean } | null>(
     offer && offer.discountPercent > 0 ? { percent: offer.discountPercent, name: offer.label } : null
   );
   const [discountError, setDiscountError] = useState<string | null>(null);
@@ -253,7 +257,7 @@ export function BookingWidget({
   // A code they type (or the offer page's own discount) goes first.
   const emailOffer = useCampaignOffer(businessSlug, !!offer);
   const bookedDay = format(selectedSlot ? toZonedTime(new Date(selectedSlot.startsAt), businessTimezone) : selectedDate, "yyyy-MM-dd");
-  const wantedDiscount: { percent: number; name: string; until?: string } | null =
+  const wantedDiscount: { percent: number; name: string; until?: string; amountCents?: number; share?: boolean } | null =
     typedDiscount ?? (emailOffer && !emailOffer.expired ? emailOffer : null);
   const offerTooLate = !!wantedDiscount?.until && bookedDay > wantedDiscount.until;
   const discount = offerTooLate ? null : wantedDiscount;
@@ -332,19 +336,41 @@ export function BookingWidget({
       const res = await fetch("/api/bookings/validate-discount", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ code: discountCode.trim(), serviceId: service.id }),
+        body: JSON.stringify({ code: discountCode.trim(), serviceId: service.id, locale }),
       });
       const data = await res.json();
       if (!data.valid) {
         setDiscount(null);
-        setDiscountError(locale === "vi" ? "Mã giảm giá không hợp lệ." : locale === "fi" ? "Virheellinen alennuskoodi." : "Invalid discount code.");
+        setDiscountError(data.message ?? (locale === "vi" ? "Mã giảm giá không hợp lệ." : locale === "fi" ? "Virheellinen alennuskoodi." : "Invalid discount code."));
         return;
       }
-      setDiscount({ percent: data.discountPercent, name: data.name, until: data.campaign ? data.until : undefined });
+      setDiscount({ percent: data.discountPercent, name: data.name, until: data.campaign ? data.until : undefined, amountCents: data.amountCents, share: !!data.share });
     } finally {
       setDiscountChecking(false);
     }
   }
+
+  // A code from a friend's link: check it once, as if they had pressed Apply.
+  const autoApplied = useRef(false);
+  useEffect(() => {
+    if (autoApplied.current || !initialDiscountCode || offer) return;
+    autoApplied.current = true;
+    void applyDiscount();
+    // Once, on the first render.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  // Share-with-friends points the signed-in customer has at this salon.
+  const [pointsBalance, setPointsBalance] = useState(0);
+  const [usePoints, setUsePoints] = useState(false);
+  useEffect(() => {
+    if (status !== "authenticated") return;
+    fetch(`/api/share/balance?slug=${encodeURIComponent(businessSlug)}`)
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d: { cents?: number } | null) => setPointsBalance(d?.cents ?? 0))
+      .catch(() => {});
+  }, [status, businessSlug]);
+  const S = shareStrings(locale);
 
   const isGuest = status !== "authenticated";
   const guestFormValid =
@@ -443,6 +469,7 @@ export function BookingWidget({
           addOnIds: Array.from(selectedAddOnIds),
           extraServiceIds: extraServices.map((s) => s.id),
           discountCode: typedDiscount && !offer ? discountCode.trim() : undefined,
+          usePoints: pointsCents > 0 || undefined,
           offerPageId: offer?.id,
           ...(isGuest
             ? {
@@ -467,6 +494,8 @@ export function BookingWidget({
                 ? locale === "vi"
                   ? "Vui lòng điền đầy đủ thông tin của bạn."
                   : locale === "fi" ? "Täytä kaikki tietosi." : "Please fill in all your details."
+                : data.error === "SHARE_NOT_NEW" || data.error === "SHARE_OWN_CODE"
+                  ? data.error === "SHARE_NOT_NEW" ? S.notNew : S.ownCode
                 : data.error === "DEMO_SALON"
                   ? locale === "vi"
                     ? "Đây là tiệm mẫu để xem thử website, chưa nhận đặt lịch thật."
@@ -495,13 +524,20 @@ export function BookingWidget({
   }
 
   // Rounded line by line for an email offer, as createBookingAndPayment does.
-  const discountCents = discount
+  const subtotalCents = effectiveServicePriceCents + addOnPriceSum + extraServicePriceSum;
+  // A points gift is an amount; a friend's code is a percent of the whole visit (as on the server).
+  const discountCents = discount?.amountCents != null
+    ? Math.min(discount.amountCents, subtotalCents)
+    : discount?.share
+      ? Math.round((subtotalCents * discount.percent) / 100)
+      : discount
     ? [effectiveServicePriceCents, ...(discount.until ? [...extraServices, ...selectedAddOns].map((x) => x.priceCents) : [])].reduce(
         (sum, cents) => sum + Math.round((cents * discount.percent) / 100),
         0
       )
     : 0;
-  const totalServiceCents = effectiveServicePriceCents + addOnPriceSum + extraServicePriceSum - discountCents;
+  const pointsCents = usePoints ? Math.max(0, Math.min(pointsBalance, subtotalCents - discountCents)) : 0;
+  const totalServiceCents = subtotalCents - discountCents - pointsCents;
   const isOfflinePayment = provider === "CASH" || provider === "BANK_TRANSFER";
 
   // Paying online can be for just the deposit; cash and bank transfer always
@@ -986,9 +1022,10 @@ export function BookingWidget({
             </div>
             {typedDiscount && discount && (
               <p className="mt-1.5 text-xs font-medium text-teal-600">
-                {locale === "vi"
-                  ? `Đã áp dụng "${discount.name}" (-${discount.percent}%)`
-                  : locale === "fi" ? `"${discount.name}" käytössä (-${discount.percent} %)` : `"${discount.name}" applied (-${discount.percent}%)`}
+                {(() => {
+                  const off = discount.amountCents != null ? formatMoney(discount.amountCents, service.currency, locale) : `${discount.percent}${locale === "fi" ? " " : ""}%`;
+                  return locale === "vi" ? `Đã áp dụng "${discount.name}" (-${off})` : locale === "fi" ? `"${discount.name}" käytössä (-${off})` : `"${discount.name}" applied (-${off})`;
+                })()}
               </p>
             )}
             {discountError && <p className="mt-1.5 text-xs text-berry-500">{discountError}</p>}
@@ -1037,10 +1074,20 @@ export function BookingWidget({
           {discount && (
             <div className="flex justify-between gap-3 text-sm text-teal-600">
               <span>
-                {discount.name} (-{discount.percent}%)
+                {discount.name}
+                {discount.amountCents == null && ` (-${discount.percent}%)`}
               </span>
               <span className="shrink-0">-{formatMoney(discountCents, service.currency, locale)}</span>
             </div>
+          )}
+          {pointsBalance > 0 && subtotalCents - discountCents > 0 && (
+            <label className="flex items-center justify-between gap-3 text-sm text-teal-700">
+              <span className="flex items-center gap-2">
+                <input type="checkbox" className="h-4 w-4 accent-primary-700" checked={usePoints} onChange={(e) => setUsePoints(e.target.checked)} />
+                {S.payWithPoints(formatMoney(Math.min(pointsBalance, subtotalCents - discountCents), service.currency, locale))}
+              </span>
+              {pointsCents > 0 && <span className="shrink-0">-{formatMoney(pointsCents, service.currency, locale)}</span>}
+            </label>
           )}
           {offerTooLate && wantedDiscount?.until && (
             <p className="rounded-xl bg-amber-50 px-3 py-2 text-sm text-amber-800">

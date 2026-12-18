@@ -14,6 +14,7 @@ import { toZonedTime } from "date-fns-tz";
 import { format } from "date-fns";
 import { campaignOfferCookie } from "@/lib/campaign-offer";
 import { recordReferral, referralCookieName } from "@/lib/loyalty-referral";
+import { afterShareBooking } from "@/lib/share/server";
 
 export async function POST(req: Request) {
   const session = await auth();
@@ -137,6 +138,7 @@ export async function POST(req: Request) {
       assignments,
       affiliateCode,
       discountCode: data.discountCode,
+      usePoints: data.usePoints,
       offerPageId: data.offerPageId,
       emailCampaignId: (await cookies()).get(campaignOfferCookie(service.businessId))?.value,
       newAccountEmail,
@@ -152,6 +154,9 @@ export async function POST(req: Request) {
       bookingId: booking.id,
     });
 
+    // Booked with a friend's code? Remember the friend and tell the sharer.
+    await afterShareBooking(booking.id);
+
     // The salon gives every customer a loyalty card? Then this one gets theirs.
     void autoIssueLoyaltyCard(service.businessId, { name: customerName, email: customerEmail });
 
@@ -162,6 +167,9 @@ export async function POST(req: Request) {
     }
     if (err instanceof Error && err.message === "DEMO_SALON") {
       return NextResponse.json({ error: "DEMO_SALON" }, { status: 403 });
+    }
+    if (err instanceof Error && (err.message === "SHARE_NOT_NEW" || err.message === "SHARE_OWN_CODE")) {
+      return NextResponse.json({ error: err.message }, { status: 400 });
     }
     if (err instanceof Error && err.message === "BUSINESS_SUSPENDED") {
       return NextResponse.json({ error: "BUSINESS_SUSPENDED" }, { status: 403 });

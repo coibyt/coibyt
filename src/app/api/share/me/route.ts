@@ -1,0 +1,42 @@
+import { NextResponse } from "next/server";
+import { auth } from "@/auth";
+import { prisma } from "@/lib/prisma";
+import { friendChoices } from "@/lib/share/config";
+import { activeShare, cancelGift, ensureShareCode, makeGift, renameShareCode } from "@/lib/share/server";
+
+/** The sharer's own changes: { action, businessId, ... }. Only ever their own code and gifts. */
+export async function POST(req: Request) {
+  const session = await auth();
+  if (!session?.user) return NextResponse.json({ error: "AUTH" }, { status: 401 });
+  const userId = session.user.id;
+  const b = (await req.json().catch(() => ({}))) as Record<string, unknown>;
+  const businessId = typeof b.businessId === "string" ? b.businessId : "";
+
+  if (b.action === "cancelGift") {
+    return NextResponse.json({ ok: await cancelGift(String(b.giftId ?? ""), userId) });
+  }
+  if (b.action === "reports") {
+    await prisma.shareCode.updateMany({ where: { businessId, userId }, data: { reportEmails: b.on === true } });
+    return NextResponse.json({ ok: true });
+  }
+
+  const s = businessId ? await activeShare(businessId) : null;
+  if (!s) return NextResponse.json({ error: "OFF" }, { status: 403 });
+  const code = await ensureShareCode(businessId, userId);
+
+  if (b.action === "rename") {
+    const r = await renameShareCode(code.id, String(b.code ?? ""));
+    return NextResponse.json(r, { status: r.ok ? 200 : 400 });
+  }
+  if (b.action === "split") {
+    const friend = Number(b.friend);
+    if (!friendChoices(s).includes(friend)) return NextResponse.json({ error: "SPLIT" }, { status: 400 });
+    await prisma.shareCode.update({ where: { id: code.id }, data: { sharerPercent: s.totalPercent - friend } });
+    return NextResponse.json({ ok: true });
+  }
+  if (b.action === "gift") {
+    const r = await makeGift(businessId, userId, Math.round(Number(b.amountCents)), String(b.toName ?? "").trim());
+    return r.ok ? NextResponse.json({ ok: true, code: r.gift.code }) : NextResponse.json(r, { status: 400 });
+  }
+  return NextResponse.json({ error: "ACTION" }, { status: 400 });
+}

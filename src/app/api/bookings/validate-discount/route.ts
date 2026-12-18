@@ -1,6 +1,9 @@
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { findCampaignOffer } from "@/lib/campaign-offer";
+import { auth } from "@/auth";
+import { resolveShareDiscount } from "@/lib/share/server";
+import { shareStrings } from "@/lib/share/strings";
 
 /** Live-preview check for a gift-card code typed into the booking summary —
  * purely informational (shows the discount before the customer confirms).
@@ -39,6 +42,16 @@ export async function POST(req: Request) {
     if (o && !o.expired) {
       return NextResponse.json({ valid: true, discountPercent: o.percent, name: o.name, campaign: true, until: o.until });
     }
+    // Or a friend's share code, or a gift of points (src/lib/share).
+    const session = await auth();
+    const share = await resolveShareDiscount({ businessId: service.businessId, code, userId: session?.user?.id ?? null, email: session?.user?.email ?? null });
+    const s = shareStrings(typeof body.locale === "string" ? body.locale : "en");
+    if (share && "kind" in share) {
+      return share.kind === "friend"
+        ? NextResponse.json({ valid: true, discountPercent: share.percent, name: s.friendCode(share.sharerName), share: true })
+        : NextResponse.json({ valid: true, discountPercent: 0, amountCents: share.amountCents, name: s.giftCode, share: true });
+    }
+    if (share && share.error !== "OFF") return NextResponse.json({ valid: false, error: share.error, message: share.error === "NOT_NEW" ? s.notNew : s.ownCode });
     return NextResponse.json({ valid: false, error: "INVALID_CODE" });
   }
 

@@ -1,0 +1,243 @@
+import { randomInt } from "node:crypto";
+import { prisma } from "@/lib/prisma";
+import { businessWebsiteTier } from "@/lib/website-plan";
+import { emailKey } from "@/lib/wheel/server";
+import { MAX_RENAMES, OLD_CODE_DAYS, SETTLE_AFTER_HOURS, cleanShare, codeProblem, normalizeCode, splitFor, type ShareSettings } from "@/lib/share/config";
+import { sendShareMail } from "@/lib/share/mail";
+
+/** Share with friends, server side. See config.ts for the idea. Every amount is in the salon's
+ * money, in cents; points never leave the salon. */
+
+const ABC = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+const random = (n: number) => Array.from({ length: n }, () => ABC[randomInt(ABC.length)]).join("");
+
+export async function loadShare(businessId: string): Promise<ShareSettings> {
+  return cleanShare(await prisma.shareProgram.findUnique({ where: { businessId } }));
+}
+
+/** The settings while customers can use them: switched on, a Pro salon, not a template demo. */
+export async function activeShare(businessId: string): Promise<ShareSettings | null> {
+  const [s, b] = await Promise.all([loadShare(businessId), prisma.business.findUnique({ where: { id: businessId }, select: { isDemo: true, status: true, landingPage: { select: { published: true } } } })]);
+  // Links lead to the salon's VaraaAi website, so it must be published.
+  if (!s.on || !b || b.isDemo || b.status !== "APPROVED" || !b.landingPage?.published) return null;
+  return (await businessWebsiteTier(businessId)) === "FREE" ? null : s;
+}
+
+const taken = async (code: string) =>
+  !!(await prisma.shareCode.findFirst({ where: { OR: [{ code }, { oldCode: code }] }, select: { id: true } })) ||
+  !!(await prisma.shareGift.findUnique({ where: { code }, select: { id: true } })) ||
+  !!(await prisma.giftCardPurchase.findUnique({ where: { code }, select: { id: true } }));
+
+/** The customer's code at this salon, made the first time: their first name and two digits (LAN27). */
+export async function ensureShareCode(businessId: string, userId: string) {
+  const had = await prisma.shareCode.findUnique({ where: { businessId_userId: { businessId, userId } } });
+  if (had) return had;
+  const user = await prisma.user.findUniqueOrThrow({ where: { id: userId }, select: { name: true, email: true } });
+  const base = (normalizeCode((user.name ?? "").split(/\s+/).filter(Boolean).pop() ?? "") || normalizeCode(user.email.split("@")[0])).replace(/\d/g, "").slice(0, 8);
+  const stem = base.length >= 2 && !codeProblem(`${base}10`) ? base : "BAN";
+  for (let i = 0; i < 30; i++) {
+    const code = i < 20 ? `${stem}${randomInt(10, 100)}` : `${stem}${random(4)}`;
+    if (await taken(code)) continue;
+    try {
+      return await prisma.shareCode.create({ data: { businessId, userId, code, linkKey: random(10) } });
+    } catch {
+      // Someone took it in the same instant; try another.
+    }
+  }
+  throw new Error("NO_CODE");
+}
+
+export type RenameError = "LENGTH" | "WORD" | "TAKEN" | "LIMIT";
+
+/** A code the customer picks. The old one keeps working for OLD_CODE_DAYS; links never change. */
+export async function renameShareCode(id: string, raw: string): Promise<{ ok: true; code: string } | { ok: false; error: RenameError }> {
+  const code = normalizeCode(raw);
+  const problem = codeProblem(code);
+  if (problem) return { ok: false, error: problem };
+  const row = await prisma.shareCode.findUniqueOrThrow({ where: { id } });
+  if (row.code === code) return { ok: true, code };
+  if (row.renames >= MAX_RENAMES) return { ok: false, error: "LIMIT" };
+  if (row.oldCode !== code && (await taken(code))) return { ok: false, error: "TAKEN" };
+  await prisma.shareCode.update({
+    where: { id },
+    data: { code, oldCode: row.oldCode === code ? null : row.code, oldCodeUntil: row.oldCode === code ? null : new Date(Date.now() + OLD_CODE_DAYS * 86400_000), renames: { increment: 1 } },
+  });
+  return { ok: true, code };
+}
+
+/** A code or link key typed or followed at this salon. */
+export async function findShareCode(businessId: string, raw: string) {
+  const code = normalizeCode(raw);
+  if (code.length < 4) return null;
+  const row = await prisma.shareCode.findFirst({ where: { businessId, OR: [{ code }, { oldCode: code }, { linkKey: raw.trim() }] } });
+  if (!row) return null;
+  if (row.code !== code && row.linkKey !== raw.trim() && (!row.oldCodeUntil || row.oldCodeUntil < new Date())) return null;
+  return row;
+}
+
+/** Bookings that still hold the points or gift they used. */
+const LIVE = { status: { notIn: ["CANCELLED" as const] } };
+
+export async function shareBalance(businessId: string, userId: string): Promise<number> {
+  const rows = await prisma.sharePoint.findMany({ where: { businessId, userId }, select: { amountCents: true, kind: true, bookingId: true } });
+  const spentOn = rows.filter((r) => r.kind === "SPENT" && r.bookingId).map((r) => r.bookingId!);
+  const live = new Set(spentOn.length ? (await prisma.booking.findMany({ where: { id: { in: spentOn }, ...LIVE }, select: { id: true } })).map((b) => b.id) : []);
+  return rows.reduce((n, r) => n + (r.kind === "SPENT" && r.bookingId && !live.has(r.bookingId) ? 0 : r.amountCents), 0);
+}
+
+/** A gift of points that is still unused. */
+export async function findGift(businessId: string, raw: string) {
+  const gift = await prisma.shareGift.findUnique({ where: { code: normalizeCode(raw) } });
+  if (!gift || gift.businessId !== businessId || gift.cancelledAt) return null;
+  const used = await prisma.booking.findFirst({ where: { shareGiftId: gift.id, ...LIVE }, select: { id: true } });
+  return used ? null : gift;
+}
+
+/** Points made into a gift code for someone else, taken from the balance at once. */
+export async function makeGift(businessId: string, userId: string, amountCents: number, toName: string) {
+  if (!Number.isInteger(amountCents) || amountCents < 1) return { ok: false as const, error: "AMOUNT" };
+  if (amountCents > (await shareBalance(businessId, userId))) return { ok: false as const, error: "BALANCE" };
+  for (let i = 0; i < 10; i++) {
+    const code = `QUA${random(6)}`;
+    if (await taken(code)) continue;
+    const gift = await prisma.$transaction(async (tx) => {
+      const g = await tx.shareGift.create({ data: { businessId, fromUserId: userId, code, amountCents, toName: toName.slice(0, 80) || null } });
+      await tx.sharePoint.create({ data: { businessId, userId, amountCents: -amountCents, kind: "GIFT", giftId: g.id } });
+      return g;
+    });
+    return { ok: true as const, gift };
+  }
+  return { ok: false as const, error: "AMOUNT" };
+}
+
+/** An unused gift taken back: its points return to the giver. */
+export async function cancelGift(giftId: string, userId: string) {
+  const gift = await prisma.shareGift.findUnique({ where: { id: giftId } });
+  if (!gift || gift.fromUserId !== userId || gift.cancelledAt || !(await findGift(gift.businessId, gift.code))) return false;
+  await prisma.$transaction([
+    prisma.shareGift.update({ where: { id: gift.id }, data: { cancelledAt: new Date() } }),
+    prisma.sharePoint.create({ data: { businessId: gift.businessId, userId, amountCents: gift.amountCents, kind: "GIFT_BACK", giftId: gift.id } }),
+  ]);
+  return true;
+}
+
+/** A customer who has never had a (not cancelled) booking at the salon. */
+async function newCustomer(businessId: string, userId: string | null, email: string | null) {
+  const or = [...(userId ? [{ customerId: userId }] : []), ...(email ? [{ customer: { email: email.toLowerCase() } }] : [])];
+  if (!or.length) return true;
+  return !(await prisma.booking.findFirst({ where: { businessId, OR: or, ...LIVE }, select: { id: true } }));
+}
+
+export type ShareDiscount =
+  | { kind: "friend"; percent: number; sharerPercent: number; code: { id: string; userId: string; code: string }; sharerName: string }
+  | { kind: "gift"; amountCents: number; gift: { id: string; code: string } };
+export type ShareDiscountError = "NOT_NEW" | "OWN_CODE" | "OFF";
+
+/** What a typed code gives this customer here: a friend's percent off or a gift of points. */
+export async function resolveShareDiscount(p: { businessId: string; code: string; userId: string | null; email: string | null }): Promise<ShareDiscount | { error: ShareDiscountError } | null> {
+  const gift = await findGift(p.businessId, p.code);
+  if (gift) return { kind: "gift", amountCents: gift.amountCents, gift: { id: gift.id, code: gift.code } };
+  const row = await findShareCode(p.businessId, p.code);
+  if (!row) return null;
+  const s = await activeShare(p.businessId);
+  if (!s) return { error: "OFF" };
+  const sharer = await prisma.user.findUnique({ where: { id: row.userId }, select: { name: true, email: true } });
+  if (p.userId === row.userId || (p.email && sharer && emailKey(sharer.email) === emailKey(p.email))) return { error: "OWN_CODE" };
+  if (!(await newCustomer(p.businessId, p.userId, p.email))) return { error: "NOT_NEW" };
+  const split = splitFor(s, row.sharerPercent == null ? null : s.totalPercent - row.sharerPercent);
+  return { kind: "friend", percent: split.friend, sharerPercent: split.sharer, code: { id: row.id, userId: row.userId, code: row.code }, sharerName: firstName(sharer?.name) };
+}
+
+/** "Lan N." — all a sharer and a friend ever see of each other. */
+export function shortName(name: string | null | undefined) {
+  const parts = (name ?? "").trim().split(/\s+/).filter(Boolean);
+  if (!parts.length) return "";
+  // Vietnamese names put the given name last.
+  const given = parts[parts.length - 1];
+  return parts.length > 1 ? `${given} ${parts[0][0].toUpperCase()}.` : given;
+}
+const firstName = (name: string | null | undefined) => shortName(name).split(" ")[0] ?? "";
+
+/** After a booking with a friend's code: remember the friend and tell the sharer. */
+export async function afterShareBooking(bookingId: string) {
+  try {
+    const b = await prisma.booking.findUnique({ where: { id: bookingId }, select: { id: true, businessId: true, customerId: true, shareCodeId: true, customer: { select: { name: true } } } });
+    if (!b?.shareCodeId) return;
+    await prisma.shareFriend.upsert({
+      where: { businessId_friendUserId: { businessId: b.businessId, friendUserId: b.customerId } },
+      create: { businessId: b.businessId, shareCodeId: b.shareCodeId, friendUserId: b.customerId, firstBookingId: b.id },
+      update: { shareCodeId: b.shareCodeId, firstBookingId: b.id },
+    });
+    await sendShareMail({ kind: "booked", shareCodeId: b.shareCodeId, friend: shortName(b.customer.name) });
+  } catch (err) {
+    console.error("[share] after booking", err);
+  }
+}
+
+/** A visit that has happened: marked done, or confirmed and over a while ago without a no-show. */
+const happened = (now: Date) => ({
+  OR: [{ status: "COMPLETED" as const }, { status: "CONFIRMED" as const, endsAt: { lt: new Date(now.getTime() - SETTLE_AFTER_HOURS * 3600_000) } }],
+});
+
+/** Gives sharers their points for friends' visits that have happened. Safe to run often. */
+export async function settleShareRewards(businessId?: string) {
+  const now = new Date();
+  let given = 0;
+  // First visits.
+  const firsts = await prisma.booking.findMany({
+    where: { ...(businessId ? { businessId } : {}), shareCodeId: { not: null }, shareRewardAt: null, ...happened(now) },
+    select: { id: true, businessId: true, shareCodeId: true, shareSharerPercent: true, priceCents: true, sharePointsCents: true, customer: { select: { name: true } } },
+    take: 500,
+  });
+  for (const b of firsts) {
+    const code = await prisma.shareCode.findUnique({ where: { id: b.shareCodeId! }, select: { id: true, userId: true } });
+    const cents = Math.round(((b.priceCents + (b.sharePointsCents ?? 0)) * (b.shareSharerPercent ?? 0)) / 100);
+    if (await reward(b.id, code?.userId, b.businessId, cents, "FIRST")) {
+      given++;
+      await sendShareMail({ kind: "points", shareCodeId: code!.id, friend: shortName(b.customer.name), cents });
+    }
+  }
+  // Later visits of friends, for the salon's months.
+  const friends = await prisma.shareFriend.findMany({ where: businessId ? { businessId } : {}, take: 2000 });
+  const settings = new Map<string, ShareSettings | null>();
+  for (const f of friends) {
+    if (!settings.has(f.businessId)) settings.set(f.businessId, await activeShare(f.businessId));
+    const s = settings.get(f.businessId);
+    if (!s || s.repeatPercent <= 0) continue;
+    const first = await prisma.booking.findUnique({ where: { id: f.firstBookingId }, select: { status: true, startsAt: true, shareRewardAt: true } });
+    if (!first?.shareRewardAt) continue;
+    const until = new Date(first.startsAt);
+    until.setMonth(until.getMonth() + s.repeatMonths);
+    const later = await prisma.booking.findMany({
+      where: { businessId: f.businessId, customerId: f.friendUserId, id: { not: f.firstBookingId }, shareRewardAt: null, startsAt: { gt: first.startsAt, lt: until }, ...happened(now) },
+      select: { id: true, priceCents: true, sharePointsCents: true, customer: { select: { name: true } } },
+    });
+    const code = await prisma.shareCode.findUnique({ where: { id: f.shareCodeId }, select: { id: true, userId: true } });
+    for (const b of later) {
+      const cents = Math.round(((b.priceCents + (b.sharePointsCents ?? 0)) * s.repeatPercent) / 100);
+      if (await reward(b.id, code?.userId, f.businessId, cents, "REPEAT")) {
+        given++;
+        await sendShareMail({ kind: "points", shareCodeId: code!.id, friend: shortName(b.customer.name), cents });
+      }
+    }
+  }
+  return given;
+}
+
+/** Claims the booking (so it is never paid twice) and books the points. */
+async function reward(bookingId: string, userId: string | undefined, businessId: string, cents: number, kind: "FIRST" | "REPEAT") {
+  return prisma.$transaction(async (tx) => {
+    const claimed = await tx.booking.updateMany({ where: { id: bookingId, shareRewardAt: null }, data: { shareRewardAt: new Date() } });
+    if (!claimed.count || !userId || cents <= 0) return false;
+    await tx.sharePoint.create({ data: { businessId, userId, amountCents: cents, kind, bookingId } });
+    return true;
+  });
+}
+
+/** The code a visitor brings from a sharer's link (?r=<key>) or its cookie, while sharing is on here. */
+export async function codeFromLink(businessId: string, key: string | null | undefined): Promise<string | null> {
+  if (!key) return null;
+  const row = await prisma.shareCode.findUnique({ where: { linkKey: key.slice(0, 16) }, select: { businessId: true, code: true } });
+  if (!row || row.businessId !== businessId || !(await activeShare(businessId))) return null;
+  return row.code;
+}

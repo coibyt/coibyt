@@ -1,7 +1,7 @@
 import { Crown, Check } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 
-type Feature = "email" | "affiliate" | "game" | "branch";
+type Feature = "email" | "affiliate" | "game" | "branch" | "share";
 
 const T = {
   vi: {
@@ -10,6 +10,7 @@ const T = {
     affiliate: "Tiếp thị liên kết là chức năng của gói Pro",
     game: "Mini game quay thưởng là chức năng của gói Pro",
     branch: "Thêm chi nhánh là chức năng của gói Pro",
+    share: "Giới thiệu bạn bè, tích điểm là chức năng của gói Pro",
     sub: "Tiệm đang ở gói Cơ bản. Nâng cấp Pro để mở ngay, mọi dữ liệu cũ vẫn còn nguyên.",
     perks: ["Không giới hạn chi nhánh, một gói dùng cho tất cả", "Chat AI trả lời khách 24/7", "Mini game quay thưởng trên website", "Email marketing và tiếp thị liên kết", "Tên miền riêng, bỏ dòng VaraaAi"],
     cta: "Xem gói Pro",
@@ -21,6 +22,7 @@ const T = {
     affiliate: "Affiliate marketing is part of the Pro plan",
     game: "The prize wheel is part of the Pro plan",
     branch: "Adding branches is part of the Pro plan",
+    share: "Share with friends and points are part of the Pro plan",
     sub: "Your salon is on the Basic plan. Upgrade to Pro to open this right away; all your data is still here.",
     perks: ["Unlimited branches, one plan covers them all", "AI chat answering clients 24/7", "A prize wheel on your website", "Email marketing and affiliate links", "Your own domain, no VaraaAi badge"],
     cta: "See the Pro plan",
@@ -32,6 +34,7 @@ const T = {
     affiliate: "Kumppanimarkkinointi kuuluu Pro-pakettiin",
     game: "Onnenpyörä kuuluu Pro-pakettiin",
     branch: "Toimipisteiden lisääminen kuuluu Pro-pakettiin",
+    share: "Suosittelu ja pisteet kuuluvat Pro-pakettiin",
     sub: "Salonkisi käyttää Perus-pakettia. Päivitä Pro-pakettiin, niin ominaisuus aukeaa heti; kaikki tietosi ovat tallessa.",
     perks: ["Rajattomasti toimipisteitä yhdellä paketilla", "AI-chat vastaa asiakkaille ympäri vuorokauden", "Onnenpyörä verkkosivuillasi", "Sähköpostimarkkinointi ja kumppanilinkit", "Oma verkkotunnus, ei VaraaAi-merkkiä"],
     cta: "Katso Pro-paketti",

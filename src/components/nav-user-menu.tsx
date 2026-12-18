@@ -5,8 +5,10 @@ import { signOut } from "next-auth/react";
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { savedStrings } from "@/lib/saved-strings";
+import { shareStrings } from "@/lib/share/strings";
 import {
   ChevronDown,
+  Share2,
   LayoutDashboard,
   CalendarDays,
   ShieldCheck,
@@ -79,6 +81,7 @@ export function NavUserMenu({
           <MenuLink href="/account/profile" icon={UserCircle} label={t("profile")} />
           <MenuLink href="/account/bookings" icon={CalendarDays} label={t("myBookings")} />
           <MenuLink href="/account/loyalty" icon={Gift} label={t("loyalty")} />
+          <MenuLink href="/account/share" icon={Share2} label={shareStrings(locale).menu} />
           <MenuLink href="/account/messages" icon={MessageCircle} label={t("inbox")} />
           <MenuLink href="/account/following" icon={Heart} label={t("following")} />
           <MenuLink href="/saved" icon={Bookmark} label={savedStrings(locale).title} />

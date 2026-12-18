@@ -10,16 +10,23 @@ import { CampaignOfferBanner } from "@/components/campaign-offer-banner";
 import { categoryNameMap } from "@/lib/service-groups";
 import type { Metadata } from "next";
 import { siteMetadata } from "@/lib/site-seo";
+import { ShareLinkCatcher } from "@/components/share/share-link-catcher";
+import { codeFromLink } from "@/lib/share/server";
+import { SITE_URL } from "@/lib/email/ui";
 
 export async function generateMetadata({
   params,
   searchParams,
 }: {
   params: Promise<{ slug: string }>;
-  searchParams: Promise<{ locale?: string }>;
+  searchParams: Promise<{ locale?: string; r?: string }>;
 }): Promise<Metadata> {
-  const [{ slug }, { locale }] = await Promise.all([params, searchParams]);
-  return siteMetadata(slug, locale, "booking");
+  const [{ slug }, { locale, r }] = await Promise.all([params, searchParams]);
+  const meta = await siteMetadata(slug, locale, "booking");
+  // A sharer's link shows the picture with the friend's discount and code.
+  if (!r || !/^[A-Za-z0-9]{4,16}$/.test(r)) return meta;
+  const image = `${SITE_URL}/api/share/image?k=${r}${locale ? `&l=${encodeURIComponent(locale)}` : ""}`;
+  return { ...meta, openGraph: { ...meta.openGraph, images: [{ url: image, width: 1200, height: 630 }] }, twitter: { card: "summary_large_image", images: [image] } };
 }
 
 export default async function BusinessBookingPage({
@@ -27,10 +34,10 @@ export default async function BusinessBookingPage({
   searchParams,
 }: {
   params: Promise<{ slug: string }>;
-  searchParams: Promise<{ locale?: string }>;
+  searchParams: Promise<{ locale?: string; r?: string }>;
 }) {
   const { slug } = await params;
-  const { locale: rawLocale } = await searchParams;
+  const { locale: rawLocale, r } = await searchParams;
 
   const business = await prisma.business.findUnique({
     where: { slug },
@@ -54,6 +61,7 @@ export default async function BusinessBookingPage({
   return (
     <SiteShell locale={locale} business={b} branches={branches} active="booking" preview={preview} hideMobileBar>
       <PageHero eyebrow={s.onlineBooking247} title={s.bookingPageTitle} subtitle={s.bookingPageSubtitleFallback} />
+      {r && (await codeFromLink(b.id, r)) && <ShareLinkCatcher businessId={b.id} linkKey={r} />}
 
       {branches.length > 1 && (
         <section className="bg-lp-bg pt-14">

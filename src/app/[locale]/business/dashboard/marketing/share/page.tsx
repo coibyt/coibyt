@@ -1,0 +1,109 @@
+import { redirect } from "@/i18n/navigation";
+import { ProLock } from "@/components/pro-lock";
+import { ReadOnlyBanner } from "@/components/read-only-banner";
+import { ShareSettingsForm } from "@/components/share/share-settings";
+import { requireOwnerOrReadOnlyViewer } from "@/lib/current-business";
+import { formatMoney } from "@/lib/money";
+import { prisma } from "@/lib/prisma";
+import { loadShare, settleShareRewards, shareBalance, shortName } from "@/lib/share/server";
+import { shareStrings } from "@/lib/share/strings";
+import { businessWebsiteTier } from "@/lib/website-plan";
+
+const CARD = "rounded-3xl bg-white p-5 shadow-card ring-1 ring-ink-100 sm:p-6";
+
+/** The owner's side of share with friends (Pro): the settings and who shares how well. */
+export default async function ShareFriendsPage({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = await params;
+  const owned = await requireOwnerOrReadOnlyViewer();
+  if (!owned) {
+    redirect({ href: "/business/dashboard", locale });
+    return null;
+  }
+  if ((await businessWebsiteTier(owned.businessId)) === "FREE") return <ProLock locale={locale} feature="share" isOwner={owned.isOwner} />;
+  const businessId = owned.businessId;
+  await settleShareRewards(businessId).catch((err) => console.error("[share] settle", err));
+  const [settings, business, codes, friends, points, gifts, published] = await Promise.all([
+    loadShare(businessId),
+    prisma.business.findUniqueOrThrow({ where: { id: businessId }, select: { defaultCurrency: true } }),
+    prisma.shareCode.findMany({ where: { businessId }, orderBy: { createdAt: "desc" }, take: 300 }),
+    prisma.shareFriend.groupBy({ by: ["shareCodeId"], where: { businessId }, _count: { _all: true } }),
+    prisma.sharePoint.groupBy({ by: ["userId", "kind"], where: { businessId }, _sum: { amountCents: true } }),
+    prisma.shareGift.count({ where: { businessId, cancelledAt: null } }),
+    prisma.business.findUnique({ where: { id: businessId }, select: { landingPage: { select: { published: true } } } }),
+  ]);
+  const users = new Map((await prisma.user.findMany({ where: { id: { in: codes.map((c) => c.userId) } }, select: { id: true, name: true, email: true } })).map((u) => [u.id, u]));
+  const friendsOf = new Map(friends.map((f) => [f.shareCodeId, f._count._all]));
+  const earned = (userId: string) => points.filter((p) => p.userId === userId && (p.kind === "FIRST" || p.kind === "REPEAT")).reduce((n, p) => n + (p._sum.amountCents ?? 0), 0);
+  const money = (c: number) => formatMoney(c, business.defaultCurrency, locale);
+  const active = codes.filter((c) => c.clicks > 0 || friendsOf.has(c.id));
+  const rows = await Promise.all(active.slice(0, 100).map(async (c) => ({ c, balance: await shareBalance(businessId, c.userId) })));
+  const vi = locale === "vi";
+  const fi = locale === "fi";
+  const L = (a: string, b: string, f: string) => (vi ? a : fi ? f : b);
+  const totalEarned = points.filter((p) => p.kind === "FIRST" || p.kind === "REPEAT").reduce((n, p) => n + (p._sum.amountCents ?? 0), 0);
+  const totalSpent = -points.filter((p) => p.kind === "SPENT").reduce((n, p) => n + (p._sum.amountCents ?? 0), 0);
+
+  return (
+    <div className="space-y-6">
+      {!owned.isOwner && <ReadOnlyBanner locale={locale} />}
+      <div>
+        <h1 className="text-2xl font-extrabold text-ink-900">{shareStrings(locale).title}</h1>
+        <p className="mt-1 max-w-2xl text-[15px] leading-relaxed text-ink-600">
+          {L(
+            "Khách gửi link hoặc mã của họ cho bạn bè. Bạn bè được giảm ngay lần đầu; người giới thiệu nhận điểm khi bạn bè đã đến làm, và thêm điểm khi bạn bè quay lại. Điểm dùng để trả dịch vụ ở tiệm hoặc tặng người khác, không đổi ra tiền.",
+            "Clients send their link or code to friends. Friends get money off their first visit; the sharer gets points once the friend has been, and a little more on later visits. Points pay for services here or are given to someone; they are never cash.",
+            "Asiakkaat lähettävät linkkinsä tai koodinsa ystäville. Ystävä saa alennuksen ensikäynnistä; suosittelija saa pisteitä, kun ystävä on käynyt, ja vähän lisää myöhemmistä käynneistä. Pisteillä maksetaan palveluita tai ne annetaan lahjaksi, ei rahaksi."
+          )}
+        </p>
+      </div>
+      {!published?.landingPage?.published && (
+        <p className="rounded-2xl bg-[#fbf4e2] px-5 py-4 text-[15px] font-semibold text-ink-900">
+          {L("Website của tiệm chưa đăng, nên khách chưa chia sẻ được. Đăng website ở mục Website.", "Your website isn't published yet, so clients can't share. Publish it under Website.", "Verkkosivusi ei ole vielä julkaistu, joten asiakkaat eivät voi jakaa. Julkaise se kohdasta Verkkosivu.")}
+        </p>
+      )}
+      <ShareSettingsForm initial={settings} locale={locale} readOnly={!owned.isOwner} />
+      <section className={CARD}>
+        <h2 className="text-lg font-extrabold text-ink-900">{L("Người giới thiệu", "Sharers", "Suosittelijat")}</h2>
+        <p className="mt-1 text-sm text-ink-600">
+          {L(`Điểm đã cộng: ${money(totalEarned)} · Điểm khách đã dùng: ${money(totalSpent)} · Mã quà chưa hủy: ${gifts}`, `Points given: ${money(totalEarned)} · Points spent: ${money(totalSpent)} · Gift codes: ${gifts}`, `Pisteitä annettu: ${money(totalEarned)} · Käytetty: ${money(totalSpent)} · Lahjakoodeja: ${gifts}`)}
+        </p>
+        {rows.length ? (
+          <div className="mt-3 overflow-x-auto">
+            <table className="w-full min-w-[560px] text-left text-sm">
+              <thead className="text-ink-500">
+                <tr>
+                  <th className="py-2 pr-3">{L("Khách", "Client", "Asiakas")}</th>
+                  <th className="py-2 pr-3">{L("Mã", "Code", "Koodi")}</th>
+                  <th className="py-2 pr-3">{L("Mở link", "Opened", "Avattu")}</th>
+                  <th className="py-2 pr-3">{L("Bạn bè", "Friends", "Ystävät")}</th>
+                  <th className="py-2 pr-3">{L("Điểm đã nhận", "Earned", "Ansaittu")}</th>
+                  <th className="py-2">{L("Điểm còn", "Balance", "Saldo")}</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-ink-100">
+                {rows.map(({ c, balance }) => {
+                  const u = users.get(c.userId);
+                  return (
+                    <tr key={c.id}>
+                      <td className="py-2.5 pr-3">
+                        <b>{shortName(u?.name) || "—"}</b>
+                        <span className="block text-xs text-ink-500">{u?.email}</span>
+                      </td>
+                      <td className="py-2.5 pr-3 font-mono font-bold">{c.code}</td>
+                      <td className="py-2.5 pr-3">{c.clicks}</td>
+                      <td className="py-2.5 pr-3">{friendsOf.get(c.id) ?? 0}</td>
+                      <td className="py-2.5 pr-3">{money(earned(c.userId))}</td>
+                      <td className="py-2.5 font-bold">{money(balance)}</td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+        ) : (
+          <p className="mt-3 text-sm text-ink-500">{L("Chưa có ai chia sẻ.", "Nobody has shared yet.", "Kukaan ei ole vielä jakanut.")}</p>
+        )}
+      </section>
+    </div>
+  );
+}

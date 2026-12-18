@@ -1,3 +1,4 @@
+import { resolveShareDiscount, shareBalance } from "@/lib/share/server";
 import { getRingtoneSetting } from "@/lib/ringtone-settings";
 import { busyAtOtherBranch, staffLoginUserId } from "@/lib/staff-branches";
 import { ringtoneById } from "@/lib/ringtones";
@@ -99,6 +100,8 @@ export async function createBookingAndPayment(params: {
   source?: "WEBSITE" | "MANUAL";
   /** The salon adding a booking itself may double-book a staff member. */
   allowOverlap?: boolean;
+  /** Pay with the customer's share-with-friends points at this salon (as much as covers the price). */
+  usePoints?: boolean;
 }) {
   const service = await prisma.service.findUniqueOrThrow({
     where: { id: params.serviceId },
@@ -188,8 +191,23 @@ export async function createBookingAndPayment(params: {
   const addOnPriceSum = addOns.reduce((sum, a) => sum + a.priceCents, 0);
   const extraServicePriceSum = extraServices.reduce((sum, s) => sum + s.priceCents, 0);
 
-  const totalPriceCents =
+  let totalPriceCents =
     effectiveServicePriceCents - cut(effectiveServicePriceCents) + addOnPriceSum + extraServicePriceSum - discountCents;
+
+  // Share with friends (src/lib/share): a friend's code (percent off a first visit) or a gift of
+  // points, only when nothing else is taken off; then the customer's own points, if they chose to.
+  const website = (params.source ?? "WEBSITE") === "WEBSITE";
+  const share =
+    website && params.discountCode && !offerApplies && !giftCardApplies && !campaignOffer
+      ? await resolveShareDiscount({ businessId: params.businessId, code: params.discountCode, userId: params.customerId, email: params.customerEmail })
+      : null;
+  if (share && "error" in share && share.error !== "OFF") throw new Error(`SHARE_${share.error}`);
+  const shareFriend = share && "kind" in share && share.kind === "friend" ? share : null;
+  const shareGift = share && "kind" in share && share.kind === "gift" ? share : null;
+  const shareDiscountCents = shareFriend ? Math.round((totalPriceCents * shareFriend.percent) / 100) : shareGift ? Math.min(shareGift.amountCents, totalPriceCents) : 0;
+  totalPriceCents -= shareDiscountCents;
+  const sharePointsCents = website && params.usePoints && totalPriceCents > 0 ? Math.min(totalPriceCents, Math.max(0, await shareBalance(params.businessId, params.customerId))) : 0;
+  totalPriceCents -= sharePointsCents;
 
   const affiliate = params.affiliateCode
     ? await prisma.affiliate.findFirst({
@@ -302,8 +320,16 @@ export async function createBookingAndPayment(params: {
         offerPageId: offer?.id ?? null,
         emailCampaignId: campaignOffer?.campaignId ?? null,
         campaignDiscountCents: campaignOffer ? campaignDiscountCents : null,
+        shareCodeId: shareFriend?.code.id ?? null,
+        shareSharerPercent: shareFriend?.sharerPercent ?? null,
+        shareDiscountCents: shareDiscountCents || null,
+        sharePointsCents: sharePointsCents || null,
+        shareGiftId: shareGift?.gift.id ?? null,
       },
     });
+    if (sharePointsCents > 0) {
+      await tx.sharePoint.create({ data: { businessId: params.businessId, userId: params.customerId, amountCents: -sharePointsCents, kind: "SPENT", bookingId: created.id } });
+    }
 
     if (addOns.length > 0) {
       await tx.bookingAddOn.createMany({

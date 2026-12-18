@@ -10,7 +10,8 @@ import { siteSerif } from "@/lib/site-fonts";
 import { MarketingStudio } from "@/components/marketing-studio";
 import { VaraPointsPanel } from "@/components/vara-points-panel";
 import { ReadOnlyBanner } from "@/components/read-only-banner";
-import { Gift, Users } from "lucide-react";
+import { Gift, Share2, Users } from "lucide-react";
+import { shareStrings } from "@/lib/share/strings";
 import { profileChecklist } from "@/lib/profile-completeness";
 import { ProfileLock } from "@/components/profile-lock";
 import { emailDailyLimitFor } from "@/lib/email-daily-limit";
@@ -59,6 +60,9 @@ export default async function MarketingDashboardPage({
       <div className="flex flex-wrap justify-end gap-2">
         <Link href="/business/dashboard/marketing/game" className="btn-outline !px-3 !py-1.5 text-xs">
           <Gift className="h-3.5 w-3.5" /> {gameAdminStrings(locale).nav}
+        </Link>
+        <Link href="/business/dashboard/marketing/share" className="btn-outline !px-3 !py-1.5 text-xs">
+          <Share2 className="h-3.5 w-3.5" /> {shareStrings(locale).title}
         </Link>
         <Link href="/business/dashboard/marketing/affiliates" className="btn-outline !px-3 !py-1.5 text-xs">
           <Users className="h-3.5 w-3.5" /> {t("affiliatesPage.title")}
