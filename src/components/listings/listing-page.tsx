@@ -9,6 +9,9 @@ import { faqJsonLd, jsonLd, localizedUrl, metaDescription } from "@/lib/seo";
 import { ogImage } from "@/lib/og-image";
 import { TrackLink } from "@/components/listings/track-link";
 import { SalonBanner } from "@/components/listings/salon-banner";
+import { SalonPhoto } from "@/components/listings/salon-photo";
+import salonPhotos from "@/content/salon-photos.json";
+import facebookEmbeds from "@/content/facebook-embeds.json";
 import { QuietIcon } from "@/components/listings/chat-button";
 import { NextTimes } from "@/components/listings/next-times";
 import { LocationPicker } from "@/components/listings/location-picker";
@@ -221,6 +224,9 @@ function FromPrice({ l, m, service, lang }: { l: Listing; m: Market; service: st
   ) : null;
 }
 
+const PHOTOS = salonPhotos as Record<string, string>;
+const FB_NONE = new Set<string>(facebookEmbeds.none);
+
 function OtherSalonCard({ l, m, service, lang, rating }: { l: Listing; m: Market; service: string; lang: Lang; rating?: Rating }) {
   const t = LISTING_STRINGS[lang];
   const profile = `${lang === "vi" ? "" : `/${lang}`}${profilePath(m, l.id)}`;
@@ -229,6 +235,7 @@ function OtherSalonCard({ l, m, service, lang, rating }: { l: Listing; m: Market
   return (
     <li className="rounded-2xl border border-ink-100 bg-white p-5 shadow-sm">
       <Link href={profilePath(m, l.id)} className="block transition-opacity hover:opacity-95">
+        <SalonPhoto name={l.name} photo={PHOTOS[l.id]} facebook={l.facebook && !FB_NONE.has(l.id) ? l.facebook : null} lang={lang} />
         {(() => {
           const b = bannerFor(m, l, lang, service);
           return <SalonBanner name={l.name} area={b.area} services={b.services} fromPrice={b.fromPrice} fromLabel={b.fromLabel} heading />;

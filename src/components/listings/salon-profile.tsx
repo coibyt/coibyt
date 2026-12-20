@@ -7,7 +7,12 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Link } from "@/i18n/navigation";
-import { alternatesFor, jsonLd, localizedUrl, metaDescription, SEO_LOCALES } from "@/lib/seo";
+import { alternatesFor, faqJsonLd, jsonLd, localizedUrl, metaDescription, SEO_LOCALES } from "@/lib/seo";
+import { prisma } from "@/lib/prisma";
+import { SalonPhoto } from "@/components/listings/salon-photo";
+import { SalonArticle } from "@/components/listings/salon-article";
+import { ARTICLE_STRINGS, salonArticle } from "@/lib/listings/article";
+import salonPhotos from "@/content/salon-photos.json";
 import { ogImage } from "@/lib/og-image";
 import { TrackLink } from "@/components/listings/track-link";
 import { ChatButton } from "@/components/listings/chat-button";
@@ -144,7 +149,15 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
   const nearby = nearbyListings(m, l);
   const area = placeName(m, l.area, lang);
   const firstService = l.services[0];
-  const mapOwn = await varaaaiMapBusinesses(m, null);
+  const [mapOwn, reviewRows] = await Promise.all([
+    varaaaiMapBusinesses(m, null),
+    prisma.listingReview.findMany({ where: { listingId: l.id, parentId: null, status: "VISIBLE" }, select: { rating: true } }).catch(() => []),
+  ]);
+  const rated = reviewRows.filter((x) => typeof x.rating === "number");
+  const article = salonArticle(m, l, lang, {
+    reviews: { count: rated.length, average: rated.length ? rated.reduce((a, x) => a + (x.rating ?? 0), 0) / rated.length : 0 },
+  });
+  const photo = (salonPhotos as Record<string, string>)[l.id];
 
   // The salon's own pages, shown in tabs. A website already shown above for booking isn't repeated.
   const site = ownWebsite(l);
@@ -165,11 +178,14 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
     address: { "@type": "PostalAddress", streetAddress: l.address, addressCountry: countryOf(m) },
     ...(typeof l.lat === "number" && typeof l.lng === "number" && !l.approx ? { geo: { "@type": "GeoCoordinates", latitude: l.lat, longitude: l.lng } } : {}),
     ...(l.phone ? { telephone: l.phone } : {}),
+    ...(photo ? { image: photo } : {}),
+    ...(rated.length ? { aggregateRating: { "@type": "AggregateRating", ratingValue: Number((rated.reduce((a, x) => a + (x.rating ?? 0), 0) / rated.length).toFixed(1)), reviewCount: rated.length } } : {}),
   };
 
   return (
     <div className="bg-mist-50">
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(structured)} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(faqJsonLd(article.faq.map((f) => [f.q, f.a] as const)))} />
 
       <section className="relative overflow-hidden bg-primary-800">
         <div className="pointer-events-none absolute -right-24 -top-32 h-96 w-96 rounded-full bg-coral-400/25 blur-3xl" />
@@ -217,6 +233,7 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
       </section>
 
       <div className="container max-w-4xl space-y-10 py-10">
+        {photo && <SalonPhoto name={l.name} photo={photo} lang={lang} tall />}
         <section id="varaus" className="scroll-mt-20">
           <h2 className="text-2xl font-extrabold tracking-tight text-ink-900">{t.bookTitle(l.name)}</h2>
           {l.bookingUrl ? (
@@ -336,6 +353,8 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
           </div>
           <ReportClosed id={l.id} name={l.name} lang={lang} />
         </section>
+
+        <SalonArticle sections={article.sections} faq={article.faq} faqTitle={ARTICLE_STRINGS[lang].faq} />
 
         <SalonReviews id={l.id} name={l.name} lang={lang} />
 
