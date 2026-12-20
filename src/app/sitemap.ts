@@ -18,8 +18,13 @@ type Freq = Entry["changeFrequency"];
 
 /** The newest "checked on" date of a directory page's salons (code changes
  * like the map are not tracked here). */
+// The day the directory pages last changed for every salon at once (20.12.2026:
+// photos on the cards, an introduction and FAQ on each salon's page). Move it
+// when the pages change again, so Google sees they are newer than the data.
+const DIRECTORY_PAGES_AT = "2026-12-20";
+
 function latestCheck(dates: string[]) {
-  const d = dates.sort().at(-1);
+  const d = [...dates, DIRECTORY_PAGES_AT].sort().at(-1);
   return d ? new Date(`${d}T12:00:00Z`) : undefined;
 }
 
