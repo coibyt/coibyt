@@ -7,6 +7,7 @@ import { fill } from "@/lib/shop-strings";
 import { loyaltyCardStrings, firstName } from "@/lib/loyalty-card-strings";
 import { REFERRAL_TICKETS } from "@/lib/loyalty-referral-constants";
 import { LoyaltyOtherEmail } from "@/components/loyalty-other-email";
+import { LoyaltyVouchers, type VoucherView } from "@/components/loyalty-vouchers";
 
 export interface MemberCardData {
   token: string;
@@ -21,6 +22,8 @@ export interface MemberCardData {
   business: { name: string; slug: string; logoUrl: string | null; city: string | null; phone: string | null };
   friends: { name: string; rewarded: boolean }[];
   history: { kind: "visit" | "bonus" | "reward"; at: string }[];
+  /** Reward codes the full card turned into (src/lib/loyalty-voucher.ts). */
+  vouchers: VoucherView[];
 }
 
 const MAX_SLOTS = 12;
@@ -233,6 +236,8 @@ export function LoyaltyMemberCard({
             </span>
           </button>
         </section>
+
+        <LoyaltyVouchers vouchers={data.vouchers} token={data.token} locale={locale} />
 
         {/* Staff */}
         {isStaff ? (

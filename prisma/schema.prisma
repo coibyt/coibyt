@@ -2099,6 +2099,7 @@ model LoyaltyCard {
   views     LoyaltyCardView[]
   // Other emails the same customer books with; their visits count too.
   extraEmails LoyaltyCardEmail[]
+  vouchers    LoyaltyVoucher[]
 
   @@unique([businessId, customerEmail])
 }
@@ -2144,6 +2145,10 @@ model LoyaltyScan {
   id        String      @id @default(cuid())
   cardId    String
   card      LoyaltyCard @relation(fields: [cardId], references: [id], onDelete: Cascade)
+  // Set when the ticket came from the owner approving a staff income report
+  // for this booking (src/lib/loyalty-visit.ts) — one ticket per visit; null
+  // for a QR scan.
+  bookingId String?     @unique
   createdAt DateTime    @default(now())
 
   @@index([cardId])
@@ -2159,6 +2164,33 @@ model LoyaltyCardView {
   createdAt DateTime    @default(now())
 
   @@index([cardId, createdAt])
+}
+
+// The reward code a full card turns into (owner, 2026-12-21): the card's %
+// off one visit, valid 60 days, usable by anyone who has the code — the
+// holder can gift it by email or share its booking link. Taken by the first
+// booking that uses it; a cancelled or no-show booking frees it again. See
+// src/lib/loyalty-voucher.ts.
+model LoyaltyVoucher {
+  id            String      @id @default(cuid())
+  cardId        String
+  card          LoyaltyCard @relation(fields: [cardId], references: [id], onDelete: Cascade)
+  businessId    String
+  code          String      @unique @db.VarChar(16)
+  percent       Int
+  expiresAt     DateTime
+  giftedToEmail String?
+  giftedToName  String?
+  giftedAt      DateTime?
+  bookingId     String?
+  usedAt        DateTime?
+  usedByEmail   String?
+  usedByName    String?
+  discountCents Int?
+  createdAt     DateTime    @default(now())
+
+  @@index([cardId])
+  @@index([bookingId])
 }
 
 // Each time the salon applies a loyalty reward, so the customer's history can

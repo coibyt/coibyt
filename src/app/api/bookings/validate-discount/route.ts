@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { findCampaignOffer } from "@/lib/campaign-offer";
+import { findUsableVoucher } from "@/lib/loyalty-voucher";
 import { auth } from "@/auth";
 import { resolveShareDiscount } from "@/lib/share/server";
 import { shareStrings } from "@/lib/share/strings";
@@ -37,6 +38,13 @@ export async function POST(req: Request) {
     purchase.giftCard.serviceId === serviceId;
 
   if (!valid) {
+    // Or a loyalty card's reward code: % off every line, up to its last day (like an email offer).
+    const v = await findUsableVoucher(service.businessId, code);
+    if (v) {
+      const locale = typeof body.locale === "string" ? body.locale : "en";
+      const name = locale === "vi" ? "Ưu đãi thẻ thành viên" : locale === "fi" ? "Kanta-asiakasetu" : "Loyalty reward";
+      return NextResponse.json({ valid: true, discountPercent: v.percent, name, campaign: true, until: v.until });
+    }
     // Or the code printed in one of the salon's emails.
     const o = await findCampaignOffer(service.businessId, { code });
     if (o && !o.expired) {

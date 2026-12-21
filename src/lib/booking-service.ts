@@ -4,6 +4,7 @@ import { busyAtOtherBranch, staffLoginUserId } from "@/lib/staff-branches";
 import { ringtoneById } from "@/lib/ringtones";
 import { rememberBookingCreator } from "@/lib/booking-creators";
 import { findCampaignOffer, salonDay } from "@/lib/campaign-offer";
+import { findUsableVoucher, notifyVoucherUsed, takeVoucher } from "@/lib/loyalty-voucher";
 import { prisma } from "@/lib/prisma";
 import { addMinutes, format } from "date-fns";
 import { createStripeCheckoutSession } from "@/lib/payments/stripe";
@@ -175,16 +176,23 @@ export async function createBookingAndPayment(params: {
       ? Math.round((effectiveServicePriceCents * giftCardPurchase!.giftCard.discountPercent) / 100)
       : 0;
 
+  // A loyalty card's reward code (src/lib/loyalty-voucher.ts): its % off
+  // every line like the email offer, for an appointment up to its last day.
+  const voucher =
+    params.discountCode && !offerApplies && !giftCardApplies ? await findUsableVoucher(params.businessId, params.discountCode) : null;
+  const voucherApplies = !!voucher && salonDay(params.startsAt, service.business.timezone) <= voucher.until;
+
   // The email offer: only when nothing else is taken off. Taken off line by
   // line, so the saved services and add-ons still add up to the total (the
   // calendar and staff income split the visit by those prices).
   let campaignOffer =
-    offerApplies || giftCardApplies
+    offerApplies || giftCardApplies || voucherApplies
       ? null
       : (params.discountCode ? await findCampaignOffer(params.businessId, { code: params.discountCode }) : null) ??
         (params.emailCampaignId ? await findCampaignOffer(params.businessId, { campaignId: params.emailCampaignId }) : null);
   if (campaignOffer && (campaignOffer.expired || salonDay(params.startsAt, service.business.timezone) > campaignOffer.until)) campaignOffer = null;
-  const cut = (cents: number) => (campaignOffer ? Math.round((cents * campaignOffer.percent) / 100) : 0);
+  const cutPercent = campaignOffer?.percent ?? (voucherApplies ? voucher!.percent : 0);
+  const cut = (cents: number) => (cutPercent ? Math.round((cents * cutPercent) / 100) : 0);
   const campaignDiscountCents =
     cut(effectiveServicePriceCents) + [...addOns, ...extraServices].reduce((sum, x) => sum + cut(x.priceCents), 0);
   for (const x of [...addOns, ...extraServices]) x.priceCents -= cut(x.priceCents);
@@ -198,7 +206,7 @@ export async function createBookingAndPayment(params: {
   // points, only when nothing else is taken off; then the customer's own points, if they chose to.
   const website = (params.source ?? "WEBSITE") === "WEBSITE";
   const share =
-    website && params.discountCode && !offerApplies && !giftCardApplies && !campaignOffer
+    website && params.discountCode && !offerApplies && !giftCardApplies && !campaignOffer && !voucherApplies
       ? await resolveShareDiscount({ businessId: params.businessId, code: params.discountCode, userId: params.customerId, email: params.customerEmail })
       : null;
   if (share && "error" in share && share.error !== "OFF") throw new Error(`SHARE_${share.error}`);
@@ -319,7 +327,8 @@ export async function createBookingAndPayment(params: {
         notificationEmailsEnabled: params.sendNotificationEmails ?? true,
         offerPageId: offer?.id ?? null,
         emailCampaignId: campaignOffer?.campaignId ?? null,
-        campaignDiscountCents: campaignOffer ? campaignDiscountCents : null,
+        // A loyalty reward code shows the same way as an email offer (the code itself is in LoyaltyVoucher).
+        campaignDiscountCents: campaignOffer || voucherApplies ? campaignDiscountCents : null,
         shareCodeId: shareFriend?.code.id ?? null,
         shareSharerPercent: shareFriend?.sharerPercent ?? null,
         shareDiscountCents: shareDiscountCents || null,
@@ -361,6 +370,15 @@ export async function createBookingAndPayment(params: {
       });
     }
 
+    if (voucherApplies) {
+      await takeVoucher(tx, voucher!, {
+        id: created.id,
+        customerEmail: params.customerEmail,
+        customerName: params.customerName,
+        discountCents: campaignDiscountCents,
+      });
+    }
+
     if (giftCardApplies) {
       await tx.giftCardRedemption.create({
         data: { purchaseId: giftCardPurchase!.id, bookingId: created.id },
@@ -373,6 +391,8 @@ export async function createBookingAndPayment(params: {
 
     return created;
   });
+  // The card holder hears that their code was used (by them or whoever they gave it to).
+  if (voucherApplies) void notifyVoucherUsed(voucher!.id);
 
   if (isOffline) {
     if (booking.notificationEmailsEnabled) {

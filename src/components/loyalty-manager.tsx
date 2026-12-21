@@ -187,8 +187,8 @@ export function LoyaltyManager({
         ok: true,
         text: d.rewardReady
           ? vi
-            ? `Quét thành công! Đã cộng 1 điểm — khách đủ ${d.pointsRequired} điểm, được giảm ${program.discountPercent}%.`
-            : fi ? `Skannattu! +1 piste – ${d.pointsRequired} täynnä, ${program.discountPercent} % alennus avattu.` : `Scanned! +1 point — ${d.pointsRequired} reached, ${program.discountPercent}% off unlocked.`
+            ? `Quét thành công! Đã cộng 1 điểm — khách đủ ${d.pointsRequired} điểm. Mã giảm ${program.discountPercent}% (dùng 60 ngày) đã được gửi vào email của khách.`
+            : fi ? `Skannattu! +1 piste – ${d.pointsRequired} täynnä. ${program.discountPercent} %:n etukoodi (voimassa 60 päivää) lähetettiin asiakkaan sähköpostiin.` : `Scanned! +1 point — ${d.pointsRequired} reached. A ${program.discountPercent}% off code (valid 60 days) has been emailed to the customer.`
           : vi
             ? `Quét thành công! Đã cộng 1 điểm (${d.points}/${d.pointsRequired}).`
             : fi ? `Skannattu! +1 piste (${d.points}/${d.pointsRequired}).` : `Scanned! +1 point (${d.points}/${d.pointsRequired}).`,
@@ -326,8 +326,10 @@ export function LoyaltyManager({
               <h2 className="text-lg font-bold">{vi ? "Quét thẻ khi khách đến" : fi ? "Skannaa kortti asiakkaan käydessä" : "Scan a card when a customer visits"}</h2>
               <p className="text-xs text-white/70">
                 {vi
-                  ? "Quét mã QR bằng camera điện thoại, hoặc nhập mã in trên thẻ."
-                  : fi ? "Skannaa QR-koodi puhelimen kameralla tai kirjoita kortissa oleva koodi." : "Scan the QR with your phone camera, or type the code printed on the card."}
+                  ? "Quét mã QR bằng camera điện thoại, hoặc nhập mã in trên thẻ. Không quét cũng được: khi bạn duyệt báo cáo thu nhập của nhân viên, khách tự được cộng vé và nhận email."
+                  : fi
+                    ? "Skannaa QR-koodi puhelimen kameralla tai kirjoita kortissa oleva koodi. Ilman skannaustakin: kun hyväksyt työntekijän tuloraportin, asiakas saa lipun ja sähköpostin automaattisesti."
+                    : "Scan the QR with your phone camera, or type the code printed on the card. No scan needed either: when you approve a staff member's income report, the customer gets the ticket and an email automatically."}
               </p>
             </div>
           </div>

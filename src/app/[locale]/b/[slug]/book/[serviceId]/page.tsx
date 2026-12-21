@@ -1,4 +1,6 @@
 import { notFound } from "next/navigation";
+import { cookies } from "next/headers";
+import { findUsableVoucher, voucherCookie } from "@/lib/loyalty-voucher";
 import { Suspense } from "react";
 import { prisma } from "@/lib/prisma";
 import Image from "next/image";
@@ -15,6 +17,11 @@ import { StayBooking } from "@/components/life/stay-booking";
 import { AtHomeBooking } from "@/components/life/at-home-booking";
 import { auth } from "@/auth";
 import { sitePrefix } from "@/lib/site-content";
+
+async function usableVoucherCode(businessId: string) {
+  const code = (await cookies()).get(voucherCookie(businessId))?.value;
+  return code && (await findUsableVoucher(businessId, code)) ? code : undefined;
+}
 
 export default async function BookServicePage({
   params,
@@ -173,6 +180,9 @@ export default async function BookServicePage({
         />
       ) : (
       <BookingWidget
+        // A loyalty reward code from its "book with this code" link (src/app/api/loyalty/use).
+        // Only while it can still be used, so an old cookie never shows an error.
+        initialDiscountCode={await usableVoucherCode(business.id)}
         businessSlug={business.slug}
         service={{
           id: service.id,

@@ -10,6 +10,8 @@ import { loyaltyCardStrings, firstName } from "@/lib/loyalty-card-strings";
 import { siteSerif } from "@/lib/site-fonts";
 import { routing } from "@/i18n/routing";
 import { LoyaltyMemberCard, type MemberCardData } from "@/components/loyalty-member-card";
+import { salonDay } from "@/lib/campaign-offer";
+import { voucherLink } from "@/lib/loyalty-voucher";
 
 type Params = Promise<{ locale: string; token: string }>;
 
@@ -47,11 +49,12 @@ export default async function LoyaltyCardPage({ params }: { params: Params }) {
     where: { id: found.id },
     include: {
       business: {
-        select: { id: true, ownerId: true, name: true, slug: true, logoUrl: true, city: true, phone: true, loyaltyProgram: true },
+        select: { id: true, ownerId: true, name: true, slug: true, logoUrl: true, city: true, phone: true, timezone: true, loyaltyProgram: true },
       },
       scans: { select: { createdAt: true }, orderBy: { createdAt: "desc" }, take: 30 },
       rewards: { select: { createdAt: true }, orderBy: { createdAt: "desc" }, take: 30 },
       referrals: { select: { friendName: true, status: true, createdAt: true, rewardedAt: true }, orderBy: { createdAt: "desc" } },
+      vouchers: { orderBy: { createdAt: "desc" }, take: 10 },
     },
   }))!;
   const code = await ensureReferralCode(card);
@@ -89,6 +92,29 @@ export default async function LoyaltyCardPage({ params }: { params: Params }) {
     color: { dark: "#2a1830", light: "#ffffff" },
   });
 
+  // A code counts as used while the booking that took it still stands.
+  const holders = await prisma.booking.findMany({
+    where: { id: { in: card.vouchers.map((v) => v.bookingId).filter((id): id is string => !!id) } },
+    select: { id: true, status: true },
+  });
+  const standing = new Set(holders.filter((b) => b.status !== "CANCELLED" && b.status !== "NO_SHOW").map((b) => b.id));
+  const now = new Date();
+  const tz = card.business.timezone;
+  const vouchers: MemberCardData["vouchers"] = card.vouchers.map((v) => {
+    const used = !!v.bookingId && standing.has(v.bookingId);
+    return {
+      code: v.code,
+      percent: v.percent,
+      expiresDay: salonDay(v.expiresAt, tz),
+      bookUrl: voucherLink(v.code, locale),
+      status: used ? "used" : v.expiresAt <= now ? "expired" : "active",
+      giftedTo: v.giftedToEmail,
+      // First names only — this page is open to whoever holds the QR.
+      usedBy: used && v.usedByEmail !== card.customerEmail.toLowerCase() ? firstName(v.usedByName ?? "") : null,
+      usedDay: used && v.usedAt ? salonDay(v.usedAt, tz) : null,
+    };
+  });
+
   const data: MemberCardData = {
     token: card.token,
     qr,
@@ -108,6 +134,7 @@ export default async function LoyaltyCardPage({ params }: { params: Params }) {
     // First names only — this page is open to whoever holds the QR.
     friends: card.referrals.map((r) => ({ name: firstName(r.friendName), rewarded: r.status === "REWARDED" })),
     history,
+    vouchers,
   };
 
   return (

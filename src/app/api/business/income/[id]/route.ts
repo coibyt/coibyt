@@ -5,6 +5,7 @@ import { prisma } from "@/lib/prisma";
 import { Prisma } from "@prisma/client";
 import { canSee, incomeAccess, reportJson, reportWithPhotos } from "@/lib/income";
 import type { IncomeAmounts } from "@/lib/income-math";
+import { stampVisitFromReport, unstampVisit } from "@/lib/loyalty-visit";
 
 const patchSchema = z.discriminatedUnion("action", [
   z.object({ action: z.literal("approve") }),
@@ -73,6 +74,9 @@ export async function PATCH(req: Request, { params }: { params: Promise<{ id: st
           ? { status: "REJECTED", ownerNote: a.note, rejectedAt: new Date(), approvedAt: null, approvedById: null }
           : { status: "PENDING", approvedAt: null, approvedById: null },
   });
+  // The visit's loyalty ticket follows the approval (owner, 2026-12-21).
+  if (a.action === "approve") await stampVisitFromReport(id);
+  else await unstampVisit(id);
   const full = await reportWithPhotos(id);
   return NextResponse.json({ report: reportJson(full!) });
 }
