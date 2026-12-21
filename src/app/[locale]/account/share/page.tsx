@@ -4,7 +4,8 @@ import { prisma } from "@/lib/prisma";
 import { SITE_URL } from "@/lib/email/ui";
 import { formatMoney } from "@/lib/money";
 import { friendChoices, splitFor, MAX_RENAMES } from "@/lib/share/config";
-import { activeShare, ensureShareCode, findGift, shareBalance, shortName } from "@/lib/share/server";
+import { activeShare, ensureShareCode, findGift, loadShareTexts, shareBalance, shortName } from "@/lib/share/server";
+import { textsFor } from "@/lib/share/texts";
 import { shareStrings } from "@/lib/share/strings";
 import { ShareKit, type ShareKitData } from "@/components/share/share-kit";
 
@@ -92,6 +93,7 @@ export default async function MySharePage({ params, searchParams }: { params: Pr
     history: history.map((h) => ({ id: h.id, kind: h.kind, amount: (h.amountCents > 0 ? "+" : "−") + money(Math.abs(h.amountCents)), date: day.format(h.createdAt) })),
     gifts: gifts.map((g) => ({ id: g.id, code: g.code, amount: money(g.amountCents), toName: g.toName ?? "", state: g.cancelledAt ? "BACK" : liveGifts.has(g.id) ? "OPEN" : "USED" })),
     salons: salons.length > 1 ? salons.map((x) => ({ id: x.id, name: x.name })) : [],
+    texts: textsFor(await loadShareTexts(current), locale),
   };
   return <ShareKit data={data} />;
 }

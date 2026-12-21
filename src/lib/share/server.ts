@@ -4,6 +4,7 @@ import { businessWebsiteTier } from "@/lib/website-plan";
 import { emailKey } from "@/lib/wheel/server";
 import { MAX_RENAMES, OLD_CODE_DAYS, SETTLE_AFTER_HOURS, cleanShare, codeProblem, normalizeCode, splitFor, type ShareSettings } from "@/lib/share/config";
 import { sendShareMail } from "@/lib/share/mail";
+import { cleanTexts, type ShareTexts } from "@/lib/share/texts";
 
 /** Share with friends, server side. See config.ts for the idea. Every amount is in the salon's
  * money, in cents; points never leave the salon. */
@@ -13,6 +14,26 @@ const random = (n: number) => Array.from({ length: n }, () => ABC[randomInt(ABC.
 
 export async function loadShare(businessId: string): Promise<ShareSettings> {
   return cleanShare(await prisma.shareProgram.findUnique({ where: { businessId } }));
+}
+
+/** The salon's own words for what clients send to friends. Kept with the platform settings, one row per salon. */
+const textsKey = (businessId: string) => `shareTexts:${businessId}`;
+
+export async function loadShareTexts(businessId: string): Promise<ShareTexts> {
+  const row = await prisma.platformSetting.findUnique({ where: { key: textsKey(businessId) } });
+  try {
+    return row ? cleanTexts(JSON.parse(row.value)) : {};
+  } catch {
+    return {};
+  }
+}
+
+export async function saveShareTexts(businessId: string, raw: unknown): Promise<ShareTexts> {
+  const texts = cleanTexts(raw);
+  const key = textsKey(businessId);
+  if (!Object.keys(texts).length) await prisma.platformSetting.deleteMany({ where: { key } });
+  else await prisma.platformSetting.upsert({ where: { key }, update: { value: JSON.stringify(texts) }, create: { key, value: JSON.stringify(texts) } });
+  return texts;
 }
 
 /** The settings while customers can use them: switched on, a Pro salon, not a template demo. */

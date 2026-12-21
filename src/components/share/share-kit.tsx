@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { Check, Copy, Download, Gift, Link2, Mail, MessageCircle, Share2 } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { shareStrings, type PostVars } from "@/lib/share/strings";
+import { fillText, type TextKind } from "@/lib/share/texts";
 
 export type ShareKitData = {
   locale: string;
@@ -32,6 +33,8 @@ export type ShareKitData = {
   history: { id: string; kind: string; amount: string; date: string }[];
   gifts: { id: string; code: string; amount: string; toName: string; state: "OPEN" | "USED" | "BACK" }[];
   salons: { id: string; name: string }[];
+  /** What clients send, in this language: the salon's own words or VaraaAi's. */
+  texts: Record<TextKind, string>;
 };
 
 const CARD = "rounded-3xl bg-white p-5 shadow-card ring-1 ring-ink-100 sm:p-6";
@@ -80,7 +83,8 @@ export function ShareKit({ data: d }: { data: ShareKitData }) {
     video: service?.video ?? null,
     me: d.me,
   };
-  const generated = kind === "long" ? s.postLong(vars) : kind === "video" && vars.video ? s.postVideo(vars) : s.postShort(vars);
+  const fill = (k: TextKind) => fillText(d.texts[k], vars);
+  const generated = fill(kind === "long" ? "long" : kind === "video" && vars.video ? "video" : "short");
   const [edited, setEdited] = useState<Record<string, string>>({});
   const postKey = `${serviceId}:${kind}`;
   const text = edited[postKey] ?? generated;
@@ -119,8 +123,8 @@ export function ShareKit({ data: d }: { data: ShareKitData }) {
     () => [
       { key: "fb", label: "Facebook", href: `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(vars.link)}` },
       { key: "wa", label: "WhatsApp", href: `https://wa.me/?text=${encodeURIComponent(text)}` },
-      { key: "mail", label: s.email, href: `mailto:?subject=${encodeURIComponent(s.mailSubject(vars))}&body=${encodeURIComponent(s.mailBody(vars))}` },
-      { key: "sms", label: s.sms, href: `sms:?&body=${encodeURIComponent(s.smsText(vars))}` },
+      { key: "mail", label: s.email, href: `mailto:?subject=${encodeURIComponent(fill("mailSubject"))}&body=${encodeURIComponent(fill("mail"))}` },
+      { key: "sms", label: s.sms, href: `sms:?&body=${encodeURIComponent(fill("sms"))}` },
     ],
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [text, vars.link, d.locale]

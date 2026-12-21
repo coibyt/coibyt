@@ -2,10 +2,12 @@ import { redirect } from "@/i18n/navigation";
 import { ProLock } from "@/components/pro-lock";
 import { ReadOnlyBanner } from "@/components/read-only-banner";
 import { ShareSettingsForm } from "@/components/share/share-settings";
+import { ShareTextsEditor } from "@/components/share/share-texts-editor";
+import { SITE_URL } from "@/lib/email/ui";
 import { requireOwnerOrReadOnlyViewer } from "@/lib/current-business";
 import { formatMoney } from "@/lib/money";
 import { prisma } from "@/lib/prisma";
-import { loadShare, settleShareRewards, shareBalance, shortName } from "@/lib/share/server";
+import { loadShare, loadShareTexts, settleShareRewards, shareBalance, shortName } from "@/lib/share/server";
 import { shareStrings } from "@/lib/share/strings";
 import { businessWebsiteTier } from "@/lib/website-plan";
 
@@ -22,14 +24,16 @@ export default async function ShareFriendsPage({ params }: { params: Promise<{ l
   if ((await businessWebsiteTier(owned.businessId)) === "FREE") return <ProLock locale={locale} feature="share" isOwner={owned.isOwner} />;
   const businessId = owned.businessId;
   await settleShareRewards(businessId).catch((err) => console.error("[share] settle", err));
-  const [settings, business, codes, friends, points, gifts, published] = await Promise.all([
+  const [settings, business, codes, friends, points, gifts, published, texts, firstService] = await Promise.all([
     loadShare(businessId),
-    prisma.business.findUniqueOrThrow({ where: { id: businessId }, select: { defaultCurrency: true } }),
+    prisma.business.findUniqueOrThrow({ where: { id: businessId }, select: { defaultCurrency: true, defaultLocale: true, slug: true, name: true, addressLine: true, city: true } }),
     prisma.shareCode.findMany({ where: { businessId }, orderBy: { createdAt: "desc" }, take: 300 }),
     prisma.shareFriend.groupBy({ by: ["shareCodeId"], where: { businessId }, _count: { _all: true } }),
     prisma.sharePoint.groupBy({ by: ["userId", "kind"], where: { businessId }, _sum: { amountCents: true } }),
     prisma.shareGift.count({ where: { businessId, cancelledAt: null } }),
     prisma.business.findUnique({ where: { id: businessId }, select: { landingPage: { select: { published: true } } } }),
+    loadShareTexts(businessId),
+    prisma.service.findFirst({ where: { businessId, active: true, bookingMode: "STAFF" }, orderBy: [{ sortOrder: "asc" }, { createdAt: "asc" }], select: { id: true, name: true, priceCents: true, currency: true } }),
   ]);
   const users = new Map((await prisma.user.findMany({ where: { id: { in: codes.map((c) => c.userId) } }, select: { id: true, name: true, email: true } })).map((u) => [u.id, u]));
   const friendsOf = new Map(friends.map((f) => [f.shareCodeId, f._count._all]));
@@ -62,6 +66,20 @@ export default async function ShareFriendsPage({ params }: { params: Promise<{ l
         </p>
       )}
       <ShareSettingsForm initial={settings} locale={locale} readOnly={!owned.isOwner} />
+      <ShareTextsEditor
+        initial={texts}
+        locale={locale}
+        startLang={business.defaultLocale}
+        readOnly={!owned.isOwner}
+        example={{
+          salon: business.name,
+          address: [business.addressLine, business.city].filter(Boolean).join(", "),
+          percent: settings.friendDefault,
+          code: "ANNA27",
+          linkAll: `${SITE_URL}/site/${business.slug}/booking?r=X7K2M9PQ`,
+          service: firstService ? { name: firstService.name, price: firstService.priceCents > 0 ? formatMoney(firstService.priceCents, firstService.currency, locale) : "", link: `${SITE_URL}/site/${business.slug}/book/${firstService.id}?r=X7K2M9PQ` } : null,
+        }}
+      />
       <section className={CARD}>
         <h2 className="text-lg font-extrabold text-ink-900">{L("Người giới thiệu", "Sharers", "Suosittelijat")}</h2>
         <p className="mt-1 text-sm text-ink-600">
