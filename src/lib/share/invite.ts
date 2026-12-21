@@ -3,6 +3,8 @@ import { prisma } from "@/lib/prisma";
 import { activeShare } from "@/lib/share/server";
 import { splitFor } from "@/lib/share/config";
 import { SERVICE_TAIL } from "@/lib/share/short";
+import { pickMedia } from "@/lib/share/media";
+import { loadShareMedia } from "@/lib/share/media-server";
 
 /** What a friend's invite shows: the salon, the service the sharer picked (if any) and the
  * friend's discount. The sharer's name never shows: the code is all a friend sees of them. */
@@ -16,17 +18,23 @@ export const loadInvite = cache(async (rawKey: string, tail?: string | null) => 
     select: { id: true, slug: true, name: true, city: true, addressLine: true, defaultLocale: true, logoUrl: true, coverUrl: true, status: true, landingPage: { select: { published: true } } },
   });
   if (!business || business.status !== "APPROVED" || !business.landingPage?.published) return null;
-  const [s, service] = await Promise.all([
+  const [s, media, service] = await Promise.all([
     activeShare(business.id),
+    loadShareMedia(business.id),
     tail && new RegExp(`^[a-z0-9]{${SERVICE_TAIL}}$`).test(tail)
       ? prisma.service.findFirst({
           where: { businessId: business.id, active: true, id: { endsWith: tail } },
-          select: { id: true, name: true, priceCents: true, currency: true, durationMin: true, images: { select: { id: true }, orderBy: [{ sortOrder: "asc" }, { id: "asc" }], take: 1 } },
+          select: { id: true, name: true, priceCents: true, currency: true, durationMin: true, videoUrl: true, images: { select: { id: true }, orderBy: [{ sortOrder: "asc" }, { id: "asc" }], take: 1 } },
         })
       : null,
   ]);
+  const picked = pickMedia(media, service?.name);
+  const ownVideo = service?.videoUrl && /\.(mp4|webm)(\?|$)|youtube\.com\/|youtu\.be\//i.test(service.videoUrl) ? service.videoUrl : null;
   return {
     key,
+    // The service's own photo and video win over the salon's picks.
+    image: service?.images[0] ? `/api/service-image/${service.images[0].id}` : picked.image,
+    video: ownVideo ?? picked.video,
     business,
     service,
     // With sharing off the page still leads to booking, just without a discount.

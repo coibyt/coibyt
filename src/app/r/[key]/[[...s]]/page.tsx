@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Clock, Gift, MapPin } from "lucide-react";
+import { Clock, Gift, MapPin, Play } from "lucide-react";
 import { formatMoney } from "@/lib/money";
 import { resolveSiteLocale } from "@/lib/site-page";
-import { serviceImageUrl } from "@/lib/service-images";
+import { youTubeId } from "@/lib/share/media";
 import { SITE_URL } from "@/lib/email/ui";
 import { loadInvite } from "@/lib/share/invite";
 import { ShareLinkCatcher } from "@/components/share/share-link-catcher";
@@ -26,6 +26,7 @@ const WORDS = {
     book: "Varaa aika",
     all: "Katso kaikki palvelut",
     min: "min",
+    film: "Katso video",
     title: (p: number, salon: string) => `${salon}: -${p} % ensikäynnistä`,
     desc: (code: string) => `Ystäväsi kutsu. Varaa ensikäynti linkin kautta, koodi ${code}.`,
     newOnly: "Etu koskee uusia asiakkaita.",
@@ -41,6 +42,7 @@ const WORDS = {
     book: "Book now",
     all: "See all services",
     min: "min",
+    film: "Watch the video",
     title: (p: number, salon: string) => `${salon}: ${p}% off your first visit`,
     desc: (code: string) => `A friend's invite. Book your first visit through the link, code ${code}.`,
     newOnly: "For first-time clients.",
@@ -56,6 +58,7 @@ const WORDS = {
     book: "Đặt lịch",
     all: "Xem tất cả dịch vụ",
     min: "phút",
+    film: "Xem video",
     title: (p: number, salon: string) => `${salon}: giảm ${p}% lần đầu`,
     desc: (code: string) => `Lời mời từ bạn bè. Đặt lịch lần đầu qua link, mã ${code}.`,
     newOnly: "Ưu đãi cho khách lần đầu.",
@@ -97,18 +100,22 @@ export default async function InvitePage(props: Props) {
   const lang = v.rawLocale ? `&locale=${v.rawLocale}` : "";
   const bookHref = service ? `/site/${business.slug}/book/${service.id}?r=${v.key}${lang}` : `/site/${business.slug}/booking?r=${v.key}${lang}`;
   const allHref = `/site/${business.slug}/booking?r=${v.key}${lang}`;
-  const photo = service?.images[0] ? serviceImageUrl(service.images[0].id) : business.coverUrl;
+  const photo = v.image ?? business.coverUrl;
+  // A short clip plays silently in the picture; a YouTube film gets its own button.
+  const clip = v.video && !youTubeId(v.video) ? v.video : null;
+  const film = v.video && youTubeId(v.video) ? `https://www.youtube.com/watch?v=${youTubeId(v.video)}` : null;
   const address = [business.addressLine, business.city].filter(Boolean).join(", ");
 
   return (
     <main className="min-h-screen bg-[#f7f1ee] px-4 py-6 sm:py-12">
       {v.code ? <ShareLinkCatcher businessId={business.id} linkKey={v.key} /> : null}
       <div className="mx-auto max-w-md overflow-hidden rounded-[2rem] bg-white shadow-[0_20px_60px_-20px_rgba(59,29,46,0.35)]">
-        <div className="relative aspect-[4/3] bg-gradient-to-br from-[#3b1d2e] via-[#7a3654] to-[#c0877a]">
+        <div className={`relative ${clip ? "aspect-[4/5]" : "aspect-[4/3]"} bg-gradient-to-br from-[#3b1d2e] via-[#7a3654] to-[#c0877a]`}>
           {photo ? (
             // eslint-disable-next-line @next/next/no-img-element -- the salon's own upload, served by our API
             <img src={photo} alt={service?.name ?? business.name} className="absolute inset-0 h-full w-full object-cover" />
           ) : null}
+          {clip ? <video src={clip} poster={photo ?? undefined} autoPlay muted loop playsInline preload="metadata" className="absolute inset-0 h-full w-full object-cover" aria-hidden /> : null}
           <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-black/0 to-black/10" />
           <div className="absolute left-4 top-4 flex items-center gap-2 rounded-full bg-white/90 px-3 py-1.5 text-xs font-semibold uppercase tracking-wider text-[#7a3654] backdrop-blur">
             <Gift className="h-3.5 w-3.5" aria-hidden /> {w.invite}
@@ -146,6 +153,12 @@ export default async function InvitePage(props: Props) {
               </div>
               {service.priceCents > 0 ? <div className="shrink-0 font-semibold text-ink-900">{formatMoney(service.priceCents, service.currency, v.locale)}</div> : null}
             </div>
+          ) : null}
+
+          {film ? (
+            <a href={film} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2 rounded-full border border-[#c0877a] py-3 text-sm font-semibold text-[#7a3654]">
+              <Play className="h-4 w-4" aria-hidden /> {w.film}
+            </a>
           ) : null}
 
           {v.code ? (

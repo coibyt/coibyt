@@ -3,6 +3,8 @@ import { ProLock } from "@/components/pro-lock";
 import { ReadOnlyBanner } from "@/components/read-only-banner";
 import { ShareSettingsForm } from "@/components/share/share-settings";
 import { ShareTextsEditor } from "@/components/share/share-texts-editor";
+import { ShareMediaEditor } from "@/components/share/share-media-editor";
+import { loadShareMedia } from "@/lib/share/media-server";
 import { SITE_URL } from "@/lib/email/ui";
 import { shareShortLink } from "@/lib/share/short";
 import { requireOwnerOrReadOnlyViewer } from "@/lib/current-business";
@@ -25,7 +27,7 @@ export default async function ShareFriendsPage({ params }: { params: Promise<{ l
   if ((await businessWebsiteTier(owned.businessId)) === "FREE") return <ProLock locale={locale} feature="share" isOwner={owned.isOwner} />;
   const businessId = owned.businessId;
   await settleShareRewards(businessId).catch((err) => console.error("[share] settle", err));
-  const [settings, business, codes, friends, points, gifts, published, texts, firstService] = await Promise.all([
+  const [settings, business, codes, friends, points, gifts, published, texts, firstService, media] = await Promise.all([
     loadShare(businessId),
     prisma.business.findUniqueOrThrow({ where: { id: businessId }, select: { defaultCurrency: true, defaultLocale: true, slug: true, name: true, addressLine: true, city: true } }),
     prisma.shareCode.findMany({ where: { businessId }, orderBy: { createdAt: "desc" }, take: 300 }),
@@ -35,6 +37,7 @@ export default async function ShareFriendsPage({ params }: { params: Promise<{ l
     prisma.business.findUnique({ where: { id: businessId }, select: { landingPage: { select: { published: true } } } }),
     loadShareTexts(businessId),
     prisma.service.findFirst({ where: { businessId, active: true, bookingMode: "STAFF" }, orderBy: [{ sortOrder: "asc" }, { createdAt: "asc" }], select: { id: true, name: true, priceCents: true, currency: true } }),
+    loadShareMedia(businessId),
   ]);
   const users = new Map((await prisma.user.findMany({ where: { id: { in: codes.map((c) => c.userId) } }, select: { id: true, name: true, email: true } })).map((u) => [u.id, u]));
   const friendsOf = new Map(friends.map((f) => [f.shareCodeId, f._count._all]));
@@ -81,6 +84,7 @@ export default async function ShareFriendsPage({ params }: { params: Promise<{ l
           service: firstService ? { name: firstService.name, price: firstService.priceCents > 0 ? formatMoney(firstService.priceCents, firstService.currency, locale) : "", link: shareShortLink(SITE_URL, "X7K2M9PQ", firstService.id) } : null,
         }}
       />
+      <ShareMediaEditor initial={media} locale={locale} readOnly={!owned.isOwner} />
       <section className={CARD}>
         <h2 className="text-lg font-extrabold text-ink-900">{L("Người giới thiệu", "Sharers", "Suosittelijat")}</h2>
         <p className="mt-1 text-sm text-ink-600">

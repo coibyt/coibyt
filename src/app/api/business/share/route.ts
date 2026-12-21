@@ -1,3 +1,4 @@
+import { saveShareMedia } from "@/lib/share/media-server";
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { requireOwnerOnly } from "@/lib/current-business";
@@ -20,7 +21,9 @@ export async function PATCH(req: Request) {
   const owned = await requireOwnerOnly();
   if (!owned) return NextResponse.json({ error: "FORBIDDEN" }, { status: 403 });
   if ((await businessWebsiteTier(owned.businessId)) === "FREE") return NextResponse.json({ error: "PRO_REQUIRED" }, { status: 403 });
-  const body = (await req.json().catch(() => ({}))) as { texts?: unknown };
+  const body = (await req.json().catch(() => ({}))) as { texts?: unknown; media?: unknown };
+  // Each editor sends only its own part.
+  if ("media" in body) return NextResponse.json({ ok: true, media: await saveShareMedia(owned.businessId, body.media) });
   const texts = await saveShareTexts(owned.businessId, body.texts);
   return NextResponse.json({ ok: true, texts });
 }

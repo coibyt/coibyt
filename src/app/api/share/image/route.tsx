@@ -6,6 +6,8 @@ import { activeShare, findShareCode } from "@/lib/share/server";
 import { splitFor } from "@/lib/share/config";
 import { shareStrings } from "@/lib/share/strings";
 import { formatMoney } from "@/lib/money";
+import { pickMedia } from "@/lib/share/media";
+import { loadShareMedia } from "@/lib/share/media-server";
 
 const CARD = {
   fi: { invite: "Ystäväsi kutsu", off: (p: number) => `-${p} %`, offLine: "ensikäynnistäsi", code: "Koodi" },
@@ -13,13 +15,25 @@ const CARD = {
   vi: { invite: "Lời mời từ bạn bè", off: (p: number) => `-${p}%`, offLine: "cho lần đầu đến tiệm", code: "Mã" },
 };
 
-/** The service's first photo, else the salon's cover, as a data URL; only PNG and JPEG, which
- * next/og can draw, and nothing too heavy to send through it. */
-async function photoOf(businessId: string, serviceId?: string): Promise<string | null> {
+/** The service's first photo, else the salon's picture for that kind of service, else its
+ * cover, as a data URL; only PNG and JPEG, which next/og can draw, and nothing too heavy. */
+async function photoOf(businessId: string, service?: { id: string; name: string } | null): Promise<string | null> {
   const ok = (mime: string, size: number) => /^image\/(png|jpe?g)$/.test(mime) && size < 4_000_000;
-  if (serviceId) {
-    const img = await prisma.serviceImage.findFirst({ where: { serviceId }, orderBy: [{ sortOrder: "asc" }, { id: "asc" }], select: { imageData: true, imageMimeType: true } });
-    if (img && ok(img.imageMimeType, img.imageData.length)) return `data:${img.imageMimeType};base64,${Buffer.from(img.imageData).toString("base64")}`;
+  const data = (mime: string, bytes: Uint8Array) => `data:${mime};base64,${Buffer.from(bytes).toString("base64")}`;
+  if (service) {
+    const img = await prisma.serviceImage.findFirst({ where: { serviceId: service.id }, orderBy: [{ sortOrder: "asc" }, { id: "asc" }], select: { imageData: true, imageMimeType: true } });
+    if (img && ok(img.imageMimeType, img.imageData.length)) return data(img.imageMimeType, img.imageData);
+  }
+  const picked = pickMedia(await loadShareMedia(businessId), service?.name).image;
+  if (picked) {
+    try {
+      const res = await fetch(picked, { signal: AbortSignal.timeout(5000) });
+      const mime = (res.headers.get("content-type") ?? "").split(";")[0].trim();
+      const bytes = res.ok ? new Uint8Array(await res.arrayBuffer()) : null;
+      if (bytes && ok(mime, bytes.length)) return data(mime, bytes);
+    } catch {
+      // The salon's website is slow or down: fall back to the cover.
+    }
   }
   const cover = await prisma.businessImage.findUnique({ where: { businessId_kind: { businessId, kind: "COVER" } }, select: { data: true, mimeType: true } });
   return cover && ok(cover.mimeType, cover.data.length) ? `data:${cover.mimeType};base64,${Buffer.from(cover.data).toString("base64")}` : null;
@@ -58,7 +72,7 @@ export async function GET(req: Request) {
   const t = shareStrings(locale);
   const w = CARD[locale as keyof typeof CARD] ?? CARD.en;
   const download = q.get("d") === "1";
-  const photo = await photoOf(business.id, service?.id);
+  const photo = await photoOf(business.id, service);
   const offer = s && code && friend > 0;
   const line = [service?.name, service && service.priceCents > 0 ? formatMoney(service.priceCents, service.currency, locale) : ""].filter(Boolean).join(" · ");
 
