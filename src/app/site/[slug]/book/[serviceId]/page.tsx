@@ -39,7 +39,7 @@ export async function generateMetadata({
   const title = `${service.name} | ${service.business.name}`;
   // A sharer's link shows the picture with the friend's discount and code.
   const image = r && /^[A-Za-z0-9]{4,16}$/.test(r) ? `${SITE_URL}/api/share/image?k=${r}&s=${serviceId}${locale ? `&l=${encodeURIComponent(locale)}` : ""}` : null;
-  return { title, robots: { index: false }, ...(image ? { openGraph: { title, images: [{ url: image, width: 1200, height: 630 }] }, twitter: { card: "summary_large_image", images: [image] } } : {}) };
+  return { title, robots: { index: false }, ...(image ? { openGraph: { title, siteName: service.business.name, images: [{ url: image, width: 1200, height: 630 }] }, twitter: { card: "summary_large_image", images: [image] } } : {}) };
 }
 
 /** Booking inside the salon's own website: the same booking flow as the

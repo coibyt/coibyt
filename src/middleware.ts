@@ -11,9 +11,10 @@ const PREVIEW_BOTS = /facebookexternalhit|facebot|meta-externalagent|zalo|whatsa
 
 // Paths the platform pages never touch: API routes, Next internals, the
 // chrome-less embed/site pages, the /q/ short links printed in QR posters,
-// the /s/ and /c/ short booking links salons send in messages. Files (a dot
+// the /s/ and /c/ short booking links salons send in messages, the /r/ invite links
+// clients send to friends. Files (a dot
 // in the path) are skipped too.
-const SKIP = /^\/(api|trpc|_next|_vercel|embed|site|life(\/|$)|estate(\/|$)|q\/|s\/|c\/)/;
+const SKIP = /^\/(api|trpc|_next|_vercel|embed|site|life(\/|$)|estate(\/|$)|q\/|r\/|s\/|c\/)/;
 
 // VaraaAi Life (docs/LIFE-PLAN.md): restaurants, courts, pet hotels, classes
 // and at-home services, on their own host. Same app, its own pages under

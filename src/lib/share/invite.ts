@@ -1,0 +1,36 @@
+import { cache } from "react";
+import { prisma } from "@/lib/prisma";
+import { activeShare } from "@/lib/share/server";
+import { splitFor } from "@/lib/share/config";
+import { SERVICE_TAIL } from "@/lib/share/short";
+
+/** What a friend's invite shows: the salon, the service the sharer picked (if any) and the
+ * friend's discount. The sharer's name never shows: the code is all a friend sees of them. */
+export const loadInvite = cache(async (rawKey: string, tail?: string | null) => {
+  const key = rawKey.slice(0, 16);
+  if (!/^[A-Za-z0-9]{4,16}$/.test(key)) return null;
+  const row = await prisma.shareCode.findUnique({ where: { linkKey: key }, select: { businessId: true, code: true, sharerPercent: true } });
+  if (!row) return null;
+  const business = await prisma.business.findUnique({
+    where: { id: row.businessId },
+    select: { id: true, slug: true, name: true, city: true, addressLine: true, defaultLocale: true, logoUrl: true, coverUrl: true, status: true, landingPage: { select: { published: true } } },
+  });
+  if (!business || business.status !== "APPROVED" || !business.landingPage?.published) return null;
+  const [s, service] = await Promise.all([
+    activeShare(business.id),
+    tail && new RegExp(`^[a-z0-9]{${SERVICE_TAIL}}$`).test(tail)
+      ? prisma.service.findFirst({
+          where: { businessId: business.id, active: true, id: { endsWith: tail } },
+          select: { id: true, name: true, priceCents: true, currency: true, durationMin: true, images: { select: { id: true }, orderBy: [{ sortOrder: "asc" }, { id: "asc" }], take: 1 } },
+        })
+      : null,
+  ]);
+  return {
+    key,
+    business,
+    service,
+    // With sharing off the page still leads to booking, just without a discount.
+    friend: s ? splitFor(s, row.sharerPercent == null ? null : s.totalPercent - row.sharerPercent).friend : 0,
+    code: s ? row.code : "",
+  };
+});

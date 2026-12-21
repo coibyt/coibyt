@@ -2,6 +2,7 @@ import { auth } from "@/auth";
 import { redirect } from "@/i18n/navigation";
 import { prisma } from "@/lib/prisma";
 import { SITE_URL } from "@/lib/email/ui";
+import { shareShortLink } from "@/lib/share/short";
 import { formatMoney } from "@/lib/money";
 import { friendChoices, splitFor, MAX_RENAMES } from "@/lib/share/config";
 import { activeShare, ensureShareCode, findGift, loadShareTexts, shareBalance, shortName } from "@/lib/share/server";
@@ -82,9 +83,9 @@ export default async function MySharePage({ params, searchParams }: { params: Pr
     friend: split.friend,
     choices: settings.allowSplit ? friendChoices(settings) : [],
     repeatPercent: settings.repeatPercent,
-    bookingLink: `${SITE_URL}/site/${business.slug}/booking?r=${code.linkKey}${lang}`,
+    bookingLink: shareShortLink(SITE_URL, code.linkKey, null, lang.slice(8)),
     salonLink: `${SITE_URL}/site/${business.slug}/booking${lang ? `?${lang.slice(1)}` : ""}`,
-    services: services.map((x) => ({ id: x.id, name: x.name, price: x.priceCents > 0 ? formatMoney(x.priceCents, x.currency, locale) : "", video: x.videoUrl, link: `${SITE_URL}/site/${business.slug}/book/${x.id}?r=${code.linkKey}${lang}` })),
+    services: services.map((x) => ({ id: x.id, name: x.name, price: x.priceCents > 0 ? formatMoney(x.priceCents, x.currency, locale) : "", video: x.videoUrl, link: shareShortLink(SITE_URL, code.linkKey, x.id, lang.slice(8)) })),
     imageBase: `${SITE_URL}/api/share/image?k=${code.linkKey}&l=${locale}`,
     balance: money(Math.max(0, balance)),
     currency: business.defaultCurrency,

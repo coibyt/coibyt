@@ -4,6 +4,7 @@ import { ReadOnlyBanner } from "@/components/read-only-banner";
 import { ShareSettingsForm } from "@/components/share/share-settings";
 import { ShareTextsEditor } from "@/components/share/share-texts-editor";
 import { SITE_URL } from "@/lib/email/ui";
+import { shareShortLink } from "@/lib/share/short";
 import { requireOwnerOrReadOnlyViewer } from "@/lib/current-business";
 import { formatMoney } from "@/lib/money";
 import { prisma } from "@/lib/prisma";
@@ -76,8 +77,8 @@ export default async function ShareFriendsPage({ params }: { params: Promise<{ l
           address: [business.addressLine, business.city].filter(Boolean).join(", "),
           percent: settings.friendDefault,
           code: "ANNA27",
-          linkAll: `${SITE_URL}/site/${business.slug}/booking?r=X7K2M9PQ`,
-          service: firstService ? { name: firstService.name, price: firstService.priceCents > 0 ? formatMoney(firstService.priceCents, firstService.currency, locale) : "", link: `${SITE_URL}/site/${business.slug}/book/${firstService.id}?r=X7K2M9PQ` } : null,
+          linkAll: shareShortLink(SITE_URL, "X7K2M9PQ"),
+          service: firstService ? { name: firstService.name, price: firstService.priceCents > 0 ? formatMoney(firstService.priceCents, firstService.currency, locale) : "", link: shareShortLink(SITE_URL, "X7K2M9PQ", firstService.id) } : null,
         }}
       />
       <section className={CARD}>

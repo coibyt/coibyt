@@ -5,15 +5,15 @@ export type PostVars = { salon: string; service: string; price: string; address:
 const vi = {
   // Ready posts: the customer copies, edits if they like, and posts.
   postShort: (v: PostVars) =>
-    `Mình hay làm ${v.service} ở ${v.salon} và rất thích. Bạn nào đến lần đầu, đặt qua link này được giảm ${v.percent}% (mã ${v.code}):\n${v.link}\n\nMình được tặng điểm khi bạn đặt qua link này.`,
+    `✨ ${v.salon} – mình rất thích!\nMình hay làm ${v.service} ở đây.\n\n🎁 Bạn được giảm ${v.percent}% lần đầu\nMã: ${v.code}\n👉 ${v.link}\n\n(Mình được tặng điểm khi bạn đặt qua link này.)`,
   postLong: (v: PostVars) =>
-    `Giới thiệu với mọi người ${v.salon}, nơi mình tin tưởng làm ${v.service}.\n\n✨ ${v.service}: ${v.price}\n📍 ${v.address}\n\nLàm kỹ, nhân viên dễ thương, đặt lịch online chỉ một phút.\n🎁 Lần đầu đến tiệm: bấm link hoặc nhập mã ${v.code} để được giảm ${v.percent}%.\n${v.link}\n\n(Ưu đãi cho khách lần đầu. Mình được tặng điểm khi bạn đặt qua link này.)`,
+    `Giới thiệu tiệm quen của mình: ${v.salon} ✨\n\n💖 ${v.service} – ${v.price}\n📍 ${v.address}\n\nLàm kỹ, nhân viên dễ thương, đặt lịch online một phút là xong.\n\n🎁 Lần đầu giảm ${v.percent}% với mã ${v.code}\n👉 ${v.link}\n\n(Ưu đãi cho khách lần đầu. Mình được tặng điểm khi bạn đặt qua link này.)`,
   postVideo: (v: PostVars) =>
-    `Xem ${v.service} ở ${v.salon} nè 👇\n${v.video ?? v.link}\n\nThích thì đặt lịch ở đây, lần đầu giảm ${v.percent}% với mã ${v.code}:\n${v.link}\n\n(Mình được tặng điểm khi bạn đặt qua link này.)`,
-  mailSubject: (v: PostVars) => `Tặng bạn mã giảm ${v.percent}% ở ${v.salon}`,
+    `🎬 Xem ${v.service} ở ${v.salon} nè\n${v.video ?? v.link}\n\n🎁 Lần đầu giảm ${v.percent}% với mã ${v.code}\n👉 ${v.link}\n\n(Mình được tặng điểm khi bạn đặt qua link này.)`,
+  mailSubject: (v: PostVars) => `🎁 Tặng bạn ưu đãi ${v.percent}% ở ${v.salon}`,
   mailBody: (v: PostVars) =>
-    `Chào bạn,\n\nMình hay làm ${v.service} ở ${v.salon} và nghĩ bạn sẽ thích. Lần đầu đến, bạn đặt qua link này sẽ được giảm ${v.percent}% (mã ${v.code}):\n${v.link}\n\nMình cũng được tặng điểm khi bạn đặt qua link này.\n\n${v.me}`,
-  smsText: (v: PostVars) => `${v.salon}: lần đầu đặt qua link này bạn được giảm ${v.percent}% (mã ${v.code}) ${v.link}`,
+    `Chào bạn,\n\nMình hay làm ${v.service} ở ${v.salon} và nghĩ bạn sẽ thích.\n\n🎁 Lần đầu bạn được giảm ${v.percent}%\nMã: ${v.code}\n👉 Đặt lịch: ${v.link}\n\nMình cũng được tặng điểm khi bạn đặt qua link này.\n\n${v.me}`,
+  smsText: (v: PostVars) => `${v.salon}: giảm ${v.percent}% lần đầu, mã ${v.code} 👉 ${v.link}`,
   imageLine: (p: number, code: string) => `Giảm ${p}% với mã ${code}`,
   imageSub: "Ưu đãi cho khách lần đầu",
 
@@ -93,13 +93,13 @@ const vi = {
 type Strings = typeof vi;
 
 const en: Strings = {
-  postShort: (v) => `I get my ${v.service} at ${v.salon} and love it. First visit? Book through this link for ${v.percent}% off (code ${v.code}):\n${v.link}\n\nI get points when you book through my link.`,
+  postShort: (v) => `✨ ${v.salon} – I love it!\nThis is where I get my ${v.service}.\n\n🎁 ${v.percent}% off your first visit\nCode: ${v.code}\n👉 ${v.link}\n\n(I get points when you book through my link.)`,
   postLong: (v) =>
-    `Let me introduce ${v.salon}, where I trust them with my ${v.service}.\n\n✨ ${v.service}: ${v.price}\n📍 ${v.address}\n\nCareful work, lovely staff, and booking online takes a minute.\n🎁 First visit: use the link or the code ${v.code} for ${v.percent}% off.\n${v.link}\n\n(For first-time clients. I get points when you book through my link.)`,
-  postVideo: (v) => `Have a look at ${v.service} at ${v.salon} 👇\n${v.video ?? v.link}\n\nLike it? Book here, ${v.percent}% off your first visit with the code ${v.code}:\n${v.link}\n\n(I get points when you book through my link.)`,
-  mailSubject: (v) => `${v.percent}% off at ${v.salon}, from me`,
-  mailBody: (v) => `Hi,\n\nI get my ${v.service} at ${v.salon} and thought you'd like it. Book your first visit through this link and you get ${v.percent}% off (code ${v.code}):\n${v.link}\n\nI get points too when you book through my link.\n\n${v.me}`,
-  smsText: (v) => `${v.salon}: ${v.percent}% off your first visit with this link (code ${v.code}) ${v.link}`,
+    `My favourite salon: ${v.salon} ✨\n\n💖 ${v.service} – ${v.price}\n📍 ${v.address}\n\nCareful work, lovely staff, and booking online takes a minute.\n\n🎁 ${v.percent}% off your first visit with the code ${v.code}\n👉 ${v.link}\n\n(For first-time clients. I get points when you book through my link.)`,
+  postVideo: (v) => `🎬 Have a look: ${v.service} at ${v.salon}\n${v.video ?? v.link}\n\n🎁 ${v.percent}% off your first visit with the code ${v.code}\n👉 ${v.link}\n\n(I get points when you book through my link.)`,
+  mailSubject: (v) => `🎁 A gift for you: ${v.percent}% off at ${v.salon}`,
+  mailBody: (v) => `Hi,\n\nI get my ${v.service} at ${v.salon} and thought you'd like it.\n\n🎁 ${v.percent}% off your first visit\nCode: ${v.code}\n👉 Book here: ${v.link}\n\nI get points too when you book through my link.\n\n${v.me}`,
+  smsText: (v) => `${v.salon}: ${v.percent}% off your first visit, code ${v.code} 👉 ${v.link}`,
   imageLine: (p, code) => `${p}% off with code ${code}`,
   imageSub: "For first-time clients",
   title: "Share with friends",
@@ -171,13 +171,13 @@ const en: Strings = {
 };
 
 const fi: Strings = {
-  postShort: (v) => `Käyn salongissa ${v.salon} (${v.service}) ja tykkään kovasti. Ensikäynnillä saat tämän linkin kautta ${v.percent} % alennuksen (koodi ${v.code}):\n${v.link}\n\nSaan pisteitä, kun varaat linkkini kautta.`,
+  postShort: (v) => `✨ ${v.salon} – suosittelen!\n${v.service} onnistuu siellä aina.\n\n🎁 Sinulle -${v.percent} % ensikäynnistä\nKoodi: ${v.code}\n👉 ${v.link}\n\n(Saan pisteitä, kun varaat linkkini kautta.)`,
   postLong: (v) =>
-    `Suosittelen salonkia ${v.salon}: ${v.service} onnistuu siellä aina.\n\n✨ ${v.service}: ${v.price}\n📍 ${v.address}\n\nHuolellista työtä, ihana henkilökunta ja nettivaraus käy minuutissa.\n🎁 Ensikäynti: käytä linkkiä tai koodia ${v.code}, niin saat ${v.percent} % alennuksen.\n${v.link}\n\n(Uusille asiakkaille. Saan pisteitä, kun varaat linkkini kautta.)`,
-  postVideo: (v) => `Katso ${v.service} – ${v.salon} 👇\n${v.video ?? v.link}\n\nVaraa tästä, ensikäynnillä ${v.percent} % alennus koodilla ${v.code}:\n${v.link}\n\n(Saan pisteitä, kun varaat linkkini kautta.)`,
-  mailSubject: (v) => `${v.percent} % alennus – ${v.salon}`,
-  mailBody: (v) => `Hei,\n\nKäyn salongissa ${v.salon} (${v.service}) ja ajattelin, että tykkäisit. Kun varaat ensikäyntisi tämän linkin kautta, saat ${v.percent} % alennuksen (koodi ${v.code}):\n${v.link}\n\nSaan itsekin pisteitä, kun varaat linkkini kautta.\n\n${v.me}`,
-  smsText: (v) => `${v.salon}: ensikäynnillä ${v.percent} % alennus tällä linkillä (koodi ${v.code}) ${v.link}`,
+    `Löysin luottosalongin: ${v.salon} ✨\n\n💖 ${v.service} – ${v.price}\n📍 ${v.address}\n\nHuolellista työtä, ihana henkilökunta ja varaus käy minuutissa.\n\n🎁 Ensikäynti -${v.percent} % koodilla ${v.code}\n👉 ${v.link}\n\n(Uusille asiakkaille. Saan pisteitä, kun varaat linkkini kautta.)`,
+  postVideo: (v) => `🎬 Katso: ${v.service} – ${v.salon}\n${v.video ?? v.link}\n\n🎁 Ensikäynti -${v.percent} % koodilla ${v.code}\n👉 ${v.link}\n\n(Saan pisteitä, kun varaat linkkini kautta.)`,
+  mailSubject: (v) => `🎁 Lahja sinulle: -${v.percent} % – ${v.salon}`,
+  mailBody: (v) => `Hei!\n\nKäyn salongissa ${v.salon} (${v.service}) ja ajattelin, että tykkäisit.\n\n🎁 Saat -${v.percent} % ensikäynnistäsi\nKoodi: ${v.code}\n👉 Varaa tästä: ${v.link}\n\nSaan itsekin pisteitä, kun varaat linkkini kautta.\n\n${v.me}`,
+  smsText: (v) => `${v.salon}: -${v.percent} % ensikäynnistä koodilla ${v.code} 👉 ${v.link}`,
   imageLine: (p, code) => `-${p} % koodilla ${code}`,
   imageSub: "Uusille asiakkaille",
   title: "Suosittele ystävälle",

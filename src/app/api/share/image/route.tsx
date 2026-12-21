@@ -5,9 +5,29 @@ import { prisma } from "@/lib/prisma";
 import { activeShare, findShareCode } from "@/lib/share/server";
 import { splitFor } from "@/lib/share/config";
 import { shareStrings } from "@/lib/share/strings";
+import { formatMoney } from "@/lib/money";
 
-/** The picture a sharer's link shows on Facebook, Zalo and WhatsApp (and the one they can
- * download for Instagram): the salon, the service and the friend's discount with the code.
+const CARD = {
+  fi: { invite: "Ystäväsi kutsu", off: (p: number) => `-${p} %`, offLine: "ensikäynnistäsi", code: "Koodi" },
+  en: { invite: "A friend's invite", off: (p: number) => `${p}% off`, offLine: "your first visit", code: "Code" },
+  vi: { invite: "Lời mời từ bạn bè", off: (p: number) => `-${p}%`, offLine: "cho lần đầu đến tiệm", code: "Mã" },
+};
+
+/** The service's first photo, else the salon's cover, as a data URL; only PNG and JPEG, which
+ * next/og can draw, and nothing too heavy to send through it. */
+async function photoOf(businessId: string, serviceId?: string): Promise<string | null> {
+  const ok = (mime: string, size: number) => /^image\/(png|jpe?g)$/.test(mime) && size < 4_000_000;
+  if (serviceId) {
+    const img = await prisma.serviceImage.findFirst({ where: { serviceId }, orderBy: [{ sortOrder: "asc" }, { id: "asc" }], select: { imageData: true, imageMimeType: true } });
+    if (img && ok(img.imageMimeType, img.imageData.length)) return `data:${img.imageMimeType};base64,${Buffer.from(img.imageData).toString("base64")}`;
+  }
+  const cover = await prisma.businessImage.findUnique({ where: { businessId_kind: { businessId, kind: "COVER" } }, select: { data: true, mimeType: true } });
+  return cover && ok(cover.mimeType, cover.data.length) ? `data:${cover.mimeType};base64,${Buffer.from(cover.data).toString("base64")}` : null;
+}
+
+/** The picture a sharer's link shows on Facebook, Zalo, WhatsApp and Telegram (and the one they
+ * can download for Instagram): a photo of the service or the salon beside the friend's discount
+ * and the code.
  * ?k=<linkKey>&s=<serviceId>&l=<locale> */
 const FONT = "Be Vietnam Pro";
 let fonts: Promise<{ name: string; data: Buffer; weight: 400 | 700; style: "normal" }[]> | null = null;
@@ -33,25 +53,45 @@ export async function GET(req: Request) {
   const s = await activeShare(business.id);
   const code = (await findShareCode(business.id, row.code)) ? row.code : "";
   const friend = s ? splitFor(s, row.sharerPercent == null ? null : s.totalPercent - row.sharerPercent).friend : 0;
-  const service = q.get("s") ? await prisma.service.findFirst({ where: { id: q.get("s")!, businessId: business.id, active: true }, select: { name: true } }) : null;
+  const service = q.get("s") ? await prisma.service.findFirst({ where: { id: q.get("s")!, businessId: business.id, active: true }, select: { id: true, name: true, priceCents: true, currency: true } }) : null;
   const locale = ["vi", "en", "fi"].includes(q.get("l") ?? "") ? q.get("l")! : business.defaultLocale;
   const t = shareStrings(locale);
+  const w = CARD[locale as keyof typeof CARD] ?? CARD.en;
   const download = q.get("d") === "1";
+  const photo = await photoOf(business.id, service?.id);
+  const offer = s && code && friend > 0;
+  const line = [service?.name, service && service.priceCents > 0 ? formatMoney(service.priceCents, service.currency, locale) : ""].filter(Boolean).join(" · ");
 
   const image = new ImageResponse(
     (
-      <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between", padding: 64, fontFamily: FONT, color: "#fff", background: "linear-gradient(135deg, #3b1d2e 0%, #7a3654 55%, #c0877a 100%)" }}>
-        <div style={{ display: "flex", flexDirection: "column" }}>
-          <div style={{ fontSize: 30, letterSpacing: 6, textTransform: "uppercase", color: "#f3d9a4" }}>{business.name}</div>
-          <div style={{ marginTop: 18, fontSize: service ? 72 : 64, fontWeight: 700, lineHeight: 1.1, maxWidth: 1000 }}>{service?.name ?? business.city ?? business.name}</div>
-        </div>
-        <div style={{ display: "flex", flexDirection: "column" }}>
-          {s && code ? (
-            <div style={{ display: "flex", alignSelf: "flex-start", borderRadius: 999, background: "#f3d9a4", color: "#3b1d2e", padding: "18px 36px", fontSize: 48, fontWeight: 700 }}>{t.imageLine(friend, code)}</div>
-          ) : null}
-          <div style={{ marginTop: 20, display: "flex", justifyContent: "space-between", fontSize: 28, opacity: 0.9 }}>
-            <span>{s && code ? t.imageSub : ""}</span>
-            <span>varaaai.com</span>
+      <div style={{ width: "100%", height: "100%", display: "flex", fontFamily: FONT, color: "#fff", background: "#3b1d2e" }}>
+        {photo ? (
+          // eslint-disable-next-line @next/next/no-img-element -- drawn by next/og, not the browser
+          <img src={photo} width={520} height={630} style={{ width: 520, height: 630, objectFit: "cover" }} alt="" />
+        ) : null}
+        <div style={{ flex: 1, display: "flex", flexDirection: "column", justifyContent: "space-between", padding: "56px 56px 48px", background: "linear-gradient(150deg, #3b1d2e 0%, #6e2f4c 60%, #a8606a 100%)" }}>
+          <div style={{ display: "flex", flexDirection: "column" }}>
+            <div style={{ fontSize: 26, letterSpacing: 5, textTransform: "uppercase", color: "#f3d9a4" }}>{business.name}</div>
+            <div style={{ marginTop: 10, fontSize: 26, opacity: 0.85 }}>{offer ? w.invite : (business.city ?? "")}</div>
+          </div>
+          {offer ? (
+            <div style={{ display: "flex", flexDirection: "column" }}>
+              <div style={{ fontSize: photo ? 150 : 170, fontWeight: 700, lineHeight: 1, color: "#f3d9a4" }}>{w.off(friend)}</div>
+              <div style={{ marginTop: 8, fontSize: 36 }}>{w.offLine}</div>
+            </div>
+          ) : (
+            <div style={{ fontSize: 64, fontWeight: 700, lineHeight: 1.1 }}>{service?.name ?? business.name}</div>
+          )}
+          <div style={{ display: "flex", flexDirection: "column" }}>
+            {offer && line ? <div style={{ fontSize: 30, marginBottom: 18, opacity: 0.95 }}>{line}</div> : null}
+            <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
+              {offer ? (
+                <div style={{ display: "flex", borderRadius: 999, border: "3px dashed #f3d9a4", padding: "10px 26px", fontSize: 34, fontWeight: 700, letterSpacing: 4 }}>{`${w.code} ${code}`}</div>
+              ) : (
+                <div style={{ display: "flex", fontSize: 28 }}>{t.imageSub}</div>
+              )}
+              <div style={{ display: "flex", fontSize: 22, opacity: 0.7 }}>varaaai.com</div>
+            </div>
           </div>
         </div>
       </div>
