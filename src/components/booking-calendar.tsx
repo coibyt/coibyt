@@ -3302,7 +3302,7 @@ export function BookingCalendar({
               )}
               {!!activeBooking.campaignDiscountCents && (
                 <p className="text-sm font-medium text-teal-600">
-                  {locale === "vi" ? "Đã giảm theo ưu đãi trong email" : locale === "fi" ? "Sähköpostiedun alennus vähennetty" : "Email offer already taken off"}: −
+                  {locale === "vi" ? "Đã giảm theo ưu đãi (email / thẻ thành viên)" : locale === "fi" ? "Etu vähennetty (sähköposti / kanta-asiakaskortti)" : "Offer already taken off (email / loyalty card)"}: −
                   {formatMoney(activeBooking.campaignDiscountCents, activeBooking.currency, locale)}
                 </p>
               )}

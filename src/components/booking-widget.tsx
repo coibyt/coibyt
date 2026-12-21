@@ -496,6 +496,10 @@ export function BookingWidget({
                   : locale === "fi" ? "Täytä kaikki tietosi." : "Please fill in all your details."
                 : data.error === "SHARE_NOT_NEW" || data.error === "SHARE_OWN_CODE"
                   ? data.error === "SHARE_NOT_NEW" ? S.notNew : S.ownCode
+                : data.error === "VOUCHER_TAKEN"
+                  ? locale === "vi"
+                    ? "Mã ưu đãi này vừa được dùng cho một lịch hẹn khác."
+                    : locale === "fi" ? "Tämä etukoodi käytettiin juuri toiseen varaukseen." : "This reward code was just used for another booking."
                 : data.error === "DEMO_SALON"
                   ? locale === "vi"
                     ? "Đây là tiệm mẫu để xem thử website, chưa nhận đặt lịch thật."

@@ -1,4 +1,4 @@
-import { C, buttonRow, emailLayout, esc, headingFont, notice, para } from "@/lib/email/ui";
+import { C, buttonRow, codeTicket, emailLayout, esc, headingFont, notice, para } from "@/lib/email/ui";
 import { givenName } from "@/lib/given-name";
 import { REFERRAL_TICKETS } from "@/lib/loyalty-referral-constants";
 
@@ -19,6 +19,14 @@ const T = {
     introScan: (b: string) => `Cảm ơn bạn đã ghé ${b}. Nhân viên vừa quét thẻ của bạn thành công và cộng thêm 1 vé.`,
     introReferral: (f: string, b: string, t: number) =>
       `Cảm ơn bạn đã giới thiệu ${f} đến ${b}. Bạn của bạn vừa hoàn thành dịch vụ, nên thẻ của bạn được cộng thêm ${t} vé.`,
+    introVisit: (b: string) => `Cảm ơn bạn đã ghé ${b}. Lần hẹn của bạn đã hoàn tất và thẻ được cộng thêm 1 vé.`,
+    codeTitle: (pct: number) => `Mã giảm ${pct}% của bạn`,
+    codeLabel: "Mã ưu đãi",
+    codeHow: (pct: number, until: string) =>
+      `Giảm ${pct}% cho một lần hẹn, dùng đến hết ngày ${until}. Bấm "Đặt lịch với mã" (mã tự điền sẵn) hoặc nhập mã khi đặt lịch. Muốn tặng người thân? Mở trang thẻ, nhập email của họ hoặc gửi link cho họ.`,
+    bookWithCode: "Đặt lịch với mã",
+    giftCode: "Tặng mã / xem thẻ",
+    restart: "Thẻ của bạn đã bắt đầu lại từ đầu để bạn tiếp tục tích vé.",
     tickets: "Vé đã tích",
     left: (left: number, pct: number) => `Còn ${left} vé nữa là bạn được giảm ${pct}%.`,
     readyTitle: "Bạn đã đủ vé!",
@@ -41,6 +49,14 @@ const T = {
     introScan: (b: string) => `Thank you for visiting ${b}. Your card was just scanned and 1 ticket has been added.`,
     introReferral: (f: string, b: string, t: number) =>
       `Thank you for recommending ${b} to ${f}. Your friend has just had their first visit, so ${t} tickets have been added to your card.`,
+    introVisit: (b: string) => `Thank you for visiting ${b}. Your visit is complete and 1 ticket has been added to your card.`,
+    codeTitle: (pct: number) => `Your ${pct}% off code`,
+    codeLabel: "Reward code",
+    codeHow: (pct: number, until: string) =>
+      `${pct}% off one appointment, valid until the end of ${until}. Tap "Book with code" (it is filled in for you) or type it in when you book. Want to give it to someone? Open your card page and enter their email or send them the link.`,
+    bookWithCode: "Book with code",
+    giftCode: "Give it / view card",
+    restart: "Your card has started again so you can keep collecting.",
     tickets: "Tickets collected",
     left: (left: number, pct: number) => `${left} more ${left === 1 ? "ticket" : "tickets"} and you get ${pct}% off.`,
     readyTitle: "Your reward is ready!",
@@ -63,6 +79,14 @@ const T = {
     introScan: (b: string) => `Kiitos käynnistä paikassa ${b}. Korttisi skannattiin juuri ja siihen lisättiin 1 lippu.`,
     introReferral: (f: string, b: string, t: number) =>
       `Kiitos, että suosittelit paikkaa ${b} ystävällesi ${f}. Ystäväsi kävi juuri ensimmäistä kertaa, joten korttiisi lisättiin ${t} lippua.`,
+    introVisit: (b: string) => `Kiitos käynnistä paikassa ${b}. Käyntisi on valmis ja korttiisi lisättiin 1 lippu.`,
+    codeTitle: (pct: number) => `${pct} % alennuskoodisi`,
+    codeLabel: "Etukoodi",
+    codeHow: (pct: number, until: string) =>
+      `${pct} % alennus yhdestä käynnistä, voimassa ${until} loppuun asti. Paina "Varaa koodilla" (koodi täytetään valmiiksi) tai kirjoita se varatessasi. Haluatko lahjoittaa sen? Avaa korttisivusi ja anna saajan sähköposti tai lähetä hänelle linkki.`,
+    bookWithCode: "Varaa koodilla",
+    giftCode: "Lahjoita / näytä kortti",
+    restart: "Korttisi alkoi alusta, joten voit jatkaa keräämistä.",
     tickets: "Kerätyt liput",
     left: (left: number, pct: number) => `Vielä ${left} ${left === 1 ? "lippu" : "lippua"}, niin saat ${pct} % alennuksen.`,
     readyTitle: "Etusi on valmis!",
@@ -94,7 +118,7 @@ function ticketRow(points: number, required: number) {
 
 export function loyaltyTicketEmail(p: {
   locale: string;
-  kind: "scan" | "referral";
+  kind: "scan" | "visit" | "referral";
   salon: { name: string; logoUrl: string | null; city: string | null };
   customerName: string;
   /** Who was invited, for a referral bonus. */
@@ -104,6 +128,8 @@ export function loyaltyTicketEmail(p: {
   pointsRequired: number;
   discountPercent: number;
   rewardReady: boolean;
+  /** The code the full card just turned into (src/lib/loyalty-voucher.ts). */
+  voucher?: { code: string; percent: number; expiresDay: string; bookUrl: string } | null;
   cardUrl: string;
   bookUrl: string;
 }) {
@@ -121,26 +147,41 @@ export function loyaltyTicketEmail(p: {
       <div style="font-family:${font};font-size:46px;line-height:1.1;font-weight:700;color:#ffffff;margin-top:6px">${p.points}<span style="font-size:24px;color:#e8d3a6"> / ${p.pointsRequired}</span></div>
       ${ticketRow(p.points, p.pointsRequired)}
       <div style="margin-top:14px;font-size:14px;line-height:1.6;color:#e8d3a6;font-weight:600">${
-        p.rewardReady ? `♛ ${esc(t.readyTitle)}` : esc(t.left(left, p.discountPercent))
+        p.rewardReady || p.voucher ? `♛ ${esc(t.readyTitle)}` : esc(t.left(left, p.discountPercent))
       }</div>
     </td></tr></table>`;
 
+  const v = p.voucher;
+  const until = v ? v.expiresDay.split("-").reverse().join(".") : "";
   const body = [
     progress,
-    p.rewardReady ? notice(esc(t.readyTitle), esc(t.ready(p.discountPercent)), "success", 20) : "",
+    v
+      ? [
+          codeTicket(esc(`${t.codeLabel} · −${v.percent}%`), v.code),
+          notice(esc(t.codeTitle(v.percent)), esc(t.codeHow(v.percent, until)), "success", 20),
+          para(esc(t.restart), { muted: true, small: true, mt: 12 }),
+        ].join("")
+      : p.rewardReady
+        ? notice(esc(t.readyTitle), esc(t.ready(p.discountPercent)), "success", 20)
+        : "",
     `<div style="height:22px;line-height:22px;font-size:1px">&nbsp;</div>`,
     buttonRow(
-      [
-        { href: p.cardUrl, label: esc(t.viewCard), variant: "gold" },
-        { href: p.bookUrl, label: esc(t.book), variant: "dark" },
-      ],
+      v
+        ? [
+            { href: v.bookUrl, label: esc(t.bookWithCode), variant: "gold" },
+            { href: p.cardUrl, label: esc(t.giftCode), variant: "dark" },
+          ]
+        : [
+            { href: p.cardUrl, label: esc(t.viewCard), variant: "gold" },
+            { href: p.bookUrl, label: esc(t.book), variant: "dark" },
+          ],
       "center"
     ),
     notice(esc(t.inviteTitle(REFERRAL_TICKETS)), esc(t.inviteBody(REFERRAL_TICKETS)), "gold", 26),
     para(esc(t.why(salon)), { muted: true, small: true, mt: 22 }),
   ].join("");
 
-  const subject = p.rewardReady
+  const subject = p.rewardReady || v
     ? t.subjectReady(salon)
     : p.kind === "referral"
       ? t.subjectReferral(friend, p.ticketsAdded)
@@ -150,14 +191,14 @@ export function loyaltyTicketEmail(p: {
     subject,
     html: emailLayout({
       locale: p.locale,
-      preheader: p.rewardReady ? t.ready(p.discountPercent) : t.left(left, p.discountPercent),
+      preheader: v ? t.codeHow(v.percent, until) : p.rewardReady ? t.ready(p.discountPercent) : t.left(left, p.discountPercent),
       brand: { name: salon, logoUrl: p.salon.logoUrl, subline: p.salon.city },
       hero: {
         eyebrow: esc(t.eyebrow),
-        title: esc(p.kind === "referral" ? t.titleReferral(p.ticketsAdded) : t.titleScan(first)),
-        intro: esc(p.kind === "referral" ? t.introReferral(friend, salon, p.ticketsAdded) : t.introScan(salon)),
+        title: esc(v ? t.codeTitle(v.percent) : p.kind === "referral" ? t.titleReferral(p.ticketsAdded) : t.titleScan(first)),
+        intro: esc(p.kind === "referral" ? t.introReferral(friend, salon, p.ticketsAdded) : p.kind === "visit" ? t.introVisit(salon) : t.introScan(salon)),
         tone: "gold",
-        badge: p.kind === "referral" ? "♥" : "★",
+        badge: v ? "♛" : p.kind === "referral" ? "♥" : "★",
       },
       body,
     }),
