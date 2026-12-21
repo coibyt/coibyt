@@ -15,6 +15,6 @@ export async function POST(req: Request) {
   const parsed = schema.safeParse(await req.json().catch(() => null));
   if (!parsed.success) return NextResponse.json({ error: "INVALID" }, { status: 400 });
   const r = await giftVoucher(parsed.data);
-  if (!r.ok) return NextResponse.json({ error: r.error }, { status: r.error === "NOT_FOUND" ? 404 : 409 });
+  if (!r.ok) return NextResponse.json({ error: r.error }, { status: r.error === "NOT_FOUND" ? 404 : r.error === "SEND_FAILED" ? 502 : 409 });
   return NextResponse.json({ ok: true });
 }

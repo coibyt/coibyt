@@ -148,7 +148,7 @@ export async function notifyVoucherUsed(voucherId: string) {
   }
 }
 
-export type GiftOutcome = { ok: true } | { ok: false; error: "NOT_FOUND" | "USED" | "EXPIRED" | "OWN_EMAIL" | "TOO_SOON" };
+export type GiftOutcome = { ok: true } | { ok: false; error: "NOT_FOUND" | "USED" | "EXPIRED" | "OWN_EMAIL" | "TOO_SOON" | "SEND_FAILED" };
 
 /** The card holder gives their code to someone: that person gets an email
  * with the code and the booking link. The code stays the same — whoever
@@ -185,6 +185,13 @@ export async function giftVoucher(input: { token: string; code: string; email: s
     expiresDay: salonDay(v.expiresAt, b.timezone),
     bookUrl: voucherLink(v.code, locale),
   });
-  await sendMail({ to: email, subject: mail.subject, html: mail.html, replyTo: card.customerEmail });
+  try {
+    await sendMail({ to: email, subject: mail.subject, html: mail.html, replyTo: card.customerEmail });
+  } catch (err) {
+    console.error("[giftVoucher] email", v.id, err);
+    // Not sent, so not given: the card page shows it as before.
+    await prisma.loyaltyVoucher.update({ where: { id: v.id }, data: { giftedToEmail: v.giftedToEmail, giftedToName: v.giftedToName, giftedAt: v.giftedAt } });
+    return { ok: false, error: "SEND_FAILED" };
+  }
   return { ok: true };
 }

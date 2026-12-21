@@ -195,10 +195,10 @@ export function loyaltyTicketEmail(p: {
       brand: { name: salon, logoUrl: p.salon.logoUrl, subline: p.salon.city },
       hero: {
         eyebrow: esc(t.eyebrow),
-        title: esc(p.kind === "referral" ? t.titleReferral(p.ticketsAdded) : t.titleScan(first)),
+        title: esc(v ? t.codeTitle(v.percent) : p.kind === "referral" ? t.titleReferral(p.ticketsAdded) : t.titleScan(first)),
         intro: esc(p.kind === "referral" ? t.introReferral(friend, salon, p.ticketsAdded) : p.kind === "visit" ? t.introVisit(salon) : t.introScan(salon)),
         tone: "gold",
-        badge: p.kind === "referral" ? "♥" : "★",
+        badge: v ? "♛" : p.kind === "referral" ? "♥" : "★",
       },
       body,
     }),
