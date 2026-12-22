@@ -122,7 +122,7 @@ export default async function InvitePage(props: Props) {
         <MojaInvite
           w={w}
           locale={v.locale}
-          lead={v.friend > 0 ? w.lead(v.friend, business.name) : w.leadNoOffer(business.name)}
+          lead={w.leadNoOffer(business.name)}
           friend={v.friend}
           code={v.code}
           service={service && { ...service, photo: service.images[0] ? `/api/service-image/${service.images[0].id}` : null }}

@@ -78,3 +78,18 @@
 [data-brand="moja"] .accent-primary-500 { accent-color: #c41d62; }
 [data-brand="moja"] :is(input, textarea, select):focus { border-color: #c41d62; --tw-ring-color: #f5dde5; }
 [data-brand="moja"] section[id^="svc-"] > h3 { font-family: var(--font-serif), Georgia, serif; font-weight: 500; font-size: 1.7rem; }
+
+/* A friend's invite, like a printed invitation lying on the salon's film. */
+[data-brand="moja"] .font-serif, .moja-invite-n, .moja-seal-n, .moja-prices .p { font-variant-numeric: lining-nums; }
+.moja-invite { min-height: 100vh; background: #fbf6f3; padding-bottom: 6rem; }
+.moja-invite-art :is(img, video) { display: block; width: 100%; height: min(64vh, 124vw); object-fit: cover; object-position: 50% 62%; }
+.moja-invite-side { position: relative; width: min(100% - 2.5rem, 27rem); margin: -7.5rem auto 0; }
+.moja-invite-card { position: relative; background: #fffdfb; padding: 2.6rem 1.6rem 2.3rem; text-align: center; box-shadow: 0 30px 60px -30px rgba(43, 14, 30, .45), 0 2px 8px rgba(43, 14, 30, .06); }
+.moja-invite-card::before { content: ""; position: absolute; inset: 9px; border: 1px solid rgba(176, 141, 87, .75); pointer-events: none; }
+.moja-invite-n { display: block; margin: .9rem 0 .5rem; font-family: var(--font-serif), Georgia, serif; font-weight: 400; font-size: clamp(6rem, 31vw, 8.2rem); line-height: .86; letter-spacing: -.045em; color: #2b0e1e; }
+.moja-invite-n i { font-style: normal; font-size: .46em; letter-spacing: 0; vertical-align: .62em; margin-left: .08em; color: #c41d62; }
+@media (min-width: 900px) {
+  .moja-invite { display: grid; grid-template-columns: 1.1fr 1fr; padding-bottom: 0; }
+  .moja-invite-art :is(img, video) { position: sticky; top: 0; height: 100vh; }
+  .moja-invite-side { margin: 0 auto; padding: 4rem 0 7rem; }
+}
