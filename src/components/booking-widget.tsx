@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useSession, signIn } from "next-auth/react";
 import { WaitlistJoin } from "@/components/waitlist-join";
+import { BookingOffers } from "@/components/booking-offers";
 import { CampaignOfferNote, offerDay, useCampaignOffer } from "@/components/campaign-offer-banner";
 import { useTranslations } from "next-intl";
 import { shareStrings } from "@/lib/share/strings";
@@ -247,10 +248,10 @@ export function BookingWidget({
   // validated live here purely for preview; createBookingAndPayment
   // re-validates and redeems it server-side, never trusting this.
   const [discountCode, setDiscountCode] = useState(initialDiscountCode ?? "");
-  const [discountChecking, setDiscountChecking] = useState(false);
   const [typedDiscount, setDiscount] = useState<{ percent: number; name: string; until?: string; amountCents?: number; share?: boolean } | null>(
     offer && offer.discountPercent > 0 ? { percent: offer.discountPercent, name: offer.label } : null
   );
+  // Why the code from the link can't be used (one chosen in the list is answered there).
   const [discountError, setDiscountError] = useState<string | null>(null);
   // The offer from the salon's email they clicked through: comes off by
   // itself, from every service and add-on, for appointments up to `until`.
@@ -328,25 +329,23 @@ export function BookingWidget({
       .finally(() => setLoadingSlots(false));
   }, [businessSlug, service.id, staffId, selectedDate, addOnIdsKey, extraServiceIdsKey, businessTimezone]);
 
-  async function applyDiscount() {
-    if (!discountCode.trim()) return;
-    setDiscountChecking(true);
+  /** Checks a code and takes it into use: null when it worked, else what to tell the customer. */
+  async function applyDiscount(code: string): Promise<string | null> {
     setDiscountError(null);
+    const failed = locale === "vi" ? "Chưa kiểm tra được mã. Bạn thử lại nhé." : locale === "fi" ? "Koodia ei voitu tarkistaa. Yritä uudelleen." : "The code couldn't be checked. Please try again.";
     try {
       const res = await fetch("/api/bookings/validate-discount", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ code: discountCode.trim(), serviceId: service.id, locale }),
+        body: JSON.stringify({ code, serviceId: service.id, locale }),
       });
       const data = await res.json();
-      if (!data.valid) {
-        setDiscount(null);
-        setDiscountError(data.message ?? (locale === "vi" ? "Mã giảm giá không hợp lệ." : locale === "fi" ? "Virheellinen alennuskoodi." : "Invalid discount code."));
-        return;
-      }
+      if (!data.valid) return data.message ?? (locale === "vi" ? "Mã giảm giá không hợp lệ." : locale === "fi" ? "Virheellinen alennuskoodi." : "Invalid discount code.");
+      setDiscountCode(code);
       setDiscount({ percent: data.discountPercent, name: data.name, until: data.campaign ? data.until : undefined, amountCents: data.amountCents, share: !!data.share });
-    } finally {
-      setDiscountChecking(false);
+      return null;
+    } catch {
+      return failed;
     }
   }
 
@@ -355,7 +354,7 @@ export function BookingWidget({
   useEffect(() => {
     if (autoApplied.current || !initialDiscountCode || offer) return;
     autoApplied.current = true;
-    void applyDiscount();
+    void applyDiscount(initialDiscountCode).then(setDiscountError);
     // Once, on the first render.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
@@ -1015,35 +1014,24 @@ export function BookingWidget({
           </div>
           {!offer && (
           <div>
-            <p className="label">{locale === "vi" ? "Mã giảm giá" : locale === "fi" ? "Alennuskoodi" : "Discount code"}</p>
-            <div className="flex gap-2">
-              <input
-                className="input flex-1"
-                value={discountCode}
-                onChange={(e) => {
-                  setDiscountCode(e.target.value);
-                  setDiscount(null);
-                  setDiscountError(null);
-                }}
-                placeholder={locale === "vi" ? "Nhập mã" : locale === "fi" ? "Syötä koodi" : "Enter code"}
-              />
-              <button
-                type="button"
-                onClick={applyDiscount}
-                disabled={discountChecking || !discountCode.trim()}
-                className="btn-outline !px-4"
-              >
-                {discountChecking ? <Loader2 className="h-4 w-4 animate-spin" /> : locale === "vi" ? "Áp dụng" : locale === "fi" ? "Käytä" : "Apply"}
-              </button>
-            </div>
-            {typedDiscount && discount && (
-              <p className="mt-1.5 text-xs font-medium text-teal-600">
-                {(() => {
-                  const off = discount.amountCents != null ? formatMoney(discount.amountCents, service.currency, locale) : `${discount.percent}${locale === "fi" ? " " : ""}%`;
-                  return locale === "vi" ? `Đã áp dụng "${discount.name}" (-${off})` : locale === "fi" ? `"${discount.name}" käytössä (-${off})` : `"${discount.name}" applied (-${off})`;
-                })()}
-              </p>
-            )}
+            <p className="label">{locale === "vi" ? "Ưu đãi và giảm giá" : locale === "fi" ? "Edut ja alennukset" : "Offers and discounts"}</p>
+            <BookingOffers
+              serviceId={service.id}
+              locale={locale}
+              currency={service.currency}
+              signedIn={status === "authenticated"}
+              initialCode={initialDiscountCode}
+              day={bookedDay}
+              subtotalCents={subtotalCents}
+              serviceCents={effectiveServicePriceCents}
+              applied={discount && { name: discount.name, cents: discountCents, code: typedDiscount ? discountCode : null }}
+              onApply={applyDiscount}
+              onClear={() => {
+                setDiscountCode("");
+                setDiscount(null);
+                setDiscountError(null);
+              }}
+            />
             {discountError && <p className="mt-1.5 text-xs text-berry-500">{discountError}</p>}
           </div>
           )}
