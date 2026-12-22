@@ -7,6 +7,8 @@ const schema = z.object({
   reminders: z.boolean().optional(),
   // The salon-local day staff must report every booking from; null clears it.
   reportsFrom: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).nullable().optional(),
+  // Who bears discounts: the salon alone (true) or salon and staff together.
+  discountBySalon: z.boolean().optional(),
 });
 
 /** The owner turns income report reminders for staff on or off, and picks
@@ -19,7 +21,7 @@ export async function PATCH(req: Request) {
   if (!owned) return NextResponse.json({ error: "FORBIDDEN" }, { status: 403 });
   const parsed = schema.safeParse(await req.json().catch(() => null));
   if (!parsed.success) return NextResponse.json({ error: "INVALID" }, { status: 400 });
-  const { reminders, reportsFrom } = parsed.data;
+  const { reminders, reportsFrom, discountBySalon } = parsed.data;
   if (reportsFrom && Number.isNaN(Date.parse(`${reportsFrom}T00:00:00Z`))) {
     return NextResponse.json({ error: "INVALID" }, { status: 400 });
   }
@@ -35,7 +37,7 @@ export async function PATCH(req: Request) {
         ? (current.incomeRemindersSince ?? new Date(Date.now() - CATCH_UP_MS))
         : null;
   const from = reportsFrom === undefined ? current.incomeReportsFrom : reportsFrom ? new Date(`${reportsFrom}T00:00:00Z`) : null;
-  await prisma.business.update({ where: { id: owned.businessId }, data: { incomeRemindersSince: since, incomeReportsFrom: from } });
+  await prisma.business.update({ where: { id: owned.businessId }, data: { incomeRemindersSince: since, incomeReportsFrom: from, discountBySalon } });
   return NextResponse.json({
     reminders: !!since,
     since: since?.toISOString() ?? null,

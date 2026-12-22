@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { bookingDiscounts } from "@/lib/booking-discounts";
+import { paidByDiscount, saveSalonCovers } from "@/lib/discount-cover";
 import { auth } from "@/auth";
 import type { BusinessAccess } from "@/lib/current-business";
 import { prisma } from "@/lib/prisma";
@@ -142,7 +143,7 @@ export async function GET(req: Request) {
     const existing = await prisma.staffIncomeReport.findUnique({ where: target.key, select: { id: true } });
     const report = existing ? await reportWithPhotos(existing.id) : null;
     const session = await auth();
-    return NextResponse.json({ booking: target.info, report: report ? reportJson(report) : null, isOwner: access.isOwner, me: session?.user?.id ?? null });
+    return NextResponse.json({ booking: { ...target.info, discountBySalon: access.business.discountBySalon }, report: report ? reportJson(report) : null, isOwner: access.isOwner, me: session?.user?.id ?? null });
   }
 
   const from = searchParams.get("from");
@@ -179,10 +180,7 @@ export async function POST(req: Request) {
   if (!access || !session?.user) return NextResponse.json({ error: "FORBIDDEN" }, { status: 403 });
 
   const parsed = incomeReportSchema.safeParse(await req.json().catch(() => null));
-  if (!parsed.success) {
-    const empty = parsed.error.issues.some((i) => i.message === "EMPTY");
-    return NextResponse.json({ error: empty ? "EMPTY" : "INVALID" }, { status: 400 });
-  }
+  if (!parsed.success) return NextResponse.json({ error: "INVALID" }, { status: 400 });
   const d = parsed.data;
 
   const target = await resolveTarget(access, d);
@@ -191,6 +189,10 @@ export async function POST(req: Request) {
 
   const existing = await prisma.staffIncomeReport.findUnique({ where: target.key });
   const amounts = amountsFrom(d);
+  // Nothing entered: only right when points, a card or a discount paid for the whole visit.
+  if (d.cashCents + d.bankCents + d.mobilePayCents + d.onlineCents + d.giftCard1Cents + d.giftCard2Cents + d.tipCents === 0 && !(target.snapshot.expectedCents === 0 && !d.timeOffId && (await paidByDiscount(d)))) {
+    return NextResponse.json({ error: "EMPTY" }, { status: 400 });
+  }
 
   // The owner correcting a report someone else sent in.
   if (existing && access.isOwner && existing.reportedById !== session.user.id) {
@@ -207,6 +209,7 @@ export async function POST(req: Request) {
         ownerEditedById: back && !d.ownerEditNote ? null : session.user.id,
       },
     });
+    await saveSalonCovers(saved.id, existing.salonCoversCents !== null);
     await syncReportPoints(saved.id);
     const full = await reportWithPhotos(saved.id);
     return NextResponse.json({ report: reportJson(full!) });
@@ -221,6 +224,7 @@ export async function POST(req: Request) {
     : await prisma.staffIncomeReport.create({
         data: { businessId: access.business.id, ...target.key, reportedById: session.user.id, ...data, ...target.snapshot },
       });
+  await saveSalonCovers(saved.id, access.business.discountBySalon);
   const full = await reportWithPhotos(saved.id);
   return NextResponse.json({ report: reportJson(full!) }, { status: existing ? 200 : 201 });
 }

@@ -7,6 +7,7 @@ import { giftNet, staffValueIfChanged, type AmountField } from "@/lib/income-mat
 import type { IncomeReportJson } from "@/lib/income";
 import type { IncomeStrings } from "@/lib/income-strings";
 import { downloadXlsx, type XlsxRow } from "@/lib/xlsx-write";
+import { coverWords } from "@/components/discount-bearer";
 
 /** One staff member's reports as a spreadsheet: a row per booking and the
  * totals underneath. On the Doanh thu page, "Bảng tính" view. */
@@ -26,8 +27,9 @@ export function sheetTotals(rows: IncomeReportJson[]) {
       gift: t.gift + gift(r),
       tip: t.tip + r.tipCents,
       total: t.total + r.totalCents,
+      covers: t.covers + (r.salonCoversCents ?? 0),
     }),
-    { expected: 0, cash: 0, bank: 0, mobilePay: 0, online: 0, gift: 0, tip: 0, total: 0 },
+    { expected: 0, cash: 0, bank: 0, mobilePay: 0, online: 0, gift: 0, tip: 0, total: 0, covers: 0 },
   );
 }
 
@@ -37,8 +39,11 @@ export function downloadIncomeXlsx(groups: { name: string; rows: IncomeReportJso
   const day = new Intl.DateTimeFormat(locale, { day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit", timeZone: timezone });
   const amt = (c: number) => c / 100;
   const status = (r: IncomeReportJson) => (r.status === "APPROVED" ? S.approved : r.status === "REJECTED" ? S.rejected : S.pending);
+  // Two more columns at the end when the salon bears a discount somewhere.
+  const W = coverWords(locale);
+  const covered = groups.some((g) => g.rows.some((r) => r.salonCoversCents));
   const lines: XlsxRow[] = [
-    [S.colDate, S.byStaff, S.colCustomer, S.colService, S.colPrice, S.colCash, S.colBank, S.colMobilePay, S.colOnline, S.colGift, S.colTip, S.colTotal, S.colStatus, S.colOwnerEdit],
+    [S.colDate, S.byStaff, S.colCustomer, S.colService, S.colPrice, S.colCash, S.colBank, S.colMobilePay, S.colOnline, S.colGift, S.colTip, S.colTotal, S.colStatus, S.colOwnerEdit, ...(covered ? [W.covers, W.revenue] : [])],
   ];
   for (const g of groups) {
     for (const r of g.rows) {
@@ -58,15 +63,16 @@ export function downloadIncomeXlsx(groups: { name: string; rows: IncomeReportJso
         status(r),
         // The owner's numbers count; what the staff member entered is kept here.
         r.staffOriginal ? amt(r.staffOriginal.totalCents) : "",
+        ...(covered ? [amt(r.salonCoversCents ?? 0), amt(r.totalCents + (r.salonCoversCents ?? 0))] : []),
       ]);
     }
     const t = sheetTotals(g.rows);
     lines.push({
       bold: true,
-      cells: ["", `${S.totalRow} · ${g.name}`, "", "", amt(t.expected), amt(t.cash), amt(t.bank), amt(t.mobilePay), amt(t.online), amt(t.gift), amt(t.tip), amt(t.total), "", ""],
+      cells: ["", `${S.totalRow} · ${g.name}`, "", "", amt(t.expected), amt(t.cash), amt(t.bank), amt(t.mobilePay), amt(t.online), amt(t.gift), amt(t.tip), amt(t.total), "", "", ...(covered ? [amt(t.covers), amt(t.total + t.covers)] : [])],
     });
   }
-  downloadXlsx(filename, S.colTotal, lines, { money: [4, 5, 6, 7, 8, 9, 10, 11, 13] });
+  downloadXlsx(filename, S.colTotal, lines, { money: [4, 5, 6, 7, 8, 9, 10, 11, 13, ...(covered ? [14, 15] : [])] });
 }
 
 export function IncomeSheet({
@@ -91,6 +97,7 @@ export function IncomeSheet({
   const timeFmt = new Intl.DateTimeFormat(locale, { hour: "2-digit", minute: "2-digit", timeZone: timezone });
   const when = (iso: string) => `${dayFmt.format(new Date(iso))} · ${timeFmt.format(new Date(iso))}`;
   const t = sheetTotals(rows);
+  const W = coverWords(locale);
   const approved = rows.filter((r) => r.status === "APPROVED").reduce((n, r) => n + r.totalCents, 0);
   const waiting = rows.filter((r) => r.status !== "APPROVED").reduce((n, r) => n + r.totalCents, 0);
   const th = "whitespace-nowrap px-3 py-2.5 text-left text-[10px] font-bold uppercase tracking-wider text-ink-400";
@@ -141,6 +148,8 @@ export function IncomeSheet({
               <th className={`${th} text-right`}>{S.colGift}</th>
               <th className={`${th} bg-[#fffaf0] text-right text-[#8a6a2c]`}>{S.colTip}</th>
               <th className={`${th} text-right`}>{S.colTotal}</th>
+              {t.covers > 0 && <th className={`${th} text-right`}>{W.covers}</th>}
+              {t.covers > 0 && <th className={`${th} text-right`}>{W.revenue}</th>}
               <th className={th}>{S.colStatus}</th>
             </tr>
           </thead>
@@ -182,6 +191,8 @@ export function IncomeSheet({
                   </td>
                   <td className={`${num} bg-[#fffaf0]/70 text-[#6b5221]`}>{cell(r, "tip", r.tipCents)}</td>
                   <td className={`${num} font-bold text-ink-900`}>{cell(r, "total", r.totalCents, true)}</td>
+                  {t.covers > 0 && <td className={`${num} text-teal-700`}>{money(r.salonCoversCents ?? 0)}</td>}
+                  {t.covers > 0 && <td className={`${num} font-bold text-ink-900`}>{formatMoney(r.totalCents + (r.salonCoversCents ?? 0), r.currency, locale)}</td>}
                   <td className="whitespace-nowrap px-3 py-2">
                     {r.staffOriginal && (
                       <span title={S.ownerEdited} className="mr-1 inline-flex items-center rounded-full bg-[#8e1d6d]/10 p-1 align-middle text-[#8e1d6d]">
@@ -222,6 +233,8 @@ export function IncomeSheet({
               <td className={num}>{money(t.gift)}</td>
               <td className={`${num} bg-[#fffaf0] text-[#6b5221]`}>{money(t.tip)}</td>
               <td className={`${num} text-sm`}>{formatMoney(t.total, currency, locale)}</td>
+              {t.covers > 0 && <td className={`${num} text-teal-700`}>{money(t.covers)}</td>}
+              {t.covers > 0 && <td className={`${num} text-sm`}>{formatMoney(t.total + t.covers, currency, locale)}</td>}
               <td />
             </tr>
           </tfoot>

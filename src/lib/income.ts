@@ -48,8 +48,7 @@ export const incomeReportSchema = z
     // Owner correcting someone else's report: the reason the staff member sees.
     ownerEditNote: z.string().trim().max(1000).optional(),
   })
-  .refine((d) => [d.bookingId, d.extraServiceId, d.timeOffId].filter(Boolean).length === 1, { message: "TARGET" })
-  .refine((d) => d.cashCents + d.bankCents + d.mobilePayCents + d.onlineCents + d.giftCard1Cents + d.giftCard2Cents + d.tipCents > 0, { message: "EMPTY" });
+  .refine((d) => [d.bookingId, d.extraServiceId, d.timeOffId].filter(Boolean).length === 1, { message: "TARGET" });
 
 /** The stored amounts for what was entered: codes tidied, total worked out. */
 export function amountsFrom(d: z.infer<typeof incomeReportSchema>): IncomeAmounts {
@@ -155,6 +154,8 @@ export function reportJson(r: StaffIncomeReport & { photos: PhotoRow[] }) {
     giftCard2Percent: r.giftCard2Percent,
     tipCents: r.tipCents,
     totalCents: r.totalCents,
+    // Added to the staff member's revenue when the salon bears the discount; not money received.
+    salonCoversCents: r.salonCoversCents,
     note: r.note,
     status: r.status as "PENDING" | "APPROVED" | "REJECTED",
     approvedAt: r.approvedAt?.toISOString() ?? null,

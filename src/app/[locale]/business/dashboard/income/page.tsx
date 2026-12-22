@@ -28,6 +28,7 @@ export default async function IncomePage({ params }: { params: Promise<{ locale:
         currency={access.business.defaultCurrency}
         staff={staff}
         me={session.user.id}
+        discountBySalon={access.business.discountBySalon}
       />
     </div>
   );

@@ -220,6 +220,9 @@ model Business {
   // The salon-local day from which staff must report every booking's income;
   // earlier bookings never show as unreported. Null = the last 14 days.
   incomeReportsFrom DateTime? @db.Date
+  // Discounts booked through VaraaAi come out of the salon's pocket only: staff
+  // revenue counts the original price (src/lib/discount-cover.ts). Off = shared.
+  discountBySalon Boolean @default(false)
   // Weekly schedule (src/lib/week-schedule.ts): every Monday staff with a
   // login send next week's working hours, or keep the ones they have; the
   // owner approves new ones. Set on all of an owner's branches at once.
@@ -2669,6 +2672,9 @@ model StaffIncomeReport {
   // The staff member's own tip — not salon income, so not in totalCents.
   tipCents       Int       @default(0)
   totalCents     Int
+  // Added to the staff member's revenue because the salon bears the discount;
+  // not money received. Null = shared (src/lib/discount-cover.ts).
+  salonCoversCents Int?
   note           String?   @db.VarChar(500)
   // PENDING until the owner approves it, then APPROVED (locked for staff),
   // or REJECTED with the owner's reason — the staff member fixes it and

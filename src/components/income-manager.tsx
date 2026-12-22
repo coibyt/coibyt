@@ -33,6 +33,7 @@ import { formatMoney } from "@/lib/money";
 import type { IncomeReportJson } from "@/lib/income";
 import type { OverdueBooking } from "@/lib/income-reminders";
 import { IncomeReportModal } from "@/components/income-report";
+import { coverWords, DiscountBearerCard } from "@/components/discount-bearer";
 import { fieldValue, giftNet, type AmountField } from "@/lib/income-math";
 import { OwnerCorrection, OwnerEditedBadge } from "@/components/income-correction";
 import { TelegramRemindersCard } from "@/components/telegram-reminders-card";
@@ -80,6 +81,7 @@ export function IncomeManager({
   currency,
   staff,
   me,
+  discountBySalon,
 }: {
   locale: string;
   isOwner: boolean;
@@ -89,8 +91,11 @@ export function IncomeManager({
   currency: string;
   /** Owner only: the salon's staff, for the filter. */
   staff: { id: string; name: string }[];
+  /** The salon bears discounts alone (src/lib/discount-cover.ts). */
+  discountBySalon: boolean;
 }) {
   const S = incomeStrings(locale);
+  const W = coverWords(locale);
   const router = useRouter();
   const [period, setPeriod] = useState<Period>("month");
   const [status, setStatus] = useState<StatusFilter>("");
@@ -238,15 +243,17 @@ export function IncomeManager({
       rejectedCount: rejected.length,
       count: shown.length,
       tips,
+      covers: shown.reduce((n, r) => n + (r.salonCoversCents ?? 0), 0),
     };
   }, [shown]);
 
   const byStaff = useMemo(() => {
-    const m = new Map<string, { name: string; total: number; count: number; pending: number; tips: number }>();
+    const m = new Map<string, { name: string; total: number; count: number; pending: number; tips: number; covers: number }>();
     for (const r of shown) {
       const key = r.staffId ?? "";
-      const row = m.get(key) ?? { name: r.staffName ?? S.noStaff, total: 0, count: 0, pending: 0, tips: 0 };
+      const row = m.get(key) ?? { name: r.staffName ?? S.noStaff, total: 0, count: 0, pending: 0, tips: 0, covers: 0 };
       row.total += r.totalCents;
+      row.covers += r.salonCoversCents ?? 0;
       row.tips += r.tipCents;
       row.count += 1;
       if (r.status === "PENDING") row.pending += 1;
@@ -334,6 +341,11 @@ export function IncomeManager({
               );
             })}
           </div>
+          {stats.covers > 0 && (
+            <p className="mt-3 text-sm text-white/85">
+              {W.covers}: <b className="tabular-nums">{money(stats.covers)}</b> · {W.revenue}: <b className="tabular-nums">{money(stats.total + stats.covers)}</b>
+            </p>
+          )}
           <p className="mt-2 text-[10px] text-white/40">{S.statHint}</p>
         </div>
       </section>
@@ -639,6 +651,15 @@ export function IncomeManager({
                       </span>
                       );
                     })}
+                    {!!r.salonCoversCents && (
+                      <span className="flex items-center gap-1.5 rounded-full bg-teal-50 px-2.5 py-1 text-[11px] font-semibold text-teal-700 ring-1 ring-teal-100">
+                        {W.covers}
+                        <span className="tabular-nums">+{money(r.salonCoversCents, r.currency)}</span>
+                        <span className="text-ink-700">
+                          · {W.revenue} <b className="tabular-nums text-ink-900">{money(r.totalCents + r.salonCoversCents, r.currency)}</b>
+                        </span>
+                      </span>
+                    )}
                     {(r.tipCents > 0 || was("tip") !== null) && (
                       <span className="flex items-center gap-1.5 rounded-full bg-[#fffaf0] px-2.5 py-1 text-[11px] font-semibold text-[#6b5221] ring-1 ring-[#ecd9ad]">
                         <HandCoins className="h-3 w-3" />
@@ -810,7 +831,14 @@ export function IncomeManager({
                             {row.tips > 0 ? ` · ${fill(S.tipOf, { amount: money(row.tips) })}` : ""}
                           </span>
                         </span>
-                        <span className="shrink-0 text-sm font-bold tabular-nums">{money(row.total)}</span>
+                        <span className="shrink-0 text-right text-sm font-bold tabular-nums">
+                          {money(row.total + row.covers)}
+                          {row.covers > 0 && (
+                            <span className={`block text-[11px] font-semibold ${staffId === id && id ? "text-white/70" : "text-teal-700"}`}>
+                              {W.covers} {money(row.covers)}
+                            </span>
+                          )}
+                        </span>
                       </button>
                     </li>
                   ))}
@@ -818,6 +846,8 @@ export function IncomeManager({
               )}
             </section>
           ) : null}
+
+          {isOwner && <DiscountBearerCard locale={locale} initial={discountBySalon} />}
 
           {isOwner && overdue && (
             <section className="overflow-hidden rounded-3xl border border-ink-100 bg-white">
