@@ -19,6 +19,7 @@ import { DirectoryMap, ShowOnMapButton } from "@/components/listings/directory-m
 import { varaaaiMapBusinesses } from "@/lib/listings/varaaai-map";
 import { listingIntro } from "@/lib/listings/intro";
 import { relatedGuides } from "@/lib/listings/guides";
+import { cityPrices, priceLinkLabel, pricePath } from "@/lib/listings/prices";
 import {
   FROM_LABEL,
   LISTING_STRINGS,
@@ -392,6 +393,13 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
           {range && (
             <p className="mt-4 inline-flex rounded-full border border-[#e8d3a6]/40 bg-white/10 px-4 py-1.5 text-sm font-semibold text-[#e8d3a6]">
               {t.priceRange(range.lo, range.hi)}
+            </p>
+          )}
+          {isCity && cityPrices(m, service) && (
+            <p className="mt-3">
+              <Link href={pricePath(m, service)} className="text-sm font-semibold text-[#e8d3a6] underline underline-offset-4 hover:text-white">
+                {priceLinkLabel(m, service, lang)}
+              </Link>
             </p>
           )}
           <div className="mt-6 flex flex-wrap gap-2">

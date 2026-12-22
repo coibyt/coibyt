@@ -1,3 +1,4 @@
+import { pricePages, pricePath } from "@/lib/listings/prices";
 import type { MetadataRoute } from "next";
 import { prisma } from "@/lib/prisma";
 import { SEO_LOCALES, SITE, absoluteUrl, localizedUrl } from "@/lib/seo";
@@ -98,12 +99,17 @@ async function templateEntries(): Promise<Entry[]> {
   return out;
 }
 
+/** The made-up salons of the first seed: they stay online as examples, but are not for search engines. */
+const SAMPLE_SALONS = ["luna-hair-hanoi", "zen-spa-saigon", "bloom-nails-danang"];
+/** A search page with fewer salons than this is too thin to list. */
+const MIN_SALONS = 3;
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const now = new Date();
   const [categories, businesses] = await Promise.all([
     prisma.category.findMany({ select: { slug: true } }),
     prisma.business.findMany({
-      where: { status: "APPROVED", isDemo: false },
+      where: { status: "APPROVED", isDemo: false, slug: { notIn: SAMPLE_SALONS } },
       select: {
         id: true,
         slug: true,
@@ -148,7 +154,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const pairs = new Map<string, Date | undefined>();
   const pairSalons = new Map<string, number>();
   const cities = new Map<string, Date | undefined>();
+  const citySalons = new Map<string, number>();
   const byCategory = new Map<string, Date | undefined>();
+  const categorySalons = new Map<string, number>();
   const salonEntries: Entry[] = [];
   let newest: Date | undefined;
 
@@ -208,13 +216,17 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
     if (b.city?.trim()) {
       cities.set(b.city, latest(cities.get(b.city), salonAt));
+      citySalons.set(b.city, (citySalons.get(b.city) ?? 0) + 1);
       for (const c of b.categories) {
         const key = `${c.category.slug}|${b.city}`;
         pairs.set(key, latest(pairs.get(key), salonAt));
         pairSalons.set(key, (pairSalons.get(key) ?? 0) + 1);
       }
     }
-    for (const c of b.categories) byCategory.set(c.category.slug, latest(byCategory.get(c.category.slug), salonAt));
+    for (const c of b.categories) {
+      byCategory.set(c.category.slug, latest(byCategory.get(c.category.slug), salonAt));
+      categorySalons.set(c.category.slug, (categorySalons.get(c.category.slug) ?? 0) + 1);
+    }
   }
 
   return [
@@ -248,16 +260,18 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
           directoryEntries(m, pagePath(m, s, pl), pl === m.city ? 0.8 : 0.7, "weekly", latestCheck(listingsFor(m, s, pl).map((l) => l.checkedAt))),
         ),
     ),
+    // What a service costs in a city (/prices/…): only cities where enough salons publish prices.
+    ...pricePages().flatMap(({ m, service, prices }) => directoryEntries(m, pricePath(m, service), 0.7, "monthly", new Date(`${prices.checkedTo}T12:00:00Z`))),
     // One page per directory salon (/salonki/…, /tiem/…).
     ...Object.values(MARKETS).flatMap((m) => m.listings.flatMap((l) => directoryEntries(m, profilePath(m, l.id), 0.5, "monthly", latestCheck([l.checkedAt]), true))),
     ...entry("/privacy", 0.2, "yearly"),
     ...entry("/terms", 0.2, "yearly"),
-    ...categories.flatMap((c) => entry(qs(c.slug), 0.8, "daily", byCategory.get(c.slug))),
-    ...[...cities].flatMap(([city, at]) => entry(qs(undefined, city), 0.7, "daily", at)),
+    ...categories.filter((c) => (categorySalons.get(c.slug) ?? 0) >= MIN_SALONS).flatMap((c) => entry(qs(c.slug), 0.8, "daily", byCategory.get(c.slug))),
+    ...[...cities].filter(([city]) => (citySalons.get(city) ?? 0) >= MIN_SALONS).flatMap(([city, at]) => entry(qs(undefined, city), 0.7, "daily", at)),
     ...[...pairs].flatMap(([p, at]) => {
       const [slug, city] = p.split("|");
       // The directory page about the same service and city is listed instead (see directoryTwin).
-      if (directoryTwin(slug, city) || (pairSalons.get(p) ?? 0) < 3) return [];
+      if (directoryTwin(slug, city) || (pairSalons.get(p) ?? 0) < MIN_SALONS) return [];
       return entry(qs(slug, city), 0.7, "daily", at);
     }),
     ...salonEntries,
