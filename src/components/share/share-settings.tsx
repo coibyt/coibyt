@@ -26,6 +26,7 @@ const T = {
     byReportOff: "Điểm được cộng khi lịch được đánh dấu hoàn thành, hoặc 48 giờ sau giờ hẹn nếu không bị hủy hay khách không đến.",
     total: "Tổng ưu đãi (%)",
     totalHint: "Chia giữa bạn bè (giảm ngay lần đầu) và người giới thiệu (điểm, cộng khi bạn bè đã đến làm).",
+    whoNew: "Bạn bè phải là khách mới: chưa có lịch hẹn, chưa có trong danh sách email và chưa có thẻ tích điểm ở tiệm nào của bạn (so theo email và số điện thoại).",
     min: "Bạn bè được ít nhất (%)",
     def: "Mặc định bạn bè được (%)",
     split: "Cho khách tự chia phần trăm",
@@ -64,6 +65,7 @@ const T = {
     byReportOff: "Points are given when the visit is marked done, or 48 hours after it unless it was cancelled or a no-show.",
     total: "Total reward (%)",
     totalHint: "Split between the friend (off their first visit) and the sharer (points, given once the friend has been).",
+    whoNew: "The friend must be new: no booking, not in your email list and no loyalty card at any of your salons (checked by email and phone number).",
     min: "The friend gets at least (%)",
     def: "By default the friend gets (%)",
     split: "Let clients choose the split",
@@ -102,6 +104,7 @@ const T = {
     byReportOff: "Pisteet annetaan, kun käynti merkitään tehdyksi, tai 48 tunnin kuluttua, ellei sitä peruttu tai jätetty väliin.",
     total: "Etu yhteensä (%)",
     totalHint: "Jaetaan ystävän (alennus ensikäynnistä) ja suosittelijan (pisteet, kun ystävä on käynyt) kesken.",
+    whoNew: "Ystävän on oltava uusi asiakas: ei varausta, ei sähköpostilistallasi eikä kanta-asiakaskorttia missään salongissasi (tarkistetaan sähköpostista ja puhelinnumerosta).",
     min: "Ystävä saa vähintään (%)",
     def: "Oletuksena ystävä saa (%)",
     split: "Asiakas saa valita jaon",
@@ -226,6 +229,7 @@ export function ShareSettingsForm({ initial, locale, readOnly, today }: { initia
       <p className="mt-1.5 text-sm text-ink-600">{s.byReport ? t.byReportOn : t.byReportOff}</p>
 
       <p className="mt-5 text-sm text-ink-600">{t.totalHint}</p>
+      <p className="mt-2 text-sm text-ink-600">{t.whoNew}</p>
       <div className="mt-3 grid gap-4 sm:grid-cols-3">
         {num("totalPercent", t.total, FRIEND_FLOOR, 50)}
         {num("friendMin", t.min, FRIEND_FLOOR, 50)}

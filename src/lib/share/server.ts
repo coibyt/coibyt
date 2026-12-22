@@ -281,21 +281,41 @@ export async function claimShare(tx: Prisma.TransactionClient, p: { businessId: 
   if (p.friend && (await tx.booking.findFirst({ where: { businessId: { in: await pointsBranchIds(p.businessId) }, customerId: p.customerId, shareTrial: false, ...LIVE }, select: { id: true } }))) throw new Error("SHARE_NOT_NEW");
 }
 
-/** Someone who has never had a (not cancelled) booking at any of the owner's salons, by account,
- * email or phone: the salon's own bookings are often on a second account with only a phone. */
+/** A phone column's last 8 digits: phones are stored as typed. */
+const tailOf = (column: Prisma.Sql) => Prisma.sql`RIGHT(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(${column}, ' ', ''), '-', ''), '(', ''), ')', ''), '.', ''), '/', ''), 8)`;
+
+/** Someone none of the owner's salons knows, by account, email or phone: no booking (cancelled
+ * ones aside), not in the salon's own contact list, no loyalty card. The salon's own bookings
+ * are often on a second account with only a phone. */
 async function newCustomer(businessId: string, userId: string | null, email: string | null, phone: string | null) {
   const ids = await pointsBranchIds(businessId);
-  const or = [...(userId ? [{ customerId: userId }] : []), ...(email ? [{ customer: { email: email.toLowerCase() } }] : [])];
-  if (or.length && (await prisma.booking.findFirst({ where: { businessId: { in: ids }, OR: or, shareTrial: false, ...LIVE }, select: { id: true } }))) return false;
+  if (!ids.length) return true;
+  const at = { businessId: { in: ids } };
+  const mail = email?.trim().toLowerCase() || null;
   const tail = phoneTail(phone);
-  if (!tail || !ids.length) return true;
-  // Phones are stored as typed, so they are compared by their last digits.
-  const same = await prisma.$queryRaw<{ id: string }[]>`
-    SELECT b.id FROM Booking b JOIN User u ON u.id = b.customerId
-    WHERE b.businessId IN (${Prisma.join(ids)}) AND b.status <> 'CANCELLED' AND b.shareTrial = 0
-      AND RIGHT(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(u.phone, ' ', ''), '-', ''), '(', ''), ')', ''), '.', ''), '/', ''), 8) = ${tail}
-    LIMIT 1`;
-  return !same.length;
+  const or = [...(userId ? [{ customerId: userId }] : []), ...(mail ? [{ customer: { email: mail } }] : [])];
+  if (or.length && (await prisma.booking.findFirst({ where: { ...at, OR: or, shareTrial: false, ...LIVE }, select: { id: true } }))) return false;
+  if (mail && (await prisma.marketingContact.findFirst({ where: { ...at, email: mail }, select: { id: true } }))) return false;
+  if (tail) {
+    const same = await prisma.$queryRaw<{ id: string }[]>`
+      SELECT b.id FROM Booking b JOIN User u ON u.id = b.customerId
+      WHERE b.businessId IN (${Prisma.join(ids)}) AND b.status <> 'CANCELLED' AND b.shareTrial = 0 AND ${tailOf(Prisma.sql`u.phone`)} = ${tail}
+      LIMIT 1`;
+    if (same.length) return false;
+    const listed = await prisma.$queryRaw<{ id: string }[]>`
+      SELECT c.id FROM MarketingContact c WHERE c.businessId IN (${Prisma.join(ids)}) AND ${tailOf(Prisma.sql`c.phone`)} = ${tail} LIMIT 1`;
+    if (listed.length) return false;
+  }
+  const byPhone = tail
+    ? await prisma.$queryRaw<{ id: string }[]>`SELECT c.id FROM LoyaltyCard c WHERE c.businessId IN (${Prisma.join(ids)}) AND ${tailOf(Prisma.sql`c.customerPhone`)} = ${tail}`
+    : [];
+  const holder = [...(mail ? [{ customerEmail: mail }, { extraEmails: { some: { email: mail } } }] : []), ...(byPhone.length ? [{ id: { in: byPhone.map((c) => c.id) } }] : [])];
+  const cards = holder.length ? await prisma.loyaltyCard.findMany({ where: { ...at, OR: holder }, select: { totalScans: true, createdAt: true } }) : [];
+  if (!cards.length) return true;
+  // A salon may give a card with every booking. One that came with a booking they then cancelled,
+  // and was never used, doesn't make them a client.
+  const first = or.length ? await prisma.booking.findFirst({ where: { ...at, OR: or }, orderBy: { createdAt: "asc" }, select: { createdAt: true } }) : null;
+  return !!first && cards.every((c) => c.totalScans === 0 && c.createdAt >= first.createdAt);
 }
 
 export type ShareDiscount =
