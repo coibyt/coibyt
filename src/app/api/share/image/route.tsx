@@ -2,8 +2,8 @@ import { readFile } from "fs/promises";
 import path from "path";
 import { ImageResponse } from "next/og";
 import { prisma } from "@/lib/prisma";
-import { activeShare, findShareCode } from "@/lib/share/server";
-import { splitFor } from "@/lib/share/config";
+import { activeShare, findShareCode, pointsBranches } from "@/lib/share/server";
+import { brandOf, splitFor } from "@/lib/share/config";
 import { shareStrings } from "@/lib/share/strings";
 import { formatMoney } from "@/lib/money";
 import { pickMedia } from "@/lib/share/media";
@@ -62,8 +62,11 @@ export async function GET(req: Request) {
   const q = new URL(req.url).searchParams;
   const key = q.get("k") ?? "";
   const row = key ? await prisma.shareCode.findUnique({ where: { linkKey: key } }) : null;
-  const business = row ? await prisma.business.findUnique({ where: { id: row.businessId }, select: { id: true, name: true, city: true, defaultLocale: true } }) : null;
-  if (!row || !business) return new Response("Not found", { status: 404 });
+  const home = row ? await prisma.business.findUnique({ where: { id: row.businessId }, select: { id: true, name: true, city: true, defaultLocale: true } }) : null;
+  if (!row || !home) return new Response("Not found", { status: 404 });
+  // The code is good at every branch, so the picture speaks for all of them.
+  const branches = await pointsBranches(home.id);
+  const business = { ...home, name: (branches.length > 1 && brandOf(branches.map((x) => x.name)).brand) || home.name };
   const s = await activeShare(business.id, { userId: row.userId });
   const code = (await findShareCode(business.id, row.code)) ? row.code : "";
   const friend = s ? splitFor(s, row.sharerPercent == null ? null : s.totalPercent - row.sharerPercent).friend : 0;

@@ -16,9 +16,17 @@ import { cleanTexts, type ShareTexts } from "@/lib/share/texts";
 const ABC = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
 const random = (n: number) => Array.from({ length: n }, () => ABC[randomInt(ABC.length)]).join("");
 
+/** One programme for all of an owner's branches (owner, 2026-12-22): the settings saved last at
+ * any of them count at every one. */
 export async function loadShare(businessId: string): Promise<ShareSettings> {
-  const row = await prisma.shareProgram.findUnique({ where: { businessId } });
+  const row = await prisma.shareProgram.findFirst({ where: { businessId: { in: await pointsBranchIds(businessId) } }, orderBy: [{ updatedAt: "desc" }, { businessId: "asc" }] });
   return { ...cleanShare(row), byReport: row?.byReport ?? (await usesReports(businessId)) };
+}
+
+/** Saves the settings for every branch. */
+export async function saveShare(businessId: string, s: ShareSettings) {
+  const ids = await pointsBranchIds(businessId);
+  await prisma.$transaction(ids.map((id) => prisma.shareProgram.upsert({ where: { businessId: id }, create: { businessId: id, ...s }, update: s })));
 }
 
 /** Whether the owner approves income reports here: then points follow them unless the owner says otherwise. */
@@ -26,11 +34,22 @@ async function usesReports(businessId: string) {
   return !!(await prisma.staffIncomeReport.findFirst({ where: { businessId, status: "APPROVED", approvedAt: { gt: new Date(Date.now() - 60 * 86400_000) } }, select: { id: true } }));
 }
 
+/** A setting the branches share: this salon's own row, else another branch's. Saved at all of them. */
+export async function sharedSetting(key: (businessId: string) => string, businessId: string) {
+  const rows = await prisma.platformSetting.findMany({ where: { key: { in: (await pointsBranchIds(businessId)).map(key) } }, orderBy: { key: "asc" } });
+  return rows.find((r) => r.key === key(businessId)) ?? rows[0] ?? null;
+}
+export async function saveSharedSetting(key: (businessId: string) => string, businessId: string, value: object) {
+  const keys = (await pointsBranchIds(businessId)).map(key);
+  if (!Object.keys(value).length) await prisma.platformSetting.deleteMany({ where: { key: { in: keys } } });
+  else await prisma.$transaction(keys.map((k) => prisma.platformSetting.upsert({ where: { key: k }, update: { value: JSON.stringify(value) }, create: { key: k, value: JSON.stringify(value) } })));
+}
+
 /** The salon's own words for what clients send to friends. Kept with the platform settings, one row per salon. */
 const textsKey = (businessId: string) => `shareTexts:${businessId}`;
 
 export async function loadShareTexts(businessId: string): Promise<ShareTexts> {
-  const row = await prisma.platformSetting.findUnique({ where: { key: textsKey(businessId) } });
+  const row = await sharedSetting(textsKey, businessId);
   try {
     return row ? cleanTexts(JSON.parse(row.value)) : {};
   } catch {
@@ -40,9 +59,7 @@ export async function loadShareTexts(businessId: string): Promise<ShareTexts> {
 
 export async function saveShareTexts(businessId: string, raw: unknown): Promise<ShareTexts> {
   const texts = cleanTexts(raw);
-  const key = textsKey(businessId);
-  if (!Object.keys(texts).length) await prisma.platformSetting.deleteMany({ where: { key } });
-  else await prisma.platformSetting.upsert({ where: { key }, update: { value: JSON.stringify(texts) }, create: { key, value: JSON.stringify(texts) } });
+  await saveSharedSetting(textsKey, businessId, texts);
   return texts;
 }
 
@@ -78,9 +95,14 @@ const taken = async (code: string) =>
   !!(await prisma.shareGift.findUnique({ where: { code }, select: { id: true } })) ||
   !!(await prisma.giftCardPurchase.findUnique({ where: { code }, select: { id: true } }));
 
-/** The customer's code at this salon, made the first time: their first name and two digits (LAN27). */
+/** A customer's codes at this salon and its branches, the one they use first. (Those who shared
+ * before the branches had one programme have several; all of them keep working.) */
+export const shareCodesOf = async (businessId: string, userId: string) =>
+  prisma.shareCode.findMany({ where: { userId, businessId: { in: await pointsBranchIds(businessId) } }, orderBy: [{ clicks: "desc" }, { createdAt: "asc" }] });
+
+/** The customer's one code for all the branches, made the first time: their first name and two digits (LAN27). */
 export async function ensureShareCode(businessId: string, userId: string) {
-  const had = await prisma.shareCode.findUnique({ where: { businessId_userId: { businessId, userId } } });
+  const had = (await shareCodesOf(businessId, userId))[0];
   if (had) return had;
   const user = await prisma.user.findUniqueOrThrow({ where: { id: userId }, select: { name: true, email: true } });
   const base = (normalizeCode((user.name ?? "").split(/\s+/).filter(Boolean).pop() ?? "") || normalizeCode(user.email.split("@")[0])).replace(/\d/g, "").slice(0, 8);
@@ -493,8 +515,8 @@ export async function giveTrialPoints(businessId: string, bookingId: string): Pr
   const b = await prisma.booking.findFirst({ where: { id: bookingId, shareTrial: true, shareCodeId: { not: null }, status: { notIn: ["CANCELLED", "NO_SHOW"] } }, select: VISIT });
   if (!b) return false;
   const code = await prisma.shareCode.findUnique({ where: { id: b.shareCodeId! }, select: { id: true, userId: true, businessId: true } });
-  // Pressed at the salon of the code, or at the branch the friend went to.
-  if (!code || (code.businessId !== businessId && b.businessId !== businessId)) return false;
+  // Pressed at any of the owner's branches.
+  if (!code || !(await pointsBranchIds(businessId)).includes(code.businessId)) return false;
   const cents = Math.round(((b.priceCents + (b.sharePointsCents ?? 0)) * (b.shareSharerPercent ?? 0)) / 100);
   if (!(await reward(b.id, code.userId, code.businessId, cents, "FIRST", { trial: true }))) return false;
   await sendShareMail({ kind: "points", shareCodeId: code.id, friend: shortName(b.customer.name), cents, trial: true });

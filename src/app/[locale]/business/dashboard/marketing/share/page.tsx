@@ -31,23 +31,24 @@ export default async function ShareFriendsPage({ params }: { params: Promise<{ l
   if ((await businessWebsiteTier(owned.businessId)) === "FREE") return <ProLock locale={locale} feature="share" isOwner={owned.isOwner} />;
   const businessId = owned.businessId;
   await settleShareRewards(businessId).catch((err) => console.error("[share] settle", err));
-  // A salon's codes are also used at its other branches: their friends and tests belong here too.
-  const codeIds = (await prisma.shareCode.findMany({ where: { businessId }, select: { id: true } })).map((c) => c.id);
-  const [settings, business, codes, friends, points, gifts, published, texts, firstService, media, branches, waiting, tests] = await Promise.all([
+  // One programme for all the owner's branches: everything below is theirs together.
+  const branches = await pointsBranches(businessId);
+  const all = { in: branches.map((x) => x.id) };
+  const codeIds = (await prisma.shareCode.findMany({ where: { businessId: all }, select: { id: true } })).map((c) => c.id);
+  const [settings, business, codes, friends, points, gifts, published, texts, firstService, media, waiting, tests] = await Promise.all([
     loadShare(businessId),
     prisma.business.findUniqueOrThrow({ where: { id: businessId }, select: { timezone: true, defaultCurrency: true, defaultLocale: true, slug: true, name: true, addressLine: true, city: true } }),
-    prisma.shareCode.findMany({ where: { businessId }, orderBy: { createdAt: "desc" }, take: 300 }),
+    prisma.shareCode.findMany({ where: { businessId: all }, orderBy: [{ clicks: "desc" }, { createdAt: "asc" }], take: 300 }),
     prisma.shareFriend.groupBy({ by: ["shareCodeId"], where: { shareCodeId: { in: codeIds } }, _count: { _all: true } }),
-    prisma.sharePoint.findMany({ where: { businessId, trial: false }, select: { userId: true, kind: true, amountCents: true, bookingId: true, byReport: true } }).then((r) => livePoints(r)),
-    prisma.shareGift.count({ where: { businessId, trial: false, cancelledAt: null } }),
+    prisma.sharePoint.findMany({ where: { businessId: all, trial: false }, select: { userId: true, kind: true, amountCents: true, bookingId: true, byReport: true } }).then((r) => livePoints(r)),
+    prisma.shareGift.count({ where: { businessId: all, trial: false, cancelledAt: null } }),
     prisma.business.findUnique({ where: { id: businessId }, select: { landingPage: { select: { published: true } } } }),
     loadShareTexts(businessId),
     prisma.service.findFirst({ where: { businessId, active: true, bookingMode: "STAFF" }, orderBy: [{ sortOrder: "asc" }, { createdAt: "asc" }], select: { id: true, name: true, priceCents: true, currency: true } }),
     loadShareMedia(businessId),
-    pointsBranches(businessId),
-    visitsAwaitingReport(businessId),
+    Promise.all(branches.map(async (x) => (await visitsAwaitingReport(x.id)).map((w) => ({ ...w, service: branches.length > 1 ? `${w.service} · ${x.name}` : w.service })))).then((r) => r.flat().sort((x, y) => y.startsAt.getTime() - x.startsAt.getTime())),
     prisma.booking.findMany({
-      where: { shareTrial: true, OR: [{ businessId }, { shareCodeId: { in: codeIds } }] },
+      where: { shareTrial: true, OR: [{ businessId: all }, { shareCodeId: { in: codeIds } }] },
       orderBy: { createdAt: "desc" },
       take: 30,
       select: { id: true, businessId: true, startsAt: true, status: true, priceCents: true, currency: true, shareCodeId: true, shareRewardAt: true, customer: { select: { name: true } }, service: { select: { name: true } } },
@@ -60,7 +61,7 @@ export default async function ShareFriendsPage({ params }: { params: Promise<{ l
     id: b.id,
     when: when(b.startsAt),
     name: shortName(b.customer.name),
-    service: b.businessId === businessId ? b.service.name : `${b.service.name} · ${branches.find((x) => x.id === b.businessId)?.name ?? ""}`,
+    service: branches.length < 2 ? b.service.name : `${b.service.name} · ${branches.find((x) => x.id === b.businessId)?.name ?? ""}`,
     price: formatMoney(b.priceCents, b.currency, locale),
     state: b.status === "CANCELLED" || b.status === "NO_SHOW" ? "CANCELLED" : !b.shareCodeId ? "OWN" : b.shareRewardAt ? "GIVEN" : "GIVE",
   }));
@@ -68,7 +69,12 @@ export default async function ShareFriendsPage({ params }: { params: Promise<{ l
   const friendsOf = new Map(friends.map((f) => [f.shareCodeId, f._count._all]));
   const earned = (userId: string) => points.filter((p) => p.userId === userId && (p.kind === "FIRST" || p.kind === "REPEAT")).reduce((n, p) => n + p.amountCents, 0);
   const money = (c: number) => formatMoney(c, business.defaultCurrency, locale);
-  const active = codes.filter((c) => c.clicks > 0 || friendsOf.has(c.id));
+  // One line per client: someone may still have an older code from another branch.
+  const clients = [...new Set(codes.map((c) => c.userId))].map((userId) => {
+    const own = codes.filter((c) => c.userId === userId);
+    return { id: userId, userId, code: own.map((c) => c.code).join(", "), clicks: own.reduce((n, c) => n + c.clicks, 0), friends: own.reduce((n, c) => n + (friendsOf.get(c.id) ?? 0), 0) };
+  });
+  const active = clients.filter((c) => c.clicks > 0 || c.friends > 0);
   const rows = await Promise.all(active.slice(0, 100).map(async (c) => ({ c, balance: await shareBalance(businessId, c.userId) })));
   const vi = locale === "vi";
   const fi = locale === "fi";
@@ -92,6 +98,12 @@ export default async function ShareFriendsPage({ params }: { params: Promise<{ l
       {!published?.landingPage?.published && (
         <p className="rounded-2xl bg-[#fbf4e2] px-5 py-4 text-[15px] font-semibold text-ink-900">
           {L("Website của tiệm chưa đăng, nên khách chưa chia sẻ được. Đăng website ở mục Website.", "Your website isn't published yet, so clients can't share. Publish it under Website.", "Verkkosivusi ei ole vielä julkaistu, joten asiakkaat eivät voi jakaa. Julkaise se kohdasta Verkkosivu.")}
+        </p>
+      )}
+      {branches.length > 1 && (
+        <p className="rounded-2xl bg-primary-50 px-5 py-4 text-[15px] leading-relaxed text-ink-900 ring-1 ring-primary-100">
+          <b>{L(`Một chương trình cho cả ${branches.length} tiệm`, `One programme for all ${branches.length} salons`, `Yksi ohjelma kaikille ${branches.length} salongille`)}: {branches.map((x) => x.name).join(", ")}.</b>{" "}
+          {L("Bật, tắt, mức giảm, nội dung và ảnh bạn lưu ở đây áp dụng cho tất cả.", "Switching it on or off, the percents, the texts and the pictures you save here apply to all of them.", "Tässä tallentamasi tila, prosentit, tekstit ja kuvat koskevat kaikkia.")}
         </p>
       )}
       <ShareSettingsForm initial={settings} locale={locale} readOnly={!owned.isOwner} today={today} />
@@ -150,7 +162,7 @@ export default async function ShareFriendsPage({ params }: { params: Promise<{ l
         {branches.length > 1 && (
           <p className="mt-1 text-sm text-ink-600">
             {L("Khách dùng chung điểm ở: ", "Clients' points work at: ", "Asiakkaiden pisteet käyvät näissä: ")}
-            {branches.map((x) => x.name).join(", ")}. {L("Số dư là của cả các tiệm; điểm đã cộng và đã dùng ở trên là của tiệm này.", "Balances cover all of them; points given and spent above are this salon's.", "Saldot koskevat kaikkia; yllä annetut ja käytetyt pisteet ovat tämän salongin.")}
+            {branches.map((x) => x.name).join(", ")}.
           </p>
         )}
         {rows.length ? (
@@ -177,7 +189,7 @@ export default async function ShareFriendsPage({ params }: { params: Promise<{ l
                       </td>
                       <td className="py-2.5 pr-3 font-mono font-bold">{c.code}</td>
                       <td className="py-2.5 pr-3">{c.clicks}</td>
-                      <td className="py-2.5 pr-3">{friendsOf.get(c.id) ?? 0}</td>
+                      <td className="py-2.5 pr-3">{c.friends}</td>
                       <td className="py-2.5 pr-3">{money(earned(c.userId))}</td>
                       <td className="py-2.5 font-bold">{money(balance)}</td>
                     </tr>

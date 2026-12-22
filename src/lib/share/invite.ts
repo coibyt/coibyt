@@ -1,7 +1,7 @@
 import { cache } from "react";
 import { prisma } from "@/lib/prisma";
 import { activeShare, pointsBranchIds } from "@/lib/share/server";
-import { splitFor } from "@/lib/share/config";
+import { brandOf, splitFor } from "@/lib/share/config";
 import { SERVICE_TAIL } from "@/lib/share/short";
 import { pickMedia } from "@/lib/share/media";
 import { loadShareMedia } from "@/lib/share/media-server";
@@ -47,7 +47,8 @@ export const loadInvite = cache(async (rawKey: string, tail?: string | null) => 
     // The service's own photo and video win over the salon's picks.
     image: service?.images[0] ? `/api/service-image/${service.images[0].id}` : picked.image,
     video: ownVideo ?? picked.video,
-    business,
+    // Good at every branch, so it speaks for all of them.
+    business: branches.length > 1 ? { ...business, name: brandOf(branches.map((b) => b.name)).brand ?? business.name, addressLine: null, city: brandOf(branches.map((b) => b.name)).places.join(", ") } : business,
     branches,
     service,
     // With sharing off the page still leads to booking, just without a discount.

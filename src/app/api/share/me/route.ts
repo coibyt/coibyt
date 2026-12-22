@@ -4,7 +4,7 @@ import { prisma } from "@/lib/prisma";
 import { rateLimit } from "@/lib/rate-limit";
 import { sendGiftCard } from "@/lib/share/gift-card";
 import { friendChoices } from "@/lib/share/config";
-import { activeShare, cancelGift, ensureShareCode, makeGift, renameShareCode } from "@/lib/share/server";
+import { activeShare, cancelGift, ensureShareCode, makeGift, pointsBranchIds, renameShareCode } from "@/lib/share/server";
 
 /** The sharer's own changes: { action, businessId, ... }. Only ever their own code and gifts. */
 export async function POST(req: Request) {
@@ -23,7 +23,7 @@ export async function POST(req: Request) {
     return r === "OK" ? NextResponse.json({ ok: true }) : NextResponse.json({ error: r }, { status: 400 });
   }
   if (b.action === "reports") {
-    await prisma.shareCode.updateMany({ where: { businessId, userId }, data: { reportEmails: b.on === true } });
+    await prisma.shareCode.updateMany({ where: { businessId: { in: await pointsBranchIds(businessId) }, userId }, data: { reportEmails: b.on === true } });
     return NextResponse.json({ ok: true });
   }
 
@@ -38,7 +38,7 @@ export async function POST(req: Request) {
   if (b.action === "split") {
     const friend = Number(b.friend);
     if (!friendChoices(s).includes(friend)) return NextResponse.json({ error: "SPLIT" }, { status: 400 });
-    await prisma.shareCode.update({ where: { id: code.id }, data: { sharerPercent: s.totalPercent - friend } });
+    await prisma.shareCode.updateMany({ where: { businessId: { in: await pointsBranchIds(businessId) }, userId }, data: { sharerPercent: s.totalPercent - friend } });
     return NextResponse.json({ ok: true });
   }
   if (b.action === "gift") {

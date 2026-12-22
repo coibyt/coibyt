@@ -89,6 +89,15 @@ export function splitFor(s: ShareSettings, chosenFriend: number | null | undefin
   return { friend, sharer: Math.max(0, s.totalPercent - friend) };
 }
 
+/** What an owner's branches are called together: the words their names start with ("Moja Beauty"),
+ * and each branch's own part ("Kamppi"). No common words: no brand, and the full names. */
+export function brandOf(names: string[]): { brand: string | null; places: string[] } {
+  const words = names.map((n) => n.trim().split(/\s+/));
+  let n = 0;
+  while (words.length > 1 && words.every((w) => w.length > n + 1 && w[n].toLowerCase() === words[0][n].toLowerCase())) n++;
+  return n ? { brand: words[0].slice(0, n).join(" "), places: words.map((w) => w.slice(n).join(" ")) } : { brand: null, places: names };
+}
+
 /** A code as typed: upper case, plain letters and digits only (Lan10, "lan 10", "LÂN10" → LAN10). */
 export function normalizeCode(raw: string): string {
   return raw

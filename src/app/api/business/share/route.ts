@@ -5,9 +5,9 @@ import { requireOwnerOnly } from "@/lib/current-business";
 import { businessWebsiteTier } from "@/lib/website-plan";
 import { formatInTimeZone } from "date-fns-tz";
 import { cleanShare, shareStage } from "@/lib/share/config";
-import { clearTrial, giveTrialPoints, loadShare, saveShareTexts } from "@/lib/share/server";
+import { clearTrial, giveTrialPoints, loadShare, saveShare, saveShareTexts } from "@/lib/share/server";
 
-/** The owner saves the salon's share-with-friends settings (Pro). */
+/** The owner saves the share-with-friends settings, for all their branches (Pro). */
 export async function PUT(req: Request) {
   const owned = await requireOwnerOnly();
   if (!owned) return NextResponse.json({ error: "FORBIDDEN" }, { status: 403 });
@@ -19,7 +19,7 @@ export async function PUT(req: Request) {
   const today = formatInTimeZone(new Date(), business.timezone, "yyyy-MM-dd");
   // Opened without a day: visits count from today.
   if (s.on && !s.startsOn) s.startsOn = today;
-  await prisma.shareProgram.upsert({ where: { businessId: owned.businessId }, create: { businessId: owned.businessId, ...s }, update: s });
+  await saveShare(owned.businessId, s);
   if (shareStage(s, today) === "OPEN" && shareStage(before, today) !== "OPEN") await clearTrial(owned.businessId);
   return NextResponse.json({ ok: true, settings: s });
 }

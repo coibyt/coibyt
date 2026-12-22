@@ -9,7 +9,7 @@ import { FollowButton } from "@/components/follow-button";
 import { BusinessChatButton } from "@/components/business-chat-button";
 import { auth } from "@/auth";
 import { bookingProtectStrings } from "@/lib/booking-protect-strings";
-import { activeShare, giftLeft, pointsBranches } from "@/lib/share/server";
+import { activeShare, giftLeft, pointsBranches, shareCodesOf } from "@/lib/share/server";
 import { splitFor } from "@/lib/share/config";
 import { shareStrings } from "@/lib/share/strings";
 import { ShareJoinCard } from "@/components/share/share-join-card";
@@ -58,7 +58,7 @@ export default async function BookingSuccessPage({
   const [salons, ownCode] = share
     ? await Promise.all([
         pointsBranches(booking.businessId),
-        session?.user ? prisma.shareCode.findUnique({ where: { businessId_userId: { businessId: booking.businessId, userId: session.user.id } }, select: { sharerPercent: true } }) : null,
+        session?.user ? shareCodesOf(booking.businessId, session.user.id).then((r) => r[0] ?? null) : null,
       ])
     : [[], null];
   // Someone who already shares sees the split they chose.
