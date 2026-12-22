@@ -5,7 +5,7 @@ import { SITE_URL } from "@/lib/email/ui";
 import { shareShortLink } from "@/lib/share/short";
 import { formatMoney } from "@/lib/money";
 import { friendChoices, splitFor, MAX_RENAMES } from "@/lib/share/config";
-import { activeShare, ensureShareCode, findGift, loadShareTexts, shareBalance, shortName } from "@/lib/share/server";
+import { activeShare, ensureShareCode, findGift, loadShareTexts, pointsBranches, shareBalance, shortName } from "@/lib/share/server";
 import { textsFor } from "@/lib/share/texts";
 import { shareStrings } from "@/lib/share/strings";
 import { ShareKit, type ShareKitData } from "@/components/share/share-kit";
@@ -44,13 +44,16 @@ export default async function MySharePage({ params, searchParams }: { params: Pr
 
   const settings = (await activeShare(current))!;
   const code = await ensureShareCode(current, userId);
+  // Points and gifts are one purse for all branches of the owner.
+  const branches = await pointsBranches(current);
+  const purse = { in: branches.map((x) => x.id) };
   const [business, services, balance, friends, history, gifts, me] = await Promise.all([
     prisma.business.findUniqueOrThrow({ where: { id: current }, select: { id: true, slug: true, name: true, addressLine: true, city: true, defaultCurrency: true, defaultLocale: true } }),
     prisma.service.findMany({ where: { businessId: current, active: true, bookingMode: "STAFF" }, orderBy: [{ sortOrder: "asc" }, { createdAt: "asc" }], select: { id: true, name: true, priceCents: true, currency: true, videoUrl: true }, take: 80 }),
     shareBalance(current, userId),
     prisma.shareFriend.findMany({ where: { shareCodeId: code.id }, orderBy: { createdAt: "desc" }, take: 100 }),
-    prisma.sharePoint.findMany({ where: { businessId: current, userId }, orderBy: { createdAt: "desc" }, take: 50 }),
-    prisma.shareGift.findMany({ where: { businessId: current, fromUserId: userId }, orderBy: { createdAt: "desc" }, take: 30 }),
+    prisma.sharePoint.findMany({ where: { businessId: purse, userId }, orderBy: { createdAt: "desc" }, take: 50 }),
+    prisma.shareGift.findMany({ where: { businessId: purse, fromUserId: userId }, orderBy: { createdAt: "desc" }, take: 30 }),
     prisma.user.findUnique({ where: { id: userId }, select: { name: true } }),
   ]);
   const [friendUsers, firstBookings] = await Promise.all([
@@ -88,6 +91,7 @@ export default async function MySharePage({ params, searchParams }: { params: Pr
     services: services.map((x) => ({ id: x.id, name: x.name, price: x.priceCents > 0 ? formatMoney(x.priceCents, x.currency, locale) : "", video: x.videoUrl, link: shareShortLink(SITE_URL, code.linkKey, x.id, lang.slice(8)) })),
     imageBase: `${SITE_URL}/api/share/image?k=${code.linkKey}&l=${locale}`,
     balance: money(Math.max(0, balance)),
+    pointsAt: branches.length > 1 ? branches.map((x) => x.name) : [],
     currency: business.defaultCurrency,
     stats: { clicks: code.clicks, booked: friendRows.filter((r) => r.status !== "CANCELLED").length, came: friendRows.filter((r) => r.status === "DONE").length },
     friends: friendRows,

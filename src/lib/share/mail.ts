@@ -20,9 +20,11 @@ export async function sendShareMail(p: { kind: "booked" | "points"; shareCodeId:
     const locale = ["vi", "en", "fi"].includes(user.locale) ? user.locale : "en";
     const s = shareStrings(locale);
     const money = (c: number) => formatMoney(c, business.defaultCurrency, locale);
-    const { shareBalance } = await import("@/lib/share/server");
+    const { pointsBranches, shareBalance } = await import("@/lib/share/server");
     const subject = p.kind === "booked" ? s.mailBookedSubject(p.friend, business.name) : s.mailPointsSubject(money(p.cents ?? 0), business.name);
     const text = p.kind === "booked" ? s.mailBookedText(p.friend) : s.mailPointsText(p.friend, money(p.cents ?? 0), money(await shareBalance(code.businessId, code.userId)));
+    const branches = p.kind === "points" ? await pointsBranches(code.businessId) : [];
+    const where = branches.length > 1 ? ` ${s.pointsAt(branches.map((b) => b.name).join(", "))}` : "";
     const stop = `${SITE_URL}/api/share/stop?k=${code.id}`;
     await sendMail({
       to: user.email,
@@ -34,7 +36,7 @@ export async function sendShareMail(p: { kind: "booked" | "points"; shareCodeId:
         preheader: text,
         brand: salonBrand(business.name, business.logoUrl, business.city),
         hero: { eyebrow: s.title, title: esc(subject), tone: "brand" },
-        body: para(esc(text)) + button(sharePageUrl(locale, code.businessId), s.mailCta) + para(`<a href="${stop}">${esc(s.mailStop)}</a>`, { muted: true, small: true, mt: 24 }),
+        body: para(esc(text + where)) + button(sharePageUrl(locale, code.businessId), s.mailCta) + para(`<a href="${stop}">${esc(s.mailStop)}</a>`, { muted: true, small: true, mt: 24 }),
       }),
     });
   } catch (err) {

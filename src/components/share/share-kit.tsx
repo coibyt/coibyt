@@ -27,6 +27,8 @@ export type ShareKitData = {
   services: { id: string; name: string; price: string; video: string | null; link: string }[];
   imageBase: string;
   balance: string;
+  /** The owner's branches where the points work, when there is more than one. */
+  pointsAt: string[];
   currency: string;
   stats: { clicks: number; booked: number; came: number };
   friends: { name: string; date: string; status: string }[];
@@ -149,10 +151,13 @@ export function ShareKit({ data: d }: { data: ShareKitData }) {
       {/* Points */}
       <section className={`${CARD} flex flex-wrap items-center justify-between gap-4 bg-gradient-to-br from-primary-50 to-white`}>
         <div>
-          <p className="text-sm font-semibold text-ink-600">{s.balance} · {d.salon}</p>
+          <p className="text-sm font-semibold text-ink-600">{d.pointsAt.length ? s.balance : `${s.balance} · ${d.salon}`}</p>
           <p className="text-3xl font-extrabold tracking-tight text-primary-800">{d.balance}</p>
         </div>
-        <p className="max-w-sm text-sm leading-relaxed text-ink-600">{s.pointsNote}</p>
+        <p className="max-w-sm text-sm leading-relaxed text-ink-600">
+          {d.pointsAt.length ? <span className="font-semibold text-ink-800">{s.pointsAt(d.pointsAt.join(", "))} </span> : null}
+          {s.pointsNote}
+        </p>
       </section>
 
       {/* Code and link */}

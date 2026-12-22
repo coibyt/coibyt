@@ -99,17 +99,36 @@ export async function findShareCode(businessId: string, raw: string) {
 /** Bookings that still hold the points or gift they used. */
 const LIVE = { status: { notIn: ["CANCELLED" as const] } };
 
+/** The salons whose points are one purse (owner, 2026-12-22): every branch of the same owner
+ * that uses the same currency, itself included. Points earned at one are spent at any. Each
+ * row keeps the branch it happened at. */
+export async function pointsBranches(businessId: string): Promise<{ id: string; name: string }[]> {
+  const own = await prisma.business.findUnique({ where: { id: businessId }, select: { id: true, name: true, ownerId: true, defaultCurrency: true, isDemo: true } });
+  if (!own) return [];
+  if (own.isDemo) return [{ id: own.id, name: own.name }];
+  return prisma.business.findMany({ where: { ownerId: own.ownerId, defaultCurrency: own.defaultCurrency, isDemo: false }, select: { id: true, name: true }, orderBy: { createdAt: "asc" } });
+}
+export const pointsBranchIds = async (businessId: string) => (await pointsBranches(businessId)).map((b) => b.id);
+
+/** Whether points can be used here: sharing is on at this salon or at another of its branches. */
+export async function pointsOpen(businessId: string): Promise<boolean> {
+  if (await activeShare(businessId)) return true;
+  for (const id of await pointsBranchIds(businessId)) if (id !== businessId && (await activeShare(id))) return true;
+  return false;
+}
+
 export async function shareBalance(businessId: string, userId: string): Promise<number> {
-  const rows = await prisma.sharePoint.findMany({ where: { businessId, userId }, select: { amountCents: true, kind: true, bookingId: true } });
+  const rows = await prisma.sharePoint.findMany({ where: { businessId: { in: await pointsBranchIds(businessId) }, userId }, select: { amountCents: true, kind: true, bookingId: true } });
   const spentOn = rows.filter((r) => r.kind === "SPENT" && r.bookingId).map((r) => r.bookingId!);
   const live = new Set(spentOn.length ? (await prisma.booking.findMany({ where: { id: { in: spentOn }, ...LIVE }, select: { id: true } })).map((b) => b.id) : []);
   return rows.reduce((n, r) => n + (r.kind === "SPENT" && r.bookingId && !live.has(r.bookingId) ? 0 : r.amountCents), 0);
 }
 
-/** A gift of points that is still unused. */
+/** A gift of points that is still unused, from this salon or another of its branches. */
 export async function findGift(businessId: string, raw: string) {
   const gift = await prisma.shareGift.findUnique({ where: { code: normalizeCode(raw) } });
-  if (!gift || gift.businessId !== businessId || gift.cancelledAt) return null;
+  if (!gift || gift.cancelledAt) return null;
+  if (gift.businessId !== businessId && !(await pointsBranchIds(businessId)).includes(gift.businessId)) return null;
   const used = await prisma.booking.findFirst({ where: { shareGiftId: gift.id, ...LIVE }, select: { id: true } });
   return used ? null : gift;
 }

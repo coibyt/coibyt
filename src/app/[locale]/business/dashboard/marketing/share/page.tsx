@@ -10,7 +10,7 @@ import { shareShortLink } from "@/lib/share/short";
 import { requireOwnerOrReadOnlyViewer } from "@/lib/current-business";
 import { formatMoney } from "@/lib/money";
 import { prisma } from "@/lib/prisma";
-import { loadShare, loadShareTexts, settleShareRewards, shareBalance, shortName } from "@/lib/share/server";
+import { loadShare, loadShareTexts, pointsBranches, settleShareRewards, shareBalance, shortName } from "@/lib/share/server";
 import { shareStrings } from "@/lib/share/strings";
 import { businessWebsiteTier } from "@/lib/website-plan";
 
@@ -27,7 +27,7 @@ export default async function ShareFriendsPage({ params }: { params: Promise<{ l
   if ((await businessWebsiteTier(owned.businessId)) === "FREE") return <ProLock locale={locale} feature="share" isOwner={owned.isOwner} />;
   const businessId = owned.businessId;
   await settleShareRewards(businessId).catch((err) => console.error("[share] settle", err));
-  const [settings, business, codes, friends, points, gifts, published, texts, firstService, media] = await Promise.all([
+  const [settings, business, codes, friends, points, gifts, published, texts, firstService, media, branches] = await Promise.all([
     loadShare(businessId),
     prisma.business.findUniqueOrThrow({ where: { id: businessId }, select: { defaultCurrency: true, defaultLocale: true, slug: true, name: true, addressLine: true, city: true } }),
     prisma.shareCode.findMany({ where: { businessId }, orderBy: { createdAt: "desc" }, take: 300 }),
@@ -38,6 +38,7 @@ export default async function ShareFriendsPage({ params }: { params: Promise<{ l
     loadShareTexts(businessId),
     prisma.service.findFirst({ where: { businessId, active: true, bookingMode: "STAFF" }, orderBy: [{ sortOrder: "asc" }, { createdAt: "asc" }], select: { id: true, name: true, priceCents: true, currency: true } }),
     loadShareMedia(businessId),
+    pointsBranches(businessId),
   ]);
   const users = new Map((await prisma.user.findMany({ where: { id: { in: codes.map((c) => c.userId) } }, select: { id: true, name: true, email: true } })).map((u) => [u.id, u]));
   const friendsOf = new Map(friends.map((f) => [f.shareCodeId, f._count._all]));
@@ -90,6 +91,12 @@ export default async function ShareFriendsPage({ params }: { params: Promise<{ l
         <p className="mt-1 text-sm text-ink-600">
           {L(`Điểm đã cộng: ${money(totalEarned)} · Điểm khách đã dùng: ${money(totalSpent)} · Mã quà chưa hủy: ${gifts}`, `Points given: ${money(totalEarned)} · Points spent: ${money(totalSpent)} · Gift codes: ${gifts}`, `Pisteitä annettu: ${money(totalEarned)} · Käytetty: ${money(totalSpent)} · Lahjakoodeja: ${gifts}`)}
         </p>
+        {branches.length > 1 && (
+          <p className="mt-1 text-sm text-ink-600">
+            {L("Khách dùng chung điểm ở: ", "Clients' points work at: ", "Asiakkaiden pisteet käyvät näissä: ")}
+            {branches.map((x) => x.name).join(", ")}. {L("Số dư là của cả các tiệm; điểm đã cộng và đã dùng ở trên là của tiệm này.", "Balances cover all of them; points given and spent above are this salon's.", "Saldot koskevat kaikkia; yllä annetut ja käytetyt pisteet ovat tämän salongin.")}
+          </p>
+        )}
         {rows.length ? (
           <div className="mt-3 overflow-x-auto">
             <table className="w-full min-w-[560px] text-left text-sm">

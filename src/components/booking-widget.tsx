@@ -360,7 +360,7 @@ export function BookingWidget({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  // Share-with-friends points the signed-in customer has at this salon.
+  // Share-with-friends points the signed-in customer has at this salon and the owner's other branches.
   const [pointsBalance, setPointsBalance] = useState(0);
   const [usePoints, setUsePoints] = useState(false);
   useEffect(() => {
