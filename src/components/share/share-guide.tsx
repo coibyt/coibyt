@@ -48,7 +48,7 @@ export function ShareGuide({ locale }: { locale: string }) {
           controls
           playsInline
           preload="none"
-          poster={`/share/share-howto-${lang}.jpg`}
+          poster={`/share/share-howto-cover-${lang}.jpg`}
           src={`/share/share-howto-${lang}.mp4`}
           aria-label={s.guideVideo}
           onTimeUpdate={(e) => {
