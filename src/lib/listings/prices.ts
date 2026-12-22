@@ -170,8 +170,8 @@ export function priceWords(m: Market, service: string, lang: Lang, p: CityPrices
       };
     case "en":
       return {
-        h1: `${S} prices in ${city} (${year})`,
-        title: `${S} prices in ${city} ${year} – from ${n} salons' own price lists | VaraaAi`,
+        h1: `${S} in ${city}: prices ${year}`,
+        title: `${S} in ${city}: prices ${year} – from ${n} salons' own price lists | VaraaAi`,
         lead: `We read the prices that ${n} salons in ${city} publish on their own websites. The usual starting price is ${start}.`,
         cards: { start: "Usual starting price", middle: "Most prices", span: "Lowest and highest starting price", salons: "Salons that publish prices" },
         sourceTitle: "Where do these figures come from?",
