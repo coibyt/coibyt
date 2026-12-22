@@ -14,7 +14,7 @@ const PREVIEW_BOTS = /facebookexternalhit|facebot|meta-externalagent|zalo|whatsa
 // the /s/ and /c/ short booking links salons send in messages, the /r/ invite links
 // clients send to friends. Files (a dot
 // in the path) are skipped too.
-const SKIP = /^\/(api|trpc|_next|_vercel|embed|site|life(\/|$)|estate(\/|$)|q\/|r\/|s\/|c\/)/;
+const SKIP = /^\/(api|trpc|_next|_vercel|embed|site|life(\/|$)|estate(\/|$)|q\/|r\/|g\/|s\/|c\/)/;
 
 // VaraaAi Life (docs/LIFE-PLAN.md): restaurants, courts, pet hotels, classes
 // and at-home services, on their own host. Same app, its own pages under

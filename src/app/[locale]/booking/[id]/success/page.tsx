@@ -9,7 +9,7 @@ import { FollowButton } from "@/components/follow-button";
 import { BusinessChatButton } from "@/components/business-chat-button";
 import { auth } from "@/auth";
 import { bookingProtectStrings } from "@/lib/booking-protect-strings";
-import { activeShare } from "@/lib/share/server";
+import { activeShare, giftLeft } from "@/lib/share/server";
 import { splitFor } from "@/lib/share/config";
 import { shareStrings } from "@/lib/share/strings";
 import { Share2 } from "lucide-react";
@@ -50,6 +50,9 @@ export default async function BookingSuccessPage({
   // Share with friends: invite the customer to share, when the salon has it on.
   const share = await activeShare(booking.businessId, { userId: session?.user?.id }).catch(() => null);
   const S = shareStrings(locale);
+  // Paid with a points gift card: what is left on it.
+  const gift = booking.shareGiftId && session?.user?.id === booking.customerId ? await prisma.shareGift.findUnique({ where: { id: booking.shareGiftId } }) : null;
+  const giftRest = gift ? await giftLeft(gift) : 0;
 
   return (
     <div className="container flex max-w-lg flex-col items-center gap-4 py-20 text-center">
@@ -137,6 +140,14 @@ export default async function BookingSuccessPage({
               )}
             </div>
           )}
+        </div>
+      )}
+      {gift && giftRest > 0 && (
+        <div className="w-full rounded-3xl bg-primary-50 p-5 text-left ring-1 ring-primary-100">
+          <p className="text-[15px] font-semibold text-ink-900">{S.giftLeftAfter(formatMoney(giftRest, booking.currency, locale))}</p>
+          <a href={`/g/${gift.code}?locale=${locale}`} className="mt-2 inline-flex min-h-[44px] items-center font-bold text-primary-700 underline">
+            {S.giftSee}
+          </a>
         </div>
       )}
       {share && (

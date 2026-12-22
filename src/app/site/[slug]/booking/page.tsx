@@ -11,6 +11,7 @@ import { categoryNameMap } from "@/lib/service-groups";
 import type { Metadata } from "next";
 import { siteMetadata } from "@/lib/site-seo";
 import { ShareLinkCatcher } from "@/components/share/share-link-catcher";
+import { isGiftCode } from "@/lib/share/gift-designs";
 import { codeFromLink } from "@/lib/share/server";
 import { SITE_URL } from "@/lib/email/ui";
 
@@ -25,7 +26,7 @@ export async function generateMetadata({
   const meta = await siteMetadata(slug, locale, "booking");
   // A sharer's link shows the picture with the friend's discount and code.
   if (!r || !/^[A-Za-z0-9]{4,16}$/.test(r)) return meta;
-  const image = `${SITE_URL}/api/share/image?k=${r}${locale ? `&l=${encodeURIComponent(locale)}` : ""}`;
+  const image = isGiftCode(r) ? `${SITE_URL}/api/share/gift/${r}.png` : `${SITE_URL}/api/share/image?k=${r}${locale ? `&l=${encodeURIComponent(locale)}` : ""}`;
   return { ...meta, openGraph: { ...meta.openGraph, images: [{ url: image, width: 1200, height: 630 }] }, twitter: { card: "summary_large_image", images: [image] } };
 }
 

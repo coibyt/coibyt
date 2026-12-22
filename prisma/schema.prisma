@@ -3797,6 +3797,14 @@ model ShareGift {
   code        String    @unique @db.VarChar(16)
   amountCents Int
   toName      String?   @db.VarChar(80)
+  // How the card looks and reads (src/lib/share/gift-designs.ts), and its emails.
+  design      String?   @db.VarChar(20)
+  fromName    String?   @db.VarChar(80)
+  message     String?   @db.VarChar(200)
+  locale      String?   @db.VarChar(5)
+  sentTo      String?   @db.VarChar(191)
+  sentAt      DateTime?
+  sends       Int       @default(0)
   cancelledAt DateTime?
   trial       Boolean   @default(false)
   createdAt   DateTime  @default(now())

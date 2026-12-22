@@ -6,6 +6,7 @@ import { prisma } from "@/lib/prisma";
 import { businessWebsiteTier } from "@/lib/website-plan";
 import { emailKey } from "@/lib/wheel/server";
 import { MAX_RENAMES, OLD_CODE_DAYS, SETTLE_AFTER_HOURS, cleanShare, codeProblem, normalizeCode, phoneTail, shareStage, splitFor, type ShareSettings } from "@/lib/share/config";
+import { GIFT_DESIGNS, GIFT_MESSAGE_MAX, giftLocale, isGiftCode } from "@/lib/share/gift-designs";
 import { sendShareMail } from "@/lib/share/mail";
 import { cleanTexts, type ShareTexts } from "@/lib/share/texts";
 
@@ -179,25 +180,34 @@ export async function shareBalance(businessId: string, userId: string, trial = f
   return (await livePoints(rows, db)).reduce((n, r) => n + r.amountCents, 0);
 }
 
-/** A gift of points that is still unused, from this salon or another of its branches. */
+/** What is left of a gift: a card can pay for several visits, and gets its money back when one
+ * of them is cancelled. */
+export async function giftLeft(gift: { id: string; amountCents: number }, db: Db = prisma): Promise<number> {
+  const used = await db.booking.findMany({ where: { shareGiftId: gift.id, ...LIVE }, select: { shareDiscountCents: true } });
+  return Math.max(0, gift.amountCents - used.reduce((n, b) => n + (b.shareDiscountCents ?? 0), 0));
+}
+
+/** A gift of points with money left on it, from this salon or another of its branches. */
 export async function findGift(businessId: string, raw: string) {
   const gift = await prisma.shareGift.findUnique({ where: { code: normalizeCode(raw) } });
   if (!gift || gift.cancelledAt) return null;
   if (gift.businessId !== businessId && !(await pointsBranchIds(businessId)).includes(gift.businessId)) return null;
-  const used = await prisma.booking.findFirst({ where: { shareGiftId: gift.id, ...LIVE }, select: { id: true } });
-  return used ? null : gift;
+  const left = await giftLeft(gift);
+  return left > 0 ? { ...gift, left } : null;
 }
 
+const line = (s: string, max: number) => s.replace(/\s+/g, " ").trim().slice(0, max).trim() || null;
+
 /** Points made into a gift code for someone else, taken from the balance at once. */
-export async function makeGift(businessId: string, userId: string, amountCents: number, toName: string, trial = false) {
+export async function makeGift(businessId: string, userId: string, amountCents: number, card: { toName: string; fromName: string; message: string; design: string; locale: string }, trial = false) {
   if (!Number.isInteger(amountCents) || amountCents < 1) return { ok: false as const, error: "AMOUNT" };
   for (let i = 0; i < 10; i++) {
-    const code = `QUA${random(6)}`;
+    const code = `QUA${random(8)}`;
     if (await taken(code)) continue;
     const gift = await prisma.$transaction(async (tx) => {
       await lockPoints(tx, userId);
       if (amountCents > (await shareBalance(businessId, userId, trial, tx))) return null;
-      const g = await tx.shareGift.create({ data: { businessId, fromUserId: userId, code, amountCents, toName: toName.slice(0, 80) || null, trial } });
+      const g = await tx.shareGift.create({ data: { businessId, fromUserId: userId, code, amountCents, trial, toName: line(card.toName, 80), fromName: line(card.fromName, 80), message: line(card.message, GIFT_MESSAGE_MAX), design: GIFT_DESIGNS.some((d) => d.id === card.design) ? card.design : null, locale: giftLocale(card.locale) } });
       await tx.sharePoint.create({ data: { businessId, userId, amountCents: -amountCents, kind: "GIFT", giftId: g.id, trial } });
       return g;
     });
@@ -218,7 +228,14 @@ export async function cancelGift(giftId: string, userId: string) {
   });
 }
 
-/** Locks the gift and tells whether it is still there to use: for a transaction that uses it up. */
+/** Locks the gift and tells what is left on it: for a transaction that spends from it. */
+async function lockedGiftLeft(tx: Prisma.TransactionClient, giftId: string) {
+  await lockGift(tx, giftId);
+  const gift = await tx.shareGift.findUnique({ where: { id: giftId }, select: { id: true, amountCents: true, cancelledAt: true } });
+  return gift && !gift.cancelledAt ? giftLeft(gift, tx) : 0;
+}
+
+/** Locks the gift and tells whether nothing of it has been used: only then can it be taken back. */
 async function giftUnused(tx: Prisma.TransactionClient, giftId: string) {
   await lockGift(tx, giftId);
   const gift = await tx.shareGift.findUnique({ where: { id: giftId }, select: { cancelledAt: true } });
@@ -227,10 +244,10 @@ async function giftUnused(tx: Prisma.TransactionClient, giftId: string) {
 
 /** First thing in the transaction that makes a booking: locks what it uses from sharing and
  * checks it is all still there. Throws SHARE_POINTS, SHARE_GIFT or SHARE_NOT_NEW. */
-export async function claimShare(tx: Prisma.TransactionClient, p: { businessId: string; customerId: string; pointsCents: number; giftId: string | null; friend: boolean; trial: boolean }) {
+export async function claimShare(tx: Prisma.TransactionClient, p: { businessId: string; customerId: string; pointsCents: number; giftId: string | null; giftCents: number; friend: boolean; trial: boolean }) {
   if (p.pointsCents <= 0 && !p.giftId && !p.friend) return;
   await lockPoints(tx, p.customerId);
-  if (p.giftId && !(await giftUnused(tx, p.giftId))) throw new Error("SHARE_GIFT");
+  if (p.giftId && (await lockedGiftLeft(tx, p.giftId)) < Math.max(1, p.giftCents)) throw new Error("SHARE_GIFT");
   if (p.pointsCents > 0 && (await shareBalance(p.businessId, p.customerId, p.trial, tx)) < p.pointsCents) throw new Error("SHARE_POINTS");
   // Trials may be repeated, and with regular clients.
   if (p.friend && !p.trial && (await tx.booking.findFirst({ where: { businessId: { in: await pointsBranchIds(p.businessId) }, customerId: p.customerId, shareTrial: false, ...LIVE }, select: { id: true } }))) throw new Error("SHARE_NOT_NEW");
@@ -266,7 +283,7 @@ export async function resolveShareDiscount(p: { businessId: string; code: string
   const unknown = !p.userId && !p.email;
   if (gift) {
     if (gift.trial && !unknown && !(await activeShare(p.businessId, who))?.isTrial) return { error: "TRIAL" };
-    return { kind: "gift", amountCents: gift.amountCents, gift: { id: gift.id, code: gift.code, trial: gift.trial } };
+    return { kind: "gift", amountCents: gift.left, gift: { id: gift.id, code: gift.code, trial: gift.trial } };
   }
   const row = await findShareCode(p.businessId, p.code);
   if (!row) return null;
@@ -472,6 +489,8 @@ async function reward(bookingId: string, userId: string | undefined, businessId:
 /** The code a visitor brings from a sharer's link (?r=<key>) or its cookie, while sharing is on here. */
 export async function codeFromLink(businessId: string, key: string | null | undefined): Promise<string | null> {
   if (!key) return null;
+  // A gift card's QR code brings its own code.
+  if (isGiftCode(key)) return (await findGift(businessId, key)) ? key : null;
   const row = await prisma.shareCode.findUnique({ where: { linkKey: key.slice(0, 16) }, select: { businessId: true, code: true, userId: true } });
   // In a trial the link works for whoever a tester sends it to; booking then checks who they are.
   if (!row || row.businessId !== businessId || !(await activeShare(businessId, { userId: row.userId }))) return null;

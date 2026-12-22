@@ -1096,6 +1096,9 @@ export function BookingWidget({
               <span className="shrink-0">-{formatMoney(discountCents, service.currency, locale)}</span>
             </div>
           )}
+          {discount?.amountCents != null && discount.amountCents > discountCents && (
+            <p className="text-sm font-medium text-teal-700">{S.giftRest(formatMoney(discount.amountCents - discountCents, service.currency, locale))}</p>
+          )}
           {pointsBalance > 0 && subtotalCents - discountCents > 0 && (
             <label className="flex items-center justify-between gap-3 text-sm text-teal-700">
               <span className="flex items-center gap-2">

@@ -5,7 +5,7 @@ import { SITE_URL } from "@/lib/email/ui";
 import { shareShortLink } from "@/lib/share/short";
 import { formatMoney } from "@/lib/money";
 import { friendChoices, splitFor, MAX_RENAMES } from "@/lib/share/config";
-import { activeShare, ensureShareCode, findGift, livePoints, loadShareTexts, pointsBranches, shareBalance, shortName } from "@/lib/share/server";
+import { activeShare, ensureShareCode, giftLeft, livePoints, loadShareTexts, pointsBranches, shareBalance, shortName } from "@/lib/share/server";
 import { textsFor } from "@/lib/share/texts";
 import { shareStrings } from "@/lib/share/strings";
 import { ShareKit, type ShareKitData } from "@/components/share/share-kit";
@@ -71,7 +71,7 @@ export default async function MySharePage({ params, searchParams }: { params: Pr
   const money = (c: number) => formatMoney(c, business.defaultCurrency, locale);
   const day = new Intl.DateTimeFormat(locale === "vi" ? "vi-VN" : locale === "fi" ? "fi-FI" : "en-GB", { dateStyle: "short" });
   const split = splitFor(settings, code.sharerPercent == null ? null : settings.totalPercent - code.sharerPercent);
-  const liveGifts = new Set((await Promise.all(gifts.map(async (g) => ((await findGift(current, g.code)) ? g.id : null)))).filter(Boolean));
+  const leftOf = new Map(await Promise.all(gifts.map(async (g) => [g.id, g.cancelledAt ? 0 : await giftLeft(g)] as const)));
   const lang = locale === business.defaultLocale ? "" : `&locale=${locale}`;
 
   const friendRows = friends.map((f) => {
@@ -93,7 +93,6 @@ export default async function MySharePage({ params, searchParams }: { params: Pr
     choices: settings.allowSplit ? friendChoices(settings) : [],
     repeatPercent: settings.repeatPercent,
     bookingLink: shareShortLink(SITE_URL, code.linkKey, null, lang.slice(8)),
-    salonLink: `${SITE_URL}/site/${business.slug}/booking${lang ? `?${lang.slice(1)}` : ""}`,
     services: services.map((x) => ({ id: x.id, name: x.name, price: x.priceCents > 0 ? formatMoney(x.priceCents, x.currency, locale) : "", video: x.videoUrl, link: shareShortLink(SITE_URL, code.linkKey, x.id, lang.slice(8)) })),
     imageBase: `${SITE_URL}/api/share/image?k=${code.linkKey}&l=${locale}`,
     balance: money(Math.max(0, balance)),
@@ -102,7 +101,7 @@ export default async function MySharePage({ params, searchParams }: { params: Pr
     stats: { clicks: code.clicks, booked: friendRows.filter((r) => r.status !== "CANCELLED").length, came: friendRows.filter((r) => r.status === "DONE").length },
     friends: friendRows,
     history: history.map((h) => ({ id: h.id, kind: h.kind, amount: (h.amountCents > 0 ? "+" : "−") + money(Math.abs(h.amountCents)), date: day.format(h.createdAt) })),
-    gifts: gifts.map((g) => ({ id: g.id, code: g.code, amount: money(g.amountCents), toName: g.toName ?? "", state: g.cancelledAt ? "BACK" : liveGifts.has(g.id) ? "OPEN" : "USED" })),
+    gifts: gifts.map((g) => ({ id: g.id, code: g.code, amount: money(g.amountCents), toName: g.toName ?? "", sentTo: g.sentTo ?? "", left: money(leftOf.get(g.id) ?? 0), state: g.cancelledAt ? "BACK" : leftOf.get(g.id) === g.amountCents ? "OPEN" : leftOf.get(g.id) ? "PART" : "USED" })),
     salons: salons.length > 1 ? salons.map((x) => ({ id: x.id, name: x.name })) : [],
     texts: textsFor(await loadShareTexts(current), locale),
   };

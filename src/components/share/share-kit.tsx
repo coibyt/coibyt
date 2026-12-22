@@ -2,9 +2,10 @@
 
 import { useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
-import { Check, Copy, Download, Gift, Link2, Mail, MessageCircle, Share2 } from "lucide-react";
+import { Check, Copy, Download, Link2, Mail, MessageCircle, Share2 } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { shareStrings, type PostVars } from "@/lib/share/strings";
+import { GiftCardMaker } from "@/components/share/gift-card-maker";
 import { fillText, type TextKind } from "@/lib/share/texts";
 
 export type ShareKitData = {
@@ -22,8 +23,6 @@ export type ShareKitData = {
   choices: number[];
   repeatPercent: number;
   bookingLink: string;
-  /** The salon's booking page without the sharer's link, for gifts. */
-  salonLink: string;
   services: { id: string; name: string; price: string; video: string | null; link: string }[];
   imageBase: string;
   balance: string;
@@ -33,7 +32,7 @@ export type ShareKitData = {
   stats: { clicks: number; booked: number; came: number };
   friends: { name: string; date: string; status: string }[];
   history: { id: string; kind: string; amount: string; date: string }[];
-  gifts: { id: string; code: string; amount: string; toName: string; state: "OPEN" | "USED" | "BACK" }[];
+  gifts: { id: string; code: string; amount: string; toName: string; sentTo: string; left: string; state: "OPEN" | "PART" | "USED" | "BACK" }[];
   salons: { id: string; name: string }[];
   /** What clients send, in this language: the salon's own words or VaraaAi's. */
   texts: Record<TextKind, string>;
@@ -103,23 +102,6 @@ export function ShareKit({ data: d }: { data: ShareKitData }) {
     setRenaming(false);
     router.refresh();
   };
-
-  // Gifts.
-  const [giftAmount, setGiftAmount] = useState("");
-  const [giftTo, setGiftTo] = useState("");
-  const [giftErr, setGiftErr] = useState<string | null>(null);
-  const [newGift, setNewGift] = useState<{ code: string; amount: string } | null>(null);
-  const unit = d.currency === "VND" ? 1 : 100;
-  const makeGift = async () => {
-    const amountCents = Math.round(Number(giftAmount.replace(",", ".")) * unit);
-    const r = await post({ action: "gift", businessId: d.businessId, amountCents, toName: giftTo });
-    if (!r.ok) return setGiftErr(s.giftErr[r.data.error] ?? s.giftErr.AMOUNT);
-    setGiftErr(null);
-    setNewGift({ code: r.data.code, amount: `${giftAmount} ${d.currency === "EUR" ? "€" : d.currency}` });
-    setGiftAmount("");
-    router.refresh();
-  };
-  const giftText = newGift ? s.giftMsg(newGift.amount, newGift.code, d.salon, d.salonLink) : "";
 
   const channels = useMemo(
     () => [
@@ -314,73 +296,7 @@ export function ShareKit({ data: d }: { data: ShareKitData }) {
         </label>
       </section>
 
-      {/* Gifts */}
-      <section className={CARD}>
-        <h2 className={`${H2} flex items-center gap-2`}>
-          <Gift className="h-5 w-5 text-primary-700" />
-          {s.giftTitle}
-        </h2>
-        <p className="mt-1 text-sm text-ink-600">{s.giftHint}</p>
-        <div className="mt-3 grid gap-3 sm:grid-cols-[140px_1fr_auto] sm:items-end">
-          <label className="text-sm font-semibold text-ink-600">
-            {s.giftAmount} ({d.currency === "EUR" ? "€" : d.currency})
-            <input inputMode="decimal" value={giftAmount} onChange={(e) => setGiftAmount(e.target.value)} className="input mt-1.5" />
-          </label>
-          <label className="text-sm font-semibold text-ink-600">
-            {s.giftTo}
-            <input value={giftTo} onChange={(e) => setGiftTo(e.target.value)} maxLength={80} className="input mt-1.5" />
-          </label>
-          <button type="button" onClick={makeGift} disabled={!giftAmount} className={`${BTN} bg-primary-700 text-white disabled:opacity-50`}>
-            {s.giftMake}
-          </button>
-        </div>
-        {giftErr && <p className="mt-2 text-sm text-berry-600">{giftErr}</p>}
-        {newGift && (
-          <div className="mt-4 rounded-2xl bg-primary-50 p-4">
-            <p className="font-mono text-xl font-extrabold text-primary-800">{newGift.code}</p>
-            <p className="mt-2 whitespace-pre-line text-sm text-ink-700">{giftText}</p>
-            <div className="mt-3 flex flex-wrap gap-2">
-              <button type="button" onClick={() => copy("gift", giftText)} className={`${BTN} bg-primary-700 text-white`}>
-                {done === "gift" ? <Check className="h-4 w-4" /> : <Copy className="h-4 w-4" />}
-                {done === "gift" ? s.copied : s.copy}
-              </button>
-              <a href={`mailto:?subject=${encodeURIComponent(d.salon)}&body=${encodeURIComponent(giftText)}`} className={`${BTN} bg-white text-ink-800 ring-1 ring-ink-200`}>
-                <Mail className="h-4 w-4" />
-                {s.email}
-              </a>
-            </div>
-          </div>
-        )}
-        {d.gifts.length > 0 && (
-          <>
-            <p className="mt-5 font-bold text-ink-900">{s.giftList}</p>
-            <ul className="mt-2 divide-y divide-ink-100">
-              {d.gifts.map((g) => (
-                <li key={g.id} className="flex flex-wrap items-center justify-between gap-2 py-2.5 text-[15px]">
-                  <span>
-                    <b className="font-mono">{g.code}</b> · {g.amount}
-                    {g.toName && <span className="text-ink-500"> · {g.toName}</span>}
-                  </span>
-                  {g.state === "OPEN" ? (
-                    <button
-                      type="button"
-                      onClick={async () => {
-                        await post({ action: "cancelGift", giftId: g.id });
-                        router.refresh();
-                      }}
-                      className="text-sm font-semibold text-primary-700 underline"
-                    >
-                      {s.giftTakeBack}
-                    </button>
-                  ) : (
-                    <span className="text-sm text-ink-500">{g.state === "USED" ? s.giftUsed : s.giftBack}</span>
-                  )}
-                </li>
-              ))}
-            </ul>
-          </>
-        )}
-      </section>
+      <GiftCardMaker data={d} />
 
       {d.history.length > 0 && (
         <section className={CARD}>

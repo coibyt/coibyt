@@ -263,7 +263,7 @@ export async function createBookingAndPayment(params: {
 
   const booking = await prisma.$transaction(async (tx) => {
     // Points, a points gift or a friend's code: still there, and nobody else's in this instant.
-    await claimShare(tx, { businessId: params.businessId, customerId: params.customerId, pointsCents: sharePointsCents, giftId: shareGift?.gift.id ?? null, friend: !!shareFriend, trial: trialPurse });
+    await claimShare(tx, { businessId: params.businessId, customerId: params.customerId, pointsCents: sharePointsCents, giftId: shareGift?.gift.id ?? null, giftCents: shareGift ? shareDiscountCents : 0, friend: !!shareFriend, trial: trialPurse });
     // A combo booking occupies several staff members at once, each for
     // their own window — check every one of them, not just the primary's,
     // and against both ordinary bookings and other bookings' own split-off

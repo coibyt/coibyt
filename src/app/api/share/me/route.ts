@@ -1,6 +1,8 @@
 import { NextResponse } from "next/server";
 import { auth } from "@/auth";
 import { prisma } from "@/lib/prisma";
+import { rateLimit } from "@/lib/rate-limit";
+import { sendGiftCard } from "@/lib/share/gift-card";
 import { friendChoices } from "@/lib/share/config";
 import { activeShare, cancelGift, ensureShareCode, makeGift, renameShareCode } from "@/lib/share/server";
 
@@ -14,6 +16,11 @@ export async function POST(req: Request) {
 
   if (b.action === "cancelGift") {
     return NextResponse.json({ ok: await cancelGift(String(b.giftId ?? ""), userId) });
+  }
+  if (b.action === "sendGift") {
+    if (!rateLimit(`share-gift-mail:${userId}`, 20, 86_400_000)) return NextResponse.json({ error: "LIMIT" }, { status: 429 });
+    const r = await sendGiftCard(String(b.giftId ?? ""), userId, String(b.email ?? ""));
+    return r === "OK" ? NextResponse.json({ ok: true }) : NextResponse.json({ error: r }, { status: 400 });
   }
   if (b.action === "reports") {
     await prisma.shareCode.updateMany({ where: { businessId, userId }, data: { reportEmails: b.on === true } });
@@ -35,8 +42,8 @@ export async function POST(req: Request) {
     return NextResponse.json({ ok: true });
   }
   if (b.action === "gift") {
-    const r = await makeGift(businessId, userId, Math.round(Number(b.amountCents)), String(b.toName ?? "").trim(), s.isTrial);
-    return r.ok ? NextResponse.json({ ok: true, code: r.gift.code }) : NextResponse.json(r, { status: 400 });
+    const r = await makeGift(businessId, userId, Math.round(Number(b.amountCents)), { toName: String(b.toName ?? ""), fromName: String(b.fromName ?? ""), message: String(b.message ?? ""), design: String(b.design ?? ""), locale: String(b.locale ?? "") }, s.isTrial);
+    return r.ok ? NextResponse.json({ ok: true, id: r.gift.id, code: r.gift.code }) : NextResponse.json(r, { status: 400 });
   }
   return NextResponse.json({ error: "ACTION" }, { status: 400 });
 }
