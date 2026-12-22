@@ -6,6 +6,7 @@ import { Check, Copy, Download, Link2, Mail, MessageCircle, Share2 } from "lucid
 import { Link } from "@/i18n/navigation";
 import { shareStrings, type PostVars } from "@/lib/share/strings";
 import { GiftCardMaker } from "@/components/share/gift-card-maker";
+import { ShareGuide } from "@/components/share/share-guide";
 import { fillText, type TextKind } from "@/lib/share/texts";
 
 export type ShareKitData = {
@@ -129,6 +130,8 @@ export function ShareKit({ data: d }: { data: ShareKitData }) {
         )}
         <p className="mt-3 text-[15px] leading-relaxed text-ink-700">{s.intro(d.friend, d.total - d.friend)}</p>
       </div>
+
+      <ShareGuide locale={d.locale} />
 
       {/* Points */}
       <section className={`${CARD} flex flex-wrap items-center justify-between gap-4 bg-gradient-to-br from-primary-50 to-white`}>
