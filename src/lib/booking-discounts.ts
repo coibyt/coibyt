@@ -1,4 +1,5 @@
 import { prisma } from "@/lib/prisma";
+import type { DiscountEdit, DiscountTerms } from "@/lib/discount-math";
 
 /** One thing taken off a booking's price, and why. `cents` is null when the amount can no longer
  * be told for sure (the service's price changed since): then only the reason is shown. */
@@ -14,6 +15,8 @@ export interface PriceBreakdown {
   grossCents: number | null;
   /** The main service before the discounts; null when they were spread over several lines. */
   primaryGrossCents: number | null;
+  /** For working it out again when a service or price changes; null when an amount is unknown. */
+  edit: DiscountEdit | null;
 }
 
 /** What a booking row must have for bookingDiscounts(), to spread into a Prisma select. */
@@ -25,6 +28,7 @@ export const DISCOUNT_FIELDS = {
   shareDiscountCents: true,
   sharePointsCents: true,
   shareGiftId: true,
+  discountTerms: true,
 } as const;
 
 export interface DiscountSource {
@@ -39,12 +43,38 @@ export interface DiscountSource {
   shareDiscountCents: number | null;
   sharePointsCents: number | null;
   shareGiftId: string | null;
+  discountTerms: unknown;
   addOns: { priceCents: number }[];
-  extraServices: { priceCents: number }[];
+  extraServices: { id?: string; priceCents: number }[];
 }
 
 const ids = (xs: (string | null)[]) => [...new Set(xs.filter((x): x is string => !!x))];
 const off = (cents: number, percent: number) => Math.round((cents * percent) / 100);
+
+/** The same discount as numbers to work it out again from. */
+function editOf(b: DiscountSource, lines: DiscountLine[], saved: DiscountTerms | null): DiscountEdit {
+  const first = lines.find((l) => l.kind !== "points");
+  const main = first?.cents ?? 0;
+  const points = b.sharePointsCents ?? 0;
+  const share = first?.kind === "friend" || first?.kind === "pointsCard" ? main : 0;
+  const net = b.priceCents + points + share;
+  const extras = b.extraServices.reduce((n, x) => n + x.priceCents, 0);
+  const kind: DiscountTerms["kind"] = !first ? "none" : first.kind === "friend" ? "all" : first.kind === "pointsCard" ? "gift" : first.kind === "email" || first.kind === "loyalty" ? "lines" : "primary";
+  const base = kind === "all" ? net : net + main;
+  const terms = saved ?? { kind, percent: first?.percent ?? (base > 0 ? (main * 100) / base : 0), cap: main, gift: kind === "gift" ? main : 0, points };
+  // An email or loyalty offer came off every line alike, so each line's part goes by its price.
+  const part = (cents: number) => (kind === "lines" && net > 0 ? Math.round((main * cents) / net) : 0);
+  const slots: DiscountEdit["slots"] = {};
+  let extraCuts = 0;
+  for (const x of b.extraServices) {
+    const cut = (x.id ? saved?.cuts?.[x.id] : undefined) ?? part(x.priceCents);
+    extraCuts += cut;
+    if (x.id) slots[x.id] = { list: x.priceCents + cut, net: x.priceCents, cut };
+  }
+  const own = kind === "lines" ? main - extraCuts : kind === "primary" ? main : 0;
+  slots.primary = { list: net - extras + own, net: net - extras, cut: own };
+  return { terms, net, main, points, slots };
+}
 
 /** What was taken off each booking and why, for the salon's own screens. The booking's priceCents
  * is already after all of it. Bookings with nothing taken off are left out of the map. */
@@ -79,7 +109,9 @@ export async function bookingDiscounts(rows: DiscountSource[]): Promise<Map<stri
     const lines: DiscountLine[] = [];
     const others = [...b.addOns, ...b.extraServices].reduce((n, x) => n + x.priceCents, 0);
     const points = b.sharePointsCents ?? 0;
+    const saved = b.discountTerms as DiscountTerms | null;
     const fromPrice = (percent: number) => {
+      if (saved?.cut != null) return saved.cut;
       const net = b.priceCents - others + points;
       const own = overrides.find((o) => o.serviceId === b.serviceId && o.staffId === b.staffId)?.priceCentsOverride;
       const price = [own, services.find((s) => s.id === b.serviceId)?.priceCents].find((p) => p != null && p - off(p, percent) === net);
@@ -113,7 +145,7 @@ export async function bookingDiscounts(rows: DiscountSource[]): Promise<Map<stri
     // An email or loyalty offer comes off every line, so the main service's own price is only
     // known when it is the only one.
     const spread = !!b.campaignDiscountCents && b.addOns.length + b.extraServices.length > 0;
-    out.set(b.id, { lines, grossCents, primaryGrossCents: grossCents == null || spread ? null : grossCents - others });
+    out.set(b.id, { lines, grossCents, primaryGrossCents: grossCents == null || spread ? null : grossCents - others, edit: known ? editOf(b, lines, saved) : null });
   }
   return out;
 }

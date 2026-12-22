@@ -1,6 +1,7 @@
 import { auth } from "@/auth";
 import { redirect } from "@/i18n/navigation";
 import { incomeAccess } from "@/lib/income";
+import { bearerOf } from "@/lib/discount-bearer";
 import { prisma } from "@/lib/prisma";
 import { siteSerif } from "@/lib/site-fonts";
 import { IncomeManager } from "@/components/income-manager";
@@ -28,7 +29,7 @@ export default async function IncomePage({ params }: { params: Promise<{ locale:
         currency={access.business.defaultCurrency}
         staff={staff}
         me={session.user.id}
-        discountBySalon={access.business.discountBySalon}
+        bearer={bearerOf(access.business)}
       />
     </div>
   );

@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { bookingDiscounts, DISCOUNT_FIELDS } from "@/lib/booking-discounts";
+import { repriceBooking, saveSpentPoints } from "@/lib/discount-edit";
 import { busyAtOtherBranch } from "@/lib/staff-branches";
 import {
   bookingActionScope,
@@ -166,6 +167,9 @@ const patchSchema = z.object({
   // snapshot of these catalog items' current name/price/duration.
   addOnIds: z.array(z.string().cuid()).optional(),
   priceCents: z.number().int().min(0).optional(),
+  // Instead of priceCents on a booking with a discount: the price before it.
+  // The discount is then worked out again (src/lib/discount-math.ts).
+  listPriceCents: z.number().int().min(0).max(100_000_000).optional(),
   customerNote: z.string().max(1000).optional(),
   customerName: z.string().min(1).max(120).optional(),
   customerPhone: z.string().min(1).max(30).optional(),
@@ -250,6 +254,7 @@ export async function PATCH(
     data.addOnIds === undefined &&
     !editsContact &&
     data.priceCents === undefined &&
+    data.listPriceCents === undefined &&
     data.customerNote === undefined
   ) {
     return NextResponse.json({ error: "NO_CHANGES" }, { status: 400 });
@@ -257,7 +262,7 @@ export async function PATCH(
 
   // A calendar page opened before services had their own tab sends one
   // service's price as the whole visit's, which left another service at 0.
-  if (!data.slotKey && data.priceCents !== undefined && booking._count.extraServices > 0) {
+  if (!data.slotKey && (data.priceCents !== undefined || data.listPriceCents !== undefined) && booking._count.extraServices > 0) {
     return NextResponse.json({ error: "RELOAD" }, { status: 409 });
   }
 
@@ -301,6 +306,7 @@ export async function PATCH(
           startsAt: data.startsAt ? new Date(data.startsAt) : undefined,
           endsAt: data.endsAt ? new Date(data.endsAt) : undefined,
           priceCents: data.priceCents,
+          listPriceCents: data.listPriceCents,
           note: data.customerNote,
           addOnIds: data.addOnIds,
         },
@@ -354,6 +360,9 @@ export async function PATCH(
 
     // The same person at the owner's other branches (plus travel) counts too.
     const elsewhere = scheduleChanged && staffId && !access.isOwner ? await busyAtOtherBranch(staffId, startsAt, endsAt) : false;
+    const addOnSum = async () => (data.addOnIds !== undefined ? newAddOns : await prisma.bookingAddOn.findMany({ where: { bookingId: id }, select: { priceCents: true } })).reduce((sum, a) => sum + a.priceCents, 0);
+    const fresh = data.listPriceCents === undefined ? null : await repriceBooking(id, "primary", data.listPriceCents, await addOnSum());
+    const priceCents = fresh ? fresh.priceCents : (data.listPriceCents ?? data.priceCents);
     const updated = await prisma.$transaction(async (tx) => {
       if (elsewhere) throw new Error("SLOT_UNAVAILABLE");
       if (scheduleChanged && staffId) {
@@ -385,13 +394,15 @@ export async function PATCH(
         }
       }
 
+      if (fresh) await saveSpentPoints(tx, id, fresh.points);
       return tx.booking.update({
         where: { id },
         data: {
+          ...(fresh?.data ?? {}),
           serviceId: service.id,
           staffId,
           ...(scheduleChanged ? { startsAt, endsAt } : {}),
-          ...(data.priceCents !== undefined ? { priceCents: data.priceCents } : {}),
+          ...(priceCents !== undefined ? { priceCents } : {}),
           ...(data.customerNote !== undefined ? { customerNote: data.customerNote } : {}),
           ...(scheduleChanged
             ? { reminder24hSentAt: null, reminder2hSentAt: null, reminder15minSentAt: null }

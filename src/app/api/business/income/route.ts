@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { bookingDiscounts } from "@/lib/booking-discounts";
-import { paidByDiscount, saveSalonCovers } from "@/lib/discount-cover";
+import { bearerOf } from "@/lib/discount-bearer";
+import { bearerOfReport, paidByDiscount, saveSalonCovers } from "@/lib/discount-cover";
 import { auth } from "@/auth";
 import type { BusinessAccess } from "@/lib/current-business";
 import { prisma } from "@/lib/prisma";
@@ -143,7 +144,7 @@ export async function GET(req: Request) {
     const existing = await prisma.staffIncomeReport.findUnique({ where: target.key, select: { id: true } });
     const report = existing ? await reportWithPhotos(existing.id) : null;
     const session = await auth();
-    return NextResponse.json({ booking: { ...target.info, discountBySalon: access.business.discountBySalon }, report: report ? reportJson(report) : null, isOwner: access.isOwner, me: session?.user?.id ?? null });
+    return NextResponse.json({ booking: { ...target.info, bearer: bearerOf(access.business) }, report: report ? reportJson(report) : null, isOwner: access.isOwner, me: session?.user?.id ?? null });
   }
 
   const from = searchParams.get("from");
@@ -209,7 +210,7 @@ export async function POST(req: Request) {
         ownerEditedById: back && !d.ownerEditNote ? null : session.user.id,
       },
     });
-    await saveSalonCovers(saved.id, existing.salonCoversCents !== null);
+    await saveSalonCovers(saved.id, bearerOfReport(existing));
     await syncReportPoints(saved.id);
     const full = await reportWithPhotos(saved.id);
     return NextResponse.json({ report: reportJson(full!) });
@@ -224,7 +225,7 @@ export async function POST(req: Request) {
     : await prisma.staffIncomeReport.create({
         data: { businessId: access.business.id, ...target.key, reportedById: session.user.id, ...data, ...target.snapshot },
       });
-  await saveSalonCovers(saved.id, access.business.discountBySalon);
+  await saveSalonCovers(saved.id, bearerOf(access.business));
   const full = await reportWithPhotos(saved.id);
   return NextResponse.json({ report: reportJson(full!) }, { status: existing ? 200 : 201 });
 }

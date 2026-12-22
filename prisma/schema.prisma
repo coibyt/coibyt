@@ -223,6 +223,8 @@ model Business {
   // Discounts booked through VaraaAi come out of the salon's pocket only: staff
   // revenue counts the original price (src/lib/discount-cover.ts). Off = shared.
   discountBySalon Boolean @default(false)
+  // Only points and points gift cards are the salon's; percents are shared.
+  pointsBySalon   Boolean @default(false)
   // Weekly schedule (src/lib/week-schedule.ts): every Monday staff with a
   // login send next week's working hours, or keep the ones they have; the
   // owner approves new ones. Set on all of an owner's branches at once.
@@ -1158,6 +1160,9 @@ model Booking {
   // how much it took off. priceCents is already after it.
   emailCampaignId       String?
   campaignDiscountCents Int?
+  // The discount as it was at booking, once staff changed a service or its
+  // price (DiscountTerms in src/lib/discount-math.ts).
+  discountTerms         Json?
 
   payment        Payment?
   review         Review?
@@ -2675,6 +2680,8 @@ model StaffIncomeReport {
   // Added to the staff member's revenue because the salon bears the discount;
   // not money received. Null = shared (src/lib/discount-cover.ts).
   salonCoversCents Int?
+  // False: only points and points gift cards count in it, percents are shared.
+  salonCoversPercent Boolean @default(true)
   note           String?   @db.VarChar(500)
   // PENDING until the owner approves it, then APPROVED (locked for staff),
   // or REJECTED with the owner's reason — the staff member fixes it and

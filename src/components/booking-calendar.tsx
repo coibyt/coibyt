@@ -33,7 +33,7 @@ import { CUSTOMER_REVIEW_EVENT, type CustomerReviewEventDetail } from "@/compone
 import { useViewerTimezone } from "@/hooks/use-viewer-timezone";
 import { activeStaffPeriod, groupStaffHours, type StaffHourRow } from "@/lib/staff-hours";
 import { IncomeReportButton } from "@/components/income-report";
-import { leftToCollect, OutsideCardWarning, PriceLines } from "@/components/booking-price-lines";
+import { leftToCollect, OutsideCardWarning, priceBefore, PriceLines, PricePreview } from "@/components/booking-price-lines";
 import type { PriceBreakdown } from "@/lib/booking-discounts";
 import { minutesLabel } from "@/lib/hours-format";
 import { CalendarDatePicker } from "@/components/calendar-date-picker";
@@ -145,6 +145,8 @@ interface EditBookingDraft {
   serviceId: string;
   addOnIds: string[];
   priceAmount: string; // whole-currency-unit string, e.g. "180" for 180 EUR
+  /** The booking has a discount: priceAmount is then the price before it. */
+  discount?: PriceBreakdown["edit"];
   currency: string;
   customerNote: string;
   customerName: string;
@@ -161,7 +163,7 @@ const editPayload = (d: EditBookingDraft) =>
     startsAt: d.startsAt.toISOString(),
     endsAt: d.endsAt.toISOString(),
     addOnIds: d.slotKey && d.slotKey !== "primary" ? undefined : d.addOnIds,
-    priceCents: toSmallestUnit(Number(d.priceAmount) || 0, d.currency),
+    [d.discount ? "listPriceCents" : "priceCents"]: toSmallestUnit(Number(d.priceAmount) || 0, d.currency),
     customerNote: d.customerNote,
     customerName: d.customerName,
     customerPhone: d.customerPhone.trim() || undefined,
@@ -1322,6 +1324,7 @@ export function BookingCalendar({
       .flatMap((b) =>
         b.slots.map((sl): EditBookingDraft => {
           const single = b.slots.length === 1;
+          const discount = b.price?.edit;
           const withAddOns = sl.kind === "primary" ? b.addOns.reduce((sum, x) => sum + x.priceCents, 0) : 0;
           return {
             bookingId: b.id,
@@ -1333,7 +1336,8 @@ export function BookingCalendar({
             staffId: sl.staffId ?? (single ? (staff[0]?.id ?? "") : ""),
             serviceId: sl.serviceId ?? "",
             addOnIds: sl.kind === "primary" ? b.addOnIds : [],
-            priceAmount: String(fromSmallestUnit(single ? b.priceCents : sl.priceCents + withAddOns, b.currency)),
+            priceAmount: String(fromSmallestUnit(discount?.slots[sl.key]?.list ?? (single ? b.priceCents : sl.priceCents + withAddOns), b.currency)),
+            discount: discount?.slots[sl.key] ? discount : null,
             currency: b.currency,
             customerNote: sl.note ?? "",
             customerName: booking.customerName,
@@ -3750,7 +3754,7 @@ export function BookingCalendar({
               )}
               <div>
                 <label className="label">
-                  {locale === "vi" ? "Giá" : locale === "fi" ? "Hinta" : "Price"} ({editBooking.currency})
+                  {editBooking.discount ? priceBefore(locale) : locale === "vi" ? "Giá" : locale === "fi" ? "Hinta" : "Price"} ({editBooking.currency})
                 </label>
                 <input
                   type="number"
@@ -3759,6 +3763,16 @@ export function BookingCalendar({
                   value={editBooking.priceAmount}
                   onChange={(e) => setEditBooking({ ...editBooking, priceAmount: e.target.value })}
                 />
+                {editBooking.discount && (
+                  <PricePreview
+                    edit={editBooking.discount}
+                    slotKey={editBooking.slotKey ?? "primary"}
+                    listCents={toSmallestUnit(Number(editBooking.priceAmount) || 0, editBooking.currency)}
+                    addOnSum={addOns.filter((a) => editBooking.addOnIds.includes(a.id)).reduce((sum, a) => sum + a.priceCents, 0)}
+                    currency={editBooking.currency}
+                    locale={locale}
+                  />
+                )}
               </div>
               <div>
                 <label className="label">{locale === "vi" ? "Tên khách hàng" : locale === "fi" ? "Asiakkaan nimi" : "Customer name"}</label>

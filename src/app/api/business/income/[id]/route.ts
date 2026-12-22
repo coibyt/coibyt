@@ -6,7 +6,7 @@ import { Prisma } from "@prisma/client";
 import { canSee, incomeAccess, reportJson, reportWithPhotos } from "@/lib/income";
 import type { IncomeAmounts } from "@/lib/income-math";
 import { syncReportPoints } from "@/lib/share/server";
-import { saveSalonCovers } from "@/lib/discount-cover";
+import { bearerOfReport, saveSalonCovers } from "@/lib/discount-cover";
 import { stampVisitFromReport, unstampVisit } from "@/lib/loyalty-visit";
 
 const patchSchema = z.discriminatedUnion("action", [
@@ -29,7 +29,7 @@ export async function PATCH(req: Request, { params }: { params: Promise<{ id: st
   const parsed = patchSchema.safeParse(await req.json().catch(() => null));
   if (!parsed.success) return NextResponse.json({ error: "INVALID" }, { status: 400 });
 
-  const report = await prisma.staffIncomeReport.findFirst({ where: { id, businessId: access.business.id }, select: { id: true, staffOriginal: true, salonCoversCents: true } });
+  const report = await prisma.staffIncomeReport.findFirst({ where: { id, businessId: access.business.id }, select: { id: true, staffOriginal: true, salonCoversCents: true, salonCoversPercent: true } });
   if (!report) return NextResponse.json({ error: "NOT_FOUND" }, { status: 404 });
 
   const a = parsed.data;
@@ -64,7 +64,7 @@ export async function PATCH(req: Request, { params }: { params: Promise<{ id: st
       }),
       prisma.staffIncomePhoto.deleteMany({ where: { reportId: id, byOwner: true } }),
     ]);
-    await saveSalonCovers(id, report.salonCoversCents !== null);
+    await saveSalonCovers(id, bearerOfReport(report));
     await syncReportPoints(id);
     const full = await reportWithPhotos(id);
     return NextResponse.json({ report: reportJson(full!) });

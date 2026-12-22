@@ -31,6 +31,7 @@ import { GIFT_DISCOUNTS, giftNet, incomeTotal, pickAmounts } from "@/lib/income-
 import { OwnerCorrection } from "@/components/income-correction";
 import { PriceLines } from "@/components/booking-price-lines";
 import { coverWords } from "@/components/discount-bearer";
+import type { Bearer } from "@/lib/discount-bearer";
 import type { PriceBreakdown } from "@/lib/booking-discounts";
 
 const MAX_PHOTOS = 6;
@@ -55,8 +56,8 @@ interface BookingInfo {
   expectedCents: number;
   /** What was taken off and why, when something was. */
   price?: PriceBreakdown | null;
-  /** The salon bears it: the discount is added to the staff member's revenue. */
-  discountBySalon?: boolean;
+  /** Who bears it: the salon's part is added to the staff member's revenue. */
+  bearer?: Bearer;
   currency: string;
 }
 
@@ -502,7 +503,9 @@ export function IncomeReportModal({
                 <span className="text-xs font-semibold text-white/65">{S.due}</span>
                 <span className="text-lg font-bold tabular-nums">{due}</span>
               </div>
-              {booking.price && booking.discountBySalon && <p className="mt-2 text-xs leading-relaxed text-white/75">{coverWords(locale).hint}</p>}
+              {booking.price && (booking.bearer === "SALON" || (booking.bearer === "POINTS" && booking.price.lines.some((l) => l.kind === "points" || l.kind === "pointsCard"))) && (
+                <p className="mt-2 text-xs leading-relaxed text-white/75">{booking.bearer === "SALON" ? coverWords(locale).hint : coverWords(locale).hintPoints}</p>
+              )}
             </div>
           )}
           {report && (

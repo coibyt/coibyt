@@ -1,6 +1,7 @@
 import { prisma } from "@/lib/prisma";
 import { busyAtOtherBranch } from "@/lib/staff-branches";
 import { serviceSlots } from "@/lib/booking-slots";
+import { repriceBooking, saveSpentPoints } from "@/lib/discount-edit";
 
 const LIVE = ["PENDING_PAYMENT", "CONFIRMED", "PENDING_APPROVAL"] as const;
 
@@ -11,6 +12,8 @@ export interface SlotEdit {
   endsAt?: Date;
   /** This service's own price (the main service's with its add-ons), never the visit's total. */
   priceCents?: number;
+  /** The same before the booking's discount, which is then worked out again. */
+  listPriceCents?: number;
   note?: string;
   addOnIds?: string[];
 }
@@ -82,7 +85,9 @@ export async function editBookingSlot(p: {
   // Only this service's change goes on the visit's price. Adding the lines up again would charge
   // the customer what points or a gift paid, when that was more than the main service's price.
   const before = slot.priceCents + (slot.kind === "primary" ? addOnSum : 0);
-  const total = Math.max(0, booking.priceCents + (edit.priceCents ?? before) - before);
+  const fresh = edit.listPriceCents === undefined ? null : await repriceBooking(booking.id, key, edit.listPriceCents, (newAddOns ?? booking.addOns).reduce((sum, a) => sum + a.priceCents, 0));
+  const slotPrice = fresh ? fresh.slotNet : (edit.listPriceCents ?? edit.priceCents);
+  const total = fresh ? fresh.priceCents : Math.max(0, booking.priceCents + (slotPrice ?? before) - before);
   const primary = slots.find((s) => s.kind === "primary")!;
   const isPrimary = slot.kind === "primary";
   const timeChanged = isPrimary && startsAt.getTime() !== slot.startsAt.getTime();
@@ -101,7 +106,7 @@ export async function editBookingSlot(p: {
               staffId,
               durationMin: Math.round((endsAt.getTime() - startsAt.getTime()) / 60_000),
               ...(newService ? { serviceId: newService.id, name: newService.name } : {}),
-              ...(edit.priceCents !== undefined ? { priceCents: edit.priceCents } : {}),
+              ...(slotPrice !== undefined ? { priceCents: slotPrice } : {}),
               ...(edit.note !== undefined ? { note: edit.note.trim() || null } : {}),
             }
           : { startsAt: s.startsAt, endsAt: s.endsAt, staffId: s.staffId },
@@ -115,9 +120,11 @@ export async function editBookingSlot(p: {
         });
       }
     }
+    if (fresh) await saveSpentPoints(tx, booking.id, fresh.points);
     await tx.booking.update({
       where: { id: booking.id },
       data: {
+        ...(fresh?.data ?? {}),
         priceCents: total,
         startsAt: isPrimary ? startsAt : primary.startsAt,
         endsAt: isPrimary ? endsAt : primary.endsAt,

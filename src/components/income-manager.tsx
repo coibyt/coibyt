@@ -34,6 +34,7 @@ import type { IncomeReportJson } from "@/lib/income";
 import type { OverdueBooking } from "@/lib/income-reminders";
 import { IncomeReportModal } from "@/components/income-report";
 import { coverWords, DiscountBearerCard } from "@/components/discount-bearer";
+import type { Bearer } from "@/lib/discount-bearer";
 import { fieldValue, giftNet, type AmountField } from "@/lib/income-math";
 import { OwnerCorrection, OwnerEditedBadge } from "@/components/income-correction";
 import { TelegramRemindersCard } from "@/components/telegram-reminders-card";
@@ -81,7 +82,7 @@ export function IncomeManager({
   currency,
   staff,
   me,
-  discountBySalon,
+  bearer,
 }: {
   locale: string;
   isOwner: boolean;
@@ -91,8 +92,8 @@ export function IncomeManager({
   currency: string;
   /** Owner only: the salon's staff, for the filter. */
   staff: { id: string; name: string }[];
-  /** The salon bears discounts alone (src/lib/discount-cover.ts). */
-  discountBySalon: boolean;
+  /** Who bears discounts (src/lib/discount-bearer.ts). */
+  bearer: Bearer;
 }) {
   const S = incomeStrings(locale);
   const W = coverWords(locale);
@@ -847,7 +848,7 @@ export function IncomeManager({
             </section>
           ) : null}
 
-          {isOwner && <DiscountBearerCard locale={locale} initial={discountBySalon} />}
+          {isOwner && <DiscountBearerCard locale={locale} initial={bearer} />}
 
           {isOwner && overdue && (
             <section className="overflow-hidden rounded-3xl border border-ink-100 bg-white">
