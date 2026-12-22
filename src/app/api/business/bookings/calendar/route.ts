@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { bookingDiscounts, DISCOUNT_FIELDS } from "@/lib/booking-discounts";
 import { bookingStaffScope, getBusinessAccess } from "@/lib/current-business";
 import { prisma } from "@/lib/prisma";
 import { fromZonedTime } from "date-fns-tz";
@@ -74,7 +75,7 @@ export async function GET(req: Request) {
       endsAt: true,
       status: true,
       priceCents: true,
-      campaignDiscountCents: true,
+      ...DISCOUNT_FIELDS,
       currency: true,
       staffId: true,
       serviceId: true,
@@ -135,6 +136,9 @@ export async function GET(req: Request) {
   const seesContact = (b: (typeof bookings)[number]) =>
     seesBookingContact(access, { startsAt: b.startsAt, staffId: b.staffId, extraStaffIds: b.extraServices.map((x) => x.staffId) }, business.timezone);
 
+  // What was taken off each price and why, so staff can explain the amount due.
+  const prices = await bookingDiscounts(bookings);
+
   return NextResponse.json({
     bookings: bookings.map((b) => ({
       id: b.id,
@@ -142,7 +146,7 @@ export async function GET(req: Request) {
       endsAt: b.endsAt.toISOString(),
       status: b.status,
       priceCents: b.priceCents,
-      campaignDiscountCents: b.campaignDiscountCents,
+      price: prices.get(b.id) ?? null,
       currency: b.currency,
       staffId: b.staffId,
       serviceId: b.serviceId,

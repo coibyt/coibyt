@@ -29,6 +29,8 @@ import { formatMoney, fromSmallestUnit, toSmallestUnit } from "@/lib/money";
 import type { IncomeReportJson } from "@/lib/income";
 import { GIFT_DISCOUNTS, giftNet, incomeTotal, pickAmounts } from "@/lib/income-math";
 import { OwnerCorrection } from "@/components/income-correction";
+import { PriceLines } from "@/components/booking-price-lines";
+import type { PriceBreakdown } from "@/lib/booking-discounts";
 
 const MAX_PHOTOS = 6;
 const MAX_OWNER_DOCS = 6;
@@ -50,6 +52,8 @@ interface BookingInfo {
   staffName: string | null;
   startsAt: string;
   expectedCents: number;
+  /** What was taken off and why, when something was. */
+  price?: PriceBreakdown | null;
   currency: string;
 }
 
@@ -484,9 +488,16 @@ export function IncomeReportModal({
           </div>
           {/* Personal time (Tuyển người mẫu) has nothing due. */}
           {booking.expectedCents > 0 && (
-            <div className="relative mt-4 flex items-center justify-between rounded-2xl bg-white/[0.07] px-4 py-3 ring-1 ring-white/10">
-              <span className="text-xs font-semibold text-white/65">{S.due}</span>
-              <span className="text-lg font-bold tabular-nums">{due}</span>
+            <div className="relative mt-4 rounded-2xl bg-white/[0.07] px-4 py-3 ring-1 ring-white/10">
+              {booking.price && (
+                <div className="mb-2 border-b border-white/10 pb-2">
+                  <PriceLines price={booking.price} currency={cur} locale={locale} dark />
+                </div>
+              )}
+              <div className="flex items-center justify-between">
+                <span className="text-xs font-semibold text-white/65">{S.due}</span>
+                <span className="text-lg font-bold tabular-nums">{due}</span>
+              </div>
             </div>
           )}
           {report && (

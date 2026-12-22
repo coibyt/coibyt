@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { bookingDiscounts } from "@/lib/booking-discounts";
 import { auth } from "@/auth";
 import type { BusinessAccess } from "@/lib/current-business";
 import { prisma } from "@/lib/prisma";
@@ -55,6 +56,7 @@ async function resolveTarget(access: BusinessAccess, target: { bookingId?: strin
         service: { select: { name: true } },
         staff: { select: { name: true } },
         customer: { select: { name: true } },
+        addOns: { select: { priceCents: true } },
         extraServices: { select: { staffId: true, priceCents: true } },
       },
     });
@@ -71,6 +73,8 @@ async function resolveTarget(access: BusinessAccess, target: { bookingId?: strin
         staffName: booking.staff?.name ?? null,
         startsAt: booking.startsAt.toISOString(),
         expectedCents: share,
+        // Only when this report is for the whole visit: then the lines add up to what is due.
+        price: share === booking.priceCents ? ((await bookingDiscounts([booking])).get(booking.id) ?? null) : null,
         currency: booking.currency,
         status: booking.status,
       },

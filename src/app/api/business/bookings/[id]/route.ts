@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { bookingDiscounts, DISCOUNT_FIELDS } from "@/lib/booking-discounts";
 import { busyAtOtherBranch } from "@/lib/staff-branches";
 import {
   bookingActionScope,
@@ -49,7 +50,7 @@ export async function GET(
       endsAt: true,
       status: true,
       priceCents: true,
-      campaignDiscountCents: true,
+      ...DISCOUNT_FIELDS,
       currency: true,
       staffId: true,
       serviceId: true,
@@ -103,7 +104,7 @@ export async function GET(
     endsAt: booking.endsAt.toISOString(),
     status: booking.status,
     priceCents: booking.priceCents,
-    campaignDiscountCents: booking.campaignDiscountCents,
+    price: (await bookingDiscounts([booking])).get(booking.id) ?? null,
     currency: booking.currency,
     staffId: booking.staffId,
     serviceId: booking.serviceId,

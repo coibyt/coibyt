@@ -33,6 +33,8 @@ import { CUSTOMER_REVIEW_EVENT, type CustomerReviewEventDetail } from "@/compone
 import { useViewerTimezone } from "@/hooks/use-viewer-timezone";
 import { activeStaffPeriod, groupStaffHours, type StaffHourRow } from "@/lib/staff-hours";
 import { IncomeReportButton } from "@/components/income-report";
+import { leftToCollect, OutsideCardWarning, PriceLines } from "@/components/booking-price-lines";
+import type { PriceBreakdown } from "@/lib/booking-discounts";
 import { minutesLabel } from "@/lib/hours-format";
 import { CalendarDatePicker } from "@/components/calendar-date-picker";
 import {
@@ -82,8 +84,8 @@ interface CalendarBooking {
   endsAt: string;
   status: string;
   priceCents: number;
-  /** Taken off by the offer in one of the salon's emails (already out of priceCents). */
-  campaignDiscountCents?: number | null;
+  /** What was taken off the price and why (already out of priceCents). */
+  price?: PriceBreakdown | null;
   currency: string;
   staffId: string | null;
   serviceId: string;
@@ -3249,7 +3251,7 @@ export function BookingCalendar({
                         {sl.name}
                       </p>
                       <p className="shrink-0 text-sm font-semibold text-ink-900">
-                        {formatMoney(sl.priceCents, activeBooking.currency, locale)}
+                        {formatMoney((sl.kind === "primary" ? activeBooking.price?.primaryGrossCents : null) ?? sl.priceCents, activeBooking.currency, locale)}
                       </p>
                     </div>
                     <p className="text-xs text-ink-400">
@@ -3300,20 +3302,20 @@ export function BookingCalendar({
                   </span>
                 </p>
               )}
-              {!!activeBooking.campaignDiscountCents && (
-                <p className="text-sm font-medium text-teal-600">
-                  {locale === "vi" ? "Đã giảm theo ưu đãi (email / thẻ thành viên)" : locale === "fi" ? "Etu vähennetty (sähköposti / kanta-asiakaskortti)" : "Offer already taken off (email / loyalty card)"}: −
-                  {formatMoney(activeBooking.campaignDiscountCents, activeBooking.currency, locale)}
-                </p>
+              {activeBooking.price && (
+                <div className="border-t border-ink-100 pt-2">
+                  <PriceLines price={activeBooking.price} currency={activeBooking.currency} locale={locale} />
+                </div>
               )}
               <div className="flex items-center justify-between border-t border-ink-100 pt-2">
                 <span className="text-sm font-medium text-ink-700">
-                  {locale === "vi" ? "Tổng cộng (cần thu)" : locale === "fi" ? "Yhteensä (perittävä)" : "Total to collect"}
+                  {activeBooking.price ? leftToCollect(locale) : locale === "vi" ? "Tổng cộng (cần thu)" : locale === "fi" ? "Yhteensä (perittävä)" : "Total to collect"}
                 </span>
                 <span className="text-lg font-bold text-ink-900">
                   {formatMoney(activeBooking.priceCents, activeBooking.currency, locale)}
                 </span>
               </div>
+              {!activeBooking.price?.lines.some((l) => l.kind === "salonCard" || l.kind === "pointsCard") && <OutsideCardWarning note={activeBooking.customerNote} locale={locale} />}
               {activeBooking.customerNote && (
                 <p className="rounded-lg bg-mist-50 p-2 text-ink-700">
                   {activeBooking.customerNote}
