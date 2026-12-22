@@ -310,7 +310,7 @@ export function ShareKit({ data: d }: { data: ShareKitData }) {
                 <span className="text-ink-700">
                   {s.kinds[h.kind] ?? h.kind} <span className="text-sm text-ink-400">· {h.date}</span>
                 </span>
-                <b className={h.amount.startsWith("+") ? "text-emerald-700" : "text-ink-700"}>{h.amount}</b>
+                <b className={`whitespace-nowrap ${h.amount.startsWith("+") ? "text-emerald-700" : "text-ink-700"}`}>{h.amount}</b>
               </li>
             ))}
           </ul>
