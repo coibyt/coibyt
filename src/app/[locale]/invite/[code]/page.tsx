@@ -9,6 +9,8 @@ import { loyaltyCardStrings, firstName } from "@/lib/loyalty-card-strings";
 import { siteSerif } from "@/lib/site-fonts";
 import { ReferralCookie } from "@/components/referral-cookie";
 import { ogImage } from "@/lib/og-image";
+import { SalonAds } from "@/components/salon-ads";
+import { salonAdsFor } from "@/lib/salon-ads";
 
 type Params = Promise<{ locale: string; code: string }>;
 
@@ -63,12 +65,14 @@ export default async function InvitePage({ params }: { params: Params }) {
   const S = loyaltyCardStrings(locale);
   const b = card.business;
   const inviter = firstName(card.customerName);
+  const ads = await salonAdsFor(b.id);
 
   return (
     <div
       className={`${siteSerif.variable} min-h-screen bg-[radial-gradient(ellipse_at_top,#f6e8f7_0%,#efe3f6_40%,#f9eef4_100%)] px-4 pb-20 pt-8 sm:pt-12`}
     >
       <ReferralCookie businessId={b.id} code={card.referralCode!} />
+      {ads && <SalonAds {...ads} from="card-invite" locale={locale} withBanner />}
       <div className="mx-auto max-w-md space-y-5">
         <section className="overflow-hidden rounded-[2.25rem] bg-white/80 text-center shadow-[0_30px_70px_-35px_rgba(110,40,120,0.55)] ring-1 ring-white backdrop-blur-xl">
           {b.coverUrl ? (

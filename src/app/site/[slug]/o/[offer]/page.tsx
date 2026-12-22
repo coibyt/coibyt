@@ -336,6 +336,7 @@ export default async function OfferPublicPage({
         branches={branches}
         active="offers"
         preview={false}
+        ownPixels={!!(offer.metaPixelId || offer.tiktokPixelId || offer.googleAdsId)}
         bookHref={running && service ? "#book" : undefined}
         bookLabel={running && service ? c.cta || s.chooseTime : undefined}
       >

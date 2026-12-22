@@ -1,5 +1,6 @@
 import { saveShareMedia } from "@/lib/share/media-server";
 import { saveInviteMail } from "@/lib/share/invite-mail";
+import { saveSalonAds } from "@/lib/salon-ads";
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { requireOwnerOnly } from "@/lib/current-business";
@@ -40,9 +41,10 @@ export async function PATCH(req: Request) {
   const owned = await requireOwnerOnly();
   if (!owned) return NextResponse.json({ error: "FORBIDDEN" }, { status: 403 });
   if ((await businessWebsiteTier(owned.businessId)) === "FREE") return NextResponse.json({ error: "PRO_REQUIRED" }, { status: 403 });
-  const body = (await req.json().catch(() => ({}))) as { texts?: unknown; media?: unknown; mail?: unknown };
+  const body = (await req.json().catch(() => ({}))) as { texts?: unknown; media?: unknown; mail?: unknown; ads?: unknown };
   // Each editor sends only its own part.
   if ("media" in body) return NextResponse.json({ ok: true, media: await saveShareMedia(owned.businessId, body.media) });
+  if ("ads" in body) return NextResponse.json({ ok: true, ads: await saveSalonAds(owned.businessId, body.ads) });
   if ("mail" in body) return NextResponse.json({ ok: true, mail: await saveInviteMail(owned.businessId, body.mail) });
   const texts = await saveShareTexts(owned.businessId, body.texts);
   return NextResponse.json({ ok: true, texts });

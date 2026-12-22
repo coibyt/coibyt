@@ -61,15 +61,27 @@ function strings(locale: string) {
   };
 }
 
+const salonLine = (locale: string, salon: string) =>
+  locale === "vi"
+    ? `${salon} cũng dùng cookie của Meta và Google để hiện quảng cáo của tiệm cho bạn.`
+    : locale === "fi"
+      ? `Myös ${salon} käyttää Metan ja Googlen evästeitä näyttääkseen sinulle salongin mainoksia.`
+      : `${salon} also uses Meta and Google cookies to show you the salon's ads.`;
+
 /** The consent card. Shows to visitors in Europe until they choose, and again
  * whenever someone presses "Cookie settings" in the footer. */
 export function CookieConsent({ locale }: { locale: string }) {
   const [open, setOpen] = useState(false);
+  // A salon's page with that salon's own ad tags (src/components/salon-ads.tsx): name it too.
+  const [salon, setSalon] = useState<string | null>(null);
   const s = strings(locale);
 
   useEffect(() => {
-    if (consentNeedsAsking()) setOpen(true);
-    const reopen = () => setOpen(true);
+    const reopen = () => {
+      setSalon(document.querySelector<HTMLElement>("[data-salon-ads]")?.dataset.salonAds ?? null);
+      setOpen(true);
+    };
+    if (consentNeedsAsking()) reopen();
     window.addEventListener(CONSENT_OPEN_EVENT, reopen);
     return () => window.removeEventListener(CONSENT_OPEN_EVENT, reopen);
   }, []);
@@ -97,7 +109,7 @@ export function CookieConsent({ locale }: { locale: string }) {
             <p className="text-base font-bold text-ink-900">{s.title}</p>
           </div>
           <p className="mt-3 text-sm leading-relaxed text-ink-700">
-            {s.body}{" "}
+            {s.body} {salon && `${salonLine(locale, salon)} `}
             <Link href="/privacy" className="font-semibold text-primary-700 underline underline-offset-2">
               {s.policy}
             </Link>

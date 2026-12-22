@@ -8,6 +8,8 @@
 
 export const CONSENT_KEY = "varaaai_consent";
 export const CONSENT_OPEN_EVENT = "varaaai:cookie-settings";
+/** Fired after a choice on the consent card; detail is the ConsentChoice. */
+export const CONSENT_SAVED_EVENT = "varaaai:consent-saved";
 
 export type ConsentChoice = "all" | "necessary";
 
@@ -60,4 +62,5 @@ export function saveConsent(choice: ConsentChoice) {
   } catch {
     // A blocked tag must never break the page.
   }
+  window.dispatchEvent(new CustomEvent(CONSENT_SAVED_EVENT, { detail: choice }));
 }

@@ -14,6 +14,8 @@ import { SiteGame } from "@/components/site-game/site-game";
 import { siteGame } from "@/lib/site-game/server";
 import { SiteOwnerBar } from "@/components/site-owner-bar";
 import { siteExtraStrings } from "@/lib/site-extra-strings";
+import { SalonAds } from "@/components/salon-ads";
+import { salonAdsFor } from "@/lib/salon-ads";
 
 export function siteAddress(b: { addressLine: string | null; city: string | null }) {
   return [b.addressLine, b.city].filter(Boolean).join(", ") || null;
@@ -47,6 +49,7 @@ export async function SiteShell({
   bookLabel,
   theme,
   hideMobileBar = false,
+  ownPixels = false,
 }: {
   locale: string;
   business: SiteBusiness;
@@ -61,6 +64,8 @@ export async function SiteShell({
   theme?: string | null;
   /** Pages with their own sticky booking bar (the booking pages) hide the phone bar. */
   hideMobileBar?: boolean;
+  /** An offer page with its own ad pixels, which ask for consent themselves. */
+  ownPixels?: boolean;
 }) {
   const s = siteStrings(locale);
   const x = siteExtraStrings(locale);
@@ -71,7 +76,11 @@ export async function SiteShell({
   const address = siteAddress(business);
   const { status, label } = siteStatusLabel(locale, business);
   // The prize wheel never gets in the way of booking.
-  const [tier, game] = await Promise.all([businessWebsiteTier(business.id), hideMobileBar || preview ? null : siteGame(business.id, locale, business.isDemo)]);
+  const [tier, game, ads] = await Promise.all([
+    businessWebsiteTier(business.id),
+    hideMobileBar || preview ? null : siteGame(business.id, locale, business.isDemo),
+    preview || ownPixels || business.isDemo ? null : salonAdsFor(business.id),
+  ]);
   const bookingHref = bookHref ?? `/site/${business.slug}/booking?locale=${locale}`;
 
   return (
@@ -119,6 +128,8 @@ export async function SiteShell({
         hasNews={hasNews}
         tier={tier}
       />
+
+      {ads && <SalonAds {...ads} from={active === "booking" ? "booking" : "salon"} locale={locale} withBanner={false} />}
 
       {/* Thumb-reach actions on phones: book, call, WhatsApp. */}
       <SiteChatBubble slug={business.slug} locale={locale} raised={!hideMobileBar} />

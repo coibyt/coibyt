@@ -32,6 +32,8 @@ import { BusinessLocationButton } from "@/components/business-location-button";
 import { FollowButton } from "@/components/follow-button";
 import { BusinessChatButton } from "@/components/business-chat-button";
 import { AffiliateCookieSetter } from "@/components/affiliate-cookie-setter";
+import { SalonAds } from "@/components/salon-ads";
+import { salonAdsFor } from "@/lib/salon-ads";
 import { categoryNameMap } from "@/lib/service-groups";
 import { categoryName } from "@/lib/category-names";
 import { fanpageStrings } from "@/lib/fanpage-strings";
@@ -176,8 +178,11 @@ export default async function BusinessProfilePage({
   const structuredData = await salonJsonLd(slug, locale);
   const seasonal = business.themeOnBookingPage ? resolveTheme(business.seasonalTheme, business.timezone) : null;
 
+  const ads = business.isDemo ? null : await salonAdsFor(business.id);
+
   return (
     <div className="bg-mist-50">
+      {ads && <SalonAds {...ads} from="salon" locale={locale} withBanner />}
       {structuredData && <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(structuredData)} />}
       <Suspense fallback={null}>
         <AffiliateCookieSetter businessId={business.id} />

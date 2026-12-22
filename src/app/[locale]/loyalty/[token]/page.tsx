@@ -12,6 +12,8 @@ import { routing } from "@/i18n/routing";
 import { LoyaltyMemberCard, type MemberCardData } from "@/components/loyalty-member-card";
 import { salonDay } from "@/lib/campaign-offer";
 import { voucherLink } from "@/lib/loyalty-voucher";
+import { SalonAds } from "@/components/salon-ads";
+import { salonAdsFor } from "@/lib/salon-ads";
 
 type Params = Promise<{ locale: string; token: string }>;
 
@@ -137,8 +139,12 @@ export default async function LoyaltyCardPage({ params }: { params: Params }) {
     vouchers,
   };
 
+  // The client looking at their own card, not the salon stamping it.
+  const ads = isStaff ? null : await salonAdsFor(card.business.id);
+
   return (
     <div className={siteSerif.variable}>
+      {ads && <SalonAds {...ads} from="card" locale={locale} withBanner />}
       <LoyaltyMemberCard data={data} locale={locale} isStaff={isStaff} signedIn={!!session?.user} />
     </div>
   );

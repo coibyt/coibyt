@@ -523,7 +523,8 @@ export function BookingWidget({
         await signIn("credentials", { email: guestEmail, password: guestPassword, redirect: false });
       }
       notifyHostPageOfBooking(totalServiceCents, service.currency);
-      if (offer) {
+      // An offer page, or a page with the salon's own ad tags (salon-ads.tsx).
+      if (offer || document.querySelector("iframe[data-salon-tags]")) {
         window.dispatchEvent(
           new CustomEvent("varaaai:booking", { detail: { valueCents: totalServiceCents, currency: service.currency } })
         );

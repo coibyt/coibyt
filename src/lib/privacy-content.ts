@@ -57,6 +57,7 @@ export const PRIVACY: Record<string, PrivacyContent> = {
         paragraphs: [
           "Chúng tôi không bán thông tin cá nhân của bạn. Thông tin chỉ được chia sẻ với: Đối tác salon mà bạn đặt lịch (để họ thực hiện dịch vụ), đơn vị xử lý thanh toán (Stripe), nhà cung cấp hạ tầng lưu trữ và email, và khi pháp luật yêu cầu.",
           "Các công cụ phân tích/quảng cáo của bên thứ ba (Google, Meta) có thể nhận một số dữ liệu thiết bị để đo lường hiệu quả quảng cáo, theo chính sách riêng của từng nền tảng đó.",
+          "Khi bạn mở trang đặt lịch, website, thẻ tích điểm hoặc lời mời của một salon và đồng ý, mã quảng cáo riêng của salon đó (Meta, Google) có thể ghi nhận lượt xem để hiện quảng cáo của salon cho bạn. Bạn đổi lựa chọn bất cứ lúc nào trong Cài đặt cookie.",
         ],
       },
       {
@@ -132,6 +133,7 @@ export const PRIVACY: Record<string, PrivacyContent> = {
         paragraphs: [
           "We do not sell your personal information. Information is shared only with: the salon you book with (so they can provide the service), our payment processor (Stripe), our hosting and email infrastructure providers, and when required by law.",
           "Third-party analytics/advertising tools (Google, Meta) may receive some device data to measure advertising performance, under each platform's own policy.",
+          "When you open a salon's booking page, website, loyalty card or invitation and agree, that salon's own ad tags (Meta, Google) may record the visit so the salon can show you its ads. You can change your choice at any time in Cookie settings.",
         ],
       },
       {

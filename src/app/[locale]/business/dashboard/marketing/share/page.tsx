@@ -3,6 +3,7 @@ import { Link, redirect } from "@/i18n/navigation";
 import { ProLock } from "@/components/pro-lock";
 import { ReadOnlyBanner } from "@/components/read-only-banner";
 import { ShareSettingsForm } from "@/components/share/share-settings";
+import { SalonAdsSettingsForm } from "@/components/share/salon-ads-settings";
 import { ShareMailSwitches } from "@/components/share/share-mail-switches";
 import { ShareTrial, type TrialRow } from "@/components/share/share-trial";
 import { ShareTextsEditor } from "@/components/share/share-texts-editor";
@@ -12,6 +13,7 @@ import { SITE_URL } from "@/lib/email/ui";
 import { shareStage } from "@/lib/share/config";
 import { sharePageUrl } from "@/lib/share/mail";
 import { loadInviteMail } from "@/lib/share/invite-mail";
+import { loadSalonAds } from "@/lib/salon-ads";
 import { shareShortLink } from "@/lib/share/short";
 import { requireOwnerOrReadOnlyViewer } from "@/lib/current-business";
 import { formatMoney } from "@/lib/money";
@@ -58,7 +60,7 @@ export default async function ShareFriendsPage({ params }: { params: Promise<{ l
   ]);
   const today = formatInTimeZone(new Date(), business.timezone, "yyyy-MM-dd");
   const stage = shareStage(settings, today);
-  const inviteMail = await loadInviteMail(businessId);
+  const [inviteMail, ads] = await Promise.all([loadInviteMail(businessId), loadSalonAds(businessId)]);
   const when = (d: Date) => new Intl.DateTimeFormat(locale === "vi" ? "vi-VN" : locale === "fi" ? "fi-FI" : "en-GB", { dateStyle: "short", timeStyle: "short", timeZone: business.timezone }).format(d);
   const trialRows: TrialRow[] = tests.map((b) => ({
     id: b.id,
@@ -111,6 +113,7 @@ export default async function ShareFriendsPage({ params }: { params: Promise<{ l
       )}
       <ShareSettingsForm initial={settings} locale={locale} readOnly={!owned.isOwner} today={today} />
       <ShareMailSwitches initial={inviteMail} locale={locale} readOnly={!owned.isOwner} />
+      <SalonAdsSettingsForm initial={ads} locale={locale} readOnly={!owned.isOwner} />
       {(stage === "TRIAL" || stage === "SCHEDULED") && <ShareTrial locale={locale} pageUrl={sharePageUrl(locale, businessId)} rows={trialRows} readOnly={!owned.isOwner} />}
       {waiting.length > 0 && (
         <section className={CARD}>

@@ -7,6 +7,8 @@ import { youTubeId } from "@/lib/share/media";
 import { SITE_URL } from "@/lib/email/ui";
 import { loadInvite } from "@/lib/share/invite";
 import { ShareLinkCatcher } from "@/components/share/share-link-catcher";
+import { SalonAds } from "@/components/salon-ads";
+import { salonAdsFor } from "@/lib/salon-ads";
 
 /** The page a client's short link opens (varaaai.com/r/<key>[/<service>]): a friend's invite
  * with the salon's photo, the discount and one button on to booking. Its preview card (title,
@@ -100,6 +102,7 @@ export default async function InvitePage(props: Props) {
   if (!v) notFound();
   const w = wordsFor(v.locale);
   const { business, service } = v;
+  const ads = await salonAdsFor(business.id);
   const lang = v.rawLocale ? `&locale=${v.rawLocale}` : "";
   const bookAt = (slug: string, serviceId?: string) => (serviceId ? `/site/${slug}/book/${serviceId}?r=${v.key}${lang}` : `/site/${slug}/booking?r=${v.key}${lang}`);
   const several = v.branches.length > 1;
@@ -208,6 +211,7 @@ export default async function InvitePage(props: Props) {
         </div>
       </div>
       <p className="mt-5 text-center text-xs text-ink-400">VaraaAi</p>
+      {ads && <SalonAds {...ads} from="friend-invite" locale={v.locale} withBanner={false} />}
     </main>
   );
 }

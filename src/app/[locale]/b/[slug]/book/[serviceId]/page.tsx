@@ -10,6 +10,8 @@ import { formatMoney } from "@/lib/money";
 import { BookingWidget } from "@/components/booking-widget";
 import { ServiceGallery } from "@/components/service-gallery";
 import { AffiliateCookieSetter } from "@/components/affiliate-cookie-setter";
+import { SalonAds } from "@/components/salon-ads";
+import { salonAdsFor } from "@/lib/salon-ads";
 import { ClassBooking } from "@/components/life/class-booking";
 import { PartyBooking } from "@/components/life/party-booking";
 import { ResourceBooking } from "@/components/life/resource-booking";
@@ -83,8 +85,11 @@ export default async function BookServicePage({
     durationMin: link.addOn.durationMin,
   }));
 
+  const ads = await salonAdsFor(business.id);
+
   return (
     <div className="min-h-screen bg-mist-50">
+      {ads && <SalonAds {...ads} from="booking" locale={locale} withBanner />}
       <div className="container max-w-3xl pb-10 pt-6 sm:pt-10">
       <Suspense fallback={null}>
         <AffiliateCookieSetter businessId={business.id} />
