@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Clock, Gift, MapPin, Play } from "lucide-react";
+import { ChevronRight, Clock, Gift, MapPin, Play } from "lucide-react";
 import { formatMoney } from "@/lib/money";
 import { resolveSiteLocale } from "@/lib/site-page";
 import { youTubeId } from "@/lib/share/media";
@@ -30,6 +30,7 @@ const WORDS = {
     title: (p: number, salon: string) => `${salon}: -${p} % ensikäynnistä`,
     desc: (code: string) => `Ystäväsi kutsu. Varaa ensikäynti linkin kautta, koodi ${code}.`,
     newOnly: "Etu koskee uusia asiakkaita.",
+    pick: (n: number) => `Etu käy kaikissa ${n} salongissa. Mihin varaat ajan?`,
   },
   en: {
     invite: "A friend's invite",
@@ -46,6 +47,7 @@ const WORDS = {
     title: (p: number, salon: string) => `${salon}: ${p}% off your first visit`,
     desc: (code: string) => `A friend's invite. Book your first visit through the link, code ${code}.`,
     newOnly: "For first-time clients.",
+    pick: (n: number) => `The offer works at all ${n} salons. Where would you like to book?`,
   },
   vi: {
     invite: "Lời mời từ bạn bè",
@@ -62,6 +64,7 @@ const WORDS = {
     title: (p: number, salon: string) => `${salon}: giảm ${p}% lần đầu`,
     desc: (code: string) => `Lời mời từ bạn bè. Đặt lịch lần đầu qua link, mã ${code}.`,
     newOnly: "Ưu đãi cho khách lần đầu.",
+    pick: (n: number) => `Ưu đãi dùng được ở cả ${n} tiệm. Bạn muốn đặt ở đâu?`,
   },
 };
 const wordsFor = (locale: string) => WORDS[locale as keyof typeof WORDS] ?? WORDS.en;
@@ -98,8 +101,8 @@ export default async function InvitePage(props: Props) {
   const w = wordsFor(v.locale);
   const { business, service } = v;
   const lang = v.rawLocale ? `&locale=${v.rawLocale}` : "";
-  const bookHref = service ? `/site/${business.slug}/book/${service.id}?r=${v.key}${lang}` : `/site/${business.slug}/booking?r=${v.key}${lang}`;
-  const allHref = `/site/${business.slug}/booking?r=${v.key}${lang}`;
+  const bookAt = (slug: string, serviceId?: string) => (serviceId ? `/site/${slug}/book/${serviceId}?r=${v.key}${lang}` : `/site/${slug}/booking?r=${v.key}${lang}`);
+  const several = v.branches.length > 1;
   const photo = v.image ?? business.coverUrl;
   // A short clip plays silently in the picture; a YouTube film gets its own button.
   const clip = v.video && !youTubeId(v.video) ? v.video : null;
@@ -108,7 +111,7 @@ export default async function InvitePage(props: Props) {
 
   return (
     <main className="min-h-screen bg-[#f7f1ee] px-4 py-6 sm:py-12">
-      {v.code ? <ShareLinkCatcher businessId={business.id} linkKey={v.key} /> : null}
+      {v.code ? <ShareLinkCatcher businessIds={[...new Set([business.id, ...v.branches.map((b) => b.id)])]} linkKey={v.key} /> : null}
       <div className="mx-auto max-w-md overflow-hidden rounded-[2rem] bg-white shadow-[0_20px_60px_-20px_rgba(59,29,46,0.35)]">
         <div className={`relative ${clip ? "aspect-[4/5]" : "aspect-[4/3]"} bg-gradient-to-br from-[#3b1d2e] via-[#7a3654] to-[#c0877a]`}>
           {photo ? (
@@ -132,7 +135,7 @@ export default async function InvitePage(props: Props) {
               <img src={business.logoUrl} alt="" className="h-11 w-11 shrink-0 rounded-full border-2 border-white/80 bg-white object-contain" />
             ) : null}
             <div className="min-w-0">
-              <div className="truncate font-serif text-xl font-semibold leading-tight">{business.name}</div>
+              <div className="line-clamp-2 font-serif text-xl font-semibold leading-tight">{business.name}</div>
               {business.city ? <div className="truncate text-sm text-white/85">{business.city}</div> : null}
             </div>
           </div>
@@ -151,7 +154,7 @@ export default async function InvitePage(props: Props) {
                   </div>
                 ) : null}
               </div>
-              {service.priceCents > 0 ? <div className="shrink-0 font-semibold text-ink-900">{formatMoney(service.priceCents, service.currency, v.locale)}</div> : null}
+              {service.priceCents > 0 && !several ? <div className="shrink-0 font-semibold text-ink-900">{formatMoney(service.priceCents, service.currency, v.locale)}</div> : null}
             </div>
           ) : null}
 
@@ -169,16 +172,34 @@ export default async function InvitePage(props: Props) {
             </div>
           ) : null}
 
-          <a href={bookHref} className="block rounded-full bg-[#3b1d2e] py-4 text-center text-lg font-semibold text-white shadow-lg transition hover:bg-[#542a42]">
-            {w.book}
-          </a>
+          {several ? (
+            <div>
+              <p className="font-semibold text-ink-900">{w.pick(v.branches.length)}</p>
+              <div className="mt-3 space-y-2.5">
+                {v.branches.map((b) => (
+                  <a key={b.id} href={bookAt(b.slug, b.service?.id)} className="flex items-center gap-3 rounded-2xl bg-[#3b1d2e] px-5 py-3.5 text-white shadow-lg transition hover:bg-[#542a42]">
+                    <span className="min-w-0 flex-1">
+                      <span className="block text-base font-semibold leading-snug">{b.name}</span>
+                      {b.addressLine || b.city ? <span className="mt-0.5 block text-sm text-white/80">{[b.addressLine, b.city].filter(Boolean).join(", ")}</span> : null}
+                    </span>
+                    {b.service && b.service.priceCents > 0 ? <span className="shrink-0 font-semibold">{formatMoney(b.service.priceCents, b.service.currency, v.locale)}</span> : null}
+                    <ChevronRight className="h-5 w-5 shrink-0 text-white/70" aria-hidden />
+                  </a>
+                ))}
+              </div>
+            </div>
+          ) : (
+            <a href={bookAt(business.slug, service?.id)} className="block rounded-full bg-[#3b1d2e] py-4 text-center text-lg font-semibold text-white shadow-lg transition hover:bg-[#542a42]">
+              {w.book}
+            </a>
+          )}
           {service ? (
-            <a href={allHref} className="block text-center text-sm font-medium text-[#7a3654] underline-offset-4 hover:underline">
+            <a href={bookAt(business.slug)} className="block text-center text-sm font-medium text-[#7a3654] underline-offset-4 hover:underline">
               {w.all}
             </a>
           ) : null}
 
-          {address ? (
+          {address && !several ? (
             <div className="flex items-start gap-2 border-t border-ink-100 pt-4 text-sm text-ink-600">
               <MapPin className="mt-0.5 h-4 w-4 shrink-0" aria-hidden /> {address}
             </div>

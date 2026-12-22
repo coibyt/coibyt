@@ -1,6 +1,6 @@
 import { cache } from "react";
 import { prisma } from "@/lib/prisma";
-import { activeShare } from "@/lib/share/server";
+import { activeShare, pointsBranchIds } from "@/lib/share/server";
 import { splitFor } from "@/lib/share/config";
 import { SERVICE_TAIL } from "@/lib/share/short";
 import { pickMedia } from "@/lib/share/media";
@@ -28,6 +28,18 @@ export const loadInvite = cache(async (rawKey: string, tail?: string | null) => 
         })
       : null,
   ]);
+  // The invite is good at every branch: each with the same service there, matched by name.
+  const plain = (name: string) => name.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+  const rows = s
+    ? await prisma.business.findMany({
+        where: { id: { in: await pointsBranchIds(business.id) }, status: "APPROVED", landingPage: { published: true } },
+        select: { id: true, slug: true, name: true, addressLine: true, city: true, services: { where: service ? { active: true } : { id: "" }, select: { id: true, name: true, priceCents: true, currency: true } } },
+        orderBy: { createdAt: "asc" },
+      })
+    : [];
+  const branches = rows.map(({ services, ...b }) => ({ ...b, service: service ? (services.find((x) => x.id === service.id) ?? services.find((x) => plain(x.name) === plain(service.name)) ?? null) : null }));
+  // The salon the invite is from comes first.
+  branches.sort((a, b) => Number(b.id === business.id) - Number(a.id === business.id));
   const picked = pickMedia(media, service?.name);
   const ownVideo = service?.videoUrl && /\.(mp4|webm)(\?|$)|youtube\.com\/|youtu\.be\//i.test(service.videoUrl) ? service.videoUrl : null;
   return {
@@ -36,6 +48,7 @@ export const loadInvite = cache(async (rawKey: string, tail?: string | null) => 
     image: service?.images[0] ? `/api/service-image/${service.images[0].id}` : picked.image,
     video: ownVideo ?? picked.video,
     business,
+    branches,
     service,
     // With sharing off the page still leads to booking, just without a discount.
     friend: s ? splitFor(s, row.sharerPercent == null ? null : s.totalPercent - row.sharerPercent).friend : 0,

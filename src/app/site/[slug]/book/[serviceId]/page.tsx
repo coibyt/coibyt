@@ -19,7 +19,7 @@ import { ServiceGallery } from "@/components/service-gallery";
 import { AffiliateCookieSetter } from "@/components/affiliate-cookie-setter";
 import { cookies } from "next/headers";
 import { ShareLinkCatcher } from "@/components/share/share-link-catcher";
-import { codeFromLink } from "@/lib/share/server";
+import { codeFromLink, pointsBranchIds } from "@/lib/share/server";
 import { SITE_URL } from "@/lib/email/ui";
 
 export async function generateMetadata({
@@ -93,8 +93,10 @@ export default async function SiteBookServicePage({
   ]);
   if (!service || !booking) notFound();
   // A friend's share link (or its cookie from an earlier page): the code is filled in.
-  const shareKey = r ?? (await cookies()).get(`varaaai_share_${b.id}`)?.value;
-  const shareCode = await codeFromLink(b.id, shareKey);
+  const jar = await cookies();
+  const shareCode = r
+    ? await codeFromLink(b.id, r)
+    : ((await codeFromLink(b.id, jar.get(`varaaai_share_${b.id}`)?.value)) ?? (await codeFromLink(b.id, jar.get(`varaaai_gift_${b.id}`)?.value)));
 
   const staffOptions = service.staff.filter((s) => s.staff.active);
   const back = locale === "vi" ? "Tất cả dịch vụ" : locale === "fi" ? "Kaikki palvelut" : "All services";
@@ -107,7 +109,7 @@ export default async function SiteBookServicePage({
             <Suspense fallback={null}>
               <AffiliateCookieSetter businessId={b.id} />
             </Suspense>
-            {r && shareCode && <ShareLinkCatcher businessId={b.id} linkKey={r} />}
+            {r && shareCode && <ShareLinkCatcher businessIds={await pointsBranchIds(b.id)} linkKey={r} />}
             <a
               href={`/site/${slug}/booking?locale=${locale}`}
               className="mb-5 inline-flex items-center gap-1 text-sm font-medium text-lp-muted hover:text-lp-accent"

@@ -115,11 +115,12 @@ export async function renameShareCode(id: string, raw: string): Promise<{ ok: tr
   return { ok: true, code };
 }
 
-/** A code or link key typed or followed at this salon. */
+/** A code or link key typed or followed at this salon: its own, or one from another branch of the
+ * same owner. The terms are always those of the salon the code is from (its home). */
 export async function findShareCode(businessId: string, raw: string) {
   const code = normalizeCode(raw);
   if (code.length < 4) return null;
-  const row = await prisma.shareCode.findFirst({ where: { businessId, OR: [{ code }, { oldCode: code }, { linkKey: raw.trim() }] } });
+  const row = await prisma.shareCode.findFirst({ where: { businessId: { in: await pointsBranchIds(businessId) }, OR: [{ code }, { oldCode: code }, { linkKey: raw.trim() }] } });
   if (!row) return null;
   if (row.code !== code && row.linkKey !== raw.trim() && (!row.oldCodeUntil || row.oldCodeUntil < new Date())) return null;
   return row;
@@ -166,13 +167,18 @@ export async function pointsBranches(businessId: string): Promise<{ id: string; 
 }
 export const pointsBranchIds = async (businessId: string) => (await pointsBranches(businessId)).map((b) => b.id);
 
-/** Which points this customer uses here: TRIAL while they are testing at this salon, REAL when
- * sharing is open at it or at another of its branches, else null. The two never mix. */
+/** Which points this customer uses here: what this salon itself is at (TRIAL while they are testing,
+ * REAL when open); if it has no sharing, what its other branches are at. The two never mix. */
 export async function pointsPurse(businessId: string, userId: string): Promise<"TRIAL" | "REAL" | null> {
   const here = await activeShare(businessId, { userId });
   if (here) return here.isTrial ? "TRIAL" : "REAL";
-  for (const id of await pointsBranchIds(businessId)) if (id !== businessId && (await activeShare(id))) return "REAL";
-  return null;
+  let trial = false;
+  for (const id of await pointsBranchIds(businessId)) {
+    const s = id === businessId ? null : await activeShare(id, { userId });
+    if (s && !s.isTrial) return "REAL";
+    trial ||= !!s;
+  }
+  return trial ? "TRIAL" : null;
 }
 
 export async function shareBalance(businessId: string, userId: string, trial = false, db: Db = prisma): Promise<number> {
@@ -243,14 +249,14 @@ async function giftUnused(tx: Prisma.TransactionClient, giftId: string) {
 }
 
 /** First thing in the transaction that makes a booking: locks what it uses from sharing and
- * checks it is all still there. Throws SHARE_POINTS, SHARE_GIFT or SHARE_NOT_NEW. */
+ * checks it is all still there. Throws SHARE_POINTS, SHARE_GIFT or SHARE_NOT_NEW. `friend`: with a
+ * real (not trial) friend's code; `trial`: which points are spent. */
 export async function claimShare(tx: Prisma.TransactionClient, p: { businessId: string; customerId: string; pointsCents: number; giftId: string | null; giftCents: number; friend: boolean; trial: boolean }) {
   if (p.pointsCents <= 0 && !p.giftId && !p.friend) return;
   await lockPoints(tx, p.customerId);
   if (p.giftId && (await lockedGiftLeft(tx, p.giftId)) < Math.max(1, p.giftCents)) throw new Error("SHARE_GIFT");
   if (p.pointsCents > 0 && (await shareBalance(p.businessId, p.customerId, p.trial, tx)) < p.pointsCents) throw new Error("SHARE_POINTS");
-  // Trials may be repeated, and with regular clients.
-  if (p.friend && !p.trial && (await tx.booking.findFirst({ where: { businessId: { in: await pointsBranchIds(p.businessId) }, customerId: p.customerId, shareTrial: false, ...LIVE }, select: { id: true } }))) throw new Error("SHARE_NOT_NEW");
+  if (p.friend && (await tx.booking.findFirst({ where: { businessId: { in: await pointsBranchIds(p.businessId) }, customerId: p.customerId, shareTrial: false, ...LIVE }, select: { id: true } }))) throw new Error("SHARE_NOT_NEW");
 }
 
 /** Someone who has never had a (not cancelled) booking at any of the owner's salons, by account,
@@ -282,13 +288,13 @@ export async function resolveShareDiscount(p: { businessId: string; code: string
   // Nobody known yet (not signed in, email not typed): shown as it would be; checked again when booking.
   const unknown = !p.userId && !p.email;
   if (gift) {
-    if (gift.trial && !unknown && !(await activeShare(p.businessId, who))?.isTrial) return { error: "TRIAL" };
+    if (gift.trial && !unknown && !(await activeShare(gift.businessId, who))?.isTrial) return { error: "TRIAL" };
     return { kind: "gift", amountCents: gift.left, gift: { id: gift.id, code: gift.code, trial: gift.trial } };
   }
   const row = await findShareCode(p.businessId, p.code);
   if (!row) return null;
-  const s = await activeShare(p.businessId, unknown ? { userId: row.userId } : who);
-  if (!s) return { error: (await activeShare(p.businessId, { userId: row.userId })) ? "TRIAL" : "OFF" };
+  const s = await activeShare(row.businessId, unknown ? { userId: row.userId } : who);
+  if (!s) return { error: (await activeShare(row.businessId, { userId: row.userId })) ? "TRIAL" : "OFF" };
   const [sharer, me] = await Promise.all([
     prisma.user.findUnique({ where: { id: row.userId }, select: { name: true, email: true, phone: true } }),
     p.userId ? prisma.user.findUnique({ where: { id: p.userId }, select: { phone: true } }) : null,
@@ -367,61 +373,83 @@ async function countedCents(b: Visit, s: Rules, now: Date): Promise<number | nul
   return b.priceCents + (b.sharePointsCents ?? 0);
 }
 
-/** Friends' later visits that could earn the sharer points, within the salon's months. */
+/** Friends' later visits, at any of the branches, that could earn the sharer points within the
+ * months of the code's own salon. */
 async function repeatVisits(f: { businessId: string; friendUserId: string; firstBookingId: string }, s: Rules, now: Date): Promise<Visit[]> {
   if (!s.open || s.repeatPercent <= 0) return [];
   const first = await prisma.booking.findUnique({ where: { id: f.firstBookingId }, select: { status: true, startsAt: true, shareRewardAt: true } });
   if (!first?.shareRewardAt || first.status === "CANCELLED" || first.status === "NO_SHOW") return [];
   const until = new Date(first.startsAt);
   until.setMonth(until.getMonth() + s.repeatMonths);
-  return prisma.booking.findMany({ where: { businessId: f.businessId, customerId: f.friendUserId, id: { not: f.firstBookingId }, startsAt: { gt: first.startsAt, lt: until }, ...over(now) }, select: VISIT });
+  return prisma.booking.findMany({ where: { businessId: { in: await pointsBranchIds(f.businessId) }, customerId: f.friendUserId, id: { not: f.firstBookingId }, startsAt: { gt: first.startsAt, lt: until }, ...over(now) }, select: VISIT });
 }
 
-/** Gives sharers their points for friends' visits that count. Safe to run often. */
-export async function settleShareRewards(businessId?: string) {
-  const now = new Date();
-  let given = 0;
+/** The terms a friend's visit follows: those of the salon the code is from, wherever they went. */
+function codeRules() {
   const cache = new Map<string, Rules>();
   const rules = async (id: string) => {
     if (!cache.has(id)) cache.set(id, await rulesOf(id));
     return cache.get(id)!;
   };
-  const give = async (b: Visit, shareCodeId: string, percent: number, kind: "FIRST" | "REPEAT", s: Rules) => {
+  return async (shareCodeId: string) => {
+    const code = await prisma.shareCode.findUnique({ where: { id: shareCodeId }, select: { id: true, userId: true, businessId: true } });
+    return code && { code, s: await rules(code.businessId) };
+  };
+}
+
+/** Gives sharers their points for friends' visits that count, at this salon and its branches (or
+ * everywhere). Points are booked at the code's own salon. Safe to run often. */
+export async function settleShareRewards(businessId?: string) {
+  const now = new Date();
+  let given = 0;
+  const where = businessId ? { businessId: { in: await pointsBranchIds(businessId) } } : {};
+  const rulesFor = codeRules();
+  type Home = NonNullable<Awaited<ReturnType<typeof rulesFor>>>;
+  const give = async (b: Visit, { code, s }: Home, percent: number, kind: "FIRST" | "REPEAT") => {
     const counted = await countedCents(b, s, now);
     if (counted === null) return;
-    const code = await prisma.shareCode.findUnique({ where: { id: shareCodeId }, select: { id: true, userId: true } });
     const cents = Math.round((counted * percent) / 100);
-    if (await reward(b.id, code?.userId, b.businessId, cents, kind, { byReport: s.byReport })) {
+    if (await reward(b.id, code.userId, code.businessId, cents, kind, { byReport: s.byReport })) {
       given++;
-      await sendShareMail({ kind: "points", shareCodeId: code!.id, friend: shortName(b.customer.name), cents });
+      await sendShareMail({ kind: "points", shareCodeId: code.id, friend: shortName(b.customer.name), cents });
     }
   };
   // First visits, newest first: old ones nobody ever reports must not hold up the others.
-  const firsts = await prisma.booking.findMany({ where: { ...(businessId ? { businessId } : {}), shareCodeId: { not: null }, ...over(now) }, select: VISIT, orderBy: { startsAt: "desc" }, take: 1000 });
-  for (const b of firsts) await give(b, b.shareCodeId!, b.shareSharerPercent ?? 0, "FIRST", await rules(b.businessId));
+  const firsts = await prisma.booking.findMany({ where: { ...where, shareCodeId: { not: null }, ...over(now) }, select: VISIT, orderBy: { startsAt: "desc" }, take: 1000 });
+  for (const b of firsts) {
+    const home = await rulesFor(b.shareCodeId!);
+    if (home) await give(b, home, b.shareSharerPercent ?? 0, "FIRST");
+  }
   // Later visits of friends, for the salon's months.
-  const friends = await prisma.shareFriend.findMany({ where: businessId ? { businessId } : {}, orderBy: { createdAt: "desc" }, take: 2000 });
+  const friends = await prisma.shareFriend.findMany({ where, orderBy: { createdAt: "desc" }, take: 2000 });
   for (const f of friends) {
-    const s = await rules(f.businessId);
-    for (const b of await repeatVisits(f, s, now)) await give(b, f.shareCodeId, s.repeatPercent, "REPEAT", s);
+    const home = await rulesFor(f.shareCodeId);
+    if (home) for (const b of await repeatVisits(f, home.s, now)) await give(b, home, home.s.repeatPercent, "REPEAT");
   }
   return given;
 }
 
-/** Friends' visits that are over but give no points yet because their income report is missing or
+/** Friends' visits to this salon that are over but give no points yet because their income report is missing or
  * not approved: for the owner to chase. */
 export async function visitsAwaitingReport(businessId: string) {
-  const s = await rulesOf(businessId);
-  if (!s.byReport) return [];
+  const rulesFor = codeRules();
   const now = new Date();
   const [firsts, friends] = await Promise.all([
     prisma.booking.findMany({ where: { businessId, shareCodeId: { not: null }, ...over(now) }, select: VISIT, orderBy: { startsAt: "desc" }, take: 100 }),
-    prisma.shareFriend.findMany({ where: { businessId }, orderBy: { createdAt: "desc" }, take: 300 }),
+    prisma.shareFriend.findMany({ where: { businessId: { in: await pointsBranchIds(businessId) } }, orderBy: { createdAt: "desc" }, take: 300 }),
   ]);
-  const visits = [...firsts];
-  for (const f of friends) visits.push(...(await repeatVisits(f, s, now)));
+  const visits: Visit[] = [];
+  const waits = (b: Visit, s: Rules) => b.businessId === businessId && s.byReport && !(s.startsOn && dayIn(b.startsAt, s.timezone) < s.startsOn);
+  for (const b of firsts) {
+    const home = await rulesFor(b.shareCodeId!);
+    if (home && waits(b, home.s)) visits.push(b);
+  }
+  for (const f of friends) {
+    const home = await rulesFor(f.shareCodeId);
+    if (home) visits.push(...(await repeatVisits(f, home.s, now)).filter((b) => waits(b, home.s)));
+  }
   const seen = new Set<string>();
-  const list = visits.filter((b) => !seen.has(b.id) && seen.add(b.id) && !(s.startsOn && dayIn(b.startsAt, s.timezone) < s.startsOn));
+  const list = visits.filter((b) => !seen.has(b.id) && seen.add(b.id));
   const ids = list.map((b) => b.id);
   const [reports, more] = await Promise.all([
     prisma.staffIncomeReport.findMany({ where: { bookingId: { in: ids } }, select: { bookingId: true, status: true } }),
@@ -446,13 +474,13 @@ export async function syncReportPoints(reportId: string) {
     const row = await prisma.sharePoint.findFirst({ where: { bookingId, byReport: true, trial: false, kind: { in: ["FIRST", "REPEAT"] } } });
     if (!row) {
       // Only salons where someone shares have anything to settle.
-      if (await prisma.shareCode.findFirst({ where: { businessId: report.businessId }, select: { id: true } })) await settleShareRewards(report.businessId);
+      if (await prisma.shareCode.findFirst({ where: { businessId: { in: await pointsBranchIds(report.businessId) } }, select: { id: true } })) await settleShareRewards(report.businessId);
       return;
     }
     const b = await prisma.booking.findUnique({ where: { id: bookingId }, select: VISIT });
     const counted = b && (await reportedCents(b));
     if (!b || counted === null) return;
-    const percent = row.kind === "FIRST" ? (b.shareSharerPercent ?? 0) : (await loadShare(b.businessId)).repeatPercent;
+    const percent = row.kind === "FIRST" ? (b.shareSharerPercent ?? 0) : (await loadShare(row.businessId)).repeatPercent;
     const cents = Math.round((counted * percent) / 100);
     if (cents !== row.amountCents) await prisma.sharePoint.update({ where: { id: row.id }, data: { amountCents: cents } });
   } catch (err) {
@@ -462,18 +490,24 @@ export async function syncReportPoints(reportId: string) {
 
 /** Trial: "the friend has been", pressed by the owner. No income report is needed for a test. */
 export async function giveTrialPoints(businessId: string, bookingId: string): Promise<boolean> {
-  const b = await prisma.booking.findFirst({ where: { id: bookingId, businessId, shareTrial: true, shareCodeId: { not: null }, status: { notIn: ["CANCELLED", "NO_SHOW"] } }, select: VISIT });
+  const b = await prisma.booking.findFirst({ where: { id: bookingId, shareTrial: true, shareCodeId: { not: null }, status: { notIn: ["CANCELLED", "NO_SHOW"] } }, select: VISIT });
   if (!b) return false;
-  const code = await prisma.shareCode.findUnique({ where: { id: b.shareCodeId! }, select: { id: true, userId: true } });
+  const code = await prisma.shareCode.findUnique({ where: { id: b.shareCodeId! }, select: { id: true, userId: true, businessId: true } });
+  // Pressed at the salon of the code, or at the branch the friend went to.
+  if (!code || (code.businessId !== businessId && b.businessId !== businessId)) return false;
   const cents = Math.round(((b.priceCents + (b.sharePointsCents ?? 0)) * (b.shareSharerPercent ?? 0)) / 100);
-  if (!(await reward(b.id, code?.userId, businessId, cents, "FIRST", { trial: true }))) return false;
-  await sendShareMail({ kind: "points", shareCodeId: code!.id, friend: shortName(b.customer.name), cents, trial: true });
+  if (!(await reward(b.id, code.userId, code.businessId, cents, "FIRST", { trial: true }))) return false;
+  await sendShareMail({ kind: "points", shareCodeId: code.id, friend: shortName(b.customer.name), cents, trial: true });
   return true;
 }
 
 /** Opening to everyone: the test points and gift codes go. (Real balances never counted them.) */
 export async function clearTrial(businessId: string) {
-  await prisma.$transaction([prisma.sharePoint.deleteMany({ where: { businessId, trial: true } }), prisma.shareGift.deleteMany({ where: { businessId, trial: true } })]);
+  // Test points spent at a branch are filed there; a branch still in its own trial keeps its own.
+  const ids: string[] = [];
+  for (const id of await pointsBranchIds(businessId)) if (id === businessId || !(await loadShare(id)).trial) ids.push(id);
+  const where = { businessId: { in: ids }, trial: true };
+  await prisma.$transaction([prisma.sharePoint.deleteMany({ where }), prisma.shareGift.deleteMany({ where })]);
 }
 
 /** Claims the booking (so it is never paid twice) and books the points. */
@@ -493,6 +527,6 @@ export async function codeFromLink(businessId: string, key: string | null | unde
   if (isGiftCode(key)) return (await findGift(businessId, key)) ? key : null;
   const row = await prisma.shareCode.findUnique({ where: { linkKey: key.slice(0, 16) }, select: { businessId: true, code: true, userId: true } });
   // In a trial the link works for whoever a tester sends it to; booking then checks who they are.
-  if (!row || row.businessId !== businessId || !(await activeShare(businessId, { userId: row.userId }))) return null;
+  if (!row || !(await pointsBranchIds(businessId)).includes(row.businessId) || !(await activeShare(row.businessId, { userId: row.userId }))) return null;
   return row.code;
 }

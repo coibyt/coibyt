@@ -31,11 +31,13 @@ export default async function ShareFriendsPage({ params }: { params: Promise<{ l
   if ((await businessWebsiteTier(owned.businessId)) === "FREE") return <ProLock locale={locale} feature="share" isOwner={owned.isOwner} />;
   const businessId = owned.businessId;
   await settleShareRewards(businessId).catch((err) => console.error("[share] settle", err));
+  // A salon's codes are also used at its other branches: their friends and tests belong here too.
+  const codeIds = (await prisma.shareCode.findMany({ where: { businessId }, select: { id: true } })).map((c) => c.id);
   const [settings, business, codes, friends, points, gifts, published, texts, firstService, media, branches, waiting, tests] = await Promise.all([
     loadShare(businessId),
     prisma.business.findUniqueOrThrow({ where: { id: businessId }, select: { timezone: true, defaultCurrency: true, defaultLocale: true, slug: true, name: true, addressLine: true, city: true } }),
     prisma.shareCode.findMany({ where: { businessId }, orderBy: { createdAt: "desc" }, take: 300 }),
-    prisma.shareFriend.groupBy({ by: ["shareCodeId"], where: { businessId }, _count: { _all: true } }),
+    prisma.shareFriend.groupBy({ by: ["shareCodeId"], where: { shareCodeId: { in: codeIds } }, _count: { _all: true } }),
     prisma.sharePoint.findMany({ where: { businessId, trial: false }, select: { userId: true, kind: true, amountCents: true, bookingId: true, byReport: true } }).then((r) => livePoints(r)),
     prisma.shareGift.count({ where: { businessId, trial: false, cancelledAt: null } }),
     prisma.business.findUnique({ where: { id: businessId }, select: { landingPage: { select: { published: true } } } }),
@@ -45,10 +47,10 @@ export default async function ShareFriendsPage({ params }: { params: Promise<{ l
     pointsBranches(businessId),
     visitsAwaitingReport(businessId),
     prisma.booking.findMany({
-      where: { businessId, shareTrial: true },
+      where: { shareTrial: true, OR: [{ businessId }, { shareCodeId: { in: codeIds } }] },
       orderBy: { createdAt: "desc" },
       take: 30,
-      select: { id: true, startsAt: true, status: true, priceCents: true, currency: true, shareCodeId: true, shareRewardAt: true, customer: { select: { name: true } }, service: { select: { name: true } } },
+      select: { id: true, businessId: true, startsAt: true, status: true, priceCents: true, currency: true, shareCodeId: true, shareRewardAt: true, customer: { select: { name: true } }, service: { select: { name: true } } },
     }),
   ]);
   const today = formatInTimeZone(new Date(), business.timezone, "yyyy-MM-dd");
@@ -58,7 +60,7 @@ export default async function ShareFriendsPage({ params }: { params: Promise<{ l
     id: b.id,
     when: when(b.startsAt),
     name: shortName(b.customer.name),
-    service: b.service.name,
+    service: b.businessId === businessId ? b.service.name : `${b.service.name} · ${branches.find((x) => x.id === b.businessId)?.name ?? ""}`,
     price: formatMoney(b.priceCents, b.currency, locale),
     state: b.status === "CANCELLED" || b.status === "NO_SHOW" ? "CANCELLED" : !b.shareCodeId ? "OWN" : b.shareRewardAt ? "GIVEN" : "GIVE",
   }));

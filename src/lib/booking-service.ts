@@ -214,7 +214,7 @@ export async function createBookingAndPayment(params: {
   const shareGift = share && "kind" in share && share.kind === "gift" ? share : null;
   const shareDiscountCents = shareFriend ? Math.round((totalPriceCents * shareFriend.percent) / 100) : shareGift ? Math.min(shareGift.amountCents, totalPriceCents) : 0;
   totalPriceCents -= shareDiscountCents;
-  const trialPurse = website && (params.usePoints || !!shareFriend) && (await pointsPurse(params.businessId, params.customerId)) === "TRIAL";
+  const trialPurse = website && !!params.usePoints && (await pointsPurse(params.businessId, params.customerId)) === "TRIAL";
   const sharePointsCents = website && params.usePoints && totalPriceCents > 0 ? Math.min(totalPriceCents, Math.max(0, await shareBalance(params.businessId, params.customerId, trialPurse))) : 0;
   totalPriceCents -= sharePointsCents;
   // Booked with something from the salon's trial: marked, and never counted as a real friend's visit.
@@ -263,7 +263,7 @@ export async function createBookingAndPayment(params: {
 
   const booking = await prisma.$transaction(async (tx) => {
     // Points, a points gift or a friend's code: still there, and nobody else's in this instant.
-    await claimShare(tx, { businessId: params.businessId, customerId: params.customerId, pointsCents: sharePointsCents, giftId: shareGift?.gift.id ?? null, giftCents: shareGift ? shareDiscountCents : 0, friend: !!shareFriend, trial: trialPurse });
+    await claimShare(tx, { businessId: params.businessId, customerId: params.customerId, pointsCents: sharePointsCents, giftId: shareGift?.gift.id ?? null, giftCents: shareGift ? shareDiscountCents : 0, friend: !!shareFriend && !shareFriend.trial, trial: trialPurse });
     // A combo booking occupies several staff members at once, each for
     // their own window — check every one of them, not just the primary's,
     // and against both ordinary bookings and other bookings' own split-off

@@ -12,7 +12,7 @@ import type { Metadata } from "next";
 import { siteMetadata } from "@/lib/site-seo";
 import { ShareLinkCatcher } from "@/components/share/share-link-catcher";
 import { isGiftCode } from "@/lib/share/gift-designs";
-import { codeFromLink } from "@/lib/share/server";
+import { codeFromLink, pointsBranchIds } from "@/lib/share/server";
 import { SITE_URL } from "@/lib/email/ui";
 
 export async function generateMetadata({
@@ -59,10 +59,13 @@ export default async function BusinessBookingPage({
   const s = siteStrings(locale);
   const [branches, catNames] = await Promise.all([getSiteBranches(b.ownerId), categoryNameMap(locale)]);
 
+  // An invite or gift card is good at every branch, so it goes along when they pick another.
+  const shareOn = !!r && !!(await codeFromLink(b.id, r));
+
   return (
     <SiteShell locale={locale} business={b} branches={branches} active="booking" preview={preview} hideMobileBar>
       <PageHero eyebrow={s.onlineBooking247} title={s.bookingPageTitle} subtitle={s.bookingPageSubtitleFallback} />
-      {r && (await codeFromLink(b.id, r)) && <ShareLinkCatcher businessId={b.id} linkKey={r} />}
+      {r && shareOn && <ShareLinkCatcher businessIds={await pointsBranchIds(b.id)} linkKey={r} />}
 
       {branches.length > 1 && (
         <section className="bg-lp-bg pt-14">
@@ -74,7 +77,7 @@ export default async function BusinessBookingPage({
                 return (
                   <a
                     key={br.slug}
-                    href={`/site/${br.slug}/booking?locale=${locale}`}
+                    href={`/site/${br.slug}/booking?locale=${locale}${shareOn ? `&r=${encodeURIComponent(r!)}` : ""}`}
                     className={`flex items-center gap-3 rounded-2xl border p-4 transition-all ${
                       isCurrent
                         ? "border-lp-accent bg-lp-accent/10 shadow-[0_0_0_3px_rgb(var(--lp-accent)/0.12)]"
