@@ -14,7 +14,7 @@ import { toZonedTime } from "date-fns-tz";
 import { format } from "date-fns";
 import { campaignOfferCookie } from "@/lib/campaign-offer";
 import { recordReferral, referralCookieName } from "@/lib/loyalty-referral";
-import { afterShareBooking } from "@/lib/share/server";
+import { afterShareBooking, resolveShareDiscount } from "@/lib/share/server";
 
 export async function POST(req: Request) {
   const session = await auth();
@@ -56,6 +56,13 @@ export async function POST(req: Request) {
       customerEmail = existing.email;
       customerName = existing.name;
     } else {
+      // A friend's code this person can't use is told before the account is made, so they can
+      // simply book again without it.
+      if (data.discountCode && !data.offerPageId) {
+        const at = await prisma.service.findUnique({ where: { id: data.serviceId }, select: { businessId: true } });
+        const share = at && (await resolveShareDiscount({ businessId: at.businessId, code: data.discountCode, userId: null, email: data.guestEmail, phone: data.guestPhone }));
+        if (share && "error" in share && share.error !== "OFF") return NextResponse.json({ error: `SHARE_${share.error}` }, { status: 400 });
+      }
       const hashed = await bcrypt.hash(data.guestPassword, 12);
       const created = await prisma.user.create({
         data: {
@@ -168,7 +175,7 @@ export async function POST(req: Request) {
     if (err instanceof Error && err.message === "DEMO_SALON") {
       return NextResponse.json({ error: "DEMO_SALON" }, { status: 403 });
     }
-    if (err instanceof Error && (err.message === "SHARE_NOT_NEW" || err.message === "SHARE_OWN_CODE" || err.message === "VOUCHER_TAKEN")) {
+    if (err instanceof Error && ["SHARE_NOT_NEW", "SHARE_OWN_CODE", "SHARE_POINTS", "SHARE_GIFT", "VOUCHER_TAKEN"].includes(err.message)) {
       return NextResponse.json({ error: err.message }, { status: 400 });
     }
     if (err instanceof Error && err.message === "BUSINESS_SUSPENDED") {

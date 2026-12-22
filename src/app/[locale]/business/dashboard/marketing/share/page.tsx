@@ -10,7 +10,7 @@ import { shareShortLink } from "@/lib/share/short";
 import { requireOwnerOrReadOnlyViewer } from "@/lib/current-business";
 import { formatMoney } from "@/lib/money";
 import { prisma } from "@/lib/prisma";
-import { loadShare, loadShareTexts, pointsBranches, settleShareRewards, shareBalance, shortName } from "@/lib/share/server";
+import { loadShare, livePoints, loadShareTexts, pointsBranches, settleShareRewards, shareBalance, shortName } from "@/lib/share/server";
 import { shareStrings } from "@/lib/share/strings";
 import { businessWebsiteTier } from "@/lib/website-plan";
 
@@ -32,7 +32,7 @@ export default async function ShareFriendsPage({ params }: { params: Promise<{ l
     prisma.business.findUniqueOrThrow({ where: { id: businessId }, select: { defaultCurrency: true, defaultLocale: true, slug: true, name: true, addressLine: true, city: true } }),
     prisma.shareCode.findMany({ where: { businessId }, orderBy: { createdAt: "desc" }, take: 300 }),
     prisma.shareFriend.groupBy({ by: ["shareCodeId"], where: { businessId }, _count: { _all: true } }),
-    prisma.sharePoint.groupBy({ by: ["userId", "kind"], where: { businessId }, _sum: { amountCents: true } }),
+    prisma.sharePoint.findMany({ where: { businessId }, select: { userId: true, kind: true, amountCents: true, bookingId: true } }).then((r) => livePoints(r)),
     prisma.shareGift.count({ where: { businessId, cancelledAt: null } }),
     prisma.business.findUnique({ where: { id: businessId }, select: { landingPage: { select: { published: true } } } }),
     loadShareTexts(businessId),
@@ -42,15 +42,15 @@ export default async function ShareFriendsPage({ params }: { params: Promise<{ l
   ]);
   const users = new Map((await prisma.user.findMany({ where: { id: { in: codes.map((c) => c.userId) } }, select: { id: true, name: true, email: true } })).map((u) => [u.id, u]));
   const friendsOf = new Map(friends.map((f) => [f.shareCodeId, f._count._all]));
-  const earned = (userId: string) => points.filter((p) => p.userId === userId && (p.kind === "FIRST" || p.kind === "REPEAT")).reduce((n, p) => n + (p._sum.amountCents ?? 0), 0);
+  const earned = (userId: string) => points.filter((p) => p.userId === userId && (p.kind === "FIRST" || p.kind === "REPEAT")).reduce((n, p) => n + p.amountCents, 0);
   const money = (c: number) => formatMoney(c, business.defaultCurrency, locale);
   const active = codes.filter((c) => c.clicks > 0 || friendsOf.has(c.id));
   const rows = await Promise.all(active.slice(0, 100).map(async (c) => ({ c, balance: await shareBalance(businessId, c.userId) })));
   const vi = locale === "vi";
   const fi = locale === "fi";
   const L = (a: string, b: string, f: string) => (vi ? a : fi ? f : b);
-  const totalEarned = points.filter((p) => p.kind === "FIRST" || p.kind === "REPEAT").reduce((n, p) => n + (p._sum.amountCents ?? 0), 0);
-  const totalSpent = -points.filter((p) => p.kind === "SPENT").reduce((n, p) => n + (p._sum.amountCents ?? 0), 0);
+  const totalEarned = points.filter((p) => p.kind === "FIRST" || p.kind === "REPEAT").reduce((n, p) => n + p.amountCents, 0);
+  const totalSpent = -points.filter((p) => p.kind === "SPENT").reduce((n, p) => n + p.amountCents, 0);
 
   return (
     <div className="space-y-6">

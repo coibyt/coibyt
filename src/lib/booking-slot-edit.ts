@@ -79,10 +79,10 @@ export async function editBookingSlot(p: {
       ? await prisma.serviceAddOn.findMany({ where: { id: { in: edit.addOnIds }, businessId, active: true } })
       : null;
   const addOnSum = booking.addOns.reduce((sum, a) => sum + a.priceCents, 0);
-  const total = slots.reduce((sum, s) => {
-    const before = s.priceCents + (s.kind === "primary" ? addOnSum : 0);
-    return sum + (s.key === key ? (edit.priceCents ?? before) : before);
-  }, 0);
+  // Only this service's change goes on the visit's price. Adding the lines up again would charge
+  // the customer what points or a gift paid, when that was more than the main service's price.
+  const before = slot.priceCents + (slot.kind === "primary" ? addOnSum : 0);
+  const total = Math.max(0, booking.priceCents + (edit.priceCents ?? before) - before);
   const primary = slots.find((s) => s.kind === "primary")!;
   const isPrimary = slot.kind === "primary";
   const timeChanged = isPrimary && startsAt.getTime() !== slot.startsAt.getTime();

@@ -5,7 +5,7 @@ import { SITE_URL } from "@/lib/email/ui";
 import { shareShortLink } from "@/lib/share/short";
 import { formatMoney } from "@/lib/money";
 import { friendChoices, splitFor, MAX_RENAMES } from "@/lib/share/config";
-import { activeShare, ensureShareCode, findGift, loadShareTexts, pointsBranches, shareBalance, shortName } from "@/lib/share/server";
+import { activeShare, ensureShareCode, findGift, livePoints, loadShareTexts, pointsBranches, shareBalance, shortName } from "@/lib/share/server";
 import { textsFor } from "@/lib/share/texts";
 import { shareStrings } from "@/lib/share/strings";
 import { ShareKit, type ShareKitData } from "@/components/share/share-kit";
@@ -52,7 +52,7 @@ export default async function MySharePage({ params, searchParams }: { params: Pr
     prisma.service.findMany({ where: { businessId: current, active: true, bookingMode: "STAFF" }, orderBy: [{ sortOrder: "asc" }, { createdAt: "asc" }], select: { id: true, name: true, priceCents: true, currency: true, videoUrl: true }, take: 80 }),
     shareBalance(current, userId),
     prisma.shareFriend.findMany({ where: { shareCodeId: code.id }, orderBy: { createdAt: "desc" }, take: 100 }),
-    prisma.sharePoint.findMany({ where: { businessId: purse, userId }, orderBy: { createdAt: "desc" }, take: 50 }),
+    prisma.sharePoint.findMany({ where: { businessId: purse, userId }, orderBy: { createdAt: "desc" }, take: 50 }).then((r) => livePoints(r)),
     prisma.shareGift.findMany({ where: { businessId: purse, fromUserId: userId }, orderBy: { createdAt: "desc" }, take: 30 }),
     prisma.user.findUnique({ where: { id: userId }, select: { name: true } }),
   ]);

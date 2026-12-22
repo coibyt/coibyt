@@ -1,4 +1,4 @@
-import { resolveShareDiscount, shareBalance } from "@/lib/share/server";
+import { claimShare, resolveShareDiscount, shareBalance } from "@/lib/share/server";
 import { getRingtoneSetting } from "@/lib/ringtone-settings";
 import { busyAtOtherBranch, staffLoginUserId } from "@/lib/staff-branches";
 import { ringtoneById } from "@/lib/ringtones";
@@ -259,6 +259,8 @@ export async function createBookingAndPayment(params: {
     isOffline && (params.source ?? "WEBSITE") === "WEBSITE" && (await bookingNeedsApproval(service.business, params.customerId));
 
   const booking = await prisma.$transaction(async (tx) => {
+    // Points, a points gift or a friend's code: still there, and nobody else's in this instant.
+    await claimShare(tx, { businessId: params.businessId, customerId: params.customerId, pointsCents: sharePointsCents, giftId: shareGift?.gift.id ?? null, friend: !!shareFriend });
     // A combo booking occupies several staff members at once, each for
     // their own window — check every one of them, not just the primary's,
     // and against both ordinary bookings and other bookings' own split-off

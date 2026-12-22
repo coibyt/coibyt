@@ -53,6 +53,8 @@ export async function createRecurringSeries(
   if (dates.length === 0) return { created: 0, skipped: [] as string[], ruleId: null as string | null };
 
   const durationMs = root.endsAt.getTime() - root.startsAt.getTime();
+  // A friend's discount, a points gift and points are used once, on the first visit only.
+  const fullPriceCents = root.priceCents + (root.shareDiscountCents ?? 0) + (root.sharePointsCents ?? 0);
   const created: Date[] = [];
   const skipped: string[] = [];
 
@@ -84,7 +86,7 @@ export async function createRecurringSeries(
         endsAt,
         status: "CONFIRMED",
         source: "MANUAL",
-        priceCents: root.priceCents,
+        priceCents: fullPriceCents,
         depositCents: root.depositCents,
         currency: root.currency,
         customerNote: root.customerNote,

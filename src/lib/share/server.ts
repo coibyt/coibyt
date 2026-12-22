@@ -1,8 +1,9 @@
 import { randomInt } from "node:crypto";
+import { Prisma } from "@prisma/client";
 import { prisma } from "@/lib/prisma";
 import { businessWebsiteTier } from "@/lib/website-plan";
 import { emailKey } from "@/lib/wheel/server";
-import { MAX_RENAMES, OLD_CODE_DAYS, SETTLE_AFTER_HOURS, cleanShare, codeProblem, normalizeCode, splitFor, type ShareSettings } from "@/lib/share/config";
+import { MAX_RENAMES, OLD_CODE_DAYS, SETTLE_AFTER_HOURS, cleanShare, codeProblem, normalizeCode, phoneTail, splitFor, type ShareSettings } from "@/lib/share/config";
 import { sendShareMail } from "@/lib/share/mail";
 import { cleanTexts, type ShareTexts } from "@/lib/share/texts";
 
@@ -99,6 +100,30 @@ export async function findShareCode(businessId: string, raw: string) {
 /** Bookings that still hold the points or gift they used. */
 const LIVE = { status: { notIn: ["CANCELLED" as const] } };
 
+type Db = Prisma.TransactionClient | typeof prisma;
+
+/** One at a time for this customer's points: the first thing in a transaction that spends them,
+ * so two bookings in the same instant cannot both use the same points. */
+export async function lockPoints(tx: Prisma.TransactionClient, userId: string) {
+  await tx.$queryRaw`SELECT id FROM User WHERE id = ${userId} FOR UPDATE`;
+}
+const lockGift = (tx: Prisma.TransactionClient, giftId: string) => tx.$queryRaw`SELECT id FROM ShareGift WHERE id = ${giftId} FOR UPDATE`;
+
+/** The point rows that count. Spent points come back when their booking is cancelled; points
+ * earned from a friend's visit go away when that visit turns out cancelled or a no-show (and
+ * return if the salon corrects it). */
+export async function livePoints<T extends { kind: string; bookingId: string | null }>(rows: T[], db: Db = prisma): Promise<T[]> {
+  const ids = [...new Set(rows.flatMap((r) => (r.bookingId ? [r.bookingId] : [])))];
+  if (!ids.length) return rows;
+  const status = new Map((await db.booking.findMany({ where: { id: { in: ids } }, select: { id: true, status: true } })).map((b) => [b.id, b.status]));
+  return rows.filter((r) => {
+    if (!r.bookingId) return true;
+    const st = status.get(r.bookingId);
+    if (r.kind === "SPENT") return !!st && st !== "CANCELLED";
+    return st !== "CANCELLED" && st !== "NO_SHOW";
+  });
+}
+
 /** The salons whose points are one purse (owner, 2026-12-22): every branch of the same owner
  * that uses the same currency, itself included. Points earned at one are spent at any. Each
  * row keeps the branch it happened at. */
@@ -117,11 +142,9 @@ export async function pointsOpen(businessId: string): Promise<boolean> {
   return false;
 }
 
-export async function shareBalance(businessId: string, userId: string): Promise<number> {
-  const rows = await prisma.sharePoint.findMany({ where: { businessId: { in: await pointsBranchIds(businessId) }, userId }, select: { amountCents: true, kind: true, bookingId: true } });
-  const spentOn = rows.filter((r) => r.kind === "SPENT" && r.bookingId).map((r) => r.bookingId!);
-  const live = new Set(spentOn.length ? (await prisma.booking.findMany({ where: { id: { in: spentOn }, ...LIVE }, select: { id: true } })).map((b) => b.id) : []);
-  return rows.reduce((n, r) => n + (r.kind === "SPENT" && r.bookingId && !live.has(r.bookingId) ? 0 : r.amountCents), 0);
+export async function shareBalance(businessId: string, userId: string, db: Db = prisma): Promise<number> {
+  const rows = await db.sharePoint.findMany({ where: { businessId: { in: await pointsBranchIds(businessId) }, userId }, select: { amountCents: true, kind: true, bookingId: true } });
+  return (await livePoints(rows, db)).reduce((n, r) => n + r.amountCents, 0);
 }
 
 /** A gift of points that is still unused, from this salon or another of its branches. */
@@ -136,16 +159,17 @@ export async function findGift(businessId: string, raw: string) {
 /** Points made into a gift code for someone else, taken from the balance at once. */
 export async function makeGift(businessId: string, userId: string, amountCents: number, toName: string) {
   if (!Number.isInteger(amountCents) || amountCents < 1) return { ok: false as const, error: "AMOUNT" };
-  if (amountCents > (await shareBalance(businessId, userId))) return { ok: false as const, error: "BALANCE" };
   for (let i = 0; i < 10; i++) {
     const code = `QUA${random(6)}`;
     if (await taken(code)) continue;
     const gift = await prisma.$transaction(async (tx) => {
+      await lockPoints(tx, userId);
+      if (amountCents > (await shareBalance(businessId, userId, tx))) return null;
       const g = await tx.shareGift.create({ data: { businessId, fromUserId: userId, code, amountCents, toName: toName.slice(0, 80) || null } });
       await tx.sharePoint.create({ data: { businessId, userId, amountCents: -amountCents, kind: "GIFT", giftId: g.id } });
       return g;
     });
-    return { ok: true as const, gift };
+    return gift ? { ok: true as const, gift } : { ok: false as const, error: "BALANCE" };
   }
   return { ok: false as const, error: "AMOUNT" };
 }
@@ -153,19 +177,47 @@ export async function makeGift(businessId: string, userId: string, amountCents: 
 /** An unused gift taken back: its points return to the giver. */
 export async function cancelGift(giftId: string, userId: string) {
   const gift = await prisma.shareGift.findUnique({ where: { id: giftId } });
-  if (!gift || gift.fromUserId !== userId || gift.cancelledAt || !(await findGift(gift.businessId, gift.code))) return false;
-  await prisma.$transaction([
-    prisma.shareGift.update({ where: { id: gift.id }, data: { cancelledAt: new Date() } }),
-    prisma.sharePoint.create({ data: { businessId: gift.businessId, userId, amountCents: gift.amountCents, kind: "GIFT_BACK", giftId: gift.id } }),
-  ]);
-  return true;
+  if (!gift || gift.fromUserId !== userId) return false;
+  return prisma.$transaction(async (tx) => {
+    if (!(await giftUnused(tx, gift.id))) return false;
+    await tx.shareGift.update({ where: { id: gift.id }, data: { cancelledAt: new Date() } });
+    await tx.sharePoint.create({ data: { businessId: gift.businessId, userId, amountCents: gift.amountCents, kind: "GIFT_BACK", giftId: gift.id } });
+    return true;
+  });
 }
 
-/** A customer who has never had a (not cancelled) booking at the salon. */
-async function newCustomer(businessId: string, userId: string | null, email: string | null) {
+/** Locks the gift and tells whether it is still there to use: for a transaction that uses it up. */
+async function giftUnused(tx: Prisma.TransactionClient, giftId: string) {
+  await lockGift(tx, giftId);
+  const gift = await tx.shareGift.findUnique({ where: { id: giftId }, select: { cancelledAt: true } });
+  return !!gift && !gift.cancelledAt && !(await tx.booking.findFirst({ where: { shareGiftId: giftId, ...LIVE }, select: { id: true } }));
+}
+
+/** First thing in the transaction that makes a booking: locks what it uses from sharing and
+ * checks it is all still there. Throws SHARE_POINTS, SHARE_GIFT or SHARE_NOT_NEW. */
+export async function claimShare(tx: Prisma.TransactionClient, p: { businessId: string; customerId: string; pointsCents: number; giftId: string | null; friend: boolean }) {
+  if (p.pointsCents <= 0 && !p.giftId && !p.friend) return;
+  await lockPoints(tx, p.customerId);
+  if (p.giftId && !(await giftUnused(tx, p.giftId))) throw new Error("SHARE_GIFT");
+  if (p.pointsCents > 0 && (await shareBalance(p.businessId, p.customerId, tx)) < p.pointsCents) throw new Error("SHARE_POINTS");
+  if (p.friend && (await tx.booking.findFirst({ where: { businessId: { in: await pointsBranchIds(p.businessId) }, customerId: p.customerId, ...LIVE }, select: { id: true } }))) throw new Error("SHARE_NOT_NEW");
+}
+
+/** Someone who has never had a (not cancelled) booking at any of the owner's salons, by account,
+ * email or phone: the salon's own bookings are often on a second account with only a phone. */
+async function newCustomer(businessId: string, userId: string | null, email: string | null, phone: string | null) {
+  const ids = await pointsBranchIds(businessId);
   const or = [...(userId ? [{ customerId: userId }] : []), ...(email ? [{ customer: { email: email.toLowerCase() } }] : [])];
-  if (!or.length) return true;
-  return !(await prisma.booking.findFirst({ where: { businessId, OR: or, ...LIVE }, select: { id: true } }));
+  if (or.length && (await prisma.booking.findFirst({ where: { businessId: { in: ids }, OR: or, ...LIVE }, select: { id: true } }))) return false;
+  const tail = phoneTail(phone);
+  if (!tail || !ids.length) return true;
+  // Phones are stored as typed, so they are compared by their last digits.
+  const same = await prisma.$queryRaw<{ id: string }[]>`
+    SELECT b.id FROM Booking b JOIN User u ON u.id = b.customerId
+    WHERE b.businessId IN (${Prisma.join(ids)}) AND b.status <> 'CANCELLED'
+      AND RIGHT(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(u.phone, ' ', ''), '-', ''), '(', ''), ')', ''), '.', ''), '/', ''), 8) = ${tail}
+    LIMIT 1`;
+  return !same.length;
 }
 
 export type ShareDiscount =
@@ -174,16 +226,21 @@ export type ShareDiscount =
 export type ShareDiscountError = "NOT_NEW" | "OWN_CODE" | "OFF";
 
 /** What a typed code gives this customer here: a friend's percent off or a gift of points. */
-export async function resolveShareDiscount(p: { businessId: string; code: string; userId: string | null; email: string | null }): Promise<ShareDiscount | { error: ShareDiscountError } | null> {
+export async function resolveShareDiscount(p: { businessId: string; code: string; userId: string | null; email: string | null; phone?: string | null }): Promise<ShareDiscount | { error: ShareDiscountError } | null> {
   const gift = await findGift(p.businessId, p.code);
   if (gift) return { kind: "gift", amountCents: gift.amountCents, gift: { id: gift.id, code: gift.code } };
   const row = await findShareCode(p.businessId, p.code);
   if (!row) return null;
   const s = await activeShare(p.businessId);
   if (!s) return { error: "OFF" };
-  const sharer = await prisma.user.findUnique({ where: { id: row.userId }, select: { name: true, email: true } });
+  const [sharer, me] = await Promise.all([
+    prisma.user.findUnique({ where: { id: row.userId }, select: { name: true, email: true, phone: true } }),
+    p.userId ? prisma.user.findUnique({ where: { id: p.userId }, select: { phone: true } }) : null,
+  ]);
+  const phone = p.phone ?? me?.phone ?? null;
+  if (phoneTail(phone) && phoneTail(phone) === phoneTail(sharer?.phone)) return { error: "OWN_CODE" };
   if (p.userId === row.userId || (p.email && sharer && emailKey(sharer.email) === emailKey(p.email))) return { error: "OWN_CODE" };
-  if (!(await newCustomer(p.businessId, p.userId, p.email))) return { error: "NOT_NEW" };
+  if (!(await newCustomer(p.businessId, p.userId, p.email, phone))) return { error: "NOT_NEW" };
   const split = splitFor(s, row.sharerPercent == null ? null : s.totalPercent - row.sharerPercent);
   return { kind: "friend", percent: split.friend, sharerPercent: split.sharer, code: { id: row.id, userId: row.userId, code: row.code }, sharerName: firstName(sharer?.name) };
 }
@@ -245,7 +302,7 @@ export async function settleShareRewards(businessId?: string) {
     const s = settings.get(f.businessId);
     if (!s || s.repeatPercent <= 0) continue;
     const first = await prisma.booking.findUnique({ where: { id: f.firstBookingId }, select: { status: true, startsAt: true, shareRewardAt: true } });
-    if (!first?.shareRewardAt) continue;
+    if (!first?.shareRewardAt || first.status === "CANCELLED" || first.status === "NO_SHOW") continue;
     const until = new Date(first.startsAt);
     until.setMonth(until.getMonth() + s.repeatMonths);
     const later = await prisma.booking.findMany({

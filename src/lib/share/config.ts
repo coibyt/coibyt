@@ -16,14 +16,22 @@ export type ShareSettings = {
   repeatMonths: number;
 };
 
+/** The end of a phone number, to tell the same person written two ways (+358 40 123 4567,
+ * 0401234567). Null when it is too short or a filler such as 00000000. */
+export function phoneTail(phone: string | null | undefined): string | null {
+  const d = (phone ?? "").replace(/\D/g, "").slice(-8);
+  return d.length < 8 || /^(\d)\1+$/.test(d) ? null : d;
+}
+
 export const SHARE_DEFAULT: ShareSettings = { on: false, totalPercent: 15, friendMin: 5, friendDefault: 10, allowSplit: true, repeatPercent: 1, repeatMonths: 12 };
 
 /** The friend never gets less than this, whatever the salon sets (owner, 2026-12-18). */
 export const FRIEND_FLOOR = 5;
 export const MAX_RENAMES = 3;
 export const OLD_CODE_DAYS = 30;
-/** A confirmed visit counts once this long has passed after it ended without a no-show. */
-export const SETTLE_AFTER_HOURS = 12;
+/** A confirmed visit nobody marked counts once this long has passed after it ended, so the salon
+ * has time to mark a no-show. A visit marked done counts at once. */
+export const SETTLE_AFTER_HOURS = 48;
 
 const num = (v: unknown, fallback: number, min: number, max: number) => {
   const n = Number(v);
