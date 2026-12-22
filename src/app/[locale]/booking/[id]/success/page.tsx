@@ -48,7 +48,7 @@ export default async function BookingSuccessPage({
   ]);
 
   // Share with friends: invite the customer to share, when the salon has it on.
-  const share = await activeShare(booking.businessId).catch(() => null);
+  const share = await activeShare(booking.businessId, { userId: session?.user?.id }).catch(() => null);
   const S = shareStrings(locale);
 
   return (

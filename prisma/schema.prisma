@@ -1149,6 +1149,7 @@ model Booking {
   sharePointsCents   Int?
   shareGiftId        String?
   shareRewardAt      DateTime?
+  shareTrial         Boolean   @default(false)
 
   // The campaign email (EmailCampaign) whose offer this booking used, and
   // how much it took off. priceCents is already after it.
@@ -3725,6 +3726,13 @@ model ShareProgram {
   allowSplit    Boolean  @default(true)
   repeatPercent Float    @default(1)
   repeatMonths  Int      @default(12)
+  // Trial: only the owner and these emails can use it (on stays false).
+  trial         Boolean  @default(false)
+  testers       Json?
+  // yyyy-MM-dd in the salon's zone: opens on this day and counts visits from it.
+  startsOn      String?  @db.VarChar(10)
+  // Points only from approved income reports. Null: yes when the salon uses reports.
+  byReport      Boolean?
   updatedAt     DateTime @updatedAt
 }
 
@@ -3771,6 +3779,10 @@ model SharePoint {
   kind        String   @db.VarChar(12)
   bookingId   String?
   giftId      String?
+  // Made in the trial: never mixed with real points.
+  trial       Boolean  @default(false)
+  // Earned from an approved income report, so it counts only while that is approved.
+  byReport    Boolean  @default(false)
   createdAt   DateTime @default(now())
 
   @@index([businessId, userId])
@@ -3786,6 +3798,7 @@ model ShareGift {
   amountCents Int
   toName      String?   @db.VarChar(80)
   cancelledAt DateTime?
+  trial       Boolean   @default(false)
   createdAt   DateTime  @default(now())
 
   @@index([businessId, fromUserId])

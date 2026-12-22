@@ -64,7 +64,7 @@ export async function GET(req: Request) {
   const row = key ? await prisma.shareCode.findUnique({ where: { linkKey: key } }) : null;
   const business = row ? await prisma.business.findUnique({ where: { id: row.businessId }, select: { id: true, name: true, city: true, defaultLocale: true } }) : null;
   if (!row || !business) return new Response("Not found", { status: 404 });
-  const s = await activeShare(business.id);
+  const s = await activeShare(business.id, { userId: row.userId });
   const code = (await findShareCode(business.id, row.code)) ? row.code : "";
   const friend = s ? splitFor(s, row.sharerPercent == null ? null : s.totalPercent - row.sharerPercent).friend : 0;
   const service = q.get("s") ? await prisma.service.findFirst({ where: { id: q.get("s")!, businessId: business.id, active: true }, select: { id: true, name: true, priceCents: true, currency: true } }) : null;

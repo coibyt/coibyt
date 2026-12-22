@@ -29,7 +29,7 @@ export default async function MySharePage({ params, searchParams }: { params: Pr
     prisma.shareCode.findMany({ where: { userId }, select: { businessId: true } }),
   ]);
   const ids = [...new Set([...(wanted ? [wanted] : []), ...booked.map((x) => x.businessId), ...coded.map((x) => x.businessId)])];
-  const open = (await Promise.all(ids.map(async (id) => ((await activeShare(id)) ? id : null)))).filter((x): x is string => !!x);
+  const open = (await Promise.all(ids.map(async (id) => ((await activeShare(id, { userId })) ? id : null)))).filter((x): x is string => !!x);
   const salons = await prisma.business.findMany({ where: { id: { in: open } }, select: { id: true, name: true } });
   const current = open.includes(wanted ?? "") ? wanted! : open[0];
 
@@ -42,7 +42,8 @@ export default async function MySharePage({ params, searchParams }: { params: Pr
     );
   }
 
-  const settings = (await activeShare(current))!;
+  const settings = (await activeShare(current, { userId }))!;
+  const trial = settings.isTrial;
   const code = await ensureShareCode(current, userId);
   // Points and gifts are one purse for all branches of the owner.
   const branches = await pointsBranches(current);
@@ -50,10 +51,15 @@ export default async function MySharePage({ params, searchParams }: { params: Pr
   const [business, services, balance, friends, history, gifts, me] = await Promise.all([
     prisma.business.findUniqueOrThrow({ where: { id: current }, select: { id: true, slug: true, name: true, addressLine: true, city: true, defaultCurrency: true, defaultLocale: true } }),
     prisma.service.findMany({ where: { businessId: current, active: true, bookingMode: "STAFF" }, orderBy: [{ sortOrder: "asc" }, { createdAt: "asc" }], select: { id: true, name: true, priceCents: true, currency: true, videoUrl: true }, take: 80 }),
-    shareBalance(current, userId),
-    prisma.shareFriend.findMany({ where: { shareCodeId: code.id }, orderBy: { createdAt: "desc" }, take: 100 }),
-    prisma.sharePoint.findMany({ where: { businessId: purse, userId }, orderBy: { createdAt: "desc" }, take: 50 }).then((r) => livePoints(r)),
-    prisma.shareGift.findMany({ where: { businessId: purse, fromUserId: userId }, orderBy: { createdAt: "desc" }, take: 30 }),
+    shareBalance(current, userId, trial),
+    // In a trial the friends are the test bookings themselves.
+    trial
+      ? prisma.booking
+          .findMany({ where: { shareCodeId: code.id, shareTrial: true }, orderBy: { createdAt: "desc" }, take: 100, select: { id: true, customerId: true } })
+          .then((r) => r.map((x) => ({ friendUserId: x.customerId, firstBookingId: x.id })))
+      : prisma.shareFriend.findMany({ where: { shareCodeId: code.id }, orderBy: { createdAt: "desc" }, take: 100, select: { friendUserId: true, firstBookingId: true } }),
+    prisma.sharePoint.findMany({ where: { businessId: purse, userId, trial }, orderBy: { createdAt: "desc" }, take: 50 }).then((r) => livePoints(r)),
+    prisma.shareGift.findMany({ where: { businessId: purse, fromUserId: userId, trial }, orderBy: { createdAt: "desc" }, take: 30 }),
     prisma.user.findUnique({ where: { id: userId }, select: { name: true } }),
   ]);
   const [friendUsers, firstBookings] = await Promise.all([
@@ -100,5 +106,13 @@ export default async function MySharePage({ params, searchParams }: { params: Pr
     salons: salons.length > 1 ? salons.map((x) => ({ id: x.id, name: x.name })) : [],
     texts: textsFor(await loadShareTexts(current), locale),
   };
-  return <ShareKit data={data} />;
+  if (!trial) return <ShareKit data={data} />;
+  return (
+    <>
+      <div className="container max-w-2xl pt-6">
+        <p className="rounded-2xl bg-primary-50 px-5 py-4 text-[15px] font-semibold text-ink-900 ring-1 ring-primary-100">{s.trialBanner}</p>
+      </div>
+      <ShareKit data={data} />
+    </>
+  );
 }

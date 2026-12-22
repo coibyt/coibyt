@@ -11,7 +11,7 @@ import { loadShareMedia } from "@/lib/share/media-server";
 export const loadInvite = cache(async (rawKey: string, tail?: string | null) => {
   const key = rawKey.slice(0, 16);
   if (!/^[A-Za-z0-9]{4,16}$/.test(key)) return null;
-  const row = await prisma.shareCode.findUnique({ where: { linkKey: key }, select: { businessId: true, code: true, sharerPercent: true } });
+  const row = await prisma.shareCode.findUnique({ where: { linkKey: key }, select: { businessId: true, userId: true, code: true, sharerPercent: true } });
   if (!row) return null;
   const business = await prisma.business.findUnique({
     where: { id: row.businessId },
@@ -19,7 +19,7 @@ export const loadInvite = cache(async (rawKey: string, tail?: string | null) => 
   });
   if (!business || business.status !== "APPROVED" || !business.landingPage?.published) return null;
   const [s, media, service] = await Promise.all([
-    activeShare(business.id),
+    activeShare(business.id, { userId: row.userId }),
     loadShareMedia(business.id),
     tail && new RegExp(`^[a-z0-9]{${SERVICE_TAIL}}$`).test(tail)
       ? prisma.service.findFirst({

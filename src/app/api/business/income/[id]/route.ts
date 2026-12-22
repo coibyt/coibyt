@@ -5,6 +5,7 @@ import { prisma } from "@/lib/prisma";
 import { Prisma } from "@prisma/client";
 import { canSee, incomeAccess, reportJson, reportWithPhotos } from "@/lib/income";
 import type { IncomeAmounts } from "@/lib/income-math";
+import { syncReportPoints } from "@/lib/share/server";
 import { stampVisitFromReport, unstampVisit } from "@/lib/loyalty-visit";
 
 const patchSchema = z.discriminatedUnion("action", [
@@ -62,6 +63,7 @@ export async function PATCH(req: Request, { params }: { params: Promise<{ id: st
       }),
       prisma.staffIncomePhoto.deleteMany({ where: { reportId: id, byOwner: true } }),
     ]);
+    await syncReportPoints(id);
     const full = await reportWithPhotos(id);
     return NextResponse.json({ report: reportJson(full!) });
   }
@@ -77,6 +79,8 @@ export async function PATCH(req: Request, { params }: { params: Promise<{ id: st
   // The visit's loyalty ticket follows the approval (owner, 2026-12-21).
   if (a.action === "approve") await stampVisitFromReport(id);
   else await unstampVisit(id);
+  // So do the points of whoever sent this client (owner, 2026-12-22).
+  await syncReportPoints(id);
   const full = await reportWithPhotos(id);
   return NextResponse.json({ report: reportJson(full!) });
 }

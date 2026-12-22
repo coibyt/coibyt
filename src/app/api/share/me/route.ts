@@ -20,7 +20,7 @@ export async function POST(req: Request) {
     return NextResponse.json({ ok: true });
   }
 
-  const s = businessId ? await activeShare(businessId) : null;
+  const s = businessId ? await activeShare(businessId, { userId }) : null;
   if (!s) return NextResponse.json({ error: "OFF" }, { status: 403 });
   const code = await ensureShareCode(businessId, userId);
 
@@ -35,7 +35,7 @@ export async function POST(req: Request) {
     return NextResponse.json({ ok: true });
   }
   if (b.action === "gift") {
-    const r = await makeGift(businessId, userId, Math.round(Number(b.amountCents)), String(b.toName ?? "").trim());
+    const r = await makeGift(businessId, userId, Math.round(Number(b.amountCents)), String(b.toName ?? "").trim(), s.isTrial);
     return r.ok ? NextResponse.json({ ok: true, code: r.gift.code }) : NextResponse.json(r, { status: 400 });
   }
   return NextResponse.json({ error: "ACTION" }, { status: 400 });

@@ -175,7 +175,7 @@ export async function POST(req: Request) {
     if (err instanceof Error && err.message === "DEMO_SALON") {
       return NextResponse.json({ error: "DEMO_SALON" }, { status: 403 });
     }
-    if (err instanceof Error && ["SHARE_NOT_NEW", "SHARE_OWN_CODE", "SHARE_POINTS", "SHARE_GIFT", "VOUCHER_TAKEN"].includes(err.message)) {
+    if (err instanceof Error && ["SHARE_NOT_NEW", "SHARE_OWN_CODE", "SHARE_POINTS", "SHARE_GIFT", "SHARE_TRIAL", "VOUCHER_TAKEN"].includes(err.message)) {
       return NextResponse.json({ error: err.message }, { status: 400 });
     }
     if (err instanceof Error && err.message === "BUSINESS_SUSPENDED") {

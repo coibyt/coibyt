@@ -1,4 +1,4 @@
-import { claimShare, resolveShareDiscount, shareBalance } from "@/lib/share/server";
+import { claimShare, pointsPurse, resolveShareDiscount, shareBalance } from "@/lib/share/server";
 import { getRingtoneSetting } from "@/lib/ringtone-settings";
 import { busyAtOtherBranch, staffLoginUserId } from "@/lib/staff-branches";
 import { ringtoneById } from "@/lib/ringtones";
@@ -214,8 +214,11 @@ export async function createBookingAndPayment(params: {
   const shareGift = share && "kind" in share && share.kind === "gift" ? share : null;
   const shareDiscountCents = shareFriend ? Math.round((totalPriceCents * shareFriend.percent) / 100) : shareGift ? Math.min(shareGift.amountCents, totalPriceCents) : 0;
   totalPriceCents -= shareDiscountCents;
-  const sharePointsCents = website && params.usePoints && totalPriceCents > 0 ? Math.min(totalPriceCents, Math.max(0, await shareBalance(params.businessId, params.customerId))) : 0;
+  const trialPurse = website && (params.usePoints || !!shareFriend) && (await pointsPurse(params.businessId, params.customerId)) === "TRIAL";
+  const sharePointsCents = website && params.usePoints && totalPriceCents > 0 ? Math.min(totalPriceCents, Math.max(0, await shareBalance(params.businessId, params.customerId, trialPurse))) : 0;
   totalPriceCents -= sharePointsCents;
+  // Booked with something from the salon's trial: marked, and never counted as a real friend's visit.
+  const shareTrial = !!shareFriend?.trial || !!shareGift?.gift.trial || (sharePointsCents > 0 && trialPurse);
 
   const affiliate = params.affiliateCode
     ? await prisma.affiliate.findFirst({
@@ -260,7 +263,7 @@ export async function createBookingAndPayment(params: {
 
   const booking = await prisma.$transaction(async (tx) => {
     // Points, a points gift or a friend's code: still there, and nobody else's in this instant.
-    await claimShare(tx, { businessId: params.businessId, customerId: params.customerId, pointsCents: sharePointsCents, giftId: shareGift?.gift.id ?? null, friend: !!shareFriend });
+    await claimShare(tx, { businessId: params.businessId, customerId: params.customerId, pointsCents: sharePointsCents, giftId: shareGift?.gift.id ?? null, friend: !!shareFriend, trial: trialPurse });
     // A combo booking occupies several staff members at once, each for
     // their own window — check every one of them, not just the primary's,
     // and against both ordinary bookings and other bookings' own split-off
@@ -316,7 +319,7 @@ export async function createBookingAndPayment(params: {
         priceCents: totalPriceCents,
         depositCents: service.depositCents,
         currency: service.currency,
-        customerNote: params.customerNote,
+        customerNote: shareTrial ? `[THỬ / TEST] ${params.customerNote ?? ""}`.trim() : params.customerNote,
         affiliateId: affiliate?.id,
         affiliateCommissionCents,
         platformAffiliateId: platformAffiliate?.id,
@@ -336,10 +339,11 @@ export async function createBookingAndPayment(params: {
         shareDiscountCents: shareDiscountCents || null,
         sharePointsCents: sharePointsCents || null,
         shareGiftId: shareGift?.gift.id ?? null,
+        shareTrial,
       },
     });
     if (sharePointsCents > 0) {
-      await tx.sharePoint.create({ data: { businessId: params.businessId, userId: params.customerId, amountCents: -sharePointsCents, kind: "SPENT", bookingId: created.id } });
+      await tx.sharePoint.create({ data: { businessId: params.businessId, userId: params.customerId, amountCents: -sharePointsCents, kind: "SPENT", bookingId: created.id, trial: trialPurse } });
     }
 
     if (addOns.length > 0) {

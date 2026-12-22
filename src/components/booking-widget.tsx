@@ -487,7 +487,7 @@ export function BookingWidget({
       if (!res.ok) {
         // The code or points can't be used: take them off, so the price shown is the real one
         // and the next tap on Confirm books.
-        if (["SHARE_NOT_NEW", "SHARE_OWN_CODE", "SHARE_GIFT"].includes(data.error)) {
+        if (["SHARE_NOT_NEW", "SHARE_OWN_CODE", "SHARE_TRIAL", "SHARE_GIFT"].includes(data.error)) {
           setDiscountCode("");
           setDiscount(null);
         }
@@ -504,8 +504,8 @@ export function BookingWidget({
                 ? locale === "vi"
                   ? "Vui lòng điền đầy đủ thông tin của bạn."
                   : locale === "fi" ? "Täytä kaikki tietosi." : "Please fill in all your details."
-                : data.error === "SHARE_NOT_NEW" || data.error === "SHARE_OWN_CODE"
-                  ? `${data.error === "SHARE_NOT_NEW" ? S.notNew : S.ownCode} ${S.bookWithout}`
+                : data.error === "SHARE_NOT_NEW" || data.error === "SHARE_OWN_CODE" || data.error === "SHARE_TRIAL"
+                  ? `${data.error === "SHARE_NOT_NEW" ? S.notNew : data.error === "SHARE_TRIAL" ? S.trialOnly : S.ownCode} ${S.bookWithout}`
                 : data.error === "SHARE_POINTS" || data.error === "SHARE_GIFT"
                   ? `${data.error === "SHARE_POINTS" ? S.pointsGone : S.giftGone} ${S.bookWithout}`
                 : data.error === "VOUCHER_TAKEN"

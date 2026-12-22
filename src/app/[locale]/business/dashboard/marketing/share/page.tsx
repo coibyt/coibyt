@@ -1,16 +1,20 @@
-import { redirect } from "@/i18n/navigation";
+import { formatInTimeZone } from "date-fns-tz";
+import { Link, redirect } from "@/i18n/navigation";
 import { ProLock } from "@/components/pro-lock";
 import { ReadOnlyBanner } from "@/components/read-only-banner";
 import { ShareSettingsForm } from "@/components/share/share-settings";
+import { ShareTrial, type TrialRow } from "@/components/share/share-trial";
 import { ShareTextsEditor } from "@/components/share/share-texts-editor";
 import { ShareMediaEditor } from "@/components/share/share-media-editor";
 import { loadShareMedia } from "@/lib/share/media-server";
 import { SITE_URL } from "@/lib/email/ui";
+import { shareStage } from "@/lib/share/config";
+import { sharePageUrl } from "@/lib/share/mail";
 import { shareShortLink } from "@/lib/share/short";
 import { requireOwnerOrReadOnlyViewer } from "@/lib/current-business";
 import { formatMoney } from "@/lib/money";
 import { prisma } from "@/lib/prisma";
-import { loadShare, livePoints, loadShareTexts, pointsBranches, settleShareRewards, shareBalance, shortName } from "@/lib/share/server";
+import { loadShare, livePoints, loadShareTexts, pointsBranches, settleShareRewards, shareBalance, shortName, visitsAwaitingReport } from "@/lib/share/server";
 import { shareStrings } from "@/lib/share/strings";
 import { businessWebsiteTier } from "@/lib/website-plan";
 
@@ -27,19 +31,37 @@ export default async function ShareFriendsPage({ params }: { params: Promise<{ l
   if ((await businessWebsiteTier(owned.businessId)) === "FREE") return <ProLock locale={locale} feature="share" isOwner={owned.isOwner} />;
   const businessId = owned.businessId;
   await settleShareRewards(businessId).catch((err) => console.error("[share] settle", err));
-  const [settings, business, codes, friends, points, gifts, published, texts, firstService, media, branches] = await Promise.all([
+  const [settings, business, codes, friends, points, gifts, published, texts, firstService, media, branches, waiting, tests] = await Promise.all([
     loadShare(businessId),
-    prisma.business.findUniqueOrThrow({ where: { id: businessId }, select: { defaultCurrency: true, defaultLocale: true, slug: true, name: true, addressLine: true, city: true } }),
+    prisma.business.findUniqueOrThrow({ where: { id: businessId }, select: { timezone: true, defaultCurrency: true, defaultLocale: true, slug: true, name: true, addressLine: true, city: true } }),
     prisma.shareCode.findMany({ where: { businessId }, orderBy: { createdAt: "desc" }, take: 300 }),
     prisma.shareFriend.groupBy({ by: ["shareCodeId"], where: { businessId }, _count: { _all: true } }),
-    prisma.sharePoint.findMany({ where: { businessId }, select: { userId: true, kind: true, amountCents: true, bookingId: true } }).then((r) => livePoints(r)),
-    prisma.shareGift.count({ where: { businessId, cancelledAt: null } }),
+    prisma.sharePoint.findMany({ where: { businessId, trial: false }, select: { userId: true, kind: true, amountCents: true, bookingId: true, byReport: true } }).then((r) => livePoints(r)),
+    prisma.shareGift.count({ where: { businessId, trial: false, cancelledAt: null } }),
     prisma.business.findUnique({ where: { id: businessId }, select: { landingPage: { select: { published: true } } } }),
     loadShareTexts(businessId),
     prisma.service.findFirst({ where: { businessId, active: true, bookingMode: "STAFF" }, orderBy: [{ sortOrder: "asc" }, { createdAt: "asc" }], select: { id: true, name: true, priceCents: true, currency: true } }),
     loadShareMedia(businessId),
     pointsBranches(businessId),
+    visitsAwaitingReport(businessId),
+    prisma.booking.findMany({
+      where: { businessId, shareTrial: true },
+      orderBy: { createdAt: "desc" },
+      take: 30,
+      select: { id: true, startsAt: true, status: true, priceCents: true, currency: true, shareCodeId: true, shareRewardAt: true, customer: { select: { name: true } }, service: { select: { name: true } } },
+    }),
   ]);
+  const today = formatInTimeZone(new Date(), business.timezone, "yyyy-MM-dd");
+  const stage = shareStage(settings, today);
+  const when = (d: Date) => new Intl.DateTimeFormat(locale === "vi" ? "vi-VN" : locale === "fi" ? "fi-FI" : "en-GB", { dateStyle: "short", timeStyle: "short", timeZone: business.timezone }).format(d);
+  const trialRows: TrialRow[] = tests.map((b) => ({
+    id: b.id,
+    when: when(b.startsAt),
+    name: shortName(b.customer.name),
+    service: b.service.name,
+    price: formatMoney(b.priceCents, b.currency, locale),
+    state: b.status === "CANCELLED" || b.status === "NO_SHOW" ? "CANCELLED" : !b.shareCodeId ? "OWN" : b.shareRewardAt ? "GIVEN" : "GIVE",
+  }));
   const users = new Map((await prisma.user.findMany({ where: { id: { in: codes.map((c) => c.userId) } }, select: { id: true, name: true, email: true } })).map((u) => [u.id, u]));
   const friendsOf = new Map(friends.map((f) => [f.shareCodeId, f._count._all]));
   const earned = (userId: string) => points.filter((p) => p.userId === userId && (p.kind === "FIRST" || p.kind === "REPEAT")).reduce((n, p) => n + p.amountCents, 0);
@@ -70,7 +92,39 @@ export default async function ShareFriendsPage({ params }: { params: Promise<{ l
           {L("Website của tiệm chưa đăng, nên khách chưa chia sẻ được. Đăng website ở mục Website.", "Your website isn't published yet, so clients can't share. Publish it under Website.", "Verkkosivusi ei ole vielä julkaistu, joten asiakkaat eivät voi jakaa. Julkaise se kohdasta Verkkosivu.")}
         </p>
       )}
-      <ShareSettingsForm initial={settings} locale={locale} readOnly={!owned.isOwner} />
+      <ShareSettingsForm initial={settings} locale={locale} readOnly={!owned.isOwner} today={today} />
+      {(stage === "TRIAL" || stage === "SCHEDULED") && <ShareTrial locale={locale} pageUrl={sharePageUrl(locale, businessId)} rows={trialRows} readOnly={!owned.isOwner} />}
+      {waiting.length > 0 && (
+        <section className={CARD}>
+          <h2 className="text-lg font-extrabold text-ink-900">{L("Điểm đang chờ báo cáo", "Points waiting for a report", "Pisteet odottavat raporttia")} ({waiting.length})</h2>
+          <p className="mt-1 text-sm text-ink-600">
+            {L("Bạn bè đã đến làm, nhưng người giới thiệu chưa có điểm vì báo cáo thu nhập chưa được duyệt. Khách không đến thì đánh dấu trong lịch hẹn.", "These friends' visits are over, but the sharer gets no points until the income report is approved. Mark no-shows in the calendar.", "Ystävien käynnit ovat ohi, mutta suosittelija saa pisteet vasta, kun tuloraportti on hyväksytty. Merkitse saapumatta jääneet kalenteriin.")}
+          </p>
+          <ul className="mt-3 divide-y divide-ink-100 text-sm">
+            {waiting.slice(0, 50).map((w) => (
+              <li key={w.id} className="flex flex-wrap justify-between gap-x-4 gap-y-1 py-2.5">
+                <span>
+                  <b>{w.friend || "—"}</b> · {w.service}
+                  {w.staff && ` · ${w.staff}`}
+                  <span className="block text-xs text-ink-500">{when(w.startsAt)}</span>
+                </span>
+                <span className="font-semibold text-ink-700">
+                  {!w.report
+                    ? L("Chưa báo cáo", "No report yet", "Raportti puuttuu")
+                    : w.report === "PENDING"
+                      ? L("Chờ bạn duyệt", "Waiting for your approval", "Odottaa hyväksyntääsi")
+                      : w.report === "REJECTED"
+                        ? L("Đã trả lại nhân viên", "Sent back to staff", "Palautettu työntekijälle")
+                        : L("Chờ báo cáo của nhân viên khác", "Waiting for another staff member's report", "Odottaa toisen työntekijän raporttia")}
+                </span>
+              </li>
+            ))}
+          </ul>
+          <Link href="/business/dashboard/income" className="btn-primary mt-3 inline-flex">
+            {L("Mở Doanh thu", "Open Income", "Avaa Tulot")}
+          </Link>
+        </section>
+      )}
       <ShareTextsEditor
         initial={texts}
         locale={locale}

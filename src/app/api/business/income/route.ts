@@ -5,6 +5,7 @@ import { prisma } from "@/lib/prisma";
 import { Prisma } from "@prisma/client";
 import { amountsFrom, bookingShareCents, canReport, incomeAccess, incomeReportSchema, PHOTO_SELECT, reportJson, reportWithPhotos, REPORTABLE_STATUSES, sameAmounts } from "@/lib/income";
 import { pickAmounts, type IncomeAmounts } from "@/lib/income-math";
+import { syncReportPoints } from "@/lib/share/server";
 import { INCOME_KINDS, isPersonalTimeKind, personalTimeLabel } from "@/lib/personal-time";
 
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
@@ -202,6 +203,7 @@ export async function POST(req: Request) {
         ownerEditedById: back && !d.ownerEditNote ? null : session.user.id,
       },
     });
+    await syncReportPoints(saved.id);
     const full = await reportWithPhotos(saved.id);
     return NextResponse.json({ report: reportJson(full!) });
   }

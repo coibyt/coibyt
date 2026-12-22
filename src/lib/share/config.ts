@@ -14,7 +14,22 @@ export type ShareSettings = {
   allowSplit: boolean;
   repeatPercent: number;
   repeatMonths: number;
+  /** Trial: only the owner and `testers` can use it. Never together with `on`. */
+  trial: boolean;
+  testers: string[];
+  /** yyyy-MM-dd in the salon's zone: clients see it from this day, and only visits from it count. */
+  startsOn: string | null;
+  /** Points only once the owner has approved the visit's income report. */
+  byReport: boolean;
 };
+
+export type ShareStage = "OFF" | "TRIAL" | "SCHEDULED" | "OPEN";
+/** Where the programme stands on a day (yyyy-MM-dd). Before its opening day it is still a trial for the testers. */
+export function shareStage(s: Pick<ShareSettings, "on" | "trial" | "startsOn">, today: string): ShareStage {
+  if (s.on) return s.startsOn && s.startsOn > today ? "SCHEDULED" : "OPEN";
+  return s.trial ? "TRIAL" : "OFF";
+}
+export const MAX_TESTERS = 20;
 
 /** The end of a phone number, to tell the same person written two ways (+358 40 123 4567,
  * 0401234567). Null when it is too short or a filler such as 00000000. */
@@ -23,7 +38,7 @@ export function phoneTail(phone: string | null | undefined): string | null {
   return d.length < 8 || /^(\d)\1+$/.test(d) ? null : d;
 }
 
-export const SHARE_DEFAULT: ShareSettings = { on: false, totalPercent: 15, friendMin: 5, friendDefault: 10, allowSplit: true, repeatPercent: 1, repeatMonths: 12 };
+export const SHARE_DEFAULT: ShareSettings = { on: false, totalPercent: 15, friendMin: 5, friendDefault: 10, allowSplit: true, repeatPercent: 1, repeatMonths: 12, trial: false, testers: [], startsOn: null, byReport: false };
 
 /** The friend never gets less than this, whatever the salon sets (owner, 2026-12-18). */
 export const FRIEND_FLOOR = 5;
@@ -50,6 +65,12 @@ export function cleanShare(raw: unknown): ShareSettings {
     allowSplit: r.allowSplit !== false,
     repeatPercent: Math.round(num(r.repeatPercent, SHARE_DEFAULT.repeatPercent, 0, 5) * 10) / 10,
     repeatMonths: Math.round(num(r.repeatMonths, SHARE_DEFAULT.repeatMonths, 1, 36)),
+    trial: r.trial === true && r.on !== true,
+    testers: Array.isArray(r.testers)
+      ? [...new Set(r.testers.map((x) => String(x).trim().toLowerCase()).filter((x) => x.length <= 190 && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(x)))].slice(0, MAX_TESTERS)
+      : [],
+    startsOn: typeof r.startsOn === "string" && /^\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/.test(r.startsOn) ? r.startsOn : null,
+    byReport: r.byReport === true,
   };
 }
 

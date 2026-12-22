@@ -59,7 +59,7 @@ export async function POST(req: Request) {
         ? NextResponse.json({ valid: true, discountPercent: share.percent, name: s.friendCode(share.sharerName), share: true })
         : NextResponse.json({ valid: true, discountPercent: 0, amountCents: share.amountCents, name: s.giftCode, share: true });
     }
-    if (share && share.error !== "OFF") return NextResponse.json({ valid: false, error: share.error, message: share.error === "NOT_NEW" ? s.notNew : s.ownCode });
+    if (share && share.error !== "OFF") return NextResponse.json({ valid: false, error: share.error, message: share.error === "NOT_NEW" ? s.notNew : share.error === "TRIAL" ? s.trialOnly : s.ownCode });
     return NextResponse.json({ valid: false, error: "INVALID_CODE" });
   }
 
