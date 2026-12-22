@@ -1,3 +1,4 @@
+import { submitChangedPages } from "@/lib/indexnow";
 import { NextResponse } from "next/server";
 import { deleteStaleTrials } from "@/lib/loyalty-lite";
 import { prisma } from "@/lib/prisma";
@@ -258,6 +259,11 @@ export async function GET(req: Request) {
     console.error("[cron] wheel invites", err);
     return 0;
   });
+  // Once a day: tell Bing, Yandex and Seznam which pages changed (src/lib/indexnow.ts).
+  const indexNow = await submitChangedPages(now).catch((err) => {
+    console.error("[cron] IndexNow", err);
+    return 0;
+  });
 
-  return NextResponse.json({ ok: true, wheelInvites, classWaitlist, reminder24h, autoCancelled, reminder2h, reminder15min, reviewRequests, rebookReminders, campaigns, referrals, incomeReminders, weekScheduleAsks, telegramReminders, telegramSchedule, academyUpdates });
+  return NextResponse.json({ ok: true, indexNow, wheelInvites, classWaitlist, reminder24h, autoCancelled, reminder2h, reminder15min, reviewRequests, rebookReminders, campaigns, referrals, incomeReminders, weekScheduleAsks, telegramReminders, telegramSchedule, academyUpdates });
 }
