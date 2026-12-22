@@ -43,6 +43,7 @@ const STRINGS = {
     themeTitle: "Bộ màu của website",
     themeHint: "Chọn một phong cách — cả website đổi màu ngay lập tức.",
     themes: {
+      MOJA: ["Moja Beauty", "Giống mojabeauty.fi"],
       ROSE: ["Hồng phấn", "Nữ tính, mềm mại"],
       CHAMPAGNE: ["Champagne", "Thanh lịch, ấm áp"],
       NOIR: ["Đen & Vàng", "Sang trọng, quyền lực"],
@@ -139,6 +140,7 @@ const STRINGS = {
     themeTitle: "Website colours",
     themeHint: "Pick a style — the whole website changes colour instantly.",
     themes: {
+      MOJA: ["Moja Beauty", "As on mojabeauty.fi"],
       ROSE: ["Rose", "Soft and feminine"],
       CHAMPAGNE: ["Champagne", "Elegant and warm"],
       NOIR: ["Black & Gold", "Luxurious and bold"],
@@ -235,6 +237,7 @@ const STRINGS = {
     themeTitle: "Sivun värit",
     themeHint: "Valitse tyyli — koko sivu vaihtaa värit heti.",
     themes: {
+      MOJA: ["Moja Beauty", "Kuten mojabeauty.fi"],
       ROSE: ["Ruusu", "Pehmeä ja naisellinen"],
       CHAMPAGNE: ["Samppanja", "Tyylikäs ja lämmin"],
       NOIR: ["Musta & kulta", "Ylellinen ja vahva"],

@@ -1,0 +1,80 @@
+/* Moja Beauty's look, as on mojabeauty.fi (src/lib/moja-brand.ts). Only inside [data-brand="moja"]. */
+@font-face { font-family: "Moja Bodoni"; src: url("/moja/bodoni.woff2") format("woff2"); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: "Moja Jost"; src: url("/moja/jost.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+
+[data-brand="moja"] { --moja-magenta: #c41d62; --moja-gold: #b08d57; color: #3b2330; }
+[data-moja-type] { --font-serif: "Moja Bodoni"; --font-sans: "Moja Jost"; font-family: var(--font-sans), "Segoe UI", sans-serif; font-size: 1.0625rem; }
+[data-brand="moja"] .bg-lp-deep { --lp-gold: 204 170 116; }
+[data-brand="moja"] .font-serif { letter-spacing: -0.01em; }
+
+.moja-h1, .moja-h2 { font-family: var(--font-serif), Georgia, serif; font-weight: 500; line-height: 1.05; letter-spacing: -0.012em; hyphens: manual; color: rgb(var(--lp-ink)); }
+.moja-h1 { font-size: clamp(2.3rem, 10vw, 4.6rem); max-width: 11.5em; }
+.moja-h2 { font-size: clamp(2rem, 8vw, 3.4rem); }
+.bg-lp-deep .moja-h2 { color: rgb(var(--lp-bg)); }
+.moja-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 28px; border-radius: 999px; background: #c41d62; color: #fff; font-weight: 500; transition: background .15s; }
+.moja-btn:hover { background: #a3134e; }
+.moja-btn-s { min-height: 44px; padding: 0 20px; font-size: .95rem; }
+.moja-link { text-decoration: underline; text-decoration-color: #b08d57; text-decoration-thickness: 1px; text-underline-offset: 6px; }
+
+.moja-arch { border: 1px solid #b08d57; padding: 7px; border-radius: 999px 999px 22px 22px; }
+.moja-arch-in { position: relative; overflow: hidden; aspect-ratio: 3 / 4; border-radius: 999px 999px 15px 15px; background: #f2e0da; }
+.moja-arch-in > video, .moja-arch-in > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.moja-top .moja-arch-in > video { object-position: top; }
+.moja-hero-film { position: relative; width: min(78vw, 350px); margin: 0 auto; }
+.moja-seal { position: absolute; left: -22px; bottom: 24px; width: 146px; height: 146px; border-radius: 50%; background: #2b0e1e; color: #fbf6f3; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; box-shadow: 0 0 0 1px #b08d57 inset, 0 0 0 6px #2b0e1e inset, 0 0 0 7px rgba(176, 141, 87, .7) inset; }
+.moja-seal-n { font-family: var(--font-serif), Georgia, serif; font-size: 2.5rem; line-height: 1; margin: 3px 0 5px; white-space: nowrap; }
+
+.moja-prices { margin-top: 28px; max-width: 640px; border-top: 1px solid rgb(var(--lp-line)); }
+.moja-prices li { border-bottom: 1px solid rgb(var(--lp-line)); }
+.moja-prices a { display: flex; align-items: baseline; gap: 14px; padding: 14px 0; }
+.moja-prices a:hover .n { text-decoration: underline; text-decoration-color: #b08d57; text-decoration-thickness: 1px; text-underline-offset: 5px; }
+.moja-prices .n { flex: 1; line-height: 1.35; }
+.moja-prices small { display: block; font-size: .86rem; margin-top: 2px; opacity: .75; }
+.moja-prices .p { font-family: var(--font-serif), Georgia, serif; font-size: 1.5rem; line-height: 1; white-space: nowrap; color: rgb(var(--lp-ink)); }
+.bg-lp-deep .moja-prices, .bg-lp-deep .moja-prices li { border-color: rgba(251, 246, 243, .18); }
+.bg-lp-deep .moja-prices .p { color: #fbf6f3; }
+
+.moja-reel { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin: 38px -1rem 0; padding: 4px 1rem; }
+.moja-reel::-webkit-scrollbar { display: none; }
+.moja-reel > .moja-arch { flex: 0 0 min(58vw, 236px); scroll-snap-align: center; }
+
+/* Inner pages: a plain heading on the left instead of the soft centred banner. */
+[data-brand="moja"] .site-hero { background: rgb(var(--lp-bg)); }
+[data-brand="moja"] .site-hero > .blur-3xl { display: none; }
+[data-brand="moja"] .site-hero > .container { padding-top: 2.25rem; padding-bottom: 2rem; text-align: left; }
+[data-brand="moja"] .site-hero > .container > p:first-child { display: none; }
+[data-brand="moja"] .site-hero h1 { margin-top: 0; }
+[data-brand="moja"] .site-hero h1 + p { margin: 1rem 0 0; }
+/* Team members without a photo: a low tile, not a tall one. */
+[data-brand="moja"] .aspect-\[4\/5\]:has(> .text-7xl) { aspect-ratio: auto; height: 7rem; }
+[data-brand="moja"] .aspect-\[4\/5\] > .text-7xl { font-size: 3rem; line-height: 1; }
+/* The closing band: currant with a magenta button. */
+[data-brand="moja"] .site-cta { background: #2b0e1e; border-radius: 22px; }
+[data-brand="moja"] .site-cta .blur-3xl { display: none; }
+[data-brand="moja"] .site-cta .bg-lp-accent-ink { background: #c41d62; color: #fff; }
+
+/* The sticky search box keeps the card's round corners. */
+[data-brand="moja"] .sticky.bg-white\/95 { border-radius: 1.9rem 1.9rem 0 0; }
+
+/* The shared service list and booking steps, in Moja's colours. */
+[data-brand="moja"] .btn-primary, [data-brand="moja"] .btn-accent { background: #c41d62; color: #fff; }
+[data-brand="moja"] .btn-primary:hover, [data-brand="moja"] .btn-accent:hover { background: #a3134e; }
+[data-brand="moja"] :is(.text-ink-900, .text-primary-800, .text-primary-900) { color: #2b0e1e; }
+[data-brand="moja"] .text-ink-700 { color: #4d3541; }
+[data-brand="moja"] :is(.text-ink-400, .text-ink-500, .text-ink-600) { color: #755f6a; }
+[data-brand="moja"] :is(.text-primary-500, .text-primary-600, .text-primary-700) { color: #a3134e; }
+[data-brand="moja"] .text-primary-100 { color: #f2e0da; }
+[data-brand="moja"] :is(.border-ink-100, .border-primary-100, .border-primary-200) { border-color: #e4d6d2; }
+[data-brand="moja"] :is(.border-primary-400, .border-primary-500) { border-color: #c41d62; }
+[data-brand="moja"] :is(.ring-primary-400, .ring-primary-500) { --tw-ring-color: #c41d62; }
+[data-brand="moja"] .bg-mist-50, [data-brand="moja"] .bg-mist-100 { background-color: #f8efeb; }
+[data-brand="moja"] :is(.bg-primary-50, .bg-primary-50\/70) { background-color: #fbeef2; }
+[data-brand="moja"] .bg-primary-100 { background-color: #f5dde5; }
+[data-brand="moja"] .bg-primary-500 { background-color: #c41d62; }
+[data-brand="moja"] .bg-primary-800 { background-color: #2b0e1e; }
+[data-brand="moja"] .bg-ink-900 { background-color: #2b0e1e; }
+[data-brand="moja"] :is(.from-primary-500, .from-primary-700) { --tw-gradient-from: #4a1a34 var(--tw-gradient-from-position); --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to); }
+[data-brand="moja"] :is(.to-primary-700, .to-primary-900) { --tw-gradient-to: #2b0e1e var(--tw-gradient-to-position); }
+[data-brand="moja"] .accent-primary-500 { accent-color: #c41d62; }
+[data-brand="moja"] :is(input, textarea, select):focus { border-color: #c41d62; --tw-ring-color: #f5dde5; }
+[data-brand="moja"] section[id^="svc-"] > h3 { font-family: var(--font-serif), Georgia, serif; font-weight: 500; font-size: 1.7rem; }

@@ -14,6 +14,8 @@ import { ShareLinkCatcher } from "@/components/share/share-link-catcher";
 import { isGiftCode } from "@/lib/share/gift-designs";
 import { codeFromLink, pointsBranchIds } from "@/lib/share/server";
 import { SITE_URL } from "@/lib/email/ui";
+import { isMojaTheme } from "@/lib/moja-brand";
+import { MojaBookingHead } from "@/components/moja/moja-home";
 
 export async function generateMetadata({
   params,
@@ -64,7 +66,7 @@ export default async function BusinessBookingPage({
 
   return (
     <SiteShell locale={locale} business={b} branches={branches} active="booking" preview={preview} hideMobileBar>
-      <PageHero eyebrow={s.onlineBooking247} title={s.bookingPageTitle} subtitle={s.bookingPageSubtitleFallback} />
+      {isMojaTheme(b.landingPage?.theme) ? <MojaBookingHead locale={locale} /> : <PageHero eyebrow={s.onlineBooking247} title={s.bookingPageTitle} subtitle={s.bookingPageSubtitleFallback} />}
       {r && shareOn && <ShareLinkCatcher businessIds={await pointsBranchIds(b.id)} linkKey={r} />}
 
       {branches.length > 1 && (

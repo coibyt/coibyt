@@ -5,6 +5,7 @@ import { CalendarCheck, Globe, MapPin, Menu, Phone, X } from "lucide-react";
 import { siteStrings } from "@/lib/site-content";
 import { siteNavLinks, SiteLogo, type SiteNavKey } from "@/components/site-brand";
 import { LanguageSwitcher } from "@/components/language-switcher";
+import { mojaPlace } from "@/lib/moja-brand";
 
 export function SiteHeader({
   locale,
@@ -19,6 +20,7 @@ export function SiteHeader({
   hasShop = false,
   hasOffers = false,
   hasNews = false,
+  moja = false,
 }: {
   locale: string;
   slug: string;
@@ -33,12 +35,22 @@ export function SiteHeader({
   hasShop?: boolean;
   hasOffers?: boolean;
   hasNews?: boolean;
+  /** Moja Beauty's look: its wordmark and the salon's place instead of the round logo. */
+  moja?: boolean;
 }) {
   const s = siteStrings(locale);
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const links = siteNavLinks(locale, slug, hasShop, hasOffers, hasNews);
   const bookingHref = links.find((l) => l.key === "booking")!.href;
+
+  const wordmark = (
+    <span className="flex min-w-0 flex-col gap-0.5">
+      {/* eslint-disable-next-line @next/next/no-img-element -- a small static logo */}
+      <img src="/moja/wordmark.png" alt="Moja Beauty" width={186} height={19} className="h-[17px] w-auto self-start sm:h-[19px]" />
+      <span className="truncate font-serif text-[15px] leading-snug text-lp-ink">{mojaPlace(businessName)}</span>
+    </span>
+  );
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
@@ -96,8 +108,14 @@ export function SiteHeader({
       >
         <div className={`container flex items-center justify-between gap-4 transition-all duration-300 ${scrolled ? "h-16" : "h-20"}`}>
           <a href={links[0].href} className="flex min-w-0 items-center gap-3">
-            <SiteLogo name={businessName} logoUrl={logoUrl} size={scrolled ? 38 : 44} />
-            <span className="truncate font-serif text-xl font-semibold tracking-tight text-lp-ink">{businessName}</span>
+            {moja ? (
+              wordmark
+            ) : (
+              <>
+                <SiteLogo name={businessName} logoUrl={logoUrl} size={scrolled ? 38 : 44} />
+                <span className="truncate font-serif text-xl font-semibold tracking-tight text-lp-ink">{businessName}</span>
+              </>
+            )}
           </a>
 
           <nav className="hidden items-center gap-1 lg:flex">
@@ -159,8 +177,14 @@ export function SiteHeader({
         <div className="fixed inset-0 z-50 flex flex-col bg-lp-bg animate-fade-in lg:hidden">
           <div className="container flex h-20 items-center justify-between">
             <span className="flex min-w-0 items-center gap-3">
-              <SiteLogo name={businessName} logoUrl={logoUrl} size={40} />
-              <span className="truncate font-serif text-xl font-semibold text-lp-ink">{businessName}</span>
+              {moja ? (
+                wordmark
+              ) : (
+                <>
+                  <SiteLogo name={businessName} logoUrl={logoUrl} size={40} />
+                  <span className="truncate font-serif text-xl font-semibold text-lp-ink">{businessName}</span>
+                </>
+              )}
             </span>
             <button
               type="button"

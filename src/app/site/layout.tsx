@@ -1,6 +1,7 @@
 import { Be_Vietnam_Pro } from "next/font/google";
 import { siteSerif as serif } from "@/lib/site-fonts";
 import "../globals.css";
+import "../moja.css";
 
 const sans = Be_Vietnam_Pro({
   subsets: ["latin", "latin-ext", "vietnamese"],

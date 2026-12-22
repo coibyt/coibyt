@@ -1,5 +1,8 @@
 import { HOME_DESIGNS } from "@/components/site-home-designs";
 import { isSiteDesign } from "@/lib/site-designs";
+import { isMojaTheme } from "@/lib/moja-brand";
+import { MojaHome } from "@/components/moja/moja-home";
+import type { SereneHomeProps } from "@/components/site-serene-home";
 import { serviceImageUrl } from "@/lib/service-images";
 import Image from "next/image";
 import { ArrowRight, ArrowUpRight, CalendarCheck, Clock, Quote, Sparkles, Users } from "lucide-react";
@@ -204,8 +207,11 @@ export default async function BusinessSitePage({
     </>
   );
 
-  if (isSiteDesign(landing.design) && landing.design !== "CLASSIC") {
-    const Home = HOME_DESIGNS[landing.design];
+  const moja = isMojaTheme(b.landingPage?.theme);
+  if (moja || (isSiteDesign(landing.design) && landing.design !== "CLASSIC")) {
+    const design = isSiteDesign(landing.design) && landing.design !== "CLASSIC" ? landing.design : "SERENE";
+    // Moja Beauty's look has its own home page, whatever the design.
+    const Home = moja ? (p: SereneHomeProps) => <MojaHome p={p} businessId={b.id} branches={branches} /> : HOME_DESIGNS[design];
     const groups = await prisma.serviceGroup.findMany({
       where: { businessId: b.id },
       orderBy: [{ sortOrder: "asc" }, { createdAt: "asc" }],

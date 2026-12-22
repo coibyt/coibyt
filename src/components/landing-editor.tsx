@@ -21,7 +21,7 @@ import { LandingSectionCard, type LandingLayout, type LandingSectionValue } from
 import { LandingHighlightsManager, type HighlightRow } from "@/components/landing-highlights-manager";
 import { HeroSlidesManager, ImageSlotsManager } from "@/components/hero-slides-manager";
 import { landingEditorStrings } from "@/lib/landing-editor-strings";
-import { SITE_THEME_KEYS, themeColor, type SiteThemeKey } from "@/lib/site-theme";
+import { pickableThemes, themeColor, type SiteThemeKey } from "@/lib/site-theme";
 
 export interface LandingData {
   id: string;
@@ -229,7 +229,7 @@ export function LandingEditor({ landing, templateMode = false }: { landing: Land
         </button>
         {themeOpen && (
         <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
-          {SITE_THEME_KEYS.map((key) => {
+          {pickableThemes(landing.theme).map((key) => {
             const on = theme === key;
             const [name, mood] = L.themes[key];
             return (

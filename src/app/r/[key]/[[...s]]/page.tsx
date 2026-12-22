@@ -9,6 +9,8 @@ import { loadInvite } from "@/lib/share/invite";
 import { ShareLinkCatcher } from "@/components/share/share-link-catcher";
 import { SalonAds } from "@/components/salon-ads";
 import { salonAdsFor } from "@/lib/salon-ads";
+import { isMojaTheme } from "@/lib/moja-brand";
+import { MojaInvite } from "@/components/moja/moja-invite";
 
 /** The page a client's short link opens (varaaai.com/r/<key>[/<service>]): a friend's invite
  * with the salon's photo, the discount and one button on to booking. Its preview card (title,
@@ -111,6 +113,28 @@ export default async function InvitePage(props: Props) {
   const clip = v.video && !youTubeId(v.video) ? v.video : null;
   const film = v.video && youTubeId(v.video) ? `https://www.youtube.com/watch?v=${youTubeId(v.video)}` : null;
   const address = [business.addressLine, business.city].filter(Boolean).join(", ");
+
+  if (isMojaTheme(business.landingPage?.theme)) {
+    const own = v.branches.length > 0 ? v.branches : [{ ...business, service }];
+    return (
+      <>
+        {v.code ? <ShareLinkCatcher businessIds={[...new Set([business.id, ...v.branches.map((b) => b.id)])]} linkKey={v.key} /> : null}
+        <MojaInvite
+          w={w}
+          locale={v.locale}
+          lead={v.friend > 0 ? w.lead(v.friend, business.name) : w.leadNoOffer(business.name)}
+          friend={v.friend}
+          code={v.code}
+          service={service && { ...service, photo: service.images[0] ? `/api/service-image/${service.images[0].id}` : null }}
+          clip={clip && !clip.includes("mojabeauty.fi/") ? clip : null}
+          film={film}
+          branches={own.map((b) => ({ id: b.id, name: b.name, address: [b.addressLine, b.city].filter(Boolean).join(", "), href: bookAt(b.slug, b.service?.id), price: b.service }))}
+          allHref={bookAt(business.slug)}
+        />
+        {ads && <SalonAds {...ads} from="friend-invite" locale={v.locale} withBanner={false} />}
+      </>
+    );
+  }
 
   return (
     <main className="min-h-screen bg-[#f7f1ee] px-4 py-6 sm:py-12">

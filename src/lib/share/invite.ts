@@ -15,7 +15,7 @@ export const loadInvite = cache(async (rawKey: string, tail?: string | null) => 
   if (!row) return null;
   const business = await prisma.business.findUnique({
     where: { id: row.businessId },
-    select: { id: true, slug: true, name: true, city: true, addressLine: true, defaultLocale: true, logoUrl: true, coverUrl: true, status: true, landingPage: { select: { published: true } } },
+    select: { id: true, slug: true, name: true, city: true, addressLine: true, defaultLocale: true, logoUrl: true, coverUrl: true, status: true, landingPage: { select: { published: true, theme: true } } },
   });
   if (!business || business.status !== "APPROVED" || !business.landingPage?.published) return null;
   const [s, media, service] = await Promise.all([

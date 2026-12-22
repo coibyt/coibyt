@@ -7,7 +7,7 @@ import { formatMoney } from "@/lib/money";
 import { offersStrings } from "@/lib/offers/dashboard-strings";
 import { OFFER_LOCALES, OFFER_LOCALE_NAMES, type OfferContent, type OfferContentMap } from "@/lib/offers/types";
 import { TEMPLATES, TEMPLATE_KEYS } from "@/lib/offers/templates";
-import { SITE_THEME_KEYS, themeColor, type SiteThemeKey } from "@/lib/site-theme";
+import { pickableThemes, themeColor, type SiteThemeKey } from "@/lib/site-theme";
 import { PIXEL_PATTERNS } from "@/lib/offers/pixel-patterns";
 import type { OfferStats } from "@/lib/offers";
 
@@ -460,7 +460,7 @@ export function OfferEditor({
       {/* Theme */}
       <Card title={t.secTheme}>
         <div className="flex flex-wrap gap-3">
-          {SITE_THEME_KEYS.map((k) => (
+          {pickableThemes(o.theme).map((k) => (
             <button
               key={k}
               type="button"

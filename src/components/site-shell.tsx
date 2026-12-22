@@ -16,6 +16,7 @@ import { SiteOwnerBar } from "@/components/site-owner-bar";
 import { siteExtraStrings } from "@/lib/site-extra-strings";
 import { SalonAds } from "@/components/salon-ads";
 import { salonAdsFor } from "@/lib/salon-ads";
+import { isMojaTheme, mojaAttrs } from "@/lib/moja-brand";
 
 export function siteAddress(b: { addressLine: string | null; city: string | null }) {
   return [b.addressLine, b.city].filter(Boolean).join(", ") || null;
@@ -69,6 +70,7 @@ export async function SiteShell({
 }) {
   const s = siteStrings(locale);
   const x = siteExtraStrings(locale);
+  const moja = isMojaTheme(business.landingPage?.theme);
   const wa = whatsAppHref(business.whatsapp);
   const hasShop = business._count.products > 0;
   const hasOffers = business._count.offerPages > 0;
@@ -84,7 +86,7 @@ export async function SiteShell({
   const bookingHref = bookHref ?? `/site/${business.slug}/booking?locale=${locale}`;
 
   return (
-    <div style={siteThemeStyle(business.landingPage?.theme ?? theme)} className={`min-h-screen bg-lp-bg text-lp-ink antialiased ${hideMobileBar ? "" : "pb-24 sm:pb-0"}`}>
+    <div {...(moja ? mojaAttrs(locale) : {})} style={siteThemeStyle(business.landingPage?.theme ?? theme)} className={`min-h-screen bg-lp-bg text-lp-ink antialiased ${hideMobileBar ? "" : "pb-24 sm:pb-0"}`}>
       {business.isDemo && <DemoTemplateBar slug={business.slug} locale={locale} />}
       <SiteOwnerBar slug={business.slug} locale={locale} />
       {preview && (
@@ -106,6 +108,7 @@ export async function SiteShell({
         hasShop={hasShop}
         hasOffers={hasOffers}
         hasNews={hasNews}
+        moja={moja}
       />
 
       <main>{children}</main>
@@ -132,7 +135,7 @@ export async function SiteShell({
       {ads && <SalonAds {...ads} from={active === "booking" ? "booking" : "salon"} locale={locale} withBanner={false} />}
 
       {/* Thumb-reach actions on phones: book, call, WhatsApp. */}
-      <SiteChatBubble slug={business.slug} locale={locale} raised={!hideMobileBar} />
+      <SiteChatBubble slug={business.slug} locale={locale} raised />
       {game && <SiteGame game={game} locale={locale} raised />}
       {!hideMobileBar && (
       <div className="fixed inset-x-0 bottom-0 z-40 border-t border-lp-line bg-lp-bg/95 px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 backdrop-blur-xl sm:hidden">
@@ -205,7 +208,7 @@ export function SectionHeading({
 /** The banner at the top of the inner pages (Services, About, …). */
 export function PageHero({ eyebrow, title, subtitle }: { eyebrow?: string; title: string; subtitle?: string | null }) {
   return (
-    <section className="relative overflow-hidden bg-lp-surface">
+    <section className="site-hero relative overflow-hidden bg-lp-surface">
       <div className="pointer-events-none absolute -left-24 top-0 h-72 w-72 rounded-full bg-lp-accent/15 blur-3xl" />
       <div className="pointer-events-none absolute -bottom-24 right-0 h-72 w-72 rounded-full bg-lp-gold/20 blur-3xl" />
       <div className="container relative py-20 text-center sm:py-28">
@@ -225,7 +228,7 @@ export function SiteCta({ locale, slug, phone }: { locale: string; slug: string;
   return (
     <section className="bg-lp-bg py-16 sm:py-20">
       <div className="container">
-        <div className="relative overflow-hidden rounded-[2.5rem] bg-lp-accent px-6 py-16 text-center text-lp-accent-ink sm:px-16 sm:py-20">
+        <div className="site-cta relative overflow-hidden rounded-[2.5rem] bg-lp-accent px-6 py-16 text-center text-lp-accent-ink sm:px-16 sm:py-20">
           <div className="pointer-events-none absolute -left-20 -top-20 h-72 w-72 rounded-full bg-white/15 blur-3xl" />
           <div className="pointer-events-none absolute -bottom-24 -right-10 h-80 w-80 rounded-full bg-black/15 blur-3xl" />
           <div className="pointer-events-none absolute inset-4 rounded-[2rem] border border-current opacity-15" />

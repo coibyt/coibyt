@@ -316,10 +316,27 @@ export const SITE_THEMES = {
     deep: "22 32 44",
     deepInk: "246 242 238",
   },
+  // Moja Beauty's own (mojabeauty.fi); also switches its fonts and layout on: src/lib/moja-brand.ts.
+  MOJA: {
+    bg: "251 246 243",
+    surface: "242 224 218",
+    card: "255 255 255",
+    ink: "43 14 30",
+    muted: "112 90 101",
+    line: "221 210 208",
+    accent: "196 29 98",
+    accentInk: "255 255 255",
+    gold: "148 113 60",
+    deep: "43 14 30",
+    deepInk: "241 226 220",
+  },
 } satisfies Record<string, SiteTheme>;
 
 export type SiteThemeKey = keyof typeof SITE_THEMES;
 export const SITE_THEME_KEYS = Object.keys(SITE_THEMES) as SiteThemeKey[];
+
+/** The themes a salon can pick: one salon's own look shows only where it is already in use. */
+export const pickableThemes = (current: string | null | undefined) => SITE_THEME_KEYS.filter((k) => k !== "MOJA" || k === current);
 
 export function isSiteTheme(v: unknown): v is SiteThemeKey {
   return typeof v === "string" && v in SITE_THEMES;

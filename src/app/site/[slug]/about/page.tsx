@@ -1,3 +1,4 @@
+import { isMojaTheme, mojaStrings } from "@/lib/moja-brand";
 import Image from "next/image";
 import { prisma } from "@/lib/prisma";
 import { siteStrings } from "@/lib/site-content";
@@ -44,7 +45,7 @@ export default async function BusinessAboutPage({
 
   const locale = resolveSiteLocale(rawLocale, b.defaultLocale);
   const s = siteStrings(locale);
-  const [branches, landing] = await Promise.all([
+  const [branches, own] = await Promise.all([
     getSiteBranches(b.ownerId),
     prisma.landingPage.findUnique({
       where: { businessId: b.id },
@@ -56,7 +57,10 @@ export default async function BusinessAboutPage({
       },
     }),
   ]);
-  const introImage = landing?.images[0] ? `/api/landing-image/${landing.id}/intro?v=${landing.images[0].updatedAt.getTime()}` : null;
+  // Moja Beauty's look brings mojabeauty.fi's own words.
+  const brand = isMojaTheme(b.landingPage?.theme) ? mojaStrings(locale) : null;
+  const landing = own && brand ? { ...own, introTitle: brand.aboutTitle, introText: brand.aboutText } : own;
+  const introImage = brand ? "/moja/nails-pink.jpg" : landing?.images[0] ? `/api/landing-image/${landing.id}/intro?v=${landing.images[0].updatedAt.getTime()}` : null;
 
   return (
     <SiteShell locale={locale} business={b} branches={branches} active="about" preview={preview}>
