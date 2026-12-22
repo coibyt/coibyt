@@ -3730,6 +3730,17 @@ model SalonGameReward {
 // ---------- Share with friends (owner, 2026-12-18; src/lib/share) ----------
 // A salon's settings: the total percent split between the sharer (as points) and the friend
 // (off the first visit), the friend's least share, and the small percent on the friend's later visits.
+// Share with friends: invitations put in booking emails (CONFIRM, REVIEW), and who wants none (STOP).
+model ShareInviteMail {
+  id         String   @id @default(cuid())
+  businessId String
+  userId     String
+  kind       String   @db.VarChar(10)
+  createdAt  DateTime @default(now())
+
+  @@index([userId, kind, createdAt])
+}
+
 model ShareProgram {
   businessId    String   @id
   on            Boolean  @default(false)

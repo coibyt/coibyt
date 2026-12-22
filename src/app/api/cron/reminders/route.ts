@@ -9,6 +9,7 @@ import { settleReferrals } from "@/lib/loyalty-referral";
 import { settleShareRewards } from "@/lib/share/server";
 import { sendTelegramIncomeReminders, sendTelegramScheduleReminders } from "@/lib/telegram";
 import { sendIncomeReminders } from "@/lib/income-reminders";
+import { inviteForMail } from "@/lib/share/invite-mail";
 import { sendWeekScheduleAsks } from "@/lib/week-schedule";
 import { autoCancelUnconfirmed, confirmLinks, ensureConfirmToken, pushConfirmRequest } from "@/lib/booking-protect";
 import { bookingProtectStrings } from "@/lib/booking-protect-strings";
@@ -191,6 +192,7 @@ export async function GET(req: Request) {
       reviewUrl: `${siteUrl}/account/bookings?review=${b.id}`,
       businessLogoUrl: b.business.logoUrl,
       businessCity: b.business.city,
+      shareInvite: b.status === "NO_SHOW" ? "" : await inviteForMail("REVIEW", b.businessId, b.customerId, localeForCountry(b.business.country)),
     });
     await sendMail({ to: b.customer.email, ...email });
     await prisma.booking.update({ where: { id: b.id }, data: { reviewRequestSentAt: now } });

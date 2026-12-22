@@ -1,25 +1,11 @@
 import { ArrowRight, Gift, Sparkles } from "lucide-react";
 import { Link } from "@/i18n/navigation";
-
-const T = {
-  vi: {
-    tag: "Dành cho bạn", title: "Mời bạn bè, cả hai cùng có quà", titleOne: "Tặng bạn bè một ưu đãi", friend: "Bạn bè được giảm", friendNote: "cho lần đầu đến tiệm", you: "Bạn được nhận", youNote: "số tiền họ trả, thành điểm",
-    use: "Điểm trừ thẳng vào giá lần sau.", more: (p: string, m: number) => `Thêm ${p} mỗi lần bạn bè quay lại trong ${m} tháng.`, places: (n: number) => `Dùng được ở cả ${n} tiệm.`, cta: "Tham gia ngay", free: "Miễn phí. Có sẵn link và bài viết để gửi.",
-  },
-  en: {
-    tag: "For you", title: "Invite friends, you both get a treat", titleOne: "Give your friends a treat", friend: "Your friend gets", friendNote: "off their first visit", you: "You get", youNote: "of what they pay, in points",
-    use: "Points come straight off your next visit.", more: (p: string, m: number) => `Plus ${p} each time they come back within ${m} months.`, places: (n: number) => `Good at all ${n} salons.`, cta: "Join now", free: "Free. Your link and ready-made posts are waiting.",
-  },
-  fi: {
-    tag: "Sinulle", title: "Kutsu ystävä, niin hyödytte molemmat", titleOne: "Anna ystävällesi etu", friend: "Ystäväsi saa", friendNote: "alennusta ensikäynnistä", you: "Sinä saat", youNote: "hänen maksustaan pisteinä",
-    use: "Pisteet vähennetään suoraan seuraavasta käynnistäsi.", more: (p: string, m: number) => `Lisäksi ${p} aina, kun ystäväsi palaa ${m} kuukauden aikana.`, places: (n: number) => `Käy kaikissa ${n} salongissa.`, cta: "Liity mukaan", free: "Maksuton. Linkki ja valmiit viestit odottavat.",
-  },
-};
+import { JOIN_TEXT } from "@/lib/share/join-text";
 
 /** After a booking: what the customer and their friend each get, and one button to join
  * "Share with friends". The picture is a drawn-up scene (two friends, a gift), not a photo of the salon or its clients. */
 export function ShareJoinCard(p: { locale: string; salon: string; friend: number; sharer: number; repeatPercent: number; repeatMonths: number; salons: number; href: string }) {
-  const t = T[p.locale as keyof typeof T] ?? T.en;
+  const t = JOIN_TEXT[p.locale as keyof typeof JOIN_TEXT] ?? JOIN_TEXT.en;
   const pct = (n: number) => `${p.locale === "en" ? n : String(n).replace(".", ",")}${p.locale === "fi" ? " " : ""}%`;
   const tile = (label: string, value: number, note: string, gold: boolean) => (
     <div className={`flex-1 rounded-2xl px-3 py-4 text-center ${gold ? "bg-[#f3d9a4] text-[#3b1d2e]" : "bg-white text-[#3b1d2e]"}`}>

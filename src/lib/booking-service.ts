@@ -6,6 +6,7 @@ import { rememberBookingCreator } from "@/lib/booking-creators";
 import { findCampaignOffer, salonDay } from "@/lib/campaign-offer";
 import { findUsableVoucher, notifyVoucherUsed, takeVoucher } from "@/lib/loyalty-voucher";
 import { prisma } from "@/lib/prisma";
+import { inviteForMail } from "@/lib/share/invite-mail";
 import { addMinutes, format } from "date-fns";
 import { createStripeCheckoutSession } from "@/lib/payments/stripe";
 import {
@@ -470,6 +471,7 @@ export async function createBookingAndPayment(params: {
               }
             : undefined,
         newAccountEmail: params.newAccountEmail,
+        shareInvite: await inviteForMail("CONFIRM", service.business.id, booking.customerId, localeForCountry(service.business.country)),
       });
       await sendMail({ to: params.customerEmail, ...email });
       await notifyOwnerOfNewBooking({
@@ -674,6 +676,7 @@ export async function sendBookingConfirmationEmail(bookingId: string) {
     businessPhone: full.business.phone,
     cancellationWindowHours: full.business.cancellationWindowHours,
     cancellationPolicy: full.business.cancellationPolicy,
+    shareInvite: await inviteForMail("CONFIRM", full.businessId, full.customerId, localeForCountry(full.business.country)),
   });
   await sendMail({ to: full.customer.email, ...email });
   await notifyOwnerOfNewBooking({

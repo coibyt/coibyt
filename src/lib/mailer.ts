@@ -539,6 +539,8 @@ export function bookingConfirmationEmail(params: BookingCore & {
    * customer's account — never the password itself, see newAccountBody. */
   newAccountEmail?: string | null;
   manageBookingUrl?: string | null;
+  /** Ready HTML from src/lib/share/invite-mail.ts, last in the email. */
+  shareInvite?: string;
 }) {
   const s = bookingEmailStrings(params.locale);
   const x = customerExtra(params.locale);
@@ -587,6 +589,7 @@ export function bookingConfirmationEmail(params: BookingCore & {
     params.newAccountEmail ? notice(s.newAccountTitle, s.newAccountBody(esc(params.newAccountEmail)), "success", 12) : "",
     params.manageBookingUrl ? button(params.manageBookingUrl, s.viewMyBookings, { variant: "dark" }) : "",
     `<p style="margin:28px 0 0;text-align:center;font-family:Georgia,serif;font-size:17px;font-style:italic;color:${C.primaryDeep}">${esc(x.seeYou(params.businessName))}</p>`,
+    params.shareInvite ?? "",
   ].join("");
 
   return {
@@ -757,6 +760,8 @@ export function reviewRequestEmail(params: {
   reviewUrl: string;
   businessLogoUrl?: string | null;
   businessCity?: string | null;
+  /** Ready HTML from src/lib/share/invite-mail.ts, below the rating. */
+  shareInvite?: string;
 }) {
   const s = bookingEmailStrings(params.locale);
   const x = customerExtra(params.locale);
@@ -779,6 +784,7 @@ export function reviewRequestEmail(params: {
     ),
     button(params.reviewUrl, s.reviewCTA, { variant: "gold" }),
     para(x.reviewQuick, { small: true, muted: true, center: true, mt: 12 }),
+    params.shareInvite ?? "",
   ].join("");
 
   return {
