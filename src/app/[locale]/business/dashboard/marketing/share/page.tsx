@@ -100,6 +100,9 @@ export default async function ShareFriendsPage({ params }: { params: Promise<{ l
           )}
         </p>
       </div>
+      <Link href="/business/dashboard/marketing/share/stats" className="btn-primary inline-flex">
+        {L("Xem thống kê", "See the statistics", "Katso tilastot")}
+      </Link>
       {!published?.landingPage?.published && (
         <p className="rounded-2xl bg-[#fbf4e2] px-5 py-4 text-[15px] font-semibold text-ink-900">
           {L("Website của tiệm chưa đăng, nên khách chưa chia sẻ được. Đăng website ở mục Website.", "Your website isn't published yet, so clients can't share. Publish it under Website.", "Verkkosivusi ei ole vielä julkaistu, joten asiakkaat eivät voi jakaa. Julkaise se kohdasta Verkkosivu.")}

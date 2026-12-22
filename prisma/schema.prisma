@@ -3779,6 +3779,15 @@ model ShareCode {
   @@unique([businessId, userId])
 }
 
+// Opens of a sharer's link per day (yyyy-MM-dd in the salon's zone), kept from 2026-12-22.
+model ShareClickDay {
+  shareCodeId String
+  day         String @db.VarChar(10)
+  opens       Int    @default(0)
+
+  @@id([shareCodeId, day])
+}
+
 // A friend who first booked with someone's code. Their later visits earn the sharer a little.
 model ShareFriend {
   id             String   @id @default(cuid())
