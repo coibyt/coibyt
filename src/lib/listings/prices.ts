@@ -2,7 +2,7 @@
 // (e.g. /fi/prices/geelikynnet/helsinki). What a service costs in a city, worked
 // out from the prices the salons publish themselves (src/content/listings).
 // Nothing here is estimated: a city gets a page only when enough salons publish prices.
-import { MARKETS, areasOf, countryOf, fmtMoney, kindOf, listingsFor, placeName, serviceName, type Lang, type Listing, type Market } from "./index";
+import { MARKETS, areasOf, countryOf, fmtMoney, kindOf, listingsFor, placeName, serviceName, type Lang, type Listing, type Market, type ServiceSlug } from "./index";
 
 /** A city needs this many salons with published prices to get a price page. */
 export const MIN_PRICED = 5;
@@ -276,4 +276,44 @@ export function priceLinkLabel(m: Market, service: string, lang: Lang) {
   const S = serviceName(m, service, lang);
   const city = placeName(m, m.city, lang);
   return lang === "fi" ? `${S} ${city}: katso hintavertailu` : lang === "en" ? `${S} in ${city}: see the price comparison` : lang === "de" ? `${S} ${city}: zum Preisvergleich` : lang === "pl" ? `${S} ${city}: zobacz porównanie cen` : lang === "cs" ? `${S} ${city}: srovnání cen` : `Xem so sánh giá ${S.charAt(0).toLowerCase() + S.slice(1)} ở ${city}`;
+}
+
+/** Which kind of salon a Wiki article is about; null for articles about running a salon. */
+export function kindOfGuide(category: string, lesson: string): ServiceSlug | null {
+  if (category === "nail") return "geelikynnet";
+  if (category === "lash") return "ripsienpidennykset";
+  if (category === "hair") return /nam|fade|barber|rau/.test(lesson) ? "parturi" : "kampaamo";
+  if (category === "spa") return /massage|goi|matxa|da-nong/.test(lesson) ? "hieronta" : /facial|da-mat|mun|peel/.test(lesson) ? "kasvohoidot" : null;
+  if (category === "tips") return /mong|gel|son|nail|pedicure|got-chan|den-uv/.test(lesson) ? "geelikynnet" : /(^|-)mi(-|$)|lash/.test(lesson) ? "ripsienpidennykset" : null;
+  return null;
+}
+
+const GUIDE_COUNTRY: Record<Lang, ReturnType<typeof countryOf>> = { fi: "FI", vi: "VN", de: "DE", pl: "PL", cs: "CZ", en: "GB" };
+const GUIDE_WORDS: Record<Lang, { title: (service: string) => string; from: string; note: string }> = {
+  vi: { title: (s) => `${s}: giá ở các thành phố`, from: "thường từ", note: "Tính từ bảng giá các tiệm tự công bố. Bấm vào thành phố để xem giá từng tiệm." },
+  en: { title: (s) => `${s}: prices by city`, from: "usually from", note: "Worked out from the prices salons publish themselves. Pick a city to see each salon's prices." },
+  fi: { title: (s) => `${s}: hinnat kaupungeittain`, from: "yleensä alkaen", note: "Laskettu salonkien itse julkaisemista hinnoista. Valitse kaupunki, niin näet salonkien hinnat." },
+  de: { title: (s) => `${s}: Preise nach Stadt`, from: "meist ab", note: "Berechnet aus den Preisen, die Salons selbst veröffentlichen. Wählen Sie eine Stadt, um die Preise der Salons zu sehen." },
+  pl: { title: (s) => `${s}: ceny w miastach`, from: "zwykle od", note: "Obliczone na podstawie cen publikowanych przez salony. Wybierz miasto, aby zobaczyć ceny salonów." },
+  cs: { title: (s) => `${s}: ceny podle měst`, from: "obvykle od", note: "Vypočteno z cen, které salony samy zveřejňují. Vyberte město a uvidíte ceny salonů." },
+};
+
+/** Price pages to offer under a Wiki article: the reader's country, biggest cities first. */
+export function guidePriceLinks(kind: ServiceSlug, lang: Lang, max = 8) {
+  const found = Object.values(MARKETS)
+    .filter((m) => countryOf(m) === GUIDE_COUNTRY[lang])
+    .flatMap((m) => {
+      const service = Object.keys(m.services).find((s) => m.services[s] === kind);
+      const prices = service ? cityPrices(m, service) : null;
+      return service && prices ? [{ m, service, prices }] : [];
+    })
+    .sort((a, b) => b.prices.salons.length - a.prices.salons.length)
+    .slice(0, max);
+  if (found.length === 0) return null;
+  const w = GUIDE_WORDS[lang];
+  return {
+    title: w.title(serviceName(found[0].m, found[0].service, lang)),
+    note: w.note,
+    cities: found.map((f) => ({ href: pricePath(f.m, f.service), name: placeName(f.m, f.m.city, lang), price: `${w.from} ${fmtMoney(f.prices.start, f.m.currency, lang)}` })),
+  };
 }

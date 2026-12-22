@@ -7,7 +7,8 @@ import { ArrowRight } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { faqJsonLd, jsonLd, localizedUrl, metaDescription } from "@/lib/seo";
 import { ogImage } from "@/lib/og-image";
-import { directorySeo, fmtDate, fmtMoney, isDirectoryLocale, langOf, pagePath, placeName, profilePath, serviceName } from "@/lib/listings";
+import { LISTING_STRINGS, directorySeo, kindOf, fmtDate, fmtMoney, isDirectoryLocale, langOf, pagePath, placeName, profilePath, serviceName } from "@/lib/listings";
+import { relatedGuides } from "@/lib/listings/guides";
 import { cityPrices, otherCityPrices, priceMarket, pricePath, priceWords } from "@/lib/listings/prices";
 
 export const revalidate = 86400;
@@ -52,6 +53,7 @@ export default async function Page({ params }: { params: Params }) {
   const others = otherCityPrices(m, service);
   const listPath = pagePath(m, service, m.city);
   const sName = serviceName(m, service, lang);
+  const guides = relatedGuides(kindOf(m, service), locale);
   const structured = [
     {
       "@context": "https://schema.org",
@@ -192,6 +194,22 @@ export default async function Page({ params }: { params: Params }) {
                 </tbody>
               </table>
             </div>
+          </section>
+        )}
+
+        {guides.length > 0 && (
+          <section>
+            <h2 className="text-xl font-bold text-ink-900">{LISTING_STRINGS[lang].guidesTitle}</h2>
+            <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+              {guides.map((g) => (
+                <li key={g.slug}>
+                  <Link href={`/wiki/${g.slug}`} className="block h-full rounded-2xl border border-mist-200 bg-white p-4 hover:border-primary-300">
+                    <span className="font-semibold text-primary-700">{g.title}</span>
+                    <span className="mt-1 block text-sm leading-relaxed text-ink-600">{g.excerpt}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </section>
         )}
 

@@ -1,3 +1,4 @@
+import { guidePriceLinks, kindOfGuide } from "@/lib/listings/prices";
 import { paidText } from "@/lib/academy/paid";
 import Image from "next/image";
 import { catText } from "@/lib/wiki/categories";
@@ -32,6 +33,8 @@ export function ArticleView({ article, locked, paid, videoSrc }: { article: Wiki
   const pair = pairedArticle(article);
   const { prev, next } = neighbours(article);
   const related = relatedArticles(article, 3);
+  const kind = kindOfGuide(article.category, article.lesson);
+  const priceLinks = kind ? guidePriceLinks(kind, lang) : null;
   const coursePage = lesson ? courseSeoById(lesson.course)?.slug : null;
   const howTo = article.howTo;
   const howToId = howTo?.id ?? "cac-buoc";
@@ -274,6 +277,24 @@ export function ArticleView({ article, locked, paid, videoSrc }: { article: Wiki
                   </details>
                 ))}
               </div>
+            </section>
+          )}
+
+          {/* what this costs: the price pages of the reader's country */}
+          {priceLinks && (
+            <section className="mt-10 rounded-3xl bg-white p-5 shadow-card ring-1 ring-[#e8d3a6] sm:p-7">
+              <h2 className="text-lg font-extrabold text-ink-900 sm:text-xl">{priceLinks.title}</h2>
+              <p className="mt-1.5 text-sm leading-relaxed text-ink-600">{priceLinks.note}</p>
+              <ul className="mt-4 grid gap-2 sm:grid-cols-2">
+                {priceLinks.cities.map((c) => (
+                  <li key={c.href}>
+                    <Link href={c.href} className="flex items-center justify-between gap-3 rounded-2xl bg-primary-50/60 px-4 py-3 text-sm ring-1 ring-ink-100 transition hover:bg-primary-50">
+                      <span className="font-bold text-primary-700">{c.name}</span>
+                      <span className="shrink-0 text-ink-600">{c.price}</span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
             </section>
           )}
 
