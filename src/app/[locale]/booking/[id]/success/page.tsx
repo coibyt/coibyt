@@ -9,10 +9,10 @@ import { FollowButton } from "@/components/follow-button";
 import { BusinessChatButton } from "@/components/business-chat-button";
 import { auth } from "@/auth";
 import { bookingProtectStrings } from "@/lib/booking-protect-strings";
-import { activeShare, giftLeft } from "@/lib/share/server";
+import { activeShare, giftLeft, pointsBranches } from "@/lib/share/server";
 import { splitFor } from "@/lib/share/config";
 import { shareStrings } from "@/lib/share/strings";
-import { Share2 } from "lucide-react";
+import { ShareJoinCard } from "@/components/share/share-join-card";
 
 export default async function BookingSuccessPage({
   params,
@@ -23,15 +23,20 @@ export default async function BookingSuccessPage({
 }) {
   const { locale, id } = await params;
   const { provider, pending } = await searchParams;
-  const isCash = provider === "cash";
-  const isBankTransfer = provider === "bank_transfer";
   const t = await getTranslations("payment");
 
   const booking = await prisma.booking.findUnique({
     where: { id },
-    include: { business: true, service: true, addOns: true, extraServices: true },
+    include: { business: true, service: true, addOns: true, extraServices: true, payment: { select: { provider: true } } },
   });
   if (!booking) notFound();
+  // "Payment successful" only for a booking that went through an online checkout. The address
+  // alone can't say: its ?provider= is lost when the page is opened again or in another language.
+  const isBankTransfer = booking.payment?.provider === "BANK_TRANSFER" || (!booking.payment && provider === "bank_transfer");
+  const isOnline = !!booking.payment && !isBankTransfer;
+  // Neither: paid at the salon, unless it also takes transfers and the address doesn't say which.
+  const isCash = !isOnline && !isBankTransfer && (provider === "cash" || !booking.business.bankAccountNumber);
+  const isPending = !!pending || booking.status === "PENDING_APPROVAL";
 
   const session = await auth();
   const [followerCount, isFollowing] = await Promise.all([
@@ -50,6 +55,14 @@ export default async function BookingSuccessPage({
   // Share with friends: invite the customer to share, when the salon has it on.
   const share = await activeShare(booking.businessId, { userId: session?.user?.id }).catch(() => null);
   const S = shareStrings(locale);
+  const [salons, ownCode] = share
+    ? await Promise.all([
+        pointsBranches(booking.businessId),
+        session?.user ? prisma.shareCode.findUnique({ where: { businessId_userId: { businessId: booking.businessId, userId: session.user.id } }, select: { sharerPercent: true } }) : null,
+      ])
+    : [[], null];
+  // Someone who already shares sees the split they chose.
+  const split = share && splitFor(share, ownCode?.sharerPercent == null ? null : share.totalPercent - ownCode.sharerPercent);
   // Paid with a points gift card: what is left on it.
   const gift = booking.shareGiftId && session?.user?.id === booking.customerId ? await prisma.shareGift.findUnique({ where: { id: booking.shareGiftId } }) : null;
   const giftRest = gift ? await giftLeft(gift) : 0;
@@ -58,15 +71,15 @@ export default async function BookingSuccessPage({
     <div className="container flex max-w-lg flex-col items-center gap-4 py-20 text-center">
       <CheckCircle2 className="h-14 w-14 text-sage-500" />
       <h1 className="text-2xl font-bold text-ink-900">
-        {pending
+        {isPending
           ? bookingProtectStrings(locale).pendingTitle
-          : isCash || isBankTransfer
+          : !isOnline
             ? locale === "vi"
               ? "Đặt lịch thành công!"
               : locale === "fi" ? "Varaus vahvistettu!" : "Booking confirmed!"
             : t("success")}
       </h1>
-      {pending && (
+      {isPending && (
         <p className="rounded-2xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-900">
           {bookingProtectStrings(locale).pendingNote}
         </p>
@@ -150,19 +163,19 @@ export default async function BookingSuccessPage({
           </a>
         </div>
       )}
-      {share && (
-        <div className="w-full rounded-3xl bg-gradient-to-br from-primary-50 to-white p-5 text-left ring-1 ring-primary-100">
-          <p className="flex items-center gap-2 text-lg font-extrabold text-ink-900">
-            <Share2 className="h-5 w-5 text-primary-700" />
-            {S.successTitle}
-          </p>
-          <p className="mt-1 text-sm leading-relaxed text-ink-700">{S.successText(splitFor(share, null).friend)}</p>
-          <Link href={`/account/share?b=${booking.businessId}`} className="btn-primary mt-3 inline-flex">
-            {S.successCta}
-          </Link>
-        </div>
+      {share && split && (
+        <ShareJoinCard
+          locale={locale}
+          salon={booking.business.name}
+          friend={split.friend}
+          sharer={split.sharer}
+          repeatPercent={share.repeatPercent}
+          repeatMonths={share.repeatMonths}
+          salons={salons.length}
+          href={`/account/share?b=${booking.businessId}`}
+        />
       )}
-      <Link href="/account/bookings" className="btn-primary">
+      <Link href="/account/bookings" className={share ? "btn-outline" : "btn-primary"}>
         {locale === "vi" ? "Xem lịch hẹn của tôi" : locale === "fi" ? "Näytä varaukseni" : "View my bookings"}
       </Link>
       <div className="flex flex-wrap items-center justify-center gap-2">
