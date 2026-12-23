@@ -15,6 +15,7 @@ import { sendWeekScheduleAsks } from "@/lib/week-schedule";
 import { autoCancelUnconfirmed, confirmLinks, ensureConfirmToken, pushConfirmRequest } from "@/lib/booking-protect";
 import { bookingProtectStrings } from "@/lib/booking-protect-strings";
 import { sendRebookReminders } from "@/lib/recurring";
+import { sendAftercare } from "@/lib/care/send";
 import { sendAcademyUpdates } from "@/lib/academy/notify";
 import { notifyClassWaitlists } from "@/lib/life/class-waitlist";
 import { sendWheelInvites } from "@/lib/wheel/server";
@@ -200,7 +201,13 @@ export async function GET(req: Request) {
     reviewRequests++;
   }
 
-  // "Book again" nudges the salon asked for (src/lib/recurring.ts).
+  // How to look after the treatment, two hours after the visit (src/lib/care).
+  const aftercare = await sendAftercare(now).catch((err) => {
+    console.error("[cron] sendAftercare", err);
+    return 0;
+  });
+
+  // "Book again" nudges, automatic or asked for by the salon (src/lib/recurring.ts).
   const rebookReminders = await sendRebookReminders(now).catch((err) => {
     console.error("[cron] sendRebookReminders", err);
     return 0;
@@ -274,5 +281,5 @@ export async function GET(req: Request) {
     return 0;
   });
 
-  return NextResponse.json({ ok: true, marketPurged, indexNow, wheelInvites, classWaitlist, reminder24h, autoCancelled, reminder2h, reminder15min, reviewRequests, rebookReminders, campaigns, referrals, incomeReminders, weekScheduleAsks, telegramReminders, telegramSchedule, academyUpdates });
+  return NextResponse.json({ ok: true, marketPurged, indexNow, wheelInvites, classWaitlist, reminder24h, autoCancelled, reminder2h, reminder15min, reviewRequests, aftercare, rebookReminders, campaigns, referrals, incomeReminders, weekScheduleAsks, telegramReminders, telegramSchedule, academyUpdates });
 }

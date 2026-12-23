@@ -464,6 +464,7 @@ export function BookingWidget({
           staffId: staffId || undefined,
           startsAt: selectedSlot.startsAt,
           customerNote: note || undefined,
+          locale,
           paymentProvider: provider,
           addOnIds: Array.from(selectedAddOnIds),
           extraServiceIds: extraServices.map((s) => s.id),

@@ -3,9 +3,10 @@ import { prisma } from "@/lib/prisma";
 import { sendPushToUser } from "@/lib/push";
 import { localeForCountry } from "@/lib/countries";
 import { recurringStrings } from "@/lib/recurring-strings";
-import { sendMail, salonBrand, salonFooter } from "@/lib/mailer";
-import { isRealCustomerEmail } from "@/lib/booking-service";
-import { button, emailLayout, esc, greeting, panel, para, rows } from "@/lib/email/ui";
+import { sendMail } from "@/lib/mailer";
+import { REFILL_KINDS, REFILL_NAME, readCareSettings, serviceCareKinds } from "@/lib/care/kinds";
+import { rebookEmail, stopUrl, type CareSalon } from "@/lib/care/mail";
+import { isDeliverable } from "@/lib/care/send";
 
 /** Repeat bookings (RecurringRule) and "book again" reminders
  * (Booking.rebookReminderAt), both set by the salon from the calendar. */
@@ -151,9 +152,10 @@ export async function scheduleRebookReminder(bookingId: string, weeks: number | 
   });
 }
 
-/** Cron: sends due "book again" reminders once each. Dropped (never sent)
- * when the visit was cancelled / a no-show, or when the customer has
- * already booked again here since that visit. */
+/** Cron: sends due "book again" reminders once each: the automatic ones
+ * (src/lib/care/send.ts) and those the salon set. Dropped (never sent) when
+ * the visit was cancelled / a no-show, when the customer stopped reminders and
+ * offers, or has already booked again at one of the owner's salons. */
 export async function sendRebookReminders(now = new Date()) {
   const due = await prisma.booking.findMany({
     where: { rebookReminderAt: { lte: now }, rebookReminderSentAt: null },
@@ -161,14 +163,14 @@ export async function sendRebookReminders(now = new Date()) {
       id: true,
       status: true,
       startsAt: true,
+      locale: true,
       customerId: true,
-      businessId: true,
       serviceId: true,
       staffId: true,
-      service: { select: { name: true } },
-      staff: { select: { name: true } },
-      customer: { select: { name: true, email: true } },
-      business: { select: { name: true, slug: true, country: true, logoUrl: true, addressLine: true, city: true, phone: true } },
+      service: { select: { name: true, active: true, careKind: true, category: { select: { slug: true } } } },
+      staff: { select: { name: true, active: true } },
+      customer: { select: { name: true, email: true, marketingOptOut: true } },
+      business: { select: { ownerId: true, name: true, slug: true, country: true, logoUrl: true, addressLine: true, city: true, phone: true, careSettings: true } },
     },
     take: 200,
   });
@@ -177,9 +179,10 @@ export async function sendRebookReminders(now = new Date()) {
     const drop =
       b.status === "CANCELLED" ||
       b.status === "NO_SHOW" ||
-      !isRealCustomerEmail(b.customer.email) ||
+      b.customer.marketingOptOut ||
+      !isDeliverable(b.customer.email) ||
       (await prisma.booking.findFirst({
-        where: { customerId: b.customerId, businessId: b.businessId, id: { not: b.id }, startsAt: { gt: b.startsAt }, status: { in: ["PENDING_PAYMENT", "CONFIRMED", "PENDING_APPROVAL", "COMPLETED"] } },
+        where: { customerId: b.customerId, business: { ownerId: b.business.ownerId }, id: { not: b.id }, startsAt: { gt: b.startsAt }, status: { in: ["PENDING_PAYMENT", "CONFIRMED", "PENDING_APPROVAL", "COMPLETED"] } },
         select: { id: true },
       }));
     if (drop) {
@@ -199,39 +202,31 @@ export async function sendRebookReminders(now = new Date()) {
 
 async function sendRebookEmail(b: {
   id: string;
+  locale: string | null;
   customerId: string;
   serviceId: string;
   staffId: string | null;
-  service: { name: string };
-  staff: { name: string } | null;
+  service: { name: string; active: boolean; careKind: string | null; category: { slug: string } | null };
+  staff: { name: string; active: boolean } | null;
   customer: { name: string; email: string };
-  business: { name: string; slug: string; country: string; logoUrl: string | null; addressLine: string | null; city: string | null; phone: string | null };
+  business: CareSalon & { country: string; careSettings: unknown };
 }) {
-  const locale = localeForCountry(b.business.country);
+  const locale = b.locale ?? localeForCountry(b.business.country);
   const S = recurringStrings(locale);
-  const bookUrl = `${siteUrl()}/${locale}/b/${b.business.slug}/book/${b.serviceId}${b.staffId ? `?staff=${b.staffId}` : ""}`;
-  const address = [b.business.addressLine, b.business.city].filter(Boolean).join(", ");
-  const body = [
-    greeting(locale === "vi" ? "Xin chào" : locale === "fi" ? "Hei" : "Hi", b.customer.name),
-    para(S.intro(esc(b.business.name), esc(b.service.name), b.staff ? esc(b.staff.name) : null)),
-    panel(
-      rows([
-        { label: locale === "vi" ? "Dịch vụ" : locale === "fi" ? "Palvelu" : "Service", value: esc(b.service.name), strong: true },
-        b.staff ? { label: locale === "vi" ? "Nhân viên" : locale === "fi" ? "Työntekijä" : "Staff", value: esc(b.staff.name) } : null,
-      ]),
-    ),
-    button(bookUrl, esc(S.cta), { variant: "gold" }),
-  ].join("");
+  const kind = serviceCareKinds(b.service)[0] ?? null;
+  // After a first set comes a refill, which is another service: let the customer pick.
+  const choose = !b.service.active || (!!kind && REFILL_KINDS.includes(kind) && !REFILL_NAME.test(b.service.name));
+  const staff = b.staff?.active ? b.staff : null;
+  const salonUrl = `${siteUrl()}/${locale}/b/${b.business.slug}`;
+  const bookUrl = choose ? salonUrl : `${salonUrl}/book/${b.serviceId}${staff ? `?staff=${b.staffId}` : ""}`;
+  const stop = stopUrl(b.customerId);
   await sendMail({
     to: b.customer.email,
-    subject: S.subject(b.business.name),
-    html: emailLayout({
-      locale,
-      preheader: S.title(b.service.name),
-      brand: salonBrand(b.business.name, b.business.logoUrl, b.business.city),
-      hero: { eyebrow: S.eyebrow, title: S.title(b.service.name), tone: "gold", badge: "💛" },
-      body,
-      footerExtra: salonFooter(b.business.name, address, b.business.phone),
+    fromName: b.business.name,
+    headers: { "List-Unsubscribe": `<${stop}>`, "List-Unsubscribe-Post": "List-Unsubscribe=One-Click" },
+    ...rebookEmail({
+      locale, customerName: b.customer.name, salon: b.business, serviceName: b.service.name, staffName: staff?.name ?? null,
+      bookUrl, choose, stop, kind, settings: readCareSettings(b.business.careSettings),
     }),
   });
   await sendPushToUser(b.customerId, {

@@ -100,6 +100,8 @@ export async function createBookingAndPayment(params: {
    * booking; only the salon's manual-add-booking form ever passes false. */
   sendNotificationEmails?: boolean;
   source?: "WEBSITE" | "MANUAL";
+  /** The page language the customer booked in (care emails, src/lib/care). */
+  locale?: string;
   /** The salon adding a booking itself may double-book a staff member. */
   allowOverlap?: boolean;
   /** Pay with the customer's share-with-friends points at this salon (as much as covers the price). */
@@ -330,6 +332,7 @@ export async function createBookingAndPayment(params: {
         // their callback fires.
         status: needsApproval ? "PENDING_APPROVAL" : isOffline ? "CONFIRMED" : "PENDING_PAYMENT",
         source: params.source ?? "WEBSITE",
+        locale: params.locale ?? null,
         notificationEmailsEnabled: params.sendNotificationEmails ?? true,
         offerPageId: offer?.id ?? null,
         emailCampaignId: campaignOffer?.campaignId ?? null,

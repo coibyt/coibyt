@@ -17,6 +17,8 @@ import { AppearanceCard } from "@/components/appearance-card";
 import { BranchColorsCard } from "@/components/branch-colors-card";
 import { LifeFeaturesCard } from "@/components/life/life-features-card";
 import { LIFE_FEATURES, parseLifeFeatures, sectorFeature, visibleLifeFeatures } from "@/lib/life/features";
+import { CareEmailsCard } from "@/components/care-emails-card";
+import { readCareSettings, rebookAutoEnabled } from "@/lib/care/kinds";
 import { StaffNotificationsCard } from "@/components/staff-notifications-card";
 import { SettingsHero, SettingsNav, SettingsSection } from "@/components/settings-shell";
 import { siteSerif } from "@/lib/site-fonts";
@@ -45,7 +47,7 @@ export default async function BusinessSettingsPage({
   const allBranches = session?.user ? await listOwnedBusinesses(session.user.id) : [];
   // The shared "all branches" booking page only exists for owners with 2+ branches.
   const ownedBranches = allBranches.filter((b) => b.status === "APPROVED");
-  const [allCategories, ownCategoryLinks, currentUser, profile] = await Promise.all([
+  const [allCategories, ownCategoryLinks, currentUser, profile, careServices] = await Promise.all([
     prisma.category.findMany({ select: { id: true, nameVi: true, nameEn: true } }),
     prisma.businessCategory.findMany({
       where: { businessId: business.id },
@@ -58,6 +60,11 @@ export default async function BusinessSettingsPage({
         })
       : null,
     profileChecklist(business.id),
+    prisma.service.findMany({
+      where: { businessId: business.id, active: true, bookingMode: "STAFF" },
+      select: { id: true, name: true, careKind: true, category: { select: { slug: true } } },
+      orderBy: [{ sortOrder: "asc" }, { createdAt: "asc" }],
+    }),
   ]);
 
   const sections: SettingsSectionId[] = ["profile", "contact", "booking", "payments", "notifications", "appearance", "website", "branches", ...(currentUser ? (["account"] as const) : [])];
@@ -151,6 +158,18 @@ export default async function BusinessSettingsPage({
           </SettingsSection>
 
           <SettingsSection id="notifications" locale={locale}>
+            {business.vertical === "BEAUTY" ? (
+              <CareEmailsCard
+                locale={locale}
+                initial={{
+                  aftercareOn: business.aftercareOn,
+                  rebookOn: rebookAutoEnabled(business),
+                  askFirst: !rebookAutoEnabled({ rebookAutoOn: null, country: business.country }),
+                  settings: readCareSettings(business.careSettings),
+                  services: careServices,
+                }}
+              />
+            ) : null}
             <StaffNotificationsCard
               locale={locale}
               initial={{ staffBookingEmails: business.staffBookingEmails, staffAlarmOn: business.staffAlarmOn }}

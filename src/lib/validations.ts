@@ -183,6 +183,8 @@ export const createBookingSchema = z.object({
   staffId: z.string().cuid().optional(),
   startsAt: z.string().datetime(),
   customerNote: z.string().max(1000).optional(),
+  // The page language, for the care emails (src/lib/care).
+  locale: z.string().max(8).optional(),
   paymentProvider: z.enum(["CASH", "BANK_TRANSFER", "STRIPE"]),
   addOnIds: z.array(z.string().cuid()).max(20).optional(),
   extraServiceIds: z.array(z.string().cuid()).max(10).optional(),

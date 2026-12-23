@@ -123,7 +123,7 @@ VaraaAi có app cài thẳng từ website, không cần CH Play hay App Store: b
 Bài đào tạo, thông báo từ VaraaAi, và chat với đội ngũ hỗ trợ. Trung tâm hỗ trợ công khai: /support
 
 ### Email tự động (không cần cài đặt)
-Khách nhận: xác nhận đặt lịch (kèm nút thêm vào Google Calendar + tệp lịch), email khi salon dời lịch, nhắc lịch trước 24 giờ, 2 giờ và 15 phút, xác nhận khi khách tự hủy, mời đánh giá 1 ngày sau buổi hẹn.
+Khách nhận: xác nhận đặt lịch (kèm nút thêm vào Google Calendar + tệp lịch), email khi salon dời lịch, nhắc lịch trước 24 giờ, 2 giờ và 15 phút, xác nhận khi khách tự hủy, mời đánh giá 1 ngày sau buổi hẹn, email dặn cách chăm sóc 2 giờ sau khi làm xong và email nhắc đặt lại khi gần đến ngày nên làm lại. Hai email sau bật sẵn; chủ salon chỉnh số tuần, thêm lời nhắn riêng, xem thử hoặc tắt trong Cài đặt → Thông báo.
 Chủ salon nhận: email khi có lịch hẹn mới, khi khách hủy, khi khách nhắn tin lần đầu.
 
 ## CÔNG CỤ MIỄN PHÍ (không cần tài khoản)

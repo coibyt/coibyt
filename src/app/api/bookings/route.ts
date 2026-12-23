@@ -4,6 +4,7 @@ import { cookies } from "next/headers";
 import bcrypt from "bcryptjs";
 import { auth } from "@/auth";
 import { prisma } from "@/lib/prisma";
+import { routing } from "@/i18n/routing";
 import { createBookingSchema } from "@/lib/validations";
 import {
   createBookingAndPayment,
@@ -138,6 +139,7 @@ export async function POST(req: Request) {
       staffId,
       startsAt,
       customerNote: data.customerNote,
+      locale: (routing.locales as readonly string[]).includes(data.locale ?? "") ? data.locale : undefined,
       provider: data.paymentProvider,
       siteUrl,
       addOnIds: data.addOnIds,

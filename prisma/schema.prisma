@@ -254,6 +254,13 @@ model Business {
   // Email each staff member when a booking of theirs is made, moved or
   // cancelled (src/lib/staff-booking-email.ts). Off until the owner turns it on.
   staffBookingEmails  Boolean   @default(false)
+  // Care emails to customers (src/lib/care): how to look after the treatment,
+  // and an automatic "book again" reminder (null = on, except where the law
+  // asks for consent first). careSettings: the salon's own weeks, note and off
+  // switch per kind of treatment (CareSettings in src/lib/care/kinds.ts).
+  aftercareOn         Boolean   @default(true)
+  rebookAutoOn        Boolean?
+  careSettings        Json?
   // The same-day booking alarm on staff devices, switched for everyone at
   // once: a device that chose before staffAlarmChangedAt follows this; one
   // that chose after keeps its own choice (src/components/booking-alarm.tsx).
@@ -920,6 +927,9 @@ model Service {
   currency     String        @default("VND")
   depositCents Int? // optional required deposit to confirm a booking
   videoUrl     String? // YouTube preview clip shown next to the service
+  // Kind of treatment for the care emails (src/lib/care/kinds.ts); null = read
+  // from the name, "none" = no care email.
+  careKind     String?       @db.VarChar(20)
   active       Boolean       @default(true)
   // VaraaAi Life (docs/LIFE-PLAN.md). STAFF is the beauty flow (service +
   // staff + time) and the default; the other modes are opt-in and run on
@@ -1094,6 +1104,11 @@ model Booking {
   reminder2hSentAt    DateTime?
   reminder15minSentAt DateTime?
   reviewRequestSentAt DateTime?
+  // Care emails (src/lib/care/send.ts): the page language the customer booked
+  // in, when the finished visit was looked at, and when the aftercare went out.
+  locale              String?   @db.VarChar(8)
+  careCheckedAt       DateTime?
+  aftercareSentAt     DateTime?
 
   // No-show protection (src/lib/booking-protect.ts). The 24h reminder asks
   // the customer to confirm: confirmToken is the secret in its Confirm /
