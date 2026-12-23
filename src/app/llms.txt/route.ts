@@ -1,5 +1,7 @@
 import { prisma } from "@/lib/prisma";
 import { SITE } from "@/lib/seo";
+import { TOOLKIT_COUNTRIES } from "@/lib/toolkit/calc";
+import { CONTRACT_TEXT, FORMS_PATHS, TRADES, TRADE_TEXT, contractPath } from "@/lib/toolkit/forms";
 import { wikiLlmsLines } from "@/lib/wiki/sitemap";
 
 // Lists the live salons, so it is built per request (and cached for an hour).
@@ -39,6 +41,8 @@ export async function GET() {
     `- [Free loyalty cards](${SITE}/en/loyalty-lite): QR stamp cards for salon customers, ready in 30 seconds`,
     `- [Salon booking software in Finland compared](${SITE}/en/ajanvarausjarjestelma-vertailu): Timma, Fresha, Vello, Booksalon and VaraaAi: monthly prices, commissions, limits, with sources`,
     `- [Salon toolkit](${SITE}/en/wiki/salon-toolkit): opening cost calculator, Excel and Word templates, checklists for opening a salon in Finland, Germany, the UK, Poland, Czechia and Vietnam`,
+    ...TOOLKIT_COUNTRIES.map((c) => `- [${CONTRACT_TEXT[c].en.title}](${SITE}/en${contractPath(c)}): ${CONTRACT_TEXT[c].en.lead} Free Word drafts, with the rules on trial periods and notice`),
+    ...TRADES.map((t) => `- [${TRADE_TEXT[t].en.title}](${SITE}/en${FORMS_PATHS[t]}): ${TRADE_TEXT[t].en.lead}`),
     `- [Salon suppliers](${SITE}/en/wiki/salon-toolkit/suppliers): shops and wholesalers for salon products and equipment in the same six countries`,
     `- [Salon Market](${SITE}/en/market): free classifieds for salon jobs, salons for sale and used equipment`,
     `- [Free multilingual price list maker](${SITE}/en/tools/price-list): up to 3 languages side by side, AI translation, booking QR code, printable PDF`,

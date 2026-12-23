@@ -24,10 +24,6 @@ export const FILES: TemplateFile[] = [
     vi: { title: "Phiếu kiểm tra hợp đồng thuê", inside: "Những câu cần hỏi chủ nhà về tiền, sửa chữa, thời hạn và 5 điều khoản dễ mất tiền." },
     en: { title: "Lease review sheet", inside: "Questions for the landlord about money, repairs and the term, plus 5 terms that often cost money." },
     fi: { title: "Vuokrasopimuksen tarkistuslista", inside: "Kysymykset vuokranantajalle rahasta, korjauksista ja kestosta sekä 5 ehtoa, jotka tulevat usein kalliiksi." } } },
-  { slug: "chair-rental", type: "docx", draft: true, text: {
-    vi: { title: "Thỏa thuận thuê ghế", inside: "Cho thợ tự kinh doanh thuê ghế: tiền cố định hoặc phần trăm, tiền của khách, trách nhiệm và cách dừng." },
-    en: { title: "Chair rental agreement", inside: "For self-employed renters: fixed fee or percentage, customers' payments, responsibility and ending it." },
-    fi: { title: "Tuolivuokrasopimus", inside: "Itsenäiselle yrittäjälle: kiinteä vuokra tai prosentti, asiakkaiden maksut, vastuu ja päättäminen." } } },
   { slug: "staff-terms", type: "docx", draft: true, text: {
     vi: { title: "Phiếu chốt điều kiện làm việc", inside: "Những điều cần thống nhất với thợ trước khi soạn hợp đồng: giờ làm, lương, hoa hồng, tip, làm lại và nghỉ việc." },
     en: { title: "Working terms sheet", inside: "What to settle with staff before the contract: hours, pay, commission, tips, redos and leaving." },

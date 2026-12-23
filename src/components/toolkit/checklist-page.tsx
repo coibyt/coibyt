@@ -1,6 +1,7 @@
 import { ChecklistSteps } from "@/components/toolkit/checklist";
 import { OfficialDocs } from "@/components/toolkit/official-docs";
 import { NextCard, ToolkitFaq, ToolkitShell, toolkitMetadata } from "@/components/toolkit/shell";
+import { FORMS_STRINGS, contractPath } from "@/lib/toolkit/forms";
 import type { Country } from "@/lib/toolkit/calc";
 import { CHECKLISTS, CHECK_SOURCES } from "@/lib/toolkit/checklists";
 import { CHECKLIST_PATHS, COST_PATH, SUPPLIERS_PATH, toolkitLang } from "@/lib/toolkit/paths";
@@ -31,6 +32,7 @@ export function ChecklistPage({ locale, country }: { locale: string; country: Co
           ))}
         </ul>
       </section>
+      <NextCard title={FORMS_STRINGS[lang].contractName(s.countries[country])} body={FORMS_STRINGS[lang].contractBlurb} button={s.open} href={contractPath(country)} />
       <NextCard title={s.cost.name} body={s.cost.blurb} button={s.open} href={`${COST_PATH}?country=${country}`} />
       <NextCard title={s.suppliers.name} body={s.suppliers.blurb} button={s.open} href={`${SUPPLIERS_PATH}?country=${country}`} />
       <NextCard {...s.cost.next} href="/business/apply" gold />

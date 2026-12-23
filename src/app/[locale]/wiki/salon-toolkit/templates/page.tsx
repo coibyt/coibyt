@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import { Download, FileSpreadsheet, FileText } from "lucide-react";
 import { OfficialDocs } from "@/components/toolkit/official-docs";
+import { ContractCountries, TradeLinks } from "@/components/toolkit/paper-links";
 import { NextCard, ToolkitShell, toolkitMetadata } from "@/components/toolkit/shell";
 import { FILES } from "@/lib/toolkit/files";
+import { FORMS_STRINGS } from "@/lib/toolkit/forms";
 import { COST_PATH, TEMPLATES_PATH, toolkitLang } from "@/lib/toolkit/paths";
 import { toolkitStrings } from "@/lib/toolkit/strings";
 
@@ -19,6 +21,7 @@ export default async function TemplatesPage({ params }: Props) {
   const lang = toolkitLang(locale);
   const s = toolkitStrings(lang);
   const t = s.templates;
+  const f = FORMS_STRINGS[lang];
   const list = (type: "xlsx" | "docx") => (
     <ul className="mt-4 divide-y divide-ink-100 overflow-hidden rounded-3xl bg-white ring-1 ring-ink-100">
       {FILES.filter((f) => f.type === type).map((f) => {
@@ -42,6 +45,18 @@ export default async function TemplatesPage({ params }: Props) {
   );
   return (
     <ToolkitShell locale={locale} path={TEMPLATES_PATH} name={t.name} title={t.title} lead={t.lead}>
+      <div className="mb-10 grid gap-4 sm:grid-cols-2">
+        <section className="rounded-3xl bg-white p-6 ring-1 ring-[#e8d3a6]">
+          <h2 className="text-lg font-extrabold text-ink-900">{f.tradeTitle}</h2>
+          <p className="mb-4 mt-1 text-[15px] leading-relaxed text-ink-700">{f.tradeBlurb}</p>
+          <TradeLinks lang={lang} />
+        </section>
+        <section className="rounded-3xl bg-white p-6 ring-1 ring-[#e8d3a6]">
+          <h2 className="text-lg font-extrabold text-ink-900">{f.contractTitle}</h2>
+          <p className="mb-4 mt-1 text-[15px] leading-relaxed text-ink-700">{f.contractBlurb}</p>
+          <ContractCountries lang={lang} />
+        </section>
+      </div>
       <h2 className="text-xl font-extrabold text-ink-900">{t.excel}</h2>
       {list("xlsx")}
       <h2 className="mt-10 text-xl font-extrabold text-ink-900">{t.word}</h2>
