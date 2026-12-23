@@ -111,6 +111,7 @@ export default async function BusinessDashboardLayout({
     ...(team
       ? [{ href: "/business/dashboard/utilities", label: teamStrings(locale).nav, badge: team.chat + team.announcements + team.training + team.support }]
       : []),
+    ...(isOwner ? [{ href: "/market/new", label: locale === "vi" ? "Đăng tin: tuyển thợ, sang tiệm" : locale === "fi" ? "Ilmoita: työpaikat, tavarat" : "Post an ad: jobs, equipment" }] : []),
     ...(isOwner || permissions.services
       ? [{ href: "/business/dashboard/services", label: t("services") }]
       : []),

@@ -1,3 +1,5 @@
+import { liveWhere } from "@/lib/market/server";
+import { toolkitLang } from "@/lib/toolkit/paths";
 import { pricePages, pricePath } from "@/lib/listings/prices";
 import type { MetadataRoute } from "next";
 import { prisma } from "@/lib/prisma";
@@ -239,6 +241,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...entry("/loyalty-lite", 0.7, "monthly"),
     ...entry("/salon-check", 0.6, "monthly"),
     ...entry("/salon-quiz", 0.7, "monthly"),
+    ...["/wiki/salon-toolkit", "/wiki/salon-toolkit/opening-cost", "/wiki/salon-toolkit/templates", "/wiki/salon-toolkit/checklist-finland", "/wiki/salon-toolkit/checklist-vietnam"].flatMap((p) => entry(p, 0.7, "monthly")),
+    ...entry("/market", 0.7, "daily"),
+    // Each ad once, in the language it was written in.
+    ...(await prisma.marketAd.findMany({ where: liveWhere(), select: { id: true, lang: true, updatedAt: true }, take: 5000 })).map((a) => ({ url: localizedUrl(toolkitLang(a.lang), `/market/${a.id}`), lastModified: a.updatedAt, changeFrequency: "weekly" as const, priority: 0.5 })),
+    ...entry("/market/new", 0.4, "monthly"),
     ...entry("/tools/price-list", 0.7, "monthly"),
     ...entry("/tools/qr-poster", 0.7, "monthly"),
     ...entry("/help/getting-started", 0.5, "monthly"),

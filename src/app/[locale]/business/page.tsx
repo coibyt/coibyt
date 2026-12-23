@@ -1,3 +1,5 @@
+import { TOOLKIT_PATH, toolkitLang } from "@/lib/toolkit/paths";
+import { toolkitStrings } from "@/lib/toolkit/strings";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { Suspense } from "react";
@@ -28,6 +30,8 @@ import {
   Stamp,
   Star,
   UserCog,
+  Calculator,
+  Store,
 } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
@@ -111,9 +115,12 @@ export default async function BusinessLandingPage({ params }: { params: Params }
     },
     faqJsonLd(faq.map((f) => [f.q, f.a])),
   ];
+  const kit = toolkitStrings(toolkitLang(locale));
   const tools = [
     ...t.tools.map((tool, i) => ({ ...tool, ...TOOL_META[i] })),
     { title: lite.promoTitle, body: lite.promoText, cta: lite.promoCta, icon: Stamp, href: "/loyalty-lite" },
+    { title: kit.hub.name, body: kit.hub.card, cta: kit.open, icon: Calculator, href: TOOLKIT_PATH },
+    { title: "Salon Market", body: kit.adsCta.body, cta: kit.open, icon: Store, href: "/market" },
   ];
 
   return (

@@ -127,6 +127,8 @@ Khách nhận: xác nhận đặt lịch (kèm nút thêm vào Google Calendar +
 Chủ salon nhận: email khi có lịch hẹn mới, khi khách hủy, khi khách nhắn tin lần đầu.
 
 ## CÔNG CỤ MIỄN PHÍ (không cần tài khoản)
+- Bộ công cụ mở tiệm (tính vốn, biểu mẫu Excel/Word, checklist Phần Lan và Việt Nam): /wiki/salon-toolkit
+- Salon Market, đăng tin miễn phí tuyển thợ, tìm việc, sang tiệm, đồ salon cũ (tin được duyệt trước khi hiện, 45 ngày): /market
 - Tạo bảng giá đẹp, song ngữ/đa ngôn ngữ (dịch tự động), có mã QR đặt lịch, xuất PDF/PNG để in: /tools/price-list
 - Tạo poster "Quét QR để đặt lịch" (A4, A5, A6, bảng để bàn gấp đôi, tem dán tròn, ảnh vuông, story Instagram; mẫu Giáng sinh, Black Friday, Tết): /tools/qr-poster
 - Kiểm tra salon của bạn trông thế nào trên mạng và nhận danh sách việc nên làm: /salon-check

@@ -1,3 +1,4 @@
+import { purgeOldAds } from "@/lib/market/server";
 import { submitChangedPages } from "@/lib/indexnow";
 import { NextResponse } from "next/server";
 import { deleteStaleTrials } from "@/lib/loyalty-lite";
@@ -267,5 +268,11 @@ export async function GET(req: Request) {
     return 0;
   });
 
-  return NextResponse.json({ ok: true, indexNow, wheelInvites, classWaitlist, reminder24h, autoCancelled, reminder2h, reminder15min, reviewRequests, rebookReminders, campaigns, referrals, incomeReminders, weekScheduleAsks, telegramReminders, telegramSchedule, academyUpdates });
+  // Salon Market ads that ended long ago (src/lib/market).
+  const marketPurged = await purgeOldAds(now).catch((err) => {
+    console.error("[cron] purgeOldAds", err);
+    return 0;
+  });
+
+  return NextResponse.json({ ok: true, marketPurged, indexNow, wheelInvites, classWaitlist, reminder24h, autoCancelled, reminder2h, reminder15min, reviewRequests, rebookReminders, campaigns, referrals, incomeReminders, weekScheduleAsks, telegramReminders, telegramSchedule, academyUpdates });
 }

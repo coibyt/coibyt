@@ -3,6 +3,7 @@ import { paidText } from "@/lib/academy/paid";
 import Image from "next/image";
 import { catText } from "@/lib/wiki/categories";
 import { ArrowLeft, ArrowRight, BookOpen, CalendarDays, Check, ChevronDown, ChevronRight, GraduationCap, ListOrdered, PlayCircle, ShieldAlert } from "lucide-react";
+import { LessonTools } from "@/components/toolkit/cards";
 import { Link } from "@/i18n/navigation";
 import { fmtDuration } from "@/lib/academy/progress";
 import { courseSeoById } from "@/lib/academy/course-pages";
@@ -297,6 +298,8 @@ export function ArticleView({ article, locked, paid, videoSrc }: { article: Wiki
               </ul>
             </section>
           )}
+
+          <LessonTools lesson={article.lesson} lang={lang} />
 
           {/* the other half of a craft topic */}
           {pair && (

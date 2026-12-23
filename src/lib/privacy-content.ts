@@ -20,7 +20,7 @@ export interface PrivacyContent {
 export const PRIVACY: Record<string, PrivacyContent> = {
   vi: {
     title: "Chính sách quyền riêng tư",
-    updated: "Cập nhật lần cuối: 09/10/2026",
+    updated: "Cập nhật lần cuối: 23/12/2026",
     businessIdLabel: "Mã số doanh nghiệp",
     addressLabel: "Địa chỉ",
     sections: [
@@ -40,6 +40,7 @@ export const PRIVACY: Record<string, PrivacyContent> = {
           "Vị trí: nếu bạn cho phép, chúng tôi dùng vị trí thiết bị để hiển thị salon gần bạn và tính khoảng cách — bạn có thể từ chối quyền này và vẫn sử dụng được phần lớn tính năng.",
           "Camera: ứng dụng/website có thể yêu cầu quyền truy cập camera để quét mã QR (thẻ thành viên, hóa đơn) khi bạn chủ động sử dụng tính năng đó.",
           "Thông tin thanh toán: khi bạn thanh toán bằng thẻ quốc tế, thông tin thẻ được xử lý trực tiếp bởi Stripe — VaraaAi không lưu trữ số thẻ của bạn. Với chuyển khoản ngân hàng, chúng tôi chỉ ghi nhận trạng thái xác nhận thanh toán.",
+          "Tin trên Salon Market: nội dung tin, ảnh, tên người liên hệ, số điện thoại và email bạn nhập. Tin, tên và cách liên hệ bạn chọn sẽ hiện công khai khi tin được duyệt. Email chỉ hiện nếu bạn chọn. Tin tự ẩn sau 45 ngày và bị xóa sau đó thêm 90 ngày; bạn có thể xóa sớm hơn bằng đường dẫn trong email.",
           "Dữ liệu thiết bị và sử dụng: loại thiết bị, trình duyệt, địa chỉ IP, và dữ liệu phân tích truy cập thông qua Google (quảng cáo/thống kê) và Meta Pixel, phục vụ việc cải thiện dịch vụ và đo lường hiệu quả quảng cáo.",
         ],
       },
@@ -96,7 +97,7 @@ export const PRIVACY: Record<string, PrivacyContent> = {
   },
   en: {
     title: "Privacy Policy",
-    updated: "Last updated: 2026-10-09",
+    updated: "Last updated: 2026-12-23",
     businessIdLabel: "Business ID",
     addressLabel: "Address",
     sections: [
@@ -116,6 +117,7 @@ export const PRIVACY: Record<string, PrivacyContent> = {
           "Location: with your permission, we use your device's location to show nearby salons and calculate distance — you can decline this and still use most features.",
           "Camera: the app/website may request camera access to scan a QR code (loyalty cards, invoices) when you actively use that feature.",
           "Payment information: for international card payments, your card details are processed directly by Stripe — VaraaAi never stores your card number. For bank transfers, we only record the confirmed payment status.",
+          "Salon Market ads: the text, photos, contact name, phone number and email you enter. The ad, the name and the contact details you choose are shown publicly once the ad is approved. Your email is shown only if you choose so. Ads are hidden after 45 days and deleted 90 days after that; you can delete yours sooner with the link in our email.",
           "Device and usage data: device type, browser, IP address, and analytics collected via Google (advertising/analytics) and the Meta Pixel, used to improve the service and measure advertising performance.",
         ],
       },

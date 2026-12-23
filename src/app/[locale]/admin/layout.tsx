@@ -39,6 +39,11 @@ export default async function AdminLayout({
       label: locale === "vi" ? "Báo tiệm đóng cửa" : locale === "fi" ? "Ilmoitukset suljetuista" : "Closed-salon reports",
       badge: (await prisma.listingReport.groupBy({ by: ["listingId"], where: { handledAt: null } })).length,
     },
+    {
+      href: "/admin/market",
+      label: "Salon Market",
+      badge: await prisma.marketAd.count({ where: { OR: [{ status: "PENDING" }, { flaggedAt: { not: null } }] } }),
+    },
     { href: "/admin/wiki-areas", label: locale === "vi" ? "Bài viết theo khu vực" : locale === "fi" ? "Alueartikkelit" : "Area articles" },
     {
       href: "/admin/website-requests",

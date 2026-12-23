@@ -1,3 +1,5 @@
+import { TOOLKIT_PATH, toolkitLang } from "@/lib/toolkit/paths";
+import { toolkitStrings } from "@/lib/toolkit/strings";
 import { getLocale, getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { priceListNavLabel } from "@/lib/price-list/i18n/nav-label";
@@ -135,6 +137,8 @@ export async function Footer() {
             { href: COMPARE_PATH, label: compareStrings(locale).footerLink },
             { href: "/loyalty-lite", label: liteStrings(locale).footerLink },
             { href: "/salon-check", label: locale === "vi" ? "Kiểm tra salon miễn phí" : locale === "fi" ? "Ilmainen salonkitarkistus" : locale === "de" ? "Kostenloser Salon-Check" : locale === "pl" ? "Bezpłatne sprawdzenie salonu" : locale === "cs" ? "Bezplatná kontrola salonu" : "Free salon check" },
+            { href: TOOLKIT_PATH, label: toolkitStrings(toolkitLang(locale)).hub.name },
+            { href: "/market", label: "Salon Market" },
             { href: "/tools/price-list", label: priceListNavLabel(locale) },
             { href: "/tools/qr-poster", label: posterNavLabel(locale) },
             { href: "/academy/lo-trinh?tab=owner", label: academyOwnerNavLabel(locale) },

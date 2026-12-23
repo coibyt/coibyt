@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { catText } from "@/lib/wiki/categories";
 import Image from "next/image";
 import { ArrowRight, ChevronRight, GraduationCap, Search, Store } from "lucide-react";
+import { ToolkitCard } from "@/components/toolkit/cards";
 import { Link } from "@/i18n/navigation";
 import { pick } from "@/lib/academy/types";
 import { getPaid } from "@/lib/academy/access";
@@ -231,6 +232,8 @@ export default async function WikiHubPage({ params, searchParams }: { params: Pa
               </div>
             )}
           </section>
+
+          <ToolkitCard locale={locale} />
 
           {/* newest on the left, where to start on the right */}
           <section className="container grid gap-10 pt-14 sm:pt-16 lg:grid-cols-[minmax(0,1fr)_400px] lg:gap-12">

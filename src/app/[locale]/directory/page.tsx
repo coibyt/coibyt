@@ -1,3 +1,5 @@
+import { TOOLKIT_PATH, toolkitLang } from "@/lib/toolkit/paths";
+import { toolkitStrings } from "@/lib/toolkit/strings";
 import type { Metadata } from "next";
 import { Globe, MapPin, Newspaper, ShoppingBag, Store } from "lucide-react";
 import { prisma } from "@/lib/prisma";
@@ -199,6 +201,8 @@ export default async function SitemapPage({ params }: { params: Promise<{ locale
               {(
                 [
                   ["/business", S.business],
+                  [TOOLKIT_PATH, toolkitStrings(toolkitLang(locale)).hub.name],
+                  ["/market", "Salon Market"],
                   ["/tools/price-list", S.priceList],
                   ["/tools/qr-poster", S.qrPoster],
                   ["/salon-check", S.salonCheck],

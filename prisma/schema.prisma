@@ -3844,3 +3844,44 @@ model ShareGift {
 
   @@index([businessId, fromUserId])
 }
+
+/// An ad on Salon Market (/market). No account: the poster manages it through
+/// the link in the e-mail (src/lib/market/server.ts). Shown only while status
+/// is LIVE and expiresAt is ahead; an admin approves every ad and every edit.
+model MarketAd {
+  id          String    @id @default(cuid())
+  kind        String    @db.VarChar(8) // JOB, SHOP, ITEM
+  intent      String    @db.VarChar(10) // HIRING, SEEKING, CHAIR / SELL, WANTED
+  trade       String    @db.VarChar(10)
+  country     String    @db.VarChar(2)
+  city        String    @db.VarChar(80)
+  title       String    @db.VarChar(120)
+  body        String    @db.Text
+  price       String?   @db.VarChar(80)
+  salonName   String?   @db.VarChar(120)
+  contactName String    @db.VarChar(80)
+  phone       String?   @db.VarChar(40)
+  email       String    @db.VarChar(191)
+  showEmail   Boolean   @default(false)
+  lang        String    @db.VarChar(8)
+  status      String    @default("PENDING") @db.VarChar(10) // PENDING, LIVE, REJECTED, CLOSED
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+  publishedAt DateTime?
+  expiresAt   DateTime?
+  flaggedAt   DateTime?
+  photos      MarketAdPhoto[]
+
+  @@index([status, expiresAt])
+  @@index([email, createdAt])
+}
+
+model MarketAdPhoto {
+  id   String   @id @default(cuid())
+  adId String
+  ad   MarketAd @relation(fields: [adId], references: [id], onDelete: Cascade)
+  sort Int      @default(0)
+  data Bytes    @db.MediumBlob
+
+  @@index([adId, sort])
+}
