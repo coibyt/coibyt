@@ -807,5 +807,75 @@
       ],
       "cta": "Aloita opiskelu"
     }
+  },
+  "huong-dan-day-du-chu-salon": {
+    "vi": {
+      "eyebrow": "Học viện VaraaAi · Chủ salon",
+      "title": "Hướng dẫn đầy đủ cho chủ tiệm",
+      "accent": "",
+      "chips": [
+        "Miễn phí",
+        "6 bài video",
+        "36 phút"
+      ],
+      "cta": "Vào học ngay"
+    },
+    "en": {
+      "eyebrow": "VaraaAi Academy · Salon owners",
+      "title": "The full guide for salon owners",
+      "accent": "",
+      "chips": [
+        "Free",
+        "6 video lessons",
+        "36 min"
+      ],
+      "cta": "Start learning"
+    },
+    "fi": {
+      "eyebrow": "VaraaAi Akatemia · Salongin omistajat",
+      "title": "Täysi opas salonkiyrittäjälle",
+      "accent": "",
+      "chips": [
+        "Maksuton",
+        "6 videotuntia",
+        "36 min"
+      ],
+      "cta": "Aloita opiskelu"
+    }
+  },
+  "noi-gi-voi-khach-tiem-nail": {
+    "vi": {
+      "eyebrow": "Học viện VaraaAi · Học nghề",
+      "title": "Nói gì với khách? Mười hai câu cứu bạn ở tiệm",
+      "accent": "",
+      "chips": [
+        "Miễn phí",
+        "12 bài video",
+        "3 phút"
+      ],
+      "cta": "Vào học ngay"
+    },
+    "en": {
+      "eyebrow": "VaraaAi Academy · Trade skills",
+      "title": "What do you say to a client? Twelve lines that help in the salon",
+      "accent": "",
+      "chips": [
+        "Free",
+        "12 video lessons",
+        "3 min"
+      ],
+      "cta": "Start learning"
+    },
+    "fi": {
+      "eyebrow": "VaraaAi Akatemia · Ammattitaidot",
+      "title": "Mitä sanot asiakkaalle? Kaksitoista lausetta salongin arkeen",
+      "accent": "",
+      "chips": [
+        "Maksuton",
+        "12 videotuntia",
+        "3 min"
+      ],
+      "cta": "Aloita opiskelu"
+    }
   }
 }

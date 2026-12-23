@@ -1,5 +1,6 @@
 /** SEO landing pages of the Academy courses: /academy/khoa-hoc/<slug> (owner, 2026-11-19). */
 import { l3, type L3 } from "@/lib/academy/types";
+import { GUIDES_SEO } from "@/lib/academy/course-pages-guides";
 import { NOTEBOOK_SEO } from "@/lib/academy/course-pages-notebook";
 
 export interface CourseSeo {
@@ -2585,6 +2586,7 @@ export const COURSE_SEO: CourseSeo[] = [
     ],
   },
   ...NOTEBOOK_SEO,
+  ...GUIDES_SEO,
 ];
 
 export const courseSeoById = (id: string) => COURSE_SEO.find((c) => c.id === id) ?? null;

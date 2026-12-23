@@ -6,6 +6,7 @@ import { TOSITEO_COURSES, TOSITEO_LESSONS } from "@/lib/academy/tositeo";
 import { BABELISA_COURSES, BABELISA_LESSONS } from "@/lib/academy/babelisa";
 import { MOJA_COURSES, MOJA_LESSONS } from "@/lib/academy/moja";
 import { SO_TAY_COURSES, SO_TAY_LESSONS } from "@/lib/academy/so-tay";
+import { GUIDE_COURSES, GUIDE_LESSONS, TALK_COURSES, TALK_LESSONS } from "@/lib/academy/guides";
 import { DUBS } from "@/lib/academy/dubs";
 import { videoUrl } from "@/lib/media";
 import { localizedUrl } from "@/lib/seo";
@@ -14,8 +15,8 @@ import { courseImage, courseIntro, courseOgImage } from "@/lib/academy/course-me
 import { pick, type Audience, type CourseCard, type CourseIcon, type Lesson, type LessonCard, type LessonVideo } from "@/lib/academy/types";
 
 /** The software lessons (curriculum.ts), the salon owner's notebook (so-tay.ts), the craft-skill lessons (craft.ts), the Tositeo course (tositeo.ts), the Babelisa course (babelisa.ts) and the Moja Beauty course (moja.ts) form one Academy. */
-const COURSES = [...SITE_COURSES, ...SO_TAY_COURSES, ...TOSITEO_COURSES, ...BABELISA_COURSES, ...MOJA_COURSES, ...CRAFT_COURSES];
-const LESSONS = [...SITE_LESSONS, ...SO_TAY_LESSONS, ...TOSITEO_LESSONS, ...BABELISA_LESSONS, ...MOJA_LESSONS, ...CRAFT_LESSONS];
+const COURSES = [...SITE_COURSES, ...GUIDE_COURSES, ...SO_TAY_COURSES, ...TOSITEO_COURSES, ...BABELISA_COURSES, ...MOJA_COURSES, ...CRAFT_COURSES, ...TALK_COURSES];
+const LESSONS = [...SITE_LESSONS, ...GUIDE_LESSONS, ...SO_TAY_LESSONS, ...TOSITEO_LESSONS, ...BABELISA_LESSONS, ...MOJA_LESSONS, ...CRAFT_LESSONS, ...TALK_LESSONS];
 
 /** The video a visitor in `locale` gets, and the language it is spoken in:
  * the recording in their language, else the English one, else the original. */
@@ -233,7 +234,7 @@ export function coursePageData(slug: string, locale: string) {
   // Craft topics pair a theory video with the practice video right after it
   // (gel-hieu-dung → son-gel); software courses are one list.
   const topics: CourseTopic[] = [];
-  if (course.audience === "pro") {
+  if (course.audience === "pro" && !course.standalone) {
     const groups: { lessons: LessonCard[]; open: boolean }[] = [];
     lessons.forEach((l, i) => {
       const last = groups[groups.length - 1];
