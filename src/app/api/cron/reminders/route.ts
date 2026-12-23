@@ -179,7 +179,9 @@ export async function GET(req: Request) {
       // is the real signal that the visit has happened.
       status: { not: "CANCELLED" },
       notificationEmailsEnabled: true,
-      endsAt: { lte: new Date(now.getTime() - 24 * HOUR_MS) },
+      // Visits over three days old are left alone, so a cron that stood still
+      // for weeks does not mail every old customer at once.
+      endsAt: { lte: new Date(now.getTime() - 24 * HOUR_MS), gte: new Date(now.getTime() - 72 * HOUR_MS) },
       reviewRequestSentAt: null,
       review: null,
     },
