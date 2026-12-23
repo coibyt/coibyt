@@ -1,7 +1,17 @@
 export const TOOLKIT_PATH = "/wiki/salon-toolkit";
 export const COST_PATH = `${TOOLKIT_PATH}/opening-cost`;
 export const TEMPLATES_PATH = `${TOOLKIT_PATH}/templates`;
-export const CHECKLIST_PATHS = { FI: `${TOOLKIT_PATH}/checklist-finland`, VN: `${TOOLKIT_PATH}/checklist-vietnam` } as const;
+export const SUPPLIERS_PATH = `${TOOLKIT_PATH}/suppliers`;
+export const CHECKLIST_PATHS = {
+  FI: `${TOOLKIT_PATH}/checklist-finland`,
+  DE: `${TOOLKIT_PATH}/checklist-germany`,
+  GB: `${TOOLKIT_PATH}/checklist-uk`,
+  PL: `${TOOLKIT_PATH}/checklist-poland`,
+  CZ: `${TOOLKIT_PATH}/checklist-czech-republic`,
+  VN: `${TOOLKIT_PATH}/checklist-vietnam`,
+} as const;
+/** Every fixed toolkit page, for the sitemap. */
+export const TOOLKIT_PAGES = [TOOLKIT_PATH, COST_PATH, TEMPLATES_PATH, SUPPLIERS_PATH, ...Object.values(CHECKLIST_PATHS)];
 /** The day the rules and the files were last checked. */
 export const TOOLKIT_CHECKED = "2026-12-23";
 /** The texts exist in vi, en and fi; every other language reads English. */

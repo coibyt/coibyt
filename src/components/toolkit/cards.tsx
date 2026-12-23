@@ -1,18 +1,19 @@
 import { ArrowRight } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { SERIF } from "@/components/wiki/parts";
-import { CHECKLIST_PATHS, COST_PATH, TEMPLATES_PATH, TOOLKIT_FOR_LESSON, TOOLKIT_PATH, toolkitLang } from "@/lib/toolkit/paths";
+import { ChecklistCountries } from "@/components/toolkit/country-links";
+import { COST_PATH, SUPPLIERS_PATH, TEMPLATES_PATH, TOOLKIT_FOR_LESSON, TOOLKIT_PATH, toolkitLang } from "@/lib/toolkit/paths";
 import { toolkitStrings } from "@/lib/toolkit/strings";
 import { marketStrings } from "@/lib/market/strings";
 
 /** The toolkit on the wiki front page. */
 export function ToolkitCard({ locale }: { locale: string }) {
-  const s = toolkitStrings(toolkitLang(locale));
+  const lang = toolkitLang(locale);
+  const s = toolkitStrings(lang);
   const links = [
     { href: COST_PATH, label: s.cost.name },
     { href: TEMPLATES_PATH, label: s.templates.name },
-    { href: CHECKLIST_PATHS.FI, label: s.check.name.FI },
-    { href: CHECKLIST_PATHS.VN, label: s.check.name.VN },
+    { href: SUPPLIERS_PATH, label: s.suppliers.name },
   ];
   return (
     <section className="container pt-14 sm:pt-16">
@@ -31,6 +32,10 @@ export function ToolkitCard({ locale }: { locale: string }) {
               </Link>
             </li>
           ))}
+          <li className="pt-3.5">
+            <p className="mb-3 font-bold text-ink-900">{s.check.title}</p>
+            <ChecklistCountries lang={lang} />
+          </li>
         </ul>
       </div>
     </section>
@@ -48,15 +53,21 @@ export function LessonTools({ lesson, lang }: { lesson?: string | null; lang: st
   const cards: { href: string; title: string; body: string }[] = [];
   if (tool === "cost") cards.push({ href: COST_PATH, title: s.cost.name, body: s.cost.blurb });
   if (tool === "templates") cards.push({ href: TEMPLATES_PATH, title: s.templates.name, body: s.templates.blurb });
-  if (tool === "checklists") cards.push({ href: CHECKLIST_PATHS.FI, title: s.check.name.FI, body: s.check.blurb.FI }, { href: CHECKLIST_PATHS.VN, title: s.check.name.VN, body: s.check.blurb.VN });
   const kind = MARKET_FOR_LESSON[lesson];
   if (kind) {
     const m = marketStrings(l);
     cards.push({ href: `/market?kind=${kind}`, title: `Salon Market: ${m.kinds[kind]}`, body: m.kindBlurb[kind] });
   }
-  if (!cards.length) return null;
+  if (!cards.length && tool !== "checklists") return null;
   return (
     <ul className="mt-10 space-y-3 print:hidden">
+      {tool === "checklists" && (
+        <li className="rounded-2xl bg-white p-5 ring-1 ring-[#e8d3a6]">
+          <p className="text-base font-extrabold leading-snug text-ink-900 sm:text-[17px]">{s.check.title}</p>
+          <p className="mb-3 mt-1 text-[15px] leading-relaxed text-ink-700">{s.check.blurb}</p>
+          <ChecklistCountries lang={l} />
+        </li>
+      )}
       {cards.map((c) => (
         <li key={c.href}>
           <Link href={c.href} className="group flex items-center gap-4 rounded-2xl bg-white p-5 ring-1 ring-[#e8d3a6] transition hover:shadow-card">

@@ -1,4 +1,5 @@
 import type { Country } from "./calc";
+import { EUROPE_CHECKLISTS, EUROPE_SOURCES } from "./checklists-europe";
 import type { ToolkitLang } from "./paths";
 
 // Rules are stated only where a source below supports them; the rest is practical advice.
@@ -6,6 +7,7 @@ export interface CheckStep { title: string; items: string[] }
 export interface Checklist { metaTitle: string; meta: string; title: string; lead: string; steps: CheckStep[]; faqs: [string, string][] }
 
 export const CHECK_SOURCES: Record<Country, { url: string; name: string }[]> = {
+  ...EUROPE_SOURCES,
   FI: [
     { name: "Helsingin kaupunki: terveydensuojelun ilmoitukset", url: "https://www.hel.fi/fi/yritykset-ja-tyo/hae-lupia-ja-tiloja/terveydensuojelun-ja-vedenjakelun-ilmoitukset/terveydensuojelun-ilmoitukset" },
     { name: "Verohallinto: vähäinen liiketoiminta on arvonlisäverotonta", url: "https://www.vero.fi/yritykset-ja-yhteisot/verot-ja-maksut/arvonlisaverotus/vahainen-liiketoiminta-on-arvonlisaverotonta/" },
@@ -26,6 +28,7 @@ export const CHECK_SOURCES: Record<Country, { url: string; name: string }[]> = {
 };
 
 export const CHECKLISTS: Record<Country, Record<ToolkitLang, Checklist>> = {
+  ...EUROPE_CHECKLISTS,
   FI: {
     vi: {
       metaTitle: "Mở tiệm nail, tóc, spa ở Phần Lan cần giấy tờ gì? Checklist",

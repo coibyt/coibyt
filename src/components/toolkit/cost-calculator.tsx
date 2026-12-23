@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { AlertTriangle, Printer, RotateCcw } from "lucide-react";
-import { EXAMPLE, FIELDS, calculate, type Country, type Field, type Inputs } from "@/lib/toolkit/calc";
+import { CURRENCY, EXAMPLE, FIELDS, TOOLKIT_COUNTRIES, calculate, isToolkitCountry, type Country, type Field, type Inputs } from "@/lib/toolkit/calc";
 import { toolkitStrings } from "@/lib/toolkit/strings";
 import type { ToolkitLang } from "@/lib/toolkit/paths";
 
@@ -15,7 +15,7 @@ const GROUPS: [keyof ReturnType<typeof toolkitStrings>["cost"]["groups"], Field[
 const PERCENT: Field[] = ["vat", "card", "share", "fill"];
 const KEY = (c: Country) => `varaaai-opening-cost-${c}`;
 
-/** "1.200,5", "1 200" and "12000000" all read as numbers; a comma is a decimal mark in FI. */
+/** "1.200,5", "1 200" and "12000000" all read as numbers; a comma is a decimal mark except in VN. */
 function parse(text: string, country: Country) {
   const t = country === "VN" ? text.replace(/[^\d]/g, "") : text.replace(/\s/g, "").replace(",", ".").replace(/[^\d.]/g, "");
   const n = Number.parseFloat(t);
@@ -26,7 +26,7 @@ export function CostCalculator({ lang }: { lang: ToolkitLang }) {
   const s = toolkitStrings(lang);
   const c = s.cost;
   const tag = lang === "vi" ? "vi-VN" : lang === "fi" ? "fi-FI" : "en-GB";
-  const [country, setCountry] = useState<Country>(lang === "vi" ? "VN" : "FI");
+  const [country, setCountry] = useState<Country>(lang === "vi" ? "VN" : lang === "fi" ? "FI" : "GB");
   const show = (n: number, f?: Field) => (country === "VN" && !(f && PERCENT.includes(f)) ? new Intl.NumberFormat("vi-VN").format(n) : String(n).replace(".", lang === "en" ? "." : ","));
   const textOf = (v: Inputs, co: Country) =>
     Object.fromEntries(FIELDS.map((f) => [f, co === "VN" && !PERCENT.includes(f) ? new Intl.NumberFormat("vi-VN").format(v[f]) : String(v[f]).replace(".", lang === "en" ? "." : ",")])) as Record<Field, string>;
@@ -43,7 +43,9 @@ export function CostCalculator({ lang }: { lang: ToolkitLang }) {
     setText(textOf(v, co));
   }
   useEffect(() => {
-    load(country);
+    // A checklist page links here with its own country.
+    const asked = new URLSearchParams(window.location.search).get("country");
+    load(isToolkitCountry(asked) ? asked : country);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
@@ -68,7 +70,7 @@ export function CostCalculator({ lang }: { lang: ToolkitLang }) {
     setText(textOf(EXAMPLE[country], country));
   }
 
-  const money = (n: number) => new Intl.NumberFormat(tag, { style: "currency", currency: country === "VN" ? "VND" : "EUR", maximumFractionDigits: 0 }).format(Math.round(n));
+  const money = (n: number) => new Intl.NumberFormat(tag, { style: "currency", currency: CURRENCY[country].code, maximumFractionDigits: 0 }).format(Math.round(n));
   const num = (n: number) => new Intl.NumberFormat(tag, { maximumFractionDigits: 1 }).format(n);
   const tooMany = r.clientsDay !== null && r.clientsDay > r.capacityDay;
 
@@ -78,8 +80,8 @@ export function CostCalculator({ lang }: { lang: ToolkitLang }) {
         <fieldset className="rounded-3xl bg-white p-5 ring-1 ring-ink-100 print:hidden sm:p-6">
           <legend className="sr-only">{c.country}</legend>
           <p className="font-extrabold text-ink-900">{c.country}</p>
-          <div className="mt-3 grid grid-cols-2 gap-2">
-            {(["FI", "VN"] as const).map((k) => (
+          <div className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-3">
+            {TOOLKIT_COUNTRIES.map((k) => (
               <button
                 key={k}
                 type="button"
@@ -87,7 +89,7 @@ export function CostCalculator({ lang }: { lang: ToolkitLang }) {
                 onClick={() => load(k)}
                 className={`min-h-12 rounded-xl px-3 text-[15px] font-bold ring-1 transition ${country === k ? "bg-primary-500 text-white ring-primary-500" : "bg-white text-ink-700 ring-ink-100 hover:ring-primary-300"}`}
               >
-                {k === "FI" ? c.fi : c.vn}
+                {s.countries[k]} ({CURRENCY[k].symbol})
               </button>
             ))}
           </div>
@@ -113,7 +115,7 @@ export function CostCalculator({ lang }: { lang: ToolkitLang }) {
                       onBlur={() => setText((t) => ({ ...t, [f]: show(read(f, t[f]), f) }))}
                       className="input !pr-20 !text-base tabular-nums"
                     />
-                    <span className="pointer-events-none absolute inset-y-0 right-4 flex items-center text-sm text-ink-400">{s.fields[f][1] || (country === "VN" ? "₫" : "€")}</span>
+                    <span className="pointer-events-none absolute inset-y-0 right-4 flex items-center text-sm text-ink-400">{s.fields[f][1] || CURRENCY[country].symbol}</span>
                   </div>
                 </div>
               ))}

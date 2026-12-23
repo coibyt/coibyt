@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Download, FileSpreadsheet, FileText } from "lucide-react";
+import { OfficialDocs } from "@/components/toolkit/official-docs";
 import { NextCard, ToolkitShell, toolkitMetadata } from "@/components/toolkit/shell";
 import { FILES } from "@/lib/toolkit/files";
 import { COST_PATH, TEMPLATES_PATH, toolkitLang } from "@/lib/toolkit/paths";
@@ -46,11 +47,7 @@ export default async function TemplatesPage({ params }: Props) {
       <h2 className="mt-10 text-xl font-extrabold text-ink-900">{t.word}</h2>
       <p className="mt-3 rounded-2xl bg-[#fdf6e6] p-5 text-[15px] leading-relaxed text-ink-900">{t.law}</p>
       {list("docx")}
-      <section className="mt-6 rounded-3xl bg-white p-6 ring-1 ring-ink-100">
-        <h2 className="text-lg font-extrabold text-ink-900">{t.official}</h2>
-        <p className="mt-1 text-[15px] leading-relaxed text-ink-700">{t.officialBody}</p>
-        <a href="https://tyosuojelu.fi/tyosuhde/tyosopimus" target="_blank" rel="noopener noreferrer" className="mt-3 inline-block font-bold text-primary-600 underline decoration-[#c9a25a] underline-offset-4">{t.officialLink}</a>
-      </section>
+      <OfficialDocs lang={lang} />
       <NextCard title={s.cost.name} body={s.cost.blurb} button={s.open} href={COST_PATH} />
       <NextCard {...s.cost.next} href="/business/apply" gold />
     </ToolkitShell>
