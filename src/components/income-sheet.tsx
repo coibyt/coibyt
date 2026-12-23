@@ -2,7 +2,7 @@
 
 import { CheckCircle2, Clock3, Download, PenLine, Users, XCircle } from "lucide-react";
 import { fill } from "@/lib/shop-strings";
-import { formatMoney } from "@/lib/money";
+import { formatMoney, fromSmallestUnit } from "@/lib/money";
 import { giftNet, staffValueIfChanged, type AmountField } from "@/lib/income-math";
 import type { IncomeReportJson } from "@/lib/income";
 import type { IncomeStrings } from "@/lib/income-strings";
@@ -35,9 +35,11 @@ export function sheetTotals(rows: IncomeReportJson[]) {
 
 /** The rows as a real Excel file: one row per booking, a bold totals row
  * under each staff member, amounts as numbers Excel can add up. */
-export function downloadIncomeXlsx(groups: { name: string; rows: IncomeReportJson[] }[], S: IncomeStrings, locale: string, timezone: string, filename: string) {
+export function downloadIncomeXlsx(groups: { name: string; rows: IncomeReportJson[] }[], S: IncomeStrings, locale: string, timezone: string, currency: string, filename: string) {
   const day = new Intl.DateTimeFormat(locale, { day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit", timeZone: timezone });
-  const amt = (c: number) => c / 100;
+  // VND is stored in whole đồng, the other currencies in cents.
+  const cur = groups.flatMap((g) => g.rows)[0]?.currency ?? currency;
+  const amt = (c: number) => fromSmallestUnit(c, cur);
   const status = (r: IncomeReportJson) => (r.status === "APPROVED" ? S.approved : r.status === "REJECTED" ? S.rejected : S.pending);
   // Two more columns at the end when the salon bears a discount somewhere.
   const W = coverWords(locale);
@@ -72,7 +74,7 @@ export function downloadIncomeXlsx(groups: { name: string; rows: IncomeReportJso
       cells: ["", `${S.totalRow} · ${g.name}`, "", "", amt(t.expected), amt(t.cash), amt(t.bank), amt(t.mobilePay), amt(t.online), amt(t.gift), amt(t.tip), amt(t.total), "", "", ...(covered ? [amt(t.covers), amt(t.total + t.covers)] : [])],
     });
   }
-  downloadXlsx(filename, S.colTotal, lines, { money: [4, 5, 6, 7, 8, 9, 10, 11, 13, ...(covered ? [14, 15] : [])] });
+  downloadXlsx(filename, S.colTotal, lines, { money: [4, 5, 6, 7, 8, 9, 10, 11, 13, ...(covered ? [14, 15] : [])], wholeMoney: cur === "VND" });
 }
 
 export function IncomeSheet({

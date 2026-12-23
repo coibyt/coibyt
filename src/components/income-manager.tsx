@@ -464,7 +464,7 @@ export function IncomeManager({
           {view === "sheet" && shown.length > 0 && (
             <SheetExportButton
               S={S}
-              onClick={() => downloadIncomeXlsx(sheets, S, locale, timezone, `${isOwner ? S.ownerTitle : S.staffTitle} ${period === "custom" && custom ? `${custom.from}_${custom.to}` : today ?? ""}`)}
+              onClick={() => downloadIncomeXlsx(sheets, S, locale, timezone, currency, `${isOwner ? S.ownerTitle : S.staffTitle} ${period === "custom" && custom ? `${custom.from}_${custom.to}` : today ?? ""}`)}
             />
           )}
           <div className="flex gap-1 rounded-full bg-mist-50 p-1">

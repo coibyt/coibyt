@@ -53,8 +53,9 @@ const STYLES_XML =
   "</styleSheet>";
 
 /** The first row is the header: bold, tinted and frozen. Numbers become
- * numeric cells; in the `money` columns (0-based) they show two decimals. */
-export function buildXlsx(sheetName: string, rows: XlsxRow[], opts: { money?: number[] } = {}): Uint8Array {
+ * numeric cells; in the `money` columns (0-based) they show two decimals, or
+ * none with `wholeMoney` (VND). */
+export function buildXlsx(sheetName: string, rows: XlsxRow[], opts: { money?: number[]; wholeMoney?: boolean } = {}): Uint8Array {
   const money = new Set(opts.money ?? []);
   const widths: number[] = [];
   const body = rows
@@ -123,13 +124,13 @@ export function buildXlsx(sheetName: string, rows: XlsxRow[], opts: { money?: nu
         '<Relationship Id="rId2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/>' +
         "</Relationships>",
     ),
-    "xl/styles.xml": strToU8(STYLES_XML),
+    "xl/styles.xml": strToU8(opts.wholeMoney ? STYLES_XML.replaceAll('numFmtId="4"', 'numFmtId="3"') : STYLES_XML),
     "xl/worksheets/sheet1.xml": strToU8(sheet),
   });
 }
 
 /** Builds the file and hands it to the browser as a download. */
-export function downloadXlsx(filename: string, sheetName: string, rows: XlsxRow[], opts: { money?: number[] } = {}) {
+export function downloadXlsx(filename: string, sheetName: string, rows: XlsxRow[], opts: { money?: number[]; wholeMoney?: boolean } = {}) {
   // A fresh copy: fflate's array may sit on a wider buffer type than Blob accepts.
   const blob = new Blob([new Uint8Array(buildXlsx(sheetName, rows, opts))], {
     type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
