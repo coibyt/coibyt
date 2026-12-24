@@ -5,10 +5,15 @@ import { NavUserMenu } from "@/components/nav-user-menu";
 import { LocaleSwitcher } from "@/components/locale-switcher";
 import { NavSignUp } from "@/components/nav-sign-up";
 import { SearchBarCompact } from "@/components/search-bar";
+import { homeTabs, showsRestaurants } from "@/lib/home-restaurants";
+import { BASE as FOOD_PATH } from "@/lib/restaurants/types";
+import { knownCountry } from "@/lib/visitor-country";
 import { InstallAppButton } from "@/components/install-app-button";
 
 export async function Navbar() {
-  const [t, session, locale] = await Promise.all([getTranslations("nav"), auth(), getLocale()]);
+  const [t, session, locale, country] = await Promise.all([getTranslations("nav"), auth(), getLocale(), knownCountry()]);
+
+  const food = showsRestaurants(country, locale);
 
   return (
     <header className="sticky top-0 z-40 border-b border-ink-100 bg-white/90 backdrop-blur">
@@ -26,6 +31,11 @@ export async function Navbar() {
         <nav className="flex items-center gap-1 sm:gap-2">
           <LocaleSwitcher />
           <InstallAppButton locale={locale} className="btn-ghost hidden sm:inline-flex" />
+          {food && (
+            <Link href={FOOD_PATH} className="btn-ghost hidden whitespace-nowrap xl:inline-flex">
+              {homeTabs(locale).food}
+            </Link>
+          )}
           <Link href="/website" className="btn-ghost hidden font-bold text-primary-700 sm:inline-flex">
             {locale === "vi" ? "Làm website" : locale === "fi" ? "Kotisivut" : "Websites"}
           </Link>
@@ -34,7 +44,7 @@ export async function Navbar() {
               <Link href="/business" className="btn-ghost hidden sm:inline-flex">
                 {t("forBusiness")}
               </Link>
-              <Link href="/salon-check" className="btn-ghost hidden text-primary-600 lg:inline-flex">
+              <Link href="/salon-check" className={`btn-ghost hidden text-primary-600 ${food ? "2xl:inline-flex" : "lg:inline-flex"}`}>
                 {locale === "vi" ? "Kiểm tra salon" : locale === "fi" ? "Salonkitarkistus" : "Salon check"}
               </Link>
             </>

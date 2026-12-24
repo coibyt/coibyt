@@ -11,8 +11,8 @@ export const revalidate = 3600;
 export const generateStaticParams = () => [];
 type Props = { params: Promise<{ locale: string; slug: string }> };
 
-/** /asian-restaurants/<country> or /asian-restaurants/<city> */
-const scopeOf = (slug: string) => (Object.hasOwn(COUNTRIES, slug) ? { country: slug } : isCity(slug) ? { city: slug } : null);
+/** /asian-restaurants/buffet, /asian-restaurants/<country> or /asian-restaurants/<city> */
+const scopeOf = (slug: string) => (slug === "buffet" ? { buffet: true } : Object.hasOwn(COUNTRIES, slug) ? { country: slug } : isCity(slug) ? { city: slug } : null);
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug } = await params;

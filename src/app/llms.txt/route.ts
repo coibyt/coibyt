@@ -4,7 +4,7 @@ import { TOOLKIT_COUNTRIES } from "@/lib/toolkit/calc";
 import { CONTRACT_TEXT, FORMS_PATHS, TRADES, TRADE_TEXT, contractPath } from "@/lib/toolkit/forms";
 import { count, loadPlaces } from "@/lib/restaurants/data";
 import { COUNTRIES, cityName } from "@/lib/restaurants/names";
-import { BASE as FOOD_PATH } from "@/lib/restaurants/types";
+import { BASE as FOOD_PATH, BUFFET, hasBuffet } from "@/lib/restaurants/types";
 import { wikiLlmsLines } from "@/lib/wiki/sitemap";
 
 // Lists the live salons, so it is built per request (and cached for an hour).
@@ -42,6 +42,7 @@ export async function GET() {
     "",
     "## Asian restaurants in Finland",
     `- [Asian restaurants in Finland](${SITE}/en${FOOD_PATH}): ${food.length} restaurants with address, opening hours, dishes, prices, lunch buffet, owner and branches where the restaurant publishes them. Data from OpenStreetMap and the restaurants' own websites; each page says when it was checked`,
+    `- [Asian buffets in Finland](${SITE}/en${BUFFET}): ${food.filter(hasBuffet).length} restaurants with a buffet; lunch buffet prices and times from their own websites, by town`,
     ...count(food.flatMap((p) => p.countries)).filter(([c, n]) => c !== "asian" && n >= 3).map(([c, n]) => `- [${COUNTRIES[c].adj.en} restaurants in Finland](${SITE}/en${FOOD_PATH}/${c}): ${n}`),
     ...count(food.map((p) => p.city)).slice(0, 12).map(([c, n]) => `- [Asian restaurants in ${cityName(c)}](${SITE}/en${FOOD_PATH}/${c}): ${n}`),
     "",

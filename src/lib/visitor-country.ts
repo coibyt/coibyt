@@ -53,6 +53,20 @@ async function countryForIp(ip: string): Promise<string | null> {
  * Null when unknown (local dev, lookup failure) — callers then show
  * everything rather than nothing. */
 export async function visitorCountry(): Promise<string | null> {
+  const known = await knownCountry();
+  if (known) return known;
+  const ip = clientIp(await headers());
+  return ip ? countryForIp(ip) : null;
+}
+
+function clientIp(h: Headers): string | null {
+  const ip = (h.get("cf-connecting-ip") ?? h.get("x-forwarded-for")?.split(",")[0] ?? h.get("x-real-ip") ?? "").trim();
+  return !ip || isPrivateIp(ip) ? null : ip;
+}
+
+/** The same without asking the lookup service, for parts drawn on every page:
+ * the cookie, a CDN header, or an answer the home page already got for this IP. */
+export async function knownCountry(): Promise<string | null> {
   const fromCookie = validCode((await cookies()).get(COUNTRY_COOKIE)?.value);
   if (fromCookie) return fromCookie;
 
@@ -62,7 +76,6 @@ export async function visitorCountry(): Promise<string | null> {
     if (c) return c;
   }
 
-  const ip = (h.get("cf-connecting-ip") ?? h.get("x-forwarded-for")?.split(",")[0] ?? h.get("x-real-ip") ?? "").trim();
-  if (!ip || isPrivateIp(ip)) return null;
-  return countryForIp(ip);
+  const ip = clientIp(h);
+  return (ip && ipCache.get(ip)?.country) || null;
 }

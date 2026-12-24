@@ -15,7 +15,7 @@ const plain = (s: string) => s.toLowerCase().replace(/đ/g, "d").normalize("NFD"
 const field = "h-12 w-full min-w-0 rounded-2xl border border-ink-200 bg-white px-3 text-base text-ink-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#b08a3e]";
 
 /** Filters, list and map. The server draws the first cards; the rest comes from /api/restaurants/pins. */
-export function RestaurantExplorer({ initial, total, scope, lang }: { initial: Pin[]; total: number; scope: { country?: string; city?: string }; lang: Lang }) {
+export function RestaurantExplorer({ initial, total, scope, lang }: { initial: Pin[]; total: number; scope: { country?: string; city?: string; buffet?: boolean }; lang: Lang }) {
   const t = FOOD[lang];
   const now = useNow();
   const [all, setAll] = useState<Pin[] | null>(initial.length >= total ? initial : null);
@@ -45,12 +45,12 @@ export function RestaurantExplorer({ initial, total, scope, lang }: { initial: P
     let live = true;
     fetch("/api/restaurants/pins")
       .then((r) => (r.ok ? r.json() : Promise.reject()))
-      .then((d: Pin[]) => live && setAll(d.filter((p) => (!scope.country || p.countries.includes(scope.country)) && (!scope.city || p.city === scope.city))))
+      .then((d: Pin[]) => live && setAll(d.filter((p) => (!scope.country || p.countries.includes(scope.country)) && (!scope.city || p.city === scope.city) && (!scope.buffet || p.buffet))))
       .catch(() => live && setFailed(true));
     return () => {
       live = false;
     };
-  }, [initial.length, total, scope.country, scope.city]);
+  }, [initial.length, total, scope.country, scope.city, scope.buffet]);
 
   const base = all ?? initial;
   const options = useMemo(() => {
@@ -96,6 +96,14 @@ export function RestaurantExplorer({ initial, total, scope, lang }: { initial: P
       { timeout: 10_000, maximumAge: 300_000 },
     );
   }
+  // Links from the home page: ?dish=pho, ?near=1.
+  useEffect(() => {
+    const ask = new URLSearchParams(window.location.search);
+    const d = ask.get("dish");
+    if (d && DISH_TAGS.includes(d)) setDish(d);
+    if (ask.get("near")) locate();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
   function clear() {
     setCountry(""); setCity(""); setDish(""); setQ(""); setOpen(false); setBuffet(false); setMe(null);
   }
@@ -137,9 +145,11 @@ export function RestaurantExplorer({ initial, total, scope, lang }: { initial: P
           <button type="button" onClick={() => setOpen(!open)} aria-pressed={open} className={chip(open)}>
             {t.openNow}
           </button>
-          <button type="button" onClick={() => setBuffet(!buffet)} aria-pressed={buffet} className={chip(buffet)}>
-            {t.buffet}
-          </button>
+          {!scope.buffet && (
+            <button type="button" onClick={() => setBuffet(!buffet)} aria-pressed={buffet} className={chip(buffet)}>
+              {t.buffet}
+            </button>
+          )}
           {active && (
             <button type="button" onClick={clear} className="min-h-[44px] px-2 text-sm font-semibold text-ink-700 underline underline-offset-4">
               {t.clear}

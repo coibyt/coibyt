@@ -12,11 +12,11 @@ export const revalidate = 3600;
 export const generateStaticParams = () => [];
 type Props = { params: Promise<{ locale: string; slug: string; sub: string }> };
 
-/** /asian-restaurants/<country>/<city> (a list) or /asian-restaurants/<city>/<restaurant> */
+/** /asian-restaurants/<country or "buffet">/<city> (a list) or /asian-restaurants/<city>/<restaurant> */
 async function find(slug: string, sub: string) {
   const all = await loadPlaces();
-  if (!Object.hasOwn(COUNTRIES, slug)) return { place: all.find((p) => p.city === slug && p.slug === sub) ?? null, scope: null, places: [] };
-  const scope = { country: slug, city: sub };
+  if (slug !== "buffet" && !Object.hasOwn(COUNTRIES, slug)) return { place: all.find((p) => p.city === slug && p.slug === sub) ?? null, scope: null, places: [] };
+  const scope = slug === "buffet" ? { buffet: true, city: sub } : { country: slug, city: sub };
   const places = all.filter((p) => inScope(p, scope));
   return { place: null, scope: places.length ? scope : null, places };
 }

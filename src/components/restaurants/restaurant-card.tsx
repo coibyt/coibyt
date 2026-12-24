@@ -14,7 +14,7 @@ export function RestaurantCard({ p, lang, now, away }: { p: Pin; lang: Lang; now
     <Link href={placePath(p)} className="group flex h-full flex-col overflow-hidden rounded-3xl border border-ink-100 bg-white transition-shadow hover:shadow-[0_18px_40px_-22px_rgba(47,37,68,0.45)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#b08a3e]">
       <div className="relative aspect-[16/10] overflow-hidden">
         <RestaurantPhoto src={p.photo} alt={t.photoAlt(p.name, 1)} name={p.name} country={p.countries[0]} />
-        {p.buffet && <span className="absolute left-3 top-3 rounded-full bg-white/95 px-3 py-1 text-xs font-semibold text-primary-800">{t.buffet}</span>}
+        {p.buffet && <span className="absolute left-3 top-3 rounded-full bg-white/95 px-3 py-1 text-xs font-semibold text-primary-800">{t.buffetTag}{p.buffetPrice != null && ` ${euro(p.buffetPrice, lang)}`}</span>}
       </div>
       <div className="flex flex-1 flex-col p-4">
         <p className="text-sm font-medium text-[#8a6a2a]">{lang === "vi" ? `Món ${kind}` : kind.charAt(0).toUpperCase() + kind.slice(1)}</p>

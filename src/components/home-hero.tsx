@@ -1,8 +1,10 @@
-import { ArrowRight, BellRing, CalendarCheck, Check, Star } from "lucide-react";
+import { ArrowRight, BellRing, CalendarCheck, Check, Sparkles, Star, UtensilsCrossed } from "lucide-react";
 import { cookies } from "next/headers";
 import { prisma } from "@/lib/prisma";
 import { Link } from "@/i18n/navigation";
 import { categoryName } from "@/lib/category-names";
+import { homeTabs } from "@/lib/home-restaurants";
+import { BASE as FOOD_PATH } from "@/lib/restaurants/types";
 import { homeHeroStrings } from "@/lib/home-hero-strings";
 import { ALL_LISTINGS } from "@/lib/listings";
 import { SearchBarHero } from "@/components/search-bar";
@@ -57,14 +59,18 @@ export async function HomeHero({
   title,
   subtitle,
   ownerLink,
+  restaurants,
 }: {
   locale: string;
   title: string;
   subtitle: string;
   /** "Own a salon? …" — a quiet link to /business. */
   ownerLink: string;
+  /** Show the "Beauty | Restaurants" tabs over the search bar. */
+  restaurants: boolean;
 }) {
   const H = homeHeroStrings(locale);
+  const tabs = homeTabs(locale);
   const [count, salons] = await Promise.all([salonCount(), featuredSalons()]);
   const salonTotal = count.toLocaleString(locale);
   const [firstLine, ...rest] = title.split("\n");
@@ -92,7 +98,17 @@ export async function HomeHero({
           </h1>
           <p className="mt-5 max-w-xl text-base leading-relaxed text-white/65 sm:text-lg">{subtitle}</p>
 
-          <div className="mt-9 w-full">
+          {restaurants && (
+            <nav aria-label={tabs.label} className="mt-8 inline-flex rounded-full bg-white/10 p-1 ring-1 ring-white/15">
+              <span aria-current="page" className="inline-flex min-h-[44px] items-center gap-2 rounded-full bg-white px-5 text-sm font-bold text-primary-900">
+                <Sparkles className="h-4 w-4 text-[#b08a3e]" aria-hidden /> {tabs.beauty}
+              </span>
+              <Link href={FOOD_PATH} className="inline-flex min-h-[44px] items-center gap-2 rounded-full px-5 text-sm font-bold text-white transition hover:bg-white/10 hover:text-[#e8d3a6]">
+                <UtensilsCrossed className="h-4 w-4 text-[#e8d3a6]" aria-hidden /> {tabs.food}
+              </Link>
+            </nav>
+          )}
+          <div className={`w-full ${restaurants ? "mt-4" : "mt-9"}`}>
             <SearchBarHero />
           </div>
 

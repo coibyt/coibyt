@@ -9,7 +9,7 @@ import { CHECKED_AT, COMPARE_PATH } from "@/lib/compare-strings";
 import { coursePageSlugs, liveLessons } from "@/lib/academy";
 import { courseImage } from "@/lib/academy/course-media";
 import { MIN_LIST, count, indexable, loadPlaces } from "@/lib/restaurants/data";
-import { BASE as FOOD_PATH, placePath } from "@/lib/restaurants/types";
+import { BASE as FOOD_PATH, BUFFET, hasBuffet, placePath } from "@/lib/restaurants/types";
 import { wikiAreaSitemap, wikiSitemap } from "@/lib/wiki/sitemap";
 import { listLibraryWebsites } from "@/lib/website-library";
 import { INDUSTRIES } from "@/lib/template-seo";
@@ -114,6 +114,8 @@ async function restaurantEntries(): Promise<Entry[]> {
     ...entry(FOOD_PATH, 0.8, "weekly", at),
     ...count(all.flatMap((p) => [...p.countries, p.city])).flatMap(([slug, n]) => (n >= MIN_LIST ? entry(`${FOOD_PATH}/${slug}`, 0.7, "weekly", at) : [])),
     ...count(all.flatMap((p) => p.countries.map((c) => `${c}/${p.city}`))).flatMap(([slug, n]) => (n >= MIN_LIST ? entry(`${FOOD_PATH}/${slug}`, 0.6, "weekly", at) : [])),
+    ...entry(BUFFET, 0.8, "weekly", at),
+    ...count(all.filter(hasBuffet).map((p) => p.city)).flatMap(([city, n]) => (n >= MIN_LIST ? entry(`${BUFFET}/${city}`, 0.7, "weekly", at) : [])),
     ...all.filter(indexable).flatMap((p) => entry(placePath(p), p.checked ? 0.6 : 0.4, "monthly", at).slice(p.checked ? 0 : -1)),
   ];
 }

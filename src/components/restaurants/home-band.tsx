@@ -1,0 +1,66 @@
+import { ArrowRight, LocateFixed } from "lucide-react";
+import { Link } from "@/i18n/navigation";
+import { RestaurantPhoto } from "@/components/restaurants/restaurant-photo";
+import { loadPlaces, ranked } from "@/lib/restaurants/data";
+import { cityName, cuisine } from "@/lib/restaurants/names";
+import { FOOD } from "@/lib/restaurants/strings";
+import { BASE as FOOD_PATH, BUFFET, foodLang, placePath, type Place } from "@/lib/restaurants/types";
+
+const L = {
+  vi: { eyebrow: "Nhà hàng châu Á", title: "Hôm nay ăn gì?", body: "Phở, sushi, cà ri hay món Thái: xem thực đơn, giờ mở cửa và đường đi của các quán châu Á khắp Phần Lan.", pho: "Phở", thai: "Món Thái", buffet: "Buffet", near: "Gần tôi", cta: (n: string) => `Xem ${n} nhà hàng` },
+  en: { eyebrow: "Asian restaurants", title: "What are you eating today?", body: "Pho, sushi, curry or Thai: see dishes, opening hours and directions for Asian restaurants all over Finland.", pho: "Pho", thai: "Thai", buffet: "Buffet", near: "Near me", cta: (n: string) => `See ${n} restaurants` },
+  fi: { eyebrow: "Aasialaiset ravintolat", title: "Mitä tänään syötäisiin?", body: "Phoa, sushia, currya vai thairuokaa? Katso ruoat, aukioloajat ja reittiohjeet aasialaisiin ravintoloihin ympäri Suomen.", pho: "Pho", thai: "Thairuoka", buffet: "Buffet", near: "Lähellä minua", cta: (n: string) => `Katso ${n} ravintolaa` },
+};
+const chip = "inline-flex min-h-[44px] items-center gap-2 rounded-full border border-white/20 bg-white/5 px-4 text-sm font-semibold text-white transition hover:border-[#e8d3a6] hover:bg-white/10";
+
+/** Home page: the way into the restaurant guide for people who scroll past the tabs in the hero. */
+export async function HomeRestaurants({ locale }: { locale: string }) {
+  const lang = foodLang(locale);
+  const s = L[lang];
+  const places = await loadPlaces();
+  const best = ranked(places);
+  const shown = ["vietnam", "japan", "thailand"]
+    .map((c) => best.find((p) => p.countries[0] === c && p.photos && p.checked))
+    .filter((p): p is Place => !!p);
+  const list = "#danh-sach";
+
+  return (
+    <section className="bg-white pb-16 sm:pb-20">
+      <div className="container">
+        <div className="relative overflow-hidden rounded-3xl bg-[#2c2440] p-6 sm:p-10 lg:grid lg:grid-cols-[1fr_1.15fr] lg:items-center lg:gap-10">
+          <div className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-[#b08a3e]/20 blur-[100px]" />
+          <div className="relative">
+            <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#e8d3a6]">{s.eyebrow}</p>
+            <h2 className="mt-2 font-serif text-3xl font-semibold leading-tight tracking-tight text-white sm:text-4xl">{s.title}</h2>
+            <p className="mt-3 max-w-xl leading-relaxed text-white/75">{s.body}</p>
+            <div className="mt-5 flex flex-wrap gap-2">
+              <Link href={`${FOOD_PATH}?near=1${list}`} className={chip}>
+                <LocateFixed className="h-4 w-4 text-[#e8d3a6]" aria-hidden /> {s.near}
+              </Link>
+              <Link href={`${FOOD_PATH}?dish=pho${list}`} className={chip}>{s.pho}</Link>
+              <Link href={`${FOOD_PATH}?dish=sushi${list}`} className={chip}>Sushi</Link>
+              <Link href={`${FOOD_PATH}/thailand`} className={chip}>{s.thai}</Link>
+              <Link href={BUFFET} className={chip}>{s.buffet}</Link>
+            </div>
+            <Link href={FOOD_PATH} className="mt-6 inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full bg-[#e8d3a6] px-7 font-bold text-primary-900 transition hover:bg-[#f1e2c1]">
+              {s.cta(places.length.toLocaleString(lang))} <ArrowRight className="h-4 w-4" aria-hidden />
+            </Link>
+          </div>
+          <ul className="relative mt-8 grid grid-cols-3 gap-2 sm:gap-4 lg:mt-0">
+            {shown.map((p) => (
+              <li key={p.id} className="min-w-0">
+                <Link href={placePath(p)} className="group block">
+                  <span className="block aspect-[3/4] overflow-hidden rounded-2xl ring-1 ring-[#e8d3a6]/30">
+                    <RestaurantPhoto src={p.photos![0]} alt={FOOD[lang].photoAlt(p.name, 1)} name={p.name} country={p.countries[0]} />
+                  </span>
+                  <span className="mt-2.5 block truncate text-sm font-bold text-white group-hover:text-[#e8d3a6]">{p.name}</span>
+                  <span className="block truncate text-xs text-white/70 first-letter:uppercase">{cuisine(p.countries, lang)} · {cityName(p.city)}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </section>
+  );
+}

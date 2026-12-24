@@ -1,5 +1,5 @@
 import { cache } from "react";
-import { km, type Pin, type Place } from "./types";
+import { hasBuffet, km, type Pin, type Place } from "./types";
 
 /** Loaded on demand from one shared file, so that no route's bundle carries its own copy
  * and TypeScript doesn't work out a type for it (see lib/listings/load.ts). */
@@ -40,7 +40,7 @@ export const MIN_LIST = 3;
 export const toPin = (p: Place): Pin => ({
   id: p.id, slug: p.slug, city: p.city, name: p.name, countries: p.countries, lat: p.lat, lng: p.lng,
   address: p.address, hours: p.hours, special: p.special, tags: p.tags, mains: p.mains, checked: p.checked,
-  photo: p.photos?.[0], buffet: p.lunch?.buffet || p.allDayBuffet || undefined,
+  photo: p.photos?.[0], buffet: hasBuffet(p) || undefined, buffetPrice: p.lunch?.buffet ? p.lunch.price : undefined,
 });
 
 export function count<T extends string>(items: T[]) {

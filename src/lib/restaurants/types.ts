@@ -54,9 +54,11 @@ export interface Place {
 }
 
 /** What the list and the map need (/api/restaurants/pins). */
-export type Pin = Pick<Place, "id" | "slug" | "city" | "name" | "countries" | "lat" | "lng" | "address" | "hours" | "special" | "tags" | "mains" | "checked"> & { photo?: string; buffet?: boolean };
+export type Pin = Pick<Place, "id" | "slug" | "city" | "name" | "countries" | "lat" | "lng" | "address" | "hours" | "special" | "tags" | "mains" | "checked"> & { photo?: string; buffet?: boolean; buffetPrice?: number };
+export const hasBuffet = (p: Place) => !!(p.lunch?.buffet || p.allDayBuffet);
 
 export const BASE = "/asian-restaurants";
+export const BUFFET = `${BASE}/buffet`;
 export const placePath = (p: Pick<Place, "city" | "slug">) => `${BASE}/${p.city}/${p.slug}`;
 export const reviewId = (id: string) => `food:${id}`;
 export const eventId = (id: string) => `food-${id}`;

@@ -1,24 +1,29 @@
 // The guide's front page, a country, a city, or a country in a city: hero, filters + list + map,
 // an introduction to the kitchen, and plain links to every restaurant for search engines.
+import { UtensilsCrossed } from "lucide-react";
 import { Link } from "@/i18n/navigation";
+import { BuffetTable } from "@/components/restaurants/buffet-table";
 import { RestaurantExplorer } from "@/components/restaurants/explorer";
-import { count, loadPlaces, ranked, toPin } from "@/lib/restaurants/data";
+import { MIN_LIST, count, loadPlaces, ranked, toPin } from "@/lib/restaurants/data";
 import { KITCHEN } from "@/lib/restaurants/countries";
 import { COUNTRIES, cityName, inCity } from "@/lib/restaurants/names";
 import { FOOD } from "@/lib/restaurants/strings";
-import { BASE, fmtDay, placePath, type Lang, type Place } from "@/lib/restaurants/types";
+import { BASE, BUFFET, euro, fmtDay, hasBuffet, placePath, type Lang, type Place } from "@/lib/restaurants/types";
 import { jsonLd, localizedUrl } from "@/lib/seo";
 
 export interface Scope {
   country?: string;
   city?: string;
+  /** Only restaurants with a buffet (/asian-restaurants/buffet). */
+  buffet?: boolean;
 }
-export const inScope = (p: Place, s: Scope) => (!s.country || p.countries.includes(s.country)) && (!s.city || p.city === s.city);
-export const scopePath = (s: Scope) => [BASE, s.country, s.city].filter(Boolean).join("/");
+export const inScope = (p: Place, s: Scope) => (!s.country || p.countries.includes(s.country)) && (!s.city || p.city === s.city) && (!s.buffet || hasBuffet(p));
+export const scopePath = (s: Scope) => [BASE, s.buffet && "buffet", s.country, s.city].filter(Boolean).join("/");
 export const OSM_DAY = "2026-12-24";
 
 export function listTitle(s: Scope, lang: Lang) {
   const place = s.city ? inCity(s.city, lang) : { vi: "ở Phần Lan", en: "in Finland", fi: "Suomessa" }[lang];
+  if (s.buffet) return `${FOOD[lang].buffets} ${place}`;
   const c = s.country && s.country !== "asian" ? s.country : null;
   if (lang === "vi") return `Nhà hàng ${c ? COUNTRIES[c].adj.vi : s.country ? "châu Á tổng hợp" : "châu Á"} ${place}`;
   if (lang === "en") return `${c ? COUNTRIES[c].adj.en : s.country ? "Mixed Asian" : "Asian"} restaurants ${place}`;
@@ -29,8 +34,17 @@ export function listTitle(s: Scope, lang: Lang) {
 export function listLead(s: Scope, places: Place[], lang: Lang) {
   const t = FOOD[lang];
   const n = places.length;
+  if (s.buffet) {
+    const prices = places.flatMap((p) => (p.lunch?.buffet && p.lunch.price != null ? [p.lunch.price] : [])).sort((a, b) => a - b);
+    const from = prices.length ? euro(prices[0], lang) : "";
+    return {
+      vi: `${t.restaurants(n)} có buffet châu Á${from ? `, buffet trưa từ ${from}` : ""}. Xem giá, giờ buffet, bản đồ và đường đi.`,
+      en: `${t.restaurants(n)} with an Asian buffet${from ? `, lunch from ${from}` : ""}. See prices, buffet times, map and directions.`,
+      fi: `Aasialainen buffet: ${t.restaurants(n)}${from ? `, lounas alkaen ${from}` : ""}. Katso hinnat, buffetajat, kartta ja reittiohjeet.`,
+    }[lang];
+  }
   if (!s.country && !s.city) return t.intro(n, new Set(places.map((p) => p.city)).size, count(places.flatMap((p) => p.countries)).length);
-  const buffet = places.filter((p) => p.lunch?.buffet || p.allDayBuffet).length;
+  const buffet = places.filter(hasBuffet).length;
   const first = ranked(places).slice(0, 3).map((p) => p.name).join(", ");
   return {
     vi: `${t.restaurants(n)}, trong đó có ${first}. ${buffet ? `${buffet} quán có buffet. ` : ""}Xem giờ mở cửa, món ăn, giá, bản đồ và đường đi.`,
@@ -43,13 +57,15 @@ export async function RestaurantListPage({ scope, lang }: { scope: Scope; lang: 
   const t = FOOD[lang];
   const all = await loadPlaces();
   const places = ranked(all.filter((p) => inScope(p, scope)));
-  const hub = !scope.country && !scope.city;
+  const hub = !scope.country && !scope.city && !scope.buffet;
+  const buffets = scope.country || scope.buffet ? 0 : places.filter(hasBuffet).length;
   const title = listTitle(scope, lang);
-  const countries = count((scope.city ? all.filter((p) => p.city === scope.city) : all).flatMap((p) => p.countries)).filter(([c]) => c !== scope.country);
-  const cities = count((scope.country ? all.filter((p) => p.countries.includes(scope.country!)) : all).map((p) => p.city)).filter(([c]) => c !== scope.city);
+  const countries = scope.buffet ? [] : count((scope.city ? all.filter((p) => p.city === scope.city) : all).flatMap((p) => p.countries)).filter(([c]) => c !== scope.country);
+  const cities = count((scope.country ? all.filter((p) => p.countries.includes(scope.country!)) : scope.buffet ? all.filter(hasBuffet) : all).map((p) => p.city)).filter(([c]) => c !== scope.city);
   const kitchen = scope.country ? KITCHEN[scope.country][lang] : null;
   const crumbs: [string, string][] = [[t.hub, BASE]];
   if (scope.country) crumbs.push([COUNTRIES[scope.country].name[lang], `${BASE}/${scope.country}`]);
+  if (scope.buffet) crumbs.push([t.buffets, BUFFET]);
   if (scope.city) crumbs.push([cityName(scope.city), scopePath(scope)]);
   const url = localizedUrl(lang, scopePath(scope));
   const byCity = count(places.map((p) => p.city));
@@ -81,6 +97,13 @@ export async function RestaurantListPage({ scope, lang }: { scope: Scope; lang: 
           </nav>
           <h1 className="mt-3 max-w-3xl text-balance text-3xl font-extrabold tracking-tight sm:text-5xl">{title.replace("châu Á", "châu\u00a0Á").replace("Phần Lan", "Phần\u00a0Lan")}</h1>
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/85 sm:text-lg">{listLead(scope, places, lang)}</p>
+          {buffets >= MIN_LIST && (
+            <p className="mt-6">
+              <Link href={scopePath({ buffet: true, city: scope.city })} className="inline-flex min-h-[48px] items-center gap-2 rounded-full bg-[#e8d3a6] px-6 text-sm font-bold text-primary-900 hover:bg-[#f1e2c1]">
+                <UtensilsCrossed className="h-4 w-4" aria-hidden /> {listTitle({ buffet: true, city: scope.city }, lang)} <span className="font-semibold">({buffets})</span>
+              </Link>
+            </p>
+          )}
           {hub && (
             <ul className="-mx-4 mt-7 flex gap-2 overflow-x-auto px-4 pb-2 sm:mx-0 sm:max-w-4xl sm:flex-wrap sm:px-0 sm:pb-0">
               {countries.map(([c, n]) => (
@@ -97,6 +120,8 @@ export async function RestaurantListPage({ scope, lang }: { scope: Scope; lang: 
 
       <div className="container space-y-12 py-8 sm:py-10">
         <RestaurantExplorer initial={places.slice(0, 24).map(toPin)} total={places.length} scope={scope} lang={lang} />
+
+        {scope.buffet && <BuffetTable places={places} city={scope.city} lang={lang} />}
 
         {kitchen && (
           <section className="rounded-3xl border border-ink-100 bg-white p-6 sm:p-8">
@@ -134,7 +159,7 @@ export async function RestaurantListPage({ scope, lang }: { scope: Scope; lang: 
             <ul className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-5">
               {(scope.city && !scope.country ? cities.slice(0, 20) : cities).map(([c, n]) => (
                 <li key={c} className="grid">
-                  <Link href={scopePath({ country: scope.country, city: c })} className={linkRow}>
+                  <Link href={scopePath({ country: scope.country, buffet: scope.buffet, city: c })} className={linkRow}>
                     {cityName(c)} <span className="font-normal text-ink-500">{n}</span>
                   </Link>
                 </li>
@@ -143,7 +168,7 @@ export async function RestaurantListPage({ scope, lang }: { scope: Scope; lang: 
           </section>
         )}
 
-        {!hub && (
+        {!hub && !scope.buffet && (
           <section>
             <h2 className="text-2xl font-extrabold tracking-tight text-ink-900">{t.allIn}</h2>
             <div className="mt-4 rounded-3xl border border-ink-100 bg-white p-6">
