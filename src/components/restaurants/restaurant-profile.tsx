@@ -12,6 +12,7 @@ import { OwnerForm } from "@/components/restaurants/owner-form";
 import { PlaceMap } from "@/components/restaurants/place-map";
 import { RestaurantPhoto } from "@/components/restaurants/restaurant-photo";
 import { OSM_DAY } from "@/components/restaurants/list-page";
+import { NearStores } from "@/components/groceries/near-stores";
 import { prisma } from "@/lib/prisma";
 import { osmHours, restaurantArticle, showHours } from "@/lib/restaurants/article";
 import { loadPlaces, nearest } from "@/lib/restaurants/data";
@@ -266,6 +267,7 @@ export async function RestaurantProfile({ p, lang }: { p: Place; lang: Lang }) {
             </ul>
           </section>
         )}
+        <NearStores at={p} lang={lang} />
       </div>
     </div>
   );

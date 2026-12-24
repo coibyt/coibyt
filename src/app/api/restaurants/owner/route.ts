@@ -6,6 +6,8 @@ import { button, emailLayout, esc, para, quote } from "@/lib/email/ui";
 import { clientIp, rateLimit } from "@/lib/rate-limit";
 import { findPlace } from "@/lib/restaurants/data";
 import { placePath } from "@/lib/restaurants/types";
+import { findStore } from "@/lib/groceries/data";
+import { storeName, storePath } from "@/lib/groceries/types";
 import { SITE } from "@/lib/seo";
 import { newGuestToken } from "@/lib/support";
 
@@ -28,7 +30,17 @@ async function attachment(f: Blob, i: number): Promise<MailAttachment | null> {
   return null;
 }
 
-/** Public: a restaurant's owner sends corrections, pictures and the menu. The text goes to the
+/** The restaurant, or the grocery store ("shop:<id>", /asian-groceries), the form is about. */
+async function subject(id: string) {
+  if (id.startsWith("shop:")) {
+    const s = await findStore(id.slice(5));
+    return s && { name: storeName(s), path: storePath(s), who: "Chủ cửa hàng", eyebrow: "Siêu thị châu Á", badge: "🛒" };
+  }
+  const p = await findPlace(id);
+  return p && { name: p.name, path: placePath(p), who: "Chủ quán", eyebrow: "Nhà hàng châu Á", badge: "🍜" };
+}
+
+/** Public: the owner of a restaurant or grocery store sends corrections, pictures and the menu. The text goes to the
  * support inbox (so the team can answer); the files go to the admins by email. Nothing on the
  * page changes by itself. */
 export async function POST(req: Request) {
@@ -37,7 +49,7 @@ export async function POST(req: Request) {
   const form = await req.formData().catch(() => null);
   if (!form) return NextResponse.json({ ok: false }, { status: 400 });
   const parsed = schema.safeParse(Object.fromEntries([...form].filter(([, v]) => typeof v === "string")));
-  const place = parsed.success ? await findPlace(parsed.data.id) : null;
+  const place = parsed.success ? await subject(parsed.data.id) : null;
   if (!parsed.success || !place) return NextResponse.json({ ok: false }, { status: 400 });
   const { name, email, message, locale } = parsed.data;
 
@@ -50,8 +62,8 @@ export async function POST(req: Request) {
     attachments.push(a);
   }
 
-  const url = `${SITE}${placePath(place)}`;
-  const content = [`[Chủ quán ${place.name}] ${url}`, "", message, ...(files.length ? ["", `(${files.length} tệp đính kèm trong email gửi quản trị viên)`] : [])].join("\n");
+  const url = `${SITE}${place.path}`;
+  const content = [`[${place.who} ${place.name}] ${url}`, "", message, ...(files.length ? ["", `(${files.length} tệp đính kèm trong email gửi quản trị viên)`] : [])].join("\n");
   await prisma.supportThread.create({
     data: { guestToken: newGuestToken(), guestName: name, guestEmail: email, locale, aiPaused: true, messages: { create: { fromAdmin: false, content } } },
   });
@@ -61,15 +73,15 @@ export async function POST(req: Request) {
     admins.map((a) =>
       sendMail({
         to: a.email,
-        subject: `Chủ quán gửi thông tin: ${place.name}`,
+        subject: `${place.who} gửi thông tin: ${place.name}`,
         replyTo: email,
         attachments,
         html: emailLayout({
           locale: "vi",
           preheader: `${name}: ${message.slice(0, 90)}`,
           brand: null,
-          hero: { eyebrow: "Nhà hàng châu Á", title: place.name, tone: "gold", badge: "🍜" },
-          body: [para(`<strong>${esc(name)}</strong> (${esc(email)}) nói mình là chủ quán. Hãy kiểm tra trước khi sửa trang.`), quote(esc(message).replace(/\n/g, "<br>")), button(url, "Mở trang của quán")].join(""),
+          hero: { eyebrow: place.eyebrow, title: place.name, tone: "gold", badge: place.badge },
+          body: [para(`<strong>${esc(name)}</strong> (${esc(email)}) nói mình là chủ. Hãy kiểm tra trước khi sửa trang.`), quote(esc(message).replace(/\n/g, "<br>")), button(url, "Mở trang")].join(""),
         }),
       }),
     ),

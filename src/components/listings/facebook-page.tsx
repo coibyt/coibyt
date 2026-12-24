@@ -28,6 +28,13 @@ const FOOD: Partial<Record<keyof typeof S, { show: string; loading: string }>> =
   fi: { show: "Näytä ravintolan Facebook-sivu", loading: "Ladataan ravintolan sivua…" },
 };
 
+/** For a grocery store (id "shop-…"). */
+const SHOP: typeof FOOD = {
+  vi: { show: "Xem trang Facebook của cửa hàng", loading: "Đang tải trang của cửa hàng…" },
+  en: { show: "Show the store's Facebook page", loading: "Loading the store's page…" },
+  fi: { show: "Näytä kaupan Facebook-sivu", loading: "Ladataan kaupan sivua…" },
+};
+
 const LOADING = { vi: "Đang tải trang của tiệm…", en: "Loading the salon's page…", fi: "Ladataan salongin sivua…", de: "Seite des Salons wird geladen…", pl: "Wczytywanie strony salonu…", cs: "Načítání stránky salonu…" } as const;
 
 export function FacebookPage({ id, name, href, compact, headerOnly, embed, lang }: { id: string; name: string; href: string; compact?: boolean; headerOnly?: boolean; embed?: { app: "tiktok" | "instagram" | "website"; src: string }; lang: keyof typeof S }) {
@@ -62,7 +69,7 @@ export function FacebookPage({ id, name, href, compact, headerOnly, embed, lang 
   const site = embed?.app === "website";
   const app = embed ? { tiktok: "TikTok", instagram: "Instagram", website: "Website" }[embed.app] : "Facebook";
   const named = (text: string) => text.replaceAll("Facebook", app);
-  const food = id.startsWith("food-") ? FOOD[lang] : undefined;
+  const food = id.startsWith("food-") ? FOOD[lang] : id.startsWith("shop-") ? SHOP[lang] : undefined;
   const text = site ? SITE[lang] : { ...S[lang], ...(food ? { show: food.show } : {}) };
 
   return (

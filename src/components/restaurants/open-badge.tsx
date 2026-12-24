@@ -16,12 +16,12 @@ export function useNow() {
   return now;
 }
 
-export function OpenBadge({ place, now, lang, light = false }: { place: Pick<Place, "hours" | "special">; now: Date | null; lang: Lang; light?: boolean }) {
+export function OpenBadge({ place, now, lang, light = false, holiday }: { place: Pick<Place, "hours" | "special">; now: Date | null; lang: Lang; light?: boolean; holiday?: string }) {
   const t = FOOD[lang];
   if (!now) return <span className="block h-5" />;
   const s = openState(place, now);
   const text =
-    s.state === "open" ? t.open(s.until) : s.state === "holiday" ? t.holiday : s.state === "unknown" ? t.unknown : s.at ? (s.day == null ? t.opens(s.at) : t.opensDay(DAYS_SHORT[lang][s.day], s.at)) : t.closed;
+    s.state === "open" ? t.open(s.until) : s.state === "holiday" ? (holiday ?? t.holiday) : s.state === "unknown" ? t.unknown : s.at ? (s.day == null ? t.opens(s.at) : t.opensDay(DAYS_SHORT[lang][s.day], s.at)) : t.closed;
   const dot = s.state === "open" ? "bg-emerald-500" : s.state === "holiday" ? "bg-[#c79a3f]" : "bg-ink-300";
   const color = light ? "text-white" : s.state === "open" ? "text-emerald-700" : s.state === "holiday" ? "text-[#7a5c22]" : "text-ink-500";
   return (
@@ -31,6 +31,6 @@ export function OpenBadge({ place, now, lang, light = false }: { place: Pick<Pla
     </span>
   );
 }
-export function LiveOpenBadge(props: { place: Pick<Place, "hours" | "special">; lang: Lang; light?: boolean }) {
+export function LiveOpenBadge(props: { place: Pick<Place, "hours" | "special">; lang: Lang; light?: boolean; holiday?: string }) {
   return <OpenBadge {...props} now={useNow()} />;
 }

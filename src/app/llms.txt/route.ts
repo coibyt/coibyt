@@ -5,6 +5,8 @@ import { CONTRACT_TEXT, FORMS_PATHS, TRADES, TRADE_TEXT, contractPath } from "@/
 import { count, loadPlaces } from "@/lib/restaurants/data";
 import { COUNTRIES, cityName } from "@/lib/restaurants/names";
 import { BASE as FOOD_PATH, BUFFET, hasBuffet } from "@/lib/restaurants/types";
+import { MIN_CITY, loadStores } from "@/lib/groceries/data";
+import { SHOP_BASE } from "@/lib/groceries/types";
 import { wikiLlmsLines } from "@/lib/wiki/sitemap";
 
 // Lists the live salons, so it is built per request (and cached for an hour).
@@ -23,6 +25,7 @@ export async function GET() {
     .catch(() => []);
 
   const food = await loadPlaces();
+  const shops = await loadStores();
   const lines = [
     "# VaraaAi",
     "",
@@ -45,6 +48,10 @@ export async function GET() {
     `- [Asian buffets in Finland](${SITE}/en${BUFFET}): ${food.filter(hasBuffet).length} restaurants with a buffet; lunch buffet prices and times from their own websites, by town`,
     ...count(food.flatMap((p) => p.countries)).filter(([c, n]) => c !== "asian" && n >= 3).map(([c, n]) => `- [${COUNTRIES[c].adj.en} restaurants in Finland](${SITE}/en${FOOD_PATH}/${c}): ${n}`),
     ...count(food.map((p) => p.city)).slice(0, 12).map(([c, n]) => `- [Asian restaurants in ${cityName(c)}](${SITE}/en${FOOD_PATH}/${c}): ${n}`),
+    "",
+    "## Asian grocery stores in Finland",
+    `- [Asian grocery stores in Finland](${SITE}/en${SHOP_BASE}): ${shops.length} stores with address, opening hours, countries of origin, what they sell (fresh herbs, fish sauce, rice, rice noodles, frozen food, seafood, spices, home goods) and delivery where a source says so. Data from OpenStreetMap, the company register and the stores' own pages; each page says when it was checked`,
+    ...count(shops.map((p) => p.city)).filter(([, n]) => n >= MIN_CITY).map(([c, n]) => `- [Asian grocery stores in ${cityName(c)}](${SITE}/en${SHOP_BASE}/${c}): ${n}`),
     "",
     "## For salon owners",
     `- [VaraaAi for salons](${SITE}/en/business): every feature, how to start, and frequently asked questions`,

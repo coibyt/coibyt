@@ -35,6 +35,11 @@ export default async function AdminLayout({
       badge: await prisma.listingReview.count({ where: { flaggedAt: { not: null } } }),
     },
     {
+      href: "/admin/grocery-tips",
+      label: locale === "vi" ? "Siêu thị châu Á: tin khách góp" : locale === "fi" ? "Aasialaiset ruokakaupat: vinkit" : "Asian groceries: visitors' tips",
+      badge: await prisma.listingReview.count({ where: { listingId: { startsWith: "shoptip:" }, status: "PENDING" } }),
+    },
+    {
       href: "/admin/listing-reports",
       label: locale === "vi" ? "Báo tiệm đóng cửa" : locale === "fi" ? "Ilmoitukset suljetuista" : "Closed-salon reports",
       badge: (await prisma.listingReport.groupBy({ by: ["listingId"], where: { handledAt: null } })).length,

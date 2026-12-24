@@ -9,6 +9,8 @@ import { KITCHEN } from "@/lib/restaurants/countries";
 import { COUNTRIES, cityName, inCity } from "@/lib/restaurants/names";
 import { FOOD } from "@/lib/restaurants/strings";
 import { BASE, BUFFET, euro, fmtDay, hasBuffet, placePath, type Lang, type Place } from "@/lib/restaurants/types";
+import { SHOP } from "@/lib/groceries/strings";
+import { SHOP_BASE } from "@/lib/groceries/types";
 import { jsonLd, localizedUrl } from "@/lib/seo";
 
 export interface Scope {
@@ -189,6 +191,11 @@ export async function RestaurantListPage({ scope, lang }: { scope: Scope; lang: 
             </div>
           </section>
         )}
+        <p>
+          <Link href={SHOP_BASE} className={linkRow}>
+            {SHOP[lang].nav} <span aria-hidden className="text-[#b08a3e]">→</span>
+          </Link>
+        </p>
         <p className="text-sm text-ink-500">
           {t.checkedOn(fmtDay(OSM_DAY, lang)).split(",")[0]}. <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener" className="underline underline-offset-4">{t.osm}</a>
         </p>

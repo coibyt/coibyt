@@ -3,15 +3,16 @@
 import { useRef, useState } from "react";
 import { FileText, Loader2, Paperclip, X } from "lucide-react";
 import { shrinkPhoto } from "@/lib/shrink-photo";
-import { FOOD } from "@/lib/restaurants/strings";
+import { FOOD, type FoodStrings } from "@/lib/restaurants/strings";
 import type { Lang } from "@/lib/restaurants/types";
 
 const MAX = 5;
 const input = "mt-1 w-full rounded-2xl border border-ink-200 bg-white px-4 py-3 text-base text-ink-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#b08a3e]";
 
-/** "I'm the owner": corrections, pictures and the menu, sent to the VaraaAi team. */
-export function OwnerForm({ id, name, lang }: { id: string; name: string; lang: Lang }) {
-  const t = FOOD[lang].form;
+/** "I'm the owner": corrections, pictures and the menu, sent to the VaraaAi team. A grocery store
+ * (/asian-groceries) has the id "shop:<id>" and its own `text` and `button`. */
+export function OwnerForm({ id, name, lang, text, button }: { id: string; name: string; lang: Lang; text?: FoodStrings["form"]; button?: string }) {
+  const t = text ?? FOOD[lang].form;
   const dialog = useRef<HTMLDialogElement>(null);
   const [files, setFiles] = useState<{ blob: Blob; label: string }[]>([]);
   const [busy, setBusy] = useState(false);
@@ -54,7 +55,7 @@ export function OwnerForm({ id, name, lang }: { id: string; name: string; lang: 
   return (
     <>
       <button type="button" onClick={() => dialog.current?.showModal()} className="mt-5 inline-flex min-h-[48px] items-center rounded-full bg-[#e8d3a6] px-6 text-sm font-bold text-primary-900 hover:bg-[#f0dfba]">
-        {FOOD[lang].ownerButton}
+        {button ?? FOOD[lang].ownerButton}
       </button>
       <dialog ref={dialog} aria-labelledby="owner-form-title" className="m-auto max-h-[92dvh] w-[calc(100%-2rem)] max-w-lg overflow-y-auto rounded-3xl border border-[#e7d9b8] bg-white p-0 text-left text-ink-900 shadow-2xl backdrop:bg-black/50">
         <form onSubmit={send} className="p-6 sm:p-7">
