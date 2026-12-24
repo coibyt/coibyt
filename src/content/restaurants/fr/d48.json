@@ -1,0 +1,6 @@
+[
+{"id":"fr-dragon-d-asie-mende","slug":"dragon-d-asie","city":"mende","name":"Dragon d'Asie","countries":["asian"],"lat":44.51774,"lng":3.50003,"osm":"n10807976652"},
+{"id":"fr-le-bangkok-meyrueis","slug":"le-bangkok","city":"meyrueis","name":"Le Bangkok","countries":["thailand"],"lat":44.17877,"lng":3.42968,"osm":"n13884669491","takeaway":true},
+{"id":"fr-pizza-carnot-marvejols","slug":"pizza-carnot","city":"marvejols","name":"Pizza carnot","countries":["japan"],"lat":44.55506,"lng":3.29164,"osm":"n5679905046","address":"8 Boulevard Saint-Dominique, 48100 Marvejols","tags":["sushi"],"takeaway":true},
+{"id":"fr-taj-mahal-mende-mende","slug":"taj-mahal-mende","city":"mende","name":"Taj Mahal Mende","countries":["india"],"lat":44.51693,"lng":3.49959,"osm":"w1442680188","address":"1 Rue Saint-Privat, Mende"}
+]

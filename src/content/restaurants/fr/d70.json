@@ -1,0 +1,10 @@
+[
+{"id":"fr-au-dragon-de-jade-lure","slug":"au-dragon-de-jade","city":"lure","name":"Au Dragon de Jade","countries":["asian"],"lat":47.68286,"lng":6.49785,"osm":"n1590419236","wheelchair":true},
+{"id":"fr-gourmet-wok-gray","slug":"gourmet-wok","city":"gray","name":"Gourmet Wok","countries":["china"],"lat":47.43467,"lng":5.60156,"osm":"n7797452715"},
+{"id":"fr-l-asia-luxeuil-les-bains","slug":"l-asia","city":"luxeuil-les-bains","name":"L'Asia","countries":["china","vietnam"],"lat":47.81885,"lng":6.3799,"osm":"n7077979504","phone":"+33 3 84 28 23 81","hours":["","","12:00-13:30,19:00-21:30","12:00-13:30,19:00-21:30","12:00-13:30,19:00-21:30","12:00-13:30,19:00-21:30","12:00-13:30,19:00-21:30"],"hoursFrom":"osm"},
+{"id":"fr-le-hong-kong-vesoul","slug":"le-hong-kong","city":"vesoul","name":"Le Hong-Kong","countries":["china"],"lat":47.6157,"lng":6.15297,"osm":"n7411826329"},
+{"id":"fr-oka-sushi-vesoul","slug":"oka-sushi","city":"vesoul","name":"Oka sushi","countries":["japan"],"lat":47.63023,"lng":6.14027,"osm":"w114032619","hours":["18:00-21:00","12:00-14:00,18:30-22:00","12:00-14:00,18:30-22:00","12:00-14:00,18:30-22:00","12:00-14:00,18:30-22:00","12:00-14:00,18:30-22:00","12:00-14:00,18:30-22:00"],"hoursFrom":"osm","tags":["sushi"]},
+{"id":"fr-panda-lure","slug":"panda","city":"lure","name":"Panda","countries":["asian"],"lat":47.67144,"lng":6.51194,"osm":"n7285613169"},
+{"id":"fr-planet-wok-hericourt","slug":"planet-wok","city":"hericourt","name":"Planet Wok","countries":["china","japan"],"lat":47.58221,"lng":6.77348,"osm":"n5892887767","phone":"+33 3 84 26 04 40","address":"1 Rue Salamon, 70400 Héricourt","tags":["sushi","vegetarian"]},
+{"id":"fr-royal-exquise-vesoul","slug":"royal-exquise","city":"vesoul","name":"Royal Exquise","countries":["china"],"lat":47.63964,"lng":6.14634,"osm":"n12193072328","phone":"+33 3 84 74 38 79","hours":["11:45-14:30,18:45-22:30","11:45-14:30,18:45-22:30","11:45-14:30,18:45-22:30","11:45-14:30,18:45-22:30","11:45-14:30,18:45-22:30","11:45-14:30,18:45-22:30","11:45-14:30,18:45-22:30"],"hoursFrom":"osm","takeaway":true}
+]
