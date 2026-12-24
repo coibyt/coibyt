@@ -434,7 +434,7 @@
       },
       {
         "service": "nail-salons",
-        "label": "Biab overlay",
+        "label": "BIAB overlay",
         "amount": 65,
         "from": false
       }
@@ -790,13 +790,13 @@
     "prices": [
       {
         "service": "nail-salons",
-        "label": "Sns overlay",
+        "label": "SNS overlay",
         "amount": 55,
         "from": false
       },
       {
         "service": "nail-salons",
-        "label": "Sns extension",
+        "label": "SNS extension",
         "amount": 65,
         "from": false
       },
@@ -2275,13 +2275,13 @@
     "prices": [
       {
         "service": "nail-salons",
-        "label": "Full set sns nails extensions",
+        "label": "Full set SNS nails extensions",
         "amount": 55,
         "from": false
       },
       {
         "service": "nail-salons",
-        "label": "Full set sns on Natural nails",
+        "label": "Full set SNS on Natural nails",
         "amount": 45,
         "from": false
       },
@@ -4337,13 +4337,13 @@
     "prices": [
       {
         "service": "nail-salons",
-        "label": "Dipping (sns) on real nails",
+        "label": "Dipping (SNS) on real nails",
         "amount": 60,
         "from": false
       },
       {
         "service": "nail-salons",
-        "label": "Dipping (sns) fullset extensions",
+        "label": "Dipping (SNS) fullset extensions",
         "amount": 70,
         "from": false
       }
