@@ -105,7 +105,7 @@ const shared = {
     { id: "prices", stage: "money", before: 60, title: t("Lập bảng giá dịch vụ", "Draw up your price list", "Laadi hinnasto"), how: t("Lấy số khách cần mỗi ngày trong bảng tính, thử vài mức giá rồi chọn mức tiệm làm nổi.", "Take the daily customers from the calculator, try a few prices and choose one the salon can live on.", "Katso laskurista tarvittava asiakasmäärä, kokeile eri hintoja ja valitse taso, jolla salonki pärjää."), docs: ["cost", "wPrice"] },
   ],
   prepare: [
-    { id: "supplies", stage: "prepare", before: 35, title: t("Đặt vật tư theo số ghế", "Order supplies for your chairs", "Tilaa tarvikkeet tuolien mukaan"), how: t("Dùng danh sách gợi ý bên dưới. Mua ít màu bán chạy trước, để tiền cho đèn, máy và sơn nền loại tốt.", "Use the list below. Start with a few popular colours and put the money into good lamps, drills and base coats.", "Käytä alla olevaa listaa. Aloita muutamalla suositulla värillä ja panosta hyviin lamppuihin, poriin ja aluslakkoihin."), docs: ["suppliers", "stock", "wStock"] },
+    { id: "supplies", stage: "prepare", before: 35, title: t("Đặt vật tư theo số ghế", "Order supplies for your chairs", "Tilaa tarvikkeet tuolien mukaan"), how: t("Dùng danh sách gợi ý bên dưới. Mua màu bán chạy trước, đừng ôm màu lạ, để tiền cho đèn, máy và sơn nền loại tốt.", "Use the list below. Start with the popular colours and put the money into good lamps, drills and base coats.", "Käytä alla olevaa listaa. Aloita suosituista väreistä ja panosta hyviin lamppuihin, poriin ja aluslakkoihin."), docs: ["suppliers", "stock", "wStock"] },
     { id: "hygiene", stage: "prepare", before: 21, title: t("Viết quy trình khử khuẩn", "Write down how you disinfect", "Kirjaa desinfiointi ylös"), how: t("Ghi từng bước rửa, ngâm hoặc hấp, cất dụng cụ. Treo ở chỗ rửa và ghi sổ mỗi ngày.", "List each step: wash, soak or sterilise, store. Put it up by the sink and keep a daily log.", "Listaa vaiheet: pesu, liotus tai sterilointi, säilytys. Kiinnitä ohje altaan viereen ja pidä päivittäistä kirjaa."), docs: ["disinfection", "wTools"] },
     { id: "clientCard", stage: "prepare", before: 14, title: t("In phiếu khách và phiếu dặn dò", "Print client cards and aftercare sheets", "Tulosta asiakaskortit ja hoito-ohjeet"), how: t("Phiếu hỏi về dị ứng và bệnh móng trước khi làm. Cất phiếu ở nơi người khác không đọc được.", "The card asks about allergies and nail conditions before you start. Keep cards where others can't read them.", "Kortti kysyy allergioista ja kynsisairauksista ennen hoitoa. Säilytä kortit muiden ulottumattomissa."), docs: ["forms"] },
     { id: "hire", stage: "prepare", before: 40, when: "staff", title: t("Tìm thợ và cho làm thử", "Find technicians and do a trial", "Etsi tekijät ja tee koetyö"), how: t("Quyết định trả lương, ăn chia hay cho thuê ghế trước khi đăng tin, vì mỗi cách có nghĩa vụ khác nhau.", "Decide between wages, commission and chair rental before you advertise: each brings different duties.", "Päätä palkasta, provisiosta tai tuolivuokrasta ennen ilmoitusta: jokaisella on omat velvoitteensa."), docs: ["wAd", "market", "wPay"] },
@@ -193,8 +193,13 @@ export interface Supply { id: string; name: T; qty: (seats: number) => number; u
 const pcs = t("cái", "pcs", "kpl"), sets = t("bộ", "sets", "sarjaa"), bottles = t("chai", "bottles", "pulloa"), boxes = t("hộp", "boxes", "rasiaa");
 export const SUPPLIES: { title: T; items: Supply[] }[] = [
   { title: t("Bàn ghế, máy", "Furniture and machines", "Kalusteet ja laitteet"), items: [
-    { id: "s-table", name: t("Bàn nail có đèn bàn", "Nail desk with lamp", "Kynsipöytä ja valaisin"), qty: (n) => n, unit: pcs },
+    { id: "s-table", name: t("Bàn làm móng", "Nail desk", "Kynsipöytä"), qty: (n) => n, unit: pcs },
     { id: "s-chairs", name: t("Ghế khách và ghế thợ", "Client and technician chairs", "Asiakas- ja työtuolit"), qty: (n) => n * 2, unit: pcs },
+    { id: "s-pedi", name: t("Ghế làm móng chân có bồn ngâm", "Pedicure chair with foot bath", "Jalkahoitotuoli ja jalka-allas"), qty: (n) => Math.max(1, Math.round(n / 2)), unit: pcs },
+    { id: "s-shelf", name: t("Kệ sơn gel, tủ vật tư", "Polish shelf, supply cabinet", "Lakkahylly, tarvikekaappi"), qty: () => 1, unit: t("bộ", "set", "sarja") },
+    { id: "s-counter", name: t("Quầy thu ngân, gương", "Front desk, mirror", "Kassatiski, peili"), qty: () => 1, unit: t("bộ", "set", "sarja") },
+    { id: "s-sign", name: t("Bảng hiệu mặt tiền", "Shop sign", "Kyltti"), qty: () => 1, unit: t("cái", "pc", "kpl") },
+    { id: "s-light", name: t("Đèn sáng cho mỗi bàn làm", "Bright light over each desk", "Kirkas valo joka työpisteelle"), qty: (n) => n, unit: pcs },
     { id: "s-lamp", name: t("Đèn hơ gel (thêm 1 cái dự phòng)", "Gel lamp (one spare)", "Geelilamppu (yksi varalla)"), qty: (n) => n + 1, unit: pcs },
     { id: "s-drill", name: t("Máy mài", "Nail drill", "Kynsipora"), qty: (n) => n, unit: pcs },
     { id: "s-dust", name: t("Máy hút bụi móng", "Dust extractor", "Pölynimuri"), qty: (n) => n, unit: pcs },
@@ -202,7 +207,7 @@ export const SUPPLIES: { title: T; items: Supply[] }[] = [
   ] },
   { title: t("Sơn và dụng cụ", "Polish and tools", "Lakat ja välineet"), items: [
     { id: "s-base", name: t("Sơn nền, sơn phủ loại tốt", "Good base and top coats", "Laadukkaat alus- ja päällyslakat"), qty: (n) => n * 2, unit: bottles },
-    { id: "s-colour", name: t("Màu bán chạy (mua thêm sau)", "Popular colours (add more later)", "Suositut värit (lisää myöhemmin)"), qty: (n) => 24 + n * 4, unit: bottles },
+    { id: "s-colour", name: t("Màu bán chạy: nude, thạch, đỏ, trắng, đen", "Popular colours: nude, jelly, red, white, black", "Suositut värit: nude, jelly, puna, valko, musta"), qty: (n) => 80 + n * 8, unit: bottles },
     { id: "s-tools", name: t("Bộ kềm, sủi, đầu mài để thay sau mỗi khách", "Nipper, pusher and drill bit sets to change after each client", "Pihti-, työnnin- ja teräsarjat vaihdettavaksi joka asiakkaan jälkeen"), qty: (n) => n * 4, unit: sets },
     { id: "s-files", name: t("Dũa dùng một lần", "Single-use files", "Kertakäyttöviilat"), qty: (n) => n * 100, unit: pcs },
   ] },

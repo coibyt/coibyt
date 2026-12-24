@@ -3,9 +3,10 @@
 import { useEffect, useMemo, useState } from "react";
 import { AlertTriangle, ArrowRight, BookOpen, Calculator, CalendarPlus, Check, ChevronDown, Download, FileText, Minus, Plus, Printer } from "lucide-react";
 import { Link } from "@/i18n/navigation";
-import { CURRENCY, EXAMPLE, FIELDS, calculate, type Inputs } from "@/lib/toolkit/calc";
+import { CURRENCY, EXAMPLE, calculate, restore, type Inputs } from "@/lib/toolkit/calc";
 import type { ToolkitLang } from "@/lib/toolkit/paths";
 import { DOCS, DUTIES, PLAN_COUNTRIES, PLAN_SOURCES, STAGES, SUPPLIES, TASKS, VN_BUDGET, VN_RESERVE, isPlanCountry, type DocKey, type Duty, type PlanCountry, type PlanTask, type SourceKey, type Stage, type When } from "@/lib/toolkit/plan";
+import { COST_EXTRA } from "@/lib/toolkit/cost-items";
 import { addDays, deadlines, isDay, toIcs, today, type CalendarItem, type Day } from "@/lib/toolkit/plan-dates";
 import { LEAVING, leaveDue, type LeaveStep } from "@/lib/toolkit/plan-leaving";
 import { PLAN_TEXT } from "@/lib/toolkit/plan-strings";
@@ -35,7 +36,7 @@ export function OpeningPlan({ lang }: { lang: ToolkitLang }) {
   function readCost(co: PlanCountry): Inputs {
     try {
       const kept = JSON.parse(localStorage.getItem(COST_KEY(co)) ?? "null") as Partial<Inputs> | null;
-      if (kept) return Object.fromEntries(FIELDS.map((f) => [f, typeof kept[f] === "number" ? kept[f] : EXAMPLE[co][f]])) as Inputs;
+      if (kept) return restore(kept, co);
     } catch {}
     return EXAMPLE[co];
   }
@@ -284,7 +285,7 @@ export function OpeningPlan({ lang }: { lang: ToolkitLang }) {
         <p className="text-sm text-white/75">{x.total}</p>
         <p className="mt-1 break-words font-serif text-4xl font-bold tabular-nums">{money(r.capital)}</p>
         <dl className="mt-4 space-y-2 border-t border-white/15 pt-4 text-sm">
-          {([[x.oneOff, money(r.oneOff)], [x.reserveOf(cost.reserve), money(r.reserve)], [x.ownPay, money(cost.ownPay)], ...(r.clientsDay !== null ? [[x.clients, num(r.clientsDay)]] : [])] as [string, string][]).map(([k, v]) => (
+          {([[x.oneOff, money(r.oneOff)], [x.reserveOf(cost.reserve), money(r.reserve)], [x.ownPay, money(cost.ownPay)], ...(r.clientsDay !== null ? [[x.clients, num(r.clientsDay)]] : []), ...(cost.cash > 0 ? [[COST_EXTRA[lang].have, money(cost.cash)], [cost.cash < r.capital ? COST_EXTRA[lang].short : COST_EXTRA[lang].spare, money(Math.abs(cost.cash - r.capital))]] : [])] as [string, string][]).map(([k, v]) => (
             <div key={k} className="flex justify-between gap-4"><dt className="text-white/75">{k}</dt><dd className="shrink-0 font-bold tabular-nums">{v}</dd></div>
           ))}
         </dl>
