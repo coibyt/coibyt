@@ -12,6 +12,7 @@ export interface PlanText {
   rent: string; rentNote: (deposit: string, capital: string) => string; shopping: (n: number) => string; shoppingNote: string;
   habits: string; every: Record<"day" | "week" | "pay" | "month", string>; calendar: string; calendarNote: string; everyMonth: string; then: string; openingDay: string;
   keep: string; keepBody: string; print: string; ics: string; disclaimer: string;
+  leaving: { title: string; lead: string; last: string; rental: string; reset: string; before: string; onLast: string; days: (n: number) => string; work: (n: number) => string; asked: string; soon: string };
 }
 
 export const PLAN_TEXT: Record<ToolkitLang, PlanText> = {
@@ -32,6 +33,7 @@ export const PLAN_TEXT: Record<ToolkitLang, PlanText> = {
     shopping: (n) => `Danh sách mua cho ${n} ghế`, shoppingNote: "Số lượng gợi ý để bắt đầu. Đổi số ghế ở đầu trang thì danh sách tự tính lại.",
     habits: "Việc làm đều", every: { day: "Mỗi ngày", week: "Mỗi tuần", pay: "Mỗi lần trả lương", month: "Mỗi tháng" }, calendar: "Lịch thuế và báo cáo năm đầu", calendarNote: "Tính từ ngày khai trương của bạn. Hạn rơi vào cuối tuần hay ngày lễ có thể được dời, hãy xem lại với cơ quan thuế.", everyMonth: "Sau đó mỗi tháng một lần", then: "Sau đó:", openingDay: "Khai trương tiệm",
     keep: "Giữ hồ sơ bên mình", keepBody: "In ra hoặc lưu PDF để mang theo khi gặp chủ nhà, kế toán. Tệp lịch nhắc bạn trước mỗi hạn một tuần. Mọi thứ bạn nhập chỉ lưu trên máy này.", print: "In hoặc lưu PDF", ics: "Thêm hạn vào lịch",
+    leaving: { title: "Khi thợ nghỉ việc", lead: "Dùng khi thợ xin nghỉ hoặc bạn cho thợ nghỉ. Nhập ngày làm cuối để biết hạn từng việc.", last: "Ngày làm cuối của thợ", rental: "Người thuê ghế không phải là nhân viên: làm theo điều khoản chấm dứt trong hợp đồng thuê ghế.", reset: "Xóa để dùng cho thợ khác", before: "Trước ngày làm cuối", onLast: "Đúng ngày làm cuối", days: (n) => `Trong ${n} ngày sau ngày làm cuối`, work: (n) => `Trong ${n} ngày làm việc sau ngày làm cuối`, asked: "Khi thợ yêu cầu", soon: "Ngay khi thợ nghỉ" },
     disclaimer: "Thông tin để tham khảo, không thay cho tư vấn thuế hay luật. Quy định thay đổi thường xuyên, hãy hỏi kế toán hoặc cơ quan quản lý trước khi quyết định.",
   },
   en: {
@@ -51,6 +53,7 @@ export const PLAN_TEXT: Record<ToolkitLang, PlanText> = {
     shopping: (n) => `Shopping list for ${n} ${n === 1 ? "chair" : "chairs"}`, shoppingNote: "Suggested starting quantities. Change the number of chairs at the top and the list follows.",
     habits: "Routines", every: { day: "Every day", week: "Every week", pay: "Every payday", month: "Every month" }, calendar: "First-year tax and reporting dates", calendarNote: "Counted from your opening day. A deadline on a weekend or holiday may move, so check with the tax office.", everyMonth: "Then once a month", then: "Then:", openingDay: "Salon opening day",
     keep: "Keep your file at hand", keepBody: "Print it or save a PDF to take to your landlord or accountant. The calendar file reminds you a week before each date. What you enter stays on this device.", print: "Print or save PDF", ics: "Add dates to calendar",
+    leaving: { title: "When a technician leaves", lead: "Use this when someone resigns or you end the job. Enter the last day to see each deadline.", last: "The technician's last day", rental: "Someone renting a chair is not staff: follow the ending terms in the chair rental contract.", reset: "Clear for the next person", before: "Before the last day", onLast: "On the last day", days: (n) => `Within ${n} days of the last day`, work: (n) => `Within ${n} working days of the last day`, asked: "When the worker asks", soon: "As soon as they leave" },
     disclaimer: "For information only, not tax or legal advice. Rules change often, so ask an accountant or the authority before you decide.",
   },
   fi: {
@@ -70,6 +73,7 @@ export const PLAN_TEXT: Record<ToolkitLang, PlanText> = {
     shopping: (n) => `Ostoslista: ${n} ${n === 1 ? "tuoli" : "tuolia"}`, shoppingNote: "Suositeltu aloitusmäärä. Muuta tuolien määrää sivun alussa, niin lista päivittyy.",
     habits: "Rutiinit", every: { day: "Joka päivä", week: "Joka viikko", pay: "Joka palkanmaksussa", month: "Joka kuukausi" }, calendar: "Ensimmäisen vuoden vero- ja ilmoituspäivät", calendarNote: "Laskettu avajaispäivästäsi. Viikonloppuun tai pyhään osuva määräpäivä voi siirtyä, joten tarkista verottajalta.", everyMonth: "Sen jälkeen kerran kuukaudessa", then: "Sen jälkeen:", openingDay: "Salongin avajaiset",
     keep: "Pidä kansio mukana", keepBody: "Tulosta tai tallenna PDF vuokranantajaa ja kirjanpitäjää varten. Kalenteritiedosto muistuttaa viikkoa ennen. Syöttämäsi tiedot jäävät tälle laitteelle.", print: "Tulosta tai tallenna PDF", ics: "Lisää päivät kalenteriin",
+    leaving: { title: "Kun työntekijä lähtee", lead: "Käytä, kun työntekijä irtisanoutuu tai sinä päätät työsuhteen. Syötä viimeinen päivä, niin näet määräajat.", last: "Työntekijän viimeinen päivä", rental: "Tuolin vuokraaja ei ole työntekijä: noudata tuolivuokrasopimuksen päättämisehtoja.", reset: "Tyhjennä seuraavaa varten", before: "Ennen viimeistä päivää", onLast: "Viimeisenä päivänä", days: (n) => `${n} päivän kuluessa viimeisestä päivästä`, work: (n) => `${n} työpäivän kuluessa viimeisestä päivästä`, asked: "Työntekijän pyynnöstä", soon: "Heti työn päätyttyä" },
     disclaimer: "Tiedoksi, ei vero- tai lakineuvontaa. Säännöt muuttuvat usein, joten kysy kirjanpitäjältä tai viranomaiselta ennen päätöstä.",
   },
 };

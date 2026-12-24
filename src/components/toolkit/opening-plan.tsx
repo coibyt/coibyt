@@ -7,6 +7,7 @@ import { CURRENCY, EXAMPLE, FIELDS, calculate, type Inputs } from "@/lib/toolkit
 import type { ToolkitLang } from "@/lib/toolkit/paths";
 import { DOCS, DUTIES, PLAN_COUNTRIES, PLAN_SOURCES, STAGES, SUPPLIES, TASKS, VN_BUDGET, VN_RESERVE, isPlanCountry, type DocKey, type Duty, type PlanCountry, type PlanTask, type SourceKey, type Stage, type When } from "@/lib/toolkit/plan";
 import { addDays, deadlines, isDay, toIcs, today, type CalendarItem, type Day } from "@/lib/toolkit/plan-dates";
+import { LEAVING, leaveDue, type LeaveStep } from "@/lib/toolkit/plan-leaving";
 import { PLAN_TEXT } from "@/lib/toolkit/plan-strings";
 
 // Same serif as the wiki. Not imported from wiki/parts: that would ship every lesson and article to the browser.
@@ -18,14 +19,14 @@ const COST_KEY = (c: PlanCountry) => `varaaai-opening-cost-${c}`;
 /** Yearly sales above which VAT (FI) or tax and e-invoices (VN) begin. */
 const LIMIT: Record<PlanCountry, number> = { VN: 1_000_000_000, FI: 20_000 };
 
-interface Saved { country: PlanCountry; date: Day | null; staff: boolean; company: boolean; big: boolean | null; done: string[] }
+interface Saved { country: PlanCountry; date: Day | null; staff: boolean; company: boolean; big: boolean | null; done: string[]; lastDay: Day | null }
 
 const round = (on: boolean) => `min-h-12 rounded-xl px-3 text-[15px] font-bold ring-1 transition ${on ? "bg-primary-500 text-white ring-primary-500" : "bg-white text-ink-700 ring-ink-100 hover:ring-primary-300"}`;
 
 export function OpeningPlan({ lang }: { lang: ToolkitLang }) {
   const x = PLAN_TEXT[lang];
   const tag = lang === "vi" ? "vi-VN" : lang === "fi" ? "fi-FI" : "en-GB";
-  const [p, setP] = useState<Saved>({ country: lang === "fi" ? "FI" : "VN", date: null, staff: true, company: false, big: null, done: [] });
+  const [p, setP] = useState<Saved>({ country: lang === "fi" ? "FI" : "VN", date: null, staff: true, company: false, big: null, done: [], lastDay: null });
   const [cost, setCost] = useState<Inputs>(EXAMPLE[p.country]);
   const [now, setNow] = useState<Day | null>(null);
   const [open, setOpen] = useState<string[]>([]);
@@ -49,6 +50,7 @@ export function OpeningPlan({ lang }: { lang: ToolkitLang }) {
         if (typeof kept.staff === "boolean") next.staff = kept.staff;
         if (typeof kept.company === "boolean") next.company = kept.company;
         if (typeof kept.big === "boolean") next.big = kept.big;
+        if (isDay(kept.lastDay)) next.lastDay = kept.lastDay;
         if (Array.isArray(kept.done)) next.done = kept.done.filter((d) => typeof d === "string");
       }
     } catch {}
@@ -109,6 +111,12 @@ export function OpeningPlan({ lang }: { lang: ToolkitLang }) {
     for (const { d, days } of dated) {
       if (d.rule.k === "monthly") items.push({ uid: `${c}-${d.id}`, date: days[0], title: d.title[lang], note: d.how[lang], repeat: { day: d.rule.day, count: 12 } });
       else days.forEach((day, i) => items.push({ uid: `${c}-${d.id}-${i}`, date: day, title: d.title[lang], note: d.how[lang] }));
+    }
+    if (p.staff && p.lastDay) {
+      for (const s of LEAVING[c]) {
+        const due = leaveDue(s.when, p.lastDay);
+        if (due && !isDone(s.id)) items.push({ uid: `${c}-${s.id}-${p.lastDay}`, date: due, title: s.title[lang], note: s.how[lang] });
+      }
     }
     const url = URL.createObjectURL(new Blob([toIcs(items, new Date())], { type: "text/calendar;charset=utf-8" }));
     const a = document.createElement("a");
@@ -200,6 +208,36 @@ export function OpeningPlan({ lang }: { lang: ToolkitLang }) {
           {d.ask && <p className="mt-2 flex gap-2 text-sm font-semibold text-[#80621f]"><AlertTriangle className="mt-0.5 h-4 w-4 shrink-0" aria-hidden /> {x.ask}</p>}
           {d.docs.length > 0 && <div className="mt-3 flex flex-wrap gap-2 print:hidden">{d.docs.map(docLink)}</div>}
           {sources(d.src)}
+        </div>
+      </li>
+    );
+  };
+
+  const leaveRow = (s: LeaveStep) => {
+    const on = open.includes(s.id), w = s.when, l = x.leaving;
+    const due = p.lastDay ? leaveDue(w, p.lastDay) : null;
+    const when = w.k === "before" ? l.before : w.k === "last" ? l.onLast : w.k === "days" ? l.days(w.n) : w.k === "work" ? l.work(w.n) : w.k === "asked" ? l.asked : l.soon;
+    return (
+      <li key={s.id} className="break-inside-avoid py-4">
+        <div className="flex gap-3.5">
+          {tick(s.id, s.title[lang])}
+          <button type="button" onClick={() => flip(s.id)} aria-expanded={on} className="flex min-w-0 flex-1 items-start justify-between gap-3 text-left">
+            <span>
+              <span className={`block text-base font-extrabold leading-snug ${isDone(s.id) ? "text-ink-400 line-through" : "text-ink-900"}`}>{s.title[lang]}</span>
+              <span className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-ink-700">
+                {due && <span className="font-extrabold tabular-nums text-[#80621f]">{show(due)}</span>}
+                {when}
+                {s.must && <span className="rounded-md bg-[#fbf4e4] px-2 py-0.5 text-[12px] font-bold text-[#80621f]">{x.must}</span>}
+              </span>
+            </span>
+            <ChevronDown className={`mt-1 h-5 w-5 shrink-0 text-ink-400 transition print:hidden ${on ? "rotate-180" : ""}`} aria-hidden />
+          </button>
+        </div>
+        <div className={`${on ? "block" : "hidden print:block"} mt-3 sm:pl-11`}>
+          <p className="text-base leading-relaxed text-ink-700">{s.how[lang]}</p>
+          {s.list && <ul className="mt-3 divide-y divide-ink-100 rounded-xl bg-mist-50 px-4">{s.list.map((i) => <li key={i.en} className="py-2.5 text-[15px] leading-snug text-ink-900">{i[lang]}</li>)}</ul>}
+          {s.docs.length > 0 && <div className="mt-3 flex flex-wrap gap-2 print:hidden">{s.docs.map(docLink)}</div>}
+          {sources(s.src)}
         </div>
       </li>
     );
@@ -341,6 +379,21 @@ export function OpeningPlan({ lang }: { lang: ToolkitLang }) {
       <h3 className="mt-8 text-lg font-extrabold text-ink-900">{x.calendar}</h3>
       <p className="mt-1 text-sm leading-relaxed text-ink-700">{x.calendarNote}</p>
       <ul className="mt-2 divide-y divide-ink-100">{dated.map(({ d, days }) => dutyRow(d, days))}</ul>
+      {p.staff && (
+        <div id="leaving" className="mt-8 scroll-mt-44 border-t border-ink-100 pt-7">
+          <h3 className="text-lg font-extrabold text-ink-900">{x.leaving.title}</h3>
+          <p className="mt-1 text-[15px] leading-relaxed text-ink-700">{x.leaving.lead}</p>
+          <div className="mt-4 max-w-sm print:hidden">
+            <label htmlFor="plan-last" className="text-sm font-bold text-ink-900">{x.leaving.last}</label>
+            <input id="plan-last" type="date" value={p.lastDay ?? ""} onChange={(e) => save({ lastDay: isDay(e.target.value) ? e.target.value : null })} className="input mt-2 !h-12 !text-base" />
+          </div>
+          <ul className="mt-2 divide-y divide-ink-100">{LEAVING[c].map(leaveRow)}</ul>
+          <p className="mt-2 rounded-xl bg-mist-50 px-4 py-3 text-sm leading-relaxed text-ink-700">{x.leaving.rental}</p>
+          {(p.lastDay || LEAVING[c].some((s) => isDone(s.id))) && (
+            <button type="button" onClick={() => save({ lastDay: null, done: p.done.filter((d) => !LEAVING[c].some((s) => id(s.id) === d)) })} className="mt-4 inline-flex min-h-12 items-center rounded-xl px-5 text-[15px] font-bold text-ink-900 ring-1 ring-ink-100 hover:ring-primary-300 print:hidden">{x.leaving.reset}</button>
+          )}
+        </div>
+      )}
     </div>
   );
   const extra: Record<Stage, React.ReactNode> = { money: moneyBox, premises: rentBox, papers: null, prepare: supplyBox, open: afterBox };

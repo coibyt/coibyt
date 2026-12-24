@@ -53,6 +53,7 @@ export const DOCS = {
   wAd: wiki(t("dang-tin-tuyen-tho-nail", "nail-tech-job-ad", "kynsiteknikon-tyopaikkailmoitus"), t("Viết tin tuyển thợ", "Writing a job ad", "Työpaikkailmoitus")),
   wPay: wiki(t("cach-tra-luong-tho-nail-an-chia-hay-thue-ghe", "how-to-pay-nail-techs-salary-commission-chair-rental", "kynsiteknikon-palkka-provisio-vai-vuokratuoli"), t("Lương, ăn chia hay thuê ghế", "Wage, commission or chair rental", "Palkka, provisio vai tuolivuokra")),
   wFirstWeek: wiki(t("dao-tao-tho-nail-moi-tuan-dau", "training-a-new-nail-tech-first-week", "uuden-tyontekijan-perehdytys-salongissa"), t("Tuần đầu của thợ mới", "A new technician's first week", "Uuden tekijän ensimmäinen viikko")),
+  wKeep: wiki(t("tho-nail-gioi-muon-nghi-viec-giu-lai-cach-nao", "how-to-keep-good-nail-techs-from-leaving", "miten-pitaa-hyva-tyontekija-kynsistudiossa"), t("Thợ giỏi muốn nghỉ", "When a good technician wants to leave", "Kun hyvä tekijä haluaa lähteä")),
   wOpening: wiki(t("khai-truong-tiem-nail", "salon-grand-opening-plan", "salongin-avajaiset-ilman-kaaosta"), t("Ngày khai trương", "Opening day", "Avajaispäivä")),
 } satisfies Record<string, Doc>;
 export type DocKey = keyof typeof DOCS;
@@ -69,6 +70,13 @@ export const PLAN_SOURCES = {
   vnWage: { name: "VietnamPlus: lương tối thiểu từ 1/1/2027 (Nghị định 399/2026/NĐ-CP)", url: "https://www.vietnamplus.vn/luong-toi-thieu-chinh-thuc-tang-tu-dau-nam-2027-muc-thap-nhat-la-404-trieu-dong-post1145853.vnp" },
   vnReport: { name: "DHTax: hộ kinh doanh và báo cáo tình hình sử dụng lao động", url: "https://dhtaxlaw.com.vn/ho-kinh-doanh-co-phai-nop-bao-cao-tinh-hinh-su-dung-lao-dong-6-thang-dau-nam-2026-khong-han-chot-la-ngay-nao?lang=vn" },
   vnFire: { name: "LuatVietnam: cơ sở thuộc diện quản lý về phòng cháy (Nghị định 105/2025/NĐ-CP)", url: "https://luatvietnam.vn/linh-vuc-khac/danh-muc-co-so-thuoc-dien-quan-ly-ve-phong-chay-chua-chay-883-102227-article.html" },
+  vnLabour: { name: "Bộ luật Lao động 2019: Điều 35–37, 45, 46, 48 và 113", url: "https://hoatieu.vn/phap-luat/luat-lao-dong-45-2019-qh14-189872" },
+  vnReduce: { name: "Tạp chí Luật sư Việt Nam: BHXH Việt Nam trả lời về báo tăng, báo giảm", url: "https://lsvn.vn/thoi-han-muon-nhat-de-doanh-nghiep-thuc-hien-ho-so-bao-tang-giam-bhxh-cho-nguoi-lao-dong-a184459.html" },
+  fiNotice: { name: "Työsuojeluviranomainen: irtisanomisajat", url: "https://tyosuojelu.fi/tyosuhde/tyosuhteen-paattyminen/sopimuksen-irtisanominen/irtisanomisajat" },
+  fiReason: { name: "Työsuojeluviranomainen: henkilökohtaiset irtisanomisperusteet", url: "https://tyosuojelu.fi/tyosuhde/tyosuhteen-paattyminen/sopimuksen-irtisanominen/henkilokohtaiset-perusteet" },
+  fiEnd: { name: "Työsuojeluviranomainen: työsuhteen päättyminen", url: "https://tyosuojelu.fi/tyosuhde/tyosuhteen-paattyminen" },
+  fiCertificate: { name: "Työsuojeluviranomainen: työtodistus", url: "https://tyosuojelu.fi/tyosuhde/tyotodistus" },
+  fiMigri: { name: "Migri: employer's announcements on employment relationships", url: "https://migri.fi/en/employer-s-announcements-on-employment-relationships" },
   fiHealth: { name: "Helsingin kaupunki: terveydensuojelun ilmoitukset", url: "https://www.hel.fi/fi/yritykset-ja-tyo/hae-lupia-ja-tiloja/terveydensuojelun-ja-vedenjakelun-ilmoitukset/terveydensuojelun-ilmoitukset" },
   fiPrh: { name: "PRH: handling fees from 1 January 2026", url: "https://www.prh.fi/en/presentation_and_duties/uutislistaus/announcements/2026/companies-organisations-auditors-handling-fees-changes-1.1.2026.html" },
   fiVatLimit: { name: "Verohallinto: vähäinen liiketoiminta on arvonlisäverotonta", url: "https://www.vero.fi/yritykset-ja-yhteisot/verot-ja-maksut/arvonlisaverotus/vahainen-liiketoiminta-on-arvonlisaverotonta/" },
