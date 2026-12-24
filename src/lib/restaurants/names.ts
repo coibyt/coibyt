@@ -47,10 +47,12 @@ export const cityName = (slug: string, region: Region = REGIONS.FI, lang?: FoodL
   const c = region.cities[slug];
   return (lang && c?.names?.[lang]) ?? c?.name ?? slug;
 };
+/** "à Lyon", "au Mans", "aux Mureaux" */
+const frAt = (name: string) => (/^Le /.test(name) ? `au ${name.slice(3)}` : /^Les /.test(name) ? `aux ${name.slice(4)}` : `à ${name}`);
 /** "ở Tampere" / "in Tampere" / "Tampereella" / "w Warszawie" */
 export function inCity(slug: string, lang: FoodLang, region: Region = REGIONS.FI) {
   const name = cityName(slug, region, lang);
-  return region.cities[slug]?.in[lang] ?? { vi: `ở ${name}`, en: `in ${name}`, fi: name, pl: name, fr: `à ${name}`, de: `in ${name}` }[lang];
+  return region.cities[slug]?.in[lang] ?? { vi: `ở ${name}`, en: `in ${name}`, fi: name, pl: name, fr: frAt(name), de: `in ${name}` }[lang];
 }
 
 /** The name of a part of a big city, and "in …" for it. */

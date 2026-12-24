@@ -67,8 +67,10 @@ export interface Place {
   photos?: string[];
 }
 
-/** What the list and the map need (/api/restaurants/pins). */
-export type Pin = Pick<Place, "id" | "slug" | "city" | "district" | "name" | "countries" | "lat" | "lng" | "address" | "hours" | "special" | "tags" | "mains" | "checked"> & { photo?: string; buffet?: boolean; buffetPrice?: number; lunch?: boolean; lunchPrice?: number };
+/** What the list and the map need (/api/restaurants/pins). `town`: the name of a small town (towns.ts). */
+export type Pin = Pick<Place, "id" | "slug" | "city" | "district" | "name" | "countries" | "lat" | "lng" | "address" | "hours" | "special" | "tags" | "mains" | "checked"> & { photo?: string; town?: string; buffet?: boolean; buffetPrice?: number; lunch?: boolean; lunchPrice?: number };
+/** A point on the map. `href`, `sub` and `label` are for places that are not restaurants (/asian-groceries), `size` for a whole town. */
+export type Dot = Pick<Pin, "id" | "slug" | "city" | "name" | "countries" | "lat" | "lng" | "address" | "town"> & { href?: string; sub?: string; label?: string; size?: number };
 export const hasBuffet = (p: Place) => !!(p.lunch?.buffet || p.allDayBuffet || p.buffet);
 export const hasLunch = (p: Place) => !!p.lunch;
 

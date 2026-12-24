@@ -1,0 +1,4 @@
+[
+{"id":"fr-golden-buffet-lanester","slug":"golden-buffet","city":"lanester","name":"Golden Buffet","countries":["asian"],"lat":47.77967,"lng":-3.34102,"osm":"n6239629950","address":"75 Rue Antoine Lavoisier, 56600 Lanester","tags":["buffet"],"buffet":true},
+{"id":"fr-royal-d-asie-vannes","slug":"royal-d-asie","city":"vannes","name":"Royal d'Asie","countries":["china"],"lat":47.66331,"lng":-2.78069,"osm":"w144152301","phone":"+33 2 97 49 90 56","address":"55 Route de Sainte-Anne, 56000 Vannes","hours":["12:00-14:30,19:00-22:30","12:00-14:30,19:00-22:30","12:00-14:30,19:00-22:30","12:00-14:30,19:00-22:30","12:00-14:30,19:00-22:30","12:00-14:30,19:00-22:30","12:00-14:30,19:00-22:30"],"hoursFrom":"osm","tags":["buffet"],"buffet":true}
+]

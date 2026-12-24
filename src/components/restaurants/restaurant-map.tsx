@@ -8,10 +8,7 @@ import { Link } from "@/i18n/navigation";
 import { cityName, cuisine } from "@/lib/restaurants/names";
 import { REGIONS, type RegionId } from "@/lib/restaurants/regions";
 import { FOOD } from "@/lib/restaurants/strings";
-import { placePath, type FoodLang, type Pin } from "@/lib/restaurants/types";
-
-/** `href`, `sub` and `label` are for places that are not restaurants (/asian-groceries). */
-type Dot = Pick<Pin, "id" | "slug" | "city" | "name" | "countries" | "lat" | "lng" | "address"> & { href?: string; sub?: string; label?: string };
+import { placePath, type Dot, type FoodLang } from "@/lib/restaurants/types";
 
 function Fit({ pins, me, focus }: { pins: Dot[]; me: [number, number] | null; focus?: string }) {
   const map = useMap();
@@ -35,11 +32,11 @@ export default function RestaurantMap({ pins, me = null, focus, lang, region = "
         <TileLayer attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors' url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png" />
         <Fit pins={pins} me={me} focus={focus} />
         {pins.map((p) => (
-          <CircleMarker key={p.id} center={[p.lat, p.lng]} radius={p.id === focus ? 12 : 8} pathOptions={{ color: p.id === focus ? "#fff" : "#e8d3a6", weight: 2, fillColor: p.id === focus ? "#ec6a47" : "#4a2a72", fillOpacity: 1 }}>
+          <CircleMarker key={p.id} center={[p.lat, p.lng]} radius={p.size ?? (p.id === focus ? 12 : 8)} pathOptions={{ color: p.id === focus ? "#fff" : "#e8d3a6", weight: 2, fillColor: p.id === focus ? "#ec6a47" : "#4a2a72", fillOpacity: 1 }}>
             <Popup>
               <span className="block text-sm font-bold text-ink-900">{p.name}</span>
               <span className="block text-xs text-ink-500">
-                {p.sub ?? cuisine(p.countries, lang)} · {p.address?.split(",")[0] ?? cityName(p.city, REGIONS[region], lang)}
+                {p.size ? p.sub : <>{p.sub ?? cuisine(p.countries, lang)} · {p.address?.split(",")[0] ?? p.town ?? cityName(p.city, REGIONS[region], lang)}</>}
               </span>
               {p.id !== focus && (
                 <Link href={p.href ?? placePath(p)} className="mt-1 inline-block py-1 text-sm font-semibold underline">

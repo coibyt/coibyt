@@ -1,0 +1,17 @@
+// The small towns of the bigger countries: src/content/restaurants/<code>/cities.json, one line per data file,
+// {"d35": "Rennes|Saint-Malo|…"}: these towns' restaurants are together in <code>/d35.json.
+// A town is "Name", "Name=slug" where the slug is not simply the name, or "Name=slug=in Name" where the
+// country's language inflects it. Only the server knows these names (data.ts loads this file), so that a list
+// of thousands of towns doesn't travel to every phone; the browser gets them with each restaurant (Pin.town).
+import fr from "../../content/restaurants/fr/cities.json";
+import { frSlug } from "./france";
+import { REGIONS, type Region } from "./regions";
+
+function add(region: Region, files: Record<string, string>, slug: (name: string) => string) {
+  for (const [file, towns] of Object.entries(files))
+    for (const t of towns.split("|").filter(Boolean)) {
+      const [name, own, inside] = t.split("=");
+      region.cities[own || slug(name)] ??= { name, in: inside ? { [region.langs[0]]: inside } : {}, file };
+    }
+}
+add(REGIONS.FR, fr, frSlug);

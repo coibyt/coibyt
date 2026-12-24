@@ -4,13 +4,13 @@ import { UtensilsCrossed } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { BuffetTable } from "@/components/restaurants/buffet-table";
 import { RestaurantExplorer } from "@/components/restaurants/explorer";
-import { BIG_LIST, MIN_LIST, count, loadPlaces, ranked, toPin } from "@/lib/restaurants/data";
+import { BIG_LIST, HUGE_LIST, MIN_LIST, cityCounts, count, placesIn, ranked, sumsOf, toPin } from "@/lib/restaurants/data";
 import { kitchenOf } from "@/lib/restaurants/kitchens";
 import { COUNTRIES, cityName, districtName } from "@/lib/restaurants/names";
 import { REGIONS, REGION_LIST, foodLangIn } from "@/lib/restaurants/regions";
 import { FOOD } from "@/lib/restaurants/strings";
-import { inScope, listLead, listTitle, listed, scopePath, type Scope } from "@/lib/restaurants/titles";
-import { fmtDay, foodLang, hasBuffet, hasLunch, placePath, regionBase, type FoodLang } from "@/lib/restaurants/types";
+import { hubLead, listLead, listTitle, listed, scopePath, type Scope } from "@/lib/restaurants/titles";
+import { fmtDay, foodLang, hasBuffet, hasLunch, km, placePath, regionBase, type FoodLang } from "@/lib/restaurants/types";
 import { SHOP } from "@/lib/groceries/strings";
 import { SHOP_BASE } from "@/lib/groceries/types";
 import { jsonLd, localizedUrl } from "@/lib/seo";
@@ -19,16 +19,23 @@ export async function RestaurantListPage({ scope, lang }: { scope: Scope; lang: 
   const t = FOOD[lang];
   const region = scope.region ?? REGIONS.FI;
   const base = regionBase(region);
-  const all = await loadPlaces(region);
-  const places = ranked(all.filter((p) => inScope(p, scope)));
   const offer = scope.buffet || scope.lunch;
   const hub = !scope.country && !scope.city && !offer;
+  const s = await sumsOf(region);
+  const here = scope.city ? s.cities[scope.city] : null;
+  // A country's front page works with its numbers; every other page has its restaurants.
+  const places = ranked(hub ? s.first : await placesIn(region, scope));
+  const total = hub ? s.total : places.length;
+  const [lunches, buffets] = scope.district ? [0, 0] : [here?.lunch ?? s.lunch, here?.buffet ?? s.buffet];
   const offers = scope.country || scope.district || offer
     ? []
-    : ([region.lunch && [{ region, lunch: true, city: scope.city }, places.filter(hasLunch).length], [{ region, buffet: true, city: scope.city }, places.filter(hasBuffet).length]] as (false | [Scope, number])[]).filter((x): x is [Scope, number] => !!x && x[1] >= MIN_LIST);
+    : ([region.lunch && [{ region, lunch: true, city: scope.city }, lunches], [{ region, buffet: true, city: scope.city }, buffets]] as (false | [Scope, number])[]).filter((x): x is [Scope, number] => !!x && x[1] >= MIN_LIST);
   const title = listTitle(scope, lang);
-  const countries = offer ? [] : count((scope.city ? all.filter((p) => p.city === scope.city) : all).flatMap((p) => p.countries)).filter(([c]) => c !== scope.country);
-  const cities = count((scope.country ? all.filter((p) => p.countries.includes(scope.country!)) : offer ? all.filter((p) => inScope(p, { buffet: scope.buffet, lunch: scope.lunch })) : all).map((p) => p.city)).filter(([c]) => c !== scope.city && listed({ region, city: c, buffet: scope.buffet }));
+  const countries = (offer ? [] : here ? Object.entries(here.kitchens).sort((a, b) => b[1] - a[1]) : s.kitchens).filter(([c]) => c !== scope.country);
+  const others = cityCounts(s, scope).filter(([c]) => c !== scope.city && listed({ region, city: c, buffet: scope.buffet }));
+  // In a country with hundreds of towns: the nearest ones on a town's page, those with a page for search engines elsewhere.
+  const many = others.length > 60;
+  const cities = !many ? others : here ? [...others].sort((a, b) => km(s.cities[a[0]], here) - km(s.cities[b[0]], here)).slice(0, 24) : others.filter(([, n]) => n >= MIN_LIST);
   const kitchen = scope.country ? kitchenOf(scope.country, lang, region) : null;
   const crumbs: [string, string][] = [[region.path ? listTitle({ region }, lang) : t.hub, base]];
   if (scope.country) crumbs.push([COUNTRIES[scope.country].name[lang], `${base}/${scope.country}`]);
@@ -38,13 +45,13 @@ export async function RestaurantListPage({ scope, lang }: { scope: Scope; lang: 
   const url = localizedUrl(lang, scopePath(scope));
   const byCity = count(places.map((p) => p.city));
   // The parts of a big city, in their own order (the 1st arrondissement first).
-  const parts = scope.city && !scope.country && !offer ? Object.keys(region.cities[scope.city].districts ?? {}).filter((d) => d !== scope.district).map((d) => [d, all.filter((p) => p.city === scope.city && p.district === d).length] as const).filter(([, n]) => n > 0) : [];
+  const parts = scope.city && !scope.country && !offer ? Object.keys(region.cities[scope.city].districts ?? {}).filter((d) => d !== scope.district).map((d) => [d, here?.districts[d] ?? 0] as const).filter(([, n]) => n > 0) : [];
   // Too many names for one page: the pages of the parts, cities and kitchens list them.
-  const tooMany = places.length > 900 && (scope.city ? parts.length > 0 || !!region.cities[scope.city].districts : cities.length > 1);
+  const tooMany = (places.length > 900 && (scope.city ? parts.length > 0 || !!region.cities[scope.city].districts : others.length > 1)) || (!scope.city && byCity.length > 150);
 
   const ld = [
     { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [[t.home, "/"] as [string, string], ...crumbs].map(([name, path], i) => ({ "@type": "ListItem", position: i + 1, name, item: localizedUrl(lang, path === "/" ? "" : path) })) },
-    { "@context": "https://schema.org", "@type": "CollectionPage", name: title, url, inLanguage: lang, mainEntity: { "@type": "ItemList", numberOfItems: places.length, itemListElement: places.slice(0, 50).map((p, i) => ({ "@type": "ListItem", position: i + 1, name: p.name, url: localizedUrl(lang, placePath(p)) })) } },
+    { "@context": "https://schema.org", "@type": "CollectionPage", name: title, url, inLanguage: lang, mainEntity: { "@type": "ItemList", numberOfItems: total, itemListElement: places.slice(0, 50).map((p, i) => ({ "@type": "ListItem", position: i + 1, name: p.name, url: localizedUrl(lang, placePath(p)) })) } },
   ];
   const colon = lang === "fr" ? " :" : ":";
   const linkRow = "inline-flex min-h-[44px] items-center justify-between gap-3 rounded-2xl border border-ink-100 bg-white px-4 py-2 text-sm font-semibold text-ink-900 hover:border-[#b08a3e]";
@@ -69,7 +76,7 @@ export async function RestaurantListPage({ scope, lang }: { scope: Scope; lang: 
             ))}
           </nav>
           <h1 className="mt-3 max-w-3xl text-balance text-3xl font-extrabold tracking-tight sm:text-5xl">{title.replace("châu Á", "châu\u00a0Á").replace("Phần Lan", "Phần\u00a0Lan").replace("Ba Lan", "Ba\u00a0Lan")}</h1>
-          <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/85 sm:text-lg">{listLead(scope, places, lang)}</p>
+          <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/85 sm:text-lg">{hub ? hubLead(s, lang) : listLead(scope, places, lang)}</p>
           {offers.length > 0 && (
             <p className="mt-6 flex flex-wrap gap-3">
               {offers.map(([s, n]) => (
@@ -94,7 +101,7 @@ export async function RestaurantListPage({ scope, lang }: { scope: Scope; lang: 
       </header>
 
       <div className="container space-y-12 py-8 sm:py-10">
-        <RestaurantExplorer initial={places.slice(0, 24).map(toPin)} total={places.length} scope={{ country: scope.country, city: scope.city, district: scope.district, buffet: scope.buffet, lunch: scope.lunch }} facets={places.length > BIG_LIST ? { countries: count(places.flatMap((p) => p.countries)), cities: count(places.map((p) => p.city)), dishes: count(places.flatMap((p) => p.tags ?? [])) } : undefined} regionId={region.id} lang={lang} hasBuffet={region.id === "FI" || places.some(hasBuffet)} />
+        <RestaurantExplorer initial={places.slice(0, 24).map(toPin)} total={total} scope={{ country: scope.country, city: scope.city, district: scope.district, buffet: scope.buffet, lunch: scope.lunch }} facets={total > BIG_LIST ? { countries: hub ? s.kitchens : count(places.flatMap((p) => p.countries)), cities: (hub ? cityCounts(s) : byCity).filter(([, n], i) => n >= MIN_LIST || i < 300).map(([c, n]): [string, number, string] => [c, n, cityName(c, region, lang)]), dishes: hub ? s.dishes : count(places.flatMap((p) => p.tags ?? [])) } : undefined} huge={hub && total > HUGE_LIST} regionId={region.id} lang={lang} hasBuffet={region.id === "FI" || (hub ? s.buffet > 0 : places.some(hasBuffet))} />
 
         {parts.length > 0 && (
           <section>
@@ -146,7 +153,7 @@ export async function RestaurantListPage({ scope, lang }: { scope: Scope; lang: 
           <section>
             <h2 className="text-2xl font-extrabold tracking-tight text-ink-900">{scope.country ? `${COUNTRIES[scope.country].name[lang]}${colon} ${t.byCity.toLowerCase()}` : t.byCity}</h2>
             <ul className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-5">
-              {(scope.city && !scope.country ? cities.slice(0, 20) : cities).map(([c, n]) => (
+              {(scope.city && !scope.country ? cities.slice(0, 24) : cities.slice(0, 60)).map(([c, n]) => (
                 <li key={c} className="grid">
                   <Link href={scopePath({ ...scope, city: c })} className={linkRow}>
                     {cityName(c, region, lang)} <span className="font-normal text-ink-500">{n}</span>
@@ -154,6 +161,15 @@ export async function RestaurantListPage({ scope, lang }: { scope: Scope; lang: 
                 </li>
               ))}
             </ul>
+            {!scope.city && cities.length > 60 && (
+              <ul className="mt-4 columns-2 gap-6 rounded-3xl border border-ink-100 bg-white p-6 text-sm sm:columns-3 lg:columns-5">
+                {cities.slice(60).map(([c]) => [c, cityName(c, region, lang)]).sort((a, b) => a[1].localeCompare(b[1])).map(([c, name]) => (
+                  <li key={c} className="break-inside-avoid">
+                    <Link href={scopePath({ ...scope, city: c })} prefetch={false} className="inline-block py-1.5 text-ink-700 hover:underline">{name}</Link>
+                  </li>
+                ))}
+              </ul>
+            )}
           </section>
         )}
 

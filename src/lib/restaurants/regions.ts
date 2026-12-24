@@ -3,7 +3,7 @@
 //
 // To add a country: an entry here (and its language in FoodLang, types.ts; TypeScript then lists
 // every text that is missing), its holidays, and src/content/restaurants/<code>/<city>.json with
-// ids "<code>-<slug>-<city>". The rest (pages, map, sitemap, llms.txt, forms) follows by itself.
+// ids "<code>-<slug>-<city>" (small towns: towns.ts). The rest (pages, map, sitemap, llms.txt, forms) follows by itself.
 import { FR_CITIES } from "./france";
 import { DE_CITIES } from "./germany";
 import { finnishHoliday, frenchHoliday, germanHoliday, polishHoliday } from "./holidays";
@@ -19,8 +19,8 @@ export interface City {
   in: Partial<Record<FoodLang, string>>;
   /** A big city's own parts with a page each (/<city>/<district>); a restaurant names its part in `district`. */
   districts?: Record<string, { name: Partial<Record<FoodLang, string>>; in: Partial<Record<FoodLang, string>> }>;
-  /** A town where the guide only knows the buffets; all of them share the file "<code>/towns". */
-  town?: boolean;
+  /** A small town shares its data file with others (towns.ts); without it the city has "<code>/<city>.json". */
+  file?: string;
 }
 
 export interface Region {

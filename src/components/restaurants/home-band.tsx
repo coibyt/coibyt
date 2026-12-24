@@ -1,7 +1,7 @@
 import { ArrowRight, LocateFixed } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { RestaurantPhoto } from "@/components/restaurants/restaurant-photo";
-import { loadPlaces, ranked } from "@/lib/restaurants/data";
+import { sumsOf } from "@/lib/restaurants/data";
 import { cityName, cuisine } from "@/lib/restaurants/names";
 import { foodLangIn, type Region } from "@/lib/restaurants/regions";
 import { FOOD } from "@/lib/restaurants/strings";
@@ -23,10 +23,9 @@ export async function HomeRestaurants({ locale, region }: { locale: string; regi
   const lang = foodLangIn(locale, region);
   const base = regionBase(region);
   const s = L[lang];
-  const places = await loadPlaces(region);
-  const best = ranked(places);
+  const { total, best } = await sumsOf(region);
   const shown = ["vietnam", "japan", "thailand"]
-    .map((c) => best.find((p) => p.countries[0] === c && p.photos && p.checked) ?? best.find((p) => p.countries[0] === c && p.checked))
+    .map((c): Place | undefined => best[c])
     .filter((p): p is Place => !!p);
   const list = "#danh-sach";
 
@@ -49,7 +48,7 @@ export async function HomeRestaurants({ locale, region }: { locale: string; regi
               <Link href={scopePath({ region, lunch: region.lunch, buffet: !region.lunch })} className={chip}>{region.lunch ? FOOD[lang].lunchTag : s.buffet}</Link>
             </div>
             <Link href={base} className="mt-6 inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full bg-[#e8d3a6] px-7 font-bold text-primary-900 transition hover:bg-[#f1e2c1]">
-              {s.cta(places.length.toLocaleString(lang))} <ArrowRight className="h-4 w-4" aria-hidden />
+              {s.cta(total.toLocaleString(lang))} <ArrowRight className="h-4 w-4" aria-hidden />
             </Link>
           </div>
           <ul className="relative mt-8 grid grid-cols-3 gap-2 sm:gap-4 lg:mt-0">

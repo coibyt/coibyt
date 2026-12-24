@@ -9,19 +9,21 @@ import { openState } from "@/lib/restaurants/hours";
 import { COUNTRIES, DISH_TAGS, TAGS, cityName } from "@/lib/restaurants/names";
 import { REGIONS, type RegionId } from "@/lib/restaurants/regions";
 import { FOOD } from "@/lib/restaurants/strings";
-import { km, type FoodLang, type Pin } from "@/lib/restaurants/types";
+import { km, regionBase, type Dot, type FoodLang, type Pin } from "@/lib/restaurants/types";
 
 const PAGE = 24;
 const plain = (s: string) => s.toLowerCase().replace(/đ/g, "d").replace(/ł/g, "l").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 const field = "h-12 w-full min-w-0 rounded-2xl border border-ink-200 bg-white px-3 text-base text-ink-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#b08a3e]";
 
-/** Filters, list and map. `facets`: a list so long that it is only loaded when it is needed, with the numbers for the filters.
+/** Filters, list and map. `facets`: a list so long that it is only loaded when it is needed, with the numbers for the filters
+ * (cities with their names). `huge`: a whole country, of which only the part that the visitor asks for is loaded.
  * The server draws the first cards; the rest comes from /api/restaurants/pins (one country, or one city of it). */
-export function RestaurantExplorer({ initial, total, scope, facets, regionId, lang, hasBuffet }: { initial: Pin[]; total: number; hasBuffet: boolean; facets?: Record<"countries" | "cities" | "dishes", [string, number][]>; scope: { country?: string; city?: string; district?: string; buffet?: boolean; lunch?: boolean }; regionId: RegionId; lang: FoodLang }) {
+export function RestaurantExplorer({ initial, total, scope, facets, huge = false, regionId, lang, hasBuffet }: { initial: Pin[]; total: number; hasBuffet: boolean; facets?: { countries: [string, number][]; dishes: [string, number][]; cities: [string, number, string][] }; huge?: boolean; scope: { country?: string; city?: string; district?: string; buffet?: boolean; lunch?: boolean }; regionId: RegionId; lang: FoodLang }) {
   const region = REGIONS[regionId];
   const t = FOOD[lang];
   const now = useNow();
-  const [all, setAll] = useState<Pin[] | null>(initial.length >= total ? initial : null);
+  const [loaded, setLoaded] = useState<{ part: string; pins: Pin[] } | null>(null);
+  const [towns, setTowns] = useState<Dot[]>([]);
   const [failed, setFailed] = useState(false);
   const [country, setCountry] = useState("");
   const [city, setCity] = useState("");
@@ -49,17 +51,37 @@ export function RestaurantExplorer({ initial, total, scope, facets, regionId, la
   useEffect(() => {
     if (active || wide || mobileMap) setNeed(true);
   }, [active, wide, mobileMap]);
+  // Which part of the country the list needs; in a huge one the smallest that holds the answer.
+  const offer = scope.buffet ? "buffet" : scope.lunch ? "lunch" : "";
+  const wanted = city || (me && `near/${Math.round(me[0] * 2) / 2},${Math.round(me[1] * 2) / 2}`) || country || (buffet && "buffet") || (lunch && "lunch") || "";
+  const part = !region.path ? "" : huge ? wanted : scope.city || scope.country || offer;
+  const all = initial.length >= total ? initial : loaded?.part === part ? loaded.pins : null;
+  const has = !!all;
   useEffect(() => {
-    if (initial.length >= total || !need) return;
+    if (has || !need || (huge && !active)) return;
     let live = true;
-    fetch(["/api/restaurants/pins", region.path, region.path && scope.city].filter(Boolean).join("/"))
+    setFailed(false);
+    fetch(["/api/restaurants/pins", region.path, part].filter(Boolean).join("/"))
       .then((r) => (r.ok ? r.json() : Promise.reject()))
-      .then((d: Pin[]) => live && setAll(d.filter((p) => (!scope.country || p.countries.includes(scope.country)) && (!scope.city || p.city === scope.city) && (!scope.district || p.district === scope.district) && (!scope.buffet || p.buffet) && (!scope.lunch || p.lunch))))
+      .then((d: Pin[]) => live && setLoaded({ part, pins: d.filter((p) => (!scope.country || p.countries.includes(scope.country)) && (!scope.city || p.city === scope.city) && (!scope.district || p.district === scope.district) && (!scope.buffet || p.buffet) && (!scope.lunch || p.lunch)) }))
       .catch(() => live && setFailed(true));
     return () => {
       live = false;
     };
-  }, [initial.length, total, need, region.path, scope.country, scope.city, scope.district, scope.buffet, scope.lunch]);
+  }, [has, need, huge, active, part, region.path, scope.country, scope.city, scope.district, scope.buffet, scope.lunch]);
+  // Before that, the map of a huge country shows its towns.
+  const map = wide || mobileMap;
+  useEffect(() => {
+    if (!huge || !map) return;
+    let live = true;
+    fetch(`/api/restaurants/pins/${region.path}/cities`)
+      .then((r) => (r.ok ? r.json() : Promise.reject()))
+      .then((d: [string, string, number, number, number][]) => live && setTowns(d.map(([slug, name, n, lat, lng]) => ({ id: slug, slug, city: slug, name, countries: [], lat, lng, sub: t.results(n), href: `${regionBase(region)}/${slug}`, label: t.list, size: Math.min(26, 4 + Math.sqrt(n)) }))))
+      .catch(() => {});
+    return () => {
+      live = false;
+    };
+  }, [huge, map, region, t]);
 
   const base = all ?? initial;
   const options = useMemo(() => {
@@ -69,9 +91,10 @@ export function RestaurantExplorer({ initial, total, scope, facets, regionId, la
       return [...m].sort((a, b) => b[1] - a[1]);
     };
     const dishes = (items: [string, number][]) => items.filter(([k]) => DISH_TAGS.includes(k) || k === "vegan" || k === "vegetarian");
-    if (!all && facets) return { ...facets, dishes: dishes(facets.dishes) };
-    return { countries: n(base.flatMap((p) => p.countries)), cities: n(base.map((p) => p.city)), dishes: dishes(n(base.flatMap((p) => p.tags ?? []))) };
-  }, [base, all, facets]);
+    const names = new Map(base.map((p) => [p.city, p.town ?? cityName(p.city, region, lang)]));
+    if (facets && (huge || !all)) return { ...facets, dishes: dishes(facets.dishes) };
+    return { countries: n(base.flatMap((p) => p.countries)), cities: n(base.map((p) => p.city)).map(([k, x]): [string, number, string] => [k, x, names.get(k)!]), dishes: dishes(n(base.flatMap((p) => p.tags ?? []))) };
+  }, [base, all, facets, huge, region, lang]);
 
   const found = useMemo(() => {
     const words = plain(q).split(/\s+/).filter(Boolean);
@@ -79,7 +102,7 @@ export function RestaurantExplorer({ initial, total, scope, facets, regionId, la
       .filter((p) => (!country || p.countries.includes(country)) && (!city || p.city === city) && (!dish || p.tags?.includes(dish)) && (!buffet || p.buffet) && (!lunch || p.lunch))
       .filter((p) => {
         if (!words.length) return true;
-        const text = plain([p.name, p.address, cityName(p.city, region), cityName(p.city, region, lang), ...p.countries.map((c) => COUNTRIES[c].name[lang]), ...(p.tags ?? []).map((x) => TAGS[x][lang])].join(" "));
+        const text = plain([p.name, p.address, p.town, cityName(p.city, region), cityName(p.city, region, lang), ...p.countries.map((c) => COUNTRIES[c].name[lang]), ...(p.tags ?? []).map((x) => TAGS[x][lang])].join(" "));
         return words.every((w) => text.includes(w));
       })
       .filter((p) => !open || (now && openState(p, now, region).state === "open"))
@@ -144,7 +167,7 @@ export function RestaurantExplorer({ initial, total, scope, facets, regionId, la
             <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder={t.search} className={`${field} pl-10 placeholder:text-ink-400`} />
           </label>
           {!scope.country && select(t.country, t.allCountries, country, setCountry, options.countries.map(([k, n]) => [k, COUNTRIES[k].name[lang], n]))}
-          {!scope.city && select(t.city, t.allCities, city, setCity, options.cities.map(([k, n]) => [k, cityName(k, region, lang), n]))}
+          {!scope.city && select(t.city, t.allCities, city, setCity, options.cities.map(([k, n, name]) => [k, name, n]))}
           {select(t.dish, t.allDishes, dish, setDish, options.dishes.map(([k, n]) => [k, TAGS[k][lang], n]), scope.country || scope.city ? "" : "col-span-2 sm:col-span-1")}
         </div>
         <div className="mt-3 flex flex-wrap items-center gap-2">
@@ -199,7 +222,7 @@ export function RestaurantExplorer({ initial, total, scope, facets, regionId, la
               ))}
             </ul>
           )}
-          {(shown < found.length || (!all && !failed && found.length < total && !active)) && (
+          {(shown < found.length || (!huge && !all && !failed && found.length < total && !active)) && (
             <button type="button" onClick={() => { setNeed(true); setShown(shown + PAGE); }} className="mt-6 min-h-[48px] w-full rounded-full bg-primary-900 px-6 text-sm font-bold text-white hover:bg-primary-800">
               {t.more}
             </button>
@@ -207,7 +230,7 @@ export function RestaurantExplorer({ initial, total, scope, facets, regionId, la
         </div>
         {(wide || mobileMap) && (
           <div className="h-[70dvh] overflow-hidden rounded-3xl border border-ink-100 lg:sticky lg:top-24 lg:h-[calc(100dvh-8rem)]">
-            <PlaceMap pins={pins} me={me} region={regionId} lang={lang} />
+            <PlaceMap pins={huge && !active && towns.length ? towns : pins} me={me} region={regionId} lang={lang} />
           </div>
         )}
       </div>

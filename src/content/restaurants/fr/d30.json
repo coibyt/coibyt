@@ -1,0 +1,5 @@
+[
+{"id":"fr-best-buffet-beaucaire","slug":"best-buffet","city":"beaucaire","name":"Best Buffet","countries":["asian"],"lat":43.81643,"lng":4.61815,"osm":"n8541958420","address":"385 Route de Nîmes, Beaucaire","hours":["12:00-14:30,19:00-22:30","12:00-14:30,19:00-22:30","12:00-14:30,19:00-22:30","12:00-14:30,19:00-22:30","12:00-14:30,19:00-22:30","12:00-14:30,19:00-22:30","12:00-14:30,19:00-22:30"],"hoursFrom":"osm","tags":["buffet"],"buffet":true},
+{"id":"fr-grand-buffet-wok-nimes","slug":"grand-buffet-wok","city":"nimes","name":"Grand Buffet Wok","countries":["asian"],"lat":43.81946,"lng":4.34745,"osm":"n7217979689","phone":"+33 4 66 05 88 88","tags":["buffet"],"buffet":true},
+{"id":"fr-wok-buffet-ales","slug":"wok-buffet","city":"ales","name":"Wok Buffet","countries":["asian"],"lat":44.10474,"lng":4.08801,"osm":"n12083454494","facebook":"https://www.facebook.com/p/WOK-buffet-ales-100046313185926/","hours":["12:00-14:30,19:00-22:00","12:00-14:30,19:00-22:00","12:00-14:30,19:00-22:00","12:00-14:30,19:00-22:00","12:00-14:30,19:00-22:00","12:00-14:30,19:00-22:00","12:00-14:30,19:00-22:00"],"hoursFrom":"osm","tags":["buffet"],"buffet":true,"fbEmbed":true}
+]

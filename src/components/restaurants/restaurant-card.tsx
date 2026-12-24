@@ -10,6 +10,7 @@ import { distance, money, moneyRange, placePath, type FoodLang, type Pin } from 
 export function RestaurantCard({ p, lang, now, away }: { p: Pin; lang: FoodLang; now: Date | null; away?: number }) {
   const t = FOOD[lang];
   const region = regionOf(p.id);
+  const city = p.town ?? cityName(p.city, region, lang);
   const kind = cuisine(p.countries, lang);
   const tags = (p.tags ?? []).filter((x) => x !== "buffet" && x !== "vegetarian").slice(0, 3);
   return (
@@ -27,8 +28,8 @@ export function RestaurantCard({ p, lang, now, away }: { p: Pin; lang: FoodLang;
         <p className="mt-1 flex items-start gap-1.5 text-sm text-ink-500">
           <MapPin className="mt-0.5 h-4 w-4 shrink-0" aria-hidden />
           <span>
-            {p.address?.split(",")[0] ?? cityName(p.city, region, lang)}
-            {p.address && `, ${cityName(p.city, region, lang)}`}
+            {p.address?.split(",")[0] ?? city}
+            {p.address && `, ${city}`}
             {away != null && <strong className="font-semibold text-ink-900"> · {distance(away, lang)}</strong>}
           </span>
         </p>

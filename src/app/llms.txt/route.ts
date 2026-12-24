@@ -2,11 +2,11 @@ import { prisma } from "@/lib/prisma";
 import { SITE } from "@/lib/seo";
 import { TOOLKIT_COUNTRIES } from "@/lib/toolkit/calc";
 import { CONTRACT_TEXT, FORMS_PATHS, TRADES, TRADE_TEXT, contractPath } from "@/lib/toolkit/forms";
-import { count, loadPlaces } from "@/lib/restaurants/data";
+import { cityCounts, count, loadPlaces, sumsOf } from "@/lib/restaurants/data";
 import { COUNTRIES, cityName } from "@/lib/restaurants/names";
 import { MARKETS, countryOf, pagePath, serviceSlugs, type Country } from "@/lib/listings";
 import { COUNTRY_NAME } from "@/lib/listings/regions";
-import { BASE as FOOD_PATH, BUFFET, hasBuffet, hasLunch } from "@/lib/restaurants/types";
+import { BASE as FOOD_PATH, BUFFET, hasBuffet } from "@/lib/restaurants/types";
 import { REGION_LIST } from "@/lib/restaurants/regions";
 import { listTitle, scopePath, type Scope } from "@/lib/restaurants/titles";
 import { MIN_CITY, loadStores } from "@/lib/groceries/data";
@@ -48,15 +48,15 @@ export async function GET() {
   const abroad = (
     await Promise.all(
       REGION_LIST.filter((r) => r.path).map(async (region) => {
-        const all = await loadPlaces(region);
-        const line = (s: Scope, n: number) => `- [${listTitle({ ...s, region }, "en")}](${SITE}/en${scopePath({ ...s, region })}): ${n}`;
+        const s = await sumsOf(region);
+        const line = (of: Scope, n: number) => `- [${listTitle({ ...of, region }, "en")}](${SITE}/en${scopePath({ ...of, region })}): ${n}`;
         return [
           `## Asian restaurants ${region.in.en}`,
-          `${line({}, all.length)} restaurants with address, opening hours, dishes and prices where the restaurant publishes them. Data from OpenStreetMap and the restaurants' own websites; each page says when it was checked`,
-          ...(region.lunch ? [line({ lunch: true }, all.filter(hasLunch).length)] : []),
-          ...(all.some(hasBuffet) ? [line({ buffet: true }, all.filter(hasBuffet).length)] : []),
-          ...count(all.flatMap((p) => p.countries)).filter(([c, n]) => c !== "asian" && n >= 3).map(([c, n]) => line({ country: c }, n)),
-          ...count(all.map((p) => p.city)).slice(0, 12).map(([c, n]) => line({ city: c }, n)),
+          `${line({}, s.total)} restaurants with address, opening hours, dishes and prices where the restaurant publishes them. Data from OpenStreetMap and the restaurants' own websites; each page says when it was checked`,
+          ...(region.lunch ? [line({ lunch: true }, s.lunch)] : []),
+          ...(s.buffet ? [line({ buffet: true }, s.buffet)] : []),
+          ...s.kitchens.filter(([c, n]) => c !== "asian" && n >= 3).map(([c, n]) => line({ country: c }, n)),
+          ...cityCounts(s).slice(0, region.path === "france" ? 40 : 12).map(([c, n]) => line({ city: c }, n)),
           "",
         ];
       }),

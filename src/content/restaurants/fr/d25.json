@@ -1,0 +1,4 @@
+[
+{"id":"fr-grand-buffet-besancon","slug":"grand-buffet","city":"besancon","name":"Grand Buffet","countries":["asian"],"lat":47.23646,"lng":5.98752,"osm":"n6542211648","phone":"+33 3 81 59 39 72","tags":["buffet"],"buffet":true,"takeaway":true},
+{"id":"fr-sushi-yuga-chalezeule","slug":"sushi-yuga","city":"chalezeule","name":"Sushi Yuga","countries":["china","japan"],"lat":47.26376,"lng":6.05632,"osm":"n8987423579","phone":"+33 3 81 26 26 26","hours":["12:00-14:30,19:00-22:30","12:00-14:30,19:00-22:30","12:00-14:30,19:00-22:30","12:00-14:30,19:00-22:30","12:00-14:30,19:00-22:30","12:00-14:30,19:00-22:30","12:00-14:30,19:00-22:30"],"hoursFrom":"osm","tags":["buffet","sushi"],"buffet":true,"wheelchair":true}
+]

@@ -1,26 +1,110 @@
+import { readFile } from "fs/promises";
+import path from "path";
 import { cache } from "react";
-import { REGIONS, REGION_LIST, regionOf, type Region } from "./regions";
+import { REGIONS, REGION_LIST, regionOf, type Region, type RegionId } from "./regions";
+import "./towns";
+import type { Scope } from "./titles";
 import { hasBuffet, hasLunch, km, type Pin, type Place } from "./types";
 
-/** Loaded on demand from one shared file, so that no route's bundle carries its own copy
- * and TypeScript doesn't work out a type for it (see lib/listings/load.ts). */
-async function file(name: string): Promise<Place[]> {
-  return (await import(`../../content/restaurants/${name}.json`)).default;
+/** Read from disk when a page needs it (next.config.mjs ships the folder with every route). As imports, every
+ * country's restaurants would stay in the memory of each server process, and the build would bundle each file. */
+const file = async (name: string): Promise<Place[]> => JSON.parse(await readFile(path.join(process.cwd(), "src", "content", "restaurants", `${name}.json`), "utf8"));
+const fileOnce = cache(file);
+
+const fileOf = (region: Region, city: string) => `${region.id.toLowerCase()}/${region.cities[city].file ?? city}`;
+const filesOf = (region: Region) => (region.cityFiles ? [...new Set(Object.keys(region.cities).map((c) => fileOf(region, c)))] : ["places"]);
+
+/** One city's restaurants, or a whole country's (without a country: Finland's). A whole big country is a lot
+ * at once: use `sumsOf` for numbers and `placesIn` for a list. */
+export async function loadPlaces(region: Region = REGIONS.FI, city?: string): Promise<Place[]> {
+  if (!region.cityFiles) return fileOnce("places");
+  if (!city) return (await Promise.all(filesOf(region).map(file))).flat();
+  if (!Object.hasOwn(region.cities, city)) return [];
+  const all = await fileOnce(fileOf(region, city));
+  return region.cities[city].file ? all.filter((p) => p.city === city) : all;
 }
-/** One country's restaurants (without a country: Finland's), or only one city's. */
-export const loadPlaces = cache(async (region: Region = REGIONS.FI, city?: string): Promise<Place[]> => {
-  if (!region.cityFiles) return file("places");
-  const code = region.id.toLowerCase();
-  if (city) return !Object.hasOwn(region.cities, city) ? [] : region.cities[city].town ? (await file(`${code}/towns`)).filter((p) => p.city === city) : file(`${code}/${city}`);
-  const names = new Set(Object.entries(region.cities).map(([c, x]) => (x.town ? "towns" : c)));
-  return (await Promise.all([...names].map((c) => file(`${code}/${c}`)))).flat();
-});
-/** Every country's restaurants (the admin pages). */
-export const loadAllPlaces = async () => (await Promise.all(REGION_LIST.map((r) => loadPlaces(r)))).flat();
+/** The restaurants that fit, read one file at a time. */
+export async function pickPlaces(region: Region, fits: (p: Place) => boolean): Promise<Place[]> {
+  const out: Place[] = [];
+  for (const f of filesOf(region)) out.push(...(await file(f)).filter(fits));
+  return out;
+}
+/** The restaurants around a point: about 55 km each way. Reads only the files of the cities there. */
+export async function placesNear(region: Region, lat: number, lng: number): Promise<Place[]> {
+  const inside = (p: { lat: number; lng: number }, more = 0) => Math.abs(p.lat - lat) <= 0.5 + more && Math.abs(p.lng - lng) <= 0.75 + more;
+  const files = new Set(Object.entries((await sumsOf(region)).cities).filter(([, c]) => inside(c, 0.2)).map(([c]) => fileOf(region, c)));
+  const out: Place[] = [];
+  for (const f of files) out.push(...(await file(f)).filter((p) => inside(p)));
+  return out;
+}
+export const inScope = (p: Place, s: Scope) => (!s.country || p.countries.includes(s.country)) && (!s.city || p.city === s.city) && (!s.district || p.district === s.district) && (!s.buffet || hasBuffet(p)) && (!s.lunch || hasLunch(p));
+export const placesIn = async (region: Region, s: Scope) => (s.city || !region.cityFiles ? (await loadPlaces(region, s.city)).filter((p) => inScope(p, s)) : pickPlaces(region, (p) => inScope(p, s)));
+
+/** The numbers of one city. */
+export interface CitySums { n: number; kitchens: Record<string, number>; buffet: number; lunch: number; districts: Record<string, number>; lat: number; lng: number }
+export interface RegionSums {
+  total: number; buffet: number; lunch: number; cities: Record<string, CitySums>;
+  /** Biggest first. */
+  kitchens: [string, number][]; dishes: [string, number][];
+  /** The best known restaurants, for the country's front page and the home page. */
+  first: Place[]; best: Record<string, Place>;
+}
+const sums = new Map<RegionId, Promise<RegionSums>>();
+/** Counts of a whole country, worked out once and kept, so that a city's page only reads that city's file. */
+export function sumsOf(region: Region): Promise<RegionSums> {
+  let s = sums.get(region.id);
+  if (!s) {
+    s = work(region);
+    s.catch(() => sums.delete(region.id));
+    sums.set(region.id, s);
+  }
+  return s;
+}
+async function work(region: Region): Promise<RegionSums> {
+  const cities: Record<string, CitySums> = {};
+  const kitchens = new Map<string, number>(), dishes = new Map<string, number>();
+  const add = (m: Map<string, number>, k: string) => m.set(k, (m.get(k) ?? 0) + 1);
+  let total = 0, buffet = 0, lunch = 0, first: Place[] = [];
+  const best: Record<string, Place> = {};
+  for (const f of filesOf(region)) {
+    const places = await file(f);
+    for (const p of places) {
+      const c = (cities[p.city] ??= { n: 0, kitchens: {}, buffet: 0, lunch: 0, districts: {}, lat: 0, lng: 0 });
+      total++;
+      c.n++;
+      c.lat += p.lat;
+      c.lng += p.lng;
+      if (p.district) c.districts[p.district] = (c.districts[p.district] ?? 0) + 1;
+      if (hasBuffet(p)) buffet++, c.buffet++;
+      if (hasLunch(p)) lunch++, c.lunch++;
+      for (const k of p.countries) add(kitchens, k), (c.kitchens[k] = (c.kitchens[k] ?? 0) + 1);
+      p.tags?.forEach((x) => add(dishes, x));
+    }
+    first = ranked([...first, ...places]).slice(0, 48);
+    for (const p of [...places].sort(byWeight)) {
+      const old = best[p.countries[0]];
+      if (p.checked && (!old || (!!p.photos && !old.photos) || (!!p.photos === !!old.photos && byWeight(p, old) < 0))) best[p.countries[0]] = p;
+    }
+  }
+  for (const c of Object.values(cities)) (c.lat /= c.n), (c.lng /= c.n);
+  return { total, buffet, lunch, cities, kitchens: sorted(kitchens), dishes: sorted(dishes), first: first.slice(0, 24), best };
+}
+/** Cities with their numbers for a list page, biggest first. */
+export const cityCounts = (s: RegionSums, of: Scope = {}): [string, number][] =>
+  sorted(new Map(Object.entries(s.cities).map(([c, x]) => [c, of.country ? (x.kitchens[of.country] ?? 0) : of.buffet ? x.buffet : of.lunch ? x.lunch : x.n] as const).filter(([, n]) => n > 0)));
 
 export async function findPlace(id: string) {
-  return (await loadPlaces(regionOf(id))).find((p) => p.id === id) ?? null;
+  const region = regionOf(id);
+  if (!region.cityFiles) return (await loadPlaces(region)).find((p) => p.id === id) ?? null;
+  // "fr-<slug>-<city>": more than one city's name can end the id ("saint-denis", "denis").
+  for (const city of Object.keys(region.cities)) {
+    const p = id.endsWith(`-${city}`) && (await loadPlaces(region, city)).find((x) => x.id === id);
+    if (p) return p;
+  }
+  return null;
 }
+/** Several at once, by id (the admin pages). */
+export const findPlaces = async (ids: Iterable<string>) => (await Promise.all([...new Set(ids)].map(findPlace))).filter((p): p is Place => !!p);
 /** Is this a review, report or event id of a restaurant that exists? */
 export async function isFoodId(id: string, prefix = "food:") {
   return id.startsWith(prefix) && !!(await findPlace(id.slice(prefix.length)));
@@ -51,14 +135,22 @@ export const indexable = (p: Place) => {
 export const MIN_LIST = 3;
 /** From this many on, a phone only loads the whole list when the visitor filters it or opens the map. */
 export const BIG_LIST = 1500;
+/** From this many on, the front page of a country only loads the part that the visitor asks for. */
+export const HUGE_LIST = 5000;
 
-export const toPin = (p: Place): Pin => ({
-  id: p.id, slug: p.slug, city: p.city, district: p.district, name: p.name, countries: p.countries, lat: p.lat, lng: p.lng,
-  address: p.address, hours: p.hours, special: p.special, tags: p.tags, mains: p.mains, checked: p.checked,
-  photo: p.photos?.[0], buffet: hasBuffet(p) || undefined, buffetPrice: p.lunch?.buffet ? p.lunch.price : p.buffetPrice,
-  ...(regionOf(p.id).lunch && hasLunch(p) ? { lunch: true, lunchPrice: p.lunch!.price } : {}),
-});
+export const toPin = (p: Place): Pin => {
+  const region = regionOf(p.id);
+  return {
+    id: p.id, slug: p.slug, city: p.city, district: p.district, name: p.name, countries: p.countries, lat: p.lat, lng: p.lng,
+    address: p.address, hours: p.hours, special: p.special, tags: p.tags, mains: p.mains, checked: p.checked,
+    photo: p.photos?.[0], buffet: hasBuffet(p) || undefined, buffetPrice: p.lunch?.buffet ? p.lunch.price : p.buffetPrice,
+    ...(region.lunch && hasLunch(p) ? { lunch: true, lunchPrice: p.lunch!.price } : {}),
+    // The browser doesn't know the names of the small towns (towns.ts).
+    ...(region.cities[p.city]?.file ? { town: region.cities[p.city].name } : {}),
+  };
+};
 
+const sorted = (m: Map<string, number>) => [...m].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
 export function count<T extends string>(items: T[]) {
   const m = new Map<T, number>();
   for (const i of items) m.set(i, (m.get(i) ?? 0) + 1);

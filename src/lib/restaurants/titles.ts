@@ -1,9 +1,9 @@
 // Titles and leads of the list pages, shared by the pages, the footer and the menus.
-import { count, ranked } from "./data";
+import { ranked, type RegionSums } from "./data";
 import { COUNTRIES, inCity, inDistrict } from "./names";
 import { REGIONS, type Region } from "./regions";
 import { FOOD, plCount } from "./strings";
-import { BASE, hasBuffet, hasLunch, money, type FoodLang, type Place } from "./types";
+import { BASE, hasBuffet, money, type FoodLang, type Place } from "./types";
 
 export interface Scope {
   /** The country the restaurants are in; Finland when left out. */
@@ -17,15 +17,9 @@ export interface Scope {
   buffet?: boolean;
   lunch?: boolean;
 }
-export const inScope = (p: Place, s: Scope) => (!s.country || p.countries.includes(s.country)) && (!s.city || p.city === s.city) && (!s.district || p.district === s.district) && (!s.buffet || hasBuffet(p)) && (!s.lunch || hasLunch(p));
 export const scopePath = (s: Scope) => [BASE, s.region?.path, s.buffet && "buffet", s.lunch && "lunch", s.country, s.city, s.district].filter(Boolean).join("/");
-/** In a town the guide only knows the buffets, so only its buffet page speaks for the whole town. In a country
- * with one city so far, the country's kitchen, buffet and lunch pages say the same as the city's, so only those are listed. */
-export const listed = (s: Scope) => {
-  const { cities } = s.region ?? REGIONS.FI;
-  if (!s.city) return !(s.country || s.buffet || s.lunch) || Object.keys(cities).length > 1;
-  return !!s.buffet || !cities[s.city]?.town;
-};
+/** In a country with one city so far, the country's kitchen, buffet and lunch pages say the same as the city's, so only those are listed. */
+export const listed = (s: Scope) => !!s.city || !(s.country || s.buffet || s.lunch) || Object.keys((s.region ?? REGIONS.FI).cities).length > 1;
 
 /** Polish: "wietnamska" → "wietnamskie". */
 const plPlural = (adj: string) => adj.replace(/a$/, "ie").replace(/([^k])ie$/, "$1e");
@@ -48,6 +42,9 @@ export function listTitle(s: Scope, lang: FoodLang) {
   const adj = c ? COUNTRIES[c].adj.fi.replace(/nen$/, "set") : "aasialaiset";
   return `${adj.charAt(0).toUpperCase()}${adj.slice(1)} ravintolat ${place}`;
 }
+
+/** The lead of a country's front page. */
+export const hubLead = (s: RegionSums, lang: FoodLang) => FOOD[lang].intro(s.total, Object.keys(s.cities).length, s.kitchens.length);
 
 export function listLead(s: Scope, places: Place[], lang: FoodLang) {
   const region = s.region ?? REGIONS.FI;
@@ -77,7 +74,6 @@ export function listLead(s: Scope, places: Place[], lang: FoodLang) {
       de: `${t.restaurants(n)} mit asiatischem Mittagstisch${from ? `, ab ${from}` : ""}. Preise, Mittagszeiten, Karte und Route.`,
     }[lang];
   }
-  if (!s.country && !s.city) return t.intro(n, new Set(places.map((p) => p.city)).size, count(places.flatMap((p) => p.countries)).length);
   const buffet = places.filter(hasBuffet).length;
   const first = ranked(places).slice(0, 3).map((p) => p.name).join(", ");
   return {

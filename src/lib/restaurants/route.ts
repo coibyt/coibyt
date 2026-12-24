@@ -3,11 +3,11 @@
 //   other countries  <country>, <country>/<kitchen | city | buffet | lunch>, <country>/…/<city>,
 //                    <country>/<city>/<restaurant>, <country>/<city>/<district>
 import type { Metadata } from "next";
-import { MIN_LIST, indexable, loadPlaces } from "./data";
+import { MIN_LIST, indexable, loadPlaces, placesIn, sumsOf } from "./data";
 import { foodMeta } from "./meta";
 import { COUNTRIES, cityName, cuisine, inCity, isCity } from "./names";
 import { foodLangIn, type Region } from "./regions";
-import { inScope, listLead, listed, listTitle, scopePath, type Scope } from "./titles";
+import { hubLead, listLead, listed, listTitle, scopePath, type Scope } from "./titles";
 import { placePath, splitPath, type FoodLang, type Place } from "./types";
 
 export type Found = { region: Region; lang: FoodLang } & ({ place: Place; scope?: undefined } | { place?: undefined; scope: Scope; places: Place[] });
@@ -18,10 +18,11 @@ export async function findPage(locale: string, parts: string[]): Promise<Found |
   const [a, b, ...more] = rest;
   if (more.length) return null;
   const list = async (scope: Scope): Promise<Found | null> => {
-    const places = (await loadPlaces(region, scope.city)).filter((p) => inScope(p, scope));
+    const places = await placesIn(region, scope);
     return places.length ? { region, lang, scope: { ...scope, region }, places } : null;
   };
-  if (!a) return list({});
+  // A country's front page works with its numbers (sumsOf), not with every restaurant.
+  if (!a) return { region, lang, scope: { region }, places: [] };
   const kind: Scope | null = a === "buffet" ? { buffet: true } : a === "lunch" && region.lunch ? { lunch: true } : Object.hasOwn(COUNTRIES, a) ? { country: a } : null;
   if (kind) return b && !isCity(b, region) ? null : list({ ...kind, city: b });
   if (!isCity(a, region)) return null;
@@ -35,6 +36,7 @@ export async function pageMeta(locale: string, parts: string[]): Promise<Metadat
   const f = await findPage(locale, parts);
   if (!f) return {};
   const { region, lang } = f;
+  if (!f.scope?.country && !f.scope?.city && !f.scope?.buffet && !f.scope?.lunch && f.scope) return foodMeta({ title: listTitle(f.scope, lang), description: hubLead(await sumsOf(region), lang), path: scopePath(f.scope), lang, region });
   if (f.scope) return foodMeta({ title: listTitle(f.scope, lang), description: listLead(f.scope, f.places, lang), path: scopePath(f.scope), lang, region, index: f.places.length >= MIN_LIST && listed(f.scope) });
   const p = f.place;
   const kind = cuisine(p.countries, lang);
