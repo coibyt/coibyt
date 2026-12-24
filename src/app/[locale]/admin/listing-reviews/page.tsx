@@ -5,7 +5,7 @@ import { findPlaces } from "@/lib/restaurants/data";
 import { placePath, reviewId } from "@/lib/restaurants/types";
 import { loadFleas } from "@/lib/flea/data";
 import { fleaName, fleaPath, fleaReviewId } from "@/lib/flea/types";
-import { loadStores } from "@/lib/groceries/data";
+import { loadAllStores } from "@/lib/groceries/data";
 import { TIP_PREFIX } from "@/lib/groceries/tips";
 import { shopReviewId, storeName, storePath } from "@/lib/groceries/types";
 import { REVIEW_STICKERS, type ReviewSticker } from "@/lib/listings/review-stickers";
@@ -24,7 +24,7 @@ export default async function AdminListingReviewsPage() {
   ]);
   const salons = new Map(Object.values(MARKETS).flatMap((m) => m.listings.map((l) => [l.id, { name: l.name, href: profilePath(m, l.id) }] as const)));
   for (const p of await findPlaces([...flagged, ...latest].map((r) => r.listingId).filter((id) => id.startsWith("food:")).map((id) => id.slice(5)))) salons.set(reviewId(p.id), { name: p.name, href: placePath(p) });
-  for (const s of await loadStores()) salons.set(shopReviewId(s.id), { name: storeName(s), href: storePath(s) });
+  for (const s of await loadAllStores()) salons.set(shopReviewId(s.id), { name: storeName(s), href: storePath(s) });
   for (const s of await loadFleas()) salons.set(fleaReviewId(s.id), { name: fleaName(s), href: fleaPath(s) });
   const date = new Intl.DateTimeFormat("vi-VN", { dateStyle: "short", timeStyle: "short", timeZone: "Europe/Helsinki" });
 

@@ -11,7 +11,7 @@ import { FLEA_BASE } from "@/lib/flea/types";
 import { REGION_LIST, foodLangIn } from "@/lib/restaurants/regions";
 import { listTitle } from "@/lib/restaurants/titles";
 import { foodLang, regionBase } from "@/lib/restaurants/types";
-import { SHOP } from "@/lib/groceries/strings";
+import { shopNav } from "@/lib/groceries/strings";
 import { SHOP_BASE } from "@/lib/groceries/types";
 import { alternatesFor } from "@/lib/seo";
 
@@ -182,7 +182,7 @@ export default async function SitemapPage({ params }: { params: Promise<{ locale
             ))}
             <li>
               <Link href={SHOP_BASE} className={linkClass}>
-                {SHOP[foodLang(locale)].nav}
+                {shopNav(foodLang(locale))}
               </Link>
             </li>
             <li>

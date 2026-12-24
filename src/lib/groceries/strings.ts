@@ -1,11 +1,11 @@
+import { SHOP_REGIONS, type ShopRegion } from "./regions";
+import { pl } from "./strings-pl";
 import type { Lang } from "./types";
 
 const vi = {
-  nav: "Siêu thị châu Á ở Phần Lan",
   home: "Trang chủ",
   hub: "Siêu thị châu Á",
   title: (where: string) => `Siêu thị châu Á ${where}`,
-  inFinland: "ở Phần Lan",
   stores: (n: number) => `${n} cửa hàng`,
   intro: (n: number, c: number) => `${n} cửa hàng thực phẩm châu Á tại ${c} thành phố. Tìm nơi bán rau thơm, nước mắm, gạo, bánh phở, xem cửa hàng nào đang mở và đường đi.`,
   cityIntro: (n: number, first: string) => `${n} cửa hàng thực phẩm châu Á, trong đó có ${first}. Xem giờ mở cửa, hàng có bán, bản đồ và đường đi.`,
@@ -14,7 +14,11 @@ const vi = {
   country: "Hàng nước nào", allCountries: "Hàng mọi nước", city: "Thành phố", allCities: "Mọi nơi",
   map: "Xem bản đồ", list: "Xem danh sách", more: "Xem thêm cửa hàng", none: "Chưa có cửa hàng nào khớp. Bạn bỏ bớt bộ lọc nhé.", clear: "Bỏ lọc",
   geoFailed: "Không lấy được vị trí của bạn. Bạn cho phép trang dùng vị trí rồi thử lại nhé.",
-  details: "Xem cửa hàng", checked: "Đã đối chiếu với trang của cửa hàng", byCity: "Chọn theo thành phố", restaurantsToo: "Nhà hàng châu Á ở Phần Lan",
+  details: "Xem cửa hàng", checked: "Đã đối chiếu với trang của cửa hàng", byCity: "Chọn theo thành phố", 
+  restaurants: (where: string) => `Nhà hàng châu Á ${where}`, otherCountries: "Siêu thị châu Á ở nước khác",
+  markets: "Chợ và trung tâm bán sỉ", inMarket: "Cửa hàng thực phẩm trong chợ", marketHours: "Giờ mở cửa của chợ",
+  sundayTitle: "Chủ nhật có mở cửa không?", sundayText: (where: string, dates: string) => `${where}, phần lớn cửa hàng phải đóng cửa Chủ nhật. Những Chủ nhật được bán hàng sắp tới: ${dates}. Một số cửa hàng, nhất là nơi chính chủ đứng bán, vẫn mở các Chủ nhật khác.`,
+  sundayRow: "Chủ nhật được bán hàng", sundayNote: (day: string) => `Chủ nhật thường thì nghỉ. Chủ nhật được bán hàng tiếp theo: ${day}.`,
   directions: "Chỉ đường", call: "Gọi điện", website: "Website", shopOnline: "Mua online", facebook: "Facebook", instagram: "Instagram",
   hours: "Giờ mở cửa", hoursSite: (d: string) => `Theo trang của cửa hàng, kiểm tra ngày ${d}.`, hoursOsm: "Theo OpenStreetMap, chưa xác nhận với cửa hàng.", hoursUnknown: "Chưa rõ giờ mở cửa. Bạn gọi hỏi trước khi đến nhé.", special: "Ngày đặc biệt", closedDay: "Nghỉ", holiday: "Ngày lễ: hãy hỏi cửa hàng giờ mở cửa",
   facts: "Thông tin nhanh", phone: "Điện thoại", origin: "Chuyên hàng", goods: "Có bán", delivery: "Giao hàng", yes: "Có", fresh: "Ngày hàng tươi về", vietnamese: "Tiếng Việt", vietnameseYes: "Có nhân viên nói tiếng Việt", vietnameseSite: "Website có tiếng Việt", approx: "Vị trí trên bản đồ là gần đúng. Bạn đi theo địa chỉ nhé.", since: "Hoạt động từ",
@@ -30,11 +34,9 @@ const vi = {
 export type ShopStrings = typeof vi;
 
 const en: ShopStrings = {
-  nav: "Asian grocery stores in Finland",
   home: "Home",
   hub: "Asian grocery stores",
   title: (where) => `Asian grocery stores ${where}`,
-  inFinland: "in Finland",
   stores: (n) => (n === 1 ? "1 store" : `${n} stores`),
   intro: (n, c) => `${n} Asian food stores in ${c} towns. Find fresh herbs, fish sauce, rice and rice noodles, and see which stores are open now and how to get there.`,
   cityIntro: (n, first) => `${n} Asian food stores, including ${first}. Opening hours, what they sell, map and directions.`,
@@ -43,7 +45,11 @@ const en: ShopStrings = {
   country: "Goods from", allCountries: "Goods from any country", city: "Town", allCities: "All towns",
   map: "Show map", list: "Show list", more: "Show more", none: "No stores match yet. Try removing a filter.", clear: "Clear filters",
   geoFailed: "We couldn't get your location. Allow location for this page and try again.",
-  details: "View store", checked: "Checked on the store's own page", byCity: "Browse by town", restaurantsToo: "Asian restaurants in Finland",
+  details: "View store", checked: "Checked on the store's own page", byCity: "Browse by town", 
+  restaurants: (where) => `Asian restaurants ${where}`, otherCountries: "Asian grocery stores in other countries",
+  markets: "Markets and trade centres", inMarket: "Food stores at the market", marketHours: "Market opening hours",
+  sundayTitle: "Are stores open on Sundays?", sundayText: (where, dates) => `${where}, most stores have to close on Sundays. The next Sundays with shopping: ${dates}. Some stores, mainly those where the owner serves customers, also open on other Sundays.`,
+  sundayRow: "Trading Sundays", sundayNote: (day) => `Closed on ordinary Sundays. Next Sunday with shopping: ${day}.`,
   directions: "Directions", call: "Call", website: "Website", shopOnline: "Shop online", facebook: "Facebook", instagram: "Instagram",
   hours: "Opening hours", hoursSite: (d) => `From the store's own page, checked on ${d}.`, hoursOsm: "From OpenStreetMap, not confirmed with the store.", hoursUnknown: "Hours not known. Please call before you go.", special: "Special dates", closedDay: "Closed", holiday: "Holiday: ask the store for hours",
   facts: "At a glance", phone: "Phone", origin: "Goods from", goods: "Sells", delivery: "Delivery", yes: "Yes", fresh: "Fresh goods arrive", vietnamese: "Vietnamese", vietnameseYes: "Staff speak Vietnamese", vietnameseSite: "Website in Vietnamese", approx: "The pin is approximate. Please follow the address.", since: "In business since",
@@ -58,11 +64,9 @@ const en: ShopStrings = {
 };
 
 const fi: ShopStrings = {
-  nav: "Aasialaiset ruokakaupat Suomessa",
   home: "Etusivu",
   hub: "Aasialaiset ruokakaupat",
   title: (where) => `Aasialaiset ruokakaupat ${where}`,
-  inFinland: "Suomessa",
   stores: (n) => (n === 1 ? "1 kauppa" : `${n} kauppaa`),
   intro: (n, c) => `${n} aasialaista ruokakauppaa, ${c} paikkakuntaa. Etsi tuoreet yrtit, kalakastike, riisi ja riisinuudelit, ja katso, mikä kauppa on auki nyt ja miten sinne pääsee.`,
   cityIntro: (n, first) => `${n} aasialaista ruokakauppaa, muun muassa ${first}. Aukioloajat, valikoima, kartta ja reittiohjeet.`,
@@ -71,7 +75,11 @@ const fi: ShopStrings = {
   country: "Tuotteiden maa", allCountries: "Kaikkien maiden tuotteet", city: "Paikkakunta", allCities: "Kaikki kunnat",
   map: "Näytä kartta", list: "Näytä lista", more: "Näytä lisää", none: "Yhtään kauppaa ei löytynyt. Kokeile poistaa jokin rajaus.", clear: "Poista rajaukset",
   geoFailed: "Sijaintia ei saatu. Salli sijainti tälle sivulle ja yritä uudelleen.",
-  details: "Katso kauppa", checked: "Tarkistettu kaupan omalta sivulta", byCity: "Selaa paikkakunnittain", restaurantsToo: "Aasialaiset ravintolat Suomessa",
+  details: "Katso kauppa", checked: "Tarkistettu kaupan omalta sivulta", byCity: "Selaa paikkakunnittain", 
+  restaurants: (where) => `Aasialaiset ravintolat ${where}`, otherCountries: "Aasialaisia ruokakauppoja muissa maissa",
+  markets: "Torit ja tukkukeskukset", inMarket: "Alueen ruokakaupat", marketHours: "Alueen aukioloajat",
+  sundayTitle: "Ovatko kaupat auki sunnuntaisin?", sundayText: (where, dates) => `${where} useimpien kauppojen on oltava suljettuina sunnuntaisin. Seuraavat sunnuntait, jolloin kaupat saavat olla auki: ${dates}. Osa kaupoista, etenkin ne, joissa omistaja palvelee itse, on auki sunnuntaisin myös muulloin.`,
+  sundayRow: "Kauppasunnuntait", sundayNote: (day) => `Tavallisesti sunnuntaisin suljettu. Seuraava kauppasunnuntai: ${day}.`,
   directions: "Reittiohjeet", call: "Soita", website: "Verkkosivut", shopOnline: "Verkkokauppa", facebook: "Facebook", instagram: "Instagram",
   hours: "Aukioloajat", hoursSite: (d) => `Kaupan omalta sivulta, tarkistettu ${d}.`, hoursOsm: "OpenStreetMapista, ei vahvistettu kaupalta.", hoursUnknown: "Aukioloajat eivät ole tiedossa. Soita ennen kuin lähdet.", special: "Poikkeukset", closedDay: "Suljettu", holiday: "Pyhäpäivä: kysy aukiolo kaupasta",
   facts: "Lyhyesti", phone: "Puhelin", origin: "Tuotteiden maat", goods: "Valikoimassa", delivery: "Toimitus", yes: "Kyllä", fresh: "Tuoretavara saapuu", vietnamese: "Vietnamin kieli", vietnameseYes: "Palvelua vietnamiksi", vietnameseSite: "Verkkosivut vietnamiksi", approx: "Sijainti kartalla on likimääräinen. Seuraa osoitetta.", since: "Toiminut vuodesta",
@@ -84,4 +92,6 @@ const fi: ShopStrings = {
   tip: { button: "Näin täällä myytävän…", title: "Mitä olet nähnyt täällä?", pick: "Valitse, mitä olet nähnyt", fresh: "Minä päivänä tuoretavara saapuu?", freshAny: "En tiedä", vietnamese: "Palvelua vietnamiksi", note: "Muuta (valinnainen)", noteHint: "Esimerkiksi vietnaminkorianteri, veripeippi tai riisipaperi. Älä kirjoita nimiä tai puhelinnumeroita.", empty: "Valitse ainakin yksi kohta tai kirjoita muutama sana.", send: "Lähetä", sending: "Lähetetään…", close: "Sulje", thanks: "Kiitos. Tieto näkyy, kun olemme tarkistaneet sen.", failed: "Lähetys ei onnistunut. Yritä uudelleen.", link: "Lisätiedoissa ei voi olla linkkejä." },
   missing: { heading: "Puuttuuko jokin kauppa?", text: "Kerro kaupan nimi ja osoite. Tarkistamme tiedot ja lisäämme kaupan kartalle.", button: "Lisää puuttuva kauppa", title: "Lisää puuttuva kauppa", store: "Kaupan nimi", address: "Osoite tai paikkakunta", link: "Verkkosivut tai Facebook (valinnainen)", more: "Mitä kauppa myy? (valinnainen)", email: "Sähköpostisi (valinnainen)", emailHint: "Käytämme sitä vain, jos meillä on kysyttävää.", send: "Lähetä", sending: "Lähetetään…", close: "Sulje", thanks: "Kiitos. Tarkistamme tämän kaupan.", failed: "Lähetys ei onnistunut. Tarkista kentät ja yritä uudelleen." },
 };
-export const SHOP: Record<Lang, ShopStrings> = { vi, en, fi };
+export const SHOP: Record<Lang, ShopStrings> = { vi, en, fi, pl };
+/** "Asian grocery stores in Finland": the name of one country's part. */
+export const shopNav = (lang: Lang, r: ShopRegion = SHOP_REGIONS.FI) => SHOP[lang].title(r.food.in[lang]);

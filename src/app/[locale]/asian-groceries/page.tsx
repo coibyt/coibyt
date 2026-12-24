@@ -1,21 +1,17 @@
 import type { Metadata } from "next";
-import { setRequestLocale } from "next-intl/server";
-import { GroceryListPage, groceryLead, groceryTitle } from "@/components/groceries/list-page";
-import { loadStores } from "@/lib/groceries/data";
-import { SHOP_BASE } from "@/lib/groceries/types";
-import { foodMeta } from "@/lib/restaurants/meta";
-import { foodLang } from "@/lib/restaurants/types";
+import { ShopGuidePage } from "@/components/groceries/guide-page";
+import { shopPageMeta } from "@/lib/groceries/route";
 
 export const revalidate = 3600;
 type Props = { params: Promise<{ locale: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const lang = foodLang((await params).locale);
-  return foodMeta({ title: groceryTitle(undefined, lang), description: groceryLead(undefined, await loadStores(), lang), path: SHOP_BASE, lang });
+  const { locale } = await params;
+  return shopPageMeta(locale, []);
 }
 
+/** See lib/groceries/route.ts for the addresses. */
 export default async function Page({ params }: Props) {
   const { locale } = await params;
-  setRequestLocale(locale);
-  return <GroceryListPage lang={foodLang(locale)} />;
+  return <ShopGuidePage locale={locale} parts={[]} />;
 }

@@ -6,7 +6,7 @@ import { findStore } from "@/lib/groceries/data";
 import { tipSchema } from "@/lib/groceries/tips";
 import { shopTipId } from "@/lib/groceries/types";
 
-const LINK = /https?:|www\.|\w\.(com|net|org|info|xyz|top|shop|vn|fi|ru|io)\b/i;
+const LINK = /https?:|www\.|\w\.(com|net|org|info|xyz|top|shop|vn|fi|pl|ru|io)\b/i;
 const schema = tipSchema.extend({ id: z.string().max(90) });
 
 /** Public: "I saw them selling …" about an Asian grocery store. Waits for an admin (/admin/grocery-tips). */

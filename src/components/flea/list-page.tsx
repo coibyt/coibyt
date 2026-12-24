@@ -7,7 +7,7 @@ import { FLEA_MIN_CITY, loadFleas, rankedFleas, toFleaPin } from "@/lib/flea/dat
 import { KINDS, cityName, inCity, join } from "@/lib/flea/names";
 import { FLEA, KKV_URL } from "@/lib/flea/strings";
 import { FLEA_BASE, FLEA_DAY, fleaName, fleaPath, type Flea, type Lang } from "@/lib/flea/types";
-import { SHOP } from "@/lib/groceries/strings";
+import { shopNav } from "@/lib/groceries/strings";
 import { SHOP_BASE } from "@/lib/groceries/types";
 import { count } from "@/lib/restaurants/data";
 import { fmtDay } from "@/lib/restaurants/types";
@@ -119,7 +119,7 @@ export async function FleaListPage({ city, lang }: { city?: string; lang: Lang }
         )}
         <p>
           <Link href={SHOP_BASE} className={linkRow}>
-            {SHOP[lang].nav} <span aria-hidden className="text-[#b08a3e]">→</span>
+            {shopNav(lang)} <span aria-hidden className="text-[#b08a3e]">→</span>
           </Link>
         </p>
         <p className="text-sm text-ink-500">

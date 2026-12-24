@@ -12,6 +12,7 @@ import { OwnerForm } from "@/components/restaurants/owner-form";
 import { PlaceMap } from "@/components/restaurants/place-map";
 import { RestaurantPhoto } from "@/components/restaurants/restaurant-photo";
 import { NearStores } from "@/components/groceries/near-stores";
+import { SHOP_REGION_LIST, shopLangIn } from "@/lib/groceries/regions";
 import { prisma } from "@/lib/prisma";
 import { osmHours, restaurantArticle, showHours } from "@/lib/restaurants/article";
 import { loadPlaces, nearest } from "@/lib/restaurants/data";
@@ -29,6 +30,8 @@ const host = (u: string) => new URL(u).host.replace(/^www\./, "");
 export async function RestaurantProfile({ p, lang }: { p: Place; lang: FoodLang }) {
   const t = FOOD[lang];
   const region = regionOf(p.id);
+  // This country's part of the grocery guide, if there is one.
+  const shops = SHOP_REGION_LIST.find((r) => r.food.id === region.id);
   const base = regionBase(region);
   const city = cityName(p.city, region, lang);
   const places = await loadPlaces(region, region.cityFiles ? p.city : undefined);
@@ -271,7 +274,7 @@ export async function RestaurantProfile({ p, lang }: { p: Place; lang: FoodLang 
             </ul>
           </section>
         )}
-        {region.id === "FI" && <NearStores at={p} lang={foodLang(lang)} />}
+        {shops && <NearStores at={p} lang={shopLangIn(lang, shops)} region={shops} />}
       </div>
     </div>
   );

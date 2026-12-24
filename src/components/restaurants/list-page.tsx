@@ -11,13 +11,15 @@ import { REGIONS, REGION_LIST, foodLangIn } from "@/lib/restaurants/regions";
 import { FOOD } from "@/lib/restaurants/strings";
 import { hubLead, listLead, listTitle, listed, scopePath, type Scope } from "@/lib/restaurants/titles";
 import { fmtDay, foodLang, hasBuffet, hasLunch, km, placePath, regionBase, type FoodLang } from "@/lib/restaurants/types";
-import { SHOP } from "@/lib/groceries/strings";
-import { SHOP_BASE } from "@/lib/groceries/types";
+import { liveShopRegions } from "@/lib/groceries/data";
+import { shopBase, shopLangIn } from "@/lib/groceries/regions";
+import { shopNav } from "@/lib/groceries/strings";
 import { jsonLd, localizedUrl } from "@/lib/seo";
 
 export async function RestaurantListPage({ scope, lang }: { scope: Scope; lang: FoodLang }) {
   const t = FOOD[lang];
   const region = scope.region ?? REGIONS.FI;
+  const shops = (await liveShopRegions()).find((x) => x.region.food.id === region.id)?.region;
   const base = regionBase(region);
   const offer = scope.buffet || scope.lunch;
   const hub = !scope.country && !scope.city && !offer;
@@ -197,10 +199,10 @@ export async function RestaurantListPage({ scope, lang }: { scope: Scope; lang: 
             </div>
           </section>
         )}
-        {region.id === "FI" && (
+        {shops && (
           <p>
-            <Link href={SHOP_BASE} className={linkRow}>
-              {SHOP[foodLang(lang)].nav} <span aria-hidden className="text-[#b08a3e]">→</span>
+            <Link href={shopBase(shops)} className={linkRow}>
+              {shopNav(shopLangIn(lang, shops), shops)} <span aria-hidden className="text-[#b08a3e]">→</span>
             </Link>
           </p>
         )}

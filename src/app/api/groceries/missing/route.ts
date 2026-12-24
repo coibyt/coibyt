@@ -10,8 +10,10 @@ const schema = z.object({
   link: z.string().trim().max(300).optional(),
   more: z.string().trim().max(1000).optional(),
   email: z.union([z.literal(""), z.string().trim().toLowerCase().email().max(180)]).optional(),
-  locale: z.enum(["vi", "en", "fi"]),
+  locale: z.enum(["vi", "en", "fi", "pl"]),
   guide: z.literal("flea").optional(),
+  /** The country of the guide, when it isn't Finland. */
+  country: z.string().regex(/^[A-Z]{2}$/).optional(),
 });
 
 /** Public: a visitor names an Asian grocery store, or a second-hand place (`guide: "flea"`), that isn't in the guide. Goes to the support inbox (/admin/support). */
@@ -19,8 +21,8 @@ export async function POST(req: Request) {
   if (!rateLimit(`grocery-missing:${await clientIp()}`, 5, 60 * 60_000)) return NextResponse.json({ ok: false }, { status: 429 });
   const parsed = schema.safeParse(await req.json().catch(() => null));
   if (!parsed.success) return NextResponse.json({ ok: false }, { status: 400 });
-  const { store, address, link, more, email, locale, guide } = parsed.data;
-  const content = [`[${guide ? "Chợ đồ cũ" : "Siêu thị châu Á"} còn thiếu] ${store}`, `Địa chỉ: ${address}`, link && `Link: ${link}`, more && `Có bán: ${more}`].filter(Boolean).join("\n");
+  const { store, address, link, more, email, locale, guide, country } = parsed.data;
+  const content = [`[${guide ? "Chợ đồ cũ" : "Siêu thị châu Á"}${country ? ` ${country}` : ""} còn thiếu] ${store}`, `Địa chỉ: ${address}`, link && `Link: ${link}`, more && `Có bán: ${more}`].filter(Boolean).join("\n");
   await prisma.supportThread.create({
     data: { guestToken: newGuestToken(), guestName: "Khách góp cửa hàng", guestEmail: email || null, locale, aiPaused: true, messages: { create: { fromAdmin: false, content } } },
   });

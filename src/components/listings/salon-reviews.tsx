@@ -231,6 +231,7 @@ const SHOP_TEXT: typeof FOOD_TEXT = {
   vi: { first: "Hãy là người đầu tiên đánh giá cửa hàng này.", source: "Đánh giá do khách truy cập gửi. VaraaAi không xác minh khách đã mua hàng ở đây. Bạn thấy nội dung sai hoặc xấu thì bấm Báo xấu." },
   en: { first: "Be the first to review this store.", source: "Reviews are sent by visitors. VaraaAi doesn't verify that they have shopped here. If something is false or offensive, press Report." },
   fi: { first: "Ole ensimmäinen, joka arvostelee tämän kaupan.", source: "Arvostelut ovat kävijöiden lähettämiä. VaraaAi ei varmista, että he ovat asioineet kaupassa. Jos sisältö on virheellistä tai asiatonta, paina Ilmoita." },
+  pl: { first: "Dodaj pierwszą opinię o tym sklepie.", source: "Opinie pochodzą od odwiedzających stronę. VaraaAi nie sprawdza, czy autorzy robili tu zakupy. Jeśli coś jest nieprawdziwe lub obraźliwe, dotknij „Zgłoś”." },
 };
 
 /** Reviews of a directory salon or a website template. Loaded in the browser, so the page itself stays cached. */

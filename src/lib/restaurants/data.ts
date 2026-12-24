@@ -31,6 +31,7 @@ export async function pickPlaces(region: Region, fits: (p: Place) => boolean): P
 }
 /** The restaurants around a point: about 55 km each way. Reads only the files of the cities there. */
 export async function placesNear(region: Region, lat: number, lng: number): Promise<Place[]> {
+  if (!region.cityFiles) return loadPlaces(region);
   const inside = (p: { lat: number; lng: number }, more = 0) => Math.abs(p.lat - lat) <= 0.5 + more && Math.abs(p.lng - lng) <= 0.75 + more;
   const files = new Set(Object.entries((await sumsOf(region)).cities).filter(([, c]) => inside(c, 0.2)).map(([c]) => fileOf(region, c)));
   const out: Place[] = [];

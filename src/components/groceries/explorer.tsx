@@ -6,7 +6,9 @@ import { PlaceMap } from "@/components/restaurants/place-map";
 import { useNow } from "@/components/restaurants/open-badge";
 import { StoreCard } from "@/components/groceries/store-card";
 import { FILTER_GOODS, GOODS, SHOP_COUNTRIES, cityName, originText } from "@/lib/groceries/names";
+import { SHOP_REGIONS, type ShopRegionId } from "@/lib/groceries/regions";
 import { SHOP } from "@/lib/groceries/strings";
+import { openHours } from "@/lib/groceries/sundays";
 import { storeName, storePath, type Lang, type StorePin } from "@/lib/groceries/types";
 import { openState } from "@/lib/restaurants/hours";
 import { km } from "@/lib/restaurants/types";
@@ -22,8 +24,9 @@ const tally = (keys: string[]) => {
 };
 
 /** What to buy, filters, list and map. All stores come with the page: there are about a hundred. */
-export function StoreExplorer({ stores, city: fixedCity, lang }: { stores: StorePin[]; city?: string; lang: Lang }) {
+export function StoreExplorer({ stores, city: fixedCity, region: regionId, lang }: { stores: StorePin[]; city?: string; region: ShopRegionId; lang: Lang }) {
   const t = SHOP[lang];
+  const region = SHOP_REGIONS[regionId];
   const now = useNow();
   const [goods, setGoods] = useState<string[]>([]);
   const [country, setCountry] = useState("");
@@ -50,8 +53,8 @@ export function StoreExplorer({ stores, city: fixedCity, lang }: { stores: Store
   }, [fixedCity, stores]);
 
   const options = useMemo(
-    () => ({ goods: new Map(tally(stores.flatMap((p) => p.goods ?? []))), countries: tally(stores.flatMap((p) => p.countries)), cities: tally(stores.map((p) => p.city)) }),
-    [stores],
+    () => ({ goods: new Map(tally(stores.flatMap((p) => p.goods ?? []))), countries: tally(stores.flatMap((p) => p.countries)), cities: tally(stores.map((p) => p.city)), towns: new Map(stores.map((p) => [p.city, p.town ?? cityName(p.city, region, lang)])) }),
+    [stores, region, lang],
   );
   const active = !!(goods.length || country || city || q || open || delivery || me);
   const found = useMemo(() => {
@@ -60,13 +63,13 @@ export function StoreExplorer({ stores, city: fixedCity, lang }: { stores: Store
       .filter((p) => goods.every((g) => p.goods?.includes(g)) && (!country || p.countries.includes(country)) && (!city || p.city === city) && (!delivery || p.delivery))
       .filter((p) => {
         if (!words.length) return true;
-        const text = plain([storeName(p), p.address, cityName(p.city), ...p.countries.map((c) => SHOP_COUNTRIES[c].name[lang]), ...(p.goods ?? []).map((x) => GOODS[x][lang])].join(" "));
+        const text = plain([storeName(p), p.address, options.towns.get(p.city), ...p.countries.map((c) => SHOP_COUNTRIES[c].name[lang]), ...(p.goods ?? []).map((x) => GOODS[x][lang])].join(" "));
         return words.every((w) => text.includes(w));
       })
-      .filter((p) => !open || (now && openState(p, now).state === "open"))
+      .filter((p) => !open || (now && openState(openHours(p, now), now, region.food).state === "open"))
       .map((p) => ({ p, away: me ? km({ lat: me[0], lng: me[1] }, p) : undefined }));
     return me ? list.sort((a, b) => a.away! - b.away!) : list;
-  }, [stores, goods, country, city, delivery, q, open, now, me, lang]);
+  }, [stores, goods, country, city, delivery, q, open, now, me, lang, region, options]);
   const pins = useMemo(() => found.map(({ p }) => ({ ...p, name: storeName(p), href: storePath(p), sub: originText(p.countries.slice(0, 3), lang), label: t.details })), [found, lang, t]);
   useEffect(() => setShown(PAGE), [goods, country, city, q, open, delivery, me]);
 
@@ -143,7 +146,7 @@ export function StoreExplorer({ stores, city: fixedCity, lang }: { stores: Store
             <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder={t.search} className={`${field} pl-10 placeholder:text-ink-400`} />
           </label>
           {select(t.country, t.allCountries, country, setCountry, options.countries.map(([k, n]) => [k, SHOP_COUNTRIES[k].name[lang], n]))}
-          {!fixedCity && select(t.city, t.allCities, city, setCity, options.cities.map(([k, n]) => [k, cityName(k), n]))}
+          {!fixedCity && select(t.city, t.allCities, city, setCity, options.cities.map(([k, n]) => [k, options.towns.get(k)!, n]))}
         </div>
         <div className="mt-3 flex flex-wrap items-center gap-2">
           <button type="button" onClick={locate} aria-pressed={!!me} disabled={locating} className={chip(!!me)}>
@@ -194,7 +197,7 @@ export function StoreExplorer({ stores, city: fixedCity, lang }: { stores: Store
         </div>
         {(wide || mobileMap) && (
           <div className="h-[70dvh] overflow-hidden rounded-3xl border border-ink-100 lg:sticky lg:top-24 lg:h-[calc(100dvh-8rem)]">
-            <PlaceMap pins={pins} me={me} lang={lang} />
+            <PlaceMap pins={pins} me={me} lang={lang} region={region.food.id} />
           </div>
         )}
       </div>

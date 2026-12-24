@@ -15,8 +15,8 @@ const nextConfig = {
   // make sure that file and the price-list fonts ship with the route.
   serverExternalPackages: ["harfbuzzjs"],
   outputFileTracingIncludes: {
-    // The restaurant guide reads its data from disk (lib/restaurants/data.ts).
-    "/**/*": ["./src/content/restaurants/**/*.json"],
+    // The restaurant and grocery guides read their data from disk (lib/restaurants/data.ts, lib/groceries/data.ts).
+    "/**/*": ["./src/content/restaurants/**/*.json", "./src/content/groceries/*.json"],
     "/api/tools/price-list/pdf": ["./node_modules/harfbuzzjs/dist/**/*", "./public/fonts/price-list/**/*"],
     "/api/tools/render-pdf": ["./node_modules/harfbuzzjs/dist/**/*", "./public/fonts/price-list/**/*"],
   },

@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { shopSitemaps } from "@/lib/groceries/sitemap";
 import { regionSitemaps } from "@/lib/restaurants/sitemap";
 
 const SITE = process.env.NEXT_PUBLIC_SITE_URL ?? "https://varaaai.com";
@@ -22,7 +23,7 @@ const AI_CRAWLERS = [
   "meta-externalagent",
 ];
 
-export default function robots(): MetadataRoute.Robots {
+export default async function robots(): Promise<MetadataRoute.Robots> {
   // Private areas, both unprefixed (vi) and under a locale prefix (/en/...).
   const privatePaths = ["/business/dashboard", "/admin", "/account", "/auth", "/booking"];
   const disallow = ["/api/", "/embed/", ...privatePaths, ...privatePaths.map((p) => `/*${p}`)];
@@ -32,6 +33,6 @@ export default function robots(): MetadataRoute.Robots {
       // A named group replaces "*" for that crawler, so the private areas are repeated.
       { userAgent: AI_CRAWLERS, allow: "/", disallow },
     ],
-    sitemap: [`${SITE}/sitemap.xml`, ...regionSitemaps()],
+    sitemap: [`${SITE}/sitemap.xml`, ...regionSitemaps(), ...(await shopSitemaps())],
   };
 }

@@ -120,6 +120,7 @@ const SHOP_TEXT: typeof FOOD_TEXT = {
   vi: { ask: "Báo đã đóng cửa", title: "Cửa hàng này đã đóng cửa?", body: "Bạn xác nhận cửa hàng này không còn hoạt động nữa? Chúng tôi sẽ kiểm tra trước khi gỡ.", hint: "Ví dụ: ảnh mặt tiền hoặc bảng thông báo", thanks: "Cảm ơn bạn. Chúng tôi sẽ kiểm tra lại cửa hàng này." },
   en: { ask: "Report this store as closed", title: "Has this store closed?", body: "Can you confirm that this store is no longer in business? We'll check before removing it.", hint: "For example the shopfront or a notice on the door", thanks: "Thank you. We'll check this store." },
   fi: { ask: "Ilmoita, että kauppa on lopettanut", title: "Onko kauppa lopettanut?", body: "Vahvistatko, että kauppa ei ole enää toiminnassa? Tarkistamme asian ennen kuin poistamme sen.", hint: "Esimerkiksi julkisivu tai ilmoitus ovessa", thanks: "Kiitos. Tarkistamme tämän kaupan tiedot." },
+  pl: { ask: "Zgłoś, że sklep jest zamknięty", title: "Czy ten sklep został zamknięty?", body: "Czy potwierdzasz, że ten sklep już nie działa? Sprawdzimy to, zanim go usuniemy.", hint: "Na przykład wejście do sklepu lub kartka na drzwiach", thanks: "Dziękujemy. Sprawdzimy ten sklep." },
 };
 
 /** Asks the visitor to confirm, with an optional photo. A report hides nothing

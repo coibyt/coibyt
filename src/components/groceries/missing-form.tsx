@@ -6,7 +6,7 @@ import { SHOP } from "@/lib/groceries/strings";
 import type { Lang } from "@/lib/groceries/types";
 
 /** "Add a missing store": goes to the support inbox; an admin checks the store first. */
-export function MissingForm({ lang }: { lang: Lang }) {
+export function MissingForm({ lang, country }: { lang: Lang; country?: string }) {
   const t = SHOP[lang].missing;
   const label = "mt-4 block text-sm font-semibold";
   return (
@@ -20,7 +20,7 @@ export function MissingForm({ lang }: { lang: Lang }) {
         title={t.title}
         t={t}
         thanksClass="text-[#e8d3a6]"
-        send={async (form) => ((await postJson("/api/groceries/missing", { ...Object.fromEntries(form), locale: lang })) ? null : t.failed)}
+        send={async (form) => ((await postJson("/api/groceries/missing", { ...Object.fromEntries(form), locale: lang, country })) ? null : t.failed)}
       >
         <label className={label}>
           {t.store}

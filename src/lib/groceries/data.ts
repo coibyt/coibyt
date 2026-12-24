@@ -1,9 +1,31 @@
+import { readFile } from "fs/promises";
+import path from "path";
 import { cache } from "react";
+// Fills in the names of the small towns.
+import "@/lib/restaurants/towns";
 import { km } from "@/lib/restaurants/types";
+import { SHOP_REGIONS, SHOP_REGION_LIST, shopRegionOf, type ShopRegion } from "./regions";
 import type { Store, StorePin } from "./types";
 
-export const loadStores = cache(async (): Promise<Store[]> => (await import("../../content/groceries/stores.json")).default as unknown as Store[]);
-export const findStore = async (id: string) => (await loadStores()).find((p) => p.id === id) ?? null;
+/** Read from disk (next.config.mjs ships the folder with every route); a country without a file has no stores yet. */
+const file = cache(async (name: string): Promise<Store[]> => {
+  try {
+    return JSON.parse(await readFile(path.join(process.cwd(), "src", "content", "groceries", `${name}.json`), "utf8"));
+  } catch (e) {
+    if ((e as NodeJS.ErrnoException).code === "ENOENT") return [];
+    throw e;
+  }
+});
+/** One country's stores; without a country, Finland's. */
+export const loadStores = (region: ShopRegion = SHOP_REGIONS.FI) => file(region.file);
+/** Every country's stores (the admin pages). */
+export const loadAllStores = async () => (await Promise.all(SHOP_REGION_LIST.map(loadStores))).flat();
+export const findStore = async (id: string) => (await loadStores(shopRegionOf(id))).find((p) => p.id === id) ?? null;
+/** The countries that have stores, with how many. */
+export async function liveShopRegions(): Promise<{ region: ShopRegion; n: number }[]> {
+  const all = await Promise.all(SHOP_REGION_LIST.map(async (region) => ({ region, n: (await loadStores(region)).length })));
+  return all.filter((x) => x.n > 0);
+}
 /** Is this a review, report or event id of a store that exists? */
 export async function isShopId(id: string, prefix = "shop:") {
   return id.startsWith(prefix) && !!(await findStore(id.slice(prefix.length)));
@@ -22,10 +44,15 @@ export const cityStores = (all: Store[], city: string) => {
   return list.length >= MIN_CITY ? list : null;
 };
 
-export const toStorePin = (p: Store): StorePin => ({
-  id: p.id, slug: p.slug, city: p.city, name: p.name, branch: p.branch, countries: p.countries, goods: p.goods, lat: p.lat, lng: p.lng,
-  address: p.address, hours: p.hours, special: p.special, checked: p.checked, photo: p.photos?.[0], delivery: p.delivery || !!p.onlineShop || undefined,
-});
+export const toStorePin = (p: Store): StorePin => {
+  const r = shopRegionOf(p.id);
+  const small = r.towns?.[p.city] ?? (r.food.cities[p.city]?.file ? r.food.cities[p.city] : null);
+  return {
+    id: p.id, slug: p.slug, city: p.city, name: p.name, branch: p.branch, countries: p.countries, goods: p.goods, lat: p.lat, lng: p.lng,
+    address: p.address, hours: p.hours, special: p.special, tradingSundays: p.tradingSundays, checked: p.checked, photo: p.photos?.[0], delivery: p.delivery || !!p.onlineShop || undefined,
+    ...(small ? { town: small.name } : {}),
+  };
+};
 
 /** The closest places of any kind (stores or restaurants) around a point. */
 export function around<T extends { lat: number; lng: number }>(items: T[], at: { lat: number; lng: number }, max: number, n: number) {

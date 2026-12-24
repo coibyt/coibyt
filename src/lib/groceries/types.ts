@@ -1,14 +1,19 @@
-// The guide to Asian grocery stores in Finland (/asian-groceries): its own area, next to the
+// The guide to Asian grocery stores (/asian-groceries), country by country (regions.ts): its own area, next to the
 // restaurants (/asian-restaurants) and never mixed with them or the salons.
-// Data: src/content/groceries/stores.json, from OpenStreetMap (ODbL), the company register and,
+// Data: src/content/groceries (Finland: stores.json, others: <code>.json), from OpenStreetMap (ODbL), the company register and,
 // where `checked` is set, each store's own website or page. A missing field is unknown: never guess it.
-import type { Lang, Text3 } from "@/lib/restaurants/types";
+import { shopBase, shopRegionOf } from "./regions";
+
+/** Every language of the grocery guide; which country uses which is in regions.ts. */
+export type Lang = "vi" | "en" | "fi" | "pl";
+/** Written about one store: only in the languages of its country. */
+export type ShopText = Partial<Record<Lang, string>>;
 
 export interface Store {
-  /** "<slug>-<city>"; "shop:<id>" in reviews and reports, "shoptip:<id>" for visitors' tips. */
+  /** "<slug>-<city>", outside Finland "<country code>-<slug>-<city>"; "shop:<id>" in reviews and reports, "shoptip:<id>" for visitors' tips. */
   id: string;
   slug: string;
-  /** Slug of the municipality (lib/restaurants/names.ts). */
+  /** Slug of the municipality (lib/restaurants/regions.ts and towns.ts). */
   city: string;
   name: string;
   branch?: string;
@@ -30,17 +35,23 @@ export interface Store {
   hoursFrom?: "site" | "osm";
   /** Dated exceptions from the store's own page: [date, hours or ""]. */
   special?: [string, string][];
+  /** The Sunday hours are only for the Sundays when shops may open (regions.ts: openSundays). */
+  tradingSundays?: boolean;
+  /** The store itself says that it is open every Sunday. */
+  everySunday?: boolean;
+  /** Slug of the market it stands in (markets.ts). */
+  market?: string;
   delivery?: boolean;
   onlineShop?: string;
-  deliveryNote?: Text3;
+  deliveryNote?: ShopText;
   /** The day fresh goods arrive, as the store says. */
-  freshDay?: Text3;
+  freshDay?: ShopText;
   vietnameseStaff?: boolean;
   /** The store's website is also in Vietnamese. */
   vietnameseSite?: boolean;
   since?: number;
-  owner?: Text3;
-  story?: Text3;
+  owner?: ShopText;
+  story?: ShopText;
   /** Where the facts come from. */
   sources?: string[];
   /** The day the store's own website or page was read. */
@@ -54,14 +65,18 @@ export interface Store {
 }
 
 /** What the list and the map need. */
-export type StorePin = Pick<Store, "id" | "slug" | "city" | "name" | "branch" | "countries" | "goods" | "lat" | "lng" | "address" | "hours" | "special" | "checked"> & { photo?: string; delivery?: boolean };
+export type StorePin = Pick<Store, "id" | "slug" | "city" | "name" | "branch" | "countries" | "goods" | "lat" | "lng" | "address" | "hours" | "special" | "tradingSundays" | "checked"> & {
+  photo?: string;
+  delivery?: boolean;
+  /** The town's name, where the browser doesn't know it (restaurants/towns.ts). */
+  town?: string;
+};
 
 export const SHOP_BASE = "/asian-groceries";
-/** The day the OpenStreetMap data and the websites were read. */
+/** Finland: the day the OpenStreetMap data and the websites were read. */
 export const SHOP_DAY = "2026-12-24";
-export const storePath = (p: Pick<Store, "city" | "slug">) => `${SHOP_BASE}/${p.city}/${p.slug}`;
+export const storePath = (p: Pick<Store, "id" | "city" | "slug">) => `${shopBase(shopRegionOf(p.id))}/${p.city}/${p.slug}`;
 export const storeName = (p: Pick<Store, "name" | "branch">) => (p.branch ? `${p.name} ${p.branch}` : p.name);
 export const shopReviewId = (id: string) => `shop:${id}`;
 export const shopTipId = (id: string) => `shoptip:${id}`;
 export const shopEventId = (id: string) => `shop-${id}`;
-export type { Lang, Text3 };

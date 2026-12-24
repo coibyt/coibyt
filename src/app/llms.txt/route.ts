@@ -9,7 +9,10 @@ import { COUNTRY_NAME } from "@/lib/listings/regions";
 import { BASE as FOOD_PATH, BUFFET, hasBuffet } from "@/lib/restaurants/types";
 import { REGION_LIST } from "@/lib/restaurants/regions";
 import { listTitle, scopePath, type Scope } from "@/lib/restaurants/titles";
-import { MIN_CITY, loadStores } from "@/lib/groceries/data";
+import { MIN_CITY, liveShopRegions, loadStores } from "@/lib/groceries/data";
+import { marketsOf } from "@/lib/groceries/markets";
+import { shopBase } from "@/lib/groceries/regions";
+import { groceryTitle, listPath } from "@/lib/groceries/titles";
 import { SHOP_BASE } from "@/lib/groceries/types";
 import { FLEA_MIN_CITY, loadFleas } from "@/lib/flea/data";
 import { FLEA_BASE } from "@/lib/flea/types";
@@ -62,6 +65,17 @@ export async function GET() {
       }),
     )
   ).flat();
+  const shopsAbroad = (
+    await Promise.all(
+      (await liveShopRegions()).filter((x) => x.region.path).map(async ({ region: r, n }) => [
+        `## ${groceryTitle(undefined, "en", r)}`,
+        `- [${groceryTitle(undefined, "en", r)}](${SITE}/en${shopBase(r)}): ${n} stores with address, opening hours, countries of origin, what they sell and delivery where a source says so. Data from OpenStreetMap and the stores' own pages; each page says when it was checked`,
+        ...marketsOf(r.id).map((m) => `- [${m.title.en ?? m.name}](${SITE}/en${shopBase(r)}/${m.slug}): ${m.lead.en ?? m.address}`),
+        ...count((await loadStores(r)).map((p) => p.city)).filter(([, k]) => k >= MIN_CITY).slice(0, 12).map(([c, k]) => `- [${groceryTitle(c, "en", r)}](${SITE}/en${listPath(r, c)}): ${k}`),
+        "",
+      ]),
+    )
+  ).flat();
   const lines = [
     "# VaraaAi",
     "",
@@ -94,6 +108,7 @@ export async function GET() {
     `- [Asian grocery stores in Finland](${SITE}/en${SHOP_BASE}): ${shops.length} stores with address, opening hours, countries of origin, what they sell (fresh herbs, fish sauce, rice, rice noodles, frozen food, seafood, spices, home goods) and delivery where a source says so. Data from OpenStreetMap, the company register and the stores' own pages; each page says when it was checked`,
     ...count(shops.map((p) => p.city)).filter(([, n]) => n >= MIN_CITY).map(([c, n]) => `- [Asian grocery stores in ${cityName(c)}](${SITE}/en${SHOP_BASE}/${c}): ${n}`),
     "",
+    ...shopsAbroad,
     "## Flea markets and second-hand shops in Finland",
     `- [Flea markets and second-hand shops in Finland](${SITE}/en${FLEA_BASE}): ${fleas.length} self-service flea markets, charity shops, reuse centres, second-hand clothes shops and outlets with address, opening hours, what they sell, and student discounts and table prices where a source says so. Data from OpenStreetMap and the shops' own pages; each page says when it was checked`,
     ...count(fleas.map((p) => p.city)).filter(([, n]) => n >= FLEA_MIN_CITY).map(([c, n]) => `- [Flea markets and second-hand shops in ${cityName(c)}](${SITE}/en${FLEA_BASE}/${c}): ${n}`),

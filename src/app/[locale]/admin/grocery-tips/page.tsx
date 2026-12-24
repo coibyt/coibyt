@@ -2,7 +2,7 @@ import { Link } from "@/i18n/navigation";
 import { prisma } from "@/lib/prisma";
 import { TipButtons } from "@/components/groceries/tip-buttons";
 import { adminOnly } from "@/lib/admin-only";
-import { loadStores } from "@/lib/groceries/data";
+import { loadAllStores } from "@/lib/groceries/data";
 import { GOODS } from "@/lib/groceries/names";
 import { TIP_PREFIX, readTip } from "@/lib/groceries/tips";
 import { shopTipId, storeName, storePath } from "@/lib/groceries/types";
@@ -18,7 +18,7 @@ export default async function AdminGroceryTipsPage() {
     prisma.listingReview.findMany({ where: { ...where, status: "PENDING" }, orderBy: { createdAt: "asc" }, take: 200 }),
     prisma.listingReview.findMany({ where: { ...where, status: { not: "PENDING" } }, orderBy: { createdAt: "desc" }, take: 50 }),
   ]);
-  const stores = new Map((await loadStores()).map((s) => [shopTipId(s.id), s]));
+  const stores = new Map((await loadAllStores()).map((s) => [shopTipId(s.id), s]));
   const date = new Intl.DateTimeFormat("vi-VN", { dateStyle: "short", timeStyle: "short", timeZone: "Europe/Helsinki" });
   const list = (rows: typeof pending, empty: string) =>
     rows.length === 0 ? (
