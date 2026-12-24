@@ -2,13 +2,15 @@
 // unknown is left out, so the length differs. Drawn by components/listings/salon-article.tsx.
 import type { ArticleFaq, ArticleSection } from "@/lib/listings/article";
 import { groupHours } from "./hours";
-import { KITCHEN } from "./countries";
+import { articlePl } from "./article-pl";
+import { kitchenOf } from "./kitchens";
 import { COUNTRIES, TAGS, cityName, cuisine, inCity, join } from "./names";
+import { regionOf } from "./regions";
 import { DAYS, DAYS_SHORT } from "./strings";
-import { BASE, distance, euro, placePath, type Lang, type Place } from "./types";
+import { distance, money, placePath, regionBase, type FoodLang, type Place } from "./types";
 
 /** The same place always gets the same wording. */
-function pick<T>(id: string, salt: string, variants: T[]): T {
+export function pick<T>(id: string, salt: string, variants: T[]): T {
   let h = 7;
   for (const c of id + salt) h = (h * 31 + c.charCodeAt(0)) >>> 0;
   return variants[h % variants.length];
@@ -16,29 +18,35 @@ function pick<T>(id: string, salt: string, variants: T[]): T {
 const upper = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 const D = ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"];
 /** "Mo-Fr 11:00-14:00" in words: "ma–pe 11:00–14:00". */
-export const osmHours = (h: string, lang: Lang) => h.replace(/\b(Mo|Tu|We|Th|Fr|Sa|Su)\b/g, (d) => DAYS_SHORT[lang][D.indexOf(d)]).replace(/-/g, "–");
+export const osmHours = (h: string, lang: FoodLang) => h.replace(/\b(Mo|Tu|We|Th|Fr|Sa|Su)\b/g, (d) => DAYS_SHORT[lang][D.indexOf(d)]).replace(/-/g, "–");
 export const showHours = (h: string) => h.replace(/-/g, "–").replace(/,/g, ", ");
 
-export function hoursText(p: Place, lang: Lang) {
+export function hoursText(p: Pick<Place, "hours">, lang: FoodLang) {
   if (!p.hours) return null;
-  const closed = { vi: "nghỉ", en: "closed", fi: "suljettu" }[lang];
+  const closed = { vi: "nghỉ", en: "closed", fi: "suljettu", pl: "zamknięte" }[lang];
   return groupHours(p.hours)
     .map(([a, b, h]) => {
-      const day = a === 0 && b === 6 ? { vi: "mỗi ngày", en: "every day", fi: "joka päivä" }[lang] : a === b ? DAYS_SHORT[lang][a] : `${DAYS_SHORT[lang][a]}–${DAYS_SHORT[lang][b]}`;
+      const day = a === 0 && b === 6 ? { vi: "mỗi ngày", en: "every day", fi: "joka päivä", pl: "codziennie" }[lang] : a === b ? DAYS_SHORT[lang][a] : `${DAYS_SHORT[lang][a]}–${DAYS_SHORT[lang][b]}`;
       return `${day} ${h ? showHours(h) : closed}`;
     })
     .join("; ");
 }
 
-export function restaurantArticle(p: Place, lang: Lang, near: { place: Place; km: number }[]): { sections: ArticleSection[]; faq: ArticleFaq[] } {
+export function restaurantArticle(p: Place, lang: FoodLang, near: { place: Place; km: number }[]): { sections: ArticleSection[]; faq: ArticleFaq[] } {
+  // Each further language has a file of its own.
+  if (lang === "pl") return articlePl(p, near);
+  const region = regionOf(p.id);
+  const base = regionBase(region);
+  const euro = (n: number, l: FoodLang) => money(n, l, region);
+  const inRegion = region.in[lang];
   const L = <T,>(vi: T, en: T, fi: T): T => ({ vi, en, fi })[lang];
   const n = p.name;
   const kind = cuisine(p.countries, lang);
-  const city = cityName(p.city);
-  const at = inCity(p.city, lang);
+  const city = cityName(p.city, region, lang);
+  const at = inCity(p.city, lang, region);
   const c0 = p.countries[0];
-  const cityLink = `[${L(`nhà hàng châu Á ở ${city}`, `Asian restaurants in ${city}`, `aasialaiset ravintolat ${at}`)}](${BASE}/${p.city})`;
-  const countryLink = `[${L(`nhà hàng ${COUNTRIES[c0].adj.vi} ở Phần Lan`, `${COUNTRIES[c0].adj.en} restaurants in Finland`, `${COUNTRIES[c0].adj.fi} ruoka Suomessa`)}](${BASE}/${c0})`;
+  const cityLink = `[${L(`nhà hàng châu Á ở ${city}`, `Asian restaurants in ${city}`, `aasialaiset ravintolat ${at}`)}](${base}/${p.city})`;
+  const countryLink = `[${L(`nhà hàng ${COUNTRIES[c0].adj.vi} ${inRegion}`, `${COUNTRIES[c0].adj.en} restaurants ${inRegion}`, `${COUNTRIES[c0].adj.fi} ruoka ${inRegion}`)}](${base}/${c0})`;
   const sections: ArticleSection[] = [];
   const add = (id: string, title: string, paragraphs: (string | false | null | undefined)[], list?: string[]) => {
     const ps = paragraphs.filter((x): x is string => !!x);
@@ -46,7 +54,7 @@ export function restaurantArticle(p: Place, lang: Lang, near: { place: Place; km
   };
 
   // About
-  const street = p.address?.replace(/, \d{5} /, ", ");
+  const street = p.address?.replace(new RegExp(`, ${region.postcode.source} `), ", ");
   const spot = street ? L(`tại ${street}`, `at ${street}`, `osoitteessa ${street}`) : at;
   add(
     "gioi-thieu",
@@ -57,7 +65,7 @@ export function restaurantArticle(p: Place, lang: Lang, near: { place: Place; km
         L(`Tìm món ${kind}, bạn có thể ghé **${n}** ${spot}.`, `If you are looking for ${kind} food, **${n}** is ${spot}.`, `Jos ${kind} ruoka maistuu, **${n}** on ravintola ${spot}.`),
       ]),
       p.story?.[lang],
-      !p.story && KITCHEN[c0][lang].text,
+      !p.story?.[lang] && kitchenOf(c0, lang, region).text,
       L(`Bạn có thể xem thêm các ${countryLink} hoặc ${cityLink}.`, `See more ${countryLink} or ${cityLink}.`, `Katso myös ${countryLink} ja ${cityLink}.`),
     ],
   );
@@ -78,20 +86,20 @@ export function restaurantArticle(p: Place, lang: Lang, near: { place: Place; km
   );
 
   // Nothing known about the menu: what this kitchen usually serves, said as such.
-  if (!p.dishes && !p.story) {
+  if (!p.dishes && !p.story?.[lang]) {
     const adj = COUNTRIES[c0].adj[lang];
     add("mon-thuong-gap", L(`Món ${adj} thường gặp`, `Common ${adj} dishes`, `Tavallisia ruokia: ${adj} keittiö`), [
       L(`Chúng tôi chưa có thực đơn của ${n}. Ở các quán ăn ${adj}, bạn thường gặp những món sau:`, `We don't have the menu of ${n} yet. These dishes are common in ${adj} restaurants:`, `Ravintolan omaa ruokalistaa meillä ei vielä ole. Nämä ruoat ovat tavallisia tässä keittiössä:`),
-    ], KITCHEN[c0][lang].dishes.map(([d, text]) => `**${d}**: ${text}`));
+    ], kitchenOf(c0, lang, region).dishes.map(([d, text]) => `**${d}**: ${text}`));
   }
 
   // Lunch
   const l = p.lunch;
   if (l || p.allDayBuffet) {
     const lunch = l?.buffet ? L("buffet trưa", "a lunch buffet", "lounasbuffet") : L("suất ăn trưa", "lunch", "lounas");
-    add("bua-trua", L("Bữa trưa và buffet", "Lunch and buffet", "Lounas ja buffet"), [
+    add("bua-trua", region.id === "FI" || l?.buffet || p.allDayBuffet ? L("Bữa trưa và buffet", "Lunch and buffet", "Lounas ja buffet") : L("Bữa trưa", "Lunch", "Lounas"), [
       l && L(`${n} có **${lunch}**${l.hours ? ` (${osmHours(l.hours, lang)})` : ""}${l.price != null ? `, giá ${euro(l.price, lang)}` : ""}.`, `${n} serves **${lunch}**${l.hours ? ` (${osmHours(l.hours, lang)})` : ""}${l.price != null ? ` for ${euro(l.price, lang)}` : ""}.`, `Tarjolla on **${lunch}**${l.hours ? ` (${osmHours(l.hours, lang)})` : ""}${l.price != null ? `, hinta ${euro(l.price, lang)}` : ""}.`),
-      p.allDayBuffet && L("Buffet phục vụ cả ngoài giờ trưa.", "The buffet is also served outside lunch hours.", "Buffet on tarjolla myös lounasajan ulkopuolella."),
+      p.allDayBuffet && L(`Buffet phục vụ cả ngoài giờ trưa${p.buffetPrice ? `, giá ${euro(p.buffetPrice, lang)} một người` : ""}.`, `The buffet is also served outside lunch hours${p.buffetPrice ? `, at ${euro(p.buffetPrice, lang)} per person` : ""}.`, `Buffet on tarjolla myös lounasajan ulkopuolella${p.buffetPrice ? `, hinta ${euro(p.buffetPrice, lang)} hengeltä` : ""}.`),
     ]);
   }
 
@@ -125,7 +133,7 @@ export function restaurantArticle(p: Place, lang: Lang, near: { place: Place; km
   // The company
   add("cong-ty", L("Chủ quán và câu chuyện công ty", "Ownership and company", "Omistajat ja yritys"), [
     !!p.since && L(`Hoạt động từ năm **${p.since}**.`, `In business since **${p.since}**.`, `Toiminta alkoi vuonna **${p.since}**.`),
-    p.owner && L(`Về chủ quán, website cho biết: ${p.owner.vi}.`, `About the ownership, the website says: ${p.owner.en}.`, `Omistajista verkkosivut kertovat: ${p.owner.fi}.`),
+    p.owner?.[lang] && L(`Về chủ quán, website cho biết: ${p.owner.vi}.`, `About the ownership, the website says: ${p.owner.en}.`, `Omistajista verkkosivut kertovat: ${p.owner.fi}.`),
     p.branches && L(`Quán có thêm ${p.branches.length} địa điểm khác ngoài địa chỉ này.`, `The business lists ${p.branches.length} other location${p.branches.length > 1 ? "s" : ""} besides this one.`, `Yrityksellä on tämän lisäksi ${p.branches.length} muu${p.branches.length > 1 ? "ta toimipistettä" : " toimipiste"}.`),
   ]);
 

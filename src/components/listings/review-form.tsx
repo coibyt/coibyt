@@ -290,6 +290,7 @@ const FOOD_TEXT: Partial<Record<Lang, { rating: string; MONTH: string }>> = {
   vi: { rating: "Bạn chấm nhà hàng mấy sao?", MONTH: "Email này đã đánh giá nhà hàng trong tháng này. Tháng sau bạn đánh giá tiếp được nhé." },
   en: { rating: "How many stars?", MONTH: "This email has already reviewed the restaurant this month. You can review it again next month." },
   fi: { rating: "Montako tähteä annat?", MONTH: "Tällä sähköpostilla on jo arvosteltu tämä ravintola tässä kuussa. Voit arvostella sen uudelleen ensi kuussa." },
+  pl: { rating: "Ile gwiazdek?", MONTH: "Z tego adresu e-mail dodano już w tym miesiącu opinię o tej restauracji. Kolejną możesz dodać w przyszłym miesiącu." },
 };
 
 /** A grocery store ("shop:<id>") or second-hand place ("flea:<id>", /asian-groceries). */

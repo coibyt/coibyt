@@ -4,7 +4,6 @@ import { prisma } from "@/lib/prisma";
 import { Link } from "@/i18n/navigation";
 import { categoryName } from "@/lib/category-names";
 import { homeTabs } from "@/lib/home-restaurants";
-import { BASE as FOOD_PATH } from "@/lib/restaurants/types";
 import { homeHeroStrings } from "@/lib/home-hero-strings";
 import { ALL_LISTINGS } from "@/lib/listings";
 import { SearchBarHero } from "@/components/search-bar";
@@ -66,8 +65,8 @@ export async function HomeHero({
   subtitle: string;
   /** "Own a salon? …" — a quiet link to /business. */
   ownerLink: string;
-  /** Show the "Beauty | Restaurants" tabs over the search bar. */
-  restaurants: boolean;
+  /** Address of the restaurant guide in the visitor's country, for the "Beauty | Restaurants" tabs; null without one. */
+  restaurants: string | null;
 }) {
   const H = homeHeroStrings(locale);
   const tabs = homeTabs(locale);
@@ -103,7 +102,7 @@ export async function HomeHero({
               <span aria-current="page" className="inline-flex min-h-[44px] items-center gap-2 rounded-full bg-white px-5 text-sm font-bold text-primary-900">
                 <Sparkles className="h-4 w-4 text-[#b08a3e]" aria-hidden /> {tabs.beauty}
               </span>
-              <Link href={FOOD_PATH} className="inline-flex min-h-[44px] items-center gap-2 rounded-full px-5 text-sm font-bold text-white transition hover:bg-white/10 hover:text-[#e8d3a6]">
+              <Link href={restaurants} className="inline-flex min-h-[44px] items-center gap-2 rounded-full px-5 text-sm font-bold text-white transition hover:bg-white/10 hover:text-[#e8d3a6]">
                 <UtensilsCrossed className="h-4 w-4 text-[#e8d3a6]" aria-hidden /> {tabs.food}
               </Link>
             </nav>

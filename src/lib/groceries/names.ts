@@ -3,7 +3,7 @@ import type { Lang, Text3 } from "./types";
 
 const t = (vi: string, en: string, fi: string): Text3 => ({ vi, en, fi });
 
-export const SHOP_COUNTRIES: typeof COUNTRIES = {
+export const SHOP_COUNTRIES: Record<string, { name: Text3; adj: Text3; own: string }> = {
   ...COUNTRIES,
   srilanka: { name: t("Sri Lanka", "Sri Lanka", "Sri Lanka"), adj: t("Sri Lanka", "Sri Lankan", "srilankalainen"), own: "ශ්‍රී ලංකා" },
 };

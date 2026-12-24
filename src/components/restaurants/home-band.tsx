@@ -3,21 +3,25 @@ import { Link } from "@/i18n/navigation";
 import { RestaurantPhoto } from "@/components/restaurants/restaurant-photo";
 import { loadPlaces, ranked } from "@/lib/restaurants/data";
 import { cityName, cuisine } from "@/lib/restaurants/names";
+import { foodLangIn, type Region } from "@/lib/restaurants/regions";
 import { FOOD } from "@/lib/restaurants/strings";
-import { BASE as FOOD_PATH, BUFFET, foodLang, placePath, type Place } from "@/lib/restaurants/types";
+import { scopePath } from "@/lib/restaurants/titles";
+import { placePath, regionBase, type Place } from "@/lib/restaurants/types";
 
 const L = {
-  vi: { eyebrow: "Nhà hàng châu Á", title: "Hôm nay ăn gì?", body: "Phở, sushi, cà ri hay món Thái: xem thực đơn, giờ mở cửa và đường đi của các quán châu Á khắp Phần Lan.", pho: "Phở", thai: "Món Thái", buffet: "Buffet", near: "Gần tôi", cta: (n: string) => `Xem ${n} nhà hàng` },
-  en: { eyebrow: "Asian restaurants", title: "What are you eating today?", body: "Pho, sushi, curry or Thai: see dishes, opening hours and directions for Asian restaurants all over Finland.", pho: "Pho", thai: "Thai", buffet: "Buffet", near: "Near me", cta: (n: string) => `See ${n} restaurants` },
-  fi: { eyebrow: "Aasialaiset ravintolat", title: "Mitä tänään syötäisiin?", body: "Phoa, sushia, currya vai thairuokaa? Katso ruoat, aukioloajat ja reittiohjeet aasialaisiin ravintoloihin ympäri Suomen.", pho: "Pho", thai: "Thairuoka", buffet: "Buffet", near: "Lähellä minua", cta: (n: string) => `Katso ${n} ravintolaa` },
+  vi: { eyebrow: "Nhà hàng châu Á", title: "Hôm nay ăn gì?", body: (where: string) => `Phở, sushi, cà ri hay món Thái: xem thực đơn, giờ mở cửa và đường đi của các quán châu Á ${where}.`, pho: "Phở", thai: "Món Thái", buffet: "Buffet", near: "Gần tôi", cta: (n: string) => `Xem ${n} nhà hàng` },
+  en: { eyebrow: "Asian restaurants", title: "What are you eating today?", body: (where: string) => `Pho, sushi, curry or Thai: see dishes, opening hours and directions for Asian restaurants ${where}.`, pho: "Pho", thai: "Thai", buffet: "Buffet", near: "Near me", cta: (n: string) => `See ${n} restaurants` },
+  fi: { eyebrow: "Aasialaiset ravintolat", title: "Mitä tänään syötäisiin?", body: (where: string) => `Phoa, sushia, currya vai thairuokaa? Katso ruoat, aukioloajat ja reittiohjeet aasialaisiin ravintoloihin ${where}.`, pho: "Pho", thai: "Thairuoka", buffet: "Buffet", near: "Lähellä minua", cta: (n: string) => `Katso ${n} ravintolaa` },
+  pl: { eyebrow: "Restauracje azjatyckie", title: "Co dziś zjesz?", body: (where: string) => `Pho, sushi, curry czy kuchnia tajska? Sprawdź dania, godziny otwarcia i dojazd do restauracji azjatyckich ${where}.`, pho: "Pho", thai: "Kuchnia tajska", buffet: "Bufet", near: "Blisko mnie", cta: (n: string) => `Zobacz restauracje (${n})` },
 };
 const chip = "inline-flex min-h-[44px] items-center gap-2 rounded-full border border-white/20 bg-white/5 px-4 text-sm font-semibold text-white transition hover:border-[#e8d3a6] hover:bg-white/10";
 
 /** Home page: the way into the restaurant guide for people who scroll past the tabs in the hero. */
-export async function HomeRestaurants({ locale }: { locale: string }) {
-  const lang = foodLang(locale);
+export async function HomeRestaurants({ locale, region }: { locale: string; region: Region }) {
+  const lang = foodLangIn(locale, region);
+  const base = regionBase(region);
   const s = L[lang];
-  const places = await loadPlaces();
+  const places = await loadPlaces(region);
   const best = ranked(places);
   const shown = ["vietnam", "japan", "thailand"]
     .map((c) => best.find((p) => p.countries[0] === c && p.photos && p.checked))
@@ -32,17 +36,17 @@ export async function HomeRestaurants({ locale }: { locale: string }) {
           <div className="relative">
             <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#e8d3a6]">{s.eyebrow}</p>
             <h2 className="mt-2 font-serif text-3xl font-semibold leading-tight tracking-tight text-white sm:text-4xl">{s.title}</h2>
-            <p className="mt-3 max-w-xl leading-relaxed text-white/75">{s.body}</p>
+            <p className="mt-3 max-w-xl leading-relaxed text-white/75">{s.body(region.in[lang])}</p>
             <div className="mt-5 flex flex-wrap gap-2">
-              <Link href={`${FOOD_PATH}?near=1${list}`} className={chip}>
+              <Link href={`${base}?near=1${list}`} className={chip}>
                 <LocateFixed className="h-4 w-4 text-[#e8d3a6]" aria-hidden /> {s.near}
               </Link>
-              <Link href={`${FOOD_PATH}?dish=pho${list}`} className={chip}>{s.pho}</Link>
-              <Link href={`${FOOD_PATH}?dish=sushi${list}`} className={chip}>Sushi</Link>
-              <Link href={`${FOOD_PATH}/thailand`} className={chip}>{s.thai}</Link>
-              <Link href={BUFFET} className={chip}>{s.buffet}</Link>
+              <Link href={`${base}?dish=pho${list}`} className={chip}>{s.pho}</Link>
+              <Link href={`${base}?dish=sushi${list}`} className={chip}>Sushi</Link>
+              <Link href={`${base}/thailand`} className={chip}>{s.thai}</Link>
+              <Link href={scopePath({ region, lunch: region.lunch, buffet: !region.lunch })} className={chip}>{region.lunch ? FOOD[lang].lunchTag : s.buffet}</Link>
             </div>
-            <Link href={FOOD_PATH} className="mt-6 inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full bg-[#e8d3a6] px-7 font-bold text-primary-900 transition hover:bg-[#f1e2c1]">
+            <Link href={base} className="mt-6 inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full bg-[#e8d3a6] px-7 font-bold text-primary-900 transition hover:bg-[#f1e2c1]">
               {s.cta(places.length.toLocaleString(lang))} <ArrowRight className="h-4 w-4" aria-hidden />
             </Link>
           </div>
@@ -54,7 +58,7 @@ export async function HomeRestaurants({ locale }: { locale: string }) {
                     <RestaurantPhoto src={p.photos![0]} alt={FOOD[lang].photoAlt(p.name, 1)} name={p.name} country={p.countries[0]} />
                   </span>
                   <span className="mt-2.5 block truncate text-sm font-bold text-white group-hover:text-[#e8d3a6]">{p.name}</span>
-                  <span className="block truncate text-xs text-white/70 first-letter:uppercase">{cuisine(p.countries, lang)} · {cityName(p.city)}</span>
+                  <span className="block truncate text-xs text-white/70 first-letter:uppercase">{cuisine(p.countries, lang)} · {cityName(p.city, region, lang)}</span>
                 </Link>
               </li>
             ))}

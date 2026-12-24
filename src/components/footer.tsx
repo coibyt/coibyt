@@ -14,10 +14,12 @@ import { FooterAppDownload } from "@/components/footer-app-download";
 import { CookieSettingsLink } from "@/components/cookie-consent";
 import { academyNavLabel, academyOwnerNavLabel } from "@/lib/academy/strings";
 import { wikiStrings } from "@/lib/wiki/strings";
-import { FOOD } from "@/lib/restaurants/strings";
-import { BASE as FOOD_PATH, foodLang } from "@/lib/restaurants/types";
 import { FLEA } from "@/lib/flea/strings";
 import { FLEA_BASE } from "@/lib/flea/types";
+import { restaurantRegion } from "@/lib/home-restaurants";
+import { REGIONS, foodLangIn } from "@/lib/restaurants/regions";
+import { listTitle } from "@/lib/restaurants/titles";
+import { foodLang, regionBase } from "@/lib/restaurants/types";
 import { SHOP } from "@/lib/groceries/strings";
 import { SHOP_BASE } from "@/lib/groceries/types";
 import { savedStrings } from "@/lib/saved-strings";
@@ -25,6 +27,7 @@ import { savedStrings } from "@/lib/saved-strings";
 export async function Footer() {
   const [t, locale] = await Promise.all([getTranslations("footer"), getLocale()]);
   const year = new Date().getFullYear();
+  const food = restaurantRegion(null, locale) ?? REGIONS.FI;
   const spot = spotlightStrings(locale);
   const app = spot.footer;
   const alarmTitle = spot.alarm.mockTitle;
@@ -132,7 +135,7 @@ export async function Footer() {
             { href: "/", label: t("forCustomers") },
             { href: "/account/bookings", label: "" },
             { href: "/saved", label: savedStrings(locale).title },
-            { href: FOOD_PATH, label: FOOD[foodLang(locale)].nav },
+            { href: regionBase(food), label: listTitle({ region: food }, foodLangIn(locale, food)) },
             { href: SHOP_BASE, label: SHOP[foodLang(locale)].nav },
             { href: FLEA_BASE, label: FLEA[foodLang(locale)].nav },
             { href: "/academy", label: academyNavLabel(locale) },

@@ -26,6 +26,7 @@ const FOOD: Partial<Record<keyof typeof S, { show: string; loading: string }>> =
   vi: { show: "Xem trang Facebook của quán", loading: "Đang tải trang của quán…" },
   en: { show: "Show the restaurant's Facebook page", loading: "Loading the restaurant's page…" },
   fi: { show: "Näytä ravintolan Facebook-sivu", loading: "Ladataan ravintolan sivua…" },
+  pl: { show: "Pokaż stronę restauracji na Facebooku", loading: "Wczytywanie strony restauracji…" },
 };
 
 /** For a grocery store (id "shop-…"). */

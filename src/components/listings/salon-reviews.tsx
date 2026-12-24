@@ -206,6 +206,7 @@ const FOOD_TEXT: Partial<Record<Lang, { first: string; source: string }>> = {
   vi: { first: "Hãy là người đầu tiên đánh giá nhà hàng này.", source: "Đánh giá do khách truy cập gửi. VaraaAi không xác minh khách đã ăn ở nhà hàng. Bạn thấy nội dung sai hoặc xấu thì bấm Báo xấu." },
   en: { first: "Be the first to review this restaurant.", source: "Reviews are sent by visitors. VaraaAi doesn't verify that they have eaten at the restaurant. If something is false or offensive, press Report." },
   fi: { first: "Ole ensimmäinen, joka arvostelee tämän ravintolan.", source: "Arvostelut ovat kävijöiden lähettämiä. VaraaAi ei varmista, että he ovat syöneet ravintolassa. Jos sisältö on virheellistä tai asiatonta, paina Ilmoita." },
+  pl: { first: "Dodaj pierwszą opinię o tej restauracji.", source: "Opinie pochodzą od odwiedzających stronę. VaraaAi nie sprawdza, czy autorzy jedli w tej restauracji. Jeśli coś jest nieprawdziwe lub obraźliwe, dotknij „Zgłoś”." },
 };
 
 /** …and when they are of a grocery store ("shop:<id>") or second-hand place ("flea:<id>", /asian-groceries). */

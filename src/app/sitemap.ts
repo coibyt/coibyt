@@ -110,7 +110,7 @@ async function templateEntries(): Promise<Entry[]> {
   return out;
 }
 
-/** The Asian restaurant guide: the front page, every country and city, country-in-city pages with
+/** The Asian restaurant guide in Finland (other countries: lib/restaurants/sitemap.ts): the front page, every country and city, country-in-city pages with
  * enough restaurants, and each restaurant. A restaurant whose own website was read is listed in
  * every language, one known only from OpenStreetMap in Finnish only. */
 async function restaurantEntries(): Promise<Entry[]> {

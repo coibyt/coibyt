@@ -14,7 +14,8 @@ import { visitorCountry } from "@/lib/visitor-country";
 import { directoryHrefForCategory, langOf } from "@/lib/listings";
 import { HomeMap } from "@/components/listings/home-map";
 import { HomeRestaurants } from "@/components/restaurants/home-band";
-import { showsRestaurants } from "@/lib/home-restaurants";
+import { restaurantRegion } from "@/lib/home-restaurants";
+import { regionBase } from "@/lib/restaurants/types";
 import { HomeWebsiteShowcase } from "@/components/home-website-showcase";
 import { MAP_START, mapCountryFor } from "@/lib/listings/map-country";
 import { homeCities } from "@/lib/listings/home-cities";
@@ -70,7 +71,7 @@ export default async function HomePage({
   const categoryHref = (slug: string) => directoryHrefForCategory(slug, country);
   const perks = PERKS[(locale as "vi" | "en" | "fi")] ?? PERKS.en;
   const L = HOME_L[(locale as "vi" | "en" | "fi")] ?? HOME_L.en;
-  const food = showsRestaurants(country, locale);
+  const food = restaurantRegion(country, locale);
   const promo = homePromoStrings(locale);
   const chat = businessLandingStrings(locale).chat;
   // For search engines and AI assistants: the organisation and the site search.
@@ -106,7 +107,7 @@ export default async function HomePage({
   return (
     <div className={siteSerif.variable}>
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(structured)} />
-      <HomeHero locale={locale} title={t("heroTitle")} subtitle={t("heroSubtitle")} ownerLink={promo.pill} restaurants={food} />
+      <HomeHero locale={locale} title={t("heroTitle")} subtitle={t("heroSubtitle")} ownerLink={promo.pill} restaurants={food ? regionBase(food) : null} />
 
       {/* Services: the categories, once (the hero no longer repeats them). */}
       <section className="bg-white">
@@ -121,8 +122,8 @@ export default async function HomePage({
         </div>
       </section>
 
-      {/* Asian restaurants in Finland (owner, 2026-12-24). */}
-      {food && <HomeRestaurants locale={locale} />}
+      {/* Asian restaurants in the visitor's country (owner, 2026-12-24). */}
+      {food && <HomeRestaurants locale={locale} region={food} />}
 
       {/* Free website templates, high on the page so owners see them (owner, 2026-12-09). */}
       <HomeWebsiteShowcase locale={locale} country={country} />

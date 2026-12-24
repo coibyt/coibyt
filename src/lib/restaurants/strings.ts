@@ -1,14 +1,15 @@
-import type { Lang } from "./types";
+import type { FoodLang } from "./types";
 
-export const DAYS: Record<Lang, string[]> = {
+export const DAYS: Record<FoodLang, string[]> = {
   vi: ["Thứ Hai", "Thứ Ba", "Thứ Tư", "Thứ Năm", "Thứ Sáu", "Thứ Bảy", "Chủ nhật"],
   en: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
   fi: ["Maanantai", "Tiistai", "Keskiviikko", "Torstai", "Perjantai", "Lauantai", "Sunnuntai"],
+  pl: ["Poniedziałek", "Wtorek", "Środa", "Czwartek", "Piątek", "Sobota", "Niedziela"],
 };
-export const DAYS_SHORT: Record<Lang, string[]> = { vi: ["T2", "T3", "T4", "T5", "T6", "T7", "CN"], en: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"], fi: ["ma", "ti", "ke", "to", "pe", "la", "su"] };
+export const DAYS_SHORT: Record<FoodLang, string[]> = { vi: ["T2", "T3", "T4", "T5", "T6", "T7", "CN"], en: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"], fi: ["ma", "ti", "ke", "to", "pe", "la", "su"], pl: ["pn.", "wt.", "śr.", "czw.", "pt.", "sob.", "nd."] };
 
 const vi = {
-  nav: "Nhà hàng châu Á ở Phần Lan",
+  lunches: "Bữa trưa món Á", lunchTag: "Bữa trưa", hasLunch: "Có suất trưa", otherCountries: "Nhà hàng châu Á ở nước khác",
   home: "Trang chủ",
   hub: "Nhà hàng châu Á",
   restaurants: (n: number) => `${n} nhà hàng`,
@@ -33,7 +34,7 @@ const vi = {
 export type FoodStrings = typeof vi;
 
 const en: FoodStrings = {
-  nav: "Asian restaurants in Finland",
+  lunches: "Asian lunch", lunchTag: "Lunch", hasLunch: "Lunch", otherCountries: "Asian restaurants in other countries",
   home: "Home",
   hub: "Asian restaurants",
   restaurants: (n) => (n === 1 ? "1 restaurant" : `${n} restaurants`),
@@ -56,7 +57,7 @@ const en: FoodStrings = {
   form: { title: "Send restaurant details", name: "Your name", email: "Email", message: "What should we correct or add?", hint: "For example opening hours, prices, best dishes, staff who speak Vietnamese, group bookings", files: "Add pictures or a menu", filesHint: "Up to 5 JPG, PNG or PDF files", confirm: "I own or represent this restaurant and may use these files.", send: "Send", sending: "Sending…", close: "Close", remove: "Remove", thanks: "Thank you. We'll check it and reply by email.", failed: "It wasn't sent. Please check the fields and try again.", badFile: "This file can't be used. Choose a picture or a PDF under 4 MB." },
 };
 const fi: FoodStrings = {
-  nav: "Aasialaiset ravintolat Suomessa",
+  lunches: "Aasialainen lounas", lunchTag: "Lounas", hasLunch: "Lounas", otherCountries: "Aasialaisia ravintoloita muissa maissa",
   home: "Etusivu",
   hub: "Aasialaiset ravintolat",
   restaurants: (n) => (n === 1 ? "1 ravintola" : `${n} ravintolaa`),
@@ -78,4 +79,30 @@ const fi: FoodStrings = {
   ownerTitle: "Onko tämä sinun ravintolasi?", ownerText: "Lähetä meille oikeat tiedot, kuvia ja ruokalista. Päivitämme sivun maksutta tai poistamme kuvat, jos niin haluat.", ownerButton: "Olen omistaja",
   form: { title: "Lähetä ravintolan tiedot", name: "Nimesi", email: "Sähköposti", message: "Mitä korjataan tai lisätään?", hint: "Esimerkiksi aukioloajat, hinnat, suosituimmat annokset, vietnamin kielen taito, ryhmävaraukset", files: "Lisää kuvia tai ruokalista", filesHint: "Enintään 5 tiedostoa: JPG, PNG tai PDF", confirm: "Omistan ravintolan tai edustan sitä, ja minulla on oikeus käyttää näitä tiedostoja.", send: "Lähetä", sending: "Lähetetään…", close: "Sulje", remove: "Poista", thanks: "Kiitos. Tarkistamme tiedot ja vastaamme sähköpostitse.", failed: "Lähetys ei onnistunut. Tarkista kentät ja yritä uudelleen.", badFile: "Tiedostoa ei voi käyttää. Valitse kuva tai alle 4 Mt:n PDF." },
 };
-export const FOOD: Record<Lang, FoodStrings> = { vi, en, fi };
+/** 1 restauracja, 2–4 restauracje, 5 restauracji, 22 restauracje. */
+export const plCount = (n: number, one: string, few: string, many: string) => (n === 1 ? one : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? few : many);
+const lokale = (n: number) => `${n} ${plCount(n, "restauracja", "restauracje", "restauracji")}`;
+const pl: FoodStrings = {
+  lunches: "Azjatycki lunch", lunchTag: "Lunch", hasLunch: "Lunch", otherCountries: "Restauracje azjatyckie w innych krajach",
+  home: "Strona główna",
+  hub: "Restauracje azjatyckie",
+  restaurants: lokale,
+  intro: (n, c, k) => `${n} ${plCount(n, "restauracja azjatycka", "restauracje azjatyckie", "restauracji azjatyckich")}, ${c} ${plCount(c, "miasto", "miasta", "miast")}, ${k} ${plCount(k, "kuchnia", "kuchnie", "kuchni")}. Sprawdź, co jest teraz otwarte, co masz blisko, oraz dania, ceny i dojazd.`,
+  near: "Blisko mnie", openNow: "Teraz otwarte", buffet: "Bufet", buffetTag: "Bufet", buffets: "All you can eat i bufety azjatyckie", search: "Szukaj nazwy lub dania",
+  allCountries: "Wszystkie kuchnie", allCities: "Wszystkie miasta", allDishes: "Wszystkie dania", country: "Kuchnia", city: "Miasto", dish: "Danie",
+  map: "Pokaż mapę", list: "Pokaż listę", more: "Pokaż więcej", none: "Brak pasujących restauracji. Spróbuj usunąć któryś filtr.", clear: "Wyczyść filtry",
+  loading: "Wczytywanie…", failed: "Nie udało się wczytać listy. Odśwież stronę.", geoFailed: "Nie udało się ustalić położenia. Zezwól tej stronie na lokalizację i spróbuj ponownie.", results: lokale,
+  open: (t) => `Otwarte do ${t}`, opens: (t) => `Zamknięte, otwarcie o ${t}`, opensDay: (d, t) => `Zamknięte, otwarcie: ${d} ${t}`, closed: "Teraz zamknięte", holiday: "Święto: zapytaj restaurację o godziny", unknown: "Godziny nieznane", closedDay: "Zamknięte",
+  mains: "Dania główne", details: "Zobacz restaurację", checked: "Sprawdzone na stronie restauracji",
+  byCountry: "Wybierz kuchnię", byCity: "Wybierz miasto", allIn: "Pełna lista", tryFirst: "Od czego zacząć?",
+  directions: "Dojazd", call: "Zadzwoń", website: "Strona restauracji", menu: "Menu", book: "Zarezerwuj stolik", facebook: "Facebook", instagram: "Instagram",
+  hours: "Godziny otwarcia", hoursSite: (d) => `Ze strony restauracji, sprawdzono ${d}.`, hoursOsm: "Z OpenStreetMap, bez potwierdzenia w restauracji.", special: "Wyjątki", facts: "W skrócie",
+  address: "Adres", phone: "Telefon", lunch: "Lunch", price: "Dania główne", lunchBuffet: "Bufet lunchowy", yes: "Tak", dishes: "Wybrane dania", prices: "Ceny pochodzą ze strony restauracji i mogły się zmienić.",
+  photos: "Zdjęcia", photoCredit: (h) => `Zdjęcia wyświetlają się bezpośrednio z ${h} i należą do restauracji.`, photoAlt: (n, i) => `${n}, zdjęcie ${i} ze strony restauracji`, fbTitle: "Restauracja na Facebooku",
+  noPhoto: "Brak zdjęcia, którego wolno użyć", vietnamese: "Strona po wietnamsku", takeaway: "Na wynos", delivery: "Dowóz", groups: "Przyjmuje grupy", catering: "Catering", kids: "Dla dzieci", alcohol: "Alkohol", wheelchair: "Dostępne dla wózków", vegetarian: "Dania wegetariańskie", vegan: "Dania wegańskie",
+  similar: "Restauracje azjatyckie w pobliżu", away: (d) => `${d} stąd`, faq: "Częste pytania", contents: "O restauracji",
+  checkedOn: (d) => `Informacje ze strony restauracji i z OpenStreetMap, sprawdzono ${d}.`, unchecked: (d) => `Informacje z OpenStreetMap z ${d}, bez potwierdzenia w restauracji. Zadzwoń przed wizytą.`, source: "Źródło", osm: "Dane © współtwórcy OpenStreetMap, licencja ODbL.",
+  ownerTitle: "To Twoja restauracja?", ownerText: "Przyślij nam poprawne informacje, zdjęcia i menu. Zaktualizujemy stronę bezpłatnie albo usuniemy zdjęcia, jeśli wolisz.", ownerButton: "Jestem właścicielem",
+  form: { title: "Wyślij informacje o restauracji", name: "Imię", email: "E-mail", message: "Co poprawić lub dodać?", hint: "Na przykład godziny otwarcia, ceny, najlepsze dania, lunch, rezerwacje dla grup", files: "Dodaj zdjęcia lub menu", filesHint: "Do 5 plików JPG, PNG lub PDF", confirm: "Jestem właścicielem lub przedstawicielem restauracji i mam prawo używać tych plików.", send: "Wyślij", sending: "Wysyłanie…", close: "Zamknij", remove: "Usuń", thanks: "Dziękujemy. Sprawdzimy informacje i odpowiemy e-mailem.", failed: "Nie udało się wysłać. Sprawdź pola i spróbuj ponownie.", badFile: "Tego pliku nie można użyć. Wybierz zdjęcie lub PDF do 4 MB." },
+};
+export const FOOD: Record<FoodLang, FoodStrings> = { vi, en, fi, pl };

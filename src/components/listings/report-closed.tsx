@@ -96,6 +96,7 @@ const FOOD_TEXT: Partial<Record<keyof typeof TEXT, Partial<Record<keyof (typeof 
   vi: { ask: "Báo quán đã đóng cửa", title: "Quán này đã đóng cửa?", body: "Bạn xác nhận quán này không còn hoạt động nữa? Chúng tôi sẽ kiểm tra trước khi gỡ quán.", hint: "Ví dụ: ảnh cửa quán hoặc bảng thông báo", thanks: "Cảm ơn bạn. Chúng tôi sẽ kiểm tra lại quán này." },
   en: { ask: "Report this restaurant as closed", title: "Has this restaurant closed?", body: "Can you confirm that this restaurant is no longer in business? We'll check before removing it.", hint: "For example the front of the restaurant or a notice on the door", thanks: "Thank you. We'll check this restaurant." },
   fi: { ask: "Ilmoita, että ravintola on lopettanut", title: "Onko ravintola lopettanut?", body: "Vahvistatko, että ravintola ei ole enää toiminnassa? Tarkistamme asian ennen kuin poistamme sen.", hint: "Esimerkiksi julkisivu tai ilmoitus ovessa", thanks: "Kiitos. Tarkistamme tämän ravintolan tiedot." },
+  pl: { ask: "Zgłoś, że restauracja jest zamknięta", title: "Czy ta restauracja została zamknięta?", body: "Czy potwierdzasz, że ta restauracja już nie działa? Sprawdzimy to, zanim ją usuniemy.", hint: "Na przykład wejście do lokalu lub kartka na drzwiach", thanks: "Dziękujemy. Sprawdzimy tę restaurację." },
 };
 
 /** …and for a grocery store ("shop:<id>") or second-hand place ("flea:<id>"). */

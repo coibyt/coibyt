@@ -7,15 +7,17 @@ import { RestaurantCard } from "@/components/restaurants/restaurant-card";
 import { useNow } from "@/components/restaurants/open-badge";
 import { openState } from "@/lib/restaurants/hours";
 import { COUNTRIES, DISH_TAGS, TAGS, cityName } from "@/lib/restaurants/names";
+import { REGIONS, type RegionId } from "@/lib/restaurants/regions";
 import { FOOD } from "@/lib/restaurants/strings";
-import { km, type Lang, type Pin } from "@/lib/restaurants/types";
+import { km, type FoodLang, type Pin } from "@/lib/restaurants/types";
 
 const PAGE = 24;
-const plain = (s: string) => s.toLowerCase().replace(/đ/g, "d").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+const plain = (s: string) => s.toLowerCase().replace(/đ/g, "d").replace(/ł/g, "l").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 const field = "h-12 w-full min-w-0 rounded-2xl border border-ink-200 bg-white px-3 text-base text-ink-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#b08a3e]";
 
-/** Filters, list and map. The server draws the first cards; the rest comes from /api/restaurants/pins. */
-export function RestaurantExplorer({ initial, total, scope, lang }: { initial: Pin[]; total: number; scope: { country?: string; city?: string; buffet?: boolean }; lang: Lang }) {
+/** Filters, list and map. The server draws the first cards; the rest comes from /api/restaurants/pins (one country, or one city of it). */
+export function RestaurantExplorer({ initial, total, scope, regionId, lang, hasBuffet }: { initial: Pin[]; total: number; hasBuffet: boolean; scope: { country?: string; city?: string; buffet?: boolean; lunch?: boolean }; regionId: RegionId; lang: FoodLang }) {
+  const region = REGIONS[regionId];
   const t = FOOD[lang];
   const now = useNow();
   const [all, setAll] = useState<Pin[] | null>(initial.length >= total ? initial : null);
@@ -26,6 +28,7 @@ export function RestaurantExplorer({ initial, total, scope, lang }: { initial: P
   const [q, setQ] = useState("");
   const [open, setOpen] = useState(false);
   const [buffet, setBuffet] = useState(false);
+  const [lunch, setLunch] = useState(false);
   const [me, setMe] = useState<[number, number] | null>(null);
   const [geoFailed, setGeoFailed] = useState(false);
   const [locating, setLocating] = useState(false);
@@ -43,14 +46,14 @@ export function RestaurantExplorer({ initial, total, scope, lang }: { initial: P
   useEffect(() => {
     if (initial.length >= total) return;
     let live = true;
-    fetch("/api/restaurants/pins")
+    fetch(["/api/restaurants/pins", region.path, region.path && scope.city].filter(Boolean).join("/"))
       .then((r) => (r.ok ? r.json() : Promise.reject()))
-      .then((d: Pin[]) => live && setAll(d.filter((p) => (!scope.country || p.countries.includes(scope.country)) && (!scope.city || p.city === scope.city) && (!scope.buffet || p.buffet))))
+      .then((d: Pin[]) => live && setAll(d.filter((p) => (!scope.country || p.countries.includes(scope.country)) && (!scope.city || p.city === scope.city) && (!scope.buffet || p.buffet) && (!scope.lunch || p.lunch))))
       .catch(() => live && setFailed(true));
     return () => {
       live = false;
     };
-  }, [initial.length, total, scope.country, scope.city, scope.buffet]);
+  }, [initial.length, total, region.path, scope.country, scope.city, scope.buffet, scope.lunch]);
 
   const base = all ?? initial;
   const options = useMemo(() => {
@@ -62,22 +65,22 @@ export function RestaurantExplorer({ initial, total, scope, lang }: { initial: P
     return { countries: n(base.flatMap((p) => p.countries)), cities: n(base.map((p) => p.city)), dishes: n(base.flatMap((p) => p.tags ?? [])).filter(([k]) => DISH_TAGS.includes(k) || k === "vegan" || k === "vegetarian") };
   }, [base]);
 
-  const active = !!(country || city || dish || q || open || buffet || me);
+  const active = !!(country || city || dish || q || open || buffet || lunch || me);
   const found = useMemo(() => {
     const words = plain(q).split(/\s+/).filter(Boolean);
     const list = base
-      .filter((p) => (!country || p.countries.includes(country)) && (!city || p.city === city) && (!dish || p.tags?.includes(dish)) && (!buffet || p.buffet))
+      .filter((p) => (!country || p.countries.includes(country)) && (!city || p.city === city) && (!dish || p.tags?.includes(dish)) && (!buffet || p.buffet) && (!lunch || p.lunch))
       .filter((p) => {
         if (!words.length) return true;
-        const text = plain([p.name, p.address, cityName(p.city), ...p.countries.map((c) => COUNTRIES[c].name[lang]), ...(p.tags ?? []).map((x) => TAGS[x][lang])].join(" "));
+        const text = plain([p.name, p.address, cityName(p.city, region), cityName(p.city, region, lang), ...p.countries.map((c) => COUNTRIES[c].name[lang]), ...(p.tags ?? []).map((x) => TAGS[x][lang])].join(" "));
         return words.every((w) => text.includes(w));
       })
-      .filter((p) => !open || (now && openState(p, now).state === "open"))
+      .filter((p) => !open || (now && openState(p, now, region).state === "open"))
       .map((p) => ({ p, away: me ? km({ lat: me[0], lng: me[1] }, p) : undefined }));
     return me ? list.sort((a, b) => a.away! - b.away!) : list;
-  }, [base, country, city, dish, buffet, q, open, now, me, lang]);
+  }, [base, country, city, dish, buffet, lunch, q, open, now, me, region, lang]);
   const pins = useMemo(() => found.map((f) => f.p), [found]);
-  useEffect(() => setShown(PAGE), [country, city, dish, q, open, buffet, me]);
+  useEffect(() => setShown(PAGE), [country, city, dish, q, open, buffet, lunch, me]);
 
   function locate() {
     if (me) return setMe(null);
@@ -105,7 +108,7 @@ export function RestaurantExplorer({ initial, total, scope, lang }: { initial: P
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
   function clear() {
-    setCountry(""); setCity(""); setDish(""); setQ(""); setOpen(false); setBuffet(false); setMe(null);
+    setCountry(""); setCity(""); setDish(""); setQ(""); setOpen(false); setBuffet(false); setLunch(false); setMe(null);
   }
 
   const chip = (on: boolean) => `inline-flex min-h-[44px] items-center gap-2 rounded-full border px-4 text-sm font-semibold ${on ? "border-primary-800 bg-primary-800 text-white" : "border-ink-200 bg-white text-ink-700 hover:border-[#b08a3e]"}`;
@@ -134,7 +137,7 @@ export function RestaurantExplorer({ initial, total, scope, lang }: { initial: P
             <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder={t.search} className={`${field} pl-10 placeholder:text-ink-400`} />
           </label>
           {!scope.country && select(t.country, t.allCountries, country, setCountry, options.countries.map(([k, n]) => [k, COUNTRIES[k].name[lang], n]))}
-          {!scope.city && select(t.city, t.allCities, city, setCity, options.cities.map(([k, n]) => [k, cityName(k), n]))}
+          {!scope.city && select(t.city, t.allCities, city, setCity, options.cities.map(([k, n]) => [k, cityName(k, region, lang), n]))}
           {select(t.dish, t.allDishes, dish, setDish, options.dishes.map(([k, n]) => [k, TAGS[k][lang], n]), scope.country || scope.city ? "" : "col-span-2 sm:col-span-1")}
         </div>
         <div className="mt-3 flex flex-wrap items-center gap-2">
@@ -145,7 +148,12 @@ export function RestaurantExplorer({ initial, total, scope, lang }: { initial: P
           <button type="button" onClick={() => setOpen(!open)} aria-pressed={open} className={chip(open)}>
             {t.openNow}
           </button>
-          {!scope.buffet && (
+          {region.lunch && !scope.lunch && (
+            <button type="button" onClick={() => setLunch(!lunch)} aria-pressed={lunch} className={chip(lunch)}>
+              {t.hasLunch}
+            </button>
+          )}
+          {!scope.buffet && hasBuffet && (
             <button type="button" onClick={() => setBuffet(!buffet)} aria-pressed={buffet} className={chip(buffet)}>
               {t.buffet}
             </button>
@@ -192,7 +200,7 @@ export function RestaurantExplorer({ initial, total, scope, lang }: { initial: P
         </div>
         {(wide || mobileMap) && (
           <div className="h-[70dvh] overflow-hidden rounded-3xl border border-ink-100 lg:sticky lg:top-24 lg:h-[calc(100dvh-8rem)]">
-            <PlaceMap pins={pins} me={me} lang={lang} />
+            <PlaceMap pins={pins} me={me} region={regionId} lang={lang} />
           </div>
         )}
       </div>

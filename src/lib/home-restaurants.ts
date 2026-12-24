@@ -1,3 +1,5 @@
+import { REGIONS, type Region } from "./restaurants/regions";
+
 /** Where the home page and the menu lead to the restaurant guide (owner, 2026-12-24). */
 const TABS = {
   vi: { label: "Bạn đang tìm gì?", beauty: "Làm đẹp", food: "Nhà hàng" },
@@ -10,7 +12,11 @@ const TABS = {
 
 export const homeTabs = (locale: string) => TABS[locale as keyof typeof TABS] ?? TABS.en;
 
-/** The guide only has restaurants in Finland: visitors known to be elsewhere don't get it.
- * With no country at all, the languages of the other markets don't either. */
-export const showsRestaurants = (country: string | null, locale: string) =>
-  country ? country === "FI" : !["de", "pl", "cs"].includes(locale);
+/** The visitor's own country's part of the guide; null where the guide has none. With no country
+ * known, the language decides: Polish means Poland, and the languages of markets without a part
+ * get nothing. */
+export function restaurantRegion(country: string | null, locale: string): Region | null {
+  if (country) return Object.values(REGIONS).find((r) => r.id === country) ?? null;
+  if (["de", "cs"].includes(locale)) return null;
+  return locale === "pl" ? REGIONS.PL : REGIONS.FI;
+}

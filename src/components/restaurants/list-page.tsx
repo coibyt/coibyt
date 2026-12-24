@@ -1,74 +1,39 @@
-// The guide's front page, a country, a city, or a country in a city: hero, filters + list + map,
+// The front page of a country's part, a kitchen, a city, or a kitchen in a city: hero, filters + list + map,
 // an introduction to the kitchen, and plain links to every restaurant for search engines.
 import { UtensilsCrossed } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { BuffetTable } from "@/components/restaurants/buffet-table";
 import { RestaurantExplorer } from "@/components/restaurants/explorer";
 import { MIN_LIST, count, loadPlaces, ranked, toPin } from "@/lib/restaurants/data";
-import { KITCHEN } from "@/lib/restaurants/countries";
-import { COUNTRIES, cityName, inCity } from "@/lib/restaurants/names";
+import { kitchenOf } from "@/lib/restaurants/kitchens";
+import { COUNTRIES, cityName } from "@/lib/restaurants/names";
+import { REGIONS, REGION_LIST, foodLangIn } from "@/lib/restaurants/regions";
 import { FOOD } from "@/lib/restaurants/strings";
-import { BASE, BUFFET, euro, fmtDay, hasBuffet, placePath, type Lang, type Place } from "@/lib/restaurants/types";
+import { inScope, listLead, listTitle, scopePath, type Scope } from "@/lib/restaurants/titles";
+import { fmtDay, foodLang, hasBuffet, hasLunch, placePath, regionBase, type FoodLang } from "@/lib/restaurants/types";
 import { SHOP } from "@/lib/groceries/strings";
 import { SHOP_BASE } from "@/lib/groceries/types";
 import { jsonLd, localizedUrl } from "@/lib/seo";
 
-export interface Scope {
-  country?: string;
-  city?: string;
-  /** Only restaurants with a buffet (/asian-restaurants/buffet). */
-  buffet?: boolean;
-}
-export const inScope = (p: Place, s: Scope) => (!s.country || p.countries.includes(s.country)) && (!s.city || p.city === s.city) && (!s.buffet || hasBuffet(p));
-export const scopePath = (s: Scope) => [BASE, s.buffet && "buffet", s.country, s.city].filter(Boolean).join("/");
-export const OSM_DAY = "2026-12-24";
-
-export function listTitle(s: Scope, lang: Lang) {
-  const place = s.city ? inCity(s.city, lang) : { vi: "ở Phần Lan", en: "in Finland", fi: "Suomessa" }[lang];
-  if (s.buffet) return `${FOOD[lang].buffets} ${place}`;
-  const c = s.country && s.country !== "asian" ? s.country : null;
-  if (lang === "vi") return `Nhà hàng ${c ? COUNTRIES[c].adj.vi : s.country ? "châu Á tổng hợp" : "châu Á"} ${place}`;
-  if (lang === "en") return `${c ? COUNTRIES[c].adj.en : s.country ? "Mixed Asian" : "Asian"} restaurants ${place}`;
-  // Finnish: "Vietnamilaiset ravintolat Tampereella"
-  const adj = c ? COUNTRIES[c].adj.fi.replace(/nen$/, "set") : "aasialaiset";
-  return `${adj.charAt(0).toUpperCase()}${adj.slice(1)} ravintolat ${place}`;
-}
-export function listLead(s: Scope, places: Place[], lang: Lang) {
+export async function RestaurantListPage({ scope, lang }: { scope: Scope; lang: FoodLang }) {
   const t = FOOD[lang];
-  const n = places.length;
-  if (s.buffet) {
-    const prices = places.flatMap((p) => (p.lunch?.buffet && p.lunch.price != null ? [p.lunch.price] : [])).sort((a, b) => a - b);
-    const from = prices.length ? euro(prices[0], lang) : "";
-    return {
-      vi: `${t.restaurants(n)} có buffet châu Á${from ? `, buffet trưa từ ${from}` : ""}. Xem giá, giờ buffet, bản đồ và đường đi.`,
-      en: `${t.restaurants(n)} with an Asian buffet${from ? `, lunch from ${from}` : ""}. See prices, buffet times, map and directions.`,
-      fi: `Aasialainen buffet: ${t.restaurants(n)}${from ? `, lounas alkaen ${from}` : ""}. Katso hinnat, buffetajat, kartta ja reittiohjeet.`,
-    }[lang];
-  }
-  if (!s.country && !s.city) return t.intro(n, new Set(places.map((p) => p.city)).size, count(places.flatMap((p) => p.countries)).length);
-  const buffet = places.filter(hasBuffet).length;
-  const first = ranked(places).slice(0, 3).map((p) => p.name).join(", ");
-  return {
-    vi: `${t.restaurants(n)}, trong đó có ${first}. ${buffet ? `${buffet} quán có buffet. ` : ""}Xem giờ mở cửa, món ăn, giá, bản đồ và đường đi.`,
-    en: `${t.restaurants(n)}, including ${first}. ${buffet ? `${buffet} ${buffet === 1 ? "has" : "have"} a buffet. ` : ""}Opening hours, dishes, prices, map and directions.`,
-    fi: `${t.restaurants(n)}, muun muassa ${first}. ${buffet ? `Buffet ${buffet} ravintolassa. ` : ""}Aukioloajat, ruoat, hinnat, kartta ja reittiohjeet.`,
-  }[lang];
-}
-
-export async function RestaurantListPage({ scope, lang }: { scope: Scope; lang: Lang }) {
-  const t = FOOD[lang];
-  const all = await loadPlaces();
+  const region = scope.region ?? REGIONS.FI;
+  const base = regionBase(region);
+  const all = await loadPlaces(region);
   const places = ranked(all.filter((p) => inScope(p, scope)));
-  const hub = !scope.country && !scope.city && !scope.buffet;
-  const buffets = scope.country || scope.buffet ? 0 : places.filter(hasBuffet).length;
+  const offer = scope.buffet || scope.lunch;
+  const hub = !scope.country && !scope.city && !offer;
+  const offers = scope.country || offer
+    ? []
+    : ([region.lunch && [{ region, lunch: true, city: scope.city }, places.filter(hasLunch).length], [{ region, buffet: true, city: scope.city }, places.filter(hasBuffet).length]] as (false | [Scope, number])[]).filter((x): x is [Scope, number] => !!x && x[1] >= MIN_LIST);
   const title = listTitle(scope, lang);
-  const countries = scope.buffet ? [] : count((scope.city ? all.filter((p) => p.city === scope.city) : all).flatMap((p) => p.countries)).filter(([c]) => c !== scope.country);
-  const cities = count((scope.country ? all.filter((p) => p.countries.includes(scope.country!)) : scope.buffet ? all.filter(hasBuffet) : all).map((p) => p.city)).filter(([c]) => c !== scope.city);
-  const kitchen = scope.country ? KITCHEN[scope.country][lang] : null;
-  const crumbs: [string, string][] = [[t.hub, BASE]];
-  if (scope.country) crumbs.push([COUNTRIES[scope.country].name[lang], `${BASE}/${scope.country}`]);
-  if (scope.buffet) crumbs.push([t.buffets, BUFFET]);
-  if (scope.city) crumbs.push([cityName(scope.city), scopePath(scope)]);
+  const countries = offer ? [] : count((scope.city ? all.filter((p) => p.city === scope.city) : all).flatMap((p) => p.countries)).filter(([c]) => c !== scope.country);
+  const cities = count((scope.country ? all.filter((p) => p.countries.includes(scope.country!)) : offer ? all.filter((p) => inScope(p, { buffet: scope.buffet, lunch: scope.lunch })) : all).map((p) => p.city)).filter(([c]) => c !== scope.city);
+  const kitchen = scope.country ? kitchenOf(scope.country, lang, region) : null;
+  const crumbs: [string, string][] = [[region.path ? listTitle({ region }, lang) : t.hub, base]];
+  if (scope.country) crumbs.push([COUNTRIES[scope.country].name[lang], `${base}/${scope.country}`]);
+  if (offer) crumbs.push([scope.buffet ? t.buffets : t.lunches, scopePath({ ...scope, city: undefined })]);
+  if (scope.city) crumbs.push([cityName(scope.city, region, lang), scopePath(scope)]);
   const url = localizedUrl(lang, scopePath(scope));
   const byCity = count(places.map((p) => p.city));
 
@@ -97,20 +62,22 @@ export async function RestaurantListPage({ scope, lang }: { scope: Scope; lang: 
               </span>
             ))}
           </nav>
-          <h1 className="mt-3 max-w-3xl text-balance text-3xl font-extrabold tracking-tight sm:text-5xl">{title.replace("châu Á", "châu\u00a0Á").replace("Phần Lan", "Phần\u00a0Lan")}</h1>
+          <h1 className="mt-3 max-w-3xl text-balance text-3xl font-extrabold tracking-tight sm:text-5xl">{title.replace("châu Á", "châu\u00a0Á").replace("Phần Lan", "Phần\u00a0Lan").replace("Ba Lan", "Ba\u00a0Lan")}</h1>
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/85 sm:text-lg">{listLead(scope, places, lang)}</p>
-          {buffets >= MIN_LIST && (
-            <p className="mt-6">
-              <Link href={scopePath({ buffet: true, city: scope.city })} className="inline-flex min-h-[48px] items-center gap-2 rounded-full bg-[#e8d3a6] px-6 text-sm font-bold text-primary-900 hover:bg-[#f1e2c1]">
-                <UtensilsCrossed className="h-4 w-4" aria-hidden /> {listTitle({ buffet: true, city: scope.city }, lang)} <span className="font-semibold">({buffets})</span>
-              </Link>
+          {offers.length > 0 && (
+            <p className="mt-6 flex flex-wrap gap-3">
+              {offers.map(([s, n]) => (
+                <Link key={scopePath(s)} href={scopePath(s)} className="inline-flex min-h-[48px] items-center gap-2 rounded-full bg-[#e8d3a6] px-6 text-sm font-bold text-primary-900 hover:bg-[#f1e2c1]">
+                  <UtensilsCrossed className="h-4 w-4" aria-hidden /> {listTitle(s, lang)} <span className="font-semibold">({n})</span>
+                </Link>
+              ))}
             </p>
           )}
           {hub && (
             <ul className="-mx-4 mt-7 flex gap-2 overflow-x-auto px-4 pb-2 sm:mx-0 sm:max-w-4xl sm:flex-wrap sm:px-0 sm:pb-0">
               {countries.map(([c, n]) => (
                 <li key={c} className="shrink-0">
-                  <Link href={`${BASE}/${c}`} className="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-[#e8d3a6]/40 bg-white/5 px-4 text-sm font-semibold text-white hover:bg-white/15">
+                  <Link href={`${base}/${c}`} className="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-[#e8d3a6]/40 bg-white/5 px-4 text-sm font-semibold text-white hover:bg-white/15">
                     {COUNTRIES[c].name[lang]} <span className="font-normal text-[#e8d3a6]">{n}</span>
                   </Link>
                 </li>
@@ -121,9 +88,9 @@ export async function RestaurantListPage({ scope, lang }: { scope: Scope; lang: 
       </header>
 
       <div className="container space-y-12 py-8 sm:py-10">
-        <RestaurantExplorer initial={places.slice(0, 24).map(toPin)} total={places.length} scope={scope} lang={lang} />
+        <RestaurantExplorer initial={places.slice(0, 24).map(toPin)} total={places.length} scope={{ country: scope.country, city: scope.city, buffet: scope.buffet, lunch: scope.lunch }} regionId={region.id} lang={lang} hasBuffet={region.id === "FI" || places.some(hasBuffet)} />
 
-        {scope.buffet && <BuffetTable places={places} city={scope.city} lang={lang} />}
+        {offer && <BuffetTable places={places} city={scope.city} region={region} lunch={scope.lunch} lang={lang} />}
 
         {kitchen && (
           <section className="rounded-3xl border border-ink-100 bg-white p-6 sm:p-8">
@@ -143,11 +110,11 @@ export async function RestaurantListPage({ scope, lang }: { scope: Scope; lang: 
 
         {!hub && countries.length > 0 && (
           <section>
-            <h2 className="text-2xl font-extrabold tracking-tight text-ink-900">{scope.city ? `${t.byCountry}: ${cityName(scope.city)}` : t.byCountry}</h2>
+            <h2 className="text-2xl font-extrabold tracking-tight text-ink-900">{scope.city ? `${t.byCountry}: ${cityName(scope.city, region, lang)}` : t.byCountry}</h2>
             <ul className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-5">
               {countries.map(([c, n]) => (
                 <li key={c} className="grid">
-                  <Link href={scopePath({ country: c, city: scope.city })} className={linkRow}>
+                  <Link href={scopePath({ region, country: c, city: scope.city })} className={linkRow}>
                     {COUNTRIES[c].name[lang]} <span className="font-normal text-ink-500">{n}</span>
                   </Link>
                 </li>
@@ -161,8 +128,8 @@ export async function RestaurantListPage({ scope, lang }: { scope: Scope; lang: 
             <ul className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-5">
               {(scope.city && !scope.country ? cities.slice(0, 20) : cities).map(([c, n]) => (
                 <li key={c} className="grid">
-                  <Link href={scopePath({ country: scope.country, buffet: scope.buffet, city: c })} className={linkRow}>
-                    {cityName(c)} <span className="font-normal text-ink-500">{n}</span>
+                  <Link href={scopePath({ ...scope, city: c })} className={linkRow}>
+                    {cityName(c, region, lang)} <span className="font-normal text-ink-500">{n}</span>
                   </Link>
                 </li>
               ))}
@@ -170,13 +137,13 @@ export async function RestaurantListPage({ scope, lang }: { scope: Scope; lang: 
           </section>
         )}
 
-        {!hub && !scope.buffet && (
+        {!hub && !offer && (
           <section>
             <h2 className="text-2xl font-extrabold tracking-tight text-ink-900">{t.allIn}</h2>
             <div className="mt-4 rounded-3xl border border-ink-100 bg-white p-6">
               {byCity.map(([c]) => (
                 <div key={c} className="mt-5 first:mt-0">
-                  {!scope.city && <h3 className="font-bold text-ink-900">{cityName(c)}</h3>}
+                  {!scope.city && <h3 className="font-bold text-ink-900">{cityName(c, region, lang)}</h3>}
                   <ul className="mt-1 columns-2 gap-6 text-sm sm:columns-3 lg:columns-4">
                     {places.filter((p) => p.city === c).sort((a, b) => a.name.localeCompare(b.name)).map((p) => (
                       <li key={p.id} className="break-inside-avoid">
@@ -191,13 +158,29 @@ export async function RestaurantListPage({ scope, lang }: { scope: Scope; lang: 
             </div>
           </section>
         )}
-        <p>
-          <Link href={SHOP_BASE} className={linkRow}>
-            {SHOP[lang].nav} <span aria-hidden className="text-[#b08a3e]">→</span>
-          </Link>
-        </p>
+        {region.id === "FI" && (
+          <p>
+            <Link href={SHOP_BASE} className={linkRow}>
+              {SHOP[foodLang(lang)].nav} <span aria-hidden className="text-[#b08a3e]">→</span>
+            </Link>
+          </p>
+        )}
+        {hub && (
+          <section>
+            <h2 className="text-lg font-bold text-ink-900">{t.otherCountries}</h2>
+            <ul className="mt-3 flex flex-wrap gap-2">
+              {REGION_LIST.filter((r) => r.id !== region.id).map((r) => (
+                <li key={r.id}>
+                  <Link href={regionBase(r)} className={linkRow}>
+                    {listTitle({ region: r }, foodLangIn(lang, r))} <span aria-hidden className="text-[#b08a3e]">→</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
         <p className="text-sm text-ink-500">
-          {t.checkedOn(fmtDay(OSM_DAY, lang)).split(",")[0]}. <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener" className="underline underline-offset-4">{t.osm}</a>
+          {t.checkedOn(fmtDay(region.day, lang)).split(",")[0]}. <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener" className="underline underline-offset-4">{t.osm}</a>
         </p>
       </div>
     </div>

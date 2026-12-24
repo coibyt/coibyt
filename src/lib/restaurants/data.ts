@@ -1,15 +1,23 @@
 import { cache } from "react";
-import { hasBuffet, km, type Pin, type Place } from "./types";
+import { REGIONS, REGION_LIST, regionOf, type Region } from "./regions";
+import { hasBuffet, hasLunch, km, type Pin, type Place } from "./types";
 
 /** Loaded on demand from one shared file, so that no route's bundle carries its own copy
  * and TypeScript doesn't work out a type for it (see lib/listings/load.ts). */
 async function file(name: string): Promise<Place[]> {
   return (await import(`../../content/restaurants/${name}.json`)).default;
 }
-export const loadPlaces = cache(() => file("places"));
+/** One country's restaurants (without a country: Finland's), or only one city's. */
+export const loadPlaces = cache(async (region: Region = REGIONS.FI, city?: string): Promise<Place[]> => {
+  if (!region.cityFiles) return file("places");
+  if (city) return Object.hasOwn(region.cities, city) ? file(`${region.id.toLowerCase()}/${city}`) : [];
+  return (await Promise.all(Object.keys(region.cities).map((c) => file(`${region.id.toLowerCase()}/${c}`)))).flat();
+});
+/** Every country's restaurants (the admin pages). */
+export const loadAllPlaces = async () => (await Promise.all(REGION_LIST.map((r) => loadPlaces(r)))).flat();
 
 export async function findPlace(id: string) {
-  return (await loadPlaces()).find((p) => p.id === id) ?? null;
+  return (await loadPlaces(regionOf(id))).find((p) => p.id === id) ?? null;
 }
 /** Is this a review, report or event id of a restaurant that exists? */
 export async function isFoodId(id: string, prefix = "food:") {
@@ -32,15 +40,19 @@ export function ranked(places: Place[]) {
   return [...first, ...later];
 }
 
-/** Pages with only a name and a point on the map stay out of search engines. */
-export const indexable = (p: Place) => !!(p.checked || p.hours || p.phone);
+/** Pages that say too little stay out of search engines; how much is enough depends on the country. */
+export const indexable = (p: Place) => {
+  const rule = regionOf(p.id).index;
+  return !!(p.checked || (rule === "any" ? p.hours || p.phone : rule === "contact" && p.hours && (p.phone || p.address)));
+};
 /** A country-in-a-city page needs this many restaurants to be listed for search engines. */
 export const MIN_LIST = 3;
 
 export const toPin = (p: Place): Pin => ({
   id: p.id, slug: p.slug, city: p.city, name: p.name, countries: p.countries, lat: p.lat, lng: p.lng,
   address: p.address, hours: p.hours, special: p.special, tags: p.tags, mains: p.mains, checked: p.checked,
-  photo: p.photos?.[0], buffet: hasBuffet(p) || undefined, buffetPrice: p.lunch?.buffet ? p.lunch.price : undefined,
+  photo: p.photos?.[0], buffet: hasBuffet(p) || undefined, buffetPrice: p.lunch?.buffet ? p.lunch.price : p.buffetPrice,
+  ...(regionOf(p.id).lunch && hasLunch(p) ? { lunch: true, lunchPrice: p.lunch!.price } : {}),
 });
 
 export function count<T extends string>(items: T[]) {

@@ -2,8 +2,9 @@
 
 import { useEffect, useState } from "react";
 import { openState } from "@/lib/restaurants/hours";
+import { REGIONS, type RegionId } from "@/lib/restaurants/regions";
 import { DAYS_SHORT, FOOD } from "@/lib/restaurants/strings";
-import type { Lang, Place } from "@/lib/restaurants/types";
+import type { FoodLang, Place } from "@/lib/restaurants/types";
 
 /** The time in the browser, null on the server, so cached pages never show an old state. */
 export function useNow() {
@@ -16,10 +17,10 @@ export function useNow() {
   return now;
 }
 
-export function OpenBadge({ place, now, lang, light = false, holiday }: { place: Pick<Place, "hours" | "special">; now: Date | null; lang: Lang; light?: boolean; holiday?: string }) {
+export function OpenBadge({ place, now, lang, light = false, holiday, region = "FI" }: { place: Pick<Place, "hours" | "special"> & { city?: string }; now: Date | null; lang: FoodLang; region?: RegionId; light?: boolean; holiday?: string }) {
   const t = FOOD[lang];
   if (!now) return <span className="block h-5" />;
-  const s = openState(place, now);
+  const s = openState(place, now, REGIONS[region]);
   const text =
     s.state === "open" ? t.open(s.until) : s.state === "holiday" ? (holiday ?? t.holiday) : s.state === "unknown" ? t.unknown : s.at ? (s.day == null ? t.opens(s.at) : t.opensDay(DAYS_SHORT[lang][s.day], s.at)) : t.closed;
   const dot = s.state === "open" ? "bg-emerald-500" : s.state === "holiday" ? "bg-[#c79a3f]" : "bg-ink-300";
@@ -31,6 +32,6 @@ export function OpenBadge({ place, now, lang, light = false, holiday }: { place:
     </span>
   );
 }
-export function LiveOpenBadge(props: { place: Pick<Place, "hours" | "special">; lang: Lang; light?: boolean; holiday?: string }) {
+export function LiveOpenBadge(props: { place: Pick<Place, "hours" | "special"> & { city?: string }; lang: FoodLang; region?: RegionId; light?: boolean; holiday?: string }) {
   return <OpenBadge {...props} now={useNow()} />;
 }

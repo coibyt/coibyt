@@ -1,11 +1,19 @@
 // The Asian restaurant guide (/asian-restaurants): its own area, never mixed with the salons.
-// Data: src/content/restaurants/places.json, from OpenStreetMap (ODbL) and, where `checked` is
+// Data: src/content/restaurants (Finland: places.json; other countries: <code>/<city>.json), from OpenStreetMap (ODbL) and, where `checked` is
 // set, each restaurant's own website. A field that is missing is unknown: never guess it.
+import { regionByPath, regionOf, type Region } from "./regions";
+
+/** The languages of Finland's part (and of /asian-groceries). */
 export type Lang = "vi" | "en" | "fi";
 export type Text3 = Record<Lang, string>;
+/** Every language of the restaurant guide; which country uses which is in regions.ts. */
+export type FoodLang = Lang | "pl";
+export type FoodText = Record<FoodLang, string>;
+/** Written about one restaurant: only in the languages of its country. */
+export type PlaceText = Partial<FoodText>;
 
 export interface Place {
-  /** "<slug>-<city>"; "food:<id>" in reviews and reports. */
+  /** "<slug>-<city>", outside Finland "<country code>-<slug>-<city>"; "food:<id>" in reviews and reports. */
   id: string;
   slug: string;
   /** Slug of the municipality. */
@@ -30,10 +38,12 @@ export interface Place {
   /** Dated exceptions from the website: [date, hours or ""]. */
   special?: [string, string][];
   tags?: string[];
-  dishes?: { name: string; price?: number; note?: Text3 }[];
+  dishes?: { name: string; price?: number; note?: PlaceText }[];
   mains?: [number, number];
   lunch?: { served?: boolean; buffet?: boolean; price?: number; hours?: string };
   allDayBuffet?: boolean;
+  /** Price of that buffet per person. */
+  buffetPrice?: number;
   groups?: { seats?: number; room?: number | boolean };
   catering?: boolean;
   takeaway?: boolean;
@@ -44,9 +54,9 @@ export interface Place {
   /** Its website has a Vietnamese version. */
   vietnamese?: boolean;
   since?: number;
-  owner?: Text3;
+  owner?: PlaceText;
   branches?: { name: string; address?: string }[];
-  story?: Text3;
+  story?: PlaceText;
   /** The day the restaurant's own website was read. */
   checked?: string;
   /** Pictures on the restaurant's own website, shown from there. */
@@ -54,12 +64,20 @@ export interface Place {
 }
 
 /** What the list and the map need (/api/restaurants/pins). */
-export type Pin = Pick<Place, "id" | "slug" | "city" | "name" | "countries" | "lat" | "lng" | "address" | "hours" | "special" | "tags" | "mains" | "checked"> & { photo?: string; buffet?: boolean; buffetPrice?: number };
+export type Pin = Pick<Place, "id" | "slug" | "city" | "name" | "countries" | "lat" | "lng" | "address" | "hours" | "special" | "tags" | "mains" | "checked"> & { photo?: string; buffet?: boolean; buffetPrice?: number; lunch?: boolean; lunchPrice?: number };
 export const hasBuffet = (p: Place) => !!(p.lunch?.buffet || p.allDayBuffet);
+export const hasLunch = (p: Place) => !!p.lunch;
 
 export const BASE = "/asian-restaurants";
 export const BUFFET = `${BASE}/buffet`;
-export const placePath = (p: Pick<Place, "city" | "slug">) => `${BASE}/${p.city}/${p.slug}`;
+/** The front page of one country's part. */
+export const regionBase = (r: Region) => (r.path ? `${BASE}/${r.path}` : BASE);
+export const placePath = (p: Pick<Place, "id" | "city" | "slug">) => `${regionBase(regionOf(p.id))}/${p.city}/${p.slug}`;
+/** Address parts after /asian-restaurants → the country, and the parts inside it. */
+export function splitPath(parts: string[]): { region: Region; rest: string[] } {
+  const r = regionByPath(parts[0] ?? "");
+  return r ? { region: r, rest: parts.slice(1) } : { region: regionOf(""), rest: parts };
+}
 export const reviewId = (id: string) => `food:${id}`;
 export const eventId = (id: string) => `food-${id}`;
 export const foodLang = (locale: string): Lang => (locale === "vi" || locale === "fi" ? locale : "en");
@@ -70,6 +88,16 @@ export function km(a: { lat: number; lng: number }, b: { lat: number; lng: numbe
   const h = Math.sin(((b.lat - a.lat) * r) / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin(((b.lng - a.lng) * r) / 2) ** 2;
   return 12742 * Math.asin(Math.sqrt(h));
 }
-export const distance = (d: number, lang: Lang) => (d < 1 ? `${Math.max(10, Math.round(d * 100) * 10)} m`.replace(/^(\d+) m$/, (_, n) => `${Math.min(Number(n), 990)} m`) : `${d.toLocaleString(lang, { maximumFractionDigits: d < 10 ? 1 : 0 })} km`);
-export const euro = (n: number, lang: Lang) => new Intl.NumberFormat(lang === "en" ? "en-GB" : lang, { style: "currency", currency: "EUR", minimumFractionDigits: Number.isInteger(n) ? 0 : 2 }).format(n);
-export const fmtDay = (iso: string, lang: Lang) => new Intl.DateTimeFormat(lang === "en" ? "en-GB" : lang, { day: "numeric", month: "numeric", year: "numeric", timeZone: "UTC" }).format(new Date(`${iso}T12:00:00Z`));
+export const distance = (d: number, lang: FoodLang) => (d < 1 ? `${Math.max(10, Math.round(d * 100) * 10)} m`.replace(/^(\d+) m$/, (_, n) => `${Math.min(Number(n), 990)} m`) : `${d.toLocaleString(lang, { maximumFractionDigits: d < 10 ? 1 : 0 })} km`);
+/** A price in the country's own currency. */
+export const money = (n: number, lang: FoodLang, region: Region) =>
+  new Intl.NumberFormat(lang === "en" ? "en-GB" : lang, { style: "currency", currency: region.currency, minimumFractionDigits: Number.isInteger(n) ? 0 : 2 }).format(n);
+/** "32–58 zł"; Finland keeps the sign on both ends, as its pages always had it. */
+export const moneyRange = ([a, b]: [number, number], lang: FoodLang, region: Region) => {
+  if (a === b) return money(a, lang, region);
+  const [low, high] = [a, b].map((n) => money(n, lang, region));
+  if (region.id === "FI") return `${low}–${high}`;
+  // "PLN 32–58" where the currency comes first, else "32–58 zł".
+  return /^\d/.test(high) ? `${low.replace(/\D+$/, "")}–${high}` : `${low}–${high.replace(/^\D+/, "")}`;
+};
+export const fmtDay = (iso: string, lang: FoodLang) => new Intl.DateTimeFormat(lang === "en" ? "en-GB" : lang, { day: "numeric", month: "numeric", year: "numeric", timeZone: "UTC" }).format(new Date(`${iso}T12:00:00Z`));

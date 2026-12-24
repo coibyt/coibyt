@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { regionSitemaps } from "@/lib/restaurants/sitemap";
 
 const SITE = process.env.NEXT_PUBLIC_SITE_URL ?? "https://varaaai.com";
 
@@ -31,6 +32,6 @@ export default function robots(): MetadataRoute.Robots {
       // A named group replaces "*" for that crawler, so the private areas are repeated.
       { userAgent: AI_CRAWLERS, allow: "/", disallow },
     ],
-    sitemap: `${SITE}/sitemap.xml`,
+    sitemap: [`${SITE}/sitemap.xml`, ...regionSitemaps()],
   };
 }

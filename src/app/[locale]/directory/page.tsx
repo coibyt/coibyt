@@ -6,10 +6,11 @@ import { prisma } from "@/lib/prisma";
 import { Link } from "@/i18n/navigation";
 import { directoryTwinSeo } from "@/lib/listings";
 import { categoryName } from "@/lib/category-names";
-import { FOOD } from "@/lib/restaurants/strings";
-import { BASE as FOOD_PATH, foodLang } from "@/lib/restaurants/types";
 import { FLEA } from "@/lib/flea/strings";
 import { FLEA_BASE } from "@/lib/flea/types";
+import { REGION_LIST, foodLangIn } from "@/lib/restaurants/regions";
+import { listTitle } from "@/lib/restaurants/titles";
+import { foodLang, regionBase } from "@/lib/restaurants/types";
 import { SHOP } from "@/lib/groceries/strings";
 import { SHOP_BASE } from "@/lib/groceries/types";
 import { alternatesFor } from "@/lib/seo";
@@ -172,11 +173,13 @@ export default async function SitemapPage({ params }: { params: Promise<{ locale
                 {S.home}
               </Link>
             </li>
-            <li>
-              <Link href={FOOD_PATH} className={linkClass}>
-                {FOOD[foodLang(locale)].nav}
-              </Link>
-            </li>
+            {REGION_LIST.map((r) => (
+              <li key={r.id}>
+                <Link href={regionBase(r)} className={linkClass}>
+                  {listTitle({ region: r }, foodLangIn(locale, r))}
+                </Link>
+              </li>
+            ))}
             <li>
               <Link href={SHOP_BASE} className={linkClass}>
                 {SHOP[foodLang(locale)].nav}

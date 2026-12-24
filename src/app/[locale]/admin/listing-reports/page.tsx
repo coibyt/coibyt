@@ -1,7 +1,7 @@
 import { Link } from "@/i18n/navigation";
 import { prisma } from "@/lib/prisma";
 import { MARKETS, profilePath } from "@/lib/listings";
-import { loadPlaces } from "@/lib/restaurants/data";
+import { loadAllPlaces } from "@/lib/restaurants/data";
 import { placePath, reviewId } from "@/lib/restaurants/types";
 import { loadFleas } from "@/lib/flea/data";
 import { fleaName, fleaPath, fleaReviewId } from "@/lib/flea/types";
@@ -24,7 +24,7 @@ export default async function AdminListingReportsPage() {
     }),
     prisma.listingReport.findMany({ where: { handledAt: null, photo: { not: null } }, select: { id: true }, take: 500, orderBy: { createdAt: "desc" } }),
   ]);
-  const food = new Map((await loadPlaces()).map((p) => [reviewId(p.id), { name: p.name, address: p.address, phone: p.phone, href: placePath(p), link: "Xem trang nhà hàng" }]));
+  const food = new Map((await loadAllPlaces()).map((p) => [reviewId(p.id), { name: p.name, address: p.address, phone: p.phone, href: placePath(p), link: "Xem trang nhà hàng" }]));
   for (const s of await loadStores()) food.set(shopReviewId(s.id), { name: storeName(s), address: s.address, phone: s.phone, href: storePath(s), link: "Xem trang siêu thị" });
   for (const s of await loadFleas()) food.set(fleaReviewId(s.id), { name: fleaName(s), address: s.address, phone: s.phone, href: fleaPath(s), link: "Xem trang chợ đồ cũ" });
   const photoIds = new Set(withPhoto.map((r) => r.id));

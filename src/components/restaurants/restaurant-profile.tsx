@@ -11,23 +11,27 @@ import { LiveOpenBadge } from "@/components/restaurants/open-badge";
 import { OwnerForm } from "@/components/restaurants/owner-form";
 import { PlaceMap } from "@/components/restaurants/place-map";
 import { RestaurantPhoto } from "@/components/restaurants/restaurant-photo";
-import { OSM_DAY } from "@/components/restaurants/list-page";
 import { NearStores } from "@/components/groceries/near-stores";
 import { prisma } from "@/lib/prisma";
 import { osmHours, restaurantArticle, showHours } from "@/lib/restaurants/article";
 import { loadPlaces, nearest } from "@/lib/restaurants/data";
 import { groupHours } from "@/lib/restaurants/hours";
 import { COUNTRIES, TAGS, cityName, cuisine } from "@/lib/restaurants/names";
+import { regionOf } from "@/lib/restaurants/regions";
 import { DAYS, FOOD } from "@/lib/restaurants/strings";
-import { BASE, distance, euro, eventId, fmtDay, osmUrl, placePath, reviewId, type Lang, type Place } from "@/lib/restaurants/types";
+import { listTitle } from "@/lib/restaurants/titles";
+import { distance, eventId, fmtDay, foodLang, money, moneyRange, osmUrl, placePath, regionBase, reviewId, type FoodLang, type Place } from "@/lib/restaurants/types";
 import { faqJsonLd, jsonLd, localizedUrl } from "@/lib/seo";
 
 const SCHEMA_DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
 const host = (u: string) => new URL(u).host.replace(/^www\./, "");
 
-export async function RestaurantProfile({ p, lang }: { p: Place; lang: Lang }) {
+export async function RestaurantProfile({ p, lang }: { p: Place; lang: FoodLang }) {
   const t = FOOD[lang];
-  const places = await loadPlaces();
+  const region = regionOf(p.id);
+  const base = regionBase(region);
+  const city = cityName(p.city, region, lang);
+  const places = await loadPlaces(region, region.cityFiles ? p.city : undefined);
   const near = nearest(places, p);
   const { sections, faq } = restaurantArticle(p, lang, near.slice(0, 3));
   const rating = await prisma.listingReview
@@ -38,25 +42,25 @@ export async function RestaurantProfile({ p, lang }: { p: Place; lang: Lang }) {
   const url = localizedUrl(lang, placePath(p));
   const ev = eventId(p.id);
   const directions = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(p.address ? `${p.name}, ${p.address}` : `${p.lat},${p.lng}`)}`;
-  const today = OSM_DAY;
+  const today = region.day;
   const special = (p.special ?? []).filter(([d]) => d >= new Date().toISOString().slice(0, 10));
   const photos = p.photos ?? [];
   const flags = [
     p.vietnamese && t.vietnamese, (p.lunch?.buffet || p.allDayBuffet) && t.buffet, p.groups && t.groups, p.takeaway && t.takeaway, p.delivery && t.delivery, p.catering && t.catering,
     p.tags?.includes("vegan") ? t.vegan : p.tags?.includes("vegetarian") && t.vegetarian, p.kids && t.kids, p.alcohol && t.alcohol, p.wheelchair && t.wheelchair,
   ].filter((x): x is string => !!x);
-  const crumbs: [string, string][] = [[t.home, "/"], [t.hub, BASE], [cityName(p.city), `${BASE}/${p.city}`], [p.name, placePath(p)]];
+  const crumbs: [string, string][] = [[t.home, "/"], [region.path ? listTitle({ region }, lang) : t.hub, base], [city, `${base}/${p.city}`], [p.name, placePath(p)]];
 
   const ld = [
     {
       "@context": "https://schema.org", "@type": "Restaurant", "@id": url, name: p.name, url,
       servesCuisine: p.countries.map((c) => COUNTRIES[c].adj.en),
-      address: { "@type": "PostalAddress", ...(p.address ? { streetAddress: p.address.split(",")[0] } : {}), ...(p.address?.match(/\b\d{5}\b/) ? { postalCode: p.address.match(/\b\d{5}\b/)![0] } : {}), addressLocality: cityName(p.city), addressCountry: "FI" },
+      address: { "@type": "PostalAddress", ...(p.address ? { streetAddress: p.address.split(",")[0] } : {}), ...(p.address?.match(region.postcode) ? { postalCode: p.address.match(region.postcode)![0] } : {}), addressLocality: cityName(p.city, region), addressCountry: region.id },
       geo: { "@type": "GeoCoordinates", latitude: p.lat, longitude: p.lng },
       hasMap: directions,
       ...(p.phone ? { telephone: p.phone } : {}),
       ...(photos.length ? { image: photos } : {}),
-      ...(p.mains ? { priceRange: `€${p.mains[0]}–€${p.mains[1]}` } : {}),
+      ...(p.mains ? { priceRange: region.currency === "EUR" ? `€${p.mains[0]}–€${p.mains[1]}` : `${p.mains[0]}–${p.mains[1]} ${region.currency}` } : {}),
       ...(p.menu ? { hasMenu: p.menu } : {}),
       ...(p.since ? { foundingDate: String(p.since) } : {}),
       ...(p.booking ? { acceptsReservations: p.booking } : {}),
@@ -93,13 +97,13 @@ export async function RestaurantProfile({ p, lang }: { p: Place; lang: Lang }) {
               ))}
             </nav>
             <h1 className="mt-2 text-balance break-words text-3xl font-extrabold tracking-tight sm:text-5xl">{p.name}</h1>
-            <p className="mt-2 text-lg font-medium text-[#e8d3a6]">{lang === "vi" ? `Món ${kind}` : kind.charAt(0).toUpperCase() + kind.slice(1)}</p>
+            <p className="mt-2 text-lg font-medium text-[#e8d3a6]">{lang === "vi" ? `Món ${kind}` : lang === "pl" ? `Kuchnia ${kind}` : kind.charAt(0).toUpperCase() + kind.slice(1)}</p>
             <p className="mt-3 flex items-start gap-2 text-white/85">
               <MapPin className="mt-0.5 h-5 w-5 shrink-0" aria-hidden />
-              {p.address ?? cityName(p.city)}
+              {p.address ?? city}
             </p>
             <div className="mt-3">
-              <LiveOpenBadge place={{ hours: p.hours, special: p.special }} lang={lang} light />
+              <LiveOpenBadge place={{ hours: p.hours, special: p.special, city: p.city }} region={region.id} lang={lang} light />
             </div>
             <div className="mt-6 flex flex-wrap gap-2.5">
               <TrackLink external href={directions} event={`gmaps:${ev}`} className={gold}>
@@ -165,7 +169,7 @@ export async function RestaurantProfile({ p, lang }: { p: Place; lang: Lang }) {
                 <dl className="mt-3 divide-y divide-ink-50 text-sm">
                   {groupHours(p.hours).map(([a, b, h]) => (
                     <div key={a} className="flex justify-between gap-4 py-2">
-                      <dt className="text-ink-700">{a === b ? DAYS[lang][a] : `${DAYS[lang][a]} – ${lang === "fi" ? DAYS[lang][b].toLowerCase() : DAYS[lang][b]}`}</dt>
+                      <dt className="text-ink-700">{a === b ? DAYS[lang][a] : `${DAYS[lang][a]} – ${lang === "fi" || lang === "pl" ? DAYS[lang][b].toLowerCase() : DAYS[lang][b]}`}</dt>
                       <dd className="shrink-0 text-right font-semibold tabular-nums text-ink-900">{h ? showHours(h) : t.closedDay}</dd>
                     </div>
                   ))}
@@ -195,8 +199,8 @@ export async function RestaurantProfile({ p, lang }: { p: Place; lang: Lang }) {
             <dl className="mt-3 space-y-3 text-sm">
               {(
                 [
-                  p.mains && [t.price, `${euro(p.mains[0], lang)}–${euro(p.mains[1], lang)}`],
-                  p.lunch && [p.lunch.buffet ? t.lunchBuffet : t.lunch, [p.lunch.price != null && euro(p.lunch.price, lang), p.lunch.hours && osmHours(p.lunch.hours, lang)].filter(Boolean).join(", ") || t.yes],
+                  p.mains && [t.price, `${moneyRange(p.mains, lang, region)}`],
+                  p.lunch && [p.lunch.buffet ? t.lunchBuffet : t.lunch, [p.lunch.price != null && money(p.lunch.price, lang, region), p.lunch.hours && osmHours(p.lunch.hours, lang)].filter(Boolean).join(", ") || t.yes],
                   p.phone && [t.phone, p.phone],
                 ] as (false | 0 | undefined | "" | [string, string])[]
               )
@@ -225,7 +229,7 @@ export async function RestaurantProfile({ p, lang }: { p: Place; lang: Lang }) {
           </section>
 
           <div className="h-72 overflow-hidden rounded-3xl border border-ink-100">
-            <PlaceMap pins={[p, ...near.map((x) => x.place)].map(({ id, slug, city, name, countries, lat, lng, address }) => ({ id, slug, city, name, countries, lat, lng, address }))} focus={p.id} lang={lang} />
+            <PlaceMap pins={[p, ...near.map((x) => x.place)].map(({ id, slug, city, name, countries, lat, lng, address }) => ({ id, slug, city, name, countries, lat, lng, address }))} focus={p.id} region={region.id} lang={lang} />
           </div>
 
           <section className="rounded-3xl bg-primary-800 p-6 text-white">
@@ -267,7 +271,7 @@ export async function RestaurantProfile({ p, lang }: { p: Place; lang: Lang }) {
             </ul>
           </section>
         )}
-        <NearStores at={p} lang={lang} />
+        {region.id === "FI" && <NearStores at={p} lang={foodLang(lang)} />}
       </div>
     </div>
   );

@@ -4,14 +4,14 @@ import { useRef, useState } from "react";
 import { FileText, Loader2, Paperclip, X } from "lucide-react";
 import { shrinkPhoto } from "@/lib/shrink-photo";
 import { FOOD, type FoodStrings } from "@/lib/restaurants/strings";
-import type { Lang } from "@/lib/restaurants/types";
+import type { FoodLang } from "@/lib/restaurants/types";
 
 const MAX = 5;
 const input = "mt-1 w-full rounded-2xl border border-ink-200 bg-white px-4 py-3 text-base text-ink-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#b08a3e]";
 
 /** "I'm the owner": corrections, pictures and the menu, sent to the VaraaAi team. A grocery store
  * (/asian-groceries) has the id "shop:<id>" and its own `text` and `button`. */
-export function OwnerForm({ id, name, lang, text, button }: { id: string; name: string; lang: Lang; text?: FoodStrings["form"]; button?: string }) {
+export function OwnerForm({ id, name, lang, text, button }: { id: string; name: string; lang: FoodLang; text?: FoodStrings["form"]; button?: string }) {
   const t = text ?? FOOD[lang].form;
   const dialog = useRef<HTMLDialogElement>(null);
   const [files, setFiles] = useState<{ blob: Blob; label: string }[]>([]);
