@@ -38,6 +38,8 @@ export function ToolkitShell({ locale, path, name, title, lead, date, checkedOn 
   const plan = PLAN_TEXT[lang];
   return (
     <div lang={lang} className="bg-mist-50 pb-20">
+      {/* A print-out holds the page itself, not the site's menu, footer and banners. */}
+      <style>{"@media print{body{background:#fff!important}body>*:not(main):not(#paper-print){display:none!important}}"}</style>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(crumbLd) }} />
       {ld && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(ld) }} />}
       <header className="bg-[#1a1326] text-white print:hidden">

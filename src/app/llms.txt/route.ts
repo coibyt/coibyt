@@ -106,6 +106,7 @@ export async function GET() {
     ...TOOLKIT_COUNTRIES.map((c) => `- [${CONTRACT_TEXT[c].en.title}](${SITE}/en${contractPath(c)}): ${CONTRACT_TEXT[c].en.lead} Free Word drafts, with the rules on trial periods and notice`),
     ...TRADES.map((t) => `- [${TRADE_TEXT[t].en.title}](${SITE}/en${FORMS_PATHS[t]}): ${TRADE_TEXT[t].en.lead}`),
     `- [Nail salon opening file](${SITE}/en/wiki/salon-toolkit/nail-salon-plan): dated tasks, reserve fund, permits, shopping list and first-year tax dates for opening a nail salon in Vietnam or Finland`,
+    `- [Nail salon premises](${SITE}/en/wiki/salon-toolkit/premises): scorecard for comparing three premises, nine lease checks, and a deposit note and handover record in Vietnamese for renting in Vietnam`,
     `- [Salon suppliers](${SITE}/en/wiki/salon-toolkit/suppliers): shops and wholesalers for salon products and equipment in the same six countries`,
     `- [Salon Market](${SITE}/en/market): free classifieds for salon jobs, salons for sale and used equipment`,
     `- [Free multilingual price list maker](${SITE}/en/tools/price-list): up to 3 languages side by side, AI translation, booking QR code, printable PDF`,

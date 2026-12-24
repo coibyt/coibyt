@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
-import { ArrowRight, Calculator, ClipboardCheck, FileSignature, FileSpreadsheet, HeartHandshake, Store, Truck } from "lucide-react";
+import { ArrowRight, Calculator, ClipboardCheck, FileSignature, FileSpreadsheet, HeartHandshake, MapPin, Store, Truck } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { ToolkitShell, toolkitMetadata } from "@/components/toolkit/shell";
 import { ChecklistCountries } from "@/components/toolkit/country-links";
 import { ContractCountries, TradeLinks } from "@/components/toolkit/paper-links";
 import { SERIF } from "@/components/wiki/parts";
 import { FORMS_STRINGS } from "@/lib/toolkit/forms";
-import { COST_PATH, PLAN_PATH, SUPPLIERS_PATH, TEMPLATES_PATH, TOOLKIT_PATH, toolkitLang } from "@/lib/toolkit/paths";
+import { COST_PATH, PLAN_PATH, PREMISES_PATH, SUPPLIERS_PATH, TEMPLATES_PATH, TOOLKIT_PATH, toolkitLang } from "@/lib/toolkit/paths";
 import { PLAN_TEXT } from "@/lib/toolkit/plan-strings";
+import { PREMISES_TEXT } from "@/lib/toolkit/premises-strings";
 import { toolkitStrings } from "@/lib/toolkit/strings";
 
 type Props = { params: Promise<{ locale: string }> };
@@ -24,6 +25,7 @@ export default async function ToolkitPage({ params }: Props) {
   const s = toolkitStrings(lang);
   const f = FORMS_STRINGS[lang];
   const plan = PLAN_TEXT[lang];
+  const premises = PREMISES_TEXT[lang];
   const groups = [
     { icon: ClipboardCheck, title: s.check.title, body: s.check.blurb, links: <ChecklistCountries lang={lang} /> },
     { icon: FileSignature, title: f.contractTitle, body: f.contractBlurb, links: <ContractCountries lang={lang} /> },
@@ -31,6 +33,7 @@ export default async function ToolkitPage({ params }: Props) {
   ];
   const cards = [
     { href: COST_PATH, icon: Calculator, title: s.cost.name, body: s.cost.blurb },
+    { href: PREMISES_PATH, icon: MapPin, title: premises.name, body: premises.lead },
     { href: TEMPLATES_PATH, icon: FileSpreadsheet, title: s.templates.name, body: s.templates.blurb },
     { href: SUPPLIERS_PATH, icon: Truck, title: s.suppliers.name, body: s.suppliers.blurb },
     { href: "/market", icon: Store, title: "Salon Market", body: s.adsCta.body },

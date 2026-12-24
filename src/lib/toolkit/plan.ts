@@ -1,5 +1,5 @@
 import { contractPath, FORMS_PATHS } from "./forms";
-import { CHECKLIST_PATHS, COST_PATH, SUPPLIERS_PATH, TEMPLATES_PATH, type ToolkitLang } from "./paths";
+import { CHECKLIST_PATHS, COST_PATH, PREMISES_PATH, SUPPLIERS_PATH, TEMPLATES_PATH, type ToolkitLang } from "./paths";
 
 /** "Opening file": one route from the first sum to the first year of business, tying the toolkit's pages together.
  *  Rules, fees and deadlines are stated only where a source below supports them; the rest is practical advice.
@@ -26,6 +26,7 @@ const file = (slug: string, ext: "xlsx" | "docx", label: T): Doc => ({ kind: "fi
 
 export const DOCS = {
   cost: { kind: "tool", label: t("Bảng tính vốn", "Cost calculator", "Kustannuslaskuri"), href: (c) => `${COST_PATH}?country=${c}` },
+  premises: { kind: "tool", label: t("Chấm điểm mặt bằng, giấy đặt cọc", "Premises scorecard, deposit note", "Tilojen pisteytys, vakuuskuitti"), href: () => PREMISES_PATH },
   checklist: { kind: "page", label: t("Checklist giấy tờ đầy đủ", "Full paperwork checklist", "Koko lupien muistilista"), href: (c) => CHECKLIST_PATHS[c] },
   contract: { kind: "page", label: t("Mẫu hợp đồng lao động, thuê ghế", "Employment and chair rental contracts", "Työ- ja tuolivuokrasopimukset"), href: (c) => contractPath(c) },
   forms: { kind: "page", label: t("Phiếu khách, phiếu dặn dò cho nail", "Client card and aftercare for nails", "Kynsien asiakaskortti ja hoito-ohje"), href: () => FORMS_PATHS.nail },
@@ -117,8 +118,8 @@ const shared = {
 export const TASKS: Record<PlanCountry, PlanTask[]> = {
   VN: [
     ...shared.money,
-    { id: "place", stage: "premises", before: 75, title: t("Xem mặt bằng và đếm khách", "Visit premises and count passers-by", "Käy katsomassa tiloja ja laske ohikulkijat"), how: t("Đếm người qua lại sáng, chiều, tối, cả ngày thường và cuối tuần. Hỏi chỗ để xe, biển hiệu, điện và thoát nước.", "Count in the morning, afternoon and evening, on weekdays and weekends. Ask about parking, signs, power and drainage.", "Laske aamulla, iltapäivällä ja illalla, arkena ja viikonloppuna. Kysy pysäköinnistä, kylteistä, sähköstä ja viemäristä."), docs: ["wPlace"] },
-    { id: "lease", stage: "premises", before: 65, title: t("Đọc hợp đồng thuê trước khi đặt cọc", "Read the lease before you pay a deposit", "Lue vuokrasopimus ennen vakuutta"), how: t("Ghi rõ lúc nào được lấy lại cọc, ai trả tiền sửa, tăng giá thế nào. Xin miễn tiền thuê những ngày sửa tiệm.", "Get in writing when the deposit comes back, who pays for repairs and how rent goes up. Ask for free rent while you renovate.", "Kirjauta, milloin vakuus palautetaan, kuka maksaa korjaukset ja miten vuokra nousee. Pyydä vuokravapaata remontin ajaksi."), docs: ["lease", "wLease"] },
+    { id: "place", stage: "premises", before: 75, title: t("Xem mặt bằng và đếm khách", "Visit premises and count passers-by", "Käy katsomassa tiloja ja laske ohikulkijat"), how: t("Đếm người qua lại sáng, chiều, tối, cả ngày thường và cuối tuần. Hỏi chỗ để xe, biển hiệu, điện và thoát nước.", "Count in the morning, afternoon and evening, on weekdays and weekends. Ask about parking, signs, power and drainage.", "Laske aamulla, iltapäivällä ja illalla, arkena ja viikonloppuna. Kysy pysäköinnistä, kylteistä, sähköstä ja viemäristä."), docs: ["premises", "wPlace"] },
+    { id: "lease", stage: "premises", before: 65, title: t("Đọc hợp đồng thuê trước khi đặt cọc", "Read the lease before you pay a deposit", "Lue vuokrasopimus ennen vakuutta"), how: t("Ghi rõ lúc nào được lấy lại cọc, ai trả tiền sửa, tăng giá thế nào. Xin miễn tiền thuê những ngày sửa tiệm.", "Get in writing when the deposit comes back, who pays for repairs and how rent goes up. Ask for free rent while you renovate.", "Kirjauta, milloin vakuus palautetaan, kuka maksaa korjaukset ja miten vuokra nousee. Pyydä vuokravapaata remontin ajaksi."), docs: ["premises", "lease", "wLease"] },
     { id: "fire", stage: "premises", before: 60, title: t("Hỏi về phòng cháy trước khi sửa tiệm", "Ask about fire safety before renovating", "Kysy paloturvallisuudesta ennen remonttia"), how: t("Từ 100 m² kinh doanh, hoặc nhà ở kết hợp kinh doanh từ 50 m², thuộc diện quản lý. Nhỏ hơn vẫn nên có bình chữa cháy và lối thoát thứ hai.", "Business space of 100 m² or more, or 50 m² or more in a home, is on the fire-safety list. Below that, still keep an extinguisher and a second way out.", "Vähintään 100 m²:n liiketila tai 50 m² kodin yhteydessä kuuluu valvontaan. Pienemmässäkin on hyvä olla sammutin ja toinen uloskäynti."), docs: ["checklist"], src: ["vnFire"] },
     { id: "register", stage: "papers", before: 45, must: true, title: t("Đăng ký hộ kinh doanh", "Register a household business", "Rekisteröi kotitalousyritys"), how: t("Nộp tại cơ quan đăng ký kinh doanh cấp xã. Mỗi người chỉ được đứng tên một hộ, nhưng hộ đó có thể có nhiều địa điểm.", "File at the commune-level office. Each person may register one household business, which can have several locations.", "Jätä hakemus kuntatason toimistoon. Kukin voi rekisteröidä yhden kotitalousyrityksen, jolla voi olla useita toimipaikkoja."), takes: t("3 ngày làm việc khi hồ sơ đủ", "3 working days if the file is complete", "3 työpäivää, kun hakemus on kunnossa"), costs: t("Tùy nơi, hỏi khi nộp", "Varies by place, ask when you file", "Vaihtelee, kysy jättäessäsi"), docs: ["checklist"], src: ["vnRegister"] },
     { id: "special", stage: "papers", before: 45, title: t("Hỏi giấy riêng nếu làm thêm ngoài nail", "Ask about extra papers beyond nails", "Kysy lisäluvista, jos teet muuta kuin kynsiä"), how: t("Xoa bóp và phun xăm có tiêm tê cần giấy riêng. Xem danh sách đầy đủ trước khi ghi vào bảng giá.", "Massage and tattooing with injected anaesthetic need separate papers. See the full list before you put them on the menu.", "Hieronta ja puudutuspistoksella tehtävä pigmentointi vaativat omat luvat. Katso koko lista ennen kuin lisäät ne hinnastoon."), docs: ["checklist"] },
@@ -233,6 +234,7 @@ export const VN_RESERVE = 75;
 /** The stage a toolkit page belongs to, for the "back to your file" strip. */
 export function stageOfPath(path: string): Stage | null {
   if (path === COST_PATH) return "money";
+  if (path === PREMISES_PATH) return "premises";
   if (path === CHECKLIST_PATHS.VN || path === CHECKLIST_PATHS.FI) return "papers";
   if (path === SUPPLIERS_PATH || path === FORMS_PATHS.nail || path === contractPath("VN") || path === contractPath("FI")) return "prepare";
   if (path === TEMPLATES_PATH) return "open";
