@@ -2,6 +2,7 @@
 // unknown is left out, so the length differs. Drawn by components/listings/salon-article.tsx.
 import type { ArticleFaq, ArticleSection } from "@/lib/listings/article";
 import { groupHours } from "./hours";
+import { articleDe } from "./article-de";
 import { articleFr } from "./article-fr";
 import { articlePl } from "./article-pl";
 import { kitchenOf } from "./kitchens";
@@ -24,10 +25,10 @@ export const showHours = (h: string) => h.replace(/-/g, "–").replace(/,/g, ", 
 
 export function hoursText(p: Pick<Place, "hours">, lang: FoodLang) {
   if (!p.hours) return null;
-  const closed = { vi: "nghỉ", en: "closed", fi: "suljettu", pl: "zamknięte", fr: "fermé" }[lang];
+  const closed = { vi: "nghỉ", en: "closed", fi: "suljettu", pl: "zamknięte", fr: "fermé", de: "geschlossen" }[lang];
   return groupHours(p.hours)
     .map(([a, b, h]) => {
-      const day = a === 0 && b === 6 ? { vi: "mỗi ngày", en: "every day", fi: "joka päivä", pl: "codziennie", fr: "tous les jours" }[lang] : a === b ? DAYS_SHORT[lang][a] : `${DAYS_SHORT[lang][a]}–${DAYS_SHORT[lang][b]}`;
+      const day = a === 0 && b === 6 ? { vi: "mỗi ngày", en: "every day", fi: "joka päivä", pl: "codziennie", fr: "tous les jours", de: "täglich" }[lang] : a === b ? DAYS_SHORT[lang][a] : `${DAYS_SHORT[lang][a]}–${DAYS_SHORT[lang][b]}`;
       return `${day} ${h ? showHours(h) : closed}`;
     })
     .join("; ");
@@ -36,6 +37,7 @@ export function hoursText(p: Pick<Place, "hours">, lang: FoodLang) {
 export function restaurantArticle(p: Place, lang: FoodLang, near: { place: Place; km: number }[]): { sections: ArticleSection[]; faq: ArticleFaq[] } {
   // Each further language has a file of its own.
   if (lang === "pl") return articlePl(p, near);
+  if (lang === "de") return articleDe(p, near);
   if (lang === "fr") return articleFr(p, near);
   const region = regionOf(p.id);
   const base = regionBase(region);

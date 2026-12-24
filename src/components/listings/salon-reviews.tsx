@@ -222,6 +222,7 @@ const FOOD_TEXT: Partial<Record<Lang, { first: string; source: string }>> = {
   en: { first: "Be the first to review this restaurant.", source: "Reviews are sent by visitors. VaraaAi doesn't verify that they have eaten at the restaurant. If something is false or offensive, press Report." },
   fi: { first: "Ole ensimmäinen, joka arvostelee tämän ravintolan.", source: "Arvostelut ovat kävijöiden lähettämiä. VaraaAi ei varmista, että he ovat syöneet ravintolassa. Jos sisältö on virheellistä tai asiatonta, paina Ilmoita." },
   pl: { first: "Dodaj pierwszą opinię o tej restauracji.", source: "Opinie pochodzą od odwiedzających stronę. VaraaAi nie sprawdza, czy autorzy jedli w tej restauracji. Jeśli coś jest nieprawdziwe lub obraźliwe, dotknij „Zgłoś”." },
+  de: { first: "Schreiben Sie die erste Bewertung zu diesem Restaurant.", source: "Die Bewertungen stammen von Besuchern dieser Seite. VaraaAi prüft nicht, ob sie in diesem Restaurant gegessen haben. Ist etwas falsch oder beleidigend, tippen Sie auf „Melden“." },
   fr: { first: "Soyez la première personne à donner un avis sur ce restaurant.", source: "Les avis viennent des visiteurs. VaraaAi ne vérifie pas qu’ils ont mangé dans ce restaurant. Si un avis est faux ou insultant, appuyez sur Signaler." },
 };
 

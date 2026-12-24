@@ -6,8 +6,9 @@ export const DAYS: Record<FoodLang, string[]> = {
   fi: ["Maanantai", "Tiistai", "Keskiviikko", "Torstai", "Perjantai", "Lauantai", "Sunnuntai"],
   pl: ["Poniedziałek", "Wtorek", "Środa", "Czwartek", "Piątek", "Sobota", "Niedziela"],
   fr: ["Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi", "Dimanche"],
+  de: ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"],
 };
-export const DAYS_SHORT: Record<FoodLang, string[]> = { vi: ["T2", "T3", "T4", "T5", "T6", "T7", "CN"], en: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"], fi: ["ma", "ti", "ke", "to", "pe", "la", "su"], pl: ["pn.", "wt.", "śr.", "czw.", "pt.", "sob.", "nd."], fr: ["lun.", "mar.", "mer.", "jeu.", "ven.", "sam.", "dim."] };
+export const DAYS_SHORT: Record<FoodLang, string[]> = { vi: ["T2", "T3", "T4", "T5", "T6", "T7", "CN"], en: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"], fi: ["ma", "ti", "ke", "to", "pe", "la", "su"], pl: ["pn.", "wt.", "śr.", "czw.", "pt.", "sob.", "nd."], fr: ["lun.", "mar.", "mer.", "jeu.", "ven.", "sam.", "dim."], de: ["Mo.", "Di.", "Mi.", "Do.", "Fr.", "Sa.", "So."] };
 
 const vi = {
   lunches: "Bữa trưa món Á", lunchTag: "Bữa trưa", hasLunch: "Có suất trưa", otherCountries: "Nhà hàng châu Á ở nước khác",
@@ -129,4 +130,29 @@ const fr: FoodStrings = {
   ownerTitle: "C’est votre restaurant ?", ownerText: "Envoyez-nous les bonnes informations, des photos et votre carte. Nous mettons la page à jour gratuitement, ou nous retirons les photos si vous préférez.", ownerButton: "Je suis le restaurateur",
   form: { title: "Envoyer les informations du restaurant", name: "Votre nom", email: "E-mail", message: "Que faut-il corriger ou ajouter ?", hint: "Par exemple : horaires, prix, plats phares, formule du midi, accueil des groupes", files: "Ajouter des photos ou une carte", filesHint: "5 fichiers JPG, PNG ou PDF au maximum", confirm: "Ce restaurant est le mien ou je le représente, et j’ai le droit d’utiliser ces fichiers.", send: "Envoyer", sending: "Envoi…", close: "Fermer", remove: "Retirer", thanks: "Merci. Nous allons vérifier et vous répondre par e-mail.", failed: "L’envoi a échoué. Vérifiez les champs et réessayez.", badFile: "Ce fichier ne peut pas être utilisé. Choisissez une image ou un PDF de moins de 4 Mo." },
 };
-export const FOOD: Record<FoodLang, FoodStrings> = { vi, en, fi, pl, fr };
+const deRest = (n: number) => (n === 1 ? "1 Restaurant" : `${n.toLocaleString("de")} Restaurants`);
+const de: FoodStrings = {
+  lunches: "Asiatischer Mittagstisch", lunchTag: "Mittagstisch", hasLunch: "Mittagstisch", otherCountries: "Asiatische Restaurants in anderen Ländern",
+  home: "Startseite",
+  hub: "Asiatische Restaurants",
+  restaurants: deRest,
+  intro: (n, c, k) => `${n === 1 ? "1 asiatisches Restaurant" : `${n.toLocaleString("de")} asiatische Restaurants`} in ${c === 1 ? "1 Stadt" : `${c} Städten`} und ${k} Küchen. Sieh nach, was jetzt geöffnet ist, was in deiner Nähe liegt, und finde Gerichte, Preise und den Weg dorthin.`,
+  near: "In meiner Nähe", openNow: "Jetzt geöffnet", buffet: "Buffet", buffetTag: "Buffet", buffets: "All you can eat und asiatisches Buffet", search: "Name oder Gericht suchen",
+  allCountries: "Alle Küchen", allCities: "Alle Städte", allDishes: "Alle Gerichte", country: "Küche", city: "Stadt", dish: "Gericht",
+  map: "Karte zeigen", list: "Liste zeigen", more: "Mehr anzeigen", none: "Kein Restaurant passt. Nimm einen Filter heraus.", clear: "Filter löschen",
+  loading: "Wird geladen…", failed: "Die Liste konnte nicht geladen werden. Bitte lade die Seite neu.", geoFailed: "Dein Standort wurde nicht gefunden. Erlaube dieser Seite den Standort und versuche es noch einmal.", results: deRest,
+  open: (t) => `Geöffnet bis ${t}`, opens: (t) => `Geschlossen, öffnet um ${t}`, opensDay: (d, t) => `Geschlossen, öffnet ${d} ${t}`, closed: "Jetzt geschlossen", holiday: "Feiertag: bitte im Restaurant nachfragen", unknown: "Öffnungszeiten unbekannt", closedDay: "Geschlossen",
+  mains: "Hauptgerichte", details: "Zum Restaurant", checked: "Mit der Website abgeglichen",
+  byCountry: "Nach Küche", byCity: "Nach Stadt", byDistrict: "Nach Bezirk", allIn: "Ganze Liste", tryFirst: "Was zuerst probieren?",
+  directions: "Route", call: "Anrufen", website: "Website des Restaurants", menu: "Speisekarte", book: "Tisch reservieren", facebook: "Facebook", instagram: "Instagram",
+  hours: "Öffnungszeiten", hoursSite: (d) => `Von der Website des Restaurants, geprüft am ${d}.`, hoursOsm: "Aus OpenStreetMap, vom Restaurant nicht bestätigt.", special: "Besondere Tage", facts: "Auf einen Blick",
+  address: "Adresse", phone: "Telefon", lunch: "Mittagstisch", price: "Hauptgerichte", lunchBuffet: "Mittagsbuffet", yes: "Ja", dishes: "Ausgewählte Gerichte", prices: "Die Preise stammen von der Website des Restaurants und können sich geändert haben.",
+  photos: "Bilder", photoCredit: (h) => `Die Bilder werden direkt von ${h} geladen und gehören dem Restaurant.`, photoAlt: (n, i) => `${n}, Bild ${i} von der Website des Restaurants`, fbTitle: "Das Restaurant auf Facebook",
+  noPhoto: "Noch kein freigegebenes Bild", vietnamese: "Website auf Vietnamesisch", takeaway: "Zum Mitnehmen", delivery: "Lieferung", groups: "Gruppen willkommen", catering: "Catering", kids: "Für Kinder", alcohol: "Alkoholische Getränke", wheelchair: "Rollstuhlgerecht", vegetarian: "Vegetarische Gerichte", vegan: "Vegane Gerichte",
+  similar: "Asiatische Restaurants in der Nähe", away: (d) => `${d} entfernt`, faq: "Häufige Fragen", contents: "Über das Restaurant",
+  checkedOn: (d) => `Angaben von der Website des Restaurants und aus OpenStreetMap, geprüft am ${d}.`, unchecked: (d) => `Angaben aus OpenStreetMap vom ${d}, vom Restaurant nicht bestätigt. Ruf am besten vorher an.`, source: "Quelle", osm: "Daten © OpenStreetMap-Mitwirkende, ODbL-Lizenz.",
+  ownerTitle: "Ist das dein Restaurant?", ownerText: "Schick uns die richtigen Angaben, Bilder und die Speisekarte. Wir aktualisieren die Seite kostenlos oder nehmen Inhalte heraus, wenn du das möchtest.", ownerButton: "Das ist mein Restaurant",
+  form: { title: "Angaben zum Restaurant senden", name: "Dein Name", email: "E-Mail", message: "Was sollen wir korrigieren oder ergänzen?", hint: "Zum Beispiel Öffnungszeiten, Preise, beliebte Gerichte, Mittagstisch, Reservierungen für Gruppen", files: "Bilder oder Speisekarte hinzufügen", filesHint: "Bis zu 5 Dateien als JPG, PNG oder PDF", confirm: "Ich führe oder vertrete dieses Restaurant und darf diese Dateien verwenden.", send: "Senden", sending: "Wird gesendet…", close: "Schließen", remove: "Entfernen", thanks: "Danke. Wir prüfen die Angaben und antworten per E-Mail.", failed: "Das Senden hat nicht geklappt. Prüfe die Felder und versuche es noch einmal.", badFile: "Diese Datei geht nicht. Wähle ein Bild oder ein PDF unter 4 MB." },
+};
+
+export const FOOD: Record<FoodLang, FoodStrings> = { vi, en, fi, pl, fr, de };

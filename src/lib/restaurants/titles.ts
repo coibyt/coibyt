@@ -19,8 +19,13 @@ export interface Scope {
 }
 export const inScope = (p: Place, s: Scope) => (!s.country || p.countries.includes(s.country)) && (!s.city || p.city === s.city) && (!s.district || p.district === s.district) && (!s.buffet || hasBuffet(p)) && (!s.lunch || hasLunch(p));
 export const scopePath = (s: Scope) => [BASE, s.region?.path, s.buffet && "buffet", s.lunch && "lunch", s.country, s.city, s.district].filter(Boolean).join("/");
-/** In a town the guide only knows the buffets, so only its buffet page speaks for the whole town. */
-export const listed = (s: Scope) => !s.city || !!s.buffet || !(s.region ?? REGIONS.FI).cities[s.city]?.town;
+/** In a town the guide only knows the buffets, so only its buffet page speaks for the whole town. In a country
+ * with one city so far, the country's kitchen, buffet and lunch pages say the same as the city's, so only those are listed. */
+export const listed = (s: Scope) => {
+  const { cities } = s.region ?? REGIONS.FI;
+  if (!s.city) return !(s.country || s.buffet || s.lunch) || Object.keys(cities).length > 1;
+  return !!s.buffet || !cities[s.city]?.town;
+};
 
 /** Polish: "wietnamska" → "wietnamskie". */
 const plPlural = (adj: string) => adj.replace(/a$/, "ie").replace(/([^k])ie$/, "$1e");
@@ -38,6 +43,7 @@ export function listTitle(s: Scope, lang: FoodLang) {
   if (lang === "en") return `${c ? COUNTRIES[c].adj.en : s.country ? "Mixed Asian" : "Asian"} restaurants ${place}`;
   if (lang === "pl") return c || !s.country ? `Restauracje ${plPlural(COUNTRIES[c ?? "asian"].adj.pl)} ${place}` : `Restauracje z mieszaną kuchnią azjatycką ${place}`;
   if (lang === "fr") return c || !s.country ? `Restaurants ${frPlural(COUNTRIES[c ?? "asian"].adj.fr)} ${place}` : `Restaurants asiatiques de plusieurs cuisines ${place}`;
+  if (lang === "de") return c || !s.country ? `${COUNTRIES[c ?? "asian"].adj.de.replace(/^./, (x) => x.toUpperCase())} Restaurants ${place}` : `Restaurants mit gemischter asiatischer Küche ${place}`;
   // Finnish: "Vietnamilaiset ravintolat Tampereella"
   const adj = c ? COUNTRIES[c].adj.fi.replace(/nen$/, "set") : "aasialaiset";
   return `${adj.charAt(0).toUpperCase()}${adj.slice(1)} ravintolat ${place}`;
@@ -56,6 +62,7 @@ export function listLead(s: Scope, places: Place[], lang: FoodLang) {
       fi: `Aasialainen buffet: ${t.restaurants(n)}${from ? `, ${region.id === "FI" ? "lounas" : "hinnat"} alkaen ${from}` : ""}. Katso hinnat, buffetajat, kartta ja reittiohjeet.`,
       pl: `Jesz, ile chcesz: ${t.restaurants(n)} z azjatyckim bufetem lub ofertą all you can eat${from ? `, ceny od ${from}` : ""}. Godziny, mapa i dojazd.`,
       fr: `Buffet ou formule à volonté : ${t.restaurants(n)}${from ? `, à partir de ${from}` : ""}. Prix, horaires, carte et itinéraire.`,
+      de: `Essen, so viel du möchtest: ${t.restaurants(n)} mit asiatischem Buffet oder All you can eat${from ? `, ab ${from}` : ""}. Preise, Zeiten, Karte und Route.`,
     }[lang];
   }
   if (s.lunch) {
@@ -67,6 +74,7 @@ export function listLead(s: Scope, places: Place[], lang: FoodLang) {
       fi: `Aasialainen lounas: ${t.restaurants(n)}${from ? `, hinnat alkaen ${from}` : ""}. Katso hinnat, lounasajat, kartta ja reittiohjeet.`,
       pl: `${t.restaurants(n)} z azjatyckim lunchem${from ? `, zestawy od ${from}` : ""}. Ceny, godziny lunchu, mapa i dojazd.`,
       fr: `${t.restaurants(n)} avec une formule du midi${from ? `, à partir de ${from}` : ""}. Prix, horaires, carte et itinéraire.`,
+      de: `${t.restaurants(n)} mit asiatischem Mittagstisch${from ? `, ab ${from}` : ""}. Preise, Mittagszeiten, Karte und Route.`,
     }[lang];
   }
   if (!s.country && !s.city) return t.intro(n, new Set(places.map((p) => p.city)).size, count(places.flatMap((p) => p.countries)).length);
@@ -78,5 +86,6 @@ export function listLead(s: Scope, places: Place[], lang: FoodLang) {
     fi: `${t.restaurants(n)}, muun muassa ${first}. ${buffet ? `Buffet ${buffet} ravintolassa. ` : ""}Aukioloajat, ruoat, hinnat, kartta ja reittiohjeet.`,
     pl: `${t.restaurants(n)}, między innymi ${first}. ${buffet ? `Bufet ${plCount(buffet, "ma", "mają", "ma")} ${buffet}. ` : ""}Godziny otwarcia, dania, ceny, mapa i dojazd.`,
     fr: `${t.restaurants(n)}${n > 3 ? ", dont" : " :"} ${first}. ${buffet ? `${buffet} ${buffet === 1 ? "propose" : "proposent"} un buffet. ` : ""}Horaires, plats, prix, carte et itinéraire.`,
+    de: `${t.restaurants(n)}, darunter ${first}. ${buffet ? `Buffet in ${buffet} ${buffet === 1 ? "Restaurant" : "Restaurants"}. ` : ""}Öffnungszeiten, Gerichte, Preise, Karte und Route.`,
   }[lang];
 }

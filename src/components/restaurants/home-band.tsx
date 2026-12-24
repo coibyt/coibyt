@@ -14,6 +14,7 @@ const L = {
   fi: { eyebrow: "Aasialaiset ravintolat", title: "Mitä tänään syötäisiin?", body: (where: string) => `Phoa, sushia, currya vai thairuokaa? Katso ruoat, aukioloajat ja reittiohjeet aasialaisiin ravintoloihin ${where}.`, pho: "Pho", thai: "Thairuoka", buffet: "Buffet", near: "Lähellä minua", cta: (n: string) => `Katso ${n} ravintolaa` },
   pl: { eyebrow: "Restauracje azjatyckie", title: "Co dziś zjesz?", body: (where: string) => `Pho, sushi, curry czy kuchnia tajska? Sprawdź dania, godziny otwarcia i dojazd do restauracji azjatyckich ${where}.`, pho: "Pho", thai: "Kuchnia tajska", buffet: "Bufet", near: "Blisko mnie", cta: (n: string) => `Zobacz restauracje (${n})` },
   fr: { eyebrow: "Restaurants asiatiques", title: "On mange quoi aujourd’hui ?", body: (where: string) => `Pho, sushis, curry ou cuisine thaïlandaise : plats, horaires et itinéraires des restaurants asiatiques ${where}.`, pho: "Pho", thai: "Cuisine thaïlandaise", buffet: "Buffets à volonté", near: "Près de moi", cta: (n: string) => `Voir ${n} restaurants` },
+  de: { eyebrow: "Asiatische Restaurants", title: "Was isst du heute?", body: (where: string) => `Pho, Sushi, Curry oder Thai? Hier findest du Gerichte, Öffnungszeiten und den Weg zu asiatischen Restaurants ${where}.`, pho: "Pho", thai: "Thai", buffet: "Buffet", near: "In meiner Nähe", cta: (n: string) => `${n} Restaurants ansehen` },
 };
 const chip = "inline-flex min-h-[44px] items-center gap-2 rounded-full border border-white/20 bg-white/5 px-4 text-sm font-semibold text-white transition hover:border-[#e8d3a6] hover:bg-white/10";
 
@@ -25,7 +26,7 @@ export async function HomeRestaurants({ locale, region }: { locale: string; regi
   const places = await loadPlaces(region);
   const best = ranked(places);
   const shown = ["vietnam", "japan", "thailand"]
-    .map((c) => best.find((p) => p.countries[0] === c && p.photos && p.checked))
+    .map((c) => best.find((p) => p.countries[0] === c && p.photos && p.checked) ?? best.find((p) => p.countries[0] === c && p.checked))
     .filter((p): p is Place => !!p);
   const list = "#danh-sach";
 
@@ -56,7 +57,7 @@ export async function HomeRestaurants({ locale, region }: { locale: string; regi
               <li key={p.id} className="min-w-0">
                 <Link href={placePath(p)} className="group block">
                   <span className="block aspect-[3/4] overflow-hidden rounded-2xl ring-1 ring-[#e8d3a6]/30">
-                    <RestaurantPhoto src={p.photos![0]} alt={FOOD[lang].photoAlt(p.name, 1)} name={p.name} country={p.countries[0]} />
+                    <RestaurantPhoto src={p.photos?.[0]} alt={FOOD[lang].photoAlt(p.name, 1)} name={p.name} country={p.countries[0]} />
                   </span>
                   <span className="mt-2.5 block truncate text-sm font-bold text-white group-hover:text-[#e8d3a6]">{p.name}</span>
                   <span className="block truncate text-xs text-white/70 first-letter:uppercase">{cuisine(p.countries, lang)} · {cityName(p.city, region, lang)}</span>

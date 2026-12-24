@@ -51,6 +51,15 @@ const S = {
     neutral: null,
     lunch: { title: "Prix et horaires du midi", time: "Horaires du midi", about: "Le midi dans les restaurants asiatiques", text: "Les formules du midi sont en général servies en semaine et coûtent moins cher que la carte du soir. Les plats changent souvent, alors regardez le site du restaurant ou appelez avant de venir.", range: (n: number, a: string, b: string, m: string) => `${n} restaurants publient le prix de leur formule du midi, de ${a} à ${b}. Le prix médian est de ${m}.` },
   },
+  de: {
+    title: "Buffetpreise und Zeiten", place: "Restaurant", town: "Stadt", price: "Preis", time: "Buffetzeiten", allDay: "Auch außerhalb der Mittagszeit", ask: "Im Restaurant fragen",
+    about: "Wie funktioniert All you can eat?",
+    text: "Du zahlst einen festen Preis und nimmst dir selbst vom Buffet oder bestellst am Tisch, so viel du möchtest. Viele Restaurants setzen ein Zeitlimit und berechnen Reste auf dem Teller, also schau vorher auf die Website oder ruf kurz an.",
+    range: (n: number, a: string, b: string, m: string) => `${n} Restaurants nennen ihren Buffetpreis: ${a} bis ${b}. Der mittlere Preis liegt bei ${m}.`,
+    note: (d: string) => `Preise und Zeiten stammen von den Websites der Restaurants (${d}) und können sich geändert haben. „Im Restaurant fragen“ heißt, dass sie dort nicht stehen.`,
+    neutral: null,
+    lunch: { title: "Mittagspreise und Zeiten", time: "Mittagszeit", about: "Mittagstisch in asiatischen Restaurants", text: "Den Mittagstisch gibt es meist an Werktagen, und er kostet weniger als ein Essen am Abend. Die Gerichte wechseln oft täglich oder wöchentlich, also schau vorher auf die Website oder ruf kurz an.", range: (n: number, a: string, b: string, m: string) => `${n} Restaurants nennen ihren Mittagspreis: ${a} bis ${b}. Der mittlere Preis liegt bei ${m}.` },
+  },
 };
 
 export function BuffetTable({ places, city, region, lunch = false, lang }: { places: Place[]; city?: string; region: Region; lunch?: boolean; lang: FoodLang }) {

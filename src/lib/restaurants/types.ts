@@ -7,7 +7,7 @@ import { regionByPath, regionOf, type Region } from "./regions";
 export type Lang = "vi" | "en" | "fi";
 export type Text3 = Record<Lang, string>;
 /** Every language of the restaurant guide; which country uses which is in regions.ts. */
-export type FoodLang = Lang | "pl" | "fr";
+export type FoodLang = Lang | "pl" | "fr" | "de";
 export type FoodText = Record<FoodLang, string>;
 /** Written about one restaurant: only in the languages of its country. */
 export type PlaceText = Partial<FoodText>;

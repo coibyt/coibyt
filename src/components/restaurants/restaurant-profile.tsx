@@ -97,7 +97,7 @@ export async function RestaurantProfile({ p, lang }: { p: Place; lang: FoodLang 
               ))}
             </nav>
             <h1 className="mt-2 text-balance break-words text-3xl font-extrabold tracking-tight sm:text-5xl">{p.name}</h1>
-            <p className="mt-2 text-lg font-medium text-[#e8d3a6]">{lang === "vi" ? `Món ${kind}` : lang === "pl" ? `Kuchnia ${kind}` : lang === "fr" ? `Cuisine ${kind}` : kind.charAt(0).toUpperCase() + kind.slice(1)}</p>
+            <p className="mt-2 text-lg font-medium text-[#e8d3a6]">{lang === "vi" ? `Món ${kind}` : lang === "pl" ? `Kuchnia ${kind}` : lang === "fr" ? `Cuisine ${kind}` : kind.charAt(0).toUpperCase() + kind.slice(1) + (lang === "de" ? " Küche" : "")}</p>
             <p className="mt-3 flex items-start gap-2 text-white/85">
               <MapPin className="mt-0.5 h-5 w-5 shrink-0" aria-hidden />
               {p.address ?? city}

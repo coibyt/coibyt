@@ -39,7 +39,7 @@ export async function pageMeta(locale: string, parts: string[]): Promise<Metadat
   const p = f.place;
   const kind = cuisine(p.countries, lang);
   const city = cityName(p.city, region, lang);
-  const what = { vi: `quán ăn ${kind} ở ${city}`, en: `${kind} restaurant in ${city}`, fi: `${kind} ravintola, ${city}`, pl: `kuchnia ${kind} ${inCity(p.city, "pl", region)}`, fr: `cuisine ${kind} ${inCity(p.city, "fr", region)}` }[lang];
-  const end = { vi: "Giờ mở cửa, món ăn, giá, đường đi và đánh giá.", en: "Opening hours, dishes, prices, directions and reviews.", fi: "Aukioloajat, ruoat, hinnat, reittiohjeet ja arvostelut.", pl: "Godziny otwarcia, dania, ceny, dojazd i opinie.", fr: "Horaires, plats, prix, itinéraire et avis." }[lang];
+  const what = { vi: `quán ăn ${kind} ở ${city}`, en: `${kind} restaurant in ${city}`, fi: `${kind} ravintola, ${city}`, pl: `kuchnia ${kind} ${inCity(p.city, "pl", region)}`, fr: `cuisine ${kind} ${inCity(p.city, "fr", region)}`, de: `${kind} Küche ${inCity(p.city, "de", region)}` }[lang];
+  const end = { vi: "Giờ mở cửa, món ăn, giá, đường đi và đánh giá.", en: "Opening hours, dishes, prices, directions and reviews.", fi: "Aukioloajat, ruoat, hinnat, reittiohjeet ja arvostelut.", pl: "Godziny otwarcia, dania, ceny, dojazd i opinie.", fr: "Horaires, plats, prix, itinéraire et avis.", de: "Öffnungszeiten, Gerichte, Preise, Route und Bewertungen." }[lang];
   return foodMeta({ title: `${p.name}${lang === "fr" ? " " : ""}: ${what}`, description: p.story?.[lang] ?? `${p.name}, ${what}${p.address ? `, ${p.address}` : ""}. ${end}`, path: placePath(p), lang, region, index: indexable(p) });
 }

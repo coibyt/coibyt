@@ -14,10 +14,10 @@ const TABS = {
 export const homeTabs = (locale: string) => TABS[locale as keyof typeof TABS] ?? TABS.en;
 
 /** The visitor's own country's part of the guide; null where the guide has none. With no country
- * known, the language decides: Polish means Poland, French means France, and the languages of markets without a part
- * get nothing. */
+ * known, the language decides: Polish means Poland, French France, German Germany,
+ * and the language of a market without a part gets nothing. */
 export function restaurantRegion(country: string | null, locale: string): Region | null {
   if (country) return Object.values(REGIONS).find((r) => r.id === country) ?? null;
-  if (["de", "cs"].includes(locale)) return null;
-  return locale === "pl" ? REGIONS.PL : locale === "fr" ? REGIONS.FR : REGIONS.FI;
+  if (locale === "cs") return null;
+  return locale === "pl" ? REGIONS.PL : locale === "fr" ? REGIONS.FR : locale === "de" ? REGIONS.DE : REGIONS.FI;
 }
