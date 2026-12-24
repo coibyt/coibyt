@@ -26,7 +26,7 @@ hình học, hiện đại gần với Sofia Pro, vừa được thiết kế ri
 dấu tiếng Việt (ưu tiên hơn Plus Jakarta Sans vì đây là ngôn ngữ chính của
 site). Cấu hình tại
 [`src/app/[locale]/layout.tsx`](../src/app/%5Blocale%5D/layout.tsx) qua
-`next/font/google`.
+`next/font/local`, from the files in `src/fonts`.
 
 Muốn đổi logo/màu sau này: chỉ cần sửa các token trong `tailwind.config.ts`,
 toàn bộ giao diện sẽ tự cập nhật vì không có hex code cứng rải rác trong component.

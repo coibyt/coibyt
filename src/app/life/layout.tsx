@@ -1,13 +1,6 @@
-import { Be_Vietnam_Pro } from "next/font/google";
+import { sans } from "@/fonts/sans-700";
 import { siteSerif as serif } from "@/lib/site-fonts";
 import "../globals.css";
-
-const sans = Be_Vietnam_Pro({
-  subsets: ["latin", "latin-ext", "vietnamese"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-sans",
-  display: "swap",
-});
 
 // VaraaAi Life (life.varaaai.com, see docs/LIFE-PLAN.md). Outside [locale] on
 // purpose, like /site: its own look and no platform navbar. The middleware

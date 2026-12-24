@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations } from "next-intl/server";
 import { notFound } from "next/navigation";
-import { Be_Vietnam_Pro } from "next/font/google";
+import { sans } from "@/fonts/sans";
 import { routing } from "@/i18n/routing";
 import { isValidLocale } from "@/i18n/is-valid-locale";
 import { SessionProvider } from "@/components/session-provider";
@@ -28,17 +28,6 @@ const GOOGLE_TAG_ID = "GT-PL3VR4KX";
 const META_PIXEL_ID = "7997185890363074";
 
 const RTL_LOCALES = new Set(["ar", "he"]);
-
-// Be Vietnam Pro is purpose-built for Vietnamese diacritics while still
-// reading as a clean, modern geometric sans in English — the closest
-// available match to timma.fi's "Sofia Pro" that also fully supports our
-// primary-language content.
-const sans = Be_Vietnam_Pro({
-  subsets: ["latin", "latin-ext", "vietnamese"],
-  weight: ["400", "500", "600", "700", "800"],
-  variable: "--font-sans",
-  display: "swap",
-});
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;

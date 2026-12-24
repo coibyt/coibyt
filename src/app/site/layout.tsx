@@ -1,14 +1,7 @@
-import { Be_Vietnam_Pro } from "next/font/google";
+import { sans } from "@/fonts/sans-700";
 import { siteSerif as serif } from "@/lib/site-fonts";
 import "../globals.css";
 import "../moja.css";
-
-const sans = Be_Vietnam_Pro({
-  subsets: ["latin", "latin-ext", "vietnamese"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-sans",
-  display: "swap",
-});
 
 // Deliberately outside [locale]: a salon's public site is its own branded
 // page, not part of the VaraaAi platform chrome — same reasoning as /embed,

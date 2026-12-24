@@ -1,13 +1,6 @@
 import Script from "next/script";
-import { Be_Vietnam_Pro } from "next/font/google";
+import { sans } from "@/fonts/sans";
 import "../globals.css";
-
-const sans = Be_Vietnam_Pro({
-  subsets: ["latin", "latin-ext", "vietnamese"],
-  weight: ["400", "500", "600", "700", "800"],
-  variable: "--font-sans",
-  display: "swap",
-});
 
 // Deliberately outside [locale]: businesses embed these pages via <iframe> on
 // their own websites, so there's no navbar/footer chrome here — just the
