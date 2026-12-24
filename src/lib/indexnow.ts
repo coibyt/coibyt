@@ -4,6 +4,8 @@
 // fetch /<key>.txt (public/) to check that the sender owns the site.
 import sitemap from "@/app/sitemap";
 import { prisma } from "@/lib/prisma";
+import { REGION_LIST } from "@/lib/restaurants/regions";
+import { regionSitemapXml } from "@/lib/restaurants/sitemap";
 
 export const INDEXNOW_KEY = "cb43465eadd2561f56669c02f6540551";
 const HOST = "varaaai.com";
@@ -27,6 +29,17 @@ export async function submitToIndexNow(urls: string[]) {
   return sent;
 }
 
+/** The restaurant guide of the countries with a sitemap file of their own, when their data is from
+ * the day of the last run or later. Their date has no time of day, so the last day may go out twice. */
+async function changedRegionPages(since: Date) {
+  const urls: string[] = [];
+  for (const region of REGION_LIST) {
+    if (!region.path || region.day < since.toISOString().slice(0, 10)) continue;
+    for (const m of (await regionSitemapXml(region)).matchAll(/<loc>([^<]+)<\/loc>/g)) urls.push(m[1].replace(/&amp;/g, "&"));
+  }
+  return urls;
+}
+
 /**
  * Once a day (called from the reminders cron): sends the sitemap pages whose
  * date is newer than the last run. The first run only looks one day back —
@@ -43,6 +56,7 @@ export async function submitChangedPages(now = new Date()) {
   await prisma.platformSetting.upsert({ where: { key: SETTING }, update: { value }, create: { key: SETTING, value } });
   const urls = (await sitemap())
     .filter((e) => e.lastModified && new Date(e.lastModified).getTime() > since.getTime() && e.url.startsWith(`https://${HOST}/`))
-    .map((e) => e.url);
+    .map((e) => e.url)
+    .concat(await changedRegionPages(since));
   return urls.length ? submitToIndexNow([...new Set(urls)]) : 0;
 }
