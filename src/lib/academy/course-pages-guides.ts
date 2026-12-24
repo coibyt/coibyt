@@ -115,13 +115,13 @@ export const GUIDES_SEO: CourseSeo[] = [
   {
     id: "p-talk",
     slug: "noi-gi-voi-khach-tiem-nail",
-    metaTitle: l3("Nói gì với khách ở tiệm nail? 12 video 15 giây", "What to Say to Salon Clients: 12 Short Videos", "Mitä sanoa asiakkaalle? 12 lyhyttä videota"),
+    metaTitle: l3("Nói gì với khách ở tiệm nail? 62 video 15 giây", "What to Say to Salon Clients: 62 Short Videos", "Mitä sanoa asiakkaalle? 62 lyhyttä videota"),
     metaDescription: l3(
-      "Khách kêu nóng, khách chưa ưng, khách lớn tiếng, tiệm kín chỗ: 12 video 15 giây miễn phí chỉ thợ nail câu đừng nói, câu nên nói và ba điều cần nhớ.",
-      "It burns, I'm not happy, you're full: 12 free videos of 15 seconds each show nail technicians what not to say, what to say and three things to remember.",
-      "Polttaa, en ole tyytyväinen, onko tilaa: 12 ilmaista 15 sekunnin videota näyttävät kynsiteknikolle, mitä ei kannata sanoa, mitä kannattaa ja mitä muistaa."
+      "Khách chê đắt, tới trễ, chưa ưng, lớn tiếng: 62 video 15 giây miễn phí chỉ thợ nail câu đừng nói, câu nên nói và ba điều cần nhớ.",
+      "Too expensive, too late, not happy: 62 free videos of 15 seconds each show nail technicians what not to say, what to say and three things to remember.",
+      "Liian kallista, myöhässä, tyytymätön: 62 ilmaista 15 sekunnin videota näyttävät kynsiteknikolle, mitä ei kannata sanoa, mitä kannattaa ja mitä muistaa."
     ),
-    headline: l3("Nói gì với khách? Mười hai câu cứu bạn ở tiệm", "What do you say to a client? Twelve lines that help in the salon", "Mitä sanot asiakkaalle? Kaksitoista lausetta salongin arkeen"),
+    headline: l3("Nói gì với khách? 62 câu cứu bạn ở tiệm", "What do you say to a client? 62 lines that help in the salon", "Mitä sanot asiakkaalle? 62 lausetta salongin arkeen"),
     tagline: l3(
       "Mỗi video một tình huống, một câu đừng nói và một câu nên nói. Xem trong lúc chờ khách là đủ.",
       "One situation, one line to avoid and one line to use in every video. Short enough to watch between clients.",
@@ -134,6 +134,8 @@ export const GUIDES_SEO: CourseSeo[] = [
       ["Báo giá và thời gian trước khi làm, để không cãi nhau lúc trả tiền.", "Give the price and time before you start, so nobody argues at the till.", "Kerrot hinnan ja keston ennen aloitusta, jotta kassalla ei tule kiistaa."],
       ["Nhận ra khách chưa ưng và hỏi khi vẫn còn sửa kịp.", "Notice when a client isn't happy and ask while there is time to fix it.", "Huomaat tyytymättömän asiakkaan ja kysyt, kun korjaus on vielä mahdollinen."],
       ["Xử lý khi khách kêu nóng, chỉ ra lỗi hoặc lớn tiếng giữa tiệm.", "Handle a client who feels burning, points out a mistake or raises their voice.", "Toimit oikein, kun asiakasta polttaa, hän huomaa virheen tai korottaa ääntään."],
+      ["Trả lời khi khách chê đắt, xin bớt giá, tới trễ hoặc hủy hẹn sát giờ.", "Answer a client who finds it expensive, wants a discount, comes late or cancels at the last minute.", "Vastaat, kun asiakas pitää hintaa kalliina, pyytää alennusta, myöhästyy tai peruu viime hetkellä."],
+      ["Dừng lại đúng lúc khi khách ngứa, chảy máu, có bầu hoặc móng có màu lạ.", "Stop at the right moment when a client itches, bleeds, is pregnant or has an unusual nail.", "Keskeytät oikeassa kohdassa, kun asiakkaalla on kutinaa, haava, raskaus tai poikkeava kynsi."],
       ["Nhận lời khen, hẹn lần sau, và nói thật với chủ khi lịch đã kín.", "Accept a compliment, arrange the next visit and be honest with the owner when you are full.", "Otat kehun vastaan, sovit seuraavan käynnin ja kerrot omistajalle, kun kalenterisi on täynnä."],
     ]),
     intro: all([
@@ -148,9 +150,9 @@ export const GUIDES_SEO: CourseSeo[] = [
         "Jokainen video kestää noin viisitoista sekuntia ja etenee samassa rytmissä. Asiakas sanoo tai tekee jotain. Ajastin antaa sinulle hetken miettiä vastausta. Sitten kuulet lauseen, joka monelta lipsahtaa, miksi se loukkaa, lauseen, joka toimii, ja kaksi tai kolme muistettavaa asiaa. Kokeile vastata ääneen ennen kuin aika loppuu, sillä sanominen on vaikeampaa kuin ajatteleminen.",
       ],
       [
-        "Các tình huống đi theo một buổi làm. Khách bước vào, khách ghé ngang khi tiệm kín, khách nói nhanh quá nghe không kịp, khách chọn mẫu mà chưa hỏi giá. Rồi tới lúc đang làm: khách mệt chỉ muốn yên tĩnh, khách kêu nóng, khách chưa ưng, khách chỉ ra lỗi, khách lớn tiếng, khách hỏi màu này có hợp không. Cuối cùng là lúc khách khen đẹp, và lúc lịch đã kín mà chủ còn giao thêm.",
-        "The situations follow a working day. A client walks in, a walk-in arrives when you are full, someone talks too fast to follow, another picks a design without asking the price. Then you are at work: a tired client wants quiet, one says it burns, one isn't happy, one points out a mistake, one raises their voice, one asks whether a colour suits them. Finally a client loves the result, and the boss adds more work to a full calendar.",
-        "Tilanteet seuraavat työpäivää. Asiakas astuu sisään, toinen tulee ilman varausta täyteen salonkiin, kolmas puhuu liian nopeasti ja neljäs valitsee mallin kysymättä hintaa. Sitten ollaan työssä: väsynyt asiakas haluaa rauhaa, yhtä polttaa, yksi ei ole tyytyväinen, yksi huomaa virheen, yksi korottaa ääntään ja yksi kysyy, sopiiko väri. Lopuksi asiakas kehuu tulosta, ja pomo antaa lisää työtä täyteen kalenteriin.",
+        "Các tình huống đi theo một buổi làm. Khách bước vào, khách ghé ngang khi tiệm kín, khách nói nhanh quá nghe không kịp, khách chọn mẫu mà chưa hỏi giá. Rồi tới lúc đang làm: khách mệt chỉ muốn yên tĩnh, khách kêu nóng, khách chưa ưng, khách chỉ ra lỗi, khách lớn tiếng, khách hỏi màu này có hợp không. Phần còn lại đi vào từng nhóm việc: điện thoại và lịch hẹn, tư vấn màu và mẫu, sức khỏe và an toàn, tiền và khiếu nại, giữ khách quay lại, nói với chủ và đồng nghiệp. Mười hai bài cuối là những lúc bất ngờ, như khách dẫn con nhỏ, khách ngủ quên hay khách nói lời khiếm nhã.",
+        "The situations follow a working day. A client walks in, a walk-in arrives when you are full, someone talks too fast to follow, another picks a design without asking the price. Then you are at work: a tired client wants quiet, one says it burns, one isn't happy, one points out a mistake, one raises their voice, one asks whether a colour suits them. The rest goes topic by topic: the phone and bookings, colours and designs, health and safety, money and complaints, bringing clients back, and talking to the owner and colleagues. The last twelve are the unexpected moments, such as a client with a small child, one who falls asleep or one who makes an inappropriate remark.",
+        "Tilanteet seuraavat työpäivää. Asiakas astuu sisään, toinen tulee ilman varausta täyteen salonkiin, kolmas puhuu liian nopeasti ja neljäs valitsee mallin kysymättä hintaa. Sitten ollaan työssä: väsynyt asiakas haluaa rauhaa, yhtä polttaa, yksi ei ole tyytyväinen, yksi huomaa virheen, yksi korottaa ääntään ja yksi kysyy, sopiiko väri. Loput etenevät aiheittain: puhelin ja varaukset, värit ja mallit, terveys ja turvallisuus, raha ja valitukset, asiakkaan paluu sekä omistajan ja työkaverien kanssa puhuminen. Viimeiset kaksitoista ovat yllättäviä hetkiä, kuten pieni lapsi mukana, nukahtanut asiakas tai sopimaton huomautus.",
       ],
       [
         "Câu mẫu trong video viết theo cách nói trong tiệm Việt, xưng em gọi chị. Bạn đổi lại cho hợp với tuổi khách và giọng của mình, miễn giữ ý chính. Tiệm có khách nước ngoài thì mở trang bằng tiếng Anh hoặc tiếng Phần Lan để xem câu tương đương. Chủ tiệm có thể mở một video đầu buổi họp, cho cả nhóm trả lời rồi mới xem đáp án.",
@@ -203,11 +205,19 @@ export const GUIDES_SEO: CourseSeo[] = [
         ],
       ],
       [
+        ["Khách chê đắt thì trả lời sao?", "What do I say when a client finds it too expensive?", "Mitä sanon, kun asiakkaan mielestä hinta on kallis?"],
+        [
+          "Đừng bảo khách qua chỗ rẻ hơn. Hãy nói giá gồm những gì rồi đưa thêm một lựa chọn: “Dạ giá này gồm dũa, sơn và dưỡng. Em có gói gọn hơn, chị xem nhé?” Khách xin bớt thì nói nhẹ nhàng rằng giá như nhau cho mọi khách. Tiệm bạn có chính sách giảm giá riêng thì làm theo tiệm.",
+          "Don't tell the client to go somewhere cheaper. Explain what the price includes and offer another option: “The price includes filing, polish and care. I also have a simpler package, would you like to see it?” If they ask for a discount, say kindly that the price is the same for everyone. If your salon has its own discount policy, follow that.",
+          "Älä käske asiakasta menemään halvempaan paikkaan. Kerro, mitä hintaan kuuluu, ja tarjoa toista vaihtoehtoa: ”Hintaan kuuluu viilaus, lakkaus ja hoito. Minulla on myös kevyempi paketti, haluatko nähdä sen?” Jos asiakas pyytää alennusta, kerro ystävällisesti, että hinta on sama kaikille. Jos salongillasi on oma alennuskäytäntö, noudata sitä.",
+        ],
+      ],
+      [
         ["Khóa học có mất tiền và có tiếng Anh không?", "Is the course free, and is it in English?", "Onko kurssi ilmainen ja saako sen suomeksi?"],
         [
-          "Cả mười hai video xem miễn phí, không cần đăng nhập. Lời đọc và phụ đề hiện chỉ có tiếng Việt. Phần chữ dưới mỗi video ghi lại câu đừng nói, câu nên nói và những điều cần nhớ bằng cả ba thứ tiếng, nên bạn có thể dùng để tập câu tiếng Anh hoặc tiếng Phần Lan.",
-          "All twelve videos are free to watch without signing in. For now, narration and subtitles are in Vietnamese only. The text under each video gives the line to avoid, the line to use and what to remember in Vietnamese, English and Finnish, so you can practise the English lines too.",
-          "Kaikki kaksitoista videota voi katsoa ilmaiseksi kirjautumatta. Selostus ja tekstitys ovat toistaiseksi vain vietnamiksi. Videon alla oleva teksti kertoo vältettävän lauseen, toimivan lauseen ja muistettavat asiat vietnamiksi, englanniksi ja suomeksi, joten voit harjoitella myös suomenkielisiä lauseita.",
+          "Cả 62 video xem miễn phí, không cần đăng nhập. Lời đọc và phụ đề hiện chỉ có tiếng Việt. Phần chữ dưới mỗi video ghi lại câu đừng nói, câu nên nói và những điều cần nhớ bằng cả ba thứ tiếng, nên bạn có thể dùng để tập câu tiếng Anh hoặc tiếng Phần Lan.",
+          "All 62 videos are free to watch without signing in. For now, narration and subtitles are in Vietnamese only. The text under each video gives the line to avoid, the line to use and what to remember in Vietnamese, English and Finnish, so you can practise the English lines too.",
+          "Kaikki 62 videota voi katsoa ilmaiseksi kirjautumatta. Selostus ja tekstitys ovat toistaiseksi vain vietnamiksi. Videon alla oleva teksti kertoo vältettävän lauseen, toimivan lauseen ja muistettavat asiat vietnamiksi, englanniksi ja suomeksi, joten voit harjoitella myös suomenkielisiä lauseita.",
         ],
       ],
     ]),

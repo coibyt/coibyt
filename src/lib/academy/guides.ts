@@ -3,21 +3,22 @@
  * - "o-guides", the full guide for salon owners: six long, slow tutorials (4-9 minutes, landscape) that follow each
  *   other from opening the salon to bringing in clients. Made outside this repo
  *   (C:\Hiep\hoat-hinh-ai\projects\varaaai-hoc, lessons_long1.py / lessons_long2.py).
- * - "p-talk", "Nói gì với khách?": twelve 15-second vertical videos on what a technician says to a client
+ * - "p-talk", "Nói gì với khách?": 62 vertical videos of 15 seconds on what a technician says to a client: the first
+ *   twelve are below, situations 13-62 are in talk.ts
  *   (C:\Users\thehi\video-use\area-videos\noi-gi-voi-khach, lessons.py). Characters are illustrative and prices are examples.
  *
  * Both are spoken in Vietnamese only for now; the page texts are in three languages. */
 import { l3, type Course, type Lesson, type LessonVideo } from "@/lib/academy/types";
+import { TALK_MORE, talkOn } from "@/lib/academy/talk";
 import { videoUrl } from "@/lib/media";
 
 const PUBLISHED = "2026-12-23";
-const video = (slug: string, seconds: number, upright = false): LessonVideo => ({
+const video = (slug: string, seconds: number): LessonVideo => ({
   src: videoUrl(`/academy/${slug}.mp4`),
   poster: `/academy/${slug}.jpg`,
   captions: `/academy/${slug}.vtt`,
   seconds,
   published: PUBLISHED,
-  ...(upright ? { portrait: { poster: `/academy/${slug}-v.jpg` } } : {}),
 });
 
 type T3 = [string, string, string];
@@ -185,27 +186,14 @@ export const TALK_COURSES: Course[] = [
     standalone: true,
     title: l3("Nói gì với khách?", "What do you say to a client?", "Mitä sanot asiakkaalle?"),
     body: l3(
-      "Mười hai tình huống ở tiệm, mỗi video khoảng 15 giây: câu đừng nói, câu nên nói và ba điều cần nhớ.",
-      "Twelve salon situations, about 15 seconds each: what not to say, what to say and three things to remember.",
-      "Kaksitoista tilannetta salongissa, noin 15 sekuntia kukin: mitä ei kannata sanoa, mitä kannattaa ja kolme muistettavaa asiaa."
+      "62 tình huống ở tiệm, mỗi video khoảng 15 giây: câu đừng nói, câu nên nói và ba điều cần nhớ.",
+      "62 salon situations, about 15 seconds each: what not to say, what to say and three things to remember.",
+      "62 tilannetta salongissa, noin 15 sekuntia kukin: mitä ei kannata sanoa, mitä kannattaa ja kolme muistettavaa asiaa."
     ),
   },
 ];
 
-/** The bad line, the good line, then the three things to remember. */
-const talk = (slug: string, seconds: number, title: T3, summary: T3, bad: T3, good: T3, tips: T3[], related: string[] = []): Lesson => ({
-  slug,
-  course: "p-talk",
-  title: l3(...title),
-  summary: l3(...summary),
-  video: video(slug, seconds, true),
-  steps: [
-    l3(`Đừng nói: “${bad[0]}”`, `Don't say: “${bad[1]}”`, `Älä sano: ”${bad[2]}”`),
-    l3(`Nên nói: “${good[0]}”`, `Say: “${good[1]}”`, `Sano: ”${good[2]}”`),
-  ],
-  tips: all(tips),
-  related,
-});
+const talk = talkOn(PUBLISHED);
 
 export const TALK_LESSONS: Lesson[] = [
   talk(
@@ -306,4 +294,5 @@ export const TALK_LESSONS: Lesson[] = [
     ["Hôm nay em kín lịch rồi. Em làm việc nào trước ạ?", "I'm fully booked today. Which should I do first?", "Olen tänään täynnä. Kumman teen ensin?"],
     [["Nói thật là kín.", "Be honest that you are full.", "Kerro rehellisesti, että on täyttä."], ["Đưa lịch ra xem.", "Show the calendar.", "Näytä kalenteri."], ["Hỏi việc nào trước.", "Ask what comes first.", "Kysy, mikä tehdään ensin."]]
   ),
+  ...TALK_MORE,
 ];
