@@ -3,7 +3,7 @@
 import { REGIONS, type Region } from "./regions";
 import type { Place } from "./types";
 
-type HoursOf = Pick<Place, "hours" | "special"> & { city?: string };
+type HoursOf = Pick<Place, "hours" | "special"> & { city?: string; area?: string };
 export type OpenState = { state: "open"; until: string } | { state: "closed"; day?: number; at?: string } | { state: "holiday" } | { state: "unknown" };
 
 const min = (t: string) => Number(t.slice(0, 2)) * 60 + Number(t.slice(3, 5));
@@ -31,7 +31,7 @@ export const weekday = (iso: string) => (new Date(`${iso}T12:00:00Z`).getUTCDay(
 function onDate(p: HoursOf, iso: string, holiday: Region["holiday"]): string | null {
   const s = p.special?.find((x) => x[0] === iso);
   if (s) return s[1];
-  return holiday(iso, p.city) ? null : (p.hours?.[weekday(iso)] ?? null);
+  return holiday(iso, p.area ?? p.city) ? null : (p.hours?.[weekday(iso)] ?? null);
 }
 
 export function openState(p: HoursOf, now: Date, region: Region = REGIONS.FI): OpenState {

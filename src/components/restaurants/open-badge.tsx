@@ -17,7 +17,7 @@ export function useNow() {
   return now;
 }
 
-export function OpenBadge({ place, now, lang, light = false, holiday, region = "FI" }: { place: Pick<Place, "hours" | "special"> & { city?: string }; now: Date | null; lang: FoodLang; region?: RegionId; light?: boolean; holiday?: string }) {
+export function OpenBadge({ place, now, lang, light = false, holiday, region = "FI" }: { place: Pick<Place, "hours" | "special"> & { city?: string; area?: string }; now: Date | null; lang: FoodLang; region?: RegionId; light?: boolean; holiday?: string }) {
   const t = FOOD[lang];
   if (!now) return <span className="block h-5" />;
   const s = openState(place, now, REGIONS[region]);
@@ -32,6 +32,6 @@ export function OpenBadge({ place, now, lang, light = false, holiday, region = "
     </span>
   );
 }
-export function LiveOpenBadge(props: { place: Pick<Place, "hours" | "special"> & { city?: string }; lang: FoodLang; region?: RegionId; light?: boolean; holiday?: string }) {
+export function LiveOpenBadge(props: { place: Pick<Place, "hours" | "special"> & { city?: string; area?: string }; lang: FoodLang; region?: RegionId; light?: boolean; holiday?: string }) {
   return <OpenBadge {...props} now={useNow()} />;
 }

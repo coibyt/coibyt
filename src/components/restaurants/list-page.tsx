@@ -153,7 +153,7 @@ export async function RestaurantListPage({ scope, lang }: { scope: Scope; lang: 
           <section>
             <h2 className="text-2xl font-extrabold tracking-tight text-ink-900">{scope.country ? `${COUNTRIES[scope.country].name[lang]}${colon} ${t.byCity.toLowerCase()}` : t.byCity}</h2>
             <ul className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-5">
-              {(scope.city && !scope.country ? cities.slice(0, 24) : cities.slice(0, 60)).map(([c, n]) => (
+              {(scope.city && !scope.country ? cities.slice(0, 24) : cities.slice(0, 40)).map(([c, n]) => (
                 <li key={c} className="grid">
                   <Link href={scopePath({ ...scope, city: c })} className={linkRow}>
                     {cityName(c, region, lang)} <span className="font-normal text-ink-500">{n}</span>
@@ -161,14 +161,17 @@ export async function RestaurantListPage({ scope, lang }: { scope: Scope; lang: 
                 </li>
               ))}
             </ul>
-            {!scope.city && cities.length > 60 && (
-              <ul className="mt-4 columns-2 gap-6 rounded-3xl border border-ink-100 bg-white p-6 text-sm sm:columns-3 lg:columns-5">
-                {cities.slice(60).map(([c]) => [c, cityName(c, region, lang)]).sort((a, b) => a[1].localeCompare(b[1])).map(([c, name]) => (
-                  <li key={c} className="break-inside-avoid">
-                    <Link href={scopePath({ ...scope, city: c })} prefetch={false} className="inline-block py-1.5 text-ink-700 hover:underline">{name}</Link>
-                  </li>
-                ))}
-              </ul>
+            {!scope.city && cities.length > 40 && (
+              <details className="mt-4 rounded-3xl border border-ink-100 bg-white p-6">
+                <summary className="min-h-[44px] cursor-pointer py-2 font-semibold text-ink-900">{t.allCities} ({cities.length})</summary>
+                <ul className="mt-2 columns-2 gap-6 text-sm sm:columns-3 lg:columns-5">
+                  {cities.slice(40).map(([c]) => [c, cityName(c, region, lang)]).sort((a, b) => a[1].localeCompare(b[1])).map(([c, name]) => (
+                    <li key={c} className="break-inside-avoid">
+                      <Link href={scopePath({ ...scope, city: c })} prefetch={false} className="inline-block py-1.5 text-ink-700 hover:underline">{name}</Link>
+                    </li>
+                  ))}
+                </ul>
+              </details>
             )}
           </section>
         )}

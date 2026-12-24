@@ -146,7 +146,7 @@ export const toPin = (p: Place): Pin => {
     photo: p.photos?.[0], buffet: hasBuffet(p) || undefined, buffetPrice: p.lunch?.buffet ? p.lunch.price : p.buffetPrice,
     ...(region.lunch && hasLunch(p) ? { lunch: true, lunchPrice: p.lunch!.price } : {}),
     // The browser doesn't know the names of the small towns (towns.ts).
-    ...(region.cities[p.city]?.file ? { town: region.cities[p.city].name } : {}),
+    ...(region.cities[p.city]?.file ? { town: region.cities[p.city].name, area: region.cities[p.city].file } : {}),
   };
 };
 

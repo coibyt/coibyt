@@ -33,8 +33,8 @@ export interface Region {
   langs: FoodLang[];
   currency: string;
   timeZone: string;
-  /** `city` is there for countries whose holidays differ by region. */
-  holiday: (iso: string, city?: string) => boolean;
+  /** `area` is there for countries whose holidays differ by region: a small town's data file ("d67"), or a big city's slug. */
+  holiday: (iso: string, area?: string) => boolean;
   postcode: RegExp;
   name: Record<FoodLang, string>;
   in: Record<FoodLang, string>;

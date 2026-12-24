@@ -77,11 +77,11 @@ export function listLead(s: Scope, places: Place[], lang: FoodLang) {
   const buffet = places.filter(hasBuffet).length;
   const first = ranked(places).slice(0, 3).map((p) => p.name).join(", ");
   return {
-    vi: `${t.restaurants(n)}, trong đó có ${first}. ${buffet ? `${buffet} quán có buffet. ` : ""}Xem giờ mở cửa, món ăn, giá, bản đồ và đường đi.`,
-    en: `${t.restaurants(n)}, including ${first}. ${buffet ? `${buffet} ${buffet === 1 ? "has" : "have"} a buffet. ` : ""}Opening hours, dishes, prices, map and directions.`,
-    fi: `${t.restaurants(n)}, muun muassa ${first}. ${buffet ? `Buffet ${buffet} ravintolassa. ` : ""}Aukioloajat, ruoat, hinnat, kartta ja reittiohjeet.`,
-    pl: `${t.restaurants(n)}, między innymi ${first}. ${buffet ? `Bufet ${plCount(buffet, "ma", "mają", "ma")} ${buffet}. ` : ""}Godziny otwarcia, dania, ceny, mapa i dojazd.`,
+    vi: `${t.restaurants(n)}${n > 3 ? ", trong đó có" : ":"} ${first}. ${buffet ? `${buffet} quán có buffet. ` : ""}Xem giờ mở cửa, món ăn, giá, bản đồ và đường đi.`,
+    en: `${t.restaurants(n)}${n > 3 ? ", including" : ":"} ${first}. ${buffet ? `${buffet} ${buffet === 1 ? "has" : "have"} a buffet. ` : ""}Opening hours, dishes, prices, map and directions.`,
+    fi: `${t.restaurants(n)}${n > 3 ? ", muun muassa" : ":"} ${first}. ${buffet ? `Buffet ${buffet} ravintolassa. ` : ""}Aukioloajat, ruoat, hinnat, kartta ja reittiohjeet.`,
+    pl: `${t.restaurants(n)}${n > 3 ? ", między innymi" : ":"} ${first}. ${buffet ? `Bufet ${plCount(buffet, "ma", "mają", "ma")} ${buffet}. ` : ""}Godziny otwarcia, dania, ceny, mapa i dojazd.`,
     fr: `${t.restaurants(n)}${n > 3 ? ", dont" : " :"} ${first}. ${buffet ? `${buffet} ${buffet === 1 ? "propose" : "proposent"} un buffet. ` : ""}Horaires, plats, prix, carte et itinéraire.`,
-    de: `${t.restaurants(n)}, darunter ${first}. ${buffet ? `Buffet in ${buffet} ${buffet === 1 ? "Restaurant" : "Restaurants"}. ` : ""}Öffnungszeiten, Gerichte, Preise, Karte und Route.`,
+    de: `${t.restaurants(n)}${n > 3 ? ", darunter" : ":"} ${first}. ${buffet ? `Buffet in ${buffet} ${buffet === 1 ? "Restaurant" : "Restaurants"}. ` : ""}Öffnungszeiten, Gerichte, Preise, Karte und Route.`,
   }[lang];
 }

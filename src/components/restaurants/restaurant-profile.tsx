@@ -103,7 +103,7 @@ export async function RestaurantProfile({ p, lang }: { p: Place; lang: FoodLang 
               {p.address ?? city}
             </p>
             <div className="mt-3">
-              <LiveOpenBadge place={{ hours: p.hours, special: p.special, city: p.city }} region={region.id} lang={lang} light />
+              <LiveOpenBadge place={{ hours: p.hours, special: p.special, city: p.city, area: region.cities[p.city]?.file }} region={region.id} lang={lang} light />
             </div>
             <div className="mt-6 flex flex-wrap gap-2.5">
               <TrackLink external href={directions} event={`gmaps:${ev}`} className={gold}>
