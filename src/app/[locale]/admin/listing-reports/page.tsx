@@ -3,6 +3,8 @@ import { prisma } from "@/lib/prisma";
 import { MARKETS, profilePath } from "@/lib/listings";
 import { loadPlaces } from "@/lib/restaurants/data";
 import { placePath, reviewId } from "@/lib/restaurants/types";
+import { loadStores } from "@/lib/groceries/data";
+import { shopReviewId, storeName, storePath } from "@/lib/groceries/types";
 import { ReportHandledButton } from "@/components/listings/report-handled-button";
 import { adminOnly } from "@/lib/admin-only";
 
@@ -20,7 +22,8 @@ export default async function AdminListingReportsPage() {
     }),
     prisma.listingReport.findMany({ where: { handledAt: null, photo: { not: null } }, select: { id: true }, take: 500, orderBy: { createdAt: "desc" } }),
   ]);
-  const food = new Map((await loadPlaces()).map((p) => [reviewId(p.id), p]));
+  const food = new Map((await loadPlaces()).map((p) => [reviewId(p.id), { name: p.name, address: p.address, phone: p.phone, href: placePath(p), link: "Xem trang nhà hàng" }]));
+  for (const s of await loadStores()) food.set(shopReviewId(s.id), { name: storeName(s), address: s.address, phone: s.phone, href: storePath(s), link: "Xem trang siêu thị" });
   const photoIds = new Set(withPhoto.map((r) => r.id));
   const groups = new Map<string, typeof open>();
   for (const r of open) groups.set(r.listingId, [...(groups.get(r.listingId) ?? []), r]);
@@ -57,13 +60,13 @@ export default async function AdminListingReportsPage() {
               <div className="mt-4 flex flex-wrap items-center gap-3">
                 <ReportHandledButton id={reports[0].id} />
                 {market && salon && (
-                  <Link href={profilePath(market, salon.id)} className="inline-flex min-h-[44px] items-center text-sm font-semibold text-ink-700 underline">
+                  <Link href={profilePath(market, listingId)} className="inline-flex min-h-[44px] items-center text-sm font-semibold text-ink-700 underline">
                     Xem trang tiệm
                   </Link>
                 )}
                 {place && (
-                  <Link href={placePath(place)} className="inline-flex min-h-[44px] items-center text-sm font-semibold text-ink-700 underline">
-                    Xem trang nhà hàng
+                  <Link href={place.href} className="inline-flex min-h-[44px] items-center text-sm font-semibold text-ink-700 underline">
+                    {place.link}
                   </Link>
                 )}
               </div>

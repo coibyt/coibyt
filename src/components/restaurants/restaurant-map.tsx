@@ -9,7 +9,8 @@ import { cityName, cuisine } from "@/lib/restaurants/names";
 import { FOOD } from "@/lib/restaurants/strings";
 import { placePath, type Lang, type Pin } from "@/lib/restaurants/types";
 
-type Dot = Pick<Pin, "id" | "slug" | "city" | "name" | "countries" | "lat" | "lng" | "address">;
+/** `href`, `sub` and `label` are for places that are not restaurants (/asian-groceries). */
+type Dot = Pick<Pin, "id" | "slug" | "city" | "name" | "countries" | "lat" | "lng" | "address"> & { href?: string; sub?: string; label?: string };
 
 function Fit({ pins, me, focus }: { pins: Dot[]; me: [number, number] | null; focus?: string }) {
   const map = useMap();
@@ -37,11 +38,11 @@ export default function RestaurantMap({ pins, me = null, focus, lang, className 
             <Popup>
               <span className="block text-sm font-bold text-ink-900">{p.name}</span>
               <span className="block text-xs text-ink-500">
-                {cuisine(p.countries, lang)} · {p.address?.split(",")[0] ?? cityName(p.city)}
+                {p.sub ?? cuisine(p.countries, lang)} · {p.address?.split(",")[0] ?? cityName(p.city)}
               </span>
               {p.id !== focus && (
-                <Link href={placePath(p)} className="mt-1 inline-block py-1 text-sm font-semibold underline">
-                  {FOOD[lang].details}
+                <Link href={p.href ?? placePath(p)} className="mt-1 inline-block py-1 text-sm font-semibold underline">
+                  {p.label ?? FOOD[lang].details}
                 </Link>
               )}
             </Popup>

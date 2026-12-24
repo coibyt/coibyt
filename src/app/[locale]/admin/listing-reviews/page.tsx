@@ -3,6 +3,9 @@ import { prisma } from "@/lib/prisma";
 import { MARKETS, profilePath } from "@/lib/listings";
 import { loadPlaces } from "@/lib/restaurants/data";
 import { placePath, reviewId } from "@/lib/restaurants/types";
+import { loadStores } from "@/lib/groceries/data";
+import { TIP_PREFIX } from "@/lib/groceries/tips";
+import { shopReviewId, storeName, storePath } from "@/lib/groceries/types";
 import { REVIEW_STICKERS, type ReviewSticker } from "@/lib/listings/review-stickers";
 import { ReviewStatusButtons } from "@/components/listings/review-status-buttons";
 import { adminOnly } from "@/lib/admin-only";
@@ -15,10 +18,11 @@ export default async function AdminListingReviewsPage() {
   const include = { photos: { select: { id: true } }, video: { select: { id: true } }, parent: { select: { nickname: true, comment: true } } } as const;
   const [flagged, latest] = await Promise.all([
     prisma.listingReview.findMany({ where: { flaggedAt: { not: null } }, include, orderBy: { flaggedAt: "asc" }, take: 200 }),
-    prisma.listingReview.findMany({ where: { flaggedAt: null }, include, orderBy: { createdAt: "desc" }, take: 100 }),
+    prisma.listingReview.findMany({ where: { flaggedAt: null, NOT: { listingId: { startsWith: TIP_PREFIX } } }, include, orderBy: { createdAt: "desc" }, take: 100 }),
   ]);
   const salons = new Map(Object.values(MARKETS).flatMap((m) => m.listings.map((l) => [l.id, { name: l.name, href: profilePath(m, l.id) }] as const)));
   for (const p of await loadPlaces()) salons.set(reviewId(p.id), { name: p.name, href: placePath(p) });
+  for (const s of await loadStores()) salons.set(shopReviewId(s.id), { name: storeName(s), href: storePath(s) });
   const date = new Intl.DateTimeFormat("vi-VN", { dateStyle: "short", timeStyle: "short", timeZone: "Europe/Helsinki" });
 
   const list = (rows: typeof flagged, empty: string) =>
