@@ -30,7 +30,7 @@ export const frenchHoliday = (iso: string, city?: string) =>
   fixed(iso, ["01-01", "05-01", "05-08", "07-14", "08-15", "11-01", "11-11", "12-25"]) || [0, 1, 39, 49, 50].includes(fromEaster(iso)) || (!!city && ALSACE_MOSELLE.has(city) && (fixed(iso, ["12-26"]) || fromEaster(iso) === -2));
 
 /** Holidays only some states have, by city. */
-const GERMAN_CITY_DAYS: Record<string, string[]> = { berlin: ["03-08"] };
+const GERMAN_CITY_DAYS: Record<string, string[]> = { berlin: ["03-08"], hamburg: ["10-31"] };
 /** Germany's national holidays, with Christmas Eve and New Year's Eve, when many restaurants close early. */
 export const germanHoliday = (iso: string, city = "") =>
   fixed(iso, ["01-01", "05-01", "10-03", "12-24", "12-25", "12-26", "12-31", ...(GERMAN_CITY_DAYS[city] ?? [])]) || [-2, 0, 1, 39, 49, 50].includes(fromEaster(iso));
