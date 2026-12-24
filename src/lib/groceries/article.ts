@@ -3,6 +3,7 @@
 import type { ArticleFaq, ArticleSection } from "@/lib/listings/article";
 import { hoursText, showHours } from "@/lib/restaurants/article";
 import { distance, placePath, regionBase, type Place } from "@/lib/restaurants/types";
+import { storeArticleDe } from "./article-de";
 import { storeArticlePl } from "./article-pl";
 import type { Market } from "./markets";
 import { SHOP_COUNTRIES, cityName, goodsText, inCity, join } from "./names";
@@ -18,6 +19,7 @@ export const weekHours = (p: Store) => ({ hours: p.tradingSundays && p.hours ? [
 export function storeArticle(p: Store, lang: Lang, nearFood: { place: Place; km: number }[], hasCityPage: boolean, market?: Market): { sections: ArticleSection[]; faq: ArticleFaq[] } {
   // Each further language has a file of its own.
   if (lang === "pl") return storeArticlePl(p, nearFood, hasCityPage, market);
+  if (lang === "de") return storeArticleDe(p, nearFood, hasCityPage, market);
   const L = <T,>(vi: T, en: T, fi: T): T => ({ vi, en, fi })[lang];
   const region = shopRegionOf(p.id);
   const base = shopBase(region);

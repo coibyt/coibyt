@@ -338,6 +338,7 @@ const SHOP_TEXT: typeof FOOD_TEXT = {
   en: { rating: "How many stars?", MONTH: "This email has already reviewed the store this month. You can review it again next month." },
   fi: { rating: "Montako tähteä annat?", MONTH: "Tällä sähköpostilla on jo arvosteltu tämä kauppa tässä kuussa. Voit arvostella sen uudelleen ensi kuussa." },
   pl: { rating: "Ile gwiazdek?", MONTH: "Z tego adresu e-mail dodano już w tym miesiącu opinię o tym sklepie. Kolejną możesz dodać w przyszłym miesiącu." },
+  de: { rating: "Wie viele Sterne?", MONTH: "Mit dieser E-Mail wurde der Laden diesen Monat schon bewertet. Nächsten Monat können Sie ihn wieder bewerten." },
 };
 
 /** A new review of a salon (or a website template) or, with parentId, a comment under a review or another comment. */

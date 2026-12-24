@@ -50,7 +50,7 @@ export const toStorePin = (p: Store): StorePin => {
   return {
     id: p.id, slug: p.slug, city: p.city, name: p.name, branch: p.branch, countries: p.countries, goods: p.goods, lat: p.lat, lng: p.lng,
     address: p.address, hours: p.hours, special: p.special, tradingSundays: p.tradingSundays, checked: p.checked, photo: p.photos?.[0], delivery: p.delivery || !!p.onlineShop || undefined,
-    ...(small ? { town: small.name } : {}),
+    ...(small ? { town: small.name, area: small.file } : {}),
   };
 };
 

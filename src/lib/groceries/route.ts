@@ -37,7 +37,7 @@ export async function shopPageMeta(locale: string, parts: string[]): Promise<Met
   if (f.kind === "list") return shopMeta({ title: groceryTitle(f.city, lang, region), description: groceryLead(f.city, f.stores, lang), path: listPath(region, f.city), lang, region });
   if (f.kind === "market") return shopMeta({ title: f.market.title[lang] ?? f.market.name, description: f.market.lead[lang] ?? "", path: `${shopBase(region)}/${f.market.slug}`, lang, region });
   const p = f.store;
-  const what = { vi: `siêu thị châu Á ${inCity(p.city, "vi", region)}`, en: `Asian grocery store ${inCity(p.city, "en", region)}`, fi: `aasialainen ruokakauppa, ${cityName(p.city, region, "fi")}`, pl: `sklep azjatycki ${inCity(p.city, "pl", region)}` }[lang];
-  const end = { vi: "Giờ mở cửa, hàng có bán, đường đi và đánh giá.", en: "Opening hours, goods, directions and reviews.", fi: "Aukioloajat, valikoima, reittiohjeet ja arvostelut.", pl: "Godziny otwarcia, asortyment, dojazd i opinie." }[lang];
+  const what = { vi: `siêu thị châu Á ${inCity(p.city, "vi", region)}`, en: `Asian grocery store ${inCity(p.city, "en", region)}`, fi: `aasialainen ruokakauppa, ${cityName(p.city, region, "fi")}`, pl: `sklep azjatycki ${inCity(p.city, "pl", region)}`, de: `Asiamarkt ${inCity(p.city, "de", region)}` }[lang];
+  const end = { vi: "Giờ mở cửa, hàng có bán, đường đi và đánh giá.", en: "Opening hours, goods, directions and reviews.", fi: "Aukioloajat, valikoima, reittiohjeet ja arvostelut.", pl: "Godziny otwarcia, asortyment, dojazd i opinie.", de: "Öffnungszeiten, Sortiment, Anfahrt und Bewertungen." }[lang];
   return shopMeta({ title: `${storeName(p)}: ${what}`, description: p.story?.[lang] ?? `${storeName(p)}, ${what}${p.address ? `, ${p.address}` : ""}. ${end}`, path: storePath(p), lang, region, index: storeIndexable(p) });
 }

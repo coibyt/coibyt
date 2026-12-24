@@ -29,6 +29,8 @@ export async function GroceryListPage({ region, city, lang }: { region: ShopRegi
   const stores = rankedStores(city ? all.filter((p) => p.city === city) : all).map((p) => withTips(p, tips));
   const cities = count(all.map((p) => p.city)).filter(([c]) => c !== city);
   const cityPages = cities.filter(([, n]) => n >= MIN_CITY);
+  // Every store has a link here for search engines; in a big country the towns with a page of their own list theirs there.
+  const listed = all.length > 300 ? cities.filter(([, n]) => n < MIN_CITY).sort((a, b) => cityName(a[0], region, lang).localeCompare(cityName(b[0], region, lang), lang)) : cities;
   const title = groceryTitle(city, lang, region);
   const path = listPath(region, city);
   const crumbs: [string, string][] = [[t.home, "/"], [region.path ? shopNav(lang, region) : t.hub, base], ...(city ? [[cityName(city, region, lang), path] as [string, string]] : [])];
@@ -69,6 +71,12 @@ export async function GroceryListPage({ region, city, lang }: { region: ShopRegi
             <p className="mt-2 max-w-3xl leading-relaxed text-ink-700">{t.sundayText(where.charAt(0).toUpperCase() + where.slice(1), sundays.map((d) => fmtDay(d, lang)).join(", "))}</p>
           </section>
         )}
+        {region.sundayRule?.[lang] && (
+          <section className="rounded-3xl border border-[#eadfc6] bg-[#fdfaf2] p-6">
+            <h2 className="text-xl font-extrabold tracking-tight text-ink-900">{t.sundayTitle}</h2>
+            <p className="mt-2 max-w-3xl leading-relaxed text-ink-700">{region.sundayRule[lang]}</p>
+          </section>
+        )}
         {markets.length > 0 && (
           <section>
             <h2 className="text-2xl font-extrabold tracking-tight text-ink-900">{t.markets}</h2>
@@ -106,7 +114,7 @@ export async function GroceryListPage({ region, city, lang }: { region: ShopRegi
           <section>
             <h2 className="text-2xl font-extrabold tracking-tight text-ink-900">{shopNav(lang, region)}</h2>
             <div className="mt-4 columns-1 gap-8 rounded-3xl border border-ink-100 bg-white p-6 sm:columns-2 lg:columns-3">
-              {cities.map(([c]) => (
+              {listed.map(([c]) => (
                 <div key={c} className="mb-5 break-inside-avoid">
                   <h3 className="font-bold text-ink-900">{cityName(c, region, lang)}</h3>
                   <ul className="text-sm">

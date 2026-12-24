@@ -5,7 +5,7 @@
 import { shopBase, shopRegionOf } from "./regions";
 
 /** Every language of the grocery guide; which country uses which is in regions.ts. */
-export type Lang = "vi" | "en" | "fi" | "pl";
+export type Lang = "vi" | "en" | "fi" | "pl" | "de";
 /** Written about one store: only in the languages of its country. */
 export type ShopText = Partial<Record<Lang, string>>;
 
@@ -70,6 +70,8 @@ export type StorePin = Pick<Store, "id" | "slug" | "city" | "name" | "branch" | 
   delivery?: boolean;
   /** The town's name, where the browser doesn't know it (restaurants/towns.ts). */
   town?: string;
+  /** A small town's data file in the restaurant guide, for the holidays of its state. */
+  area?: string;
 };
 
 export const SHOP_BASE = "/asian-groceries";

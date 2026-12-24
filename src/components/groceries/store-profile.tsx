@@ -132,7 +132,7 @@ export async function StoreProfile({ p, lang }: { p: Store; lang: Lang }) {
             </p>
             {p.hours && (
               <div className="mt-3">
-                <LiveStoreBadge p={{ id: p.id, city: p.city, hours: p.hours, special: p.special, tradingSundays: p.tradingSundays }} lang={lang} light />
+                <LiveStoreBadge p={{ id: p.id, city: p.city, area: region.food.cities[p.city]?.file, hours: p.hours, special: p.special, tradingSundays: p.tradingSundays }} lang={lang} light />
               </div>
             )}
             <div className="mt-6 flex flex-wrap gap-2.5">
