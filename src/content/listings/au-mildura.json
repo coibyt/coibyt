@@ -1,0 +1,72 @@
+[
+  {
+    "id": "au-mildura-nails-mildura",
+    "name": "Mildura Nails",
+    "area": "mildura",
+    "address": "102 Langtree Avenue, Mildura VIC 3500",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.milduranails.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 3 5022 0966",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://milduranails.com/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -34.186283,
+    "lng": 142.159088,
+    "facebook": "https://www.facebook.com/269905893352834"
+  },
+  {
+    "id": "au-magnolia-beauty-bar-mildura",
+    "name": "Magnolia Beauty Bar",
+    "area": "mildura",
+    "address": "46 Langtree Avenue, Mildura VIC 3500",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.magnoliabeautybar.com.au/",
+    "bookingUrl": "https://www.fresha.com/a/magnolia-beauty-bar-mildura-46-langtree-avenue-v4es7yqt/all-offer?menu=true&pId=1392840",
+    "bookingPlatform": "fresha",
+    "phone": "+61 493 442 418",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.magnoliabeautybar.com.au/",
+      "https://www.instagram.com/magnolia_beauty_bar_"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -34.184536,
+    "lng": 142.161469,
+    "facebook": "https://www.facebook.com/people/Magnolia-Beauty-Bar/61559195033553",
+    "embed": false
+  },
+  {
+    "id": "au-skin-and-beauty-clinic-red-cliffs",
+    "name": "Skin and Beauty Clinic",
+    "area": "mildura",
+    "address": "37 Indi Avenue, Red Cliffs VIC 3496",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://skinbeautyclinic.com.au/",
+    "bookingUrl": "https://www.kitomba.com/bookings/anitasnails",
+    "bookingPlatform": "kitomba",
+    "phone": "+61 439 378 992",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://skinbeautyclinic.com.au/",
+      "https://www.instagram.com/skinbeautyclinicrc"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -34.306931,
+    "lng": 142.188614,
+    "facebook": "https://www.facebook.com/AnitasNailsAndBeauty",
+    "embed": true
+  }
+]

@@ -6,7 +6,7 @@ import { auth } from "@/auth";
 import { prisma } from "@/lib/prisma";
 import { businessApplicationSchema, businessApplicationWithAccountSchema, businessQuickApplySchema } from "@/lib/validations";
 import { clientIp, rateLimit } from "@/lib/rate-limit";
-import { currencyForCountry, timezoneForCountry } from "@/lib/countries";
+import { currencyForCountry, timezoneForSalon } from "@/lib/countries";
 import { slugify } from "@/lib/slugify";
 import { sendVerificationEmail } from "@/lib/email-verification";
 import { canAddBranch } from "@/lib/website-plan";
@@ -153,7 +153,7 @@ export async function POST(req: Request) {
       country: businessInput.country,
       referredByAffiliateId: platformAffiliate?.id,
       referredByOwnerId,
-      timezone: timezoneForCountry(businessInput.country) ?? "Asia/Ho_Chi_Minh",
+      timezone: timezoneForSalon(businessInput.country, businessInput.city) ?? "Asia/Ho_Chi_Minh",
       defaultCurrency: currencyForCountry(businessInput.country),
       status: "PENDING",
       categories: { create: [{ categoryId: businessInput.categoryId }] },

@@ -1,0 +1,132 @@
+[
+  {
+    "id": "au-nails-for-you-tamworth",
+    "name": "Nails For You",
+    "area": "tamworth",
+    "address": "6 Fitzroy Street, Tamworth NSW 2340",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.nailsforyou.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 6767 1839",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.nailsforyou.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -31.092134,
+    "lng": 150.930069,
+    "facebook": "https://www.facebook.com/955569537934793"
+  },
+  {
+    "id": "au-euphoria-hair-beauty-spa-tamworth",
+    "name": "Euphoria Hair Beauty Spa",
+    "area": "tamworth",
+    "address": "269 Marius Street, Tamworth NSW 2340",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://euphoriasalon.com.au/",
+    "bookingUrl": "https://apps.kitomba.com/bookings/euphoria",
+    "bookingPlatform": "kitomba",
+    "phone": "+61 2 6766 6707",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel Overlay",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Rose Quartz Ritual Manicure",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Overlay to toes",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.euphoriasalon.com.au/beauty-treatments/",
+    "sourceUrls": [
+      "https://www.euphoriasalon.com.au/",
+      "https://www.instagram.com/euphoria_tamworth"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -31.094856,
+    "lng": 150.936493,
+    "facebook": "https://www.facebook.com/EuphoriaHairBeautySpa",
+    "embed": true
+  },
+  {
+    "id": "au-the-aesthetic-collective-tamworth",
+    "name": "The Aesthetic Collective Tamworth",
+    "area": "tamworth",
+    "address": "6/6 Madeira Drive, Tamworth NSW 2340",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.aestheticcollective.com.au/",
+    "bookingUrl": "https://phorest.com/book/salons/theaestheticcollectivetamworth",
+    "bookingPlatform": "phorest",
+    "phone": "+61 447 246 995",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.aestheticcollective.com.au/",
+      "https://www.instagram.com/theaestheticcollectivetamworth"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -31.045275,
+    "lng": 150.929962,
+    "facebook": "https://www.facebook.com/764425460375642",
+    "embed": true
+  },
+  {
+    "id": "au-bare-beauty-and-massage-moore-creek",
+    "name": "Bare Beauty and Massage",
+    "area": "tamworth",
+    "address": "4 Kingfisher Drive, Moore Creek NSW 2340",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://barebeautymassage.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 407 906 065",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pedicure",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Overlays",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.barebeautymassage.com.au/",
+    "sourceUrls": [
+      "https://www.barebeautymassage.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -31.029211,
+    "lng": 150.915405,
+    "facebook": "https://www.facebook.com/BareBeautyMassage"
+  }
+]

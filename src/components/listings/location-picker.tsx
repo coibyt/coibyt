@@ -14,7 +14,7 @@ import {
   type Lang,
   type Market,
 } from "@/lib/listings";
-import { COUNTRY_NAME, REGION_OF } from "@/lib/listings/regions";
+import { COUNTRY_NAME, regionName } from "@/lib/listings/regions";
 import { PLACE_CHIP, PLACE_CHIP_HERE, PLACE_CHIP_IDLE, PLACE_HERE, PLACE_IDLE, PLACE_ROW, PlaceStep } from "@/components/listings/place-step";
 
 const T = {
@@ -30,7 +30,7 @@ export function LocationPicker({ m, service, place, lang }: { m: Market; service
   const kind = kindOf(m, service);
   const here = [COUNTRY_NAME[countryOf(m)][lang], placeName(m, m.city, lang), ...(place !== m.city ? [placeName(m, place, lang)] : [])].join(" › ");
   const all = Object.values(MARKETS);
-  const regionOf = (mk: Market) => REGION_OF.get(mk.city) ?? placeName(mk, mk.city, lang);
+  const regionOf = (mk: Market) => regionName(mk) ?? placeName(mk, mk.city, lang);
 
   // The same kind of service in that city, else its first service.
   const serviceIn = (mk: Market) => Object.keys(mk.services).find((s) => mk.services[s] === kind) ?? Object.keys(mk.services)[0];

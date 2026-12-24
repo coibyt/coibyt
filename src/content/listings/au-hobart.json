@@ -1,0 +1,328 @@
+[
+  {
+    "id": "au-luxury-nails-and-beauty-glenorchy",
+    "name": "Luxury Nails and Beauty",
+    "area": "hobart",
+    "address": "Glenorchy Plaza, 350-360 Main Road, Glenorchy TAS 7010",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.luxury-nails-and-beauty-tas.com/",
+    "bookingUrl": "https://www.fresha.com/book-now/luxury-nails-beauty-tas-yhvhkdzo/all-offer?pId=579731",
+    "bookingPlatform": "fresha",
+    "phone": "+61 3 6272 7737",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Overlay 35 min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Full Set 40 min",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure 25 min",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Spa Pedicure 35 min",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Manicure 30 min",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.luxury-nails-and-beauty-tas.com/services",
+    "sourceUrls": [
+      "https://www.luxury-nails-and-beauty-tas.com/",
+      "https://www.instagram.com/luxurynailsbeautytas"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -42.834152,
+    "lng": 147.277176,
+    "facebook": "https://www.facebook.com/profile.php?id=100074044444925",
+    "embed": false
+  },
+  {
+    "id": "au-kb-nails-and-beauty-moonah",
+    "name": "KB Nails and Beauty",
+    "area": "hobart",
+    "address": "Shop 1/113 Main Road, Moonah TAS 7009",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://kbnailsandbeauty.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 475 220 696",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kbnailsandbeauty.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -42.846043,
+    "lng": 147.294495,
+    "facebook": "https://www.facebook.com/228137148623897"
+  },
+  {
+    "id": "au-sweetie-nails-and-beauty-hobart",
+    "name": "Sweetie Nails and Beauty",
+    "area": "hobart",
+    "address": "Site 5/1 Wellington Walk, Hobart TAS 7000",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://sweetiebeauty.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 3 6234 1183",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Shellac",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Hot-stone Pedicure polish / regular",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Hot-stone Pedicure shellac",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://sweetiebeauty.com.au/",
+    "sourceUrls": [
+      "https://sweetiebeauty.com.au/",
+      "https://www.instagram.com/sweetie.nailspa"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -42.881256,
+    "lng": 147.32785,
+    "facebook": "https://www.facebook.com/SweetieNailBeauty"
+  },
+  {
+    "id": "au-ella-bache-hobart",
+    "name": "Ella Bache Hobart",
+    "area": "hobart",
+    "address": "7 Criterion Street, Hobart TAS 7000",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ellabachehobart.com.au/",
+    "bookingUrl": "https://book.ellabachehobart.com.au/?service=939",
+    "bookingPlatform": "other",
+    "phone": "+61 3 6234 2379",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Express manicure",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://ellabachehobart.com.au/",
+    "sourceUrls": [
+      "https://ellabachehobart.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -42.881508,
+    "lng": 147.326294,
+    "facebook": "https://www.facebook.com/150824054951849",
+    "embed": true
+  },
+  {
+    "id": "au-hidden-cove-day-spa-and-retreat-tinderbox",
+    "name": "Hidden Cove Day Spa and Retreat",
+    "area": "hobart",
+    "address": "197 Tinderbox Road, Tinderbox TAS 7054",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.hiddencovedayspa.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 407 478 269",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.hiddencovedayspa.com.au/",
+      "https://www.instagram.com/hiddencovedayspa"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -43.030827,
+    "lng": 147.327621,
+    "facebook": "https://www.facebook.com/pages/Hidden-Cove-Day-Spa-Retreat/456687117676000"
+  },
+  {
+    "id": "au-vershashi-beauty-clinic-sandy-bay",
+    "name": "Vershashi Beauty Clinic",
+    "area": "hobart",
+    "address": "12 Gregory Street, Sandy Bay TAS 7005",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.vershashibeautylounge.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 483 951 975",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://vershashibeautylounge.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -42.895695,
+    "lng": 147.326675,
+    "facebook": "https://www.facebook.com/vershashibeautylounge"
+  },
+  {
+    "id": "au-virginias-beauty-and-care-kingston",
+    "name": "Virginia's Beauty and Care",
+    "area": "hobart",
+    "address": "7 John Street, Kingston TAS 7050",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.virginiasbeautyandcare.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 3 6229 2719",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Express Manicure",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac/Evo Manicure",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express Pedicure",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pedicure",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.virginiasbeautyandcare.com/services-7-4",
+    "sourceUrls": [
+      "https://www.virginiasbeautyandcare.com/",
+      "https://www.instagram.com/virginiasbeautyandcare"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -42.974911,
+    "lng": 147.308945,
+    "facebook": "https://www.facebook.com/virginiasbeautyandcare"
+  },
+  {
+    "id": "au-beauty-on-barrack-hobart",
+    "name": "Beauty on Barrack",
+    "area": "hobart",
+    "address": "5 Barrack Street, Hobart TAS 7000",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.beautyonbarrack.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 499 199 712",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautyonbarrack.com.au/",
+      "https://www.instagram.com/beautyonbarrack"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -42.887394,
+    "lng": 147.325165,
+    "facebook": "https://www.facebook.com/beautyonbarrack"
+  },
+  {
+    "id": "au-the-lab-beauty-method-north-hobart",
+    "name": "The Lab Beauty Method",
+    "area": "hobart",
+    "address": "3 Pitt Street, North Hobart TAS 7000",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.thelabbeautymethod.com.au/",
+    "bookingUrl": "https://www.makeonlinebooking.com/location/54222/the-lab-beauty-method",
+    "bookingPlatform": "other",
+    "phone": "+61 498 748 692",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Shellac Fingernails",
+        "amount": 68,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Toenails",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Nail Overlay",
+        "amount": 78,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full Set of Gel Extensions",
+        "amount": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thelabbeautymethod.com.au/beauty",
+    "sourceUrls": [
+      "https://www.thelabbeautymethod.com.au/",
+      "https://www.instagram.com/thelab_beautymethod"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -42.873714,
+    "lng": 147.315247,
+    "facebook": "https://www.facebook.com/TheLabBeautyMethod",
+    "embed": true
+  }
+]

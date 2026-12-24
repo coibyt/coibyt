@@ -1,0 +1,1073 @@
+[
+  {
+    "id": "au-scratchers-nail-boutique-brisbane",
+    "name": "Scratchers Nail Boutique",
+    "area": "brisbane-inner-city",
+    "address": "2/99 Riding Road, Brisbane QLD 4170",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.scratchersnails.com.au/",
+    "bookingUrl": "https://booking.clientdiary.com/?bookingsUrl=scratchersnailboutique",
+    "bookingPlatform": "other",
+    "phone": "+61 449 768 388",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "PEDICURE - 45 mins",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel polish toes - 30 mins",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel pedicure - 60 mins",
+        "amount": 85,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.scratchersnails.com.au/services/pedicure-2/",
+    "sourceUrls": [
+      "https://www.scratchersnails.com.au/",
+      "https://www.instagram.com/scratchersnailboutique"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.465202,
+    "lng": 153.064499,
+    "facebook": "https://www.facebook.com/scratchersnailboutiquebulimba",
+    "embed": false
+  },
+  {
+    "id": "au-gold-class-nails-woolloongabba",
+    "name": "Gold Class Nails",
+    "area": "brisbane-south",
+    "address": "148 Logan Road, Woolloongabba QLD 4102",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://goldclassnailswoolloongabba.com.au/",
+    "bookingUrl": "https://book.gocheckin.net/v3/nails/gold-class-nails-21142/choose-service",
+    "bookingPlatform": "other",
+    "phone": "+61 481 818 945",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full Set Toes",
+        "amount": 105,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://goldclassnailswoolloongabba.com.au/service/",
+    "sourceUrls": [
+      "https://goldclassnailswoolloongabba.com.au/",
+      "https://www.instagram.com/goldclassnailswoolloongabba"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.492195,
+    "lng": 153.041,
+    "facebook": "https://www.facebook.com/goldclassnailswoolloongabba",
+    "embed": false
+  },
+  {
+    "id": "au-be-well-nails-new-farm",
+    "name": "Be Well Nails",
+    "area": "brisbane-inner-city",
+    "address": "Shop 2/746 Brunswick Street, New Farm QLD 4005",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.bewellnails.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 450 744 777",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.bewellnails.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.46475,
+    "lng": 153.043243,
+    "facebook": "https://www.facebook.com/bewellnails/reviews"
+  },
+  {
+    "id": "au-the-nail-bar-indooroopilly",
+    "name": "The Nail Bar",
+    "area": "brisbane-west",
+    "address": "Level 1 shop 1004/322 Moggill Road, Indooroopilly QLD 4068",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://thenailbarbycreativeclaws.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 7 3420 4987",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thenailbarbycreativeclaws.com/",
+      "https://www.instagram.com/thenailbar_indooroopilly",
+      "https://www.tiktok.com/@thenailbarindooroopilly"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.498636,
+    "lng": 152.9729,
+    "facebook": "https://www.facebook.com/TheNailBarCreativeClaws"
+  },
+  {
+    "id": "au-mel-c-nails-capalaba",
+    "name": "Mel C Nails",
+    "area": "brisbane-east",
+    "address": "2/2 Pittwin Rd N, Capalaba QLD 4157",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.melcnails.com.au/",
+    "bookingUrl": "https://www.fresha.com/a/mel-c-nails-capalaba-2-pittwin-road-north-pr8563wx",
+    "bookingPlatform": "fresha",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Future Gel Polygel",
+        "amount": 78,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Mani Gel – Builder in a Bottle BIAB",
+        "amount": 78,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder Gel – Hard Gel",
+        "amount": 78,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Manicure",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express Pedicure",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://melcnails.com.au/",
+    "sourceUrls": [
+      "https://melcnails.com.au/",
+      "https://www.instagram.com/mel_c_nails"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.523306,
+    "lng": 153.189407,
+    "facebook": "https://www.facebook.com/profile.php?id=100094582294040",
+    "embed": false
+  },
+  {
+    "id": "au-brisbane-nail-bar-brisbane-city",
+    "name": "Brisbane Nail Bar",
+    "area": "brisbane-inner-city",
+    "address": "287 Adelaide Street, Brisbane City QLD 4000",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.brisbanenailbar.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 481 005 458",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.brisbanenailbar.com.au/",
+      "https://www.instagram.com/brisbanenailbar",
+      "https://www.tiktok.com/@brisbanenailbar"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.466162,
+    "lng": 153.028183,
+    "facebook": "https://www.facebook.com/117499791306700"
+  },
+  {
+    "id": "au-de-maat-nail-studio-west-end",
+    "name": "De Ma'at nail Studio",
+    "area": "brisbane-inner-city",
+    "address": "West VIllage, Factory 2/97 Boundary Street, West End QLD 4101",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://demaat.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 410 482 123",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Jelly pedicure gel polish",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Fullset biab",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Overlay biab",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Fullset gel x",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://Demaat.com.au/",
+    "sourceUrls": [
+      "http://Demaat.com.au/",
+      "https://www.instagram.com/_de.maat"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.478176,
+    "lng": 153.011932,
+    "facebook": "https://www.facebook.com/362866153573012"
+  },
+  {
+    "id": "au-gold-class-nails-brisbane",
+    "name": "Gold Class Nails",
+    "area": "brisbane-inner-city",
+    "address": "Shop 20/61 Petrie Terrace, Brisbane QLD 4000",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://gcnailseb.com.au/",
+    "bookingUrl": "https://booking.gocheckin.net/v2/9502",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://gcnailseb.com.au/",
+      "https://www.instagram.com/goldclassnailsthebarracks"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.465305,
+    "lng": 153.013702,
+    "facebook": "https://www.facebook.com/goldclassnailsthebarracks",
+    "embed": false
+  },
+  {
+    "id": "au-ellie-nails-beauty-woolloongabba",
+    "name": "Ellie Nails & Beauty",
+    "area": "brisbane-south",
+    "address": "Shop 4/5/803 Stanley Street, Woolloongabba QLD 4102",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.ellienailsbeauty.com.au/",
+    "bookingUrl": "https://app.squareup.com/appointments/book/na9v8md4fprmqy/L7FNVEYHJXYT5/start",
+    "bookingPlatform": "square",
+    "phone": "+61 7 2115 6312",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ellienailsbeauty.com.au/nails",
+    "sourceUrls": [
+      "https://www.ellienailsbeauty.com.au/",
+      "https://www.instagram.com/ellie.nailsbeauty",
+      "https://www.tiktok.com/@ellie.nailsbeauty"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.487017,
+    "lng": 153.035492,
+    "facebook": "https://www.facebook.com/profile.php?id=61568612986963",
+    "embed": true
+  },
+  {
+    "id": "au-diana-princess-plaza-nail-salon-woolloongabba",
+    "name": "Diana Princess Plaza Nail Salon",
+    "area": "brisbane-south",
+    "address": "6/12 Annerley Road, Woolloongabba QLD 4102",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://dianaprincessplazanailsalon.neocities.org/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 422 661 777",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://dianaprincessplazanailsalon.neocities.org/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.486725,
+    "lng": 153.02948,
+    "facebook": "https://www.facebook.com/423431147523216"
+  },
+  {
+    "id": "au-lady-diva-nails-and-beauty-brisbane",
+    "name": "Lady Diva Nails and Beauty",
+    "area": "brisbane-inner-city",
+    "address": "145 Days Road, Brisbane QLD 4051",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.ladydiva.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 7 3356 7739",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel colour overlays on natural nails",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ladydiva.com.au/our-treatments/",
+    "sourceUrls": [
+      "https://www.ladydiva.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.426146,
+    "lng": 153.016815,
+    "facebook": "https://www.facebook.com/156950617656659"
+  },
+  {
+    "id": "au-sole-indulgence-aspley",
+    "name": "Sole Indulgence",
+    "area": "brisbane-north",
+    "address": "29 Ferrier Street, Aspley QLD 4034",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.soleindulgence.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 407 152 059",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.soleindulgence.com.au",
+    "sourceUrls": [
+      "http://www.soleindulgence.com.au"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.366974,
+    "lng": 153.02301,
+    "facebook": "https://www.facebook.com/112419647271170"
+  },
+  {
+    "id": "au-rainbow-nails-at-west-end-brisbane",
+    "name": "Rainbow Nails at West End",
+    "area": "brisbane-south",
+    "address": "69 Boundary Road, Brisbane QLD 4152",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://rainbownail.wordpress.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 7 3844 8373",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://rainbownail.wordpress.com/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.496313,
+    "lng": 153.076324,
+    "facebook": "https://www.facebook.com/1507274152915044"
+  },
+  {
+    "id": "au-lux-nail-bar-teneriffe",
+    "name": "Lux Nail Bar Teneriffe",
+    "area": "brisbane-inner-city",
+    "address": "102 Commercial Road, Teneriffe QLD 4005",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://luxnailbar.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 435 567 999",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://luxnailbar.com.au",
+      "https://www.instagram.com/luxnailbarco"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.4699,
+    "lng": 153.028397,
+    "facebook": "https://www.facebook.com/profile.php?id=61576262477603"
+  },
+  {
+    "id": "au-chic-chat-nail-lounge-brisbane",
+    "name": "Chic & Chất Nail Lounge",
+    "area": "brisbane-inner-city",
+    "address": "Suite 6/12 Park Road, Brisbane QLD 4064",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.chicvachat.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 481 331 399",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Signature Manicure",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Signature Pedicure",
+        "amount": 139,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Chic Manicure",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express Pedicure",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Chic Pedicure",
+        "amount": 119,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.chicvachat.com.au/pricing",
+    "sourceUrls": [
+      "http://www.chicvachat.com.au/",
+      "https://www.instagram.com/chic.chat.nail.lounge"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.469986,
+    "lng": 153.004578,
+    "facebook": "https://www.facebook.com/profile.php?id=61577605148120"
+  },
+  {
+    "id": "au-harmony-beauty-and-day-spa-the-gap",
+    "name": "Harmony Beauty and Day Spa",
+    "area": "brisbane-west",
+    "address": "Shop 10/1000 Waterworks Road, The Gap QLD 4061",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.harmonybeauty.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 400 083 608",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://harmonybeauty.com.au/",
+      "https://www.instagram.com/harmonybeauty_dayspa"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.445972,
+    "lng": 152.952164,
+    "facebook": "https://www.facebook.com/harmonybeauyanddayspa"
+  },
+  {
+    "id": "au-the-thai-foot-spa-fortitude-valley",
+    "name": "The Thai Foot Spa",
+    "area": "brisbane-inner-city",
+    "address": "17/65 James Street, Fortitude Valley QLD 4006",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.thaifootspa.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 7 3852 4544",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thaifootspa.com.au/",
+      "https://www.instagram.com/thaifootspa"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.45742,
+    "lng": 153.040558,
+    "facebook": "https://www.facebook.com/thaifootspa"
+  },
+  {
+    "id": "au-aspley-skin-beauty-aspley",
+    "name": "Aspley Skin & Beauty",
+    "area": "brisbane-north",
+    "address": "Shop 2/1344 Gympie Road, Aspley QLD 4034",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.aspleyskinandbeauty.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 7 3263 5590",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "High speed manicure",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "High speed pedicure",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac fingers or toes",
+        "amount": 64,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.aspleyskinandbeauty.com.au/treatment-menu",
+    "sourceUrls": [
+      "https://www.aspleyskinandbeauty.com.au/",
+      "https://www.instagram.com/aspleyskinandbeauty"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.364117,
+    "lng": 153.016586,
+    "facebook": "https://www.facebook.com/Aspleyskinandbeauty"
+  },
+  {
+    "id": "au-lovely-skin-and-beauty-brisbane",
+    "name": "Lovely Skin and Beauty",
+    "area": "brisbane-south",
+    "address": "1/868 Old Cleveland Road, Brisbane QLD 4152",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://lovelyskinandbeauty.com.au/",
+    "bookingUrl": "https://bookings.gettimely.com/lovelyskinandbeauty/bb/purchase",
+    "bookingPlatform": "timely",
+    "phone": "+61 7 3843 3131",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lovelyskinandbeauty.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.495298,
+    "lng": 153.090317,
+    "facebook": "https://www.facebook.com/lovelyskinandbeautyaus",
+    "embed": true
+  },
+  {
+    "id": "au-milque-skin-spa-capalaba",
+    "name": "Milque Skin & Spa",
+    "area": "brisbane-east",
+    "address": "5/1 Dan Street, Capalaba QLD 4157",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.milquespa.com.au",
+    "bookingUrl": "https://apps.kitomba.com/bookings/milque",
+    "bookingPlatform": "kitomba",
+    "phone": "+61 7 3245 2211",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Spa Manicure",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Spa Pedicure",
+        "amount": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://milquespa.com.au/manicure-and-pedicure/",
+    "sourceUrls": [
+      "https://milquespa.com.au/",
+      "https://www.instagram.com/milque.spa"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.522495,
+    "lng": 153.198349,
+    "facebook": "https://www.facebook.com/milquespa1",
+    "embed": true
+  },
+  {
+    "id": "au-body-beautiful-retreat-brisbane",
+    "name": "Body Beautiful Retreat",
+    "area": "brisbane-inner-city",
+    "address": "203 Kedron Brook Road, Brisbane QLD 4051",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.bodybeautifulretreat.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 451 011 110",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "BIAB (Builder in a bottle) Manicure 45 mins",
+        "amount": 119,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.bodybeautifulretreat.com.au/pedicures-and-manicures/",
+    "sourceUrls": [
+      "https://www.bodybeautifulretreat.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.427601,
+    "lng": 153.019135,
+    "facebook": "https://www.facebook.com/Body-Beautiful-Retreat-Wilston-107522460838476"
+  },
+  {
+    "id": "au-skin-reveal-graceville",
+    "name": "Skin Reveal",
+    "area": "brisbane-west",
+    "address": "158 Graceville Avenue, Graceville QLD 4075",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.skinreveal.com.au",
+    "bookingUrl": "https://phorest.com/book/salons/skinreveal",
+    "bookingPlatform": "phorest",
+    "phone": "+61 7 3379 1609",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Express Manicure or Pedicure 30 minutes",
+        "amount": 52,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://skinreveal.com.au/hand-foot-rituals/",
+    "sourceUrls": [
+      "https://skinreveal.com.au/",
+      "https://www.instagram.com/skinreveal_skinclinic"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.522842,
+    "lng": 152.988205,
+    "facebook": "https://www.facebook.com/pages/Skin-Reveal-Medispa/160403500661363",
+    "embed": true
+  },
+  {
+    "id": "au-brisbane-beauty-bar-newstead",
+    "name": "Brisbane Beauty Bar",
+    "area": "brisbane-inner-city",
+    "address": "39 Commercial Road, Newstead QLD 4006",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://brisbanebeautybar.com.au/",
+    "bookingUrl": "https://www.fresha.com/en-GB/a/brisbane-beauty-bar-newstead-39-commercial-road-ciibeexk/booking?menu=true",
+    "bookingPlatform": "fresha",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Express Manicure",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Naked Manicure",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB Overlay",
+        "amount": 120,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB Extensions Manicure",
+        "amount": 140,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express Dry Pedicure",
+        "amount": 80,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://brisbanebeautybar.com.au/beauty-treatments/",
+    "sourceUrls": [
+      "https://brisbanebeautybar.com.au/",
+      "https://www.instagram.com/brisbanebeautybarofficial",
+      "https://www.tiktok.com/@brisbanebeautybar"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.453501,
+    "lng": 153.042328,
+    "facebook": "https://www.facebook.com/brisbanebeautybarofficial",
+    "embed": false
+  },
+  {
+    "id": "au-la-peau-skin-rejuvenation-birkdale",
+    "name": "La Peau Skin Rejuvenation",
+    "area": "brisbane-east",
+    "address": "Ste 12/120 Birkdale Road, Birkdale QLD 4159",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.lapeau.com.au",
+    "bookingUrl": "https://home.shortcutssoftware.com/lapeau",
+    "bookingPlatform": "other",
+    "phone": "+61 7 3207 4100",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lapeau.com.au/",
+      "https://www.instagram.com/lapeauskinrejuvenation"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.494419,
+    "lng": 153.213287,
+    "facebook": "https://www.facebook.com/lapeauskinrejuvenation",
+    "embed": false
+  },
+  {
+    "id": "au-cocoa-lux-brisbane",
+    "name": "Cocoa Lux",
+    "area": "brisbane-inner-city",
+    "address": "Unit 2/33 Lisson Grove, Brisbane QLD 4030",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://cocoalux.com.au/",
+    "bookingUrl": "https://bookings.gettimely.com/cocoalux/book",
+    "bookingPlatform": "timely",
+    "phone": "+61 431 643 732",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Lux Pedicure",
+        "amount": 79,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.cocoalux.com.au/",
+    "sourceUrls": [
+      "https://www.cocoalux.com.au/",
+      "https://www.instagram.com/cocoalux"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.422573,
+    "lng": 153.044907,
+    "facebook": "https://www.facebook.com/cocoalux",
+    "embed": true
+  },
+  {
+    "id": "au-lancaster-and-co-beauty-therapy-brisbane",
+    "name": "Lancaster and Co Beauty Therapy",
+    "area": "brisbane-inner-city",
+    "address": "121 Lancaster Road, Brisbane QLD 4007",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.lancasterandco.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 434 046 805",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Lancaster Petit Pedicure 40 Minutes",
+        "amount": 88,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Polish Feet 40 Minutes",
+        "amount": 88,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Polish Hands 40 Minutes",
+        "amount": 88,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Lancaster Manicure 40 Minutes",
+        "amount": 88,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://lancasterandco.com.au/pages/handsfeet",
+    "sourceUrls": [
+      "https://lancasterandco.com.au/",
+      "https://www.instagram.com/lancasteranco"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.430382,
+    "lng": 153.058289,
+    "facebook": "https://www.facebook.com/Lancasteranco"
+  },
+  {
+    "id": "au-aglo-beauty-west-end",
+    "name": "Aglo Beauty",
+    "area": "brisbane-inner-city",
+    "address": "Shop 6/321 Montague Road, West End QLD 4101",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.aglobeauty.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 400 437 595",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.aglobeauty.com.au/",
+      "https://www.instagram.com/aglobeauty"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.481361,
+    "lng": 153.004211,
+    "facebook": "https://www.facebook.com/aglobeauty"
+  },
+  {
+    "id": "au-beauty-in-style-day-spa-wynnum-west",
+    "name": "Beauty In Style Day Spa",
+    "area": "brisbane-east",
+    "address": "2021 Wynnum Road, Wynnum Plaza, Wynnum West QLD 4178",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.beautyinstyle.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 7 3893 1727",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure 30mins",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pedicure 45mins",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Application 10mins",
+        "amount": 15,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautyinstyle.com.au/manicures-pedicures",
+    "sourceUrls": [
+      "https://www.beautyinstyle.com.au/",
+      "https://www.instagram.com/beautyinstyle_dayspa"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.457193,
+    "lng": 153.155273,
+    "facebook": "https://www.facebook.com/beautyinstyledayspa"
+  },
+  {
+    "id": "au-pretty-in-the-city-st-lucia",
+    "name": "Pretty in the City",
+    "area": "brisbane-west",
+    "address": "28 Hawken Drive, St Lucia QLD 4067",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.prettyinthecity.com.au/",
+    "bookingUrl": "https://apps.kitomba.com/bookings/prettyinthecity",
+    "bookingPlatform": "kitomba",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://prettyinthecity.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.501749,
+    "lng": 152.996597,
+    "facebook": "https://www.facebook.com/418007371646949",
+    "embed": true
+  },
+  {
+    "id": "au-marys-hair-stylists-and-day-spa-calamvale",
+    "name": "Mary's Hair Stylists and Day Spa",
+    "area": "brisbane-south",
+    "address": "Beaudesert Rd & Kameruka Street, 51 Kameruka Street, Calamvale QLD 4116",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://maryshairstylistsanddayspa.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Pedicure",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 69,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://maryshairstylistsanddayspa.com.au/beauty-services/",
+    "sourceUrls": [
+      "https://maryshairstylistsanddayspa.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.62421,
+    "lng": 153.048935,
+    "facebook": "https://www.facebook.com/Marys-Hair-Stylists-Day-Spa-175831629107136"
+  },
+  {
+    "id": "au-silk-studio-redland-bay",
+    "name": "Silk Studio",
+    "area": "brisbane-east",
+    "address": "12/30-32 Cypress Street, Redland Bay QLD 4165",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://silkstudio.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 433 534 949",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Spa Manicure 45 min",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Spa Pedicure 60 min",
+        "amount": 94,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://silkstudio.com.au/manicure-and-pedicure-redland-bay/",
+    "sourceUrls": [
+      "https://silkstudio.com.au/",
+      "https://www.instagram.com/silk_studio_mt_cotton_"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.628941,
+    "lng": 153.297668,
+    "facebook": "https://www.facebook.com/248113065271577"
+  },
+  {
+    "id": "au-the-hive-redland-bay",
+    "name": "The HIVE",
+    "area": "brisbane-east",
+    "address": "141 Broadwater Ter, Redland Bay QLD 4165",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.hivesalons.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 404 934 992",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "BIAB (Builder in a Bottle)",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full Set Acrylics Gel Overlay",
+        "amount": 92,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Overlay on Natural Nail",
+        "amount": 52,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hivesalons.com.au/services",
+    "sourceUrls": [
+      "https://www.hivesalons.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.612484,
+    "lng": 153.301758,
+    "facebook": "https://www.facebook.com/thehivesalons.redlandbay"
+  },
+  {
+    "id": "au-ella-bache-chermside",
+    "name": "Ella Bache Chermside",
+    "area": "brisbane-north",
+    "address": "2600 Gympie Road, Chermside QLD 4032",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://chermside.ellabache.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 7 3359 1330",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ellabache.com.au/pages/chermside"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.384108,
+    "lng": 153.031677,
+    "facebook": "https://www.facebook.com/549484301785240"
+  }
+]

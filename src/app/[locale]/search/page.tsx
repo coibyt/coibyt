@@ -52,7 +52,7 @@ async function loadPage(locale: string, sp: Awaited<SearchQuery>) {
   const { country, chosen, available, directoryCountry } = await resolveCountry(locale, sp);
   // An area ("Kamppi", "Quận 1") rather than a city: salons' addresses don't
   // name it, so take that area's VaraaAi salons by slug instead.
-  const area = city ? matchArea(city) : null;
+  const area = city ? matchArea(city, directoryCountry) : null;
   const [category, found] = await Promise.all([
     categorySlug ? prisma.category.findUnique({ where: { slug: categorySlug } }) : null,
     searchBusinesses({ q: q ?? undefined, city: area ? undefined : (city ?? undefined), category: categorySlug ?? undefined, country: area ? null : country }),
@@ -85,7 +85,7 @@ export async function generateMetadata({
   const path = searchHref({ category: category?.slug, city });
   const url = `${SITE}${localePrefix(locale)}${path}`;
   // The directory has a page about the same service and city: that one is for Google.
-  const twin = q ? null : directoryTwinSeo(category?.slug, city, locale);
+  const twin = q ? null : directoryTwinSeo(category?.slug, city, locale, sp.country?.trim().toUpperCase());
   // A service in a city with hardly any salons to show is not worth a search result.
   const thin =
     !!category && !!city && results.length < 3 && !directoryPins({ country, city, category: category.slug, lang: langOf(locale) })?.others.length;
@@ -121,7 +121,7 @@ export default async function SearchPage({ params, searchParams }: { params: Par
   // on the map and under the list. A one-word query like "nail" counts as
   // its category; other free-text searches show VaraaAi salons only.
   // A place typed in the same box ("nagelstudio berlin") picks the area, as the city box would.
-  const named = q && !city ? placeInQuery(q) : null;
+  const named = q && !city ? placeInQuery(q, directoryCountry) : null;
   const words = named ? named.rest : (q ?? "");
   const phrase = categoriesForTerm(words);
   const qCats = phrase.length === 1 ? phrase : [...new Set(words.split(/\s+/).flatMap((w) => categoriesForTerm(w)))];

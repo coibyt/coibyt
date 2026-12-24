@@ -1,0 +1,110 @@
+[
+  {
+    "id": "au-byron-beauty-bar-byron-bay",
+    "name": "Byron Beauty Bar",
+    "area": "byron-bay",
+    "address": "Fletcher Street corner, Marvell Street, Byron Bay NSW 2481",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://byronbeautybar.com.au/",
+    "bookingUrl": "https://byronbeautybar.ap.zenoti.com/webstoreNew/services",
+    "bookingPlatform": "other",
+    "phone": "+61 2 6680 8886",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Quickie Manicure Dazzle Dry",
+        "amount": 71,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Signature Manicure Dazzle Dry",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Signature Pedicure Dazzle Dry",
+        "amount": 103,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Signature BIAB Manicure",
+        "amount": 125,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Nail Extensions",
+        "amount": 167,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://byronbeautybar.com.au/nails",
+    "sourceUrls": [
+      "https://byronbeautybar.com.au/",
+      "https://www.instagram.com/ByronBeautyBar"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -28.644779,
+    "lng": 153.613144,
+    "facebook": "https://www.facebook.com/ByronBeautyBar",
+    "embed": false
+  },
+  {
+    "id": "au-clay-organic-beauty-mullumbimby",
+    "name": "Clay Organic Beauty",
+    "area": "byron-bay",
+    "address": "97 Dalley Street, Mullumbimby NSW 2482",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.clayorganicbeauty.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 6684 6532",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Shellac",
+        "amount": 20,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.clayorganicbeauty.com.au/manicures-pedicures-mullumbimby-day-spa",
+    "sourceUrls": [
+      "https://www.clayorganicbeauty.com.au/",
+      "https://www.instagram.com/clayorganicbeauty"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -28.553751,
+    "lng": 153.499466,
+    "facebook": "https://www.facebook.com/Clayorganicbeauty"
+  },
+  {
+    "id": "au-paradiso-skin-and-beauty-studio-byron-bay",
+    "name": "Paradiso Skin and Beauty Studio",
+    "area": "byron-bay",
+    "address": "14 Middleton Street, Byron Bay NSW 2481",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.paradisobeauty.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 6685 8005",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.paradisobeauty.com/",
+      "https://www.instagram.com/paradisobeautybyronbay"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -28.644249,
+    "lng": 153.61467,
+    "facebook": "https://www.facebook.com/paradisoskinandbeautystudiobyronbay"
+  }
+]

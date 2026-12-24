@@ -117,9 +117,16 @@ const WORDS_GB: Record<ServiceSlug, [string, string]> = {
   meikkaus: ["Book a make-up artist", "Bridal, party or occasion make-up, or a trial?"],
 };
 
+/** "in Sydney", but "on the Gold Coast" and "in the Sutherland Shire", as people there say. */
+export const enIn = (name: string) =>
+  /^((Gold|Sunshine|Central) Coast|Mornington Peninsula|Northern Beaches)/.test(name) ? `on the ${name}` : /^Sutherland Shire/.test(name) ? `in the ${name}` : `in ${name}`;
+
+/** English wording of the pages about Australia, which has nail salons only. */
+const NAILS_AU: [string, string] = ["Find a nail salon", "Shellac, SNS, BIAB, acrylics or a mani-pedi?"];
+
 /** `lead` is also the page's description on Google; `more` follows it on the page. */
-export function listingIntro(x: { kind: ServiceSlug; lang: Lang; place: string; city: string; name: string; fullName: string; total: number; gb?: boolean }): { lead: string; more: string } {
-  const [what, kinds] = x.gb && x.lang === "en" ? WORDS_GB[x.kind] : WORDS[x.kind][x.lang];
+export function listingIntro(x: { kind: ServiceSlug; lang: Lang; place: string; city: string; name: string; fullName: string; total: number; english?: "GB" | "AU" }): { lead: string; more: string } {
+  const [what, kinds] = x.lang === "en" && x.english === "GB" ? WORDS_GB[x.kind] : x.lang === "en" && x.english === "AU" && x.kind === "geelikynnet" ? NAILS_AU : WORDS[x.kind][x.lang];
   const n = x.total > 1 ? x.total : null;
   if (x.lang === "fi")
     return {
@@ -128,7 +135,7 @@ export function listingIntro(x: { kind: ServiceSlug; lang: Lang; place: string; 
     };
   if (x.lang === "en")
     return {
-      lead: `${what} in ${x.fullName}. Compare the prices and locations of ${n ? `${n} salons` : "salons"} and book a time that suits you.`,
+      lead: `${what} ${enIn(x.fullName)}. Compare the prices and locations of ${n ? `${n} salons` : "salons"} and book a time that suits you.`,
       more: `${kinds} See services and prices on each salon's page.`,
     };
   if (x.lang === "de")

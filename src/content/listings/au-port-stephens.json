@@ -1,0 +1,132 @@
+[
+  {
+    "id": "au-rainbow-nails-salamander-bay",
+    "name": "Rainbow Nails",
+    "area": "port-stephens",
+    "address": "Shop 47/2 Town Centre Circuit, Salamander Bay NSW 2317",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://rainbownails.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 4982 7801",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicures",
+        "amount": 20,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure – shellac",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac/gel on hands",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pedicures",
+        "amount": 25,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Spa pedicure – shellac",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://rainbownails.au/",
+    "sourceUrls": [
+      "https://rainbownails.au/",
+      "https://www.instagram.com/rainbownails_portstephens",
+      "https://www.tiktok.com/@rainbownails_au"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -32.734989,
+    "lng": 152.106857,
+    "facebook": "https://www.facebook.com/profile.php?id=61596735298521"
+  },
+  {
+    "id": "au-xquizit-nailspa-medowie",
+    "name": "Xquizit NailSpa",
+    "area": "port-stephens",
+    "address": "1 Cobalt Way, Medowie NSW 2318",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.thebeautykhaya.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 475 400 602",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thebeautykhaya.com.au/",
+      "https://www.instagram.com/beautykhaya"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -32.71603,
+    "lng": 151.868988,
+    "facebook": "https://www.facebook.com/xquizitnailspa"
+  },
+  {
+    "id": "au-studio-beauty-therapy-medowie",
+    "name": "Studio Beauty Therapy",
+    "area": "port-stephens",
+    "address": "48A Lisadell Road, Medowie NSW 2318",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://studiobeautytherapy.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 478 540 978",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicures",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.studiobeautytherapy.com/",
+    "sourceUrls": [
+      "https://www.studiobeautytherapy.com/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -32.749359,
+    "lng": 151.84433,
+    "facebook": "https://www.facebook.com/Studio-Beauty-Therapy-1996860027199762"
+  },
+  {
+    "id": "au-allure-beaute-salamander-bay",
+    "name": "Allure Beaute",
+    "area": "port-stephens",
+    "address": "267 Soldiers Point Road, Salamander Bay NSW 2317",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.allurebeaute.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 402 108 644",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://allurebeaute.com.au/",
+      "https://www.instagram.com/allure__beaute"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -32.722595,
+    "lng": 152.077606,
+    "facebook": "https://www.facebook.com/allurebeaute.com.au"
+  }
+]

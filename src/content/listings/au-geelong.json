@@ -1,0 +1,174 @@
+[
+  {
+    "id": "au-plush-nails-geelong-belmont",
+    "name": "Plush Nails Geelong",
+    "area": "geelong",
+    "address": "4/108 High Street, Belmont VIC 3216",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.plushnails.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 409 417 636",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Shellac toes",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.plushnails.com.au/price-menu.html",
+    "sourceUrls": [
+      "https://www.plushnails.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -38.17189,
+    "lng": 144.345581,
+    "facebook": "https://www.facebook.com/plushnailsaus"
+  },
+  {
+    "id": "au-vitality-laser-skin-clinic-leopold",
+    "name": "Vitality Laser & Skin Clinic",
+    "area": "geelong",
+    "address": "G057 Bellarine Highway, Leopold VIC 3224",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.vitalitylaserskin.com.au/",
+    "bookingUrl": "https://home.shortcutssoftware.com/vitalitylaserskinclinic",
+    "bookingPlatform": "other",
+    "phone": "+61 3 5250 1319",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "SPA MANICURE 45 minutes",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express pedicure 30 minutes",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac application 45 minutes",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://vitalitylaserskin.com.au/pages/nails",
+    "sourceUrls": [
+      "https://vitalitylaserskin.com.au/",
+      "https://www.instagram.com/vitalitylaserskin"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -38.185673,
+    "lng": 144.453629,
+    "facebook": "https://www.facebook.com/vitalitylaserskin",
+    "embed": true
+  },
+  {
+    "id": "au-colour-co-geelong",
+    "name": "Colour & Co",
+    "area": "geelong",
+    "address": "142 McKillop Street, Geelong VIC 3220",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.colourandco.net.au/",
+    "bookingUrl": "https://www.makeonlinebooking.com/location/65924/colour-co",
+    "bookingPlatform": "other",
+    "phone": "+61 3 5229 8129",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.colourandco.net.au/",
+      "https://www.instagram.com/colour_and_co"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -38.155666,
+    "lng": 144.365021,
+    "facebook": "https://www.facebook.com/colourandcogeelong",
+    "embed": true
+  },
+  {
+    "id": "au-lara-day-spa-laser-clinic-lara",
+    "name": "Lara Day Spa Laser Clinic",
+    "area": "geelong",
+    "address": "37 Patullos Road, Lara VIC 3212",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.laradayspa.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 400 016 866",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.laradayspa.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -38.021912,
+    "lng": 144.391373,
+    "facebook": "https://www.facebook.com/1380705342160128"
+  },
+  {
+    "id": "au-beauty-precision-leopold",
+    "name": "Beauty Precision",
+    "area": "geelong",
+    "address": "29 Ash Road, Leopold VIC 3224",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.blowtox.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 3 5250 5704",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Essential Manicure",
+        "amount": 63,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Manicure",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Luxe Spa Manicure",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express Pedicure",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express Shellac Pedicure",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.blowtox.com.au/beauty-treatments/",
+    "sourceUrls": [
+      "https://www.blowtox.com.au/",
+      "https://www.instagram.com/blowtoxskinclinic"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -38.193367,
+    "lng": 144.468231,
+    "facebook": "https://www.facebook.com/blowtoxskinclinic"
+  }
+]

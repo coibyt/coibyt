@@ -1,0 +1,97 @@
+[
+  {
+    "id": "au-figtree-dayspa-sawtell",
+    "name": "Figtree Dayspa",
+    "area": "coffs-harbour",
+    "address": "45-49 First Avenue, Sawtell NSW 2452",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.figtreedayspa.com.au/",
+    "bookingUrl": "https://phorest.com/book/salons/figtreedayspa",
+    "bookingPlatform": "phorest",
+    "phone": "+61 455 120 222",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Pure Fiji Sensory Pedicure Ritual 45 Minutes",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pure Fiji Sensory Manicure Ritual 45 Minutes",
+        "amount": 99,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.figtreedayspa.com.au/pedicure",
+    "sourceUrls": [
+      "https://www.figtreedayspa.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -30.369894,
+    "lng": 153.099625,
+    "facebook": "https://www.facebook.com/751654721540509",
+    "embed": true
+  },
+  {
+    "id": "au-kaboodle-body-beauty-sawtell",
+    "name": "Kaboodle Body Beauty",
+    "area": "coffs-harbour",
+    "address": "2/10 First Avenue, Sawtell NSW 2452",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.kaboodlebodybeauty.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 6658 5819",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kaboodlebodybeauty.com.au/",
+      "https://www.instagram.com/kaboodlebeauty"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -30.369576,
+    "lng": 153.100204,
+    "facebook": "https://www.facebook.com/kaboodlebodybeauty"
+  },
+  {
+    "id": "au-tranquility-beauty-massage-retreat-coffs-harbour",
+    "name": "Tranquility Beauty & Massage Retreat",
+    "area": "coffs-harbour",
+    "address": "Level 1, Bayside Spa Centre, Pacific Bay Resort, Resort Drive, Coffs Harbour NSW 2450",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.tranquilitysparetreat.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 6658 0588",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure · 45 mins",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Signature Pedicure · 1 hr",
+        "amount": 120,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://tranquilitysparetreat.com.au/our-treatments/",
+    "sourceUrls": [
+      "https://tranquilitysparetreat.com.au/",
+      "https://www.instagram.com/tranquility_beauty_n_massage"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -30.265968,
+    "lng": 153.135452,
+    "facebook": "https://www.facebook.com/tranquilitysparetreatpacificbayresortcoffsharbour"
+  }
+]

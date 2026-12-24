@@ -68,12 +68,14 @@ function directoryEntries(m: Market, path: string, priority: number, freq: Freq,
   const e = baseEntry(path, priority, freq, at);
   const country = countryOf(m);
   const extra = OWN_LANGUAGE[country];
-  const own = extra ?? (country === "FI" ? "fi" : country === "GB" ? "en" : "vi");
+  const own = extra ?? (country === "FI" ? "fi" : country === "GB" || country === "AU" ? "en" : "vi");
   const alternates = extra
     ? { languages: { ...e.alternates?.languages, [extra]: localizedUrl(extra, path) } }
     : country === "GB"
       ? { languages: { ...e.alternates?.languages, "en-GB": localizedUrl("en", path) } }
-      : e.alternates;
+      : country === "AU"
+        ? { languages: { ...e.alternates?.languages, "en-AU": localizedUrl("en", path) } }
+        : e.alternates;
   const locales = ownOnly ? [own] : [...new Set([own, "en", "vi"])];
   return locales.map((l) => ({ ...e, url: localizedUrl(l, path), alternates }));
 }

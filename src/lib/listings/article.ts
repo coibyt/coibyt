@@ -17,6 +17,7 @@ import {
   type Listing,
   type Market,
 } from "./index";
+import { enIn } from "./intro";
 
 export type ArticleSection = { id: string; title: string; paragraphs: string[]; list?: string[] };
 export type ArticleFaq = { q: string; a: string };
@@ -233,8 +234,8 @@ const en: Writer = (c, id) => {
     title: `About ${c.name}`,
     paragraphs: [
       pick(id, 1, [
-        `**${c.name}** offers ${join(lower, "en")} in ${c.where}. You'll find it at ${c.address}.`,
-        `Looking for ${c.main} in ${c.where}? **${c.name}** at ${c.address} is one of the places with public information.`,
+        `**${c.name}** offers ${join(lower, "en")} ${enIn(c.where)}. You'll find it at ${c.address}.`,
+        `Looking for ${c.main} ${enIn(c.where)}? **${c.name}** at ${c.address} is one of the places with public information.`,
         `**${c.name}** is at ${c.address} (${c.where}) and offers ${join(lower, "en")}.`,
       ]),
       `This page brings together what the salon has published itself${known.length ? `: its ${join(known, "en")}` : ""}${c.priceLines.length ? ", its prices" : ""}, its place on the map and visitors' reviews. ${c.openData ? "Some details come from Overture Maps open data." : `VaraaAi checked the details on ${c.checked}.`} VaraaAi charges customers nothing: you book directly with the salon.`,
@@ -246,8 +247,8 @@ const en: Writer = (c, id) => {
     paragraphs: [
       `According to its own pages, ${c.name} offers ${join(c.links, "en")}.`,
       c.sameArea > 0
-        ? `VaraaAi's directory lists ${c.sameArea} other ${c.main} places in ${c.area} and ${c.sameCity} across ${c.city}. Compare prices and locations on [${c.main} in ${c.area}](${c.areaLink}).`
-        : `It's one of few ${c.main} places in ${c.area} in the directory. See more [${c.main} in ${c.city}](${c.cityLink}).`,
+        ? `VaraaAi's directory lists ${c.sameArea} other ${c.main} places ${enIn(c.area)} and ${c.sameCity} across ${c.city}. Compare prices and locations on [${c.main} ${enIn(c.area)}](${c.areaLink}).`
+        : `It's one of few ${c.main} places ${enIn(c.area)} in the directory. See more [${c.main} ${enIn(c.city)}](${c.cityLink}).`,
     ],
   });
   s.push({

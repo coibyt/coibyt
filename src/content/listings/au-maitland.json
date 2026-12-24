@@ -1,0 +1,128 @@
+[
+  {
+    "id": "au-catalyst-skin-body-east-maitland",
+    "name": "Catalyst Skin & Body",
+    "area": "maitland",
+    "address": "105b Melbourne Street, East Maitland NSW 2323",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.catalystskin.com.au/",
+    "bookingUrl": "https://bookings.gettimely.com/catalystskinbody1/bb/book",
+    "bookingPlatform": "timely",
+    "phone": "+61 494 186 150",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Pedi-To-Go (30 Minutes)",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Geleration Pedicure",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pedi Peel",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://catalystskin.com.au/pedicures/",
+    "sourceUrls": [
+      "https://catalystskin.com.au/",
+      "https://www.instagram.com/catalystskinbody"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -32.746796,
+    "lng": 151.581192,
+    "facebook": "https://www.facebook.com/catalystskinbody1",
+    "embed": true
+  },
+  {
+    "id": "au-adnama-beauty-lorn",
+    "name": "Adnama Beauty",
+    "area": "maitland",
+    "address": "9 Belmore Road, Lorn NSW 2320",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.adnama.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 4934 7171",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://adnama.com.au/",
+      "https://www.instagram.com/adnamabeautysalon"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -32.728825,
+    "lng": 151.556885,
+    "facebook": "https://www.facebook.com/adnamabeauty"
+  },
+  {
+    "id": "au-beyond-tranquility-maitland",
+    "name": "Beyond Tranquility",
+    "area": "maitland",
+    "address": "Shop 1/57 Maize Street, Maitland NSW 2323",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.beyondtranquility.net/",
+    "bookingUrl": "https://www.fresha.com/book-now/beyond-tranquility-xlo27t35/all-offer?share=true&pId=2704051",
+    "bookingPlatform": "fresha",
+    "phone": "+61 2 4936 6339",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Biab gel / Builder gel",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beyondtranquility.net/services",
+    "sourceUrls": [
+      "https://www.beyondtranquility.net/",
+      "https://www.instagram.com/beyond_tranquility"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -32.7435,
+    "lng": 151.604019,
+    "facebook": "https://www.facebook.com/Beyond-Tranquility-Beauty-Remedial-Massage-Therapy-194995363961960",
+    "embed": false
+  },
+  {
+    "id": "au-bliss-beauty-skincare-body-treatments-chisholm",
+    "name": "Bliss Beauty Skincare & Body Treatments",
+    "area": "maitland",
+    "address": "26 Emperor Parade, Chisholm NSW 2322",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.blissbeauty.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 414 850 936",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.blissbeauty.com.au/",
+      "https://www.instagram.com/blissbeautyskinbody"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -32.753403,
+    "lng": 151.630676,
+    "facebook": "https://www.facebook.com/blissbeautymassagechisholm"
+  }
+]

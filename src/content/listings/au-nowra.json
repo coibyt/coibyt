@@ -1,0 +1,104 @@
+[
+  {
+    "id": "au-beauty-indulgence-day-spa-milton",
+    "name": "Beauty Indulgence Day Spa Milton",
+    "area": "nowra",
+    "address": "29 Church Street, Milton NSW 2538",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.beautyindulgence.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 4455 1192",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Indulgence manicure 40 min",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautyindulgence.com.au/hands-and-feet/",
+    "sourceUrls": [
+      "https://www.beautyindulgence.com.au/",
+      "https://www.instagram.com/beautyindulgencemilton"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -35.316017,
+    "lng": 150.437454,
+    "facebook": "https://www.facebook.com/beautyindulgencemilton"
+  },
+  {
+    "id": "au-st-georges-basin-hair-and-beauty-st-georges-basin",
+    "name": "St Georges Basin Hair and Beauty",
+    "area": "nowra",
+    "address": "2/136 Island Point Road, St Georges Basin NSW 2540",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.sgbhairandbeauty.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 4443 6111",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Express Manicure",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Full Set",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.sgbhairandbeauty.com.au/beauty-services",
+    "sourceUrls": [
+      "https://www.sgbhairandbeauty.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -35.089966,
+    "lng": 150.599121,
+    "facebook": "https://www.facebook.com/232474030289272"
+  },
+  {
+    "id": "au-smiling-on-the-inside-milton",
+    "name": "Smiling on the Inside",
+    "area": "nowra",
+    "address": "91 Princes Highway, Milton NSW 2538",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.smilingontheinside.net.au/",
+    "bookingUrl": "https://bookings.gettimely.com/smilingontheinside/bb/book?location=167988",
+    "bookingPlatform": "timely",
+    "phone": "+61 476 503 887",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Nail Full Set",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Nail Overlay",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.smilingontheinside.net.au/treatments",
+    "sourceUrls": [
+      "https://www.smilingontheinside.net.au/",
+      "https://www.instagram.com/KeepSmilingInside"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -35.317123,
+    "lng": 150.436584,
+    "facebook": "https://www.facebook.com/1188143331262217",
+    "embed": true
+  }
+]

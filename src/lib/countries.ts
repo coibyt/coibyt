@@ -188,6 +188,21 @@ export function timezoneForCountry(code: string): string | undefined {
   return COUNTRIES.find((c) => c.code === code)?.timezone;
 }
 
+// Australia has five times on a summer day, so a salon's town decides there. The
+// biggest towns by name, any other by the state when the owner wrote it ("Broome WA").
+const AU_ZONES: [string, RegExp][] = [
+  ["Australia/Perth", /\b(perth|fremantle|joondalup|rockingham|mandurah|bunbury|busselton|geraldton|albany|kalgoorlie|broome|karratha|wa|western australia)\b/i],
+  ["Australia/Adelaide", /\b(adelaide|glenelg|mount gambier|whyalla|port augusta|port lincoln|murray bridge|sa|south australia)\b/i],
+  ["Australia/Darwin", /\b(darwin|palmerston|alice springs|katherine|nt|northern territory)\b/i],
+  ["Australia/Brisbane", /\b(brisbane|gold coast|surfers paradise|southport|sunshine coast|noosa|maroochydore|caloundra|logan|ipswich|redcliffe|caboolture|toowoomba|cairns|townsville|mackay|rockhampton|bundaberg|hervey bay|gladstone|qld|queensland)\b/i],
+  ["Australia/Hobart", /\b(hobart|launceston|devonport|burnie|tas|tasmania)\b/i],
+];
+/** The time zone of a new salon: its country's, and in Australia its town's. */
+export function timezoneForSalon(country: string, city: string | null | undefined): string | undefined {
+  const au = country === "AU" && city ? AU_ZONES.find(([, towns]) => towns.test(city)) : undefined;
+  return au?.[0] ?? timezoneForCountry(country);
+}
+
 // The one VaraaAi-supported language (see src/i18n/routing.ts) each country
 // is mapped to for customer-facing transactional emails — e.g. a salon that
 // picked Finland has its customers emailed in Finnish, regardless of each

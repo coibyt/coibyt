@@ -1,0 +1,443 @@
+[
+  {
+    "id": "au-varnish-studio-noosaville",
+    "name": "Varnish Studio",
+    "area": "sunshine-coast",
+    "address": "199 Gympie Terrace, Noosaville QLD 4566",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.varnishstudio.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 403 201 022",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.varnishstudio.com.au/",
+      "https://www.instagram.com/varnish.studio.noosa"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -26.398396,
+    "lng": 153.061813,
+    "facebook": "https://www.facebook.com/varnishnailstudionoosa"
+  },
+  {
+    "id": "au-top-spa-nail-studio-maroochydore",
+    "name": "Top Spa & Nail Studio",
+    "area": "sunshine-coast",
+    "address": "Shop 411/412 Plaza Parade, Maroochydore QLD 4558",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.topspanailssunshineplaza.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 7 5443 8010",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel overlay",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel fullset",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full set of gel X extension",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Biab on real nails",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.topspanailssunshineplaza.com/price-list",
+    "sourceUrls": [
+      "https://www.topspanailssunshineplaza.com/",
+      "https://www.instagram.com/vita_nails_beauty"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -26.656094,
+    "lng": 153.086884,
+    "facebook": "https://www.facebook.com/pages/category/Nail-Salon/Vita-Nails-Beauty-249955528908873"
+  },
+  {
+    "id": "au-sunshine-nails-studio-buddina",
+    "name": "Sunshine Nails Studio",
+    "area": "sunshine-coast",
+    "address": "Kawana Shoppingworld, Shop 522A/119 Point Cartwright Drive, Buddina QLD 4575",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.sunshinenails.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 7 5477 6268",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sunshinenails.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -26.703293,
+    "lng": 153.13208,
+    "facebook": "https://www.facebook.com/1889554224491017"
+  },
+  {
+    "id": "au-nails-tanning-beauty-noosa-noosaville",
+    "name": "Nails Tanning Beauty, Noosa",
+    "area": "sunshine-coast",
+    "address": "6 Taine Street, Noosaville QLD 4566",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailstanningbeautynoosa.au/",
+    "bookingUrl": "https://squareup.com/appointments/book/LQBPA90BKH86M",
+    "bookingPlatform": "square",
+    "phone": "+61 435 466 349",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Shellac basic (no strengthening coat)",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder in a bottle",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.nailstanningbeautynoosa.au/services.html",
+    "sourceUrls": [
+      "https://www.nailstanningbeautynoosa.au/",
+      "https://www.instagram.com/nailstanningbeautynoosa"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -26.406321,
+    "lng": 153.073334,
+    "facebook": "https://www.facebook.com/nailstanningbeautyhowick",
+    "embed": true
+  },
+  {
+    "id": "au-lush-nails-lashes-landsborough",
+    "name": "Lush Nails & Lashes",
+    "area": "sunshine-coast",
+    "address": "1 Maleny Street, Landsborough QLD 4550",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.thelushspa.com.au/",
+    "bookingUrl": "https://bookings.gettimely.com/lushnailslashs/book",
+    "bookingPlatform": "timely",
+    "phone": "+61 7 5494 1523",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Basic full set",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express Pedicure",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thelushspa.com.au/services",
+    "sourceUrls": [
+      "https://www.thelushspa.com.au/",
+      "https://www.instagram.com/lushnailslashes______"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -26.808931,
+    "lng": 152.96489,
+    "facebook": "https://www.facebook.com/Lush-Nails-Lashes-2277216935858233",
+    "embed": true
+  },
+  {
+    "id": "au-beauty-on-beach-coolum-sunshine-coast",
+    "name": "Beauty On Beach Coolum",
+    "area": "sunshine-coast",
+    "address": "5 Beach Road, Sunshine Coast QLD 4573",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.beautyonbeach.com.au/",
+    "bookingUrl": "https://l.fresha.com/1ksbffgf9",
+    "bookingPlatform": "fresha",
+    "phone": "+61 423 049 480",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautyonbeach.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -26.531874,
+    "lng": 153.091721,
+    "facebook": "https://www.facebook.com/717083588482258",
+    "embed": false
+  },
+  {
+    "id": "au-silk-nails-little-mountain",
+    "name": "Silk Nails",
+    "area": "sunshine-coast",
+    "address": "4 Wattlefield Road, Little Mountain QLD 4551",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.silknails.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 466 374 050",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full set of soft gel nail extensions",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.silknails.com.au/services",
+    "sourceUrls": [
+      "https://www.silknails.com.au/",
+      "https://www.instagram.com/silk_nails1"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -26.776886,
+    "lng": 153.105347,
+    "facebook": "https://www.facebook.com/Silk-Nails-401949763258531"
+  },
+  {
+    "id": "au-sensara-beauty-and-skin-coolum-beach",
+    "name": "SenSara Beauty and Skin",
+    "area": "sunshine-coast",
+    "address": "2/3 Birtwill Street, Coolum Beach QLD 4573",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.sensara.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 419 593 338",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure 30 mins",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pedicure 30 mins",
+        "amount": 47,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express Manicure 30 mins",
+        "amount": 53,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Standard Pedicure 45 mins",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Polish 15 mins",
+        "amount": 27,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://sensara.com.au/beauty-services/",
+    "sourceUrls": [
+      "https://sensara.com.au/",
+      "https://www.instagram.com/sensarabeauty"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -26.527302,
+    "lng": 153.090103,
+    "facebook": "https://www.facebook.com/SenSaraBeauty"
+  },
+  {
+    "id": "au-beauty-at-jessicas-sunshine-coast",
+    "name": "Beauty at Jessica's",
+    "area": "sunshine-coast",
+    "address": "5/27 Bulcock Street, Sunshine Coast QLD 4551",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.beautyatjessicas.com/",
+    "bookingUrl": "https://bookings.gettimely.com/beautyatjessicas/bb/book",
+    "bookingPlatform": "timely",
+    "phone": "+61 7 5491 8566",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Basic Manicure",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Spa Pedicure",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Ultimate Heavenly Pedicure",
+        "amount": 102,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautyatjessicas.com/hands-and-feet",
+    "sourceUrls": [
+      "https://www.beautyatjessicas.com/",
+      "https://www.instagram.com/beautyatjessicas"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -26.804382,
+    "lng": 153.133865,
+    "facebook": "https://www.facebook.com/Beauty-At-Jessicas-164172336931653",
+    "embed": true
+  },
+  {
+    "id": "au-noosa-body-and-skin-care-noosa-heads",
+    "name": "Noosa Body and Skin Care",
+    "area": "sunshine-coast",
+    "address": "6a/1 Arcadia Street, Noosa Heads QLD 4567",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.noosabodyandskincare.com.au/",
+    "bookingUrl": "https://phorest.com/book/salons/noosabodyandskincare",
+    "bookingPlatform": "phorest",
+    "phone": "+61 7 5447 4242",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Island Spa pedicure 90 mins",
+        "amount": 150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.noosabodyandskincare.com.au/services",
+    "sourceUrls": [
+      "https://www.noosabodyandskincare.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -26.397409,
+    "lng": 153.09021,
+    "facebook": "https://www.facebook.com/Noosabeautysalon",
+    "embed": true
+  },
+  {
+    "id": "au-sacred-body-noosa-noosaville",
+    "name": "Sacred Body Noosa",
+    "area": "sunshine-coast",
+    "address": "179 Weyba Road, Noosaville QLD 4566",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.sacredbody.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 7 5412 2790",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sacredbody.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -26.404373,
+    "lng": 153.075821,
+    "facebook": "https://www.facebook.com/189301347771122"
+  },
+  {
+    "id": "au-the-heart-of-beauty-peregian-beach",
+    "name": "The Heart of Beauty",
+    "area": "sunshine-coast",
+    "address": "7/8 Grebe Street, Peregian Beach QLD 4573",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.theheartofbeauty.com.au",
+    "bookingUrl": "https://apps.kitomba.com/bookings/theheartofbeautychain",
+    "bookingPlatform": "kitomba",
+    "phone": "+61 7 5448 1874",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pedicure",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.theheartofbeauty.com.au/treatments-list/",
+    "sourceUrls": [
+      "https://www.theheartofbeauty.com.au/",
+      "https://www.instagram.com/theheartofbeauty_"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -26.481535,
+    "lng": 153.096054,
+    "facebook": "https://www.facebook.com/TheHeartOfBeauty",
+    "embed": true
+  },
+  {
+    "id": "au-hoi-polloi-beauty-centre-mooloolaba",
+    "name": "Hoi Polloi Beauty Centre",
+    "area": "sunshine-coast",
+    "address": "2/26 River Esplanade, Mooloolaba QLD 4557",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://hoipolloibeautyclinic.com.au/",
+    "bookingUrl": "https://www.fresha.com/a/hoi-polloi-beauty-center-mooloolaba-26-river-esplanade-plh0flsn/booking?menu=true&pId=256341",
+    "bookingPlatform": "fresha",
+    "phone": "+61 7 5444 6233",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hoipolloibeautyclinic.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -26.683565,
+    "lng": 153.119217,
+    "facebook": "https://www.facebook.com/joSpice23",
+    "embed": false
+  }
+]

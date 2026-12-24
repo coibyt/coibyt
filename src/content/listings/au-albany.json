@@ -1,0 +1,90 @@
+[
+  {
+    "id": "au-lux-nails-albany",
+    "name": "LUX NAILS Albany",
+    "area": "albany",
+    "address": "38 Albany Highway, Albany WA 6330",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://luxnailsalbany.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 8 9844 1327",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full Set Nails Dipping",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Nail Shellac colour",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://luxnailsalbany.com.au/prices/",
+    "sourceUrls": [
+      "https://luxnailsalbany.com.au/",
+      "https://www.instagram.com/luxnailsalbany"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -35.01955,
+    "lng": 117.882668,
+    "facebook": "https://www.facebook.com/LUXNAILSALBANY"
+  },
+  {
+    "id": "au-glow-experience-albany",
+    "name": "Glow Experience",
+    "area": "albany",
+    "address": "366 Middleton Road, Albany WA 6330",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.glowexperience.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 8 9847 4410",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Pampering pedicure (60 mins)",
+        "amount": 89,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.glowexperience.com/rates-and-services",
+    "sourceUrls": [
+      "https://www.glowexperience.com/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -35.020618,
+    "lng": 117.884003,
+    "facebook": "https://www.facebook.com/64276363837"
+  },
+  {
+    "id": "au-ti-amo-spa-and-beauty-albany",
+    "name": "Ti Amo Spa and Beauty",
+    "area": "albany",
+    "address": "69/69 Lockyer Avenue, Albany WA 6330",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://tiamospaandbeauty.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 477 442 338",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://tiamospaandbeauty.com.au/",
+      "https://www.instagram.com/tiamospaandbeauty"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -35.018623,
+    "lng": 117.88369,
+    "facebook": "https://www.facebook.com/tiamospaandbeauty"
+  }
+]

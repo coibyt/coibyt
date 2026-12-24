@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { z } from "zod";
 import { requireOwnerOnly } from "@/lib/current-business";
 import { prisma } from "@/lib/prisma";
-import { timezoneForCountry } from "@/lib/countries";
+import { timezoneForSalon } from "@/lib/countries";
 import { checkAndAwardReferralBonus } from "@/lib/vara-points";
 
 const profileSchema = z.object({
@@ -38,7 +38,7 @@ export async function PUT(req: Request) {
         lat: data.lat,
         lng: data.lng,
         country: data.country,
-        timezone: timezoneForCountry(data.country) ?? undefined,
+        timezone: timezoneForSalon(data.country, data.city) ?? undefined,
       },
     }),
     prisma.businessCategory.deleteMany({ where: { businessId } }),

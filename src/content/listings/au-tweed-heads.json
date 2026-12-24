@@ -1,0 +1,175 @@
+[
+  {
+    "id": "au-kingscliff-beauty-and-massage-kingscliff",
+    "name": "Kingscliff Beauty and Massage",
+    "area": "tweed-heads",
+    "address": "60 Marine Parade, Kingscliff NSW 2487",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.kingscliffbeautyandmassage.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 6674 5969",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kingscliffbeautyandmassage.com.au/",
+      "https://www.instagram.com/kingscliffbeautyandmassage"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -28.256798,
+    "lng": 153.578705,
+    "facebook": "https://www.facebook.com/kingscliffmassageandbeauty"
+  },
+  {
+    "id": "au-exhale-at-salt-beauty-and-massage-studio-kingscliff",
+    "name": "Exhale at Salt Beauty and Massage Studio",
+    "area": "tweed-heads",
+    "address": "Unit 18/1-25 Bells Boulevard, Kingscliff NSW 2487",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.exhaleatsalt.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 490 366 144",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Exhale Sole Indulgence Pedicure 60 min",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Sole Express Pedicure 30 min",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express Hand Therapy Manicure 30 min",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://exhaleatsalt.com/hands-and-feet",
+    "sourceUrls": [
+      "https://exhaleatsalt.com/",
+      "https://www.instagram.com/exhaleatsalt"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -28.277302,
+    "lng": 153.577087,
+    "facebook": "https://www.facebook.com/exhaleatsalt"
+  },
+  {
+    "id": "au-essenza-skin-and-beauty-murwillumbah",
+    "name": "Essenza Skin and Beauty",
+    "area": "tweed-heads",
+    "address": "41-45 Murwillumbah Street, Murwillumbah NSW 2484",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.essenzaskinbeauty.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 432 513 203",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://essenzaskinbeauty.com.au/",
+      "https://www.instagram.com/essenzaskinbeauty"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -28.326527,
+    "lng": 153.398132,
+    "facebook": "https://www.facebook.com/essenzaskinbeauty"
+  },
+  {
+    "id": "au-azure-skin-and-beauty-terranora",
+    "name": "Azure Skin And Beauty",
+    "area": "tweed-heads",
+    "address": "2-14 Henry Lawson Drive, Terranora NSW 2486",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.azureskinandbeauty.com.au/",
+    "bookingUrl": "https://www.fresha.com/providers/azure-skin-and-beauty-ynm6x3vn?pId=192632",
+    "bookingPlatform": "fresha",
+    "phone": "+61 410 383 329",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Express Manicure or Pedicure",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish Manicure or Pedicure",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://azureskinandbeauty.com.au/treatments",
+    "sourceUrls": [
+      "https://azureskinandbeauty.com.au/",
+      "https://www.instagram.com/azureskinandbeauty_official"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -28.239861,
+    "lng": 153.501389,
+    "facebook": "https://www.facebook.com/azureskinandbeauty",
+    "embed": false
+  },
+  {
+    "id": "au-skin-health-studio-cabarita-beach",
+    "name": "Skin Health Studio",
+    "area": "tweed-heads",
+    "address": "Unit 2/49 Tweed Coast Road, Cabarita Beach NSW 2488",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.skinhealthstudio.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 6676 1667",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Express Manicure",
+        "amount": 65,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Signature Manicure",
+        "amount": 95,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express Pedicure",
+        "amount": 70,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Signature Pedicure",
+        "amount": 110,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.skinhealthstudio.com.au/menu",
+    "sourceUrls": [
+      "https://www.skinhealthstudio.com.au/",
+      "https://www.instagram.com/theskinhealthstudio"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -28.332218,
+    "lng": 153.569336,
+    "facebook": "https://www.facebook.com/101056597997247"
+  }
+]

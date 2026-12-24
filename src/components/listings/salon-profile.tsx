@@ -70,7 +70,7 @@ const APPROX = {
 
 export type ProfileParams = Promise<{ locale: string; id: string }>;
 
-/** Owners in Germany, Poland, the Czech Republic and the UK can ask for changes or removal without an account. */
+/** Owners in Germany, Poland, the Czech Republic, the UK and Australia can ask for changes or removal without an account. */
 const CHANGE: Record<Lang, string> = {
   vi: "Yêu cầu sửa hoặc xóa thông tin của tiệm",
   en: "Ask us to change or remove this information",
@@ -384,7 +384,7 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
           >
             {s.claimCta} →
           </TrackLink>
-          {(countryOf(m) === "DE" || countryOf(m) === "PL" || countryOf(m) === "CZ" || countryOf(m) === "GB") && (
+          {(countryOf(m) === "DE" || countryOf(m) === "PL" || countryOf(m) === "CZ" || countryOf(m) === "GB" || countryOf(m) === "AU") && (
             <p className="mt-4 text-sm">
               <Link href="/support" className="text-primary-100 underline underline-offset-4 hover:text-white">
                 {CHANGE[lang]}

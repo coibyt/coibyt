@@ -5,10 +5,23 @@ import { CONTRACT_TEXT, FORMS_PATHS, TRADES, TRADE_TEXT, contractPath } from "@/
 import { count, loadPlaces } from "@/lib/restaurants/data";
 import { COUNTRIES, cityName } from "@/lib/restaurants/names";
 import { BASE as FOOD_PATH, BUFFET, hasBuffet } from "@/lib/restaurants/types";
+import { MARKETS, countryOf, pagePath, serviceSlugs, type Country } from "@/lib/listings";
+import { COUNTRY_NAME } from "@/lib/listings/regions";
 import { wikiLlmsLines } from "@/lib/wiki/sitemap";
 
 // Lists the live salons, so it is built per request (and cached for an hour).
 export const dynamic = "force-dynamic";
+
+/** The salon directory: one line per country, with its biggest cities. */
+function directoryLines(): string[] {
+  const all = Object.values(MARKETS);
+  return [...new Set(all.map(countryOf))].map((c: Country) => {
+    const cities = all.filter((m) => countryOf(m) === c).sort((a, b) => b.listings.length - a.listings.length);
+    const links = cities.slice(0, 8).map((m) => `[${m.placeNames[m.city].en}](${SITE}/en${pagePath(m, serviceSlugs(m)[0], m.city)})`);
+    const kind = c === "AU" ? "nail salons" : "beauty salons";
+    return `- ${COUNTRY_NAME[c].en}: ${cities.reduce((n, m) => n + m.listings.length, 0)} ${kind} in ${cities.length} cities: ${links.join(", ")}`;
+  });
+}
 
 /** /llms.txt — a short plain-text guide to VaraaAi for AI assistants
  * (llmstxt.org): what the site is, who it is for, and the pages worth reading. */
@@ -39,6 +52,10 @@ export async function GET() {
     `- [Search salons](${SITE}/en/search): filter by category (nails, hair, lashes and brows, spa and massage, skincare, makeup, wellness) and city`,
     `- [All salons, services and cities](${SITE}/en/directory)`,
     `- [VaraaAi app](${SITE}/en/app): install on iPhone or Android`,
+    "",
+    "## Salon directory",
+    "Salons by city with address, services, prices and booking link. Details come from the salons' own websites and Overture Maps open data; prices are the salons' own, in local currency, with the date they were checked.",
+    ...directoryLines(),
     "",
     "## Asian restaurants in Finland",
     `- [Asian restaurants in Finland](${SITE}/en${FOOD_PATH}): ${food.length} restaurants with address, opening hours, dishes, prices, lunch buffet, owner and branches where the restaurant publishes them. Data from OpenStreetMap and the restaurants' own websites; each page says when it was checked`,

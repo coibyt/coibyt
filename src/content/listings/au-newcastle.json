@@ -1,0 +1,353 @@
+[
+  {
+    "id": "au-star-nails-and-beauty-charlestown",
+    "name": "Star Nails and Beauty",
+    "area": "newcastle",
+    "address": "Charlestown Square, 8007/30 Pearson Street, Charlestown NSW 2290",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://starnailsbeautycharlestown.com/",
+    "bookingUrl": "https://starnailsbeautycharlestown.setmore.com/",
+    "bookingPlatform": "setmore",
+    "phone": "+61 449 656 666",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full set Builder gel",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder gel overlay natural nails",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://starnailsbeautycharlestown.com/",
+    "sourceUrls": [
+      "https://starnailsbeautycharlestown.com/",
+      "https://www.instagram.com/starnailscharlestown"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -32.963707,
+    "lng": 151.693909,
+    "facebook": "https://www.facebook.com/starnailscharlestown",
+    "embed": true
+  },
+  {
+    "id": "au-salon-ten-skin-body-beauty-salon-mount-hutton",
+    "name": "Salon Ten Skin Body & Beauty Salon: Mount Hutton",
+    "area": "newcastle",
+    "address": "Shop 5/7 Wilsons Road, Mount Hutton NSW 2290",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.salonten.com.au",
+    "bookingUrl": "https://apps.kitomba.com/bookings/salonten",
+    "bookingPlatform": "kitomba",
+    "phone": "+61 2 4953 0626",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Pedicures",
+        "amount": 89,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Pedicure",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Polish Pedicure",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://www.salonten.com.au/pedicures.html",
+    "sourceUrls": [
+      "http://www.salonten.com.au"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -32.982834,
+    "lng": 151.669296,
+    "facebook": "https://www.facebook.com/salontenskinbodyandbeauty",
+    "embed": true
+  },
+  {
+    "id": "au-lets-face-it-skin-and-laser-clinic-charlestown",
+    "name": "Lets Face It Skin and Laser Clinic",
+    "area": "newcastle",
+    "address": "Shop/3A Hilltop Plaza Mall, Charlestown NSW 2290",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.letsfaceitcharlestown.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 4942 4123",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pedicure",
+        "amount": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.letsfaceitcharlestown.com.au/beauty-treatment/manicures-pedicures",
+    "sourceUrls": [
+      "https://www.letsfaceitcharlestown.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -32.961849,
+    "lng": 151.695541,
+    "facebook": "https://www.facebook.com/letsfaceitskinandlaserclinic"
+  },
+  {
+    "id": "au-skindeep-skin-beauty-specialist-morisset",
+    "name": "SkinDeep - Skin & Beauty Specialist",
+    "area": "newcastle",
+    "address": "Unit 2/76 Macquarie Street, Morisset NSW 2264",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.skindeepbeauty.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 4973 4172",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://skindeepbeauty.com.au/",
+      "https://www.instagram.com/skindeepbeautyspecialist"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.1078,
+    "lng": 151.493347,
+    "facebook": "https://www.facebook.com/skindeepbeautyspecialist"
+  },
+  {
+    "id": "au-bliss-beauty-body-new-lambton",
+    "name": "Bliss Beauty & Body",
+    "area": "newcastle",
+    "address": "58 Regent Street, New Lambton NSW 2305",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.blissbeautyandbody.com.au",
+    "bookingUrl": "https://phorest.com/book/salons/blissbeautyandbody",
+    "bookingPlatform": "phorest",
+    "phone": "+61 2 4957 2308",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "BIAB Natural Nail Application",
+        "amount": 115,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pedicure",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.blissbeautyandbody.com.au/hands-feet/",
+    "sourceUrls": [
+      "https://www.blissbeautyandbody.com.au/",
+      "https://www.instagram.com/blissbeautyandbody"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -32.923325,
+    "lng": 151.713211,
+    "facebook": "https://www.facebook.com/blissbeautyandbody.com.au",
+    "embed": true
+  },
+  {
+    "id": "au-ella-bache-charlestown",
+    "name": "Ella Bache Charlestown",
+    "area": "newcastle",
+    "address": "Level 2, Charlestown Square, 30 Pearson Street, Charlestown NSW 2290",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://charlestown.ellabache.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 4943 6677",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ellabache.com.au/pages/charlestown"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -32.963249,
+    "lng": 151.693771,
+    "facebook": "https://www.facebook.com/341511159273634"
+  },
+  {
+    "id": "au-beauty-plus-on-main-cardiff",
+    "name": "Beauty Plus on Main",
+    "area": "newcastle",
+    "address": "278 Main Road, Cardiff NSW 2285",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.beautyplusonmain.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 4954 8773",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pedicure",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Manicure",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Pedicure",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Clear Gel Overlay",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautyplusonmain.com.au/services",
+    "sourceUrls": [
+      "https://www.beautyplusonmain.com.au/",
+      "https://www.instagram.com/beautyplusonmain"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -32.939911,
+    "lng": 151.659958,
+    "facebook": "https://www.facebook.com/beautyplusonmain"
+  },
+  {
+    "id": "au-sienna-rae-skin-spa-wallsend",
+    "name": "Sienna Rae Skin Spa",
+    "area": "newcastle",
+    "address": "101 Nelson Street, Wallsend NSW 2287",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.siennarae.com.au",
+    "bookingUrl": "https://apps.kitomba.com/bookings/siennarae",
+    "bookingPlatform": "kitomba",
+    "phone": "+61 2 4955 5800",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.siennarae.com.au/",
+      "https://www.instagram.com/siennaraeskinandbody"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -32.900982,
+    "lng": 151.669174,
+    "facebook": "https://www.facebook.com/siennaraeskinandbody",
+    "embed": true
+  },
+  {
+    "id": "au-sensational-skin-care-merewether",
+    "name": "Sensational Skin Care",
+    "area": "newcastle",
+    "address": "52 Railway Street, Merewether NSW 2291",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.sensationalskincare.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 4963 1144",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sensationalskincare.com.au/",
+      "https://www.instagram.com/sensationalskincare"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -32.938633,
+    "lng": 151.75058,
+    "facebook": "https://www.facebook.com/SensationalSkinCare2291"
+  },
+  {
+    "id": "au-the-beauty-bar-cooks-hill",
+    "name": "The Beauty Bar",
+    "area": "newcastle",
+    "address": "Unit 2/91 Darby Street, Cooks Hill NSW 2300",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://thebeautybar.com.au/",
+    "bookingUrl": "https://phorest.com/book/salons/thebeautybarbyalexandramontfor",
+    "bookingPlatform": "phorest",
+    "phone": "+61 411 577 869",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.thebeautybar.com.au/",
+      "https://www.instagram.com/thebeautybar_newcastle"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -32.930668,
+    "lng": 151.772552,
+    "facebook": "https://www.facebook.com/thebeautybarbyalexandramontford",
+    "embed": true
+  },
+  {
+    "id": "au-lilly-victoria-beauty-indulgence-georgetown",
+    "name": "Lilly Victoria Beauty Indulgence",
+    "area": "newcastle",
+    "address": "47 Georgetown Road, Georgetown NSW 2298",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://lillyvictoria.com/",
+    "bookingUrl": "https://bookings.gettimely.com/lillyvictoria1/bb/book?location=126895",
+    "bookingPlatform": "timely",
+    "phone": "+61 2 4048 4035",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lillyvictoria.com/",
+      "https://www.instagram.com/lillyvictoria.beauty"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -32.908447,
+    "lng": 151.729874,
+    "facebook": "https://www.facebook.com/beautylillyvictoria",
+    "embed": true
+  }
+]

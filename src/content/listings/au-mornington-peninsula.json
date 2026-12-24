@@ -1,0 +1,165 @@
+[
+  {
+    "id": "au-ruby-nail-and-spa-mccrae",
+    "name": "Ruby Nail and Spa",
+    "area": "mornington-peninsula",
+    "address": "4/739 Point Nepean Road, McCrae VIC 3938",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://rubynailandspa.wixsite.com/rubynailandspa",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 3 5986 6051",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel overlay",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://rubynailandspa.wixsite.com/rubynailandspa/treatments",
+    "sourceUrls": [
+      "https://rubynailandspa.wixsite.com/rubynailandspa"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -38.351238,
+    "lng": 144.922531,
+    "facebook": "https://www.facebook.com/170883603743990"
+  },
+  {
+    "id": "au-akuna-skin-body-rye",
+    "name": "Akuna Skin & Body",
+    "area": "mornington-peninsula",
+    "address": "2385 Point Nepean Road, Rye VIC 3941",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.akunaskinandbody.com",
+    "bookingUrl": "https://www.kitomba.com/bookings/akuna",
+    "bookingPlatform": "kitomba",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.akunaskinandbody.com/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -38.370529,
+    "lng": 144.822327,
+    "facebook": "https://www.facebook.com/205173719563366",
+    "embed": true
+  },
+  {
+    "id": "au-sorrento-skin-and-beauty-sorrento",
+    "name": "Sorrento Skin and Beauty",
+    "area": "mornington-peninsula",
+    "address": "2/56 Kerferd Avenue, Sorrento VIC 3943",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://sorrentoskinandbeauty.com.au/",
+    "bookingUrl": "https://www.fresha.com/book-now/sorrento-skin-beauty-glkqtp2o/all-offer?pId=624488",
+    "bookingPlatform": "fresha",
+    "phone": "+61 3 5984 0124",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sorrentoskinandbeauty.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -38.339912,
+    "lng": 144.739731,
+    "facebook": "https://www.facebook.com/C-E-Skin-and-Beauty-Sorrento-171073170488718",
+    "embed": false
+  },
+  {
+    "id": "au-regenerate-skin-body-mornington",
+    "name": "Regenerate Skin & Body",
+    "area": "mornington-peninsula",
+    "address": "27 Dava Drive, Mornington VIC 3931",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.regenerateskinandbody.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 3 5975 7007",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Regenerate Pedicure Treatments 60 mins",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Regenerate Manicure Treatment 45 mins",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.regenerateskinandbody.com/hands-feet",
+    "sourceUrls": [
+      "https://www.regenerateskinandbody.com/",
+      "https://www.instagram.com/regenerateskinandbody"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -38.24057,
+    "lng": 145.031998,
+    "facebook": "https://www.facebook.com/Regenerateskinandbody"
+  },
+  {
+    "id": "au-pure-beach-beauty-dromana",
+    "name": "Pure Beach Beauty Dromana",
+    "area": "mornington-peninsula",
+    "address": "289 Point Nepean Road, Dromana VIC 3936",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.purebeachbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 437 940 332",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.purebeachbeauty.com/",
+      "https://www.instagram.com/pure.beach.beauty"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -38.333786,
+    "lng": 144.962997,
+    "facebook": "https://www.facebook.com/purebeachbeautydromana"
+  },
+  {
+    "id": "au-mt-eliza-skin-and-beauty-mount-eliza",
+    "name": "Mt Eliza Skin and Beauty",
+    "area": "mornington-peninsula",
+    "address": "32A Mount Eliza Way, Mount Eliza VIC 3930",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://mtelizaskinandbeauty.com/",
+    "bookingUrl": "https://booking.clientdiary.com?bookingsUrl=mtelizaskinbeautyaesthetics",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mtelizaskinandbeauty.com/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -38.18243,
+    "lng": 145.090958,
+    "facebook": "https://www.facebook.com/104270418826542",
+    "embed": false
+  }
+]

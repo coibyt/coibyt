@@ -8,7 +8,7 @@ import { prisma } from "@/lib/prisma";
 // categories through these lists, not just to literal service names.
 const CATEGORY_KEYWORDS: Record<string, string[]> = {
   nails: [
-    "nail", "nails", "nail salon", "nail salons", "nail bar", "nail technician", "biab", "acrylics", "acrylic nails", "móng", "mong", "sơn gel", "son gel", "gel", "manicure", "pedicure", "nối móng",
+    "nail", "nails", "nail salon", "nail salons", "nail bar", "nail technician", "nail spa", "sns", "shellac", "dip powder", "mani pedi", "biab", "acrylics", "acrylic nails", "móng", "mong", "sơn gel", "son gel", "gel", "manicure", "pedicure", "nối móng",
     "kynsi", "kynnet", "kynsien", "rakennekynnet", "geelilakka", "geelilakkaus", "manikyyri", "jalkahoito", "pedikyyri",
     "geelikynnet", "geelikynsi", "jalkahoidot", "kestolakkaus",
     "nagel", "nägel", "naegel", "fingernägel", "gelnägel", "gelnaegel", "gellack", "shellac", "maniküre", "manikuere", "pediküre", "pedikuere", "fußpflege", "fusspflege", "neumodellage",

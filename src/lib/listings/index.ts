@@ -5,17 +5,19 @@
 //   Poland:  /salony/<service>/<place>    (e.g. /pl/salony/paznokcie/warszawa)
 //   Czech Republic: /salony-krasy/<service>/<place> (e.g. /cs/salony-krasy/manikura/praha)
 //   United Kingdom: /beauty/<service>/<place> (e.g. /en/beauty/nail-salons/london)
+//   Australia: /australia/<service>/<place> (e.g. /en/australia/nail-salons/sydney), nail salons only
 // Each page puts the salons that take bookings on VaraaAi first, then the
 // other salons of the area from src/content/listings (facts and prices
 // copied from the salons' OWN websites or official pages, with source and
 // date), each with a link to the salon's own booking page and a "claim this
 // page" link.
 import activity from "@/content/listing-activity.json";
-import { csSalons, csWhere, fiIn, plSalons, plWhere } from "./intro";
+import { csSalons, csWhere, fiIn, plSalons, plWhere, enIn } from "./intro";
 import { loadCity } from "./load";
 import { alternatesFor, localizedUrl } from "@/lib/seo";
 import { CZ_CITIES, CZ_IDS, type CzCityId } from "./cs-cities";
 import { DE_CITIES, DE_IDS, type DeCityId } from "./de-cities";
+import { AU_CITIES, AU_IDS, AU_SUBURBS, type AuCityId } from "./au-cities";
 import { GB_CITIES, GB_IDS, type GbCityId } from "./gb-cities";
 import { PL_CITIES, PL_IDS, type PlCityId } from "./pl-cities";
 import { ONE_PAGE_VN, VN_CITIES, type OnePageVn } from "./vn-cities";
@@ -79,7 +81,7 @@ export { ONE_PAGE_VN, type OnePageVn };
 /** The kind of service; also the Finnish market's URL slug. */
 export type ServiceSlug = "ripsienpidennykset" | "geelikynnet" | "hieronta" | "kasvohoidot" | "kampaamo" | "parturi" | "meikkaus";
 export type Lang = "vi" | "en" | "fi" | "de" | "pl" | "cs";
-export type MarketId = "fi" | "vn" | "hn" | "dn" | "hp" | "ct" | "hue" | "vt" | "nt" | "bh" | "espoo" | "vantaa" | "tampere" | "turku" | "oulu" | OnePageFi | OnePageVn | DeCityId | PlCityId | CzCityId | GbCityId;
+export type MarketId = "fi" | "vn" | "hn" | "dn" | "hp" | "ct" | "hue" | "vt" | "nt" | "bh" | "espoo" | "vantaa" | "tampere" | "turku" | "oulu" | OnePageFi | OnePageVn | DeCityId | PlCityId | CzCityId | GbCityId | AuCityId;
 /** Finnish cities with one page per service for the whole city, no areas. */
 export const ONE_PAGE_FI = ["lahti", "kuopio", "jyvaskyla", "pori", "hameenlinna", "rovaniemi", "joensuu", "seinajoki", "vaasa", "kokkola", "kouvola", "porvoo", "lappeenranta", "jarvenpaa", "hyvinkaa", "lohja", "salo", "rauma", "mikkeli", "kotka", "kerava", "kirkkonummi", "tuusula", "nurmijarvi", "vihti", "riihimaki", "nokia", "ylojarvi", "kangasala", "sastamala", "raisio", "forssa", "imatra", "savonlinna", "kajaani", "iisalmi", "kemi", "tornio"] as const;
 export type OnePageFi = (typeof ONE_PAGE_FI)[number];
@@ -132,7 +134,7 @@ export interface Market {
   profileBase: string;
   /** The city page's slug, e.g. "helsinki". */
   city: string;
-  currency: "EUR" | "VND" | "PLN" | "CZK" | "GBP";
+  currency: "EUR" | "VND" | "PLN" | "CZK" | "GBP" | "AUD";
   areas: string[];
   /** URL slug → kind of service, in the order shown. */
   services: Record<string, ServiceSlug>;
@@ -334,6 +336,32 @@ function gbCity(id: GbCityId): Market {
       "beauty-salons": { vi: "Spa chăm sóc da mặt", en: "Beauty salons" },
       "makeup-artists": { en: "Make-up artists" },
     },
+  };
+}
+
+/** The Australian cities have nail salons only (owner, 2026-12-24). Market ids and file names start with "au-":
+ * Newcastle, Perth and Ipswich are British cities of the directory too. */
+const AU_SERVICES: Record<string, ServiceSlug> = { "nail-salons": "geelikynnet" };
+
+function auCity(id: AuCityId): Market {
+  const c = AU_CITIES[id];
+  const city = id.slice(3);
+  const names = { fi: c.en, en: c.en, vi: c.en };
+  return {
+    id,
+    base: "/australia",
+    profileBase: "/nail-salon",
+    city,
+    currency: "AUD",
+    areas: Object.keys(c.areas),
+    services: AU_SERVICES,
+    listings: c.listings,
+    varaaai: {},
+    // The five biggest cities have areas: councils (Sydney, Melbourne) or regions.
+    placeNames: { [city]: names, ...Object.fromEntries(Object.entries(c.areas).map(([a, x]) => [a, { fi: x.name, en: x.name, vi: x.name }])) },
+    cityTail: names,
+    centers: { [city]: c.center, ...Object.fromEntries(Object.entries(c.areas).map(([a, x]) => [a, x.center])) },
+    names: { "nail-salons": { vi: "Làm nail", en: "Nail salons" } },
   };
 }
 
@@ -872,11 +900,12 @@ export const MARKETS: Record<MarketId, Market> = {
   ...(Object.fromEntries(PL_IDS.map((id) => [id, plCity(id)])) as Record<PlCityId, Market>),
   ...(Object.fromEntries(CZ_IDS.map((id) => [id, czCity(id)])) as Record<CzCityId, Market>),
   ...(Object.fromEntries(GB_IDS.map((id) => [id, gbCity(id)])) as Record<GbCityId, Market>),
+  ...(Object.fromEntries(AU_IDS.map((id) => [id, auCity(id)])) as Record<AuCityId, Market>),
 };
 
-export type Country = "FI" | "VN" | "DE" | "PL" | "CZ" | "GB";
+export type Country = "FI" | "VN" | "DE" | "PL" | "CZ" | "GB" | "AU";
 export function countryOf(m: Market): Country {
-  return m.currency === "VND" ? "VN" : m.currency === "PLN" ? "PL" : m.currency === "CZK" ? "CZ" : m.currency === "GBP" ? "GB" : m.base === "/salons" ? "DE" : "FI";
+  return m.currency === "VND" ? "VN" : m.currency === "PLN" ? "PL" : m.currency === "CZK" ? "CZ" : m.currency === "GBP" ? "GB" : m.currency === "AUD" ? "AU" : m.base === "/salons" ? "DE" : "FI";
 }
 
 /** Languages besides vi, en and fi that a country's directory pages are offered to Google in. */
@@ -896,8 +925,9 @@ export function directorySeo(m: Market, path: string, locale: string, full = tru
       languages: {
         ...alternates?.languages,
         ...(own ? { [own]: localizedUrl(own, path) } : {}),
-        // The English page is also the page for the UK.
+        // The English page is also the page for the UK or Australia.
         ...(m.currency === "GBP" ? { "en-GB": localizedUrl("en", path) } : {}),
+        ...(m.currency === "AUD" ? { "en-AU": localizedUrl("en", path) } : {}),
         // Visitors of any other language: English, except for the salons in Vietnam.
         "x-default": localizedUrl(m.currency === "VND" ? "vi" : "en", path),
       },
@@ -986,15 +1016,17 @@ export function pagePath(m: Market, service: string, place: string) {
 export function langOf(locale: string): Lang {
   return locale === "fi" || locale === "en" || locale === "de" || locale === "pl" || locale === "cs" ? locale : "vi";
 }
+/** An Australian region that already names its city: "Brisbane North", "City of Sydney". */
+const namesItsCity = (m: Market, p: string) => m.currency === "AUD" && p.includes(m.cityTail.en);
 /** "Kamppi, Helsinki"; a city centre's name already includes its city, and so does "Prague 5". */
 export function placeInCity(m: Market, place: string, lang: Lang) {
   const p = placeName(m, place, lang);
-  return place === m.city || place === `${m.city}-keskusta` || m.currency === "CZK" || place === "city-of-london" ? p : `${p}, ${m.cityTail[lang] ?? m.cityTail.en}`;
+  return place === m.city || place === `${m.city}-keskusta` || m.currency === "CZK" || place === "city-of-london" || namesItsCity(m, p) ? p : `${p}, ${m.cityTail[lang] ?? m.cityTail.en}`;
 }
 /** "Berlin Mitte", "Warszawa Wola"; "Praha 5" already names its city. */
 export function cityThenPlace(m: Market, place: string, lang: Lang) {
   const p = placeName(m, place, lang);
-  return place === m.city || m.currency === "CZK" ? p : `${m.cityTail[lang] ?? m.cityTail.en} ${p}`;
+  return place === m.city || m.currency === "CZK" || namesItsCity(m, p) ? p : `${m.cityTail[lang] ?? m.cityTail.en} ${p}`;
 }
 export function placeName(m: Market, place: string, lang: Lang) {
   return m.placeNames[place]?.[lang] ?? m.placeNames[place]?.en ?? place;
@@ -1040,6 +1072,8 @@ export const PLATFORM_NAME: Record<string, string> = {
   acuity: "Acuity",
   setmore: "Setmore",
   mindbody: "Mindbody",
+  kitomba: "Kitomba",
+  honee: "Honee",
   facebook: "Facebook",
   zalo: "Zalo",
 };
@@ -1050,13 +1084,13 @@ export function pageHeading(m: Market, service: string, place: string, lang: Lan
   const p = placeName(m, place, lang);
   const full = placeInCity(m, place, lang);
   if (lang === "fi") return `${s} ${p}`;
-  if (lang === "en") return `${s} in ${full}`;
+  if (lang === "en") return `${s} ${enIn(full)}`;
   if (lang === "de" || lang === "pl" || lang === "cs") return `${s} ${cityThenPlace(m, place, lang)}`;
   return m.currency === "VND" ? `${s} ${full}` : `${s} tại ${full}`;
 }
 
 export function fmtMoney(n: number, currency: Market["currency"], lang: Lang) {
-  return new Intl.NumberFormat(lang === "fi" ? "fi-FI" : lang === "en" ? "en-IE" : lang === "de" ? "de-DE" : lang === "pl" ? "pl-PL" : lang === "cs" ? "cs-CZ" : "vi-VN", {
+  return new Intl.NumberFormat(lang === "fi" ? "fi-FI" : lang === "en" ? (currency === "AUD" ? "en-AU" : "en-IE") : lang === "de" ? "de-DE" : lang === "pl" ? "pl-PL" : lang === "cs" ? "cs-CZ" : "vi-VN", {
     style: "currency",
     currency,
     maximumFractionDigits: currency === "VND" || n % 1 === 0 ? 0 : 2,
@@ -1107,8 +1141,8 @@ export const LISTING_STRINGS = {
     bookNowSub: "See free times and get your booking confirmed at once, no phone call needed.",
     bookNow: "Book now",
     rating: (avg: string, n: number) => `${avg} ★ (${n})`,
-    othersTitle: (p: string) => `More salons in ${p}`,
-    allTitle: (p: string) => `Salons in ${p}`,
+    othersTitle: (p: string) => `More salons ${enIn(p)}`,
+    allTitle: (p: string) => `Salons ${enIn(p)}`,
     othersSub: "Details and prices come from the salons' own pages and Overture Maps open data. Booking happens in the salon's own booking system.",
     othersOrder: "The best-rated salons come first (at least 3 reviews and 4 stars), the others in random order.",
     bookThere: "Book",
@@ -1280,6 +1314,11 @@ export function listingFaq(m: Market, slug: string, place: string, lang: Lang, r
     return [
       [PRICE_FAQ_GB[service](p), range ? `At the salons on this page prices are about ${range.lo}–${range.hi}. Check the current price with the salon.` : "See the prices above or on the salons' own websites."],
       ...FAQ_GB[service],
+    ];
+  if (lang === "en" && m.currency === "AUD" && service === "geelikynnet")
+    return [
+      [`How much does a nail salon ${enIn(p)} charge?`, range ? `At the salons on this page prices are about ${range.lo}–${range.hi}, in Australian dollars. Check the current price with the salon.` : "See the prices above or on the salons' own websites."],
+      ...NAIL_FAQ_AU,
     ];
   const extra = EXTRA_FAQ[service];
   if (extra) {
@@ -1538,10 +1577,16 @@ const FAQ_GB: Record<ServiceSlug, [string, string][]> = {
   ],
 };
 
+const NAIL_FAQ_AU: [string, string][] = [
+  ["What is the difference between shellac, SNS, BIAB and acrylics?", "Shellac is a gel polish: a long-lasting colour on your own nails. SNS is a dipping powder that adds a thin, stronger layer. BIAB (builder in a bottle) is a thicker gel that strengthens natural nails. Acrylics are the hardest and are used to add length."],
+  ["How long do they last?", "Shellac usually lasts about 2 weeks, and SNS, BIAB and acrylics about 3–4 weeks. Then the set is taken off or, with BIAB and acrylics, infilled."],
+  ["Do I need to book?", "Many nail salons take walk-ins when there is a free chair. For a full set, nail art or a Saturday, book ahead so that there is enough time."],
+];
+
 /** Directory city page for a VaraaAi category, for a visitor in `country`
  * (home page tiles); null when that market has no directory or no such service. */
 export function directoryHrefForCategory(categorySlug: string, country: string | null): string | null {
-  const m = country === "FI" ? MARKETS.fi : country === "VN" ? MARKETS.vn : country === "DE" ? MARKETS.berlin : country === "PL" ? MARKETS.warszawa : country === "CZ" ? MARKETS.praha : country === "GB" ? MARKETS.london : null;
+  const m = country === "FI" ? MARKETS.fi : country === "VN" ? MARKETS.vn : country === "DE" ? MARKETS.berlin : country === "PL" ? MARKETS.warszawa : country === "CZ" ? MARKETS.praha : country === "GB" ? MARKETS.london : country === "AU" ? MARKETS["au-sydney"] : null;
   if (!m) return null;
   const slug = Object.keys(m.services).find((s) => SERVICE_CATEGORY[m.services[s]] === categorySlug);
   return slug ? pagePath(m, slug, m.city) : null;
@@ -1605,16 +1650,27 @@ const CITY_MATCH: Record<MarketId, RegExp> = {
   ...(Object.fromEntries(PL_IDS.map((id) => [id, PL_CITIES[id].match])) as Record<PlCityId, RegExp>),
   ...(Object.fromEntries(CZ_IDS.map((id) => [id, CZ_CITIES[id].match])) as Record<CzCityId, RegExp>),
   ...(Object.fromEntries(GB_IDS.map((id) => [id, GB_CITIES[id].match])) as Record<GbCityId, RegExp>),
+  ...(Object.fromEntries(AU_IDS.map((id) => [id, AU_CITIES[id].match])) as Record<AuCityId, RegExp>),
   vn: /h[oồ]\s*ch[ií]\s*minh|hcm|s[aà]i\s*g[oò]n/i,
 };
+
+/** "Perth WA", "Newcastle, Australia": says which country is meant. */
+const AU_TEXT = /(^|[\s,])(australia|úc|nsw|new south wales|vic|victoria|qld|queensland|wa|western australia|sa|south australia|tas|tasmania|act|nt|northern territory)(?=$|[\s,])/i;
+const isAu = (m: Market) => m.currency === "AUD";
+/** The city named in a text. Newcastle, Perth and Ipswich are the British ones, unless
+ * the visitor is in Australia or the text says so. */
+function marketNamed(text: string, country?: string | null) {
+  const all = Object.values(MARKETS).filter((mk) => CITY_MATCH[mk.id].test(text));
+  return country === "AU" || AU_TEXT.test(text) ? (all.find(isAu) ?? all[0]) : all[0];
+}
 
 /** The directory page about the same city (or area) and service as /search?category=…&city=…, when it has enough
  * salons to be indexed (the sitemap's rule). Google is sent there: both kinds of page were competing for the same
  * searches, and the search page ranked lower (Search Console, 2026-12-13). */
-export function directoryTwin(category: string | null | undefined, city: string | null | undefined) {
+export function directoryTwin(category: string | null | undefined, city: string | null | undefined, country?: string | null) {
   if (!category || !city) return null;
-  const hit = matchArea(city);
-  const m = hit?.market ?? Object.values(MARKETS).find((mk) => CITY_MATCH[mk.id].test(city));
+  const hit = matchArea(city, country);
+  const m = hit?.market ?? marketNamed(city, country);
   if (!m) return null;
   const service = serviceSlugs(m).find((s) => SERVICE_CATEGORY[m.services[s]] === category);
   if (!service) return null;
@@ -1622,9 +1678,10 @@ export function directoryTwin(category: string | null | undefined, city: string 
   if (listingsFor(m, service, place).length + varaaaiSlugsFor(m, place).length < 3) return null;
   return { market: m, path: pagePath(m, service, place) };
 }
-/** Canonical and hreflang of that page in this language; null when the page is not offered to Google in it. */
-export function directoryTwinSeo(category: string | null | undefined, city: string | null | undefined, locale: string) {
-  const twin = isDirectoryLocale(locale) ? directoryTwin(category, city) : null;
+/** Canonical and hreflang of that page in this language; null when the page is not offered to Google in it.
+ * `country`: the one named in the address (?country=AU), never where the visitor happens to be. */
+export function directoryTwinSeo(category: string | null | undefined, city: string | null | undefined, locale: string, country?: string | null) {
+  const twin = isDirectoryLocale(locale) ? directoryTwin(category, city, country) : null;
   if (!twin) return null;
   const seo = directorySeo(twin.market, twin.path, locale);
   return seo.robots.index ? { path: twin.path, alternates: seo.alternates } : null;
@@ -1636,9 +1693,9 @@ export function directoryTwinSeo(category: string | null | undefined, city: stri
 export function directoryPins(opts: { country: string | null; city: string | null; category: string | null; lang?: Lang }) {
   const lang = opts.lang ?? "vi";
   // A searched area ("Kamppi", "Quận 1", "Q1") picks its market and narrows to it.
-  const hit = opts.city ? matchArea(opts.city) : null;
+  const hit = opts.city ? matchArea(opts.city, opts.country) : null;
   // A searched city name ("Helsinki", "Hà Nội") picks its market whatever the visitor's country.
-  const byCity = opts.city ? Object.values(MARKETS).find((mk) => CITY_MATCH[mk.id].test(opts.city as string)) : undefined;
+  const byCity = opts.city ? marketNamed(opts.city, opts.country) : undefined;
   const m =
     hit?.market ??
     byCity ??
@@ -1658,7 +1715,9 @@ export function directoryPins(opts: { country: string | null; city: string | nul
               ? MARKETS.praha
               : opts.country === "GB"
                 ? MARKETS.london
-                : null);
+                : opts.country === "AU"
+                  ? MARKETS["au-sydney"]
+                  : null);
   if (!m) return null;
   if (opts.city && !hit && !CITY_MATCH[m.id].test(opts.city)) return null;
   const place = hit?.area ?? m.city;
@@ -1858,11 +1917,20 @@ const LONDON_PARTS: Record<string, string> = {
 };
 
 /** An area typed in the search box ("Kamppi", "sörnäinen", "Quận 1", "Q.1",
- * "quan 1", "District 1", "Phú Nhuận") → its market and area slug. */
-export function matchArea(text: string): { market: Market; area: string } | null {
+ * "quan 1", "District 1", "Phú Nhuận") → its market and area slug. Suburbs like Richmond and
+ * Paddington are in London and in Australia: the Australian ones come first for a visitor there. */
+export function matchArea(text: string, country?: string | null): { market: Market; area: string } | null {
   const q = squash(text.replace(/,.*$/, ""));
   if (!q) return null;
+  const au = () => matchAuArea(squash(text.replace(/,.*$/, "").replace(new RegExp(AU_TEXT, "gi"), " ")));
+  if (country === "AU" || AU_TEXT.test(text)) {
+    const hit = au();
+    if (hit) return hit;
+    // "Perth": the city itself, not a part of another country's city
+    if (AU_IDS.some((id) => CITY_MATCH[id].test(text))) return null;
+  }
   for (const m of Object.values(MARKETS)) {
+    if (isAu(m)) continue;
     for (const area of m.areas) {
       const names = new Set([area, ...Object.values(m.placeNames[area] ?? {})].map(squash));
       const n = /^quan-(\d+)$/.exec(area)?.[1];
@@ -1872,18 +1940,34 @@ export function matchArea(text: string): { market: Market; area: string } | null
   }
   const borough = Object.hasOwn(LONDON_PARTS, q) ? LONDON_PARTS[q] : null;
   if (borough && MARKETS.london.areas.includes(borough)) return { market: MARKETS.london, area: borough };
-  return null;
+  return au();
+}
+
+/** An area of an Australian city, or a suburb where one of its salons is. */
+function matchAuArea(q: string): { market: Market; area: string } | null {
+  if (!q) return null;
+  for (const id of AU_IDS) {
+    const m = MARKETS[id];
+    const area = m.areas.find((a) => q === squash(a) || q === squash(placeName(m, a, "en")));
+    if (area) return { market: m, area };
+  }
+  const own = Object.hasOwn(AU_SUBURBS, q) ? AU_SUBURBS[q] : null;
+  return own ? { market: MARKETS[own[0]], area: own[1] ?? MARKETS[own[0]].city } : null;
 }
 
 /** The place named inside a free-text search ("nagelstudio berlin", "paznokcie
  * kraków") and the words left over. The longest name wins ("berlin mitte" before "berlin"). */
-export function placeInQuery(text: string): { place: string; rest: string } | null {
+export function placeInQuery(text: string, country?: string | null): { place: string; rest: string } | null {
   const words = text.trim().split(/\s+/).slice(0, 8);
   for (let n = Math.min(3, words.length); n > 0; n--) {
     const at = words.slice(0, words.length - n + 1).map((_, i) => ({ i, name: words.slice(i, i + n).join(" ") }));
     const hit =
       at.find(({ name }) => Object.values(CITY_MATCH).some((re) => re.exec(name)?.[0].length === name.length)) ??
-      at.find(({ name }) => name.length > 2 && matchArea(name));
+      at.find(({ name }) => {
+        const area = name.length > 2 ? matchArea(name, country) : null;
+        // Australian suburbs carry everyday words, so only for someone looking there.
+        return area && (!isAu(area.market) || country === "AU" || AU_TEXT.test(text));
+      });
     if (hit) return { place: hit.name, rest: [...words.slice(0, hit.i), ...words.slice(hit.i + n)].join(" ") };
   }
   return null;
@@ -1920,6 +2004,11 @@ export function chatLink(m: Market, l: Listing): { app: "zalo" | "whatsapp"; hre
     const n = l.phone.replace(/\D/g, "").replace(/^(0044|44|0)/, "");
     // British mobiles: 071…–075…, 077…–079… (070 and 076 are other services)
     return /^7[1-57-9]\d{8}$/.test(n) ? { app: "whatsapp", href: `https://wa.me/44${n}` } : null;
+  }
+  if (countryOf(m) === "AU") {
+    const n = l.phone.replace(/\D/g, "").replace(/^(0061|61|0)/, "");
+    // Australian mobiles: 04… (05 is not in public use)
+    return /^4\d{8}$/.test(n) ? { app: "whatsapp", href: `https://wa.me/61${n}` } : null;
   }
   let d = l.phone.replace(/\D/g, "");
   if (d.startsWith("00")) d = d.slice(2);
@@ -2055,4 +2144,13 @@ export function gbMarketForPlace(place: string): GbCityId {
 /** Which British city a /beauty-salon/… salon id belongs to. */
 export function gbMarketForListing(listingId: string): GbCityId {
   return GB_IDS.find((id) => MARKETS[id].listings.some((l) => l.id === listingId)) ?? "london";
+}
+
+/** Which Australian city an /australia/… place slug belongs to. */
+export function auMarketForPlace(place: string): AuCityId {
+  return AU_IDS.find((id) => places(MARKETS[id]).includes(place)) ?? "au-sydney";
+}
+/** Which Australian city a /nail-salon/… salon id belongs to. */
+export function auMarketForListing(listingId: string): AuCityId {
+  return AU_IDS.find((id) => MARKETS[id].listings.some((l) => l.id === listingId)) ?? "au-sydney";
 }

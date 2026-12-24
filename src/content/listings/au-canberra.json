@@ -1,0 +1,399 @@
+[
+  {
+    "id": "au-tip-toe-nail-salon-dickson",
+    "name": "Tip Toe Nail Salon",
+    "area": "canberra",
+    "address": "Shop 1/4, 20 Dickson Place, Dickson ACT 2602",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://tiptoenailsalon.com.au/booking/",
+    "bookingUrl": "https://www.fresha.com/book-now/tip-toe-nail-salon-pty-ltd-zn5ev8v7/all-offer?pId=933644",
+    "bookingPlatform": "fresha",
+    "phone": "+61 2 6128 0704",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel X",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder Gel / BIAB overlay",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic powder",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pedicure",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://tiptoenailsalon.com.au/services/",
+    "sourceUrls": [
+      "https://tiptoenailsalon.com.au/booking/",
+      "https://www.instagram.com/tiptoenailsalon"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -35.250488,
+    "lng": 149.139084,
+    "facebook": "https://www.facebook.com/tiptoenailsalon.com.au",
+    "embed": false
+  },
+  {
+    "id": "au-belconnen-lavender-beauty-nail-bar-belconnen",
+    "name": "Belconnen Lavender Beauty Nail Bar",
+    "area": "canberra",
+    "address": "20 Benjamin Way, Belconnen ACT 2617",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://lavenderbeautynailbar.com.au/belconnen/home/?store=lavenders-beauty-belconnen",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 6251 4880",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Builder Gel",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Fullset Acrylic",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Overlay Gel (shellac)",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Fullset SNS Colour",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Spa Pedicure (polish)",
+        "amount": 42,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://lavenderbeautynailbar.com.au/belconnen/services/",
+    "sourceUrls": [
+      "https://lavenderbeautynailbar.com.au/belconnen/?store=lavenders-beauty-belconnen"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -35.238052,
+    "lng": 149.065186,
+    "facebook": "https://www.facebook.com/359026264842249"
+  },
+  {
+    "id": "au-vivid-nails-and-beauty-lyneham",
+    "name": "Vivid Nails and Beauty",
+    "area": "canberra",
+    "address": "Shop 2/1 Riggall Place, Lyneham ACT 2602",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.vividnailsandbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 495 096 098",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.vividnailsandbeauty.com/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -35.241833,
+    "lng": 149.127106,
+    "facebook": "https://www.facebook.com/1038849112826717"
+  },
+  {
+    "id": "au-maalik-nails-queanbeyan",
+    "name": "Maalik Nails",
+    "area": "canberra",
+    "address": "34 Queenbar Road, Queanbeyan NSW 2620",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://maaliknails.com.au/",
+    "bookingUrl": "https://app.squareup.com/appointments/book/admsfyw16sy5df/LYR726TTGTDA3/start",
+    "bookingPlatform": "square",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://maaliknails.com.au/",
+      "https://www.instagram.com/maaliknails"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -35.37133,
+    "lng": 149.232117,
+    "facebook": "https://www.facebook.com/profile.php?id=61579225062359",
+    "embed": true
+  },
+  {
+    "id": "au-get-nayld-gungahlin",
+    "name": "Get Nayld",
+    "area": "canberra",
+    "address": "Infinity Towers, Shop 430/1 Anthony Rolfe Avenue, Gungahlin ACT 2914",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.getnayld.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 411 246 878",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://getnayld.com/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -35.182003,
+    "lng": 149.129898,
+    "facebook": "https://www.facebook.com/2256154751277910"
+  },
+  {
+    "id": "au-deziner-beauty-queanbeyan",
+    "name": "Deziner Beauty",
+    "area": "canberra",
+    "address": "Shop 16/18 Cassidy's Arcade, 72 Monaro Street, Queanbeyan NSW 2620",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.dezinerbeauty.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 6299 5792",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.dezinerbeauty.com.au",
+      "https://www.instagram.com/deziner_beauty"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -35.353825,
+    "lng": 149.233826,
+    "facebook": "https://www.facebook.com/Dezinerbeautyqueanbeyan"
+  },
+  {
+    "id": "au-amita-hair-and-beauty-parlour-gungahlin",
+    "name": "Amita Hair and Beauty Parlour",
+    "area": "canberra",
+    "address": "375 Gundaroo Drive, Gungahlin ACT 2912",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.abhp.com.au/",
+    "bookingUrl": "https://booking.abhp.com.au/booking.html",
+    "bookingPlatform": "other",
+    "phone": "+61 401 911 580",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://abhp.com.au/",
+      "https://www.instagram.com/amitabeautyparlour",
+      "https://www.tiktok.com/@amitaarora4"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -35.180504,
+    "lng": 149.13884,
+    "facebook": "https://www.facebook.com/AmitaBeautyParlour",
+    "embed": true
+  },
+  {
+    "id": "au-essence-salon-and-spa-canberra",
+    "name": "Essence Salon and Spa",
+    "area": "canberra",
+    "address": "4 Barker Street, Canberra ACT 2603",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.essencebeauty.com.au",
+    "bookingUrl": "https://bookings.gettimely.com/essencesalonandspa/bb/book",
+    "bookingPlatform": "timely",
+    "phone": "+61 2 6295 0276",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pedicure",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Exotic spice spa manicure",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Exotic spice spa pedicure",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Dazzle dry manicure",
+        "amount": 115,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://essencebeauty.com.au/beauty-treatments/",
+    "sourceUrls": [
+      "https://essencebeauty.com.au/",
+      "https://www.instagram.com/essence_canberra"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -35.328316,
+    "lng": 149.142761,
+    "facebook": "https://www.facebook.com/essencegriffithandwoden",
+    "embed": true
+  },
+  {
+    "id": "au-beautify-belconnen",
+    "name": "Beautify",
+    "area": "canberra",
+    "address": "66-74 Josephson Street, Belconnen ACT 2617",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.beautifyhairandbeautysalon.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 6162 2148",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Regular Manicure",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Regular Pedicure",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautifyhairandbeautysalon.com/nails",
+    "sourceUrls": [
+      "https://www.beautifyhairandbeautysalon.com/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -35.238831,
+    "lng": 149.060959,
+    "facebook": "https://www.facebook.com/258306167605368"
+  },
+  {
+    "id": "au-nectar-beauty-rooms-gungahlin",
+    "name": "Nectar Beauty Rooms",
+    "area": "canberra",
+    "address": "Unit 3B/48 Gungahlin Place, Gungahlin ACT 2912",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nectarbeauty.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 6241 9829",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nectarbeauty.com.au/",
+      "https://www.instagram.com/nectarbeautydayspa"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -35.182884,
+    "lng": 149.135223,
+    "facebook": "https://www.facebook.com/NectarBeautyAndDaySpa"
+  },
+  {
+    "id": "au-foundation-beauty-therapy-lyneham",
+    "name": "Foundation Beauty Therapy",
+    "area": "canberra",
+    "address": "1/72 Wattle Street, Lyneham ACT 2602",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.foundationbeauty.com.au/",
+    "bookingUrl": "https://www.fresha.com/providers/foundation-beauty-therapy-kmfmof8w",
+    "bookingPlatform": "fresha",
+    "phone": "+61 2 6162 2029",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Express Manicure (35 minutes)",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Bliss Manicure (75 minutes)",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express pedicure (35 minutes)",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Bliss Pedicure (75 minutes)",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Bio Gel Extensions ( tips )",
+        "amount": 129,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.foundationbeauty.com.au/nails",
+    "sourceUrls": [
+      "https://www.foundationbeauty.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -35.252739,
+    "lng": 149.125031,
+    "facebook": "https://www.facebook.com/162254007143198",
+    "embed": false
+  }
+]

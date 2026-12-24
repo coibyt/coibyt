@@ -3,6 +3,7 @@
 // out from the prices the salons publish themselves (src/content/listings).
 // Nothing here is estimated: a city gets a page only when enough salons publish prices.
 import { MARKETS, areasOf, countryOf, fmtMoney, kindOf, listingsFor, placeName, serviceName, type Lang, type Listing, type Market, type ServiceSlug } from "./index";
+import { enIn } from "./intro";
 
 /** A city needs this many salons with published prices to get a price page. */
 export const MIN_PRICED = 5;
@@ -43,11 +44,13 @@ const round = (n: number, m: Market) => {
   return Math.round(n / step) * step;
 };
 
+/** "helsinki", but "perth-australia": Perth, Newcastle and Ipswich are British cities too. */
+const citySlug = (m: Market) => (m.currency === "AUD" ? `${m.city}-australia` : m.city);
 export function pricePath(m: Market, service: string) {
-  return `/prices/${service}/${m.city}`;
+  return `/prices/${service}/${citySlug(m)}`;
 }
 
-const byCity = new Map<string, Market>(Object.values(MARKETS).map((m) => [m.city, m]));
+const byCity = new Map<string, Market>(Object.values(MARKETS).map((m) => [citySlug(m), m]));
 export function priceMarket(service: string, city: string): Market | null {
   const m = byCity.get(city);
   return m && service in m.services ? m : null;
@@ -170,9 +173,9 @@ export function priceWords(m: Market, service: string, lang: Lang, p: CityPrices
       };
     case "en":
       return {
-        h1: `${S} in ${city}: prices ${year}`,
-        title: `${S} in ${city}: prices ${year} – from ${n} salons' own price lists | VaraaAi`,
-        lead: `We read the prices that ${n} salons in ${city} publish on their own websites. The usual starting price is ${start}.`,
+        h1: `${S} ${enIn(city)}: prices ${year}`,
+        title: `${S} ${enIn(city)}: prices ${year} – from ${n} salons' own price lists | VaraaAi`,
+        lead: `We read the prices that ${n} salons ${enIn(city)} publish on their own websites. The usual starting price is ${start}.`,
         cards: { start: "Usual starting price", middle: "Most prices", span: "Lowest and highest starting price", salons: "Salons that publish prices" },
         sourceTitle: "Where do these figures come from?",
         source: `Every price was copied from the salon's own website or official page, checked between ${d.from} and ${d.to}. The starting price is each salon's cheapest item for this service. Prices may have changed, so check the salon's own price list before you book. VaraaAi does not set these prices.`,
@@ -181,9 +184,9 @@ export function priceWords(m: Market, service: string, lang: Lang, p: CityPrices
         salonsTitle: "Prices salon by salon",
         salonsNote: `Showing ${shown} of ${n} salons, cheapest first.`,
         cols: { area: "Area", city: "City", salons: "Salons", start: "Usual starting price", salon: "Salon", published: "Published prices", cheapest: "Cheapest item" },
-        all: `See all salons: ${s} in ${city}`,
+        all: `See all salons: ${s} ${enIn(city)}`,
         faq: [
-          [`How much do ${s} cost in ${city}?`, `Among the ${n} salons that publish prices, the usual starting price is ${start}. Most prices are between ${mid}.`],
+          [`How much do ${s} cost ${enIn(city)}?`, `Among the ${n} salons that publish prices, the usual starting price is ${start}. Most prices are between ${mid}.`],
           ["How much do prices differ between salons?", `The lowest starting price is ${money(p.min)} and the highest is ${money(p.max)}. The price depends on the technique, how long the treatment takes and where the salon is.`],
           ["Are these prices up to date?", `They were copied from the salons' own pages between ${d.from} and ${d.to}. They may have changed, so check with the salon.`],
         ],
@@ -275,7 +278,7 @@ export function priceWords(m: Market, service: string, lang: Lang, p: CityPrices
 export function priceLinkLabel(m: Market, service: string, lang: Lang) {
   const S = serviceName(m, service, lang);
   const city = placeName(m, m.city, lang);
-  return lang === "fi" ? `${S} ${city}: katso hintavertailu` : lang === "en" ? `${S} in ${city}: see the price comparison` : lang === "de" ? `${S} ${city}: zum Preisvergleich` : lang === "pl" ? `${S} ${city}: zobacz porównanie cen` : lang === "cs" ? `${S} ${city}: srovnání cen` : `Xem so sánh giá ${S.charAt(0).toLowerCase() + S.slice(1)} ở ${city}`;
+  return lang === "fi" ? `${S} ${city}: katso hintavertailu` : lang === "en" ? `${S} ${enIn(city)}: see the price comparison` : lang === "de" ? `${S} ${city}: zum Preisvergleich` : lang === "pl" ? `${S} ${city}: zobacz porównanie cen` : lang === "cs" ? `${S} ${city}: srovnání cen` : `Xem so sánh giá ${S.charAt(0).toLowerCase() + S.slice(1)} ở ${city}`;
 }
 
 /** Which kind of salon a Wiki article is about; null for articles about running a salon. */

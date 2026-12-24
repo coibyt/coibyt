@@ -1,0 +1,627 @@
+[
+  {
+    "id": "au-sala-nails-and-foot-spa-helensvale",
+    "name": "Sala Nails and Foot Spa",
+    "area": "gold-coast",
+    "address": "1-29 Millaroo Drive, Helensvale QLD 4212",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://salanailsandfootspahelensvale.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 7 5618 4007",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full Set SNS",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Overlay SNS",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Spa Pedicure",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Hand Gel Polish",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://Salanailsandfootspahelensvale.com.au/service/",
+    "sourceUrls": [
+      "http://Salanailsandfootspahelensvale.com.au/",
+      "https://www.tiktok.com/@salanailshelensvale"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.928856,
+    "lng": 153.336151,
+    "facebook": "https://www.facebook.com/Nailmission"
+  },
+  {
+    "id": "au-paintbox-nails-and-beauty-broadbeach-waters",
+    "name": "Paintbox Nails and Beauty",
+    "area": "gold-coast",
+    "address": "Pacific Fair Shopping Centre, Shop 1, Ground Floor/32 Hooker Boulevard, Broadbeach Waters QLD 4218",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.paintboxnails.com.au/",
+    "bookingUrl": "https://paintbox.zenoti.com/webstoreNew/services",
+    "bookingPlatform": "other",
+    "phone": "+61 403 570 066",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.paintboxnails.com.au/",
+      "https://www.instagram.com/paintboxnailsandbeauty",
+      "https://www.tiktok.com/@paintboxnailsandbeauty"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -28.035643,
+    "lng": 153.429764,
+    "facebook": "https://www.facebook.com/Paintboxnail",
+    "embed": false
+  },
+  {
+    "id": "au-seductive-nails-beauty-burleigh-heads",
+    "name": "Seductive Nails & Beauty",
+    "area": "gold-coast",
+    "address": "21A James Street, Burleigh Heads QLD 4220",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://seductivenailsandbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 7 5576 4142",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.seductivenailsandbeauty.com/",
+      "https://www.instagram.com/broadbeach_seductive_nails"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -28.089231,
+    "lng": 153.450974,
+    "facebook": "https://www.facebook.com/Bestnailsalonbroadbeach"
+  },
+  {
+    "id": "au-ca-de-luxe-nails-oxenford",
+    "name": "CA de Luxe Nails",
+    "area": "gold-coast",
+    "address": "Shop 4a/1 Cottonwood Place, Oxenford QLD 4210",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://cadeluxenails.com.au/",
+    "bookingUrl": "https://www.fresha.com/a/ca-de-luxe-nails-oxenford-1-cottonwood-place-qaibiu66",
+    "bookingPlatform": "fresha",
+    "phone": "+61 7 5580 1163",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.cadeluxenails.com.au/",
+      "https://www.instagram.com/cadeluxenails",
+      "https://www.tiktok.com/@cadeluxe.oxenford"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.891302,
+    "lng": 153.311523,
+    "facebook": "https://www.facebook.com/nailsbar0901",
+    "embed": false
+  },
+  {
+    "id": "au-seductive-nails-beauty-broadbeach",
+    "name": "Seductive Nails & Beauty",
+    "area": "gold-coast",
+    "address": "Shop 6/90 Surf Parade, Broadbeach QLD 4218",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://seductivenailsandbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 7 5538 7286",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.seductivenailsandbeauty.com/",
+      "https://www.instagram.com/broadbeach_seductive_nails"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -28.027895,
+    "lng": 153.431,
+    "facebook": "https://www.facebook.com/Bestnailsalonbroadbeach"
+  },
+  {
+    "id": "au-seoul-haus-hair-nail-southport",
+    "name": "Seoul Haus Hair & Nail",
+    "area": "gold-coast",
+    "address": "Smith collective, shop B3/1 Nexus Way, Southport QLD 4215",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.seoul-haus.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 404 861 458",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.seoul-haus.com.au/",
+      "https://www.instagram.com/seoulhaus_goldcoast"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.961132,
+    "lng": 153.387039,
+    "facebook": "https://www.facebook.com/856110707574923"
+  },
+  {
+    "id": "au-coco-nails-beauty-ormeau",
+    "name": "Coco Nails & Beauty",
+    "area": "gold-coast",
+    "address": "37-59 Eggersdorf Road, Ormeau QLD 4208",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.ormeauvillage.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 7 5546 2657",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ormeauvillage.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.786448,
+    "lng": 153.258972
+  },
+  {
+    "id": "au-gloglam-nails-lashes-and-brows-gold-coast",
+    "name": "gloGLAM Nails, Lashes and Brows",
+    "area": "gold-coast",
+    "address": "14 Tedder Avenue, Gold Coast QLD 4217",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://gloglam.com.au/",
+    "bookingUrl": "https://www.fresha.com/a/gloglam-main-beach-12-14-tedder-avenue-m8abl8i0/booking?menu=true",
+    "bookingPlatform": "fresha",
+    "phone": "+61 430 628 411",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full Set Acrylic Nails",
+        "amount": 95,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Nails",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Toes",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://gloglam.com.au/nail-salon/",
+    "sourceUrls": [
+      "https://gloglam.com.au/",
+      "https://www.instagram.com/gloglam_beautyboutique"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.980091,
+    "lng": 153.424561,
+    "facebook": "https://www.facebook.com/248625084994336",
+    "embed": false
+  },
+  {
+    "id": "au-kausie-beauty-and-nails-southport",
+    "name": "Kausie Beauty and Nails",
+    "area": "gold-coast",
+    "address": "4/56 Scarborough Street, Southport QLD 4215",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.kausiebeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 434 973 037",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kausiebeauty.com/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.969995,
+    "lng": 153.414688,
+    "facebook": "https://www.facebook.com/101260282706870"
+  },
+  {
+    "id": "au-glam-time-nail-studio-helensvale",
+    "name": "Glam Time Nail Studio",
+    "area": "gold-coast",
+    "address": "Shop 2b/108 Helensvale Road, Helensvale QLD 4212",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.glamtime.com.au/",
+    "bookingUrl": "https://www.fresha.com/book-now/glamtime-nail-lash-art-i7tztatb/all-offer?share=true&pId=386570",
+    "bookingPlatform": "fresha",
+    "phone": "+61 426 357 343",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Pedicures",
+        "amount": 60,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.glamtime.com.au/",
+    "sourceUrls": [
+      "https://www.glamtime.com.au/",
+      "https://www.instagram.com/glamtimenailstudio"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.895515,
+    "lng": 153.327408,
+    "facebook": "https://www.facebook.com/glamtimenailstudio",
+    "embed": false
+  },
+  {
+    "id": "au-luna-nails-beauty-southport",
+    "name": "Luna Nails & Beauty",
+    "area": "gold-coast",
+    "address": "21 Davenport Street, Southport QLD 4215",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://lunanailssouthport.com.au/nail-salon/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 476 790 281",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel X Overlays",
+        "amount": 85,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://lunanailssouthport.com.au/",
+    "sourceUrls": [
+      "https://lunanailssouthport.com.au/",
+      "https://www.instagram.com/luna_nails_and_beauty"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.968515,
+    "lng": 153.413437,
+    "facebook": "https://www.facebook.com/lunanailandbeauty"
+  },
+  {
+    "id": "au-natz-nailz-and-beauty-parkwood",
+    "name": "Natz Nailz and Beauty",
+    "area": "gold-coast",
+    "address": "The Base Hair Lab, 300 Olsen Avenue, Parkwood QLD 4214",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://natznailzandbeauty.com.au/the-expert-edit/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 432 338 094",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://natznailzandbeauty.com.au/the-expert-edit/",
+      "https://www.instagram.com/natznailzandbeauty",
+      "https://www.tiktok.com/@natznailzandbeauty"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.956194,
+    "lng": 153.381607,
+    "facebook": "https://www.facebook.com/natznailzandbeauty"
+  },
+  {
+    "id": "au-the-lash-spa-varsity-lakes",
+    "name": "The Lash Spa",
+    "area": "gold-coast",
+    "address": "Shop 8/220 Varsity Parade, Varsity Lakes QLD 4227",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://thelashspa.com.au",
+    "bookingUrl": "https://www.phorest.com/salon/thelashspa",
+    "bookingPlatform": "phorest",
+    "phone": "+61 7 5689 1919",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thelashspa.com.au",
+      "https://www.instagram.com/thelashspaau",
+      "https://www.tiktok.com/@thelashspaau"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -28.078228,
+    "lng": 153.413895,
+    "facebook": "https://www.facebook.com/thelashspaaus",
+    "embed": true
+  },
+  {
+    "id": "au-gold-coast-face-and-body-place-southport",
+    "name": "Gold Coast Face and Body Place",
+    "area": "gold-coast",
+    "address": "Suite 8/20 Scarborough Street, Southport QLD 4215",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.gcfaceandbody.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 403 866 922",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel Pedicure",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Manicure",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Mani Pedi",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.gcfaceandbody.com.au/bio-sculpture-gel-nails-southport-nail-salon/",
+    "sourceUrls": [
+      "https://www.gcfaceandbody.com.au/",
+      "https://www.instagram.com/17841428900111644"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.971878,
+    "lng": 153.415192,
+    "facebook": "https://www.facebook.com/104931842903103"
+  },
+  {
+    "id": "au-beauty-on-main-main-beach",
+    "name": "Beauty on Main",
+    "area": "gold-coast",
+    "address": "Shop 6/15 Tedder Avenue, Main Beach QLD 4217",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.beautyonmain.com.au/",
+    "bookingUrl": "https://www.fresha.com/a/beauty-on-main-main-beach-15-tedder-avenue-pacpa5me/all-offer?menu=true&pId=519221",
+    "bookingPlatform": "fresha",
+    "phone": "+61 7 5532 4988",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Spa Manicure",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Spa Pedicure",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautyonmain.com.au/beauty-services-main-beach",
+    "sourceUrls": [
+      "https://www.beautyonmain.com.au/",
+      "https://www.instagram.com/beauty.on.main"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.98004,
+    "lng": 153.424881,
+    "facebook": "https://www.facebook.com/BeautyonMainMainBeach",
+    "embed": false
+  },
+  {
+    "id": "au-rendezvou-beauty-emporium-hope-island",
+    "name": "RendezVou Beauty Emporium",
+    "area": "gold-coast",
+    "address": "Shop 5/340 Hope Island Road, Hope Island QLD 4212",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.rendezvou.com.au/",
+    "bookingUrl": "https://www.fresha.com/a/rendezvou-beauty-emporium-hope-island-hope-island-340-hope-island-road-o8fzilmj/all-offer?menu=true&pId=50692",
+    "bookingPlatform": "fresha",
+    "phone": "+61 478 203 443",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full Set Gel Tips",
+        "amount": 107,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full Set Acrylic Nails",
+        "amount": 107,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Nails",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Toes",
+        "amount": 62,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://rendezvou.com.au/pages/price-list",
+    "sourceUrls": [
+      "https://rendezvou.com.au/",
+      "https://www.instagram.com/rendezvoubeautyemporium"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.881689,
+    "lng": 153.334106,
+    "facebook": "https://www.facebook.com/profile.php?id=61568280400270",
+    "embed": false
+  },
+  {
+    "id": "au-be-naturally-you-palm-beach-gold-coast",
+    "name": "Be Naturally You",
+    "area": "gold-coast",
+    "address": "22 Seventh Avenue, Palm Beach Gold Coast QLD 4221",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.benaturallyyou.com.au",
+    "bookingUrl": "https://www.phorest.com/salon/benaturallyyou",
+    "bookingPlatform": "phorest",
+    "phone": "+61 7 5534 3499",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel Express Manicure or Pedicure",
+        "amount": 97,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://benaturallyyou.com.au/type-of-treatment/manicures-and-pedicures/",
+    "sourceUrls": [
+      "https://benaturallyyou.com.au/",
+      "https://www.instagram.com/benaturallyyou"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -28.120062,
+    "lng": 153.470398,
+    "facebook": "https://www.facebook.com/profile.php?id=61574327810869",
+    "embed": true
+  },
+  {
+    "id": "au-burleigh-beauty-retreat-burleigh-heads",
+    "name": "Burleigh Beauty Retreat",
+    "area": "gold-coast",
+    "address": "1842 Lower, Gold Coast Highway, Burleigh Heads QLD 4220",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.burleighbeautyretreat.com.au/",
+    "bookingUrl": "https://getsmartbeautyroom.gettimely.com/book",
+    "bookingPlatform": "timely",
+    "phone": "+61 401 619 676",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pedicures",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel polish",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel polish pedicure",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.burleighbeautyretreat.com.au/hands-feet",
+    "sourceUrls": [
+      "https://www.burleighbeautyretreat.com.au/",
+      "https://www.instagram.com/getsmartbeautyroom"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -28.081043,
+    "lng": 153.446884,
+    "facebook": "https://www.facebook.com/111454997044189",
+    "embed": true
+  },
+  {
+    "id": "au-coco-beauty-lounge-surfers-paradise",
+    "name": "Coco Beauty Lounge",
+    "area": "gold-coast",
+    "address": "Shop G21A, 3240 Surfers Paradise Boulevard, Surfers Paradise QLD 4217",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://cocobeautylounge.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 416 422 507",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Sns Colour On Natural Nails",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full Set Sns",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://cocobeautylounge.com.au/services",
+    "sourceUrls": [
+      "https://cocobeautylounge.com.au/",
+      "https://www.instagram.com/cocobeautyloungeau"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.999754,
+    "lng": 153.428253,
+    "facebook": "https://www.facebook.com/cocobeautyloungeau"
+  }
+]

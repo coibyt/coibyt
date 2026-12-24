@@ -1,0 +1,1101 @@
+[
+  {
+    "id": "au-elite-nail-design-and-beauty-joondalup",
+    "name": "Elite Nail Design and Beauty",
+    "area": "perth-north-west",
+    "address": "Unit 1/19 Mercer Lane, Joondalup WA 6027",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://elitebusinessstudios.com/",
+    "bookingUrl": "https://www.fresha.com/book-now/elite-nail-design-beauty-rtptk4fj/services?pId=40001",
+    "bookingPlatform": "fresha",
+    "phone": "+61 8 9407 2949",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://elitebusinessstudios.com/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -31.743563,
+    "lng": 115.760902,
+    "facebook": "https://www.facebook.com/elitenailsperth",
+    "embed": false
+  },
+  {
+    "id": "au-diamond-nails-and-beauty-warnbro",
+    "name": "Diamond Nails and Beauty",
+    "area": "perth-south-west",
+    "address": "SP058 Shopping Warnbro Centre, 206 Warnbro Sound Avenue, Warnbro WA 6169",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://diamondnailswa.com/#booking",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 452 157 575",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Pedicure",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://diamondnailswa.com/#booking",
+    "sourceUrls": [
+      "https://diamondnailswa.com/#booking"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -32.345615,
+    "lng": 115.762596,
+    "facebook": "https://www.facebook.com/DiamondNailsWA"
+  },
+  {
+    "id": "au-glamour-nail-bar-cockburn-central",
+    "name": "Glamour Nail Bar",
+    "area": "perth-south-west",
+    "address": "Unit 1/2 Points Way, Cockburn Central WA 6164",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.glamournailbar.com.au/",
+    "bookingUrl": "https://bookings.gettimely.com/glamournailbar/bb/book",
+    "bookingPlatform": "timely",
+    "phone": "+61 8 6397 2562",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Soft gel nail extensions",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "ACRYLIC full set toes",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.glamournailbar.com.au/services/",
+    "sourceUrls": [
+      "https://www.glamournailbar.com.au/",
+      "https://www.instagram.com/glamournailbar"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -32.126301,
+    "lng": 115.85675,
+    "facebook": "https://www.facebook.com/glamournailbar",
+    "embed": true
+  },
+  {
+    "id": "au-fabulous-nails-beauty-morley",
+    "name": "Fabulous Nails & Beauty",
+    "area": "perth-north-east",
+    "address": "2A Progress Street, Morley WA 6062",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.fabulousnails.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 8 9375 5099",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://fabulousnails.com.au/",
+      "https://www.instagram.com/fabulous_nails_beauty"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -31.895939,
+    "lng": 115.896568,
+    "facebook": "https://www.facebook.com/fabulous.nails.beauty"
+  },
+  {
+    "id": "au-glamour-nail-bar-subiaco",
+    "name": "Glamour Nail Bar",
+    "area": "perth-inner-city",
+    "address": "423 Hay Street, Subiaco WA 6008",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://glamournailbar.com.au",
+    "bookingUrl": "https://bookings.gettimely.com/glamournailbar/bb/book",
+    "bookingPlatform": "timely",
+    "phone": "+61 8 9380 4677",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Soft gel nail extensions",
+        "amount": 140,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "ACRYLIC full set toes",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.glamournailbar.com.au/services/",
+    "sourceUrls": [
+      "https://www.glamournailbar.com.au/",
+      "https://www.instagram.com/glamournailbar"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -31.947212,
+    "lng": 115.82531,
+    "facebook": "https://www.facebook.com/glamournailbar",
+    "embed": true
+  },
+  {
+    "id": "au-rosy-nails-and-spa-bateman",
+    "name": "Rosy Nails and Spa",
+    "area": "perth-south-west",
+    "address": "131 Somerville Boulevard, Bateman WA 6150",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.winthropvillage.com.au/rosy-nails-and-spa/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 450 487 029",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.winthropvillage.com.au/rosy-nails-and-spa/",
+      "https://www.instagram.com/winthropvillagesc"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -32.058857,
+    "lng": 115.832291,
+    "facebook": "https://www.facebook.com/WinthropVillageShoppingCentre"
+  },
+  {
+    "id": "au-nails-2-remember-rivervale",
+    "name": "Nails 2 Remember",
+    "area": "perth-south-east",
+    "address": "Shop 7/49 Great Eastern Highway, Rivervale WA 6103",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nails2remember.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 477 175 584",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nails2remember.com.au/",
+      "https://www.instagram.com/nails2rememberperth"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -31.956171,
+    "lng": 115.908157,
+    "facebook": "https://www.facebook.com/Nails2Remember"
+  },
+  {
+    "id": "au-high-society-nails-and-beauty-subiaco",
+    "name": "High Society Nails and Beauty",
+    "area": "perth-inner-city",
+    "address": "Subiaco Square, shop 8/29 Station Street, Subiaco WA 6008",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://highsocietynails.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Overlay Acrylic",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full Set Acrylic",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full Set of Softgel",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "HS Signature Pedicure",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://highsocietynails.com.au/services-and-prices/",
+    "sourceUrls": [
+      "https://highsocietynails.com.au/",
+      "https://www.instagram.com/highsocietynailnbeauty"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -31.944061,
+    "lng": 115.823959,
+    "facebook": "https://www.facebook.com/Highsocietynailsandbeauty"
+  },
+  {
+    "id": "au-the-library-nail-salon-perth",
+    "name": "The Library Nail Salon",
+    "area": "perth-inner-city",
+    "address": "Shop 53-55 London Court, 647 Hay Street, Perth WA 6000",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.thelibrarynailsalon.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 435 563 999",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel Manicure",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Pedicure",
+        "amount": 77,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel X Extensions short to medium length",
+        "amount": 98,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel X Extensions Toes",
+        "amount": 98,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Dip Powder on Natural Nails",
+        "amount": 77,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thelibrarynailsalon.com.au/price-list",
+    "sourceUrls": [
+      "https://www.thelibrarynailsalon.com.au/",
+      "https://www.instagram.com/thelibrarynailsalon",
+      "https://www.tiktok.com/@thelibrarynailsalon"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -31.95532,
+    "lng": 115.858719,
+    "facebook": "https://www.facebook.com/1211990158862822"
+  },
+  {
+    "id": "au-polished-nails-and-spa-mount-hawthorn",
+    "name": "Polished Nails and Spa - Mount Hawthorn",
+    "area": "perth-inner-city",
+    "address": "3/190 Scarborough Beach Road, Mount Hawthorn WA 6016",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.polishednails.beauty/",
+    "bookingUrl": "https://polishednailsandspa.gettimely.com/",
+    "bookingPlatform": "timely",
+    "phone": "+61 433 501 991",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://polishednails.beauty/",
+      "https://www.instagram.com/polishednailsandspaperth",
+      "https://www.tiktok.com/@polishednailsandspa"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -31.920111,
+    "lng": 115.836311,
+    "facebook": "https://www.facebook.com/polishednailsandspaperth",
+    "embed": true
+  },
+  {
+    "id": "au-nail-plus-como",
+    "name": "Nail Plus",
+    "area": "perth-south-east",
+    "address": "Como Centre, Suite 2/25 Preston Street, Como WA 6152",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://magical-pixie-427fc8.netlify.app/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 431 159 015",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "SNS Overlay",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "SNS Extension",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Overlay",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Extension",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Buff, Shape, Gel Polish",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://magical-pixie-427fc8.netlify.app/",
+    "sourceUrls": [
+      "https://magical-pixie-427fc8.netlify.app/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -31.994297,
+    "lng": 115.859039,
+    "facebook": "https://www.facebook.com/347201918487400"
+  },
+  {
+    "id": "au-little-nail-co-claremont",
+    "name": "Little Nail Co",
+    "area": "perth-inner-city",
+    "address": "5/136 Railway Street, Claremont WA 6010",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.littlenailco.com.au/",
+    "bookingUrl": "https://bookings.gettimely.com/littlenailco/book",
+    "bookingPlatform": "timely",
+    "phone": "+61 404 472 456",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.littlenailco.com.au/",
+      "https://www.instagram.com/little.nailco"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -31.983696,
+    "lng": 115.769852,
+    "facebook": "https://www.facebook.com/little.nailco",
+    "embed": true
+  },
+  {
+    "id": "au-greenbox-nails-north-perth",
+    "name": "Greenbox Nails",
+    "area": "perth-inner-city",
+    "address": "362 Fitzgerald Street, North Perth WA 6006",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.greenboxnails.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 492 983 270",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://greenboxnails.com/services/manicure/",
+    "sourceUrls": [
+      "http://greenboxnails.com/",
+      "https://www.instagram.com/greenboxnails"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -31.934175,
+    "lng": 115.8591,
+    "facebook": "https://www.facebook.com/greenboxnails"
+  },
+  {
+    "id": "au-va-glamour-beauty-kinross",
+    "name": "VA Glamour Beauty",
+    "area": "perth-north-west",
+    "address": "Shop 3/3 Selkirk Drive, Kinross WA 6028",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://vaglamourbeauty.com.au/",
+    "bookingUrl": "https://www.fresha.com/book-now/va-glamour-beauty-kinross-ejhiujct/all-offer?share=true&pId=2802784",
+    "bookingPlatform": "fresha",
+    "phone": "+61 420 648 888",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.vaglamourbeauty.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -31.718386,
+    "lng": 115.741287,
+    "facebook": "https://www.facebook.com/vaglamourbeautycabramatta",
+    "embed": false
+  },
+  {
+    "id": "au-the-one-spa-and-beauty-in-wanneroo",
+    "name": "The One Spa and Beauty in Wanneroo",
+    "area": "perth-north-west",
+    "address": "Wanneroo Shopping Centre, 950 Wanneroo Road, Wanneroo WA 6065",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://theonenails.com.au/",
+    "bookingUrl": "https://kensingtonnailart.setmore.com/",
+    "bookingPlatform": "setmore",
+    "phone": "+61 8 9307 8883",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.theonenails.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -31.751024,
+    "lng": 115.805489,
+    "facebook": "https://www.facebook.com/472346659296715",
+    "embed": true
+  },
+  {
+    "id": "au-dreamy-touch-nail-and-beauty-thornlie",
+    "name": "Dreamy Touch Nail and Beauty",
+    "area": "perth-south-east",
+    "address": "318 Spencer Road, Thornlie WA 6108",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://dreamytouch.com.au/",
+    "bookingUrl": "https://app.squareup.com/appointments/book/imm1rkikc5bbo9/L8CP2SBD6ZEBT/start",
+    "bookingPlatform": "square",
+    "phone": "+61 416 126 571",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.dreamytouch.com.au/",
+      "https://www.instagram.com/dreamytouchnailandbeauty"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -32.055641,
+    "lng": 115.963409,
+    "facebook": "https://www.facebook.com/555346027662954",
+    "embed": true
+  },
+  {
+    "id": "au-alba-nail-design-hilton",
+    "name": "Alba Nail Design",
+    "area": "perth-south-west",
+    "address": "1/279 South Street, Hilton WA 6163",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://beverleygrace-nailartist.book.app/",
+    "bookingUrl": "https://www.ovatu.com?source=bookapp-site&business=beverley-grace-nail-artist",
+    "bookingPlatform": "ovatu",
+    "phone": "+61 457 663 899",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beverleygrace-nailartist.book.app/",
+      "https://www.instagram.com/beverleygrace.nailartist"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -32.063393,
+    "lng": 115.780861,
+    "facebook": "https://www.facebook.com/beverleygrace.nailartist",
+    "embed": false
+  },
+  {
+    "id": "au-joy-nails-wanneroo",
+    "name": "Joy Nails",
+    "area": "perth-north-west",
+    "address": "4/964 Wanneroo Road, Wanneroo WA 6065",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.joynails.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 8 9306 8589",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full Set Toes",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Premium Spa Pedicure",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.joynails.com.au/pricelist",
+    "sourceUrls": [
+      "https://www.joynails.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -31.750929,
+    "lng": 115.803253,
+    "facebook": "https://www.facebook.com/259155843940024"
+  },
+  {
+    "id": "au-charl-nails-wellness-kelmscott",
+    "name": "Charl Nails & Wellness",
+    "area": "perth-south-east",
+    "address": "Shop 5/2784 Albany Highway, Kelmscott WA 6111",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://charlnailsandwellness.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 451 834 917",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Full Set (No Colour)",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Full Set (Colour)",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB Full Set",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel X",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://charlnailsandwellness.com/services.html",
+    "sourceUrls": [
+      "https://charlnailsandwellness.com/",
+      "https://www.instagram.com/charl.nails.wellness"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -32.112648,
+    "lng": 116.014412,
+    "facebook": "https://www.facebook.com/p/Charl-Nails-Wellness-61586722506792"
+  },
+  {
+    "id": "au-le-beau-clinic-spa-kardinya",
+    "name": "Le Beau Clinic & Spa",
+    "area": "perth-south-west",
+    "address": "75 Gilbertson Road, Kardinya WA 6163",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.day-spa-perth.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 8 9331 1122",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Pedicure - 30 mins",
+        "amount": 97,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Ultra Pedicure - 50 mins",
+        "amount": 149,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.day-spa-perth.com.au/hands-foot/",
+    "sourceUrls": [
+      "https://www.day-spa-perth.com.au",
+      "https://www.instagram.com/lebeauclinicspaperth"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -32.068981,
+    "lng": 115.81929,
+    "facebook": "https://www.facebook.com/LeBeauClinicSpa"
+  },
+  {
+    "id": "au-mollylash-eyelash-extensions-wembley",
+    "name": "Mollylash Eyelash Extensions",
+    "area": "perth-inner-city",
+    "address": "G2/334 Cambridge Street, Wembley WA 6014",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://mollylash.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 416 370 290",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mollylash.com.au/",
+      "https://www.instagram.com/ilovemollylash"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -31.940701,
+    "lng": 115.811226,
+    "facebook": "https://www.facebook.com/ilovemollylash"
+  },
+  {
+    "id": "au-le-corte-beauty-clinic-balcatta",
+    "name": "Le Corte Beauty Clinic",
+    "area": "perth-north-west",
+    "address": "Northlands Plaza, 9/201 Amelia Street, Balcatta WA 6021",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.lecortebeauty.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Shellac Paint",
+        "amount": 32,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express Pedicure (No Paint)",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express Manicure (No Paint)",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.lecortebeauty.com.au/manicures-pedicures",
+    "sourceUrls": [
+      "https://www.lecortebeauty.com.au/",
+      "https://www.instagram.com/lecortebeautyclinicperth"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -31.873468,
+    "lng": 115.830254,
+    "facebook": "https://www.facebook.com/LeCorteBeautyClinic"
+  },
+  {
+    "id": "au-perth-lash-extensions-west-perth",
+    "name": "Perth Lash Extensions",
+    "area": "perth-inner-city",
+    "address": "City West Centre, S13 Plaistowe Mews, 102 Railway Street, West Perth WA 6005",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://perthlashextensions.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 422 783 553",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://perthlashextensions.com.au/",
+      "https://www.instagram.com/perthtanslashbeauty",
+      "https://www.tiktok.com/@perthlashes"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -31.944296,
+    "lng": 115.845856,
+    "facebook": "https://www.facebook.com/perthtans"
+  },
+  {
+    "id": "au-perth-lash-extensions-north-perth",
+    "name": "Perth Lash Extensions",
+    "area": "perth-inner-city",
+    "address": "Shop 4/265 Walcott Street, North Perth WA 6006",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://perthlashextensions.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 8 6245 7552",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://perthlashextensions.com.au",
+      "https://www.instagram.com/perthtanslashbeauty",
+      "https://www.tiktok.com/@perthlashes"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -31.922667,
+    "lng": 115.858063,
+    "facebook": "https://www.facebook.com/perthtans"
+  },
+  {
+    "id": "au-decadent-beauty-nedlands",
+    "name": "Decadent Beauty",
+    "area": "perth-inner-city",
+    "address": "2/126 Broadway, Nedlands WA 6009",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.decadentbeauty.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 8 9384 3748",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.decadentbeauty.net/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -31.98608,
+    "lng": 115.814735,
+    "facebook": "https://www.facebook.com/decadentbeautysalon"
+  },
+  {
+    "id": "au-natures-essence-beauty-salon-attadale",
+    "name": "Natures Essence Beauty Salon",
+    "area": "perth-south-west",
+    "address": "24 Hislop Road, Attadale WA 6156",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.naturesessencemelville.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 8 9330 8588",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.naturesessencemelville.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -32.03083,
+    "lng": 115.809006,
+    "facebook": "https://www.facebook.com/255527861143833"
+  },
+  {
+    "id": "au-rockabella-beauty-attadale",
+    "name": "Rockabella Beauty",
+    "area": "perth-south-west",
+    "address": "14 Hislop Road, Attadale WA 6156",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.rockabellabeauty.com.au/",
+    "bookingUrl": "https://www.fresha.com/book-now/rockabella-beauty-lejnleqc/all-offer?share=true&pId=2688804",
+    "bookingPlatform": "fresha",
+    "phone": "+61 476 453 334",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.rockabellabeauty.com.au/",
+      "https://www.instagram.com/rockabellabeautyperth"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -32.031002,
+    "lng": 115.809158,
+    "facebook": "https://www.facebook.com/profile.php?id=61580478303918",
+    "embed": false
+  },
+  {
+    "id": "au-cult-cosmetica-inglewood",
+    "name": "Cult Cosmetica",
+    "area": "perth-inner-city",
+    "address": "828A Beaufort Street, Inglewood WA 6052",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.cultcosmetica.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 8 9473 1679",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.cultcosmetica.com.au/",
+      "https://www.instagram.com/cultcosmetica.au",
+      "https://www.tiktok.com/@cultcosmetica.au"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -31.923941,
+    "lng": 115.883202,
+    "facebook": "https://www.facebook.com/cultcosmetica"
+  },
+  {
+    "id": "au-lvo-beauty-lounge-victoria-park",
+    "name": "Lvo Beauty Lounge",
+    "area": "perth-south-east",
+    "address": "Central Shopping Ctr, Shop 18/366 Albany Highway, Victoria Park WA 6100",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.lvolounge.com/",
+    "bookingUrl": "https://www.fresha.com/providers/89635",
+    "bookingPlatform": "fresha",
+    "phone": "+61 8 6107 4667",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lvolounge.com/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -31.97382,
+    "lng": 115.89782,
+    "facebook": "https://www.facebook.com/868113293354828",
+    "embed": false
+  },
+  {
+    "id": "au-mahala-skin-and-beauty-bicton",
+    "name": "Mahala Skin and Beauty",
+    "area": "perth-south-west",
+    "address": "Shop 6/103 Harris Street, Bicton WA 6157",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://mahalaskinandbeauty.com.au/",
+    "bookingUrl": "https://home.shortcutssoftware.com/mahalaskinbeauty",
+    "bookingPlatform": "other",
+    "phone": "+61 8 9339 4169",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mahalaskinandbeauty.com.au/",
+      "https://www.instagram.com/mahalaskinandbeauty"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -32.026253,
+    "lng": 115.787094,
+    "facebook": "https://www.facebook.com/mahalaskinandbeauty",
+    "embed": false
+  },
+  {
+    "id": "au-essence-of-lily-cottesloe",
+    "name": "Essence of Lily",
+    "area": "perth-inner-city",
+    "address": "36 Eric Street, Cottesloe WA 6011",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.essenceoflily.com.au/",
+    "bookingUrl": "https://apps.kitomba.com/bookings/essenceoflily",
+    "bookingPlatform": "kitomba",
+    "phone": "+61 409 094 931",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "OPI Gel Polish Fingers",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Spa Manicure",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Manicure",
+        "amount": 68,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "OPI Gel Polish Toes",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Bora Bora Pedicure",
+        "amount": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.essenceoflily.com.au/all-services",
+    "sourceUrls": [
+      "https://www.essenceoflily.com.au/",
+      "https://www.instagram.com/essence_of_lily"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -31.98934,
+    "lng": 115.757233,
+    "facebook": "https://www.facebook.com/EssenceOfLilly",
+    "embed": true
+  },
+  {
+    "id": "au-bassendean-beauty-salon-bassendean",
+    "name": "Bassendean Beauty Salon",
+    "area": "perth-north-east",
+    "address": "Unit 3/85 Old Perth Road, Bassendean WA 6054",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.bassendeanbeautysalonwa.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 8 6278 1003",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.bassendeanbeautysalonwa.com/",
+      "https://www.instagram.com/bassendeanbeautysalon"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -31.905062,
+    "lng": 115.952446,
+    "facebook": "https://www.facebook.com/BassendeanBeautySalon"
+  },
+  {
+    "id": "au-skinsense-beauty-therapy-perth",
+    "name": "Skinsense Beauty Therapy",
+    "area": "perth-north-west",
+    "address": "Warwick Entertainment Centre, 639 Beach Road, Perth WA 6024",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.skinsensebeautytherapy.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 8 9203 5200",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.skinsensebeautytherapy.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -31.84515,
+    "lng": 115.809036,
+    "facebook": "https://www.facebook.com/pages/Skinsense-Beauty-Therapy/156475227713627"
+  },
+  {
+    "id": "au-brow-tribe-perth",
+    "name": "Brow Tribe",
+    "area": "perth-south-east",
+    "address": "Unit 4/17 Pattie Street, Perth WA 6107",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.browtribe.com.au/",
+    "bookingUrl": "https://bookings.gettimely.com/browtribe1/bb/purchase",
+    "bookingPlatform": "timely",
+    "phone": "+61 423 830 568",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.browtribe.com.au/",
+      "https://www.instagram.com/_browtribe_"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -32.016224,
+    "lng": 115.936295,
+    "facebook": "https://www.facebook.com/search/top",
+    "embed": true
+  },
+  {
+    "id": "au-miss-q-hair-and-body-spa-morley",
+    "name": "Miss Q Hair and Body Spa",
+    "area": "perth-north-east",
+    "address": "2/144 Russell Street, Morley WA 6062",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://missqhairnbody.com.au/",
+    "bookingUrl": "https://clients.mase.cloud/shopDetail?custId=MISSQ&compId=517179910730448896",
+    "bookingPlatform": "other",
+    "phone": "+61 8 6155 3836",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://missqhairnbody.com.au/",
+      "https://www.instagram.com/missqhairnbodyspa",
+      "https://www.tiktok.com/@miss.q.hair.and.b"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -31.901503,
+    "lng": 115.901245,
+    "facebook": "https://www.facebook.com/missqspa",
+    "embed": true
+  },
+  {
+    "id": "au-perfect-brows-hair-beauty-bassendean",
+    "name": "Perfect Brows hair & Beauty",
+    "area": "perth-north-east",
+    "address": "38 Old Perth Road, Bassendean WA 6054",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://perfectbrowsandbeauty.com.au/",
+    "bookingUrl": "https://perfect-brows-and-beauty.square.site/",
+    "bookingPlatform": "square",
+    "phone": "+61 406 252 470",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Shellac Manicure",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Nail",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://perfectbrowsandbeauty.com.au/pricing/",
+    "sourceUrls": [
+      "https://perfectbrowsandbeauty.com.au/",
+      "https://www.instagram.com/perfectbrowsandbeauty2020"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -31.904032,
+    "lng": 115.948685,
+    "facebook": "https://www.facebook.com/107852754419740",
+    "embed": true
+  }
+]

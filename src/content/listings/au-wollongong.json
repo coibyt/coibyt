@@ -1,0 +1,152 @@
+[
+  {
+    "id": "au-mcs-beauty-studio-figtree",
+    "name": "MC's Beauty Studio",
+    "area": "wollongong",
+    "address": "1/22 Walang Avenue, Figtree NSW 2525",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://mcsbeautystudio.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 4227 1187",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel Overlays",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full Manicure",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full Pedicure",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Polish",
+        "amount": 15,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://mcsbeautystudio.com.au/pricing-list/",
+    "sourceUrls": [
+      "https://mcsbeautystudio.com.au/",
+      "https://www.instagram.com/mcsbeautystudio"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -34.424835,
+    "lng": 150.857254,
+    "facebook": "https://www.facebook.com/beautyfigtree"
+  },
+  {
+    "id": "au-ncb-salons-lake-illawarra",
+    "name": "NCB Salons",
+    "area": "wollongong",
+    "address": "80 Addison Avenue, Lake Illawarra NSW 2528",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.ncbsalons.com/",
+    "bookingUrl": "https://apps.kitomba.com/bookings/ncbsalons",
+    "bookingPlatform": "kitomba",
+    "phone": "+61 2 4206 8681",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ncbsalons.com/",
+      "https://www.instagram.com/ncb_salons"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -34.541481,
+    "lng": 150.856766,
+    "facebook": "https://www.facebook.com/NCBillawarra",
+    "embed": true
+  },
+  {
+    "id": "au-xquisite-styles-salon-barrack-heights",
+    "name": "Xquisite Styles Salon",
+    "area": "wollongong",
+    "address": "9 Jones Avenue, Barrack Heights NSW 2528",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.xquisite.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 4296 3552",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Full Set of Nails",
+        "amount": 75,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Full Set of Nails",
+        "amount": 50,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.xquisite.com.au/",
+    "sourceUrls": [
+      "https://www.xquisite.com.au/",
+      "https://www.instagram.com/xquisite.styles"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -34.553658,
+    "lng": 150.845795,
+    "facebook": "https://www.facebook.com/XquisiteStyles"
+  },
+  {
+    "id": "au-naveen-skin-face-body-albion-park",
+    "name": "Naveen Skin Face Body",
+    "area": "wollongong",
+    "address": "152 Tongarra Road, Albion Park NSW 2527",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.naveenskinfacebody.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 4256 5129",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Spa manicure (30 minutes)",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Spa pedicure (30 minutes)",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Fingers or Toes",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.naveenskinfacebody.com.au/services/beauty-services-albion-park",
+    "sourceUrls": [
+      "https://www.naveenskinfacebody.com.au/",
+      "https://www.instagram.com/naveen_skin_face_body"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -34.57074,
+    "lng": 150.77301,
+    "facebook": "https://www.facebook.com/skindeepap"
+  }
+]

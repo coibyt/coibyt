@@ -1,0 +1,237 @@
+[
+  {
+    "id": "au-da-vinci-nail-artisan-launceston",
+    "name": "Da Vinci Nail Artisan",
+    "area": "launceston",
+    "address": "Suite 3/29 Cameron Street, Launceston TAS 7250",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.davincinails.com.au/",
+    "bookingUrl": "https://davincinails.gettimely.com/book",
+    "bookingPlatform": "timely",
+    "phone": "+61 3 6331 0010",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "SNS Overlay",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Mani",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Overlays",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.davincinails.com.au/services",
+    "sourceUrls": [
+      "https://www.davincinails.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -41.434574,
+    "lng": 147.140549,
+    "facebook": "https://www.facebook.com/davincinail",
+    "embed": true
+  },
+  {
+    "id": "au-divine-innovation-beauty-centre-launceston",
+    "name": "Divine Innovation Beauty Centre",
+    "area": "launceston",
+    "address": "1 Amy Road, Launceston TAS 7250",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.divineinnovation.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 3 6344 5557",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://divineinnovation.com.au/",
+      "https://www.instagram.com/divineinnovation"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -41.448158,
+    "lng": 147.166138,
+    "facebook": "https://www.facebook.com/DivineInnovationBeautyCentre%20"
+  },
+  {
+    "id": "au-purebody-launceston",
+    "name": "Purebody",
+    "area": "launceston",
+    "address": "Shop/24 Yorktown Square, Launceston TAS 7250",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.purebody.com.au",
+    "bookingUrl": "https://www.fresha.com/book-now/purebody-xju6fcd6/services?lid=1129983&pId=1071577",
+    "bookingPlatform": "fresha",
+    "phone": "+61 3 6334 2205",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel Toe Overlays - Full Set 45mins",
+        "amount": 62,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Purebody Manicure 45min",
+        "amount": 52,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Spa Pedicure 1h",
+        "amount": 77,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Spa Manicure 45min",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Manicure 1h",
+        "amount": 72,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.purebody.com.au/nails",
+    "sourceUrls": [
+      "https://www.purebody.com.au/",
+      "https://www.instagram.com/purebody_launceston"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -41.435207,
+    "lng": 147.140747,
+    "facebook": "https://www.facebook.com/purebody.launceston",
+    "embed": false
+  },
+  {
+    "id": "au-elysian-beauty-and-wellness-launceston",
+    "name": "Elysian Beauty and Wellness",
+    "area": "launceston",
+    "address": "1/105 St John Street, Launceston TAS 7250",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.elysianbeautywellness.com/",
+    "bookingUrl": "https://bookings.gettimely.com/elysianbeautywellness/bb/book",
+    "bookingPlatform": "timely",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "BIAB Overlays Full Set over Natural Nails",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish Hands",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish Toes",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full Set of Dip Nails",
+        "amount": 88,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.elysianbeautywellness.com/prices",
+    "sourceUrls": [
+      "https://www.elysianbeautywellness.com/",
+      "https://www.instagram.com/elysianbeautyandwellness"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -41.438076,
+    "lng": 147.139511,
+    "facebook": "https://www.facebook.com/elysianbeautytas",
+    "embed": true
+  },
+  {
+    "id": "au-elements-of-beauty-launceston",
+    "name": "Elements of Beauty",
+    "area": "launceston",
+    "address": "2 Earl Street, Launceston TAS 7250",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.elementsofbeauty.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 407 528 432",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel overlay - toes",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel overlay - hands",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.elementsofbeauty.com.au/treatments",
+    "sourceUrls": [
+      "https://www.elementsofbeauty.com.au/",
+      "https://www.instagram.com/elementsofbeautylaunceston"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -41.435993,
+    "lng": 147.141403,
+    "facebook": "https://www.facebook.com/elementsofbeautytas"
+  },
+  {
+    "id": "au-perfect-pick-for-you-pp4u-kings-meadows",
+    "name": "Perfect Pick For You ( PP4U )",
+    "area": "launceston",
+    "address": "Kings Court Shopping Centre, 2 Innocent Street, Kings Meadows TAS 7249",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.perfectpick4u.com/",
+    "bookingUrl": "https://app.squareup.com/appointments/book/v6ytlgkaj0g0lf/LYSWWJC4TCSWY/start",
+    "bookingPlatform": "square",
+    "phone": "+61 406 486 058",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.perfectpick4u.com/",
+      "https://www.instagram.com/perfectpick4u"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -41.463966,
+    "lng": 147.161011,
+    "facebook": "https://www.facebook.com/profile.php?id=61588486959988",
+    "embed": true
+  }
+]

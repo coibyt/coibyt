@@ -1,0 +1,72 @@
+[
+  {
+    "id": "au-sunshine-nails-avoca",
+    "name": "Sunshine Nails",
+    "area": "bundaberg",
+    "address": "Shop 339, Sugarland Plaza Bundaberg, Shop 425/119 Takalvan Street, Avoca QLD 4670",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://sunshinenailsbundaberg.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 7 4152 5497",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://sunshinenailsbundaberg.com/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -24.887369,
+    "lng": 152.318604,
+    "facebook": "https://www.facebook.com/626871237470646"
+  },
+  {
+    "id": "au-j-beauty-bar-bundaberg-bundaberg-central",
+    "name": "J Beauty Bar Bundaberg",
+    "area": "bundaberg",
+    "address": "51 Bourbong Street, Bundaberg Central QLD 4670",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://jbeautybar.com.au/",
+    "bookingUrl": "https://www.fresha.com/a/j-beauty-bar-bundaberg-central-51-bourbong-street-mwpcyhq7/booking?menu=true&dppub=true",
+    "bookingPlatform": "fresha",
+    "phone": "+61 457 163 934",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://jbeautybar.com.au/",
+      "https://www.instagram.com/jbeautybarbundaberg"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -24.865009,
+    "lng": 152.352386,
+    "facebook": "https://www.facebook.com/433878990513591",
+    "embed": false
+  },
+  {
+    "id": "au-essence-spa-beauty-bundaberg",
+    "name": "Essence Spa & Beauty",
+    "area": "bundaberg",
+    "address": "Shop 1/31 Woongarra Street, Bundaberg QLD 4670",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.essencespaandbeauty.com.au",
+    "bookingUrl": "https://apps.kitomba.com/bookings/essencebunda",
+    "bookingPlatform": "kitomba",
+    "phone": "+61 7 4154 4570",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://essencespaandbeauty.com.au/",
+      "https://www.instagram.com/essencespaandbeauty"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -24.866375,
+    "lng": 152.352203,
+    "facebook": "https://www.facebook.com/EssenceSpaAndBeauty",
+    "embed": true
+  }
+]

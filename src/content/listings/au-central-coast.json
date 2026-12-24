@@ -1,0 +1,185 @@
+[
+  {
+    "id": "au-sweet-vixen-nails-gosford",
+    "name": "Sweet Vixen Nails",
+    "area": "central-coast",
+    "address": "Unit 9/6 Bradys Gully Road, Gosford NSW 2250",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://benotely.com/sweetvixennails",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 407 328 409",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Polygel Overlays - Short",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Polygel - Medium",
+        "amount": 85,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Polygel Overlay - Long",
+        "amount": 95,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Full Cover Tips",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure - Dry",
+        "amount": 60,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://benotely.com/sweetvixennails",
+    "sourceUrls": [
+      "https://benotely.com/sweetvixennails",
+      "https://www.instagram.com/sweet_vixen_nails"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.416721,
+    "lng": 151.352448,
+    "facebook": "https://www.facebook.com/leahsvnails"
+  },
+  {
+    "id": "au-redhead-nails-wamberal",
+    "name": "Redhead Nails",
+    "area": "central-coast",
+    "address": "33 Windsor Road, Wamberal NSW 2260",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.redheadnails.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 400 224 080",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.redheadnails.com/",
+      "https://www.instagram.com/redheadnails.au"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.425812,
+    "lng": 151.43045,
+    "facebook": "https://www.facebook.com/redheadnails.au"
+  },
+  {
+    "id": "au-magenta-nails-central-coast",
+    "name": "Magenta Nails",
+    "area": "central-coast",
+    "address": "406 Ocean View Road, Central Coast NSW 2257",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://magentanails.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 455 067 566",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://magentanails.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.513931,
+    "lng": 151.335571,
+    "facebook": "https://www.facebook.com/MagentaNailsEttalongBeach"
+  },
+  {
+    "id": "au-elle-la-femme-terrigal",
+    "name": "Elle la femme",
+    "area": "central-coast",
+    "address": "4a/1a Campbell Crescent, Terrigal NSW 2260",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ellelafemme.com.au/",
+    "bookingUrl": "https://book.squareup.com/appointments/l7j9y8ol9dgq5p/location/LVYD6REEYEXT2/services",
+    "bookingPlatform": "square",
+    "phone": "+61 481 124 166",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ellelafemme.com.au/",
+      "https://www.instagram.com/elle.la.femme",
+      "https://www.tiktok.com/@elle.lafemme"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.446518,
+    "lng": 151.443436,
+    "facebook": "https://www.facebook.com/853483574524685",
+    "embed": true
+  },
+  {
+    "id": "au-face-on-beauty-erina",
+    "name": "Face On Beauty",
+    "area": "central-coast",
+    "address": "3/30 Karalta Road, Erina NSW 2250",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.faceon.com.au/",
+    "bookingUrl": "https://phorest.com/book/salons/faceon",
+    "bookingPlatform": "phorest",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pedicure",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.faceon.com.au/hand-foot-care",
+    "sourceUrls": [
+      "https://www.faceon.com.au/",
+      "https://www.instagram.com/faceonbeautys"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.438782,
+    "lng": 151.386612,
+    "facebook": "https://www.facebook.com/faceonbeautysalon",
+    "embed": true
+  },
+  {
+    "id": "au-anjule-beauty-therapy-terrigal",
+    "name": "Anjule Beauty Therapy",
+    "area": "central-coast",
+    "address": "Unit 5/12 Bellbird Avenue, Terrigal NSW 2260",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.anjule.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 4385 6999",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.anjule.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.441837,
+    "lng": 151.433212,
+    "facebook": "https://www.facebook.com/anjulebeautytherapy"
+  }
+]

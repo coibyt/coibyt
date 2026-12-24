@@ -1,4 +1,4 @@
-import type { Country, Lang } from "./index";
+import type { Country, Lang, Market } from "./index";
 
 export const COUNTRY_NAME: Record<Country, Record<Lang, string>> = {
   FI: { fi: "Suomi", en: "Finland", vi: "Phần Lan", de: "Finnland", pl: "Finlandia", cs: "Finsko" },
@@ -7,6 +7,7 @@ export const COUNTRY_NAME: Record<Country, Record<Lang, string>> = {
   PL: { fi: "Puola", en: "Poland", vi: "Ba Lan", de: "Polen", pl: "Polska", cs: "Polsko" },
   CZ: { fi: "Tšekki", en: "Czech Republic", vi: "Cộng hòa Séc", de: "Tschechien", pl: "Czechy", cs: "Česko" },
   GB: { fi: "Iso-Britannia", en: "United Kingdom", vi: "Vương quốc Anh", de: "Großbritannien", pl: "Wielka Brytania", cs: "Velká Británie" },
+  AU: { fi: "Australia", en: "Australia", vi: "Úc", de: "Australien", pl: "Australia", cs: "Austrálie" },
 };
 
 // Which province, region or state each directory city belongs to, for the area
@@ -113,7 +114,18 @@ const CITIES: Record<string, string[]> = {
   Scotland: ["edinburgh", "glasgow", "aberdeen", "dundee", "inverness", "stirling", "perth", "paisley", "falkirk", "dunfermline", "ayr"],
   Wales: ["cardiff", "swansea", "newport", "wrexham"],
   "Northern Ireland": ["belfast", "derry", "lisburn", "newry", "bangor"],
+  // Australia, by market id: Newcastle, Perth and Ipswich are British cities too
+  "New South Wales": ["au-sydney", "au-central-coast", "au-newcastle", "au-wollongong", "au-albury-wodonga", "au-wagga-wagga", "au-maitland", "au-port-macquarie", "au-coffs-harbour", "au-port-stephens", "au-tamworth", "au-dubbo", "au-orange", "au-bathurst", "au-lismore", "au-ballina", "au-byron-bay", "au-tweed-heads", "au-nowra"],
+  Victoria: ["au-melbourne", "au-geelong", "au-mornington-peninsula", "au-ballarat", "au-bendigo", "au-shepparton", "au-mildura", "au-warrnambool", "au-traralgon"],
+  Queensland: ["au-brisbane", "au-gold-coast", "au-sunshine-coast", "au-logan", "au-ipswich", "au-moreton-bay", "au-cairns", "au-townsville", "au-toowoomba", "au-mackay", "au-rockhampton", "au-bundaberg", "au-hervey-bay", "au-gladstone"],
+  "Western Australia": ["au-perth", "au-mandurah", "au-bunbury", "au-busselton", "au-geraldton", "au-albany", "au-kalgoorlie"],
+  "South Australia": ["au-adelaide", "au-mount-gambier"],
+  Tasmania: ["au-hobart", "au-launceston", "au-devonport", "au-burnie"],
+  "Australian Capital Territory": ["au-canberra"],
+  "Northern Territory": ["au-darwin", "au-alice-springs"],
 };
 
-/** City slug → region name. */
-export const REGION_OF = new Map(Object.entries(CITIES).flatMap(([region, cities]) => cities.map((c) => [c, region] as const)));
+/** City slug (Australia: market id) → region name. */
+const REGION_OF = new Map(Object.entries(CITIES).flatMap(([region, cities]) => cities.map((c) => [c, region] as const)));
+/** The province, region or state of a directory city. */
+export const regionName = (m: Market) => REGION_OF.get(m.currency === "AUD" ? m.id : m.city);

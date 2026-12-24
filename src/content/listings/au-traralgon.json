@@ -1,0 +1,124 @@
+[
+  {
+    "id": "au-images-skin-and-waxing-centre-moe",
+    "name": "Images Skin and Waxing Centre",
+    "area": "traralgon",
+    "address": "7 Market Street, Moe VIC 3825",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.imagesbeauty.com.au",
+    "bookingUrl": "https://phorest.com/book/salons/imagesskinandwaxingcentre",
+    "bookingPlatform": "phorest",
+    "phone": "+61 3 5127 1999",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Express Pedicure",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express Manicure",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "OPI GelColor Manicure",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "SNS Nail Application (natural nail length)",
+        "amount": 57,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://imagesbeauty.com.au/beauty-treatments/",
+    "sourceUrls": [
+      "https://www.imagesbeauty.com.au/",
+      "https://www.instagram.com/imagesmoe"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -38.173603,
+    "lng": 146.260132,
+    "facebook": "https://www.facebook.com/ImagesSkinandWaxingCentre",
+    "embed": true
+  },
+  {
+    "id": "au-aspire-beauty-and-body-latrobe",
+    "name": "Aspire Beauty and Body",
+    "area": "traralgon",
+    "address": "151 Gilbert Street, Latrobe TAS 7307",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://aspirebeautyandbody.com.au/",
+    "bookingUrl": "http://makeonlinebooking.com/location/29487/aspire-beauty-body",
+    "bookingPlatform": "other",
+    "phone": "+61 427 609 117",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Basic Manicure",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Gel Polish",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "PlexiGel Overlay",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Toes",
+        "amount": 42,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://aspirebeautyandbody.com.au/our-services/",
+    "sourceUrls": [
+      "https://aspirebeautyandbody.com.au/",
+      "https://www.instagram.com/aspirebeautyandbody"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -41.23584,
+    "lng": 146.413986,
+    "facebook": "https://www.facebook.com/aspirebeautybody",
+    "embed": true
+  },
+  {
+    "id": "au-shear-skin-and-beauty-shearwater",
+    "name": "Shear Skin and Beauty",
+    "area": "traralgon",
+    "address": "2-4 Club Drive, Shearwater TAS 7307",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://shearskinandbeauty.com.au/",
+    "bookingUrl": "https://bookings.gettimely.com/shearskinandbeauty/bb/book",
+    "bookingPlatform": "timely",
+    "phone": "+61 419 151 395",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://shearskinandbeauty.com.au/",
+      "https://www.instagram.com/shearskinandbeauty"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -41.160473,
+    "lng": 146.540543,
+    "facebook": "https://www.facebook.com/beautyshearwater",
+    "embed": true
+  }
+]

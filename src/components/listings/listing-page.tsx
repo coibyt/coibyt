@@ -137,7 +137,7 @@ function introOf(m: Market, service: string, place: string, lang: Lang, total: n
   const name = placeName(m, place, lang);
   // German, Polish and Czech say "Berlin Mitte", the others "Kamppi, Helsinki".
   const fullName = lang === "de" || lang === "pl" || lang === "cs" ? cityThenPlace(m, place, lang) : placeInCity(m, place, lang);
-  return listingIntro({ kind: kindOf(m, service), lang, place, city: m.city, name, fullName, total, gb: m.currency === "GBP" });
+  return listingIntro({ kind: kindOf(m, service), lang, place, city: m.city, name, fullName, total, english: m.currency === "GBP" ? "GB" : m.currency === "AUD" ? "AU" : undefined });
 }
 
 export async function listingMetadata(marketId: MarketId, params: ListingParams): Promise<Metadata> {
@@ -480,6 +480,8 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
           <p className="mt-1 text-sm text-ink-500">{t.othersSub} {t.othersOrder}</p>
           {/* The boroughs come from the postcodes (postcodes.io); the Open Government Licence asks for this line. */}
           {m.id === "london" && <p className="mt-1 text-xs text-ink-400">Contains OS data, Royal Mail data and National Statistics data © Crown copyright and database right 2026.</p>}
+          {/* Which area a salon is in comes from the ABS boundaries; their licence asks for this line. */}
+          {m.currency === "AUD" && m.areas.length > 0 && <p className="mt-1 text-xs text-ink-400">Area boundaries: Australian Bureau of Statistics, ASGS Edition 3 (CC BY 4.0).</p>}
           {others.length === 0 && <p className="mt-4 text-sm text-ink-500">{t.empty}</p>}
           {groups.map((g) =>
             g.items.length === 0 ? null : (

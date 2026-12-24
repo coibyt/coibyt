@@ -1,0 +1,225 @@
+[
+  {
+    "id": "au-zoes-boutique-beauty-salon-mandurah",
+    "name": "Zoe's Boutique Beauty Salon",
+    "area": "mandurah",
+    "address": "Unit 5 A/106 Mandurah Terrace, Mandurah WA 6210",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.zoesbeauty.com.au",
+    "bookingUrl": "https://bookings.gettimely.com/zoesboutiquebeautysalon1/bb/book",
+    "bookingPlatform": "timely",
+    "phone": "+61 404 725 544",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Organic BCL spa manicure",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express manicure",
+        "amount": 36,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express pedicure",
+        "amount": 36,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.zoesbeauty.com.au/full-teatment-menu",
+    "sourceUrls": [
+      "https://www.zoesbeauty.com.au"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -32.524605,
+    "lng": 115.724335,
+    "facebook": "https://www.facebook.com/zoesnailandbeauty",
+    "embed": true
+  },
+  {
+    "id": "au-the-haven-halls-head",
+    "name": "The Haven",
+    "area": "mandurah",
+    "address": "14 Guava Way, Halls Head WA 6210",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.thehavenspa.com.au/",
+    "bookingUrl": "https://www.fresha.com/book-now/the-haven-medi-spa-bq7an9mh/all-offer?pId=889903",
+    "bookingPlatform": "fresha",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pedicure",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac application",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac on toes",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Ultimate Manicure",
+        "amount": 100,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.thehavenspa.com.au/services-3-1",
+    "sourceUrls": [
+      "https://www.thehavenspa.com.au/",
+      "https://www.instagram.com/thehavenmedispa"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -32.548275,
+    "lng": 115.702209,
+    "facebook": "https://www.facebook.com/thehavenmedispa",
+    "embed": false
+  },
+  {
+    "id": "au-harper-and-grace-beauty-erskine",
+    "name": "Harper and Grace Beauty",
+    "area": "mandurah",
+    "address": "2/1 Galbraith Loop, Erskine WA 6210",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.harpergrace.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 439 965 504",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Express manicure",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac fingers",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express pedicure",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac toes",
+        "amount": 30,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.harpergrace.com.au/menu/",
+    "sourceUrls": [
+      "https://www.harpergrace.com.au/",
+      "https://www.instagram.com/harper_grace_beauty",
+      "https://www.tiktok.com/@harper.grace.beau"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -32.56591,
+    "lng": 115.681572,
+    "facebook": "https://www.facebook.com/harpergracebeauty"
+  },
+  {
+    "id": "au-spoilt-rotten-mandurah",
+    "name": "Spoilt Rotten",
+    "area": "mandurah",
+    "address": "109 Sanctuary Circuit, Mandurah WA 6211",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://spoiltrottenbeautyspa.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 459 475 457",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pedi-care",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "SNS Nails",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "SNS Overlay",
+        "amount": 49,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Nails",
+        "amount": 49,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://spoiltrottenbeautyspa.com.au/services",
+    "sourceUrls": [
+      "https://spoiltrottenbeautyspa.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -32.609329,
+    "lng": 115.630539,
+    "facebook": "https://www.facebook.com/SpoiltRottenBeautySalon"
+  },
+  {
+    "id": "au-lebeauty-studio-mandurah",
+    "name": "LeBeauty Studio",
+    "area": "mandurah",
+    "address": "8 Magenta Terrace, Mandurah WA 6210",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.lebeautystudio.com.au/",
+    "bookingUrl": "https://www.fresha.com/book-now/lebeauty-room-rs39w1mz/all-offer?share=true&pId=868829",
+    "bookingPlatform": "fresha",
+    "phone": "+61 408 459 194",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lebeautystudio.com.au/",
+      "https://www.instagram.com/lebeauty.studio.mandurah"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -32.509129,
+    "lng": 115.740097,
+    "facebook": "https://www.facebook.com/lebeauty.studio.mandurah",
+    "embed": false
+  }
+]

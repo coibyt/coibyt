@@ -1,0 +1,294 @@
+[
+  {
+    "id": "au-gorgeous-nails-bar-kallangur",
+    "name": "Gorgeous Nails Bar",
+    "area": "moreton-bay",
+    "address": "Shop 11B Lillybrook Shopping Village, 118 Old Gympie Road, Kallangur QLD 4503",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.gorgeousnailsbar.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 468 780 368",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "SNS Nails On Natural Nails",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.gorgeousnailsbar.com/",
+    "sourceUrls": [
+      "https://www.gorgeousnailsbar.com/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.241488,
+    "lng": 152.993622,
+    "facebook": "https://www.facebook.com/GorgeousNailsBarAu"
+  },
+  {
+    "id": "au-diamond-nails-and-spa-brisbane",
+    "name": "Diamond Nails and Spa",
+    "area": "moreton-bay",
+    "address": "2/59 Redcliffe Parade, Brisbane QLD 4020",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.diamondnails.com.au/",
+    "bookingUrl": "https://diamond-nails-spa-pty-ltd.square.site/",
+    "bookingPlatform": "square",
+    "phone": "+61 456 743 967",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure - Polish",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure - Gel/Shellac",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Spa Pedicure - Polish",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Spa Pedicure - Gel/Shellac",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full Set - Polish",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.diamondnails.com.au/services-6",
+    "sourceUrls": [
+      "https://www.diamondnails.com.au/",
+      "https://www.instagram.com/diamondnails_redcliffe"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.229202,
+    "lng": 153.115524,
+    "facebook": "https://www.facebook.com/DiamondNailsRedcliffe",
+    "embed": true
+  },
+  {
+    "id": "au-i-nails-and-beauty-burpengary",
+    "name": "I NAILS and BEAUTY",
+    "area": "moreton-bay",
+    "address": "Shop 25/177 Station Road, Burpengary QLD 4505",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://inails.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 7 3888 3938",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.inails.com.au/",
+      "https://www.instagram.com/i_nails_and_beauty"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.154263,
+    "lng": 152.974564,
+    "facebook": "https://www.facebook.com/398784079975070"
+  },
+  {
+    "id": "au-luminous-nails-strathpine",
+    "name": "Luminous Nails Strathpine",
+    "area": "moreton-bay",
+    "address": "43 Monroe Crescent, Strathpine QLD 4500",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://luminous-nails.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 439 929 210",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.luminous-nails.com.au/",
+      "https://www.instagram.com/luminous.nails"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.296942,
+    "lng": 153.002594,
+    "facebook": "https://www.facebook.com/Luminous-Nails-1047621128675893"
+  },
+  {
+    "id": "au-belle-affair-skin-therapy-albany-creek",
+    "name": "Belle Affair Skin Therapy",
+    "area": "moreton-bay",
+    "address": "Shop 13/720 Albany Creek Road, Albany Creek QLD 4035",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.belleaffair.com.au",
+    "bookingUrl": "https://bookings.gettimely.com/belleaffairskintherapyanddayspa/bb/book",
+    "bookingPlatform": "timely",
+    "phone": "+61 7 3108 5801",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express Pedicure",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://belleaffair.com.au/services/",
+    "sourceUrls": [
+      "https://belleaffair.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.346001,
+    "lng": 152.967896,
+    "facebook": "https://www.facebook.com/171855412836100",
+    "embed": true
+  },
+  {
+    "id": "au-simply-elegant-strathpine",
+    "name": "Simply Elegant",
+    "area": "moreton-bay",
+    "address": "3-4/326 Gympie Road, Strathpine QLD 4500",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.simplyelegant.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 7 3881 3102",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Renewal Pedicure",
+        "amount": 105,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Essential Manicure",
+        "amount": 105,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://simplyelegant.com.au/beauty-services/",
+    "sourceUrls": [
+      "https://simplyelegant.com.au/",
+      "https://www.instagram.com/simplyelegantbeautysalon"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.306284,
+    "lng": 152.989227,
+    "facebook": "https://www.facebook.com/simplyelegantbeautysalon"
+  },
+  {
+    "id": "au-botanique-skin-wellness-spa-burpengary",
+    "name": "Botanique Skin Wellness Spa",
+    "area": "moreton-bay",
+    "address": "109 Hunt Road, Burpengary QLD 4505",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.botaniqueskinandspa.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 417 422 767",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Express pedicure",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://botaniqueskinandspa.com/nail-services/",
+    "sourceUrls": [
+      "https://botaniqueskinandspa.com/",
+      "https://www.instagram.com/botanique_skin_wellnesss_spa"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.144238,
+    "lng": 152.947327,
+    "facebook": "https://www.facebook.com/botaniqueskinwellnessspa"
+  },
+  {
+    "id": "au-diva-body-and-skin-brisbane",
+    "name": "Diva Body and Skin",
+    "area": "moreton-bay",
+    "address": "751 Clear Mountain Road, Brisbane QLD 4500",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.divabodyandskin.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 413 466 377",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Basic Manicure",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish Nails",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Basic Pedicure",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish Toes",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full Set Natural Nails",
+        "amount": 68,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.divabodyandskin.com.au/hands-feet/",
+    "sourceUrls": [
+      "https://www.divabodyandskin.com.au/",
+      "https://www.instagram.com/divabodyandskin"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -27.297768,
+    "lng": 152.870956,
+    "facebook": "https://www.facebook.com/divabodyandskin"
+  }
+]

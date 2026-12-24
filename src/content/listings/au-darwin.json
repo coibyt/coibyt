@@ -1,0 +1,103 @@
+[
+  {
+    "id": "au-orchid-nails-and-spa-darwin-city",
+    "name": "Orchid Nails and Spa",
+    "area": "darwin",
+    "address": "18/21 Knuckey Street, Darwin City NT 0800",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://orchidnailsandspa.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 8 8981 1865",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Spa Pedicure",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full-set shellac",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Toes nail full-set shellac",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel X",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://orchidnailsandspa.com.au/menu/",
+    "sourceUrls": [
+      "https://orchidnailsandspa.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -12.463318,
+    "lng": 130.841156,
+    "facebook": "https://www.facebook.com/orchidnailsdarwin"
+  },
+  {
+    "id": "au-chaba-beauty-and-spa-darwin-city",
+    "name": "Chaba Beauty and Spa",
+    "area": "darwin",
+    "address": "Bldg T3/21 Knuckey Street, Darwin City NT 0800",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://chababeauty.com/",
+    "bookingUrl": "https://squareup.com/appointments/book/4qf0i5z2aq8efr/LAQWA5FB8WG5F/start",
+    "bookingPlatform": "square",
+    "phone": "+61 466 372 352",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://chababeauty.com/",
+      "https://www.instagram.com/chaba_beautyandspadarwin"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -12.46288,
+    "lng": 130.841278,
+    "facebook": "https://www.facebook.com/chababeautyandspadarwin",
+    "embed": true
+  },
+  {
+    "id": "au-bliss-beauty-hub-millner",
+    "name": "Bliss Beauty Hub",
+    "area": "darwin",
+    "address": "Unit 1/42 Trower Road, Millner NT 0810",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://blissbeautyhub.com.au/",
+    "bookingUrl": "https://www.fresha.com/a/bliss-beauty-hub-millner-42-trower-road-pec8rzpl",
+    "bookingPlatform": "fresha",
+    "phone": "+61 422 233 822",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://blissbeautyhub.com.au/",
+      "https://www.instagram.com/blissbeautyhubdarwin"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -12.386585,
+    "lng": 130.861511,
+    "facebook": "https://www.facebook.com/blissbeautyhubdarwin",
+    "embed": false
+  }
+]

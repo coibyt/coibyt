@@ -1,0 +1,203 @@
+[
+  {
+    "id": "au-soda-nail-tonic-bar-cairns",
+    "name": "Soda Nail Tonic Bar",
+    "area": "cairns",
+    "address": "1 Pyne Street, Cairns QLD 4870",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.sodanails.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 7 4053 2205",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "SNS Full Set",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Soda herbal pedicure 40 mins",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Soda standard pedicure 25 mins",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Soda manicure 35 mins",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.sodanails.com.au/",
+    "sourceUrls": [
+      "https://www.sodanails.com.au/",
+      "https://www.instagram.com/sodanailscairns"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -16.900433,
+    "lng": 145.743195,
+    "facebook": "https://www.facebook.com/SODA-836575643060823"
+  },
+  {
+    "id": "au-city-nails-beauty-earlville",
+    "name": "City Nails & Beauty",
+    "area": "cairns",
+    "address": "Shop 59/483-541 Mulgrave Road, Earlville QLD 4870",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://citynails.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 450 667 177",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel manicure",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic overlay",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic full set",
+        "amount": 59,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel full set",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Spa pedicure",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://citynails.com.au/nail-prices-cairns",
+    "sourceUrls": [
+      "https://citynails.com.au/",
+      "https://www.instagram.com/citynails.beauty"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -16.943048,
+    "lng": 145.740005,
+    "facebook": "https://www.facebook.com/people/City-Nails/61589155077474"
+  },
+  {
+    "id": "au-civility-hair-beauty-day-spa-cairns",
+    "name": "Civility Hair Beauty & Day Spa",
+    "area": "cairns",
+    "address": "168 Buchan Street, Cairns QLD 4870",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.civilitycairns.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 7 4031 2077",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.civilitycairns.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -16.931778,
+    "lng": 145.76326,
+    "facebook": "https://www.facebook.com/civilityhairbeautydayspacairns"
+  },
+  {
+    "id": "au-the-skin-care-centre-cairns-city",
+    "name": "The Skin Care Centre",
+    "area": "cairns",
+    "address": "7-19 Lake Street, Cairns City QLD 4870",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.skincarecentrecairns.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 7 4051 3087",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.skincarecentrecairns.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -16.924763,
+    "lng": 145.777756,
+    "facebook": "https://www.facebook.com/skincarecentrecairns"
+  },
+  {
+    "id": "au-serene-retreat-social-spa-in-cairns-cairns-city",
+    "name": "Serene Retreat & Social Spa in Cairns",
+    "area": "cairns",
+    "address": "135-139 Abbott Street, Cairns City QLD 4870",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://sereneretreat.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 403 940 484",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Cherry blossom pedicure",
+        "amount": 130,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "SERENE signature Pedicure",
+        "amount": 110,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Everyday indulgence pedicure",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express Glow Pedi",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://sereneretreat.com.au/foot-pampering-2/",
+    "sourceUrls": [
+      "https://sereneretreat.com.au/",
+      "https://www.instagram.com/serenesocialspa",
+      "https://www.tiktok.com/@serenesocialspa"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -16.92086,
+    "lng": 145.775848,
+    "facebook": "https://www.facebook.com/SereneRetreatSocialSpa"
+  }
+]

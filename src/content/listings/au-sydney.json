@@ -1,0 +1,3216 @@
+[
+  {
+    "id": "au-md-nails-and-beauty-sydney",
+    "name": "MD nails and beauty",
+    "area": "city-of-sydney",
+    "address": "1 Dixon Street, Sydney NSW 2000",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.mdnails.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 9267 5000",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "SNS Full Set",
+        "amount": 70,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "SNS Overlay",
+        "amount": 50,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Full Set",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Overlay",
+        "amount": 65,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.mdnails.com.au/pricelist/",
+    "sourceUrls": [
+      "https://www.mdnails.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.876987,
+    "lng": 151.203735,
+    "facebook": "https://www.facebook.com/mdnails"
+  },
+  {
+    "id": "au-akis-spa-nails-brookvale",
+    "name": "Aki's Spa Nails",
+    "area": "northern-beaches",
+    "address": "Westfield Warringah Mall, Shop 1216 Ground Floor Old Pittwater Road, Brookvale NSW 2100",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.akispa.com.au/",
+    "bookingUrl": "https://home.shortcutssoftware.com/akisspaskinwellness",
+    "bookingPlatform": "other",
+    "phone": "+61 2 9939 5789",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "BIAB Full set",
+        "amount": 90,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 40,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pedicure",
+        "amount": 45,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.akispa.com.au/",
+    "sourceUrls": [
+      "https://www.akispa.com.au/",
+      "https://www.instagram.com/akisspa"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.76685,
+    "lng": 151.265305,
+    "facebook": "https://www.facebook.com/AkisSpa",
+    "embed": false
+  },
+  {
+    "id": "au-burnside-beauty-nails-oatlands",
+    "name": "Burnside Beauty & Nails",
+    "area": "parramatta",
+    "address": "1 Blackwood Place, Oatlands NSW 2117",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.burnsidebeauty.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 9890 8218",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Express manicure",
+        "amount": 49,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.burnsidebeauty.com.au/services",
+    "sourceUrls": [
+      "https://www.burnsidebeauty.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.794647,
+    "lng": 151.017944,
+    "facebook": "https://www.facebook.com/Burnside-Beauty-and-Nails-209849715699017"
+  },
+  {
+    "id": "au-the-nail-lounge-surry-hills",
+    "name": "The Nail Lounge",
+    "area": "city-of-sydney",
+    "address": "37 Belmore Street, Surry Hills NSW 2010",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.naillounge.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 8218 4500",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.naillounge.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.883835,
+    "lng": 151.210495,
+    "facebook": "https://www.facebook.com/661402547241677"
+  },
+  {
+    "id": "au-bronwyns-northside-nails-and-beauty-forestville",
+    "name": "Bronwyn's Northside Nails and Beauty",
+    "area": "northern-beaches",
+    "address": "33 Tramore Place, Forestville NSW 2087",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.bronwynsnorthsidenails.com.au/",
+    "bookingUrl": "http://www.kitomba.com/bookings/bronwynsnorthsidenails",
+    "bookingPlatform": "kitomba",
+    "phone": "+61 2 9452 2111",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure (60 mins)",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Polish Pedicure (60 mins)",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Pedicure (60 mins)",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Manicure",
+        "amount": 58,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full Set of Acrylic",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.bronwynsnorthsidenails.com.au/",
+    "sourceUrls": [
+      "https://www.bronwynsnorthsidenails.com.au/",
+      "https://www.instagram.com/bronwynsnorthsidenails"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.775581,
+    "lng": 151.217224,
+    "facebook": "https://www.facebook.com/BronwynsNorthsideNails",
+    "embed": true
+  },
+  {
+    "id": "au-bondi-nails-bondi",
+    "name": "Bondi Nails",
+    "area": "waverley",
+    "address": "231 Bondi Road, Bondi NSW 2026",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.bondinails.com/",
+    "bookingUrl": "https://www.fresha.com/book-now/beauty-pavilion-x-bondi-nails-ut0r5wj6/all-offer?id=3175311&share=true&pId=3071605",
+    "bookingPlatform": "fresha",
+    "phone": "+61 2 9130 4751",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "BIAB Manicure",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB Pedicure",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Fullset",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.bondinails.com/servicelist",
+    "sourceUrls": [
+      "https://www.bondinails.com/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.894409,
+    "lng": 151.26651,
+    "facebook": "https://www.facebook.com/bondinails",
+    "embed": false
+  },
+  {
+    "id": "au-stunning-beauty-and-nails-georges-hall",
+    "name": "Stunning Beauty and Nails",
+    "area": "canterbury-bankstown",
+    "address": "Shop 9/204 Birdwood Road, Georges Hall NSW 2198",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://stunningbeautyandlaser.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 414 802 329",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://stunningbeautyandlaser.com.au",
+      "https://www.instagram.com/stunningbeauty_laser"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.912498,
+    "lng": 150.982788,
+    "facebook": "https://www.facebook.com/StunningBeautyNailsandlaser"
+  },
+  {
+    "id": "au-tiara-nail-spa-haymarket",
+    "name": "Tiara Nail Spa",
+    "area": "city-of-sydney",
+    "address": "4/181 Hay Street, Haymarket NSW 2000",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.tiaranailspa.com.au/",
+    "bookingUrl": "https://www.fresha.com/book-now/tiara-nail-spa-oylp2nzy/services?lid=653832&share&pId=612992",
+    "bookingPlatform": "fresha",
+    "phone": "+61 432 288 883",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://tiaranailspa.com.au/",
+      "https://www.instagram.com/tiaranailspa.sydney"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.879951,
+    "lng": 151.205902,
+    "facebook": "https://www.facebook.com/TiaraNailSpaHaymarket",
+    "embed": false
+  },
+  {
+    "id": "au-rossy-nail-beauty-tahmoor",
+    "name": "Rossy Nail & Beauty",
+    "area": "sydney",
+    "address": "123 Remembrance Driveway, Tahmoor NSW 2573",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://rossynailandbeautytahmoor.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 4683 2867",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Full Set / Shellac",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Full Set",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full Set Toes Acrylic",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pedicure Spa",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://rossynailandbeautytahmoor.com/services/",
+    "sourceUrls": [
+      "https://rossynailandbeautytahmoor.com/",
+      "https://www.instagram.com/rossynailsandbeauty"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -34.223778,
+    "lng": 150.592926,
+    "facebook": "https://www.facebook.com/Rossy-Ha-Nails-and-beauty-109678934074904"
+  },
+  {
+    "id": "au-margarets-nails-sydney",
+    "name": "Margaret's Nails",
+    "area": "city-of-sydney",
+    "address": "259 Clarence Street, Mezzanine Level, Sydney NSW 2000",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.margaretsnails.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full Manicure",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full Pedicure",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express Pedicure",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://margaretsnails.com.au/collections/treatments",
+    "sourceUrls": [
+      "https://margaretsnails.com.au/",
+      "https://www.instagram.com/margarets_nails"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.871765,
+    "lng": 151.205521,
+    "facebook": "https://www.facebook.com/margaretsnailssalon"
+  },
+  {
+    "id": "au-venus-nails-beauty-marsden-park",
+    "name": "Venus Nails & Beauty",
+    "area": "blacktown",
+    "address": "Elara Village, Shop T02/111 Elara Boulevard, Marsden Park NSW 2765",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://venusnailsandbeautymarsdenpark.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 405 652 333",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full Set of Gel Powder",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full Set oF Coloured Acrylic Powder",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "SNS on Natural Nails",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://venusnailsandbeautymarsdenpark.com.au/service/",
+    "sourceUrls": [
+      "http://venusnailsandbeautymarsdenpark.com.au/",
+      "https://www.instagram.com/venus_nails_94"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.695347,
+    "lng": 150.819565,
+    "facebook": "https://www.facebook.com/Venus-Nails-Beauty-109525638466847"
+  },
+  {
+    "id": "au-vivid-nail-salon-sydney",
+    "name": "ViViD Nail Salon Sydney",
+    "area": "city-of-sydney",
+    "address": "90 Pitt Street, Sydney NSW 2000",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.vividnailsalon.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 9279 1116",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://vividnailsalon.com.au/",
+      "https://www.instagram.com/vividnailsalonsydney"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.866592,
+    "lng": 151.204605,
+    "facebook": "https://www.facebook.com/vividnailsalonsydney"
+  },
+  {
+    "id": "au-ace-nails-and-beauty-redfern",
+    "name": "Ace Nails and Beauty",
+    "area": "city-of-sydney",
+    "address": "Shop 2, 7/9 Gibbons Street, Redfern NSW 2016",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.acenailsandbeauty.com.au/",
+    "bookingUrl": "https://www.fresha.com/a/ace-nails-beauty-redfern-7-9-gibbons-street-xmxxl7jk",
+    "bookingPlatform": "fresha",
+    "phone": "+61 2 9698 8627",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.acenailsandbeauty.com.au/",
+      "https://www.instagram.com/acenails_andbeauty"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.8927,
+    "lng": 151.199417,
+    "facebook": "https://www.facebook.com/acenailsandbeautysydney",
+    "embed": false
+  },
+  {
+    "id": "au-kds-beauty-nails-sydney",
+    "name": "KD's Beauty & Nails",
+    "area": "blacktown",
+    "address": "127 Kildare Road, Sydney NSW 2148",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.kdsbeautyandnails.com/",
+    "bookingUrl": "https://squareup.com/appointments/book/tdv8wn7bbdtg69/MG672NRA7ZM62/start",
+    "bookingPlatform": "square",
+    "phone": "+61 410 316 427",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kdsbeautyandnails.com/",
+      "https://www.instagram.com/kds_beauty_and_nails"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.769196,
+    "lng": 150.8936,
+    "facebook": "https://www.facebook.com/kdsbeautyandnails",
+    "embed": true
+  },
+  {
+    "id": "au-victoria-99-beauty-and-nails-pyrmont",
+    "name": "Victoria 99 Beauty and Nails",
+    "area": "city-of-sydney",
+    "address": "99 Miller Street, Pyrmont NSW 2009",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://victoria99beautynails.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 450 999 968",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://victoria99beautynails.au/",
+      "https://www.instagram.com/victoria99.syd",
+      "https://www.tiktok.com/@victoria99.syd"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.869995,
+    "lng": 151.193436,
+    "facebook": "https://www.facebook.com/victoria99.syd"
+  },
+  {
+    "id": "au-sixth-sense-hair-nail-spa-kirribilli",
+    "name": "Sixth Sense Hair & Nail Spa",
+    "area": "north-sydney",
+    "address": "45E Broughton Street, Kirribilli NSW 2061",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.sixthsensehairandnail.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 477 787 011",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Shellac Manicure",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Pedicure",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure express",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pedicure express",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Spa Manicure",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.sixthsensehairandnail.com/",
+    "sourceUrls": [
+      "https://www.sixthsensehairandnail.com/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.845482,
+    "lng": 151.212677,
+    "facebook": "https://www.facebook.com/111331842260223"
+  },
+  {
+    "id": "au-sepid-nails-parramatta",
+    "name": "Sepid Nails",
+    "area": "parramatta",
+    "address": "14/419 Church Street, Parramatta NSW 2150",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.krystalnails.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 8071 1569",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.krystalnails.com.au/",
+      "https://www.instagram.com/sepidnailsau"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.805935,
+    "lng": 151.005554,
+    "facebook": "https://www.facebook.com/Sepidnails"
+  },
+  {
+    "id": "au-aan-nails-randwick",
+    "name": "Aan Nails",
+    "area": "sydney",
+    "address": "122 Avoca Street, Randwick NSW 2031",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://aannails.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 434 101 704",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://aannails.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.91272,
+    "lng": 151.242142,
+    "facebook": "https://www.facebook.com/342840655576894"
+  },
+  {
+    "id": "au-jb-nails-and-beauty-north-sydney",
+    "name": "JB Nails and Beauty",
+    "area": "north-sydney",
+    "address": "182 Blues Point Road, North Sydney NSW 2060",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://jbnailsandbeauty.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 8018 5268",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full Set Acrylic",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Dipping powder tips or real nails",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Polygel",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Dipping powder",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://jbnailsandbeauty.com.au/price-list/",
+    "sourceUrls": [
+      "https://jbnailsandbeauty.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.843136,
+    "lng": 151.20459,
+    "facebook": "https://www.facebook.com/jbnailsandbeautysalon"
+  },
+  {
+    "id": "au-seanails-and-beauty-brookvale",
+    "name": "Seanails and Beauty",
+    "area": "northern-beaches",
+    "address": "Westfield Warringah Corner Of Condamine And, Old Pittwater Road, Brookvale NSW 2100",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://seanailswarringah.wixsite.com/website",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 8959 5034",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pedicure",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://seanailswarringah.wixsite.com/website",
+    "sourceUrls": [
+      "https://seanailswarringah.wixsite.com/website"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.768284,
+    "lng": 151.266083,
+    "facebook": "https://www.facebook.com/seanails.warringah.9"
+  },
+  {
+    "id": "au-glee-nails-crows-nest",
+    "name": "Glee Nails Crows Nest",
+    "area": "north-sydney",
+    "address": "14/16 Willoughby Road, Crows Nest NSW 2065",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://glee-nails.webflow.io/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 420 765 088",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://glee-nails.webflow.io/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.827076,
+    "lng": 151.200729,
+    "facebook": "https://www.facebook.com/100443539647136"
+  },
+  {
+    "id": "au-suminails-sydney",
+    "name": "Suminails",
+    "area": "city-of-sydney",
+    "address": "Shop 15, Lower Ground Floor/227 Elizabeth Street, Sydney NSW 2000",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://suminails.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 8592 3556",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Basic Manicure (45mins)",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Basic Pedicure (45mins)",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Manicure (45mins)",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Ladiposh Manicure (60mins)",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Basic Pedicure (60mins)",
+        "amount": 85,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://suminails.com/menu/",
+    "sourceUrls": [
+      "http://suminails.com/",
+      "https://www.instagram.com/sumi.nails"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.874458,
+    "lng": 151.209381,
+    "facebook": "https://www.facebook.com/suminails"
+  },
+  {
+    "id": "au-lowena-beauty-and-nails-turramurra",
+    "name": "Lowena Beauty and Nails",
+    "area": "ku-ring-gai",
+    "address": "4 Princes Street, Turramurra NSW 2074",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.lowena.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 435 288 060",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lowena.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.727524,
+    "lng": 151.141571,
+    "facebook": "https://www.facebook.com/503560573017566"
+  },
+  {
+    "id": "au-1993-your-premium-nail-space-miranda",
+    "name": "1993 Your Premium Nail Space",
+    "area": "sutherland-shire",
+    "address": "51 Kiora Road, Miranda NSW 2228",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.1993nailspace.com.au/",
+    "bookingUrl": "https://www.phorest.com/salon/1993nailspace?fbclid=PARlRTSAOM4ClleHRuA2FlbQIxMABzcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAadVwcukcS0PXbKEtt136N29pTG3_mTvZyuMlUFkVw-NLaL8wQsik3IZupWEng_aem_awYvh6T1KvumXrOP-DXvkw",
+    "bookingPlatform": "phorest",
+    "phone": "+61 476 999 999",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pedicure",
+        "amount": 45,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.1993nailspace.com.au/services",
+    "sourceUrls": [
+      "https://www.1993nailspace.com.au/",
+      "https://www.instagram.com/1993.nail.space"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -34.034634,
+    "lng": 151.101944,
+    "facebook": "https://www.facebook.com/profile.php?id=61581826602248",
+    "embed": true
+  },
+  {
+    "id": "au-polished-atelier-sydney",
+    "name": "Polished Atelier",
+    "area": "city-of-sydney",
+    "address": "Salon Lane Surry Hills, 63/73 Ann Street Inside, Sydney NSW 2010",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.polishedatelieraus.com/",
+    "bookingUrl": "https://www.fresha.com/a/polished-atelier-surry-hills-63-73-ann-street-s17xcz8u/booking?menu=true",
+    "bookingPlatform": "fresha",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.polishedatelier.com/",
+      "https://www.instagram.com/polished_nails_atelier"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.882431,
+    "lng": 151.212845,
+    "facebook": "https://www.facebook.com/123186634730061",
+    "embed": false
+  },
+  {
+    "id": "au-mels-nail-co-hurstville",
+    "name": "Mel's Nail Co",
+    "area": "georges-river",
+    "address": "Unit 1/600 Railway Parade, Hurstville NSW 2220",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://melsnailco.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel polish manicure",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Cnd™ shellac™ toes (no pedicure)",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Cnd™ vinylux polish pedicure",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel polish pedicure",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://melsnailco.com/services/",
+    "sourceUrls": [
+      "https://melsnailco.com/",
+      "https://www.instagram.com/melsnailco"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.969086,
+    "lng": 151.10318,
+    "facebook": "https://www.facebook.com/Mels-Nail-Co-707342549317924"
+  },
+  {
+    "id": "au-kova-nails-beauty-st-leonards",
+    "name": "KOVA Nails & Beauty",
+    "area": "north-sydney",
+    "address": "Shop 2/34 Oxley Street, St Leonards NSW 2065",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://kovasalon.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 458 980 502",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel (BIAB)",
+        "amount": 135,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel, BIAB, or Shellac",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic, SNS, or Extensions",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pedicure",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.kovasalon.com/services",
+    "sourceUrls": [
+      "https://www.kovasalon.com/",
+      "https://www.instagram.com/kova_beauty_salon"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.824448,
+    "lng": 151.198959,
+    "facebook": "https://www.facebook.com/173195809215562"
+  },
+  {
+    "id": "au-kimi-nails-beauty-narrabeen",
+    "name": "KIMI Nails & Beauty",
+    "area": "northern-beaches",
+    "address": "1 Powderworks Road, Narrabeen NSW 2101",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.kspabeauty.com.au/",
+    "bookingUrl": "https://bookings.gettimely.com/kspabeauty/bb/book",
+    "bookingPlatform": "timely",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kspabeauty.com.au/",
+      "https://www.instagram.com/kspabeauty"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.702576,
+    "lng": 151.295288,
+    "facebook": "https://www.facebook.com/kspabeauty.narrabeen",
+    "embed": true
+  },
+  {
+    "id": "au-laque-bar-nail-salon-double-bay",
+    "name": "Laque Bar Nail Salon - Double Bay",
+    "area": "sydney",
+    "address": "Shop 4/53 Cross Street, Double Bay NSW 2028",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://laquenailbar.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 449 660 067",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://laquenailbar.com.au/",
+      "https://www.instagram.com/laquebar.nails",
+      "https://www.tiktok.com/@laquebar_"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.875866,
+    "lng": 151.242279,
+    "facebook": "https://www.facebook.com/Laquebar.nail"
+  },
+  {
+    "id": "au-pretty-women-nails-and-ladies-fashion-mortdale",
+    "name": "Pretty Women Nails and Ladies Fashion",
+    "area": "georges-river",
+    "address": "4B Pitt Street, Mortdale NSW 2223",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.prettywomennails.weebly.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Full Set",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Overlay",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Full Set",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Overlay",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 16,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://prettywomennails.weebly.com/service-price-list.html",
+    "sourceUrls": [
+      "http://prettywomennails.weebly.com/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.971207,
+    "lng": 151.080383,
+    "facebook": "https://www.facebook.com/pages/Pretty-Women-Nails/502448123111398"
+  },
+  {
+    "id": "au-gelbomb-paddington",
+    "name": "Gelbomb",
+    "area": "sydney",
+    "address": "Level 2/378 Oxford Street, Paddington NSW 2021",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.gelbomb.com.au/",
+    "bookingUrl": "https://bookings.gettimely.com/gelbomb/book",
+    "bookingPlatform": "timely",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.gelbomb.com.au/",
+      "https://www.instagram.com/gelbomb"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.8866,
+    "lng": 151.230057,
+    "facebook": "https://www.facebook.com/223801360827480",
+    "embed": true
+  },
+  {
+    "id": "au-melt-nail-bar-bronte",
+    "name": "Melt Nail Bar",
+    "area": "waverley",
+    "address": "145D Macpherson Street, Bronte NSW 2024",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.meltnailbar.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 433 722 822",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "BIAB 1hr",
+        "amount": 129,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel extensions 1hr 30",
+        "amount": 159,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.meltnailbar.com.au/manicures",
+    "sourceUrls": [
+      "https://www.meltnailbar.com.au/",
+      "https://www.instagram.com/melt.nail.bar",
+      "https://www.tiktok.com/@melt.nail.bar"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.90641,
+    "lng": 151.263977,
+    "facebook": "https://www.facebook.com/profile.php?id=61581470073063"
+  },
+  {
+    "id": "au-glee-beauty-north-sydney",
+    "name": "Glee Beauty",
+    "area": "north-sydney",
+    "address": "Shop 4.01 Lower Ground, 99 Walker Street, North Sydney NSW 2060",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://gleebeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 450 916 150",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.gleebeauty.com/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.839489,
+    "lng": 151.209076
+  },
+  {
+    "id": "au-moonie-nails-woolooware",
+    "name": "Moonie Nails",
+    "area": "sutherland-shire",
+    "address": "36 Wills Road, Woolooware NSW 2230",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://moonienails.com.au/",
+    "bookingUrl": "https://www.fresha.com/vi/a/moonie-nails-woolooware-36-wills-road-tzuhi8zf",
+    "bookingPlatform": "fresha",
+    "phone": "+61 433 689 528",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "SNS on Natural Nails",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "SNS Extensions",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Biab on natural nails",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full set Gel X",
+        "amount": 75,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://moonienails.com.au/",
+    "sourceUrls": [
+      "https://moonienails.com.au/",
+      "https://www.instagram.com/moonienails.woolooware"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -34.045826,
+    "lng": 151.145233,
+    "facebook": "https://www.facebook.com/people/Moonie-Nails/61579699142648",
+    "embed": false
+  },
+  {
+    "id": "au-casa-artistry-campsie",
+    "name": "Casa Artistry",
+    "area": "canterbury-bankstown",
+    "address": "Shop 4/424-426 Canterbury Road, Campsie NSW 2194",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.casaartistry.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 423 894 600",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Naked Manicure 45 min",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://casaartistry.com.au/pages/nail-services",
+    "sourceUrls": [
+      "https://casaartistry.com.au/",
+      "https://www.instagram.com/casa.artistry",
+      "https://www.tiktok.com/@casa.artistry"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.918007,
+    "lng": 151.105103,
+    "facebook": "https://www.facebook.com/casaartistry"
+  },
+  {
+    "id": "au-velour-skin-beauty-parlour-dulwich-hill",
+    "name": "Velour Skin & Beauty Parlour",
+    "area": "inner-west",
+    "address": "370 New Canterbury Road, Dulwich Hill NSW 2203",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.velourbeautyparlour.com.au",
+    "bookingUrl": "https://www.phorest.com/salon/velourbeautyparlour",
+    "bookingPlatform": "phorest",
+    "phone": "+61 2 8385 2325",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Me Time Bliss Manicure 60min",
+        "amount": 175,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.velourbeautyparlour.com.au/beauty-treatments/",
+    "sourceUrls": [
+      "https://www.velourbeautyparlour.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.902702,
+    "lng": 151.143997,
+    "facebook": "https://www.facebook.com/1733413943554192",
+    "embed": true
+  },
+  {
+    "id": "au-facial-impressions-avalon-beach",
+    "name": "Facial Impressions",
+    "area": "northern-beaches",
+    "address": "Shop 4/51 Old Barrenjoey Road, Avalon Beach NSW 2107",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.facialimpressions.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 9918 7288",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Custom Manicure Essential",
+        "amount": 116,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Custom Pedicure Essential",
+        "amount": 147,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.facialimpressions.com.au/treatments-prices-avalon-beach",
+    "sourceUrls": [
+      "https://www.facialimpressions.com.au/",
+      "https://www.instagram.com/facialimpressions_av"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.636082,
+    "lng": 151.329315,
+    "facebook": "https://www.facebook.com/facialimpressions"
+  },
+  {
+    "id": "au-body-essentials-cammeray",
+    "name": "Body Essentials",
+    "area": "north-sydney",
+    "address": "445 Miller Street, Cammeray NSW 2062",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.bodyessentials.com.au",
+    "bookingUrl": "https://apps.kitomba.com/bookings/bodyessentialsaus",
+    "bookingPlatform": "kitomba",
+    "phone": "+61 2 8920 0111",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Essential manicure",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Perfect pedicure",
+        "amount": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.bodyessentials.com.au/treatment-menu",
+    "sourceUrls": [
+      "https://www.bodyessentials.com.au/",
+      "https://www.instagram.com/essentialsskinbody"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.822311,
+    "lng": 151.21048,
+    "facebook": "https://www.facebook.com/bodyessentials500",
+    "embed": true
+  },
+  {
+    "id": "au-nectar-day-spa-campbelltown",
+    "name": "Nectar Day Spa",
+    "area": "sydney",
+    "address": "Macarthur Square, Kellicar Road, Campbelltown NSW 2560",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nectardayspa.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 4628 6280",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Pedicure 45 mins",
+        "amount": 99,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pro Peel Pedicure 60 mins",
+        "amount": 124,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.nectardayspa.com.au/pedicures",
+    "sourceUrls": [
+      "https://www.nectardayspa.com.au/",
+      "https://www.instagram.com/nectardayspa"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -34.074207,
+    "lng": 150.796951,
+    "facebook": "https://www.facebook.com/232397173478384"
+  },
+  {
+    "id": "au-cocoon-face-body-kings-langley",
+    "name": "Cocoon Face & Body",
+    "area": "blacktown",
+    "address": "1 Plymouth Crescent, Kings Langley NSW 2147",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.cocoonfaceandbody.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 414 224 380",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Spa Manicure 60mins",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Spa Pedicure 60mins",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.cocoonfaceandbody.com.au/manicure-pedicure",
+    "sourceUrls": [
+      "https://www.cocoonfaceandbody.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.7542,
+    "lng": 150.949371,
+    "facebook": "https://www.facebook.com/cocoonfaceandbody"
+  },
+  {
+    "id": "au-ella-bache-glenbrook",
+    "name": "Ella Bache",
+    "area": "blue-mountains",
+    "address": "33B Park Street, Glenbrook NSW 2773",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://glenbrook.ellabache.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 4706 0337",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ellabache.com.au/pages/glenbrook"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.766891,
+    "lng": 150.622391,
+    "facebook": "https://www.facebook.com/308665255959507"
+  },
+  {
+    "id": "au-beautyoncliff-milsons-point",
+    "name": "Beautyoncliff",
+    "area": "north-sydney",
+    "address": "Cliff Street, Milsons Point NSW 2061",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.beautyoncliff.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 8920 1868",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautyoncliff.com.au/",
+      "https://www.instagram.com/beautyoncliff"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.845737,
+    "lng": 151.210892,
+    "facebook": "https://www.facebook.com/CliffStMilsonsPoint"
+  },
+  {
+    "id": "au-heavenly-oasis-laser-skin-beauty-sydney",
+    "name": "Heavenly Oasis Laser Skin Beauty",
+    "area": "northern-beaches",
+    "address": "858A Pittwater Road, Sydney NSW 2099",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.heavenlyoasis.com.au",
+    "bookingUrl": "https://phorest.com/salon/heavenlyoasislaserskinbeauty",
+    "bookingPlatform": "phorest",
+    "phone": "+61 423 916 108",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.heavenlyoasis.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.754017,
+    "lng": 151.285172,
+    "facebook": "https://www.facebook.com/HeavenlyOasisDaySpa",
+    "embed": true
+  },
+  {
+    "id": "au-allure-beauty-lashes-hornsby",
+    "name": "Allure Beauty & Lashes",
+    "area": "sydney",
+    "address": "Shop 3017 Westfield Hornsby Shopping Centre, 236 Pacific Highway, Hornsby NSW 2077",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://allurebeautyhornsby.com/",
+    "bookingUrl": "https://bookings.gettimely.com/allurebeautyandlashes/bb/book",
+    "bookingPlatform": "timely",
+    "phone": "+61 2 9980 8292",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Pedicure",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Pedicure",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Manicure",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "SNS Full Set",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://allurebeautyhornsby.com/services/",
+    "sourceUrls": [
+      "https://allurebeautyhornsby.com/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.703445,
+    "lng": 151.101349,
+    "facebook": "https://www.facebook.com/211335189396217",
+    "embed": true
+  },
+  {
+    "id": "au-rosies-beauty-carlingford",
+    "name": "Rosie's Beauty",
+    "area": "parramatta",
+    "address": "Inside Fitness First, Level 3, 819/801 Pennant Hills Road, Carlingford NSW 2118",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.rosiesbeauty.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Express Fit Manicure - 30mins",
+        "amount": 57,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pure Luxe Manicure - 45mins",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express Pedicure - 30mins",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full set Acrylics",
+        "amount": 99,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.rosiesbeauty.com.au/hands-feet",
+    "sourceUrls": [
+      "https://www.rosiesbeauty.com.au/",
+      "https://www.instagram.com/rosiesbeauty"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.777012,
+    "lng": 151.052002,
+    "facebook": "https://www.facebook.com/RosiesBeautySydney"
+  },
+  {
+    "id": "au-beauty-at-the-heritage-windsor",
+    "name": "Beauty at the Heritage",
+    "area": "hawkesbury",
+    "address": "180 George Street, Windsor NSW 2756",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.beautyattheheritage.com.au",
+    "bookingUrl": "https://l.fresha.com/175bbk1fz",
+    "bookingPlatform": "fresha",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Spa pedicure",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Dry pedicure",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautyattheheritage.com.au/nails-by-alyssa",
+    "sourceUrls": [
+      "https://www.beautyattheheritage.com.au/",
+      "https://www.tiktok.com/@beautyattheheritage"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.606808,
+    "lng": 150.820572,
+    "facebook": "https://www.facebook.com/beautyattheheritage",
+    "embed": false
+  },
+  {
+    "id": "au-bliss-day-spa-caringbah",
+    "name": "Bliss Day Spa",
+    "area": "sutherland-shire",
+    "address": "10-20 Mackay Street, Caringbah NSW 2229",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.blissdayspa.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 9526 6182",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express Pedicure",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Spa Pedicure",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac manicure",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac spa pedicure",
+        "amount": 95,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.blissdayspa.com.au/beauty-treatments/",
+    "sourceUrls": [
+      "https://www.blissdayspa.com.au/",
+      "https://www.instagram.com/bliss_dayspa"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -34.042702,
+    "lng": 151.123962,
+    "facebook": "https://www.facebook.com/blissdayspacaringbah"
+  },
+  {
+    "id": "au-about-face-hair-makeup-skin-spa-camden",
+    "name": "About Face Hair Makeup Skin Spa",
+    "area": "camden",
+    "address": "61 John Street, Camden NSW 2570",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.aboutface.com.au",
+    "bookingUrl": "https://phorest.com/book/salons/aboutfacesalonandspa",
+    "bookingPlatform": "phorest",
+    "phone": "+61 2 4655 9711",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.aboutface.com.au/",
+      "https://www.instagram.com/aboutface01"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -34.055305,
+    "lng": 150.69606,
+    "facebook": "https://www.facebook.com/aboutface01",
+    "embed": true
+  },
+  {
+    "id": "au-safir-beauty-paddington",
+    "name": "Safir Beauty",
+    "area": "city-of-sydney",
+    "address": "62 Oxford Street, Paddington NSW 2021",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.safirbeauty.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 9357 5700",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Spa Pedicure",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel-X Full Set",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Manicure",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Spa Pedicure",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.safirbeauty.com.au/services-pricing/",
+    "sourceUrls": [
+      "https://www.safirbeauty.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.882668,
+    "lng": 151.22052,
+    "facebook": "https://www.facebook.com/300650273298754"
+  },
+  {
+    "id": "au-sanctuary-skin-beauty-leura",
+    "name": "Sanctuary Skin & Beauty",
+    "area": "blue-mountains",
+    "address": "181/183 Leura Mall, Leura NSW 2780",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.sanctuaryskinandbeauty.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 4784 3344",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sanctuaryskin.com.au/",
+      "https://www.instagram.com/sanctuaryskinandbeauty"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.713566,
+    "lng": 150.330826,
+    "facebook": "https://www.facebook.com/sanctuaryskinandbeauty"
+  },
+  {
+    "id": "au-bare-beauty-house-manly",
+    "name": "Bare Beauty House",
+    "area": "northern-beaches",
+    "address": "35 Pittwater Road, Manly NSW 2095",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://barebeautyhouse.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 8593 0264",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Dazzle Dry manicure",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Dazzle Dry Pedicure",
+        "amount": 97,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://barebeautyhouse.com/hand-and-feet/",
+    "sourceUrls": [
+      "https://barebeautyhouse.com/",
+      "https://www.instagram.com/barebeauty_house"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.794331,
+    "lng": 151.285202,
+    "facebook": "https://www.facebook.com/barebeautyhousemanly"
+  },
+  {
+    "id": "au-family-hair-beauty-salon-granville",
+    "name": "Family Hair Beauty Salon",
+    "area": "parramatta",
+    "address": "16 Good Street, Granville NSW 2142",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.familyhairandbeautysalon.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 9897 5565",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pedicure",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://familyhairandbeautysalon.com.au/",
+    "sourceUrls": [
+      "https://familyhairandbeautysalon.com.au/",
+      "https://www.instagram.com/familyhairandbeauty"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.831474,
+    "lng": 151.011658,
+    "facebook": "https://www.facebook.com/sonikahairbeautysalon"
+  },
+  {
+    "id": "au-the-parlour-room-randwick",
+    "name": "The Parlour Room",
+    "area": "sydney",
+    "address": "216 Clovelly Road, Randwick NSW 2031",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.theparlourroom.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 9665 9989",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Clean manicure",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Clean pedicure",
+        "amount": 80,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pedicure",
+        "amount": 100,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Structured Manicure (Hard Gel Overlay)",
+        "amount": 140,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.theparlourroom.com.au/treatment/the-parlour-room-clovelly/",
+    "sourceUrls": [
+      "https://www.theparlourroom.com.au/",
+      "https://www.instagram.com/theparlourroom__",
+      "https://www.tiktok.com/@theparlourroom"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.911491,
+    "lng": 151.253799,
+    "facebook": "https://www.facebook.com/197130600407856"
+  },
+  {
+    "id": "au-essential-beauty-skin-care-clinic-penshurst",
+    "name": "Essential Beauty Skin Care Clinic",
+    "area": "georges-river",
+    "address": "25 The Strand, Penshurst NSW 2222",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.essentialbeautyskincareclinic.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Spa pedicure",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ebscc.com.au/hand-foot-treatments",
+    "sourceUrls": [
+      "https://www.ebscc.com.au/",
+      "https://www.instagram.com/essentialbeautyskincareclinic"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.967045,
+    "lng": 151.088638,
+    "facebook": "https://www.facebook.com/ebscc"
+  },
+  {
+    "id": "au-beauty-flame-quakers-hill",
+    "name": "Beauty Flame",
+    "area": "blacktown",
+    "address": "23 Corinne Street, Quakers Hill NSW 2763",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.beautyflame.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 419 626 712",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Overlays",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Extensions",
+        "amount": 65,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Application",
+        "amount": 37,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express Pedi",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautyflame.com.au/our-services/essential-beauty/",
+    "sourceUrls": [
+      "https://beautyflame.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.731976,
+    "lng": 150.909241,
+    "facebook": "https://www.facebook.com/Beauty-Flame-Salon-259773910729412"
+  },
+  {
+    "id": "au-balmain-spa-natural-beauty-balmain",
+    "name": "Balmain Spa & Natural Beauty",
+    "area": "inner-west",
+    "address": "1/240 Darling Street, Balmain NSW 2041",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.balmainspa.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 9810 0365",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pedicure",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Manicure",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Pedicure",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.balmainspa.com.au/prices",
+    "sourceUrls": [
+      "https://www.balmainspa.com.au/",
+      "https://www.instagram.com/balmainspa"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.858364,
+    "lng": 151.18399,
+    "facebook": "https://www.facebook.com/balmainspa"
+  },
+  {
+    "id": "au-the-beauty-scene-freshwater",
+    "name": "The Beauty Scene",
+    "area": "northern-beaches",
+    "address": "2C Moore Road, Freshwater NSW 2096",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.thebeautyscene.com.au/",
+    "bookingUrl": "https://home.shortcutssoftware.com/thebeautyscene",
+    "bookingPlatform": "other",
+    "phone": "+61 2 9939 1061",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thebeautyscene.com.au/",
+      "https://www.instagram.com/thebeautyscenefreshwater"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.778564,
+    "lng": 151.28595,
+    "facebook": "https://www.facebook.com/people/The-Beauty-Scene/100063668885134",
+    "embed": false
+  },
+  {
+    "id": "au-ella-bache-gladesville",
+    "name": "Ella Bache Gladesville",
+    "area": "sydney",
+    "address": "225-227 Victoria Road, Shop 15, Glades Centre, shop 15/225-227 Victoria Road, Gladesville NSW 2111",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://gladesville.ellabache.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 9879 3211",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ellabache.com.au/pages/gladesville"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.831863,
+    "lng": 151.127045,
+    "facebook": "https://www.facebook.com/654849374595836"
+  },
+  {
+    "id": "au-beauty-flow-sydney",
+    "name": "Beauty Flow",
+    "area": "parramatta",
+    "address": "Unit 2/48 Baywater Drive, Sydney NSW 2127",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.beautyflow.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 9067 1026",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pedicure",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure (Shellac)",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pedicure (Shellac)",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Full Set",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautyflow.com.au/prices-beauty-salon-sydney/",
+    "sourceUrls": [
+      "https://beautyflow.com.au/",
+      "https://www.instagram.com/beautyflowbeautybar"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.830151,
+    "lng": 151.077011,
+    "facebook": "https://www.facebook.com/beautyflowbeautybar"
+  },
+  {
+    "id": "au-anshelles-beauty-salon-camden-south",
+    "name": "Anshelle's Beauty Salon",
+    "area": "camden",
+    "address": "24 Thompson Place, Camden South NSW 2570",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.anshelles.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 4655 9313",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.anshelles.com.au/",
+      "https://www.instagram.com/anshellebeautysalon"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -34.087337,
+    "lng": 150.694672,
+    "facebook": "https://www.facebook.com/anshelles"
+  },
+  {
+    "id": "au-charm-beauty-lounge-turramurra",
+    "name": "Charm Beauty Lounge",
+    "area": "ku-ring-gai",
+    "address": "282A Bobbin Head Road, Turramurra NSW 2074",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://charmbeautylounge.com.au/",
+    "bookingUrl": "https://bookings.gettimely.com/Charmbeautylounge/bb/purchase",
+    "bookingPlatform": "timely",
+    "phone": "+61 412 179 968",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Basic Manicure",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Spa Pedicure",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure Shellac",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pedicure Shellac",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Colour Nail",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://charmbeautylounge.com.au/services/",
+    "sourceUrls": [
+      "https://charmbeautylounge.com.au/",
+      "https://www.instagram.com/charmbeauty.282"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.713181,
+    "lng": 151.147049,
+    "facebook": "https://www.facebook.com/profile.php?id=61575217702890",
+    "embed": true
+  },
+  {
+    "id": "au-lash-sanctuary-dural",
+    "name": "Lash Sanctuary",
+    "area": "the-hills",
+    "address": "Shop 1/16-18 Kenthurst Road, Dural NSW 2158",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.lashsanctuary.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 484 269 905",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lashsanctuary.com.au/",
+      "https://www.instagram.com/lashsanctuary"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.692711,
+    "lng": 151.020386,
+    "facebook": "https://www.facebook.com/lashsanctuaryau"
+  },
+  {
+    "id": "au-beaute-and-co-rozelle",
+    "name": "Beaute and Co",
+    "area": "inner-west",
+    "address": "661 Darling Street, Rozelle NSW 2039",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.beauteandco.com.au/",
+    "bookingUrl": "https://phorest.com/book/salons/beauteandco",
+    "bookingPlatform": "phorest",
+    "phone": "+61 2 9810 3092",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Express Manicure (30min)",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express Pedicure (30min)",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beauteandco.com.au/nail-treatments/",
+    "sourceUrls": [
+      "https://www.beauteandco.com.au/",
+      "https://www.instagram.com/beauteandcorozelle"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.862724,
+    "lng": 151.170334,
+    "facebook": "https://www.facebook.com/beauteandcorozelle",
+    "embed": true
+  },
+  {
+    "id": "au-the-goddess-beauty-aromatherapy-salon-wahroonga",
+    "name": "The Goddess Beauty & Aromatherapy Salon",
+    "area": "ku-ring-gai",
+    "address": "Suite 1 & 2/5 Redleaf Avenue, Wahroonga NSW 2076",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.thegoddess.com.au",
+    "bookingUrl": "https://phorest.com/book/salons/thegoddessbeautyaromatherapysa",
+    "bookingPlatform": "phorest",
+    "phone": "+61 2 9489 8740",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://thegoddess.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.718506,
+    "lng": 151.117355,
+    "facebook": "https://www.facebook.com/229397643821255",
+    "embed": true
+  },
+  {
+    "id": "au-facialist-on-darling-rozelle",
+    "name": "Facialist on Darling",
+    "area": "inner-west",
+    "address": "746 Darling Street, Rozelle NSW 2039",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.facialistondarling.com.au/",
+    "bookingUrl": "https://book.clientdiary.com/business/facialistondarling/2tcyZiHz4gEwEQePz/booking/",
+    "bookingPlatform": "other",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pedicure",
+        "amount": 49,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://facialistondarling.com.au/treatments/manicures-pedicures/",
+    "sourceUrls": [
+      "https://facialistondarling.com.au/",
+      "https://www.instagram.com/facialist_on_darling"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.865166,
+    "lng": 151.168076,
+    "facebook": "https://www.facebook.com/1590858861180208",
+    "embed": true
+  },
+  {
+    "id": "au-skinsational-hunters-hill",
+    "name": "Skinsational",
+    "area": "sydney",
+    "address": "109 Pittwater Road, Hunters Hill NSW 2110",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.skinsational.net.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "CND Shellac Manicure",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Margaret Dabbs London Supreme Manicure",
+        "amount": 100,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Margaret Dabbs London Supreme Pedicure",
+        "amount": 150,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://skinsational.net.au/services/",
+    "sourceUrls": [
+      "https://skinsational.net.au/",
+      "https://www.instagram.com/skinsational_huntershill"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.821819,
+    "lng": 151.134659,
+    "facebook": "https://www.facebook.com/SkinsationalHuntersHill"
+  },
+  {
+    "id": "au-beaches-beauty-avalon-avalon-beach",
+    "name": "Beaches Beauty Avalon",
+    "area": "northern-beaches",
+    "address": "43A Elvina Avenue, Avalon Beach NSW 2107",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.beachesbeautyavalon.com.au/",
+    "bookingUrl": "https://bookings.gettimely.com/beachesbeautyavalon/bb/book",
+    "bookingPlatform": "timely",
+    "phone": "+61 493 863 316",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Pedicure",
+        "amount": 85,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beachesbeautyavalon.com.au/treatment-menu",
+    "sourceUrls": [
+      "https://www.beachesbeautyavalon.com.au/",
+      "https://www.instagram.com/beachesbeautyavalon"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.628452,
+    "lng": 151.329468,
+    "facebook": "https://www.facebook.com/beachesbeautyavalon",
+    "embed": true
+  },
+  {
+    "id": "au-indulgence-at-kurmond",
+    "name": "Indulgence at Kurmond",
+    "area": "hawkesbury",
+    "address": "519 Bells Line of Road, Kurmond NSW 2757",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.indulgenceatkurmond.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 4573 1588",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://indulgenceatkurmond.com.au/",
+      "https://www.instagram.com/indulgenceatkurmond"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.55088,
+    "lng": 150.689987,
+    "facebook": "https://www.facebook.com/118652888186380"
+  },
+  {
+    "id": "au-blue-mountains-spa-and-beauty-lawson",
+    "name": "Blue Mountains Spa and Beauty",
+    "area": "blue-mountains",
+    "address": "Shop 5/1 Staples Crescent, Lawson NSW 2783",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.bluespa.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 404 989 668",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://bluespa.com.au/",
+      "https://www.instagram.com/bluemountspaandbeauty"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.719971,
+    "lng": 150.42952,
+    "facebook": "https://www.facebook.com/bluemountspa"
+  },
+  {
+    "id": "au-sheer-indulgence-beauty-and-massage-wisemans-ferry",
+    "name": "Sheer Indulgence Beauty and Massage",
+    "area": "the-hills",
+    "address": "6/5557 Old Northern Road, Wisemans Ferry NSW 2775",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.sheerindulgence.com.au/",
+    "bookingUrl": "https://www.kitomba.com/bookings/sheerindulgence",
+    "bookingPlatform": "kitomba",
+    "phone": "+61 404 139 321",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Spa Manicure",
+        "amount": 56,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pedicure",
+        "amount": 67,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Spa Pedicure",
+        "amount": 78,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://sheerindulgence.com.au/beauty-therapy/",
+    "sourceUrls": [
+      "https://sheerindulgence.com.au/",
+      "https://www.instagram.com/sheer_indulgence_beauty"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.385303,
+    "lng": 150.985931,
+    "facebook": "https://www.facebook.com/sheerindulgencebeautymassage",
+    "embed": true
+  },
+  {
+    "id": "au-paiges-beauty-hub-luddenham",
+    "name": "Paige's Beauty Hub",
+    "area": "sydney",
+    "address": "Shop 2/78 Willmington Road, Luddenham NSW 2745",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.paigesbeautyhub.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 4773 3171",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure (30 min)",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pedicure (45min)",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder Gel (BIAB)",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Polish",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Soft Gel Extensions",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.paigesbeautyhub.com.au/services",
+    "sourceUrls": [
+      "https://www.paigesbeautyhub.com.au/",
+      "https://www.instagram.com/paigesbeautyhub"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.879677,
+    "lng": 150.68988,
+    "facebook": "https://www.facebook.com/paigesbeautyhub"
+  },
+  {
+    "id": "au-beautina-beauty-studio-wentworthville",
+    "name": "Beautina Beauty Studio",
+    "area": "cumberland",
+    "address": "Shop 1/15 Bransgrove Street, Wentworthville NSW 2145",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.beautinabeautystudio.com/",
+    "bookingUrl": "https://www.fresha.com/a/beautina-beauty-studio-wentworthville-15-bransgrove-street-li914t5c/booking?menu=true&pId=382752&utm_sourc",
+    "bookingPlatform": "fresha",
+    "phone": "+61 421 081 400",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautinabeautystudio.com/",
+      "https://www.instagram.com/beautinabeautystudio"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.816135,
+    "lng": 150.973114,
+    "facebook": "https://www.facebook.com/beautinabeautystudio",
+    "embed": false
+  },
+  {
+    "id": "au-christinas-beaute-and-day-spa-salon-sydney",
+    "name": "Christina's Beaute and Day Spa Salon",
+    "area": "georges-river",
+    "address": "1022B Forest Road, Sydney NSW 2210",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.christinasbeautysalon.com.au/",
+    "bookingUrl": "https://www.fresha.com/book-now/christinas-beauty-day-spa-salon-ksh712ac/all-offer?share=true&pId=3002863",
+    "bookingPlatform": "fresha",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.christinasbeautysalon.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.975685,
+    "lng": 151.047546,
+    "facebook": "https://www.facebook.com/222780877756042",
+    "embed": false
+  },
+  {
+    "id": "au-brigittes-academie-de-beaute-five-dock",
+    "name": "Brigitte's Academie de Beaute",
+    "area": "sydney",
+    "address": "Shop 4/110 Great N Road, Five Dock NSW 2046",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.brigitteacademie.com.au/",
+    "bookingUrl": "https://apps.kitomba.com/bookings/brigitte",
+    "bookingPlatform": "kitomba",
+    "phone": "+61 2 9713 1883",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.brigitteacademie.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.867428,
+    "lng": 151.130188,
+    "facebook": "https://www.facebook.com/Brigitte-Academie-de-Beaute-150491061812552",
+    "embed": true
+  },
+  {
+    "id": "au-ashanti-evolutionary-beauty-glenbrook",
+    "name": "Ashanti Evolutionary Beauty",
+    "area": "blue-mountains",
+    "address": "14 Emu Road, Glenbrook NSW 2773",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ashantibeauty.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 421 661 301",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Spa Manicure 60min",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pedicure 60min",
+        "amount": 85,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://ashantibeauty.com.au/treatments/",
+    "sourceUrls": [
+      "https://ashantibeauty.com.au/",
+      "https://www.instagram.com/ashanti_evolutionary_beauty"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.772892,
+    "lng": 150.629181,
+    "facebook": "https://www.facebook.com/AshantiLashes"
+  },
+  {
+    "id": "au-beauty-shop-northbridge",
+    "name": "Beauty Shop Northbridge",
+    "area": "sydney",
+    "address": "21b/113 Sailors Bay Road, Northbridge NSW 2063",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.beautyshopnorthbridge.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 9958 6700",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Dazzle Dry ultimate manicure",
+        "amount": 79,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "EVO Gel or Shellac Ultimate manicure",
+        "amount": 89,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Dazzle Dry pedicure",
+        "amount": 109,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautyshopnorthbridge.com.au/nails-body/",
+    "sourceUrls": [
+      "https://www.beautyshopnorthbridge.com.au/",
+      "https://www.instagram.com/beautyshopnorthbridge"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.810101,
+    "lng": 151.209061,
+    "facebook": "https://www.facebook.com/beautyshopnorthbridge"
+  },
+  {
+    "id": "au-envie-beauty-clinic-lane-cove",
+    "name": "Envie Beauty clinic",
+    "area": "sydney",
+    "address": "22 Burns Bay Road, Lane Cove NSW 2066",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://enviebeautyclinic.com/",
+    "bookingUrl": "https://visit.heyapos.com/envie-nails-beauty/booking",
+    "bookingPlatform": "other",
+    "phone": "+61 437 555 777",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.enviebeautyclinic.com/",
+      "https://www.instagram.com/enviebeautyclinic"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.814667,
+    "lng": 151.169266,
+    "facebook": "https://www.facebook.com/2389250661311306",
+    "embed": false
+  },
+  {
+    "id": "au-beauty-on-crown-sydney",
+    "name": "Beauty On Crown",
+    "area": "inner-west",
+    "address": "427 Parramatta Road, Sydney NSW 2040",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.beautyoncrown.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 9518 0358",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Standard Manicure",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Standard pedicure",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Mud infusion pedicure",
+        "amount": 85,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://beautyoncrown.com.au/pricing-and-cancellation/",
+    "sourceUrls": [
+      "https://beautyoncrown.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.888359,
+    "lng": 151.156342,
+    "facebook": "https://www.facebook.com/625879764228133"
+  },
+  {
+    "id": "au-waterlily-massage-and-beauty-oyster-bay",
+    "name": "Waterlily Massage and Beauty",
+    "area": "sutherland-shire",
+    "address": "Shop 2/130 Oyster Bay Road, Oyster Bay NSW 2225",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.waterlilymb.com.au/",
+    "bookingUrl": "https://waterlilymb-bookings.as.me/",
+    "bookingPlatform": "acuity",
+    "phone": "+61 466 353 044",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Express manicure – 30 minutes",
+        "amount": 35,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express pedicure – 30 minutes",
+        "amount": 45,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.waterlilymb.com.au/manicures-pedicures",
+    "sourceUrls": [
+      "https://www.waterlilymb.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -34.007145,
+    "lng": 151.081055,
+    "facebook": "https://www.facebook.com/waterlilymassageandbeauty",
+    "embed": true
+  },
+  {
+    "id": "au-mimi-lash-crows-nest",
+    "name": "Mimi Lash",
+    "area": "north-sydney",
+    "address": "Inside The Front Room Building, 89A West Street, Crows Nest NSW 2065",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.mimilash.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 422 559 826",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.mimilash.com.au/",
+      "https://www.instagram.com/lashesandbrowsbymimi"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.829758,
+    "lng": 151.206451,
+    "facebook": "https://www.facebook.com/mimilash.com.au"
+  },
+  {
+    "id": "au-beauty-the-bubz-padstow",
+    "name": "Beauty & The Bubz",
+    "area": "canterbury-bankstown",
+    "address": "Shop 3/11 Cahors Road, Padstow NSW 2211",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.beautyandthebubz.com.au/",
+    "bookingUrl": "https://bookings.gettimely.com/beautythebubz/bb/book",
+    "bookingPlatform": "timely",
+    "phone": "+61 450 431 551",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure, gel polish",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure, regular polish",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pedicure, gel polish",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pedicure, regular polish",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautyandthebubz.com.au/treatments/nails-padstow/",
+    "sourceUrls": [
+      "https://www.beautyandthebubz.com.au/",
+      "https://www.instagram.com/beautyandthebubz"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.949032,
+    "lng": 151.029877,
+    "facebook": "https://www.facebook.com/Beauty-The-Bubz-302726740359701",
+    "embed": true
+  },
+  {
+    "id": "au-beauty-on-the-beach-bondi",
+    "name": "Beauty On The Beach Bondi",
+    "area": "waverley",
+    "address": "17 Curlewis Street, Bondi NSW 2026",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.beautyonthebeachbondi.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 406 788 517",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautyonthebeachbondi.com/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.885529,
+    "lng": 151.268631,
+    "facebook": "https://www.facebook.com/BeautyontheBeachBondi"
+  },
+  {
+    "id": "au-the-1-beauty-world-canley-heights",
+    "name": "The 1 Beauty World",
+    "area": "sydney",
+    "address": "111A Torrens Street, Canley Heights NSW 2166",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://t1bw.com/fb",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 452 651 079",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full Set Acrylic Nails Polish",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Full Set Acrylic Shellac",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Overlay Acrylic Nails Polish",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Overlay Acrylic Nails Shellac",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder Gel",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://t1bw.com/services/nail-services/",
+    "sourceUrls": [
+      "https://t1bw.com/?utm_source=facebook&utm_medium=page&utm_content=t1bw.com",
+      "https://www.instagram.com/t1bw.au"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.884556,
+    "lng": 150.926529,
+    "facebook": "https://www.facebook.com/t1bw.au"
+  },
+  {
+    "id": "au-salonthirty5ive-hazelbrook",
+    "name": "SalonThirty5ive",
+    "area": "blue-mountains",
+    "address": "35 Luchetti Avenue, Hazelbrook NSW 2779",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.salon35.com.au",
+    "bookingUrl": "https://squareup.com/appointments/book/88719lfuk4zb0v/HMN4NM4NV4PNJ/start",
+    "bookingPlatform": "square",
+    "phone": "+61 403 735 321",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.salon35.com.au/",
+      "https://www.instagram.com/SalonThirty5ive"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.713078,
+    "lng": 150.450378,
+    "facebook": "https://www.facebook.com/SalonThirty5ive",
+    "embed": true
+  },
+  {
+    "id": "au-mk-haus-of-beauty-gregory-hills",
+    "name": "MK Haus Of Beauty",
+    "area": "camden",
+    "address": "HUB C, The Hub, Level 1, Suite 1005/31 Lasso Road, Gregory Hills NSW 2557",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.mkhausofbeauty.com/",
+    "bookingUrl": "https://bookings.gettimely.com/mkhausofbeauty/bb/book",
+    "bookingPlatform": "timely",
+    "phone": "+61 452 265 462",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mkhausofbeauty.com/",
+      "https://www.tiktok.com/@mk_hausofbeauty"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -34.022114,
+    "lng": 150.763016,
+    "facebook": "https://www.facebook.com/mkhausofbeauty",
+    "embed": true
+  },
+  {
+    "id": "au-the-self-care-society-spa-richmond",
+    "name": "The Self Care Society Spa",
+    "area": "hawkesbury",
+    "address": "Shop 1/304 Windsor Street, Richmond NSW 2753",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.theselfcaresocietyspa.com.au/",
+    "bookingUrl": "https://bookings.gettimely.com/theselfcaresocietyspa/bb/book",
+    "bookingPlatform": "timely",
+    "phone": "+61 472 904 448",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Naked Manicure",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://theselfcaresocietyspa.com.au/pages/skin-nail-treatments-1",
+    "sourceUrls": [
+      "https://theselfcaresocietyspa.com.au/",
+      "https://www.instagram.com/shopify",
+      "https://www.tiktok.com/@shopify"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.596542,
+    "lng": 150.749619,
+    "facebook": "https://www.facebook.com/113270366711024",
+    "embed": true
+  },
+  {
+    "id": "au-beyond-indulgence-baulkham-hills",
+    "name": "Beyond Indulgence",
+    "area": "the-hills",
+    "address": "Shop 5/20 Old Northern Road, Baulkham Hills NSW 2153",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.beyondindulgence.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 9639 5111",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beyondindulgence.com.au/",
+      "https://www.instagram.com/beyond_indulgence_"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.760509,
+    "lng": 150.992462,
+    "facebook": "https://www.facebook.com/beyondindulgencebeautysalon"
+  },
+  {
+    "id": "au-unique-hair-and-beauty-lounge-wentworthville",
+    "name": "Unique Hair and Beauty Lounge",
+    "area": "cumberland",
+    "address": "Inside Shri Lakshmi Supermarket, 86-96 Station Street, Wentworthville NSW 2145",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://uniquehairnbeauty.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 411 111 773",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Unique Spa Pedicure",
+        "amount": 40,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://uniquehairnbeauty.com.au/pricing.php",
+    "sourceUrls": [
+      "https://uniquehairnbeauty.com.au/",
+      "https://www.instagram.com/uniquehairandbeautylounge"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.809887,
+    "lng": 150.971542,
+    "facebook": "https://www.facebook.com/uniquehairandbeautylounge"
+  },
+  {
+    "id": "au-rejuve-collective-sydney-olympic-park",
+    "name": "Rejuve Collective",
+    "area": "parramatta",
+    "address": "12/5 Australia Avenue, Sydney Olympic Park NSW 2127",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://rejuvecollective.com/",
+    "bookingUrl": "https://www.fresha.com/book-now/rejuve-aesthetica-qf1j80co/all-offer?share=true&pId=2636454",
+    "bookingPlatform": "fresha",
+    "phone": "+61 418 446 117",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.rejuvecollective.com/",
+      "https://www.instagram.com/rejuvecollective",
+      "https://www.tiktok.com/@rejuve_collective"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.847343,
+    "lng": 151.073151,
+    "facebook": "https://www.facebook.com/RejuveCollective",
+    "embed": false
+  },
+  {
+    "id": "au-better-skincare-for-you-greystanes",
+    "name": "Better Skincare for You",
+    "area": "cumberland",
+    "address": "29 Runyon Avenue, Greystanes NSW 2145",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.betterskincare4u.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 405 695 890",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pedicure",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicures",
+        "amount": 20,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pedicures",
+        "amount": 30,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.betterskincare4u.com.au/beautysalon-greystanes-services/",
+    "sourceUrls": [
+      "https://www.betterskincare4u.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.82066,
+    "lng": 150.961121,
+    "facebook": "https://www.facebook.com/BetterSkincare4u"
+  },
+  {
+    "id": "au-brow-perfection-beauty-studio-marsden-park",
+    "name": "Brow Perfection Beauty Studio",
+    "area": "blacktown",
+    "address": "45 Larkin Street, Marsden Park NSW 2765",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://browperfectionbeautystudio.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 431 344 515",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://browperfectionbeautystudio.com.au/",
+      "https://www.tiktok.com/@browperfectionbeautystud"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.700466,
+    "lng": 150.814651,
+    "facebook": "https://www.facebook.com/403040859561251"
+  },
+  {
+    "id": "au-ella-bache-pymble",
+    "name": "Ella Bache",
+    "area": "ku-ring-gai",
+    "address": "13/75-77 Kendall Street, Pymble NSW 2073",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://skinappeal.ellabache.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 9499 6429",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Gel Manicure 1hr",
+        "amount": 72,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Pedicure 1hr",
+        "amount": 90,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.ellabache.com.au/pages/ella-bache-west-pymble",
+    "sourceUrls": [
+      "https://www.ellabache.com.au/pages/ella-bache-west-pymble",
+      "https://www.instagram.com/ellabacheaus"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -33.760773,
+    "lng": 151.128464,
+    "facebook": "https://www.facebook.com/385773901508104"
+  }
+]

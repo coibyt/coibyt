@@ -1,0 +1,686 @@
+[
+  {
+    "id": "au-envie-nail-and-beauty-walkerville",
+    "name": "Envie Nail and Beauty",
+    "area": "adelaide-city-and-hills",
+    "address": "Shop 1-2/67 Walkerville Terrace, Walkerville SA 5081",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://envieadl.wixsite.com/envienailsbeauty",
+    "bookingUrl": "https://www.fresha.com/book-now/envie-nail-and-beauty-irwhhw9g/all-offer?pId=124719",
+    "bookingPlatform": "fresha",
+    "phone": "+61 8 7079 1161",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://envieadl.wixsite.com/envienailsbeauty",
+      "https://www.instagram.com/envie.adl"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -34.897198,
+    "lng": 138.61467,
+    "facebook": "https://www.facebook.com/www.enviebeauty.com.au",
+    "embed": false
+  },
+  {
+    "id": "au-suburban-nails-beauty-mawson-lakes",
+    "name": "Suburban Nails & Beauty",
+    "area": "adelaide",
+    "address": "9-29 Desmond Avenue, Mawson Lakes SA 5095",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.suburbannailsandbeauty.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 8 8349 9781",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.suburbannailsandbeauty.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -34.833477,
+    "lng": 138.624619,
+    "facebook": "https://www.facebook.com/Suburban-Nails-Beauty-807195596043193"
+  },
+  {
+    "id": "au-fleur-nail-lounge-st-clair",
+    "name": "Fleur Nail Lounge",
+    "area": "adelaide-west",
+    "address": "Shop 8/40 Cheltenham Parade, St Clair SA 5011",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://fleurnaillounge.netlify.app/",
+    "bookingUrl": "https://apps.kitomba.com/bookings/fleurnaillounge",
+    "bookingPlatform": "kitomba",
+    "phone": "+61 8 8244 3467",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "BIAB Extension - Builder gel extension",
+        "amount": 70,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB Overlay - Builder gel overlay",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "SNS on real nails Colour",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "SNS Fullset Colour",
+        "amount": 65,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://fleurnaillounge.netlify.app/",
+    "sourceUrls": [
+      "https://fleurnaillounge.netlify.app/",
+      "https://www.instagram.com/fleurnaillounge"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -34.869629,
+    "lng": 138.530243,
+    "facebook": "https://www.facebook.com/fleurnaillounge",
+    "embed": true
+  },
+  {
+    "id": "au-precision-nails-beauty-noarlunga",
+    "name": "Precision Nails & Beauty",
+    "area": "adelaide-south",
+    "address": "Colonnades shopping Centre, Shop SP027/54 Beach Road, Noarlunga SA 5168",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://precisionnailsandbeautynoarlunga.com.au/",
+    "bookingUrl": "https://booking.gocheckin.net/v2/17401",
+    "bookingPlatform": "other",
+    "phone": "+61 8 8326 3979",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Full set-nails extension",
+        "amount": 70,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://precisionnailsandbeautynoarlunga.com.au/service/",
+    "sourceUrls": [
+      "https://precisionnailsandbeautynoarlunga.com.au/",
+      "https://www.instagram.com/nail.beauty.colonnades"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -35.141308,
+    "lng": 138.495209,
+    "facebook": "https://www.facebook.com/profile.php?id=61560953520421",
+    "embed": false
+  },
+  {
+    "id": "au-morphett-vale-nails-and-beauty-morphett-vale",
+    "name": "Morphett Vale Nails and Beauty",
+    "area": "adelaide-south",
+    "address": "Shop 5/146/162 Main S Road, Morphett Vale SA 5162",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://morphettvalenailsbeauty.com.au/",
+    "bookingUrl": "https://www.fresha.com/a/morphett-vale-nails-beauty-morphett-vale-146-162-main-south-road-jls3ekjc/booking?menu=true&dppub=true",
+    "bookingPlatform": "fresha",
+    "phone": "+61 481 848 909",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Fullset Shellac",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Overlay Shellac (On Natural Nails no Tips)",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Nails Polish on hands",
+        "amount": 30,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Nails Polish on toes",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://morphettvalenailsbeauty.com.au/price-list/",
+    "sourceUrls": [
+      "https://morphettvalenailsbeauty.com.au/",
+      "https://www.instagram.com/morphett.vale.nails.beauty"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -35.12299,
+    "lng": 138.523849,
+    "facebook": "https://www.facebook.com/profile.php?id=100069335983458",
+    "embed": false
+  },
+  {
+    "id": "au-starfingers-unley",
+    "name": "Starfingers Unley",
+    "area": "adelaide-city-and-hills",
+    "address": "128A Unley Road, Unley SA 5061",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.starfingers.net.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 8 8272 5405",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.starfingers.net.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -34.947811,
+    "lng": 138.607178,
+    "facebook": "https://www.facebook.com/unleynails"
+  },
+  {
+    "id": "au-lakeside-nails-mawson-lakes",
+    "name": "Lakeside Nails",
+    "area": "adelaide",
+    "address": "12 Lomond Circuit, Mawson Lakes SA 5095",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.lakesidenails.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 8 8359 5319",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Acrylic Full Sets",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "SNS-Pro Dip",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "GEL-Shellac",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://lakesidenails.com.au/nail-price-list",
+    "sourceUrls": [
+      "https://lakesidenails.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -34.813393,
+    "lng": 138.615448,
+    "facebook": "https://www.facebook.com/2090454951232094"
+  },
+  {
+    "id": "au-manipedi-nail-salon-noarlunga-centre",
+    "name": "ManiPedi Nail Salon",
+    "area": "adelaide-south",
+    "address": "54 Beach Road, Noarlunga Centre SA 5168",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.maniandpedi.com.au/",
+    "bookingUrl": "https://www.fresha.com/book-now/manipedi-nail-salon-colonnades-yf5jwyci/services?lid=2704754&share=true&pId=2617459",
+    "bookingPlatform": "fresha",
+    "phone": "+61 8 8186 0415",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Regular Manicure Polish",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Builder Gel on Natural Nails",
+        "amount": 55,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "SNS Colour On Natural Nail",
+        "amount": 60,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "SNS Full Set",
+        "amount": 70,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.maniandpedi.com.au/services-prices",
+    "sourceUrls": [
+      "https://www.maniandpedi.com.au/",
+      "https://www.instagram.com/manipedinailsalon"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -35.141216,
+    "lng": 138.495071,
+    "facebook": "https://www.facebook.com/profile.php?id=61580242925240",
+    "embed": false
+  },
+  {
+    "id": "au-lindas-beauty-therapy-adelaide",
+    "name": "Linda's Beauty Therapy",
+    "area": "adelaide-city-and-hills",
+    "address": "Unit 1/432 Fullarton Road, Adelaide SA 5064",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.lindasbeautytherapy.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 8 8379 2911",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lindasbeautytherapy.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -34.960064,
+    "lng": 138.626419,
+    "facebook": "https://www.facebook.com/205139129511237"
+  },
+  {
+    "id": "au-beauty-on-the-move-edwardstown",
+    "name": "Beauty on the move",
+    "area": "adelaide-south",
+    "address": "Shop 122/124 Winston Avenue, Edwardstown SA 5039",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.beautyonthemove.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 8 8177 0006",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Basic Manicure",
+        "amount": 25,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Nails",
+        "amount": 45,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "BIAB Gel Nail",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Spa Pedicure",
+        "amount": 50,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "http://beautyonthemove.com.au/",
+    "sourceUrls": [
+      "http://beautyonthemove.com.au/",
+      "https://www.instagram.com/beautyonthemove"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -34.986103,
+    "lng": 138.58313,
+    "facebook": "https://www.facebook.com/beautyonthemoveadelaide"
+  },
+  {
+    "id": "au-your-destination-hair-and-beauty-christies-beach",
+    "name": "Your Destination Hair and Beauty",
+    "area": "adelaide-south",
+    "address": "60 Beach Road, Christies Beach SA 5165",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.yourdestinationhairandbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 436 394 206",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.yourdestinationhairandbeauty.com/",
+      "https://www.instagram.com/yourdestinationhairandbeauty"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -35.139446,
+    "lng": 138.476746,
+    "facebook": "https://www.facebook.com/ydhairandbeauty"
+  },
+  {
+    "id": "au-bella-donna-laser-skin-body-st-morris",
+    "name": "Bella Donna Laser Skin Body",
+    "area": "adelaide-city-and-hills",
+    "address": "219 Glynburn Road, St Morris SA 5068",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.beautyatbelladonna.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 8 8361 2600",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Pedi Spa",
+        "amount": 80,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 50,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Manicure",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac Pedicure",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Nails",
+        "amount": 55,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.beautyatbelladonna.com.au/082024/menu-of-services/",
+    "sourceUrls": [
+      "https://www.beautyatbelladonna.com.au/082024/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -34.908073,
+    "lng": 138.657745,
+    "facebook": "https://www.facebook.com/267623010113562"
+  },
+  {
+    "id": "au-interlocks-hair-face-body-adelaide",
+    "name": "Interlocks Hair Face Body",
+    "area": "adelaide-west",
+    "address": "16 Jetty Road, Adelaide SA 5016",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.interlocks.net.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure or Pedicure",
+        "amount": 115,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.interlocks.net.au/hands-manicure-feet-pedicure",
+    "sourceUrls": [
+      "https://www.interlocks.net.au/",
+      "https://www.instagram.com/interlockshairfacebody"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -34.825794,
+    "lng": 138.487595,
+    "facebook": "https://www.facebook.com/interlockshairfacebody"
+  },
+  {
+    "id": "au-indira-beauty-adelaide",
+    "name": "Indira Beauty",
+    "area": "adelaide-city-and-hills",
+    "address": "391 Magill Road, Adelaide SA 5068",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.indirabeauty.rocks/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 8 8331 2046",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure (45mins)",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Express Pedicure (30mins)",
+        "amount": 60,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.indirabeauty.rocks/services",
+    "sourceUrls": [
+      "https://www.indirabeauty.rocks/",
+      "https://www.instagram.com/indirabeauty"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -34.91415,
+    "lng": 138.65242,
+    "facebook": "https://www.facebook.com/161434320610386"
+  },
+  {
+    "id": "au-sol-at-henley-adelaide",
+    "name": "Sol at Henley",
+    "area": "adelaide-west",
+    "address": "Charminar/238 Seaview Road, Adelaide SA 5022",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://solathenley.com/",
+    "bookingUrl": "https://valentinebeauty.gettimely.com/book",
+    "bookingPlatform": "timely",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 71,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Sol Spa manicure",
+        "amount": 87,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pedicure",
+        "amount": 81,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Sol Spa pedicure",
+        "amount": 99,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.solathenley.com/servicesnumbered-2",
+    "sourceUrls": [
+      "https://www.solathenley.com/",
+      "https://www.instagram.com/solathenley"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -34.925915,
+    "lng": 138.49614,
+    "facebook": "https://www.facebook.com/pages/category/Health-Beauty/Sol-at-Henley-824384861062277",
+    "embed": true
+  },
+  {
+    "id": "au-beauty-on-the-west-adelaide",
+    "name": "Beauty On The West",
+    "area": "adelaide-west",
+    "address": "357a Tapleys Hill Road, Adelaide SA 5023",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://beautyonthewest.com.au/",
+    "bookingUrl": "https://squareup.com/appointments/book/qm078bwqmq14uc/LYEC61A7TXBTQ/services",
+    "bookingPlatform": "square",
+    "phone": "+61 400 257 332",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.beautyonthewest.com.au/",
+      "https://www.instagram.com/beautyonthewest"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -34.902721,
+    "lng": 138.514572,
+    "facebook": "https://www.facebook.com/beautyonthewest",
+    "embed": true
+  },
+  {
+    "id": "au-soma-skin-and-beauty-edwardstown",
+    "name": "Soma Skin and Beauty",
+    "area": "adelaide-south",
+    "address": "44a Winston Avenue, Edwardstown SA 5039",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://somaskinandbeauty.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Acrylics",
+        "amount": 26,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 38,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pedicure",
+        "amount": 42,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pedicure 45 mins",
+        "amount": 44,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://somaskinandbeauty.com.au/services/",
+    "sourceUrls": [
+      "https://somaskinandbeauty.com.au/",
+      "https://www.instagram.com/pabloandco.studios"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -34.975201,
+    "lng": 138.582306,
+    "facebook": "https://www.facebook.com/1672156389678375"
+  },
+  {
+    "id": "au-hair-day-spa-addiction-adelaide",
+    "name": "Hair & Day Spa Addiction",
+    "area": "adelaide-south",
+    "address": "2 Reynell Road, Adelaide SA 5161",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.hairanddayspaaddiction.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Manicure/pedicure 30 mins",
+        "amount": 59.5,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure/pedicure 60 mins",
+        "amount": 89.5,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.hairanddayspaaddiction.com.au/services/",
+    "sourceUrls": [
+      "https://www.hairanddayspaaddiction.com.au/"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -35.094063,
+    "lng": 138.539536,
+    "facebook": "https://www.facebook.com/pages/Hair-Addiction/111895962199610"
+  },
+  {
+    "id": "au-sassy-doll-beauty-findon",
+    "name": "Sassy Doll Beauty",
+    "area": "adelaide-west",
+    "address": "231A Grange Road, Findon SA 5023",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.sassydollbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 414 952 161",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sassydollbeauty.com/",
+      "https://www.instagram.com/sassydollbeauty"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -34.904945,
+    "lng": 138.540985,
+    "facebook": "https://www.facebook.com/sassydollbeauty"
+  }
+]

@@ -1,0 +1,205 @@
+[
+  {
+    "id": "au-tiamo-nails-beauty-wodonga",
+    "name": "Tiamo Nails & Beauty",
+    "area": "albury-wodonga",
+    "address": "Unit 9/161 High Street, Wodonga VIC 3690",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://tiamonailsbeauty.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 468 333 979",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "SNS full set extension",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Overlay SNS",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac manicure",
+        "amount": 55,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac pedicure",
+        "amount": 60,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 35,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://tiamonailsbeauty.com.au/nail-salon/price-list/",
+    "sourceUrls": [
+      "https://tiamonailsbeauty.com.au/",
+      "https://www.instagram.com/tiamo_nails_beauty"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -36.123962,
+    "lng": 146.88797,
+    "facebook": "https://www.facebook.com/profile.php?id=100087309674509"
+  },
+  {
+    "id": "au-repose-beauty-wellness-wodonga",
+    "name": "Repose Beauty & Wellness",
+    "area": "albury-wodonga",
+    "address": "171 Lawrence Street, Wodonga VIC 3690",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.reposebeauty.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 6024 7114",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.reposebeauty.com.au/",
+      "https://www.instagram.com/reposebeautyandwellness"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -36.124798,
+    "lng": 146.88945,
+    "facebook": "https://www.facebook.com/107384639352706"
+  },
+  {
+    "id": "au-bliss-skin-and-body-albury",
+    "name": "Bliss Skin and Body",
+    "area": "albury-wodonga",
+    "address": "552 Olive Street, Albury NSW 2640",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.blissskinandbody.com.au",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Fiji paradise spa pedicure 60min",
+        "amount": 120,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Fiji paradise spa manicure 45min",
+        "amount": 90,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Manicure",
+        "amount": 75,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Pedicure",
+        "amount": 80,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.blissskinandbody.com.au/hands-feet-menu",
+    "sourceUrls": [
+      "https://www.blissskinandbody.com.au/",
+      "https://www.instagram.com/blissskinbody"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -36.079342,
+    "lng": 146.918579,
+    "facebook": "https://www.facebook.com/blissskinandbody"
+  },
+  {
+    "id": "au-fashion-fingers-albury",
+    "name": "Fashion Fingers",
+    "area": "albury-wodonga",
+    "address": "510 Smollett Street, Albury NSW 2640",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.fashionfingers.com.au/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+61 2 6023 6652",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Relaxing Manicure – Polish / Shellac",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Relaxing Manicure – SNS Overlay",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Relaxing Pedicure – Polish / Shellac",
+        "amount": 69,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac / Gel Polish Nails",
+        "amount": 51,
+        "from": false
+      },
+      {
+        "service": "nail-salons",
+        "label": "Shellac / Gel Polish Toes",
+        "amount": 51,
+        "from": false
+      }
+    ],
+    "priceSourceUrl": "https://www.fashionfingers.com.au/nails-toes",
+    "sourceUrls": [
+      "https://www.fashionfingers.com.au/",
+      "https://www.instagram.com/fashionfingers"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -36.082798,
+    "lng": 146.91713,
+    "facebook": "https://www.facebook.com/fashionfingers"
+  },
+  {
+    "id": "au-natural-beauty-skin-body-makeup-lavington",
+    "name": "Natural Beauty Skin Body Makeup",
+    "area": "albury-wodonga",
+    "address": "343B Wagga Road, Lavington NSW 2641",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.natural-beauty.com.au/",
+    "bookingUrl": "https://www.phorest.com/salon/naturalbeautyskinbodymakeup",
+    "bookingPlatform": "phorest",
+    "phone": "+61 2 6025 2200",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.natural-beauty.com.au/",
+      "https://www.instagram.com/naturalbeautysc"
+    ],
+    "checkedAt": "2026-12-24",
+    "lat": -36.049786,
+    "lng": 146.936005,
+    "facebook": "https://www.facebook.com/naturalbeautyskinclinic",
+    "embed": true
+  }
+]
