@@ -128,6 +128,7 @@ Chủ salon nhận: email khi có lịch hẹn mới, khi khách hủy, khi khá
 
 ## CÔNG CỤ MIỄN PHÍ (không cần tài khoản)
 - Bộ công cụ mở tiệm (tính vốn, biểu mẫu Excel/Word, checklist giấy tờ Phần Lan, Đức, Anh, Ba Lan, Séc, Việt Nam): /wiki/salon-toolkit
+- Hồ sơ mở tiệm nail ở Việt Nam và Phần Lan (vốn, quỹ dự phòng, mặt bằng, giấy tờ, vật tư theo số ghế, lịch thuế năm đầu; chỉ để tham khảo): /wiki/salon-toolkit/nail-salon-plan
 - Phiếu khách và dị ứng, tờ dặn khách, sổ khử khuẩn theo nghề (6 thứ tiếng): /wiki/salon-toolkit/forms/nail, /forms/hair, /forms/lash, /forms/spa
 - Mẫu hợp đồng thuê ghế và hợp đồng lao động theo nước (bản nháp, chưa có luật sư đọc): /wiki/salon-toolkit/contracts/finland, germany, uk, poland, czech-republic, vietnam
 - Danh sách nhà cung cấp cho tiệm ở 6 nước đó (sơn gel, tóc, mi, ghế, máy; không phải lời giới thiệu): /wiki/salon-toolkit/suppliers

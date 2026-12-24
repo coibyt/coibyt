@@ -5,7 +5,9 @@ import { Link } from "@/i18n/navigation";
 import { SERIF } from "@/components/wiki/parts";
 import { ogImage } from "@/lib/og-image";
 import { alternatesFor, faqJsonLd, jsonLd, localizedUrl, metaDescription } from "@/lib/seo";
-import { TOOLKIT_CHECKED, TOOLKIT_PATH, toolkitLang } from "@/lib/toolkit/paths";
+import { PLAN_PATH, TOOLKIT_CHECKED, TOOLKIT_PATH, toolkitLang } from "@/lib/toolkit/paths";
+import { STAGES, stageOfPath } from "@/lib/toolkit/plan";
+import { PLAN_TEXT } from "@/lib/toolkit/plan-strings";
 import { toolkitStrings } from "@/lib/toolkit/strings";
 
 /** Languages without their own text read English, so Google is pointed at the English page. */
@@ -20,7 +22,7 @@ export function toolkitMetadata(locale: string, path: string, title: string, des
   };
 }
 
-export function ToolkitShell({ locale, path, name, title, lead, date, wide, ld, children }: { locale: string; path: string; name: string; title: string; lead: string; date?: boolean; wide?: boolean; ld?: object; children: ReactNode }) {
+export function ToolkitShell({ locale, path, name, title, lead, date, checkedOn = TOOLKIT_CHECKED, wide, ld, children }: { locale: string; path: string; name: string; title: string; lead: string; date?: boolean; checkedOn?: string; wide?: boolean; ld?: object; children: ReactNode }) {
   const lang = toolkitLang(locale);
   const s = toolkitStrings(lang);
   const width = wide ? "max-w-6xl" : "max-w-4xl";
@@ -30,8 +32,10 @@ export function ToolkitShell({ locale, path, name, title, lead, date, wide, ld, 
     ...(path === TOOLKIT_PATH ? [] : [{ href: TOOLKIT_PATH, label: s.hub.name }]),
     { href: path, label: name },
   ];
-  const checked = new Intl.DateTimeFormat(lang === "vi" ? "vi-VN" : lang === "fi" ? "fi-FI" : "en-GB", { day: "numeric", month: "numeric", year: "numeric" }).format(new Date(TOOLKIT_CHECKED));
+  const checked = new Intl.DateTimeFormat(lang === "vi" ? "vi-VN" : lang === "fi" ? "fi-FI" : "en-GB", { day: "numeric", month: "numeric", year: "numeric" }).format(new Date(checkedOn));
   const crumbLd = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: crumbs.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.label, item: localizedUrl(lang, c.href) })) };
+  const stage = stageOfPath(path);
+  const plan = PLAN_TEXT[lang];
   return (
     <div lang={lang} className="bg-mist-50 pb-20">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(crumbLd) }} />
@@ -55,7 +59,17 @@ export function ToolkitShell({ locale, path, name, title, lead, date, wide, ld, 
           {date && <p className="mt-4 text-sm font-semibold text-[#e8d3a6]">{s.checked} {checked}</p>}
         </div>
       </header>
-      <div className={`container ${width} pt-8 sm:pt-10`}>{children}</div>
+      <div className={`container ${width} pt-8 sm:pt-10`}>
+        {stage && (
+          <Link href={`${PLAN_PATH}#stage-${stage}`} className="mb-6 flex items-center justify-between gap-4 rounded-2xl bg-[#fbf4e4] px-5 py-3.5 ring-1 ring-[#e8d3a6] transition hover:ring-[#b08a3e] print:hidden">
+            <span className="text-sm leading-snug text-ink-700">
+              {plan.back} {STAGES.indexOf(stage) + 1}: <strong className="text-ink-900">{plan.stages[stage][0]}</strong>
+            </span>
+            <span className="inline-flex shrink-0 items-center gap-1.5 text-sm font-bold text-ink-900">{plan.backButton} <ArrowRight className="h-4 w-4" aria-hidden /></span>
+          </Link>
+        )}
+        {children}
+      </div>
     </div>
   );
 }

@@ -22,7 +22,7 @@ export const EXAMPLE: Record<Country, Inputs> = {
   GB: { rent: 1200, depositMonths: 3, renovation: 5000, equipment: 5000, stock: 1300, launch: 1000, utilities: 300, insurance: 100, marketing: 150, loan: 0, wages: 0, ownPay: 1700, seats: 2, perSeat: 5, days: 22, price: 38, vat: 0, material: 4, card: 2, share: 0, fill: 60, reserve: 3 },
   PL: { rent: 4000, depositMonths: 2, renovation: 18000, equipment: 22000, stock: 5000, launch: 4000, utilities: 900, insurance: 1700, marketing: 500, loan: 0, wages: 0, ownPay: 5000, seats: 2, perSeat: 5, days: 22, price: 160, vat: 8, material: 15, card: 2, share: 0, fill: 60, reserve: 3 },
   CZ: { rent: 18000, depositMonths: 2, renovation: 90000, equipment: 110000, stock: 25000, launch: 20000, utilities: 5000, insurance: 9000, marketing: 3000, loan: 0, wages: 0, ownPay: 30000, seats: 2, perSeat: 5, days: 22, price: 800, vat: 0, material: 80, card: 2, share: 0, fill: 60, reserve: 3 },
-  VN: { rent: 12000000, depositMonths: 3, renovation: 60000000, equipment: 70000000, stock: 20000000, launch: 10000000, utilities: 3000000, insurance: 1000000, marketing: 2000000, loan: 0, wages: 14000000, ownPay: 10000000, seats: 4, perSeat: 5, days: 28, price: 200000, vat: 0, material: 25000, card: 0, share: 20, fill: 70, reserve: 3 },
+  VN: { rent: 10000000, depositMonths: 3, renovation: 30000000, equipment: 40000000, stock: 20000000, launch: 8000000, utilities: 2500000, insurance: 500000, marketing: 2000000, loan: 0, wages: 10000000, ownPay: 10000000, seats: 4, perSeat: 5, days: 28, price: 200000, vat: 0, material: 25000, card: 0, share: 20, fill: 70, reserve: 3 },
 };
 
 export interface Result {
