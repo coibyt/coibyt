@@ -13,6 +13,7 @@ const L = {
   en: { eyebrow: "Asian restaurants", title: "What are you eating today?", body: (where: string) => `Pho, sushi, curry or Thai: see dishes, opening hours and directions for Asian restaurants ${where}.`, pho: "Pho", thai: "Thai", buffet: "Buffet", near: "Near me", cta: (n: string) => `See ${n} restaurants` },
   fi: { eyebrow: "Aasialaiset ravintolat", title: "Mitä tänään syötäisiin?", body: (where: string) => `Phoa, sushia, currya vai thairuokaa? Katso ruoat, aukioloajat ja reittiohjeet aasialaisiin ravintoloihin ${where}.`, pho: "Pho", thai: "Thairuoka", buffet: "Buffet", near: "Lähellä minua", cta: (n: string) => `Katso ${n} ravintolaa` },
   pl: { eyebrow: "Restauracje azjatyckie", title: "Co dziś zjesz?", body: (where: string) => `Pho, sushi, curry czy kuchnia tajska? Sprawdź dania, godziny otwarcia i dojazd do restauracji azjatyckich ${where}.`, pho: "Pho", thai: "Kuchnia tajska", buffet: "Bufet", near: "Blisko mnie", cta: (n: string) => `Zobacz restauracje (${n})` },
+  fr: { eyebrow: "Restaurants asiatiques", title: "On mange quoi aujourd’hui ?", body: (where: string) => `Pho, sushis, curry ou cuisine thaïlandaise : plats, horaires et itinéraires des restaurants asiatiques ${where}.`, pho: "Pho", thai: "Cuisine thaïlandaise", buffet: "Buffets à volonté", near: "Près de moi", cta: (n: string) => `Voir ${n} restaurants` },
 };
 const chip = "inline-flex min-h-[44px] items-center gap-2 rounded-full border border-white/20 bg-white/5 px-4 text-sm font-semibold text-white transition hover:border-[#e8d3a6] hover:bg-white/10";
 

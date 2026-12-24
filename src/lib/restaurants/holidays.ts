@@ -23,3 +23,8 @@ export function finnishHoliday(iso: string) {
 /** Poland: Christmas Eve is a public holiday since 2025; Easter, Pentecost and Corpus Christi move. */
 export const polishHoliday = (iso: string) =>
   fixed(iso, ["01-01", "01-06", "05-01", "05-03", "08-15", "11-01", "11-11", "12-24", "12-25", "12-26"]) || [0, 1, 49, 60].includes(fromEaster(iso));
+
+/** Alsace and Moselle (Strasbourg and the towns of the guide there) also keep Good Friday and 26 December. */
+const ALSACE_MOSELLE = new Set("strasbourg|horbourg-wihr|geispolsheim|metz|jouy-aux-arches|thionville|saint-louis|illzach|augny|cernay|terville|haguenau|grosbliederstroff|wittenheim|colmar|mutzig|hauconcourt|surbourg|wissembourg|creutzwald".split("|"));
+export const frenchHoliday = (iso: string, city?: string) =>
+  fixed(iso, ["01-01", "05-01", "05-08", "07-14", "08-15", "11-01", "11-11", "12-25"]) || [0, 1, 39, 49, 50].includes(fromEaster(iso)) || (!!city && ALSACE_MOSELLE.has(city) && (fixed(iso, ["12-26"]) || fromEaster(iso) === -2));

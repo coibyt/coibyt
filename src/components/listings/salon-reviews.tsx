@@ -4,7 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { Star, X } from "lucide-react";
 import { ReviewForm, Sticker } from "@/components/listings/review-form";
 
-type Lang = "vi" | "en" | "fi" | "de" | "pl" | "cs";
+type Lang = "vi" | "en" | "fi" | "de" | "pl" | "cs" | "fr";
 interface Post {
   id: string;
   parentId: string | null;
@@ -88,6 +88,20 @@ const TEXT = {
     flag: "Zgłoś",
     flagged: "Zgłoszono, dziękujemy",
     photoAlt: "Zdjęcie dodane przez odwiedzającego",
+  },
+  fr: {
+    title: "Avis",
+    first: "Soyez la première personne à donner un avis sur ce salon.",
+    count: (n: number) => `${n} avis`,
+    stars: (n: number) => (n === 1 ? "1 étoile" : `${n} étoiles`),
+    write: "Donner mon avis",
+    close: "Fermer",
+    thanks: "Merci. Votre avis est en ligne.",
+    source: "Les avis viennent des visiteurs. VaraaAi ne vérifie pas qu’ils sont allés dans ce salon. Si un avis est faux ou insultant, appuyez sur Signaler.",
+    reply: "Commenter",
+    flag: "Signaler",
+    flagged: "Signalé, merci",
+    photoAlt: "Photo d’un visiteur",
   },
   cs: {
     title: "Recenze",
@@ -199,6 +213,7 @@ const TEMPLATE_TEXT = {
   fi: { first: "Ole ensimmäinen, joka arvostelee tämän kotisivupohjan.", source: "Arvostelut ovat kävijöiden lähettämiä. Jos sisältö on virheellistä tai asiatonta, paina Ilmoita." },
   de: { first: "Bewerten Sie diese Website-Vorlage als Erste oder Erster.", source: "Die Bewertungen stammen von Besuchern. Ist etwas falsch oder beleidigend, tippen Sie auf Melden." },
   pl: { first: "Dodaj pierwszą opinię o tym szablonie strony.", source: "Opinie pochodzą od odwiedzających stronę. Jeśli coś jest nieprawdziwe lub obraźliwe, dotknij „Zgłoś”." }, cs: { first: "Ohodnoťte tuto šablonu webu jako první.", source: "Recenze píší návštěvníci. Pokud je něco nepravdivé nebo urážlivé, klepněte na Nahlásit." },
+  fr: { first: "Soyez la première personne à donner un avis sur ce modèle de site.", source: "Les avis viennent des visiteurs. Si un avis est faux ou insultant, appuyez sur Signaler." },
 } as const;
 
 /** …and when they are of a restaurant ("food:<id>", /asian-restaurants). */
@@ -207,6 +222,7 @@ const FOOD_TEXT: Partial<Record<Lang, { first: string; source: string }>> = {
   en: { first: "Be the first to review this restaurant.", source: "Reviews are sent by visitors. VaraaAi doesn't verify that they have eaten at the restaurant. If something is false or offensive, press Report." },
   fi: { first: "Ole ensimmäinen, joka arvostelee tämän ravintolan.", source: "Arvostelut ovat kävijöiden lähettämiä. VaraaAi ei varmista, että he ovat syöneet ravintolassa. Jos sisältö on virheellistä tai asiatonta, paina Ilmoita." },
   pl: { first: "Dodaj pierwszą opinię o tej restauracji.", source: "Opinie pochodzą od odwiedzających stronę. VaraaAi nie sprawdza, czy autorzy jedli w tej restauracji. Jeśli coś jest nieprawdziwe lub obraźliwe, dotknij „Zgłoś”." },
+  fr: { first: "Soyez la première personne à donner un avis sur ce restaurant.", source: "Les avis viennent des visiteurs. VaraaAi ne vérifie pas qu’ils ont mangé dans ce restaurant. Si un avis est faux ou insultant, appuyez sur Signaler." },
 };
 
 /** …and when they are of a grocery store ("shop:<id>") or second-hand place ("flea:<id>", /asian-groceries). */

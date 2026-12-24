@@ -7,16 +7,17 @@ const TABS = {
   fi: { label: "Mitä etsit?", beauty: "Kauneus", food: "Ravintolat" },
   de: { label: "Was suchst du?", beauty: "Beauty", food: "Restaurants" },
   pl: { label: "Czego szukasz?", beauty: "Uroda", food: "Restauracje" },
+  fr: { label: "Que cherchez-vous ?", beauty: "Beauté", food: "Restaurants" },
   cs: { label: "Co hledáte?", beauty: "Krása", food: "Restaurace" },
 } as const;
 
 export const homeTabs = (locale: string) => TABS[locale as keyof typeof TABS] ?? TABS.en;
 
 /** The visitor's own country's part of the guide; null where the guide has none. With no country
- * known, the language decides: Polish means Poland, and the languages of markets without a part
+ * known, the language decides: Polish means Poland, French means France, and the languages of markets without a part
  * get nothing. */
 export function restaurantRegion(country: string | null, locale: string): Region | null {
   if (country) return Object.values(REGIONS).find((r) => r.id === country) ?? null;
   if (["de", "cs"].includes(locale)) return null;
-  return locale === "pl" ? REGIONS.PL : REGIONS.FI;
+  return locale === "pl" ? REGIONS.PL : locale === "fr" ? REGIONS.FR : REGIONS.FI;
 }

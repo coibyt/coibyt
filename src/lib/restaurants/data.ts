@@ -10,8 +10,10 @@ async function file(name: string): Promise<Place[]> {
 /** One country's restaurants (without a country: Finland's), or only one city's. */
 export const loadPlaces = cache(async (region: Region = REGIONS.FI, city?: string): Promise<Place[]> => {
   if (!region.cityFiles) return file("places");
-  if (city) return Object.hasOwn(region.cities, city) ? file(`${region.id.toLowerCase()}/${city}`) : [];
-  return (await Promise.all(Object.keys(region.cities).map((c) => file(`${region.id.toLowerCase()}/${c}`)))).flat();
+  const code = region.id.toLowerCase();
+  if (city) return !Object.hasOwn(region.cities, city) ? [] : region.cities[city].town ? (await file(`${code}/towns`)).filter((p) => p.city === city) : file(`${code}/${city}`);
+  const names = new Set(Object.entries(region.cities).map(([c, x]) => (x.town ? "towns" : c)));
+  return (await Promise.all([...names].map((c) => file(`${code}/${c}`)))).flat();
 });
 /** Every country's restaurants (the admin pages). */
 export const loadAllPlaces = async () => (await Promise.all(REGION_LIST.map((r) => loadPlaces(r)))).flat();
@@ -47,9 +49,11 @@ export const indexable = (p: Place) => {
 };
 /** A country-in-a-city page needs this many restaurants to be listed for search engines. */
 export const MIN_LIST = 3;
+/** From this many on, a phone only loads the whole list when the visitor filters it or opens the map. */
+export const BIG_LIST = 1500;
 
 export const toPin = (p: Place): Pin => ({
-  id: p.id, slug: p.slug, city: p.city, name: p.name, countries: p.countries, lat: p.lat, lng: p.lng,
+  id: p.id, slug: p.slug, city: p.city, district: p.district, name: p.name, countries: p.countries, lat: p.lat, lng: p.lng,
   address: p.address, hours: p.hours, special: p.special, tags: p.tags, mains: p.mains, checked: p.checked,
   photo: p.photos?.[0], buffet: hasBuffet(p) || undefined, buffetPrice: p.lunch?.buffet ? p.lunch.price : p.buffetPrice,
   ...(regionOf(p.id).lunch && hasLunch(p) ? { lunch: true, lunchPrice: p.lunch!.price } : {}),

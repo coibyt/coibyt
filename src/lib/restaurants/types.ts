@@ -7,7 +7,7 @@ import { regionByPath, regionOf, type Region } from "./regions";
 export type Lang = "vi" | "en" | "fi";
 export type Text3 = Record<Lang, string>;
 /** Every language of the restaurant guide; which country uses which is in regions.ts. */
-export type FoodLang = Lang | "pl";
+export type FoodLang = Lang | "pl" | "fr";
 export type FoodText = Record<FoodLang, string>;
 /** Written about one restaurant: only in the languages of its country. */
 export type PlaceText = Partial<FoodText>;
@@ -18,6 +18,8 @@ export interface Place {
   slug: string;
   /** Slug of the municipality. */
   city: string;
+  /** Part of a big city that has pages by part (regions.ts), "13e-arrondissement". */
+  district?: string;
   name: string;
   countries: string[];
   lat: number;
@@ -42,6 +44,8 @@ export interface Place {
   mains?: [number, number];
   lunch?: { served?: boolean; buffet?: boolean; price?: number; hours?: string };
   allDayBuffet?: boolean;
+  /** OpenStreetMap says there is a buffet; when and for how much is not known. */
+  buffet?: boolean;
   /** Price of that buffet per person. */
   buffetPrice?: number;
   groups?: { seats?: number; room?: number | boolean };
@@ -64,8 +68,8 @@ export interface Place {
 }
 
 /** What the list and the map need (/api/restaurants/pins). */
-export type Pin = Pick<Place, "id" | "slug" | "city" | "name" | "countries" | "lat" | "lng" | "address" | "hours" | "special" | "tags" | "mains" | "checked"> & { photo?: string; buffet?: boolean; buffetPrice?: number; lunch?: boolean; lunchPrice?: number };
-export const hasBuffet = (p: Place) => !!(p.lunch?.buffet || p.allDayBuffet);
+export type Pin = Pick<Place, "id" | "slug" | "city" | "district" | "name" | "countries" | "lat" | "lng" | "address" | "hours" | "special" | "tags" | "mains" | "checked"> & { photo?: string; buffet?: boolean; buffetPrice?: number; lunch?: boolean; lunchPrice?: number };
+export const hasBuffet = (p: Place) => !!(p.lunch?.buffet || p.allDayBuffet || p.buffet);
 export const hasLunch = (p: Place) => !!p.lunch;
 
 export const BASE = "/asian-restaurants";

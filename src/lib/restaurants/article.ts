@@ -2,12 +2,13 @@
 // unknown is left out, so the length differs. Drawn by components/listings/salon-article.tsx.
 import type { ArticleFaq, ArticleSection } from "@/lib/listings/article";
 import { groupHours } from "./hours";
+import { articleFr } from "./article-fr";
 import { articlePl } from "./article-pl";
 import { kitchenOf } from "./kitchens";
 import { COUNTRIES, TAGS, cityName, cuisine, inCity, join } from "./names";
 import { regionOf } from "./regions";
 import { DAYS, DAYS_SHORT } from "./strings";
-import { distance, money, placePath, regionBase, type FoodLang, type Place } from "./types";
+import { distance, hasBuffet, money, placePath, regionBase, type FoodLang, type Place } from "./types";
 
 /** The same place always gets the same wording. */
 export function pick<T>(id: string, salt: string, variants: T[]): T {
@@ -23,10 +24,10 @@ export const showHours = (h: string) => h.replace(/-/g, "–").replace(/,/g, ", 
 
 export function hoursText(p: Pick<Place, "hours">, lang: FoodLang) {
   if (!p.hours) return null;
-  const closed = { vi: "nghỉ", en: "closed", fi: "suljettu", pl: "zamknięte" }[lang];
+  const closed = { vi: "nghỉ", en: "closed", fi: "suljettu", pl: "zamknięte", fr: "fermé" }[lang];
   return groupHours(p.hours)
     .map(([a, b, h]) => {
-      const day = a === 0 && b === 6 ? { vi: "mỗi ngày", en: "every day", fi: "joka päivä", pl: "codziennie" }[lang] : a === b ? DAYS_SHORT[lang][a] : `${DAYS_SHORT[lang][a]}–${DAYS_SHORT[lang][b]}`;
+      const day = a === 0 && b === 6 ? { vi: "mỗi ngày", en: "every day", fi: "joka päivä", pl: "codziennie", fr: "tous les jours" }[lang] : a === b ? DAYS_SHORT[lang][a] : `${DAYS_SHORT[lang][a]}–${DAYS_SHORT[lang][b]}`;
       return `${day} ${h ? showHours(h) : closed}`;
     })
     .join("; ");
@@ -35,6 +36,7 @@ export function hoursText(p: Pick<Place, "hours">, lang: FoodLang) {
 export function restaurantArticle(p: Place, lang: FoodLang, near: { place: Place; km: number }[]): { sections: ArticleSection[]; faq: ArticleFaq[] } {
   // Each further language has a file of its own.
   if (lang === "pl") return articlePl(p, near);
+  if (lang === "fr") return articleFr(p, near);
   const region = regionOf(p.id);
   const base = regionBase(region);
   const euro = (n: number, l: FoodLang) => money(n, l, region);
@@ -95,11 +97,12 @@ export function restaurantArticle(p: Place, lang: FoodLang, near: { place: Place
 
   // Lunch
   const l = p.lunch;
-  if (l || p.allDayBuffet) {
+  if (l || p.allDayBuffet || p.buffet) {
     const lunch = l?.buffet ? L("buffet trưa", "a lunch buffet", "lounasbuffet") : L("suất ăn trưa", "lunch", "lounas");
-    add("bua-trua", region.id === "FI" || l?.buffet || p.allDayBuffet ? L("Bữa trưa và buffet", "Lunch and buffet", "Lounas ja buffet") : L("Bữa trưa", "Lunch", "Lounas"), [
+    add("bua-trua", region.id === "FI" || hasBuffet(p) ? L("Bữa trưa và buffet", "Lunch and buffet", "Lounas ja buffet") : L("Bữa trưa", "Lunch", "Lounas"), [
       l && L(`${n} có **${lunch}**${l.hours ? ` (${osmHours(l.hours, lang)})` : ""}${l.price != null ? `, giá ${euro(l.price, lang)}` : ""}.`, `${n} serves **${lunch}**${l.hours ? ` (${osmHours(l.hours, lang)})` : ""}${l.price != null ? ` for ${euro(l.price, lang)}` : ""}.`, `Tarjolla on **${lunch}**${l.hours ? ` (${osmHours(l.hours, lang)})` : ""}${l.price != null ? `, hinta ${euro(l.price, lang)}` : ""}.`),
       p.allDayBuffet && L(`Buffet phục vụ cả ngoài giờ trưa${p.buffetPrice ? `, giá ${euro(p.buffetPrice, lang)} một người` : ""}.`, `The buffet is also served outside lunch hours${p.buffetPrice ? `, at ${euro(p.buffetPrice, lang)} per person` : ""}.`, `Buffet on tarjolla myös lounasajan ulkopuolella${p.buffetPrice ? `, hinta ${euro(p.buffetPrice, lang)} hengeltä` : ""}.`),
+      p.buffet && L("Theo OpenStreetMap, quán có buffet. Bạn hỏi quán về giá và giờ trước khi đến nhé.", "OpenStreetMap says this restaurant has a buffet. Ask them about the price and hours before you go.", "OpenStreetMapin mukaan ravintolassa on buffet. Kysy hinta ja ajat ravintolasta ennen kuin lähdet."),
     ]);
   }
 

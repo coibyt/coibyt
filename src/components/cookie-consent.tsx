@@ -51,6 +51,15 @@ function strings(locale: string) {
       policy: "Zásady ochrany osobních údajů",
       settings: "Nastavení cookies",
     };
+  if (locale === "fr")
+    return {
+      title: "Cookies et vie privée",
+      body: "Nous utilisons les cookies nécessaires au fonctionnement du site. Avec votre accord, nous utilisons aussi des cookies de Google et de Meta pour mesurer les visites et afficher des publicités adaptées.",
+      accept: "Tout accepter",
+      decline: "Nécessaires seulement",
+      policy: "Politique de confidentialité",
+      settings: "Paramètres des cookies",
+    };
   return {
     title: "Cookies & privacy",
     body: "We use necessary cookies to make the site work. With your permission we also use Google and Meta cookies to measure visits and show relevant ads.",

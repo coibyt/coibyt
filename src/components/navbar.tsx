@@ -61,7 +61,7 @@ export async function Navbar() {
                 {locale === "pl" ? <>Zaloguj<span className="hidden sm:inline">&nbsp;się</span></> : locale === "cs" ? <>Přihlásit<span className="hidden sm:inline">&nbsp;se</span></> : t("signIn")}
               </Link>
               <NavSignUp className="btn-primary whitespace-nowrap !px-4 sm:!px-5">
-                {locale === "cs" ? <>Registrovat<span className="hidden sm:inline">&nbsp;se</span></> : t("signUp")}
+                {locale === "cs" ? <>Registrovat<span className="hidden sm:inline">&nbsp;se</span></> : locale === "fr" ? <><span className="sm:hidden">S’inscrire</span><span className="hidden sm:inline">{t("signUp")}</span></> : t("signUp")}
               </NavSignUp>
             </>
           )}

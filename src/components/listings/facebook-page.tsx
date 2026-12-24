@@ -12,6 +12,7 @@ const S = {
   fi: { show: "Näytä salongin Facebook-sivu", note: "Sisältö ladataan Facebookista, joka voi käyttää evästeitä." },
   de: { show: "Facebook-Seite des Salons anzeigen", note: "Der Inhalt wird von Facebook geladen, das Cookies verwenden kann." },
   pl: { show: "Pokaż stronę salonu na Facebooku", note: "Treść wczytuje się z Facebooka, który może używać plików cookie." }, cs: { show: "Zobrazit facebookovou stránku salonu", note: "Obsah se načítá z Facebooku, který může používat cookies." },
+  fr: { show: "Afficher la page Facebook du salon", note: "Le contenu vient de Facebook, qui peut utiliser des cookies." },
 } as const;
 const SITE = {
   vi: { show: "Xem website của tiệm", note: "Nội dung tải từ website của tiệm và có thể dùng cookie." },
@@ -19,6 +20,7 @@ const SITE = {
   fi: { show: "Näytä salongin verkkosivut", note: "Sisältö ladataan salongin verkkosivuilta, jotka voivat käyttää evästeitä." },
   de: { show: "Website des Salons anzeigen", note: "Der Inhalt wird von der Website des Salons geladen, die Cookies verwenden kann." },
   pl: { show: "Pokaż stronę internetową salonu", note: "Treść wczytuje się ze strony salonu, która może używać plików cookie." }, cs: { show: "Zobrazit web salonu", note: "Obsah se načítá z webu salonu, který může používat cookies." },
+  fr: { show: "Afficher le site du salon", note: "Le contenu vient du site du salon, qui peut utiliser des cookies." },
 } as const;
 
 /** For a restaurant (id "food-…"). */
@@ -27,6 +29,7 @@ const FOOD: Partial<Record<keyof typeof S, { show: string; loading: string }>> =
   en: { show: "Show the restaurant's Facebook page", loading: "Loading the restaurant's page…" },
   fi: { show: "Näytä ravintolan Facebook-sivu", loading: "Ladataan ravintolan sivua…" },
   pl: { show: "Pokaż stronę restauracji na Facebooku", loading: "Wczytywanie strony restauracji…" },
+  fr: { show: "Afficher la page Facebook du restaurant", loading: "Chargement de la page du restaurant…" },
 };
 
 /** For a grocery store (id "shop-…"). */
@@ -36,7 +39,7 @@ const SHOP: typeof FOOD = {
   fi: { show: "Näytä kaupan Facebook-sivu", loading: "Ladataan kaupan sivua…" },
 };
 
-const LOADING = { vi: "Đang tải trang của tiệm…", en: "Loading the salon's page…", fi: "Ladataan salongin sivua…", de: "Seite des Salons wird geladen…", pl: "Wczytywanie strony salonu…", cs: "Načítání stránky salonu…" } as const;
+const LOADING = { vi: "Đang tải trang của tiệm…", en: "Loading the salon's page…", fi: "Ladataan salongin sivua…", de: "Seite des Salons wird geladen…", pl: "Wczytywanie strony salonu…", cs: "Načítání stránky salonu…", fr: "Chargement de la page du salon…" } as const;
 
 export function FacebookPage({ id, name, href, compact, headerOnly, embed, lang }: { id: string; name: string; href: string; compact?: boolean; headerOnly?: boolean; embed?: { app: "tiktok" | "instagram" | "website"; src: string }; lang: keyof typeof S }) {
   const box = useRef<HTMLDivElement>(null);

@@ -4,7 +4,7 @@ import { FALLBACK_LOCALE, SITE, localizedUrl } from "@/lib/seo";
 import { MIN_LIST, count, indexable, loadPlaces } from "./data";
 import { regionLanguages } from "./meta";
 import { REGION_LIST, type Region } from "./regions";
-import { scopePath, type Scope } from "./titles";
+import { listed, scopePath, type Scope } from "./titles";
 import { hasBuffet, hasLunch, placePath, type Place } from "./types";
 
 export const regionSitemaps = () => REGION_LIST.filter((r) => r.path).map((r) => `${SITE}/sitemaps/restaurants-${r.path}.xml`);
@@ -12,10 +12,10 @@ export const regionSitemaps = () => REGION_LIST.filter((r) => r.path).map((r) =>
 /** Every list page with enough restaurants, then each restaurant worth listing. */
 export async function regionPages(region: Region): Promise<{ path: string; place?: Place }[]> {
   const all = await loadPlaces(region);
-  const lists = (scopes: Scope[]) => count(scopes.map((s) => scopePath({ ...s, region }))).filter(([, n]) => n >= MIN_LIST).map(([path]) => ({ path }));
+  const lists = (scopes: Scope[]) => count(scopes.filter((s) => listed({ ...s, region })).map((s) => scopePath({ ...s, region }))).filter(([, n]) => n >= MIN_LIST).map(([path]) => ({ path }));
   return [
     { path: scopePath({ region }) },
-    ...lists(all.flatMap((p) => [{ city: p.city }, ...p.countries.flatMap((country) => [{ country }, { country, city: p.city }])])),
+    ...lists(all.flatMap((p) => [{ city: p.city }, ...(p.district ? [{ city: p.city, district: p.district }] : []), ...p.countries.flatMap((country) => [{ country }, { country, city: p.city }])])),
     ...lists(all.filter(hasBuffet).flatMap((p) => [{ buffet: true }, { buffet: true, city: p.city }])),
     ...(region.lunch ? lists(all.filter(hasLunch).flatMap((p) => [{ lunch: true }, { lunch: true, city: p.city }])) : []),
     ...all.filter(indexable).map((place) => ({ path: placePath(place), place })),

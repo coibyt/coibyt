@@ -19,7 +19,7 @@ export function RestaurantCard({ p, lang, now, away }: { p: Pin; lang: FoodLang;
         {(p.buffet || p.lunch) && <span className="absolute left-3 top-3 rounded-full bg-white/95 px-3 py-1 text-xs font-semibold text-primary-800">{p.buffet ? t.buffetTag : t.lunchTag}{(p.buffet ? p.buffetPrice : p.lunchPrice) != null && ` ${money((p.buffet ? p.buffetPrice : p.lunchPrice)!, lang, region)}`}</span>}
       </div>
       <div className="flex flex-1 flex-col p-4">
-        <p className="text-sm font-medium text-[#8a6a2a]">{lang === "vi" ? `Món ${kind}` : lang === "pl" ? `Kuchnia ${kind}` : kind.charAt(0).toUpperCase() + kind.slice(1)}</p>
+        <p className="text-sm font-medium text-[#8a6a2a]">{lang === "vi" ? `Món ${kind}` : lang === "pl" ? `Kuchnia ${kind}` : lang === "fr" ? `Cuisine ${kind}` : kind.charAt(0).toUpperCase() + kind.slice(1)}</p>
         <h3 className="mt-0.5 flex items-center gap-1.5 text-lg font-bold leading-snug text-ink-900 group-hover:text-primary-700">
           <span className="min-w-0 break-words">{p.name}</span>
           {p.checked && <BadgeCheck className="h-4 w-4 shrink-0 text-[#b08a3e]" aria-label={t.checked} />}

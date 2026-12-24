@@ -5,8 +5,9 @@ export const DAYS: Record<FoodLang, string[]> = {
   en: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
   fi: ["Maanantai", "Tiistai", "Keskiviikko", "Torstai", "Perjantai", "Lauantai", "Sunnuntai"],
   pl: ["Poniedziałek", "Wtorek", "Środa", "Czwartek", "Piątek", "Sobota", "Niedziela"],
+  fr: ["Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi", "Dimanche"],
 };
-export const DAYS_SHORT: Record<FoodLang, string[]> = { vi: ["T2", "T3", "T4", "T5", "T6", "T7", "CN"], en: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"], fi: ["ma", "ti", "ke", "to", "pe", "la", "su"], pl: ["pn.", "wt.", "śr.", "czw.", "pt.", "sob.", "nd."] };
+export const DAYS_SHORT: Record<FoodLang, string[]> = { vi: ["T2", "T3", "T4", "T5", "T6", "T7", "CN"], en: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"], fi: ["ma", "ti", "ke", "to", "pe", "la", "su"], pl: ["pn.", "wt.", "śr.", "czw.", "pt.", "sob.", "nd."], fr: ["lun.", "mar.", "mer.", "jeu.", "ven.", "sam.", "dim."] };
 
 const vi = {
   lunches: "Bữa trưa món Á", lunchTag: "Bữa trưa", hasLunch: "Có suất trưa", otherCountries: "Nhà hàng châu Á ở nước khác",
@@ -20,7 +21,7 @@ const vi = {
   loading: "Đang tải…", failed: "Chưa tải được danh sách. Bạn mở lại trang nhé.", geoFailed: "Không lấy được vị trí của bạn. Bạn cho phép trang dùng vị trí rồi thử lại nhé.", results: (n: number) => `${n} quán`,
   open: (t: string) => `Đang mở, đến ${t}`, opens: (t: string) => `Đóng cửa, mở lúc ${t}`, opensDay: (d: string, t: string) => `Đóng cửa, mở ${d} ${t}`, closed: "Đang đóng cửa", holiday: "Ngày lễ: hãy hỏi quán giờ mở cửa", unknown: "Chưa rõ giờ mở cửa", closedDay: "Nghỉ",
   mains: "Món chính", details: "Xem quán", checked: "Đã đối chiếu website",
-  byCountry: "Chọn theo nước", byCity: "Chọn theo thành phố", allIn: "Danh sách đầy đủ", tryFirst: "Nên thử món gì?",
+  byCountry: "Chọn theo nước", byCity: "Chọn theo thành phố", byDistrict: "Chọn theo quận", allIn: "Danh sách đầy đủ", tryFirst: "Nên thử món gì?",
   directions: "Chỉ đường", call: "Gọi quán", website: "Website của quán", menu: "Thực đơn", book: "Đặt bàn", facebook: "Facebook", instagram: "Instagram",
   hours: "Giờ mở cửa", hoursSite: (d: string) => `Theo website của quán, kiểm tra ngày ${d}.`, hoursOsm: "Theo OpenStreetMap, chưa xác nhận với quán.", special: "Ngày đặc biệt", facts: "Thông tin nhanh",
   address: "Địa chỉ", phone: "Điện thoại", lunch: "Bữa trưa", price: "Giá món chính", lunchBuffet: "Buffet trưa", yes: "Có", dishes: "Món nổi bật", prices: "Giá tham khảo từ website của quán, có thể đã thay đổi.",
@@ -45,7 +46,7 @@ const en: FoodStrings = {
   loading: "Loading…", failed: "The list couldn't be loaded. Please reload the page.", geoFailed: "We couldn't get your location. Allow location for this page and try again.", results: (n) => (n === 1 ? "1 restaurant" : `${n} restaurants`),
   open: (t) => `Open until ${t}`, opens: (t) => `Closed, opens at ${t}`, opensDay: (d, t) => `Closed, opens ${d} ${t}`, closed: "Closed now", holiday: "Holiday: ask the restaurant for hours", unknown: "Hours not known", closedDay: "Closed",
   mains: "Mains", details: "View restaurant", checked: "Checked on its website",
-  byCountry: "Browse by country", byCity: "Browse by town", allIn: "Full list", tryFirst: "What to try first",
+  byCountry: "Browse by country", byCity: "Browse by town", byDistrict: "Browse by district", allIn: "Full list", tryFirst: "What to try first",
   directions: "Directions", call: "Call", website: "Restaurant website", menu: "Menu", book: "Book a table", facebook: "Facebook", instagram: "Instagram",
   hours: "Opening hours", hoursSite: (d) => `From the restaurant's website, checked on ${d}.`, hoursOsm: "From OpenStreetMap, not confirmed with the restaurant.", special: "Special dates", facts: "At a glance",
   address: "Address", phone: "Phone", lunch: "Lunch", price: "Main courses", lunchBuffet: "Lunch buffet", yes: "Yes", dishes: "Highlighted dishes", prices: "Prices are from the restaurant's website and may have changed.",
@@ -68,7 +69,7 @@ const fi: FoodStrings = {
   loading: "Ladataan…", failed: "Listaa ei voitu ladata. Lataa sivu uudelleen.", geoFailed: "Sijaintia ei saatu. Salli sijainti tälle sivulle ja yritä uudelleen.", results: (n) => (n === 1 ? "1 ravintola" : `${n} ravintolaa`),
   open: (t) => `Auki ${t} asti`, opens: (t) => `Suljettu, aukeaa klo ${t}`, opensDay: (d, t) => `Suljettu, aukeaa ${d} klo ${t}`, closed: "Suljettu nyt", holiday: "Pyhäpäivä: kysy aukiolo ravintolasta", unknown: "Aukioloajat eivät tiedossa", closedDay: "Suljettu",
   mains: "Pääruoat", details: "Katso ravintola", checked: "Tarkistettu verkkosivuilta",
-  byCountry: "Selaa maittain", byCity: "Selaa paikkakunnittain", allIn: "Koko lista", tryFirst: "Mitä kannattaa maistaa?",
+  byCountry: "Selaa maittain", byCity: "Selaa paikkakunnittain", byDistrict: "Selaa kaupunginosittain", allIn: "Koko lista", tryFirst: "Mitä kannattaa maistaa?",
   directions: "Reittiohjeet", call: "Soita", website: "Ravintolan verkkosivut", menu: "Ruokalista", book: "Varaa pöytä", facebook: "Facebook", instagram: "Instagram",
   hours: "Aukioloajat", hoursSite: (d) => `Ravintolan verkkosivuilta, tarkistettu ${d}.`, hoursOsm: "OpenStreetMapista, ei vahvistettu ravintolalta.", special: "Poikkeukset", facts: "Lyhyesti",
   address: "Osoite", phone: "Puhelin", lunch: "Lounas", price: "Pääruoat", lunchBuffet: "Lounasbuffet", yes: "Kyllä", dishes: "Annosnostot", prices: "Hinnat ovat ravintolan verkkosivuilta ja voivat olla muuttuneet.",
@@ -94,7 +95,7 @@ const pl: FoodStrings = {
   loading: "Wczytywanie…", failed: "Nie udało się wczytać listy. Odśwież stronę.", geoFailed: "Nie udało się ustalić położenia. Zezwól tej stronie na lokalizację i spróbuj ponownie.", results: lokale,
   open: (t) => `Otwarte do ${t}`, opens: (t) => `Zamknięte, otwarcie o ${t}`, opensDay: (d, t) => `Zamknięte, otwarcie: ${d} ${t}`, closed: "Teraz zamknięte", holiday: "Święto: zapytaj restaurację o godziny", unknown: "Godziny nieznane", closedDay: "Zamknięte",
   mains: "Dania główne", details: "Zobacz restaurację", checked: "Sprawdzone na stronie restauracji",
-  byCountry: "Wybierz kuchnię", byCity: "Wybierz miasto", allIn: "Pełna lista", tryFirst: "Od czego zacząć?",
+  byCountry: "Wybierz kuchnię", byCity: "Wybierz miasto", byDistrict: "Wybierz dzielnicę", allIn: "Pełna lista", tryFirst: "Od czego zacząć?",
   directions: "Dojazd", call: "Zadzwoń", website: "Strona restauracji", menu: "Menu", book: "Zarezerwuj stolik", facebook: "Facebook", instagram: "Instagram",
   hours: "Godziny otwarcia", hoursSite: (d) => `Ze strony restauracji, sprawdzono ${d}.`, hoursOsm: "Z OpenStreetMap, bez potwierdzenia w restauracji.", special: "Wyjątki", facts: "W skrócie",
   address: "Adres", phone: "Telefon", lunch: "Lunch", price: "Dania główne", lunchBuffet: "Bufet lunchowy", yes: "Tak", dishes: "Wybrane dania", prices: "Ceny pochodzą ze strony restauracji i mogły się zmienić.",
@@ -105,4 +106,27 @@ const pl: FoodStrings = {
   ownerTitle: "To Twoja restauracja?", ownerText: "Przyślij nam poprawne informacje, zdjęcia i menu. Zaktualizujemy stronę bezpłatnie albo usuniemy zdjęcia, jeśli wolisz.", ownerButton: "Jestem właścicielem",
   form: { title: "Wyślij informacje o restauracji", name: "Imię", email: "E-mail", message: "Co poprawić lub dodać?", hint: "Na przykład godziny otwarcia, ceny, najlepsze dania, lunch, rezerwacje dla grup", files: "Dodaj zdjęcia lub menu", filesHint: "Do 5 plików JPG, PNG lub PDF", confirm: "Jestem właścicielem lub przedstawicielem restauracji i mam prawo używać tych plików.", send: "Wyślij", sending: "Wysyłanie…", close: "Zamknij", remove: "Usuń", thanks: "Dziękujemy. Sprawdzimy informacje i odpowiemy e-mailem.", failed: "Nie udało się wysłać. Sprawdź pola i spróbuj ponownie.", badFile: "Tego pliku nie można użyć. Wybierz zdjęcie lub PDF do 4 MB." },
 };
-export const FOOD: Record<FoodLang, FoodStrings> = { vi, en, fi, pl };
+const fr: FoodStrings = {
+  lunches: "Formules du midi asiatiques", lunchTag: "Midi", hasLunch: "Formule midi", otherCountries: "Restaurants asiatiques dans d’autres pays",
+  home: "Accueil",
+  hub: "Restaurants asiatiques",
+  restaurants: (n) => (n === 1 ? "1 restaurant" : `${n} restaurants`),
+  intro: (n, c, k) => `${n} restaurants asiatiques, ${c} villes et ${k} cuisines. Voyez ce qui est ouvert maintenant ou près de vous, les plats, les prix et l’itinéraire.`,
+  near: "Près de moi", openNow: "Ouvert", buffet: "Buffet", buffetTag: "Buffet", buffets: "Buffets asiatiques à volonté", search: "Chercher un nom ou un plat",
+  allCountries: "Toutes les cuisines", allCities: "Toutes les villes", allDishes: "Tous les plats", country: "Cuisine", city: "Ville", dish: "Plat",
+  map: "Voir la carte", list: "Voir la liste", more: "Voir plus", none: "Aucun restaurant ne correspond. Essayez d’enlever un filtre.", clear: "Effacer les filtres",
+  loading: "Chargement…", failed: "La liste n’a pas pu être chargée. Rechargez la page.", geoFailed: "Votre position n’a pas pu être trouvée. Autorisez la localisation pour cette page, puis réessayez.", results: (n) => (n === 1 ? "1 restaurant" : `${n} restaurants`),
+  open: (t) => `Ouvert jusqu’à ${t}`, opens: (t) => `Fermé, ouvre à ${t}`, opensDay: (d, t) => `Fermé, ouvre ${d} à ${t}`, closed: "Fermé en ce moment", holiday: "Jour férié : demandez les horaires au restaurant", unknown: "Horaires inconnus", closedDay: "Fermé",
+  mains: "Plats", details: "Voir le restaurant", checked: "Vérifié sur son site",
+  byCountry: "Par cuisine", byCity: "Par ville", byDistrict: "Par arrondissement", allIn: "Liste complète", tryFirst: "Que goûter en premier ?",
+  directions: "Itinéraire", call: "Appeler", website: "Site du restaurant", menu: "Carte", book: "Réserver", facebook: "Facebook", instagram: "Instagram",
+  hours: "Horaires", hoursSite: (d) => `D’après le site du restaurant, vérifié le ${d}.`, hoursOsm: "D’après OpenStreetMap, non confirmé par le restaurant.", special: "Dates particulières", facts: "En bref",
+  address: "Adresse", phone: "Téléphone", lunch: "Midi", price: "Plats principaux", lunchBuffet: "Buffet du midi", yes: "Oui", dishes: "Plats à découvrir", prices: "Les prix viennent du site du restaurant et ont pu changer.",
+  photos: "Photos", photoCredit: (h) => `Les photos s’affichent directement depuis ${h} et appartiennent au restaurant.`, photoAlt: (n, i) => `${n}, photo ${i} du site du restaurant`, fbTitle: "Le restaurant sur Facebook",
+  noPhoto: "Pas encore de photo autorisée", vietnamese: "Site en vietnamien", takeaway: "À emporter", delivery: "Livraison", groups: "Groupes bienvenus", catering: "Traiteur", kids: "Pour les enfants", alcohol: "Boissons alcoolisées", wheelchair: "Accès fauteuil roulant", vegetarian: "Plats végétariens", vegan: "Plats végans",
+  similar: "Restaurants asiatiques à proximité", away: (d) => `à ${d}`, faq: "Questions fréquentes", contents: "Le restaurant",
+  checkedOn: (d) => `Informations du site du restaurant et d’OpenStreetMap, vérifiées le ${d}.`, unchecked: (d) => `Informations d’OpenStreetMap du ${d}, non confirmées par le restaurant. Appelez avant de vous déplacer.`, source: "Source", osm: "Données © les contributeurs d’OpenStreetMap, licence ODbL.",
+  ownerTitle: "C’est votre restaurant ?", ownerText: "Envoyez-nous les bonnes informations, des photos et votre carte. Nous mettons la page à jour gratuitement, ou nous retirons les photos si vous préférez.", ownerButton: "Je suis le restaurateur",
+  form: { title: "Envoyer les informations du restaurant", name: "Votre nom", email: "E-mail", message: "Que faut-il corriger ou ajouter ?", hint: "Par exemple : horaires, prix, plats phares, formule du midi, accueil des groupes", files: "Ajouter des photos ou une carte", filesHint: "5 fichiers JPG, PNG ou PDF au maximum", confirm: "Ce restaurant est le mien ou je le représente, et j’ai le droit d’utiliser ces fichiers.", send: "Envoyer", sending: "Envoi…", close: "Fermer", remove: "Retirer", thanks: "Merci. Nous allons vérifier et vous répondre par e-mail.", failed: "L’envoi a échoué. Vérifiez les champs et réessayez.", badFile: "Ce fichier ne peut pas être utilisé. Choisissez une image ou un PDF de moins de 4 Mo." },
+};
+export const FOOD: Record<FoodLang, FoodStrings> = { vi, en, fi, pl, fr };

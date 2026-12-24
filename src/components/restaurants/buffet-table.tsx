@@ -42,6 +42,15 @@ const S = {
     neutral: null,
     lunch: { title: "Ceny i godziny lunchu", time: "Godziny lunchu", about: "Lunch w restauracjach azjatyckich", text: "Zestawy lunchowe są zwykle dostępne w dni robocze i kosztują mniej niż dania wieczorem. Skład często zmienia się co dzień lub co tydzień, dlatego przed wizytą zajrzyj na stronę lokalu lub zadzwoń.", range: (n: number, a: string, b: string, m: string) => `Liczba restauracji z podaną ceną lunchu: ${n}. Ceny od ${a} do ${b}, cena środkowa: ${m}.` },
   },
+  fr: {
+    title: "Prix et horaires des buffets", place: "Restaurant", town: "Ville", price: "Prix", time: "Horaires du midi", allDay: "Aussi en dehors du midi", ask: "À demander au restaurant",
+    about: "Comment fonctionne un restaurant à volonté ?",
+    text: "Vous payez un prix fixe et vous vous servez au buffet, ou vous commandez à table autant que vous voulez. Beaucoup de restaurants limitent la durée du repas et font payer ce qui reste dans l’assiette. Le prix du midi en semaine est souvent plus bas que celui du soir et du week-end : regardez le site du restaurant ou appelez avant de venir.",
+    range: (n: number, a: string, b: string, m: string) => `${n} restaurants publient leur prix, de ${a} à ${b}. Le prix médian est de ${m}.`,
+    note: (d: string) => `Prix et horaires relevés sur les sites des restaurants le ${d} ; ils ont pu changer. « À demander au restaurant » : l’information n’est pas publiée.`,
+    neutral: null,
+    lunch: { title: "Prix et horaires du midi", time: "Horaires du midi", about: "Le midi dans les restaurants asiatiques", text: "Les formules du midi sont en général servies en semaine et coûtent moins cher que la carte du soir. Les plats changent souvent, alors regardez le site du restaurant ou appelez avant de venir.", range: (n: number, a: string, b: string, m: string) => `${n} restaurants publient le prix de leur formule du midi, de ${a} à ${b}. Le prix médian est de ${m}.` },
+  },
 };
 
 export function BuffetTable({ places, city, region, lunch = false, lang }: { places: Place[]; city?: string; region: Region; lunch?: boolean; lang: FoodLang }) {

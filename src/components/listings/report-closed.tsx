@@ -75,6 +75,20 @@ const TEXT = {
     failed: "Zgłoszenie nie zostało wysłane. Spróbuj ponownie później.",
     thanks: "Dziękujemy. Sprawdzimy ten salon.",
   },
+  fr: {
+    ask: "Ce salon a fermé ? Dites-le-nous",
+    title: "Ce salon a-t-il fermé ?",
+    body: "Confirmez-vous que ce salon n’existe plus ? Nous vérifierons avant de le retirer.",
+    add: "Ajouter une photo (facultatif)",
+    hint: "Par exemple la vitrine ou une affiche sur la porte",
+    remove: "Retirer la photo",
+    cancel: "Non, revenir",
+    confirm: "Oui, envoyer",
+    sending: "Envoi…",
+    badPhoto: "Cette photo ne s’ouvre pas. Essayez-en une autre.",
+    failed: "Le signalement n’est pas parti. Réessayez plus tard.",
+    thanks: "Merci. Nous allons vérifier ce salon.",
+  },
   cs: {
     ask: "Salon už nefunguje? Dejte nám vědět",
     title: "Je tento salon zavřený?",
@@ -97,6 +111,7 @@ const FOOD_TEXT: Partial<Record<keyof typeof TEXT, Partial<Record<keyof (typeof 
   en: { ask: "Report this restaurant as closed", title: "Has this restaurant closed?", body: "Can you confirm that this restaurant is no longer in business? We'll check before removing it.", hint: "For example the front of the restaurant or a notice on the door", thanks: "Thank you. We'll check this restaurant." },
   fi: { ask: "Ilmoita, että ravintola on lopettanut", title: "Onko ravintola lopettanut?", body: "Vahvistatko, että ravintola ei ole enää toiminnassa? Tarkistamme asian ennen kuin poistamme sen.", hint: "Esimerkiksi julkisivu tai ilmoitus ovessa", thanks: "Kiitos. Tarkistamme tämän ravintolan tiedot." },
   pl: { ask: "Zgłoś, że restauracja jest zamknięta", title: "Czy ta restauracja została zamknięta?", body: "Czy potwierdzasz, że ta restauracja już nie działa? Sprawdzimy to, zanim ją usuniemy.", hint: "Na przykład wejście do lokalu lub kartka na drzwiach", thanks: "Dziękujemy. Sprawdzimy tę restaurację." },
+  fr: { ask: "Signaler que ce restaurant est fermé", title: "Ce restaurant a-t-il fermé ?", body: "Confirmez-vous que ce restaurant n’existe plus ? Nous vérifierons avant de le retirer.", hint: "Par exemple la façade ou une affiche sur la porte", thanks: "Merci. Nous allons vérifier ce restaurant." },
 };
 
 /** …and for a grocery store ("shop:<id>") or second-hand place ("flea:<id>"). */
@@ -108,7 +123,7 @@ const SHOP_TEXT: typeof FOOD_TEXT = {
 
 /** Asks the visitor to confirm, with an optional photo. A report hides nothing
  * by itself: it goes to /admin/listing-reports. */
-export function ReportClosed({ id, name, lang }: { id: string; name: string; lang: "vi" | "en" | "fi" | "de" | "pl" | "cs" }) {
+export function ReportClosed({ id, name, lang }: { id: string; name: string; lang: "vi" | "en" | "fi" | "de" | "pl" | "cs" | "fr" }) {
   const t = { ...TEXT[lang], ...(id.startsWith("food:") ? FOOD_TEXT[lang] : /^(shop|flea):/.test(id) ? SHOP_TEXT[lang] : {}) };
   const dialog = useRef<HTMLDialogElement>(null);
   const [photo, setPhoto] = useState<{ blob: Blob; url: string } | null>(null);

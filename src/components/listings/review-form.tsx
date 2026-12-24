@@ -5,7 +5,7 @@ import { ImagePlus, Loader2, Star, X } from "lucide-react";
 import { shrinkPhoto } from "@/lib/shrink-photo";
 import { MAX_REVIEW_PHOTOS, MAX_REVIEW_VIDEO, REVIEW_STICKERS, type ReviewSticker } from "@/lib/listings/review-stickers";
 
-type Lang = "vi" | "en" | "fi" | "de" | "pl" | "cs";
+type Lang = "vi" | "en" | "fi" | "de" | "pl" | "cs" | "fr";
 
 const TEXT = {
   vi: {
@@ -158,6 +158,36 @@ const TEXT = {
       FAILED: "Nie udało się wysłać. Spróbuj ponownie.",
     },
   },
+  fr: {
+    rating: "Combien d’étoiles ?",
+    stars: (n: number) => (n === 1 ? "1 étoile" : `${n} étoiles`),
+    nickname: "Pseudo",
+    email: "E-mail",
+    emailHide: "Masquer mon e-mail",
+    emailShow: "Afficher mon e-mail",
+    review: "Votre avis (facultatif)",
+    comment: "Votre commentaire",
+    icons: "Ajouter un emoji",
+    sticker: "Choisir un autocollant (facultatif)",
+    media: "Ajouter des photos ou une vidéo",
+    mediaHint: "3 photos et une vidéo de 50 Mo au maximum",
+    photos: "Ajouter des photos (3 au maximum)",
+    remove: "Retirer",
+    sendReview: "Publier l’avis",
+    sendComment: "Publier le commentaire",
+    sending: "Envoi…",
+    errors: {
+      RATING: "Choisissez le nombre d’étoiles.",
+      EMPTY: "Écrivez un commentaire, choisissez un autocollant ou ajoutez une photo.",
+      MONTH: "Cette adresse e-mail a déjà servi à donner un avis sur ce salon ce mois-ci. Vous pourrez en donner un autre le mois prochain.",
+      LINK: "Le pseudo et le texte ne peuvent pas contenir de lien.",
+      PHOTO: "Cette photo ne peut pas être utilisée. Essayez-en une autre.",
+      VIDEO: "Cette vidéo ne peut pas être utilisée. Il faut un fichier MP4, MOV ou WebM de 50 Mo au maximum.",
+      VIDEO_FULL: "Nous ne pouvons pas recevoir d’autres vidéos pour le moment. Envoyez votre avis sans vidéo.",
+      LATER: "Vous avez déjà beaucoup publié. Réessayez dans une heure.",
+      FAILED: "L’envoi a échoué. Réessayez.",
+    },
+  },
   cs: {
     rating: "Kolik hvězdiček dáte?",
     stars: (n: number) => (n === 1 ? "1 hvězdička" : n < 5 ? `${n} hvězdičky` : `${n} hvězdiček`),
@@ -223,6 +253,12 @@ const PHRASES = {
     goodTitle: "Co Ci się podobało?",
     badTitle: "Co mogłoby być lepsze?",
   },
+  fr: {
+    good: ["Très beau résultat", "Accueil agréable", "Propre", "À l’heure", "Prix corrects", "Joli lieu", "Bons conseils", "Gestes doux"],
+    bad: ["Résultat décevant", "Longue attente", "Accueil peu aimable", "Pas assez propre", "Un peu cher", "N’a pas tenu", "Peu de conseils", "Gestes trop brusques"],
+    goodTitle: "Qu’avez-vous aimé ?",
+    badTitle: "Que faudrait-il améliorer ?",
+  },
   cs: {
     good: ["Skvělý výsledek", "Milá obsluha", "Čisto", "Včas", "Férová cena", "Hezké prostředí", "Dobré poradenství", "Jemná práce"],
     bad: ["Výsledek mě nepřesvědčil", "Dlouhé čekání", "Málo vstřícné", "Ne dost čisté", "Trochu drahé", "Krátce vydrželo", "Málo rad", "Příliš silné"],
@@ -284,6 +320,7 @@ const TEMPLATE_TEXT = {
   fi: { rating: "Montako tähteä annat pohjalle?", MONTH: "Tällä sähköpostilla on jo arvosteltu tämä pohja tässä kuussa. Voit arvostella sen uudelleen ensi kuussa." },
   de: { rating: "Wie viele Sterne für diese Vorlage?", MONTH: "Mit dieser E-Mail wurde die Vorlage diesen Monat schon bewertet. Nächsten Monat können Sie sie wieder bewerten." },
   pl: { rating: "Ile gwiazdek dla tego szablonu?", MONTH: "Z tego adresu e-mail oceniono już ten szablon w tym miesiącu. Kolejną ocenę można dodać w następnym miesiącu." }, cs: { rating: "Kolik hvězdiček dáte této šabloně?", MONTH: "Z tohoto e-mailu už byla šablona tento měsíc hodnocena. Znovu ji můžete ohodnotit příští měsíc." },
+  fr: { rating: "Combien d’étoiles pour ce modèle ?", MONTH: "Cette adresse e-mail a déjà servi à donner un avis sur ce modèle ce mois-ci. Vous pourrez en donner un autre le mois prochain." },
 } as const;
 
 const FOOD_TEXT: Partial<Record<Lang, { rating: string; MONTH: string }>> = {
@@ -291,6 +328,7 @@ const FOOD_TEXT: Partial<Record<Lang, { rating: string; MONTH: string }>> = {
   en: { rating: "How many stars?", MONTH: "This email has already reviewed the restaurant this month. You can review it again next month." },
   fi: { rating: "Montako tähteä annat?", MONTH: "Tällä sähköpostilla on jo arvosteltu tämä ravintola tässä kuussa. Voit arvostella sen uudelleen ensi kuussa." },
   pl: { rating: "Ile gwiazdek?", MONTH: "Z tego adresu e-mail dodano już w tym miesiącu opinię o tej restauracji. Kolejną możesz dodać w przyszłym miesiącu." },
+  fr: { rating: "Combien d’étoiles ?", MONTH: "Cette adresse e-mail a déjà servi à donner un avis sur ce restaurant ce mois-ci. Vous pourrez en donner un autre le mois prochain." },
 };
 
 /** A grocery store ("shop:<id>") or second-hand place ("flea:<id>", /asian-groceries). */

@@ -82,6 +82,16 @@ export const KITCHEN: Record<string, Record<Lang, { text: string; dishes: [strin
     en: { text: "Uzbek food follows Central Asian tradition: plov rice, skewers and hand-pulled noodles.", dishes: [["Plov", "rice cooked with lamb and carrots"], ["Lagman", "hand-pulled noodles with meat and vegetables"]] },
     fi: { text: "Uzbekistanilainen ruoka kuuluu Keski-Aasian perinteeseen: plovia, vartaita ja käsin vedettyjä nuudeleita.", dishes: [["Plov", "riisiä lampaan ja porkkanan kanssa"], ["Lagman", "käsin vedettyjä nuudeleita lihalla ja kasviksilla"]] },
   },
+  cambodia: {
+    vi: { text: "Bếp Campuchia dịu và thơm: sả, riềng, nước cốt dừa và cá, ăn cùng cơm hoặc bún.", dishes: [["Amok", "cá nấu cà ri nước cốt dừa, hấp chín"], ["Lok lak", "bò xào với nước chấm tiêu chanh"], ["Kuy teav", "hủ tiếu nước, thường với thịt heo"]] },
+    en: { text: "Cambodian cooking is mild and fragrant: lemongrass, galangal, coconut milk and fish, with rice or rice noodles.", dishes: [["Amok", "fish in coconut curry, steamed"], ["Lok lak", "stir-fried beef with a pepper and lime sauce"], ["Kuy teav", "rice noodle soup, often with pork"]] },
+    fi: { text: "Kambodžalainen ruoka on mietoa ja tuoksuvaa: sitruunaruohoa, galangalia, kookosmaitoa ja kalaa riisin tai riisinuudelien kanssa.", dishes: [["Amok", "kalaa kookoscurryssa höyrytettynä"], ["Lok lak", "paistettua naudanlihaa ja pippuri-limettikastiketta"], ["Kuy teav", "riisinuudelikeitto, usein possulla"]] },
+  },
+  srilanka: {
+    vi: { text: "Bếp Sri Lanka cay đậm và nhiều dừa, với vài món cà ri nhỏ bày quanh đĩa cơm.", dishes: [["Rice and curry", "cơm ăn với các món cà ri rau, cá hoặc thịt"], ["Kottu roti", "bánh roti băm, xào với rau, trứng và thịt"], ["Hoppers", "bánh xèo chén giòn từ bột gạo và nước cốt dừa"]] },
+    en: { text: "Sri Lankan cooking is hot and rich in coconut, with several small curries served around the rice.", dishes: [["Rice and curry", "rice with vegetable, fish or meat curries"], ["Kottu roti", "chopped flatbread fried with vegetables, egg and meat"], ["Hoppers", "crisp bowl-shaped pancakes of rice flour and coconut milk"]] },
+    fi: { text: "Srilankalainen ruoka on tulista ja kookoksista, ja riisin ympärille tuodaan useita pieniä curryja.", dishes: [["Rice and curry", "riisiä sekä kasvis-, kala- tai lihacurryja"], ["Kottu roti", "pilkottua leipää paistettuna kasvisten, munan ja lihan kanssa"], ["Hoppers", "rapeita kulhon muotoisia riisijauholettuja"]] },
+  },
   asian: {
     vi: { text: "Các quán trong nhóm này gộp nhiều bếp châu Á trong một thực đơn: món xào chảo, mì, cà ri và thường có cả sushi. Nhiều quán là buffet trưa, tiện khi cả nhóm mỗi người thích một món.", dishes: [["Món xào chảo", "thịt, tôm hoặc đậu phụ xào rau trên lửa lớn"], ["Mì xào, cơm chiên", "món nhanh cho bữa trưa"], ["Buffet châu Á", "nhiều món nóng, salad và sushi một giá"]] },
     en: { text: "Restaurants in this group bring several Asian kitchens together on one menu: wok dishes, noodles, curries and often sushi. Many are lunch buffets, handy when everyone in the group wants something different.", dishes: [["Wok dishes", "meat, prawns or tofu stir-fried with vegetables over high heat"], ["Fried noodles and rice", "a quick lunch"], ["Asian buffet", "hot dishes, salads and sushi at one price"]] },
