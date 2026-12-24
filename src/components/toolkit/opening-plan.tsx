@@ -3,12 +3,14 @@
 import { useEffect, useMemo, useState } from "react";
 import { AlertTriangle, ArrowRight, BookOpen, Calculator, CalendarPlus, Check, ChevronDown, Download, FileText, Minus, Plus, Printer } from "lucide-react";
 import { Link } from "@/i18n/navigation";
-import { SERIF } from "@/components/wiki/parts";
 import { CURRENCY, EXAMPLE, FIELDS, calculate, type Inputs } from "@/lib/toolkit/calc";
 import type { ToolkitLang } from "@/lib/toolkit/paths";
 import { DOCS, DUTIES, PLAN_COUNTRIES, PLAN_SOURCES, STAGES, SUPPLIES, TASKS, VN_BUDGET, VN_RESERVE, isPlanCountry, type DocKey, type Duty, type PlanCountry, type PlanTask, type SourceKey, type Stage, type When } from "@/lib/toolkit/plan";
 import { addDays, deadlines, isDay, toIcs, today, type CalendarItem, type Day } from "@/lib/toolkit/plan-dates";
 import { PLAN_TEXT } from "@/lib/toolkit/plan-strings";
+
+// Same serif as the wiki. Not imported from wiki/parts: that would ship every lesson and article to the browser.
+const SERIF = "font-serif tracking-[-0.01em]";
 
 const KEY = "varaaai-opening-plan";
 /** The cost calculator's own storage, so both pages work on the same numbers. */
