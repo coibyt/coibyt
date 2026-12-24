@@ -32,7 +32,7 @@ export interface Store {
   instagram?: string;
   /** Monday to Sunday, "10:00-19:00"; "" = closed. */
   hours?: string[];
-  hoursFrom?: "site" | "osm";
+  hoursFrom?: "site" | "osm" | "social";
   /** Dated exceptions from the store's own page: [date, hours or ""]. */
   special?: [string, string][];
   /** The Sunday hours are only for the Sundays when shops may open (regions.ts: openSundays). */

@@ -2,6 +2,7 @@
 // (so a slug must not be a town's). A store names its market in `market`. Texts: only from the listed sources.
 import type { ArticleFaq, ArticleSection } from "@/lib/listings/article";
 import type { ShopRegionId } from "./regions";
+import { PL_MARKETS } from "./markets-pl";
 import type { Lang, ShopText } from "./types";
 
 export interface Market {
@@ -22,5 +23,5 @@ export interface Market {
   checked: string;
 }
 
-export const MARKETS: Market[] = [];
+export const MARKETS: Market[] = [...PL_MARKETS];
 export const marketsOf = (region: ShopRegionId) => MARKETS.filter((m) => m.region === region);
