@@ -1,4 +1,5 @@
 import { SHOP_REGIONS, type ShopRegion } from "./regions";
+import { cs } from "./strings-cs";
 import { de } from "./strings-de";
 import { pl } from "./strings-pl";
 import type { Lang } from "./types";
@@ -99,6 +100,6 @@ const fi: ShopStrings = {
   tip: { button: "Näin täällä myytävän…", title: "Mitä olet nähnyt täällä?", pick: "Valitse, mitä olet nähnyt", fresh: "Minä päivänä tuoretavara saapuu?", freshAny: "En tiedä", vietnamese: "Palvelua vietnamiksi", note: "Muuta (valinnainen)", noteHint: "Esimerkiksi vietnaminkorianteri, veripeippi tai riisipaperi. Älä kirjoita nimiä tai puhelinnumeroita.", empty: "Valitse ainakin yksi kohta tai kirjoita muutama sana.", send: "Lähetä", sending: "Lähetetään…", close: "Sulje", thanks: "Kiitos. Tieto näkyy, kun olemme tarkistaneet sen.", failed: "Lähetys ei onnistunut. Yritä uudelleen.", link: "Lisätiedoissa ei voi olla linkkejä." },
   missing: { heading: "Puuttuuko jokin kauppa?", text: "Kerro kaupan nimi ja osoite. Tarkistamme tiedot ja lisäämme kaupan kartalle.", button: "Lisää puuttuva kauppa", title: "Lisää puuttuva kauppa", store: "Kaupan nimi", address: "Osoite tai paikkakunta", link: "Verkkosivut tai Facebook (valinnainen)", more: "Mitä kauppa myy? (valinnainen)", email: "Sähköpostisi (valinnainen)", emailHint: "Käytämme sitä vain, jos meillä on kysyttävää.", send: "Lähetä", sending: "Lähetetään…", close: "Sulje", thanks: "Kiitos. Tarkistamme tämän kaupan.", failed: "Lähetys ei onnistunut. Tarkista kentät ja yritä uudelleen." },
 };
-export const SHOP: Record<Lang, ShopStrings> = { vi, en, fi, pl, de };
+export const SHOP: Record<Lang, ShopStrings> = { vi, en, fi, pl, de, cs };
 /** "Asian grocery stores in Finland": the name of one country's part. */
 export const shopNav = (lang: Lang, r: ShopRegion = SHOP_REGIONS.FI) => SHOP[lang].title(r.food.in[lang]);

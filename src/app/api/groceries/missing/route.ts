@@ -10,7 +10,7 @@ const schema = z.object({
   link: z.string().trim().max(300).optional(),
   more: z.string().trim().max(1000).optional(),
   email: z.union([z.literal(""), z.string().trim().toLowerCase().email().max(180)]).optional(),
-  locale: z.enum(["vi", "en", "fi", "pl", "de"]),
+  locale: z.enum(["vi", "en", "fi", "pl", "de", "cs"]),
   guide: z.literal("flea").optional(),
   /** The country of the guide, when it isn't Finland. */
   country: z.string().regex(/^[A-Z]{2}$/).optional(),

@@ -5,7 +5,7 @@
 import { shopBase, shopRegionOf } from "./regions";
 
 /** Every language of the grocery guide; which country uses which is in regions.ts. */
-export type Lang = "vi" | "en" | "fi" | "pl" | "de";
+export type Lang = "vi" | "en" | "fi" | "pl" | "de" | "cs";
 /** Written about one store: only in the languages of its country. */
 export type ShopText = Partial<Record<Lang, string>>;
 

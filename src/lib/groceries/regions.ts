@@ -11,7 +11,7 @@
 import { REGIONS, type City, type Region } from "@/lib/restaurants/regions";
 import type { Lang, ShopText } from "./types";
 
-export type ShopRegionId = "FI" | "PL" | "DE" | "AU";
+export type ShopRegionId = "FI" | "PL" | "DE" | "AU" | "CZ";
 
 export interface ShopRegion {
   id: ShopRegionId;
@@ -68,6 +68,15 @@ export const SHOP_REGIONS: Record<ShopRegionId, ShopRegion> = {
     salons: {
       base: "/australia/nail-salons", langs: ["en", "vi"], label: { en: "Nail salons", vi: "Tiệm nail" },
       cities: AU_NAIL_CITIES,
+    },
+  },
+  CZ: {
+    id: "CZ", food: REGIONS.CZ, path: "czechia", prefix: "cz-", file: "cz", langs: ["cs", "en", "vi"], day: "2026-12-25",
+    // Act 223/2016: shops over 200 m².
+    sundayRule: {
+      cs: "Zákon v Česku nedělní prodej nezakazuje, otevírací doba záleží na obchodě. Prodejny nad 200 m² ale musí mít zavřeno 1. ledna, na Velikonoční pondělí, 8. května, 28. září, 28. října, 25. a 26. prosince a 24. prosince od 12 hodin. Menší obchody a prodejny na nádražích a letištích mohou mít otevřeno.",
+      en: "Czech law does not ban Sunday shopping, so it depends on the store. But shops larger than 200 m² must close on 1 January, Easter Monday, 8 May, 28 September, 28 October, 25 and 26 December, and from 12:00 on 24 December. Smaller shops and those at stations and airports may open.",
+      vi: "Luật Séc không cấm bán hàng ngày Chủ nhật, nên tùy từng cửa hàng. Nhưng cửa hàng trên 200 m² phải nghỉ ngày 1/1, thứ Hai Phục sinh, 8/5, 28/9, 28/10, 25 và 26/12, và từ 12 giờ trưa ngày 24/12. Cửa hàng nhỏ hơn và cửa hàng ở nhà ga, sân bay được mở.",
     },
   },
 };

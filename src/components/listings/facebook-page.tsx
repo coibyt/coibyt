@@ -41,6 +41,7 @@ const SHOP: typeof FOOD = {
   fi: { show: "Näytä kaupan Facebook-sivu", loading: "Ladataan kaupan sivua…" },
   pl: { show: "Pokaż stronę sklepu na Facebooku", loading: "Wczytywanie strony sklepu…" },
   de: { show: "Facebook-Seite des Ladens zeigen", loading: "Seite des Ladens wird geladen…" },
+  cs: { show: "Zobrazit facebookovou stránku obchodu", loading: "Načítání stránky obchodu…" },
 };
 
 const LOADING = { vi: "Đang tải trang của tiệm…", en: "Loading the salon's page…", fi: "Ladataan salongin sivua…", de: "Seite des Salons wird geladen…", pl: "Wczytywanie strony salonu…", cs: "Načítání stránky salonu…", fr: "Chargement de la page du salon…" } as const;
