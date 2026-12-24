@@ -52,7 +52,7 @@ const frAt = (name: string) => (/^Le /.test(name) ? `au ${name.slice(3)}` : /^Le
 /** "ở Tampere" / "in Tampere" / "Tampereella" / "w Warszawie" */
 export function inCity(slug: string, lang: FoodLang, region: Region = REGIONS.FI) {
   const name = cityName(slug, region, lang);
-  return region.cities[slug]?.in[lang] ?? { vi: `ở ${name}`, en: `in ${name}`, fi: name, pl: name, fr: frAt(name), de: `in ${name}` }[lang];
+  return region.cities[slug]?.in[lang] ?? { vi: `ở ${name}`, en: `in ${name}`, fi: `paikkakunnalla ${name}`, pl: name, fr: frAt(name), de: `in ${name}` }[lang];
 }
 
 /** The name of a part of a big city, and "in …" for it. */
