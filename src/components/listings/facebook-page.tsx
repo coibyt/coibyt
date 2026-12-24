@@ -21,6 +21,13 @@ const SITE = {
   pl: { show: "Pokaż stronę internetową salonu", note: "Treść wczytuje się ze strony salonu, która może używać plików cookie." }, cs: { show: "Zobrazit web salonu", note: "Obsah se načítá z webu salonu, který může používat cookies." },
 } as const;
 
+/** For a restaurant (id "food-…"). */
+const FOOD: Partial<Record<keyof typeof S, { show: string; loading: string }>> = {
+  vi: { show: "Xem trang Facebook của quán", loading: "Đang tải trang của quán…" },
+  en: { show: "Show the restaurant's Facebook page", loading: "Loading the restaurant's page…" },
+  fi: { show: "Näytä ravintolan Facebook-sivu", loading: "Ladataan ravintolan sivua…" },
+};
+
 const LOADING = { vi: "Đang tải trang của tiệm…", en: "Loading the salon's page…", fi: "Ladataan salongin sivua…", de: "Seite des Salons wird geladen…", pl: "Wczytywanie strony salonu…", cs: "Načítání stránky salonu…" } as const;
 
 export function FacebookPage({ id, name, href, compact, headerOnly, embed, lang }: { id: string; name: string; href: string; compact?: boolean; headerOnly?: boolean; embed?: { app: "tiktok" | "instagram" | "website"; src: string }; lang: keyof typeof S }) {
@@ -55,7 +62,8 @@ export function FacebookPage({ id, name, href, compact, headerOnly, embed, lang 
   const site = embed?.app === "website";
   const app = embed ? { tiktok: "TikTok", instagram: "Instagram", website: "Website" }[embed.app] : "Facebook";
   const named = (text: string) => text.replaceAll("Facebook", app);
-  const text = site ? SITE[lang] : S[lang];
+  const food = id.startsWith("food-") ? FOOD[lang] : undefined;
+  const text = site ? SITE[lang] : { ...S[lang], ...(food ? { show: food.show } : {}) };
 
   return (
     <div ref={box} className={`mt-5 w-full ${site ? "" : "max-w-[500px]"}`}>
@@ -63,7 +71,7 @@ export function FacebookPage({ id, name, href, compact, headerOnly, embed, lang 
         <div className="relative">
         {!loaded && (
           <p role="status" className="pointer-events-none absolute inset-x-0 top-16 z-10 animate-pulse text-center text-sm font-medium text-ink-500">
-            {LOADING[lang]}
+            {food?.loading ?? LOADING[lang]}
           </p>
         )}
         <iframe

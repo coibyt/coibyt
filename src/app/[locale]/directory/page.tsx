@@ -6,6 +6,8 @@ import { prisma } from "@/lib/prisma";
 import { Link } from "@/i18n/navigation";
 import { directoryTwinSeo } from "@/lib/listings";
 import { categoryName } from "@/lib/category-names";
+import { FOOD } from "@/lib/restaurants/strings";
+import { BASE as FOOD_PATH, foodLang } from "@/lib/restaurants/types";
 import { alternatesFor } from "@/lib/seo";
 
 // Read on every request, like sitemap.xml, so new salons show up at once.
@@ -164,6 +166,11 @@ export default async function SitemapPage({ params }: { params: Promise<{ locale
             <li>
               <Link href="/" className={linkClass}>
                 {S.home}
+              </Link>
+            </li>
+            <li>
+              <Link href={FOOD_PATH} className={linkClass}>
+                {FOOD[foodLang(locale)].nav}
               </Link>
             </li>
             <li className="pt-2 text-xs font-semibold uppercase tracking-wider text-ink-400">{S.byService}</li>

@@ -8,6 +8,8 @@ import { SEO_LOCALES, SITE, absoluteUrl, localizedUrl } from "@/lib/seo";
 import { CHECKED_AT, COMPARE_PATH } from "@/lib/compare-strings";
 import { coursePageSlugs, liveLessons } from "@/lib/academy";
 import { courseImage } from "@/lib/academy/course-media";
+import { MIN_LIST, count, indexable, loadPlaces } from "@/lib/restaurants/data";
+import { BASE as FOOD_PATH, placePath } from "@/lib/restaurants/types";
 import { wikiAreaSitemap, wikiSitemap } from "@/lib/wiki/sitemap";
 import { listLibraryWebsites } from "@/lib/website-library";
 import { INDUSTRIES } from "@/lib/template-seo";
@@ -100,6 +102,20 @@ async function templateEntries(): Promise<Entry[]> {
     }
   }
   return out;
+}
+
+/** The Asian restaurant guide: the front page, every country and city, country-in-city pages with
+ * enough restaurants, and each restaurant. A restaurant whose own website was read is listed in
+ * every language, one known only from OpenStreetMap in Finnish only. */
+async function restaurantEntries(): Promise<Entry[]> {
+  const all = await loadPlaces();
+  const at = new Date("2026-12-24T12:00:00Z");
+  return [
+    ...entry(FOOD_PATH, 0.8, "weekly", at),
+    ...count(all.flatMap((p) => [...p.countries, p.city])).flatMap(([slug, n]) => (n >= MIN_LIST ? entry(`${FOOD_PATH}/${slug}`, 0.7, "weekly", at) : [])),
+    ...count(all.flatMap((p) => p.countries.map((c) => `${c}/${p.city}`))).flatMap(([slug, n]) => (n >= MIN_LIST ? entry(`${FOOD_PATH}/${slug}`, 0.6, "weekly", at) : [])),
+    ...all.filter(indexable).flatMap((p) => entry(placePath(p), p.checked ? 0.6 : 0.4, "monthly", at).slice(p.checked ? 0 : -1)),
+  ];
 }
 
 /** The made-up salons of the first seed: they stay online as examples, but are not for search engines. */
@@ -272,6 +288,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...pricePages().flatMap(({ m, service, prices }) => directoryEntries(m, pricePath(m, service), 0.7, "monthly", new Date(`${prices.checkedTo}T12:00:00Z`))),
     // One page per directory salon (/salonki/…, /tiem/…).
     ...Object.values(MARKETS).flatMap((m) => m.listings.flatMap((l) => directoryEntries(m, profilePath(m, l.id), 0.5, "monthly", latestCheck([l.checkedAt]), true))),
+    ...(await restaurantEntries()),
     ...entry("/privacy", 0.2, "yearly"),
     ...entry("/terms", 0.2, "yearly"),
     ...categories.filter((c) => (categorySalons.get(c.slug) ?? 0) >= MIN_SALONS).flatMap((c) => entry(qs(c.slug), 0.8, "daily", byCategory.get(c.slug))),

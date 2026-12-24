@@ -1,6 +1,8 @@
 import { Link } from "@/i18n/navigation";
 import { prisma } from "@/lib/prisma";
 import { MARKETS, profilePath } from "@/lib/listings";
+import { loadPlaces } from "@/lib/restaurants/data";
+import { placePath, reviewId } from "@/lib/restaurants/types";
 import { REVIEW_STICKERS, type ReviewSticker } from "@/lib/listings/review-stickers";
 import { ReviewStatusButtons } from "@/components/listings/review-status-buttons";
 import { adminOnly } from "@/lib/admin-only";
@@ -16,6 +18,7 @@ export default async function AdminListingReviewsPage() {
     prisma.listingReview.findMany({ where: { flaggedAt: null }, include, orderBy: { createdAt: "desc" }, take: 100 }),
   ]);
   const salons = new Map(Object.values(MARKETS).flatMap((m) => m.listings.map((l) => [l.id, { name: l.name, href: profilePath(m, l.id) }] as const)));
+  for (const p of await loadPlaces()) salons.set(reviewId(p.id), { name: p.name, href: placePath(p) });
   const date = new Intl.DateTimeFormat("vi-VN", { dateStyle: "short", timeStyle: "short", timeZone: "Europe/Helsinki" });
 
   const list = (rows: typeof flagged, empty: string) =>

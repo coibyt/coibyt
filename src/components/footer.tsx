@@ -14,6 +14,8 @@ import { FooterAppDownload } from "@/components/footer-app-download";
 import { CookieSettingsLink } from "@/components/cookie-consent";
 import { academyNavLabel, academyOwnerNavLabel } from "@/lib/academy/strings";
 import { wikiStrings } from "@/lib/wiki/strings";
+import { FOOD } from "@/lib/restaurants/strings";
+import { BASE as FOOD_PATH, foodLang } from "@/lib/restaurants/types";
 import { savedStrings } from "@/lib/saved-strings";
 
 export async function Footer() {
@@ -126,6 +128,7 @@ export async function Footer() {
             { href: "/", label: t("forCustomers") },
             { href: "/account/bookings", label: "" },
             { href: "/saved", label: savedStrings(locale).title },
+            { href: FOOD_PATH, label: FOOD[foodLang(locale)].nav },
             { href: "/academy", label: academyNavLabel(locale) },
             { href: "/wiki", label: wikiStrings(locale).nav },
           ].filter((l) => l.label)}

@@ -201,9 +201,16 @@ const TEMPLATE_TEXT = {
   pl: { first: "Dodaj pierwszą opinię o tym szablonie strony.", source: "Opinie pochodzą od odwiedzających stronę. Jeśli coś jest nieprawdziwe lub obraźliwe, dotknij „Zgłoś”." }, cs: { first: "Ohodnoťte tuto šablonu webu jako první.", source: "Recenze píší návštěvníci. Pokud je něco nepravdivé nebo urážlivé, klepněte na Nahlásit." },
 } as const;
 
+/** …and when they are of a restaurant ("food:<id>", /asian-restaurants). */
+const FOOD_TEXT: Partial<Record<Lang, { first: string; source: string }>> = {
+  vi: { first: "Hãy là người đầu tiên đánh giá nhà hàng này.", source: "Đánh giá do khách truy cập gửi. VaraaAi không xác minh khách đã ăn ở nhà hàng. Bạn thấy nội dung sai hoặc xấu thì bấm Báo xấu." },
+  en: { first: "Be the first to review this restaurant.", source: "Reviews are sent by visitors. VaraaAi doesn't verify that they have eaten at the restaurant. If something is false or offensive, press Report." },
+  fi: { first: "Ole ensimmäinen, joka arvostelee tämän ravintolan.", source: "Arvostelut ovat kävijöiden lähettämiä. VaraaAi ei varmista, että he ovat syöneet ravintolassa. Jos sisältö on virheellistä tai asiatonta, paina Ilmoita." },
+};
+
 /** Reviews of a directory salon or a website template. Loaded in the browser, so the page itself stays cached. */
 export function SalonReviews({ id, name, lang }: { id: string; name: string; lang: Lang }) {
-  const t = id.startsWith("tpl:") ? { ...TEXT[lang], ...TEMPLATE_TEXT[lang] } : TEXT[lang];
+  const t = id.startsWith("tpl:") ? { ...TEXT[lang], ...TEMPLATE_TEXT[lang] } : id.startsWith("food:") ? { ...TEXT[lang], ...FOOD_TEXT[lang] } : TEXT[lang];
   const dialog = useRef<HTMLDialogElement>(null);
   const [posts, setPosts] = useState<Post[]>([]);
   const [writing, setWriting] = useState(false);

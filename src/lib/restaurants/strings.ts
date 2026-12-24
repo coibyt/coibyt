@@ -1,0 +1,81 @@
+import type { Lang } from "./types";
+
+export const DAYS: Record<Lang, string[]> = {
+  vi: ["Thứ Hai", "Thứ Ba", "Thứ Tư", "Thứ Năm", "Thứ Sáu", "Thứ Bảy", "Chủ nhật"],
+  en: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+  fi: ["Maanantai", "Tiistai", "Keskiviikko", "Torstai", "Perjantai", "Lauantai", "Sunnuntai"],
+};
+export const DAYS_SHORT: Record<Lang, string[]> = { vi: ["T2", "T3", "T4", "T5", "T6", "T7", "CN"], en: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"], fi: ["ma", "ti", "ke", "to", "pe", "la", "su"] };
+
+const vi = {
+  nav: "Nhà hàng châu Á ở Phần Lan",
+  home: "Trang chủ",
+  hub: "Nhà hàng châu Á",
+  restaurants: (n: number) => `${n} nhà hàng`,
+  intro: (n: number, c: number, k: number) => `${n} nhà hàng châu Á tại ${c} thành phố và ${k} nền ẩm thực. Xem quán nào đang mở, quán nào gần bạn, món ăn, giá và đường đi.`,
+  near: "Gần tôi", openNow: "Đang mở cửa", buffet: "Có buffet", search: "Tìm tên quán hoặc món",
+  allCountries: "Mọi nước", allCities: "Mọi nơi", allDishes: "Mọi món ăn", country: "Nước", city: "Thành phố", dish: "Món ăn",
+  map: "Xem bản đồ", list: "Xem danh sách", more: "Xem thêm quán", none: "Không có quán nào khớp. Bạn bỏ bớt bộ lọc nhé.", clear: "Bỏ lọc",
+  loading: "Đang tải…", failed: "Chưa tải được danh sách. Bạn mở lại trang nhé.", geoFailed: "Không lấy được vị trí của bạn. Bạn cho phép trang dùng vị trí rồi thử lại nhé.", results: (n: number) => `${n} quán`,
+  open: (t: string) => `Đang mở, đến ${t}`, opens: (t: string) => `Đóng cửa, mở lúc ${t}`, opensDay: (d: string, t: string) => `Đóng cửa, mở ${d} ${t}`, closed: "Đang đóng cửa", holiday: "Ngày lễ: hãy hỏi quán giờ mở cửa", unknown: "Chưa rõ giờ mở cửa", closedDay: "Nghỉ",
+  mains: "Món chính", details: "Xem quán", checked: "Đã đối chiếu website",
+  byCountry: "Chọn theo nước", byCity: "Chọn theo thành phố", allIn: "Danh sách đầy đủ", tryFirst: "Nên thử món gì?",
+  directions: "Chỉ đường", call: "Gọi quán", website: "Website của quán", menu: "Thực đơn", book: "Đặt bàn", facebook: "Facebook", instagram: "Instagram",
+  hours: "Giờ mở cửa", hoursSite: (d: string) => `Theo website của quán, kiểm tra ngày ${d}.`, hoursOsm: "Theo OpenStreetMap, chưa xác nhận với quán.", special: "Ngày đặc biệt", facts: "Thông tin nhanh",
+  address: "Địa chỉ", phone: "Điện thoại", lunch: "Bữa trưa", price: "Giá món chính", lunchBuffet: "Buffet trưa", yes: "Có", dishes: "Món nổi bật", prices: "Giá tham khảo từ website của quán, có thể đã thay đổi.",
+  photos: "Hình ảnh", photoCredit: (h: string) => `Ảnh hiển thị trực tiếp từ ${h}, thuộc về nhà hàng.`, photoAlt: (n: string, i: number) => `${n}, ảnh ${i} từ website của quán`, fbTitle: "Facebook của quán",
+  noPhoto: "Chưa có ảnh được phép dùng", vietnamese: "Website có tiếng Việt", takeaway: "Mang về", delivery: "Giao hàng", groups: "Nhận nhóm", catering: "Nấu tiệc", kids: "Hợp trẻ em", alcohol: "Có đồ uống có cồn", wheelchair: "Xe lăn vào được", vegetarian: "Món chay", vegan: "Món thuần chay",
+  similar: "Quán châu Á gần đó", away: (d: string) => `cách ${d}`, faq: "Câu hỏi thường gặp", contents: "Bài giới thiệu",
+  checkedOn: (d: string) => `Thông tin lấy từ website của quán và OpenStreetMap, kiểm tra ngày ${d}.`, unchecked: (d: string) => `Thông tin lấy từ OpenStreetMap ngày ${d}, chưa xác nhận với quán. Bạn gọi trước khi đến nhé.`, source: "Nguồn", osm: "Dữ liệu © cộng đồng OpenStreetMap, giấy phép ODbL.",
+  ownerTitle: "Bạn là chủ quán?", ownerText: "Gửi cho chúng tôi thông tin đúng, ảnh và thực đơn. Chúng tôi cập nhật trang miễn phí, hoặc gỡ ảnh nếu bạn muốn.", ownerButton: "Tôi là chủ quán",
+  form: { title: "Gửi thông tin quán", name: "Tên của bạn", email: "Email", message: "Bạn muốn sửa hoặc thêm gì?", hint: "Ví dụ: giờ mở cửa, giá, món nổi bật, có nhân viên nói tiếng Việt, có nhận đoàn", files: "Thêm ảnh hoặc thực đơn", filesHint: "Tối đa 5 tệp JPG, PNG hoặc PDF", confirm: "Tôi là chủ hoặc người đại diện của quán và có quyền dùng các tệp này.", send: "Gửi", sending: "Đang gửi…", close: "Đóng", remove: "Bỏ", thanks: "Cảm ơn bạn. Chúng tôi sẽ kiểm tra và trả lời qua email.", failed: "Chưa gửi được. Bạn kiểm tra lại các ô và thử lần nữa nhé.", badFile: "Không dùng được tệp này. Bạn chọn ảnh hoặc PDF dưới 4 MB nhé." },
+};
+export type FoodStrings = typeof vi;
+
+const en: FoodStrings = {
+  nav: "Asian restaurants in Finland",
+  home: "Home",
+  hub: "Asian restaurants",
+  restaurants: (n) => (n === 1 ? "1 restaurant" : `${n} restaurants`),
+  intro: (n, c, k) => `${n} Asian restaurants in ${c} towns and ${k} kitchens. See which are open now, which are near you, and their dishes, prices and directions.`,
+  near: "Near me", openNow: "Open now", buffet: "Buffet", search: "Search by name or dish",
+  allCountries: "All countries", allCities: "All towns", allDishes: "All dishes", country: "Country", city: "Town", dish: "Dish",
+  map: "Show map", list: "Show list", more: "Show more", none: "No restaurants match. Try removing a filter.", clear: "Clear filters",
+  loading: "Loading…", failed: "The list couldn't be loaded. Please reload the page.", geoFailed: "We couldn't get your location. Allow location for this page and try again.", results: (n) => (n === 1 ? "1 restaurant" : `${n} restaurants`),
+  open: (t) => `Open until ${t}`, opens: (t) => `Closed, opens at ${t}`, opensDay: (d, t) => `Closed, opens ${d} ${t}`, closed: "Closed now", holiday: "Holiday: ask the restaurant for hours", unknown: "Hours not known", closedDay: "Closed",
+  mains: "Mains", details: "View restaurant", checked: "Checked on its website",
+  byCountry: "Browse by country", byCity: "Browse by town", allIn: "Full list", tryFirst: "What to try first",
+  directions: "Directions", call: "Call", website: "Restaurant website", menu: "Menu", book: "Book a table", facebook: "Facebook", instagram: "Instagram",
+  hours: "Opening hours", hoursSite: (d) => `From the restaurant's website, checked on ${d}.`, hoursOsm: "From OpenStreetMap, not confirmed with the restaurant.", special: "Special dates", facts: "At a glance",
+  address: "Address", phone: "Phone", lunch: "Lunch", price: "Main courses", lunchBuffet: "Lunch buffet", yes: "Yes", dishes: "Highlighted dishes", prices: "Prices are from the restaurant's website and may have changed.",
+  photos: "Pictures", photoCredit: (h) => `Pictures are shown directly from ${h} and belong to the restaurant.`, photoAlt: (n, i) => `${n}, picture ${i} from the restaurant's website`, fbTitle: "The restaurant on Facebook",
+  noPhoto: "No permitted picture yet", vietnamese: "Website in Vietnamese", takeaway: "Takeaway", delivery: "Delivery", groups: "Groups welcome", catering: "Catering", kids: "Good for children", alcohol: "Serves alcohol", wheelchair: "Wheelchair access", vegetarian: "Vegetarian dishes", vegan: "Vegan dishes",
+  similar: "Asian restaurants nearby", away: (d) => `${d} away`, faq: "Frequently asked questions", contents: "About the restaurant",
+  checkedOn: (d) => `Information from the restaurant's website and OpenStreetMap, checked on ${d}.`, unchecked: (d) => `Information from OpenStreetMap on ${d}, not confirmed with the restaurant. Please call before you go.`, source: "Source", osm: "Data © OpenStreetMap contributors, ODbL licence.",
+  ownerTitle: "Is this your restaurant?", ownerText: "Send us the right details, pictures and menu. We update the page free of charge, or remove pictures if you prefer.", ownerButton: "I'm the owner",
+  form: { title: "Send restaurant details", name: "Your name", email: "Email", message: "What should we correct or add?", hint: "For example opening hours, prices, best dishes, staff who speak Vietnamese, group bookings", files: "Add pictures or a menu", filesHint: "Up to 5 JPG, PNG or PDF files", confirm: "I own or represent this restaurant and may use these files.", send: "Send", sending: "Sending…", close: "Close", remove: "Remove", thanks: "Thank you. We'll check it and reply by email.", failed: "It wasn't sent. Please check the fields and try again.", badFile: "This file can't be used. Choose a picture or a PDF under 4 MB." },
+};
+const fi: FoodStrings = {
+  nav: "Aasialaiset ravintolat Suomessa",
+  home: "Etusivu",
+  hub: "Aasialaiset ravintolat",
+  restaurants: (n) => (n === 1 ? "1 ravintola" : `${n} ravintolaa`),
+  intro: (n, c, k) => `${n} aasialaista ravintolaa, ${c} paikkakuntaa ja ${k} keittiötä. Katso, mikä on auki nyt ja mikä lähellä, sekä ruoat, hinnat ja reittiohjeet.`,
+  near: "Lähellä minua", openNow: "Auki nyt", buffet: "Buffet", search: "Hae nimellä tai ruoalla",
+  allCountries: "Kaikki maat", allCities: "Kaikki kunnat", allDishes: "Kaikki ruoat", country: "Maa", city: "Paikkakunta", dish: "Ruoka",
+  map: "Näytä kartta", list: "Näytä lista", more: "Näytä lisää", none: "Yhtään ravintolaa ei löytynyt. Kokeile poistaa jokin rajaus.", clear: "Poista rajaukset",
+  loading: "Ladataan…", failed: "Listaa ei voitu ladata. Lataa sivu uudelleen.", geoFailed: "Sijaintia ei saatu. Salli sijainti tälle sivulle ja yritä uudelleen.", results: (n) => (n === 1 ? "1 ravintola" : `${n} ravintolaa`),
+  open: (t) => `Auki ${t} asti`, opens: (t) => `Suljettu, aukeaa klo ${t}`, opensDay: (d, t) => `Suljettu, aukeaa ${d} klo ${t}`, closed: "Suljettu nyt", holiday: "Pyhäpäivä: kysy aukiolo ravintolasta", unknown: "Aukioloajat eivät tiedossa", closedDay: "Suljettu",
+  mains: "Pääruoat", details: "Katso ravintola", checked: "Tarkistettu verkkosivuilta",
+  byCountry: "Selaa maittain", byCity: "Selaa paikkakunnittain", allIn: "Koko lista", tryFirst: "Mitä kannattaa maistaa?",
+  directions: "Reittiohjeet", call: "Soita", website: "Ravintolan verkkosivut", menu: "Ruokalista", book: "Varaa pöytä", facebook: "Facebook", instagram: "Instagram",
+  hours: "Aukioloajat", hoursSite: (d) => `Ravintolan verkkosivuilta, tarkistettu ${d}.`, hoursOsm: "OpenStreetMapista, ei vahvistettu ravintolalta.", special: "Poikkeukset", facts: "Lyhyesti",
+  address: "Osoite", phone: "Puhelin", lunch: "Lounas", price: "Pääruoat", lunchBuffet: "Lounasbuffet", yes: "Kyllä", dishes: "Annosnostot", prices: "Hinnat ovat ravintolan verkkosivuilta ja voivat olla muuttuneet.",
+  photos: "Kuvat", photoCredit: (h) => `Kuvat näytetään suoraan osoitteesta ${h}, ja ne kuuluvat ravintolalle.`, photoAlt: (n, i) => `${n}, kuva ${i} ravintolan verkkosivuilta`, fbTitle: "Ravintola Facebookissa",
+  noPhoto: "Ei vielä luvallista kuvaa", vietnamese: "Verkkosivut vietnamiksi", takeaway: "Noutoruoka", delivery: "Kotiinkuljetus", groups: "Ryhmät", catering: "Catering", kids: "Sopii lapsille", alcohol: "Alkoholijuomia", wheelchair: "Esteetön", vegetarian: "Kasvisruokia", vegan: "Vegaanisia ruokia",
+  similar: "Aasialaisia ravintoloita lähellä", away: (d) => `${d} päässä`, faq: "Usein kysyttyä", contents: "Tietoa ravintolasta",
+  checkedOn: (d) => `Tiedot ravintolan verkkosivuilta ja OpenStreetMapista, tarkistettu ${d}.`, unchecked: (d) => `Tiedot OpenStreetMapista ${d}, ei vahvistettu ravintolalta. Soita ennen kuin lähdet.`, source: "Lähde", osm: "Tiedot © OpenStreetMapin tekijät, ODbL-lisenssi.",
+  ownerTitle: "Onko tämä sinun ravintolasi?", ownerText: "Lähetä meille oikeat tiedot, kuvia ja ruokalista. Päivitämme sivun maksutta tai poistamme kuvat, jos niin haluat.", ownerButton: "Olen omistaja",
+  form: { title: "Lähetä ravintolan tiedot", name: "Nimesi", email: "Sähköposti", message: "Mitä korjataan tai lisätään?", hint: "Esimerkiksi aukioloajat, hinnat, suosituimmat annokset, vietnamin kielen taito, ryhmävaraukset", files: "Lisää kuvia tai ruokalista", filesHint: "Enintään 5 tiedostoa: JPG, PNG tai PDF", confirm: "Omistan ravintolan tai edustan sitä, ja minulla on oikeus käyttää näitä tiedostoja.", send: "Lähetä", sending: "Lähetetään…", close: "Sulje", remove: "Poista", thanks: "Kiitos. Tarkistamme tiedot ja vastaamme sähköpostitse.", failed: "Lähetys ei onnistunut. Tarkista kentät ja yritä uudelleen.", badFile: "Tiedostoa ei voi käyttää. Valitse kuva tai alle 4 Mt:n PDF." },
+};
+export const FOOD: Record<Lang, FoodStrings> = { vi, en, fi };

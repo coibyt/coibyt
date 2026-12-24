@@ -91,10 +91,17 @@ const TEXT = {
   },
 } as const;
 
+/** What changes for a restaurant ("food:<id>"). */
+const FOOD_TEXT: Partial<Record<keyof typeof TEXT, Partial<Record<keyof (typeof TEXT)["vi"], string>>>> = {
+  vi: { ask: "Báo quán đã đóng cửa", title: "Quán này đã đóng cửa?", body: "Bạn xác nhận quán này không còn hoạt động nữa? Chúng tôi sẽ kiểm tra trước khi gỡ quán.", hint: "Ví dụ: ảnh cửa quán hoặc bảng thông báo", thanks: "Cảm ơn bạn. Chúng tôi sẽ kiểm tra lại quán này." },
+  en: { ask: "Report this restaurant as closed", title: "Has this restaurant closed?", body: "Can you confirm that this restaurant is no longer in business? We'll check before removing it.", hint: "For example the front of the restaurant or a notice on the door", thanks: "Thank you. We'll check this restaurant." },
+  fi: { ask: "Ilmoita, että ravintola on lopettanut", title: "Onko ravintola lopettanut?", body: "Vahvistatko, että ravintola ei ole enää toiminnassa? Tarkistamme asian ennen kuin poistamme sen.", hint: "Esimerkiksi julkisivu tai ilmoitus ovessa", thanks: "Kiitos. Tarkistamme tämän ravintolan tiedot." },
+};
+
 /** Asks the visitor to confirm, with an optional photo. A report hides nothing
  * by itself: it goes to /admin/listing-reports. */
 export function ReportClosed({ id, name, lang }: { id: string; name: string; lang: "vi" | "en" | "fi" | "de" | "pl" | "cs" }) {
-  const t = TEXT[lang];
+  const t = { ...TEXT[lang], ...(id.startsWith("food:") ? FOOD_TEXT[lang] : {}) };
   const dialog = useRef<HTMLDialogElement>(null);
   const [photo, setPhoto] = useState<{ blob: Blob; url: string } | null>(null);
   const [busy, setBusy] = useState(false);

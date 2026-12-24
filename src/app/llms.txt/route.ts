@@ -2,6 +2,9 @@ import { prisma } from "@/lib/prisma";
 import { SITE } from "@/lib/seo";
 import { TOOLKIT_COUNTRIES } from "@/lib/toolkit/calc";
 import { CONTRACT_TEXT, FORMS_PATHS, TRADES, TRADE_TEXT, contractPath } from "@/lib/toolkit/forms";
+import { count, loadPlaces } from "@/lib/restaurants/data";
+import { COUNTRIES, cityName } from "@/lib/restaurants/names";
+import { BASE as FOOD_PATH } from "@/lib/restaurants/types";
 import { wikiLlmsLines } from "@/lib/wiki/sitemap";
 
 // Lists the live salons, so it is built per request (and cached for an hour).
@@ -19,6 +22,7 @@ export async function GET() {
     })
     .catch(() => []);
 
+  const food = await loadPlaces();
   const lines = [
     "# VaraaAi",
     "",
@@ -35,6 +39,11 @@ export async function GET() {
     `- [Search salons](${SITE}/en/search): filter by category (nails, hair, lashes and brows, spa and massage, skincare, makeup, wellness) and city`,
     `- [All salons, services and cities](${SITE}/en/directory)`,
     `- [VaraaAi app](${SITE}/en/app): install on iPhone or Android`,
+    "",
+    "## Asian restaurants in Finland",
+    `- [Asian restaurants in Finland](${SITE}/en${FOOD_PATH}): ${food.length} restaurants with address, opening hours, dishes, prices, lunch buffet, owner and branches where the restaurant publishes them. Data from OpenStreetMap and the restaurants' own websites; each page says when it was checked`,
+    ...count(food.flatMap((p) => p.countries)).filter(([c, n]) => c !== "asian" && n >= 3).map(([c, n]) => `- [${COUNTRIES[c].adj.en} restaurants in Finland](${SITE}/en${FOOD_PATH}/${c}): ${n}`),
+    ...count(food.map((p) => p.city)).slice(0, 12).map(([c, n]) => `- [Asian restaurants in ${cityName(c)}](${SITE}/en${FOOD_PATH}/${c}): ${n}`),
     "",
     "## For salon owners",
     `- [VaraaAi for salons](${SITE}/en/business): every feature, how to start, and frequently asked questions`,

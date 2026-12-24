@@ -286,10 +286,16 @@ const TEMPLATE_TEXT = {
   pl: { rating: "Ile gwiazdek dla tego szablonu?", MONTH: "Z tego adresu e-mail oceniono już ten szablon w tym miesiącu. Kolejną ocenę można dodać w następnym miesiącu." }, cs: { rating: "Kolik hvězdiček dáte této šabloně?", MONTH: "Z tohoto e-mailu už byla šablona tento měsíc hodnocena. Znovu ji můžete ohodnotit příští měsíc." },
 } as const;
 
+const FOOD_TEXT: Partial<Record<Lang, { rating: string; MONTH: string }>> = {
+  vi: { rating: "Bạn chấm nhà hàng mấy sao?", MONTH: "Email này đã đánh giá nhà hàng trong tháng này. Tháng sau bạn đánh giá tiếp được nhé." },
+  en: { rating: "How many stars?", MONTH: "This email has already reviewed the restaurant this month. You can review it again next month." },
+  fi: { rating: "Montako tähteä annat?", MONTH: "Tällä sähköpostilla on jo arvosteltu tämä ravintola tässä kuussa. Voit arvostella sen uudelleen ensi kuussa." },
+};
+
 /** A new review of a salon (or a website template) or, with parentId, a comment under a review or another comment. */
 export function ReviewForm({ listingId, parentId, lang, onSent }: { listingId: string; parentId?: string; lang: Lang; onSent: () => void }) {
   const base = TEXT[lang];
-  const tpl = listingId.startsWith("tpl:") ? TEMPLATE_TEXT[lang] : null;
+  const tpl = listingId.startsWith("tpl:") ? TEMPLATE_TEXT[lang] : listingId.startsWith("food:") ? FOOD_TEXT[lang] : null;
   const t = tpl ? { ...base, rating: tpl.rating, errors: { ...base.errors, MONTH: tpl.MONTH } } : base;
   const text = useRef<HTMLTextAreaElement>(null);
   const form = useRef<HTMLFormElement>(null);

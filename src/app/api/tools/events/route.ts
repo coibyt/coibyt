@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { clientIp, rateLimit } from "@/lib/rate-limit";
+import { isFoodId } from "@/lib/restaurants/data";
 import { LISTING_IDS, MARKETS, VARAAAI_SLUGS, places, serviceSlugs } from "@/lib/listings";
 
 // "<market>-<service>-<place>" of every directory page, as DirectoryMap counts them.
@@ -22,7 +23,10 @@ const ALLOWED: Record<string, string[]> = {
 /** Salon directory (/salongit/…): "out:<listing id>", "claim:<listing id>",
  * "book:<VaraaAi salon slug>", "map:<id>" / "gmaps:<id>" (opened the
  * Google map / Google Maps) — only ids that exist are counted. */
-function listingEventOk(event: string) {
+async function listingEventOk(event: string) {
+  // A restaurant of the Asian restaurant guide: "out:food-<id>".
+  const food = /^(?:out|gmaps|fb|fbshow|ig|tel):(food-[a-z0-9-]{2,100})$/.exec(event);
+  if (food && (await isFoodId(food[1], "food-"))) return true;
   const m = /^(out|claim|book|map|gmaps|profile|newtab|zalo|wa|fb|fbshow|tt|ig|tab|closed|view|tel):([a-z0-9-]{2,80})$/.exec(event);
   if (!m) return false;
   if (m[1] === "map" && DIRECTORY_PAGES.has(m[2])) return true; // a directory page's map
@@ -48,7 +52,7 @@ export async function POST(req: Request) {
   const tool = typeof body?.tool === "string" ? body.tool : "";
   const event = typeof body?.event === "string" ? body.event : "";
   const ok =
-    tool === "listing" ? listingEventOk(event) : tool === "business_signup" ? signupEventOk(event) : tool === "website_plan" ? websitePlanEventOk(event) : !!ALLOWED[tool]?.includes(event);
+    tool === "listing" ? await listingEventOk(event) : tool === "business_signup" ? signupEventOk(event) : tool === "website_plan" ? websitePlanEventOk(event) : !!ALLOWED[tool]?.includes(event);
   if (!ok) return NextResponse.json({ ok: false }, { status: 400 });
   if (!rateLimit(`tool-ev:${await clientIp()}`, 120, 60 * 60_000)) return NextResponse.json({ ok: false }, { status: 429 });
   const visitorId = typeof body?.visitorId === "string" && /^[\w-]{8,64}$/.test(body.visitorId) ? body.visitorId : null;

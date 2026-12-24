@@ -4,15 +4,18 @@ import { z } from "zod";
 import { prisma } from "@/lib/prisma";
 import { clientIp, rateLimit } from "@/lib/rate-limit";
 import { LISTING_IDS } from "@/lib/listings";
+import { isFoodId } from "@/lib/restaurants/data";
 import { listLibraryWebsites } from "@/lib/website-library";
 import { MAX_REVIEW_PHOTOS, REVIEW_STICKERS } from "@/lib/listings/review-stickers";
 import { MAX_PHOTO, uploadedJpeg } from "@/lib/listings/uploaded-jpeg";
 
 const LINK = /https?:|www\.|\w\.(com|net|org|info|xyz|top|shop|vn|fi|ru|io)\b/i;
 
-/** A directory salon, or a website template ("tpl:<slug>", its page under /website/mau). */
+/** A directory salon, a restaurant ("food:<id>", /asian-restaurants), or a website template
+ * ("tpl:<slug>", its page under /website/mau). */
 async function reviewable(id: string) {
   if (LISTING_IDS.has(id)) return true;
+  if (id.startsWith("food:")) return isFoodId(id);
   if (!id.startsWith("tpl:")) return false;
   const slug = id.slice(4);
   return (await listLibraryWebsites().catch(() => [])).some((t) => t.slug === slug);
