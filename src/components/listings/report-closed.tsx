@@ -98,7 +98,7 @@ const FOOD_TEXT: Partial<Record<keyof typeof TEXT, Partial<Record<keyof (typeof 
   fi: { ask: "Ilmoita, että ravintola on lopettanut", title: "Onko ravintola lopettanut?", body: "Vahvistatko, että ravintola ei ole enää toiminnassa? Tarkistamme asian ennen kuin poistamme sen.", hint: "Esimerkiksi julkisivu tai ilmoitus ovessa", thanks: "Kiitos. Tarkistamme tämän ravintolan tiedot." },
 };
 
-/** …and for a grocery store ("shop:<id>"). */
+/** …and for a grocery store ("shop:<id>") or second-hand place ("flea:<id>"). */
 const SHOP_TEXT: typeof FOOD_TEXT = {
   vi: { ask: "Báo đã đóng cửa", title: "Cửa hàng này đã đóng cửa?", body: "Bạn xác nhận cửa hàng này không còn hoạt động nữa? Chúng tôi sẽ kiểm tra trước khi gỡ.", hint: "Ví dụ: ảnh mặt tiền hoặc bảng thông báo", thanks: "Cảm ơn bạn. Chúng tôi sẽ kiểm tra lại cửa hàng này." },
   en: { ask: "Report this store as closed", title: "Has this store closed?", body: "Can you confirm that this store is no longer in business? We'll check before removing it.", hint: "For example the shopfront or a notice on the door", thanks: "Thank you. We'll check this store." },
@@ -108,7 +108,7 @@ const SHOP_TEXT: typeof FOOD_TEXT = {
 /** Asks the visitor to confirm, with an optional photo. A report hides nothing
  * by itself: it goes to /admin/listing-reports. */
 export function ReportClosed({ id, name, lang }: { id: string; name: string; lang: "vi" | "en" | "fi" | "de" | "pl" | "cs" }) {
-  const t = { ...TEXT[lang], ...(id.startsWith("food:") ? FOOD_TEXT[lang] : id.startsWith("shop:") ? SHOP_TEXT[lang] : {}) };
+  const t = { ...TEXT[lang], ...(id.startsWith("food:") ? FOOD_TEXT[lang] : /^(shop|flea):/.test(id) ? SHOP_TEXT[lang] : {}) };
   const dialog = useRef<HTMLDialogElement>(null);
   const [photo, setPhoto] = useState<{ blob: Blob; url: string } | null>(null);
   const [busy, setBusy] = useState(false);

@@ -9,6 +9,8 @@ import { MARKETS, countryOf, pagePath, serviceSlugs, type Country } from "@/lib/
 import { COUNTRY_NAME } from "@/lib/listings/regions";
 import { MIN_CITY, loadStores } from "@/lib/groceries/data";
 import { SHOP_BASE } from "@/lib/groceries/types";
+import { FLEA_MIN_CITY, loadFleas } from "@/lib/flea/data";
+import { FLEA_BASE } from "@/lib/flea/types";
 import { wikiLlmsLines } from "@/lib/wiki/sitemap";
 
 // Lists the live salons, so it is built per request (and cached for an hour).
@@ -39,6 +41,7 @@ export async function GET() {
 
   const food = await loadPlaces();
   const shops = await loadStores();
+  const fleas = await loadFleas();
   const lines = [
     "# VaraaAi",
     "",
@@ -69,6 +72,10 @@ export async function GET() {
     "## Asian grocery stores in Finland",
     `- [Asian grocery stores in Finland](${SITE}/en${SHOP_BASE}): ${shops.length} stores with address, opening hours, countries of origin, what they sell (fresh herbs, fish sauce, rice, rice noodles, frozen food, seafood, spices, home goods) and delivery where a source says so. Data from OpenStreetMap, the company register and the stores' own pages; each page says when it was checked`,
     ...count(shops.map((p) => p.city)).filter(([, n]) => n >= MIN_CITY).map(([c, n]) => `- [Asian grocery stores in ${cityName(c)}](${SITE}/en${SHOP_BASE}/${c}): ${n}`),
+    "",
+    "## Flea markets and second-hand shops in Finland",
+    `- [Flea markets and second-hand shops in Finland](${SITE}/en${FLEA_BASE}): ${fleas.length} self-service flea markets, charity shops, reuse centres, second-hand clothes shops and outlets with address, opening hours, what they sell, and student discounts and table prices where a source says so. Data from OpenStreetMap and the shops' own pages; each page says when it was checked`,
+    ...count(fleas.map((p) => p.city)).filter(([, n]) => n >= FLEA_MIN_CITY).map(([c, n]) => `- [Flea markets and second-hand shops in ${cityName(c)}](${SITE}/en${FLEA_BASE}/${c}): ${n}`),
     "",
     "## For salon owners",
     `- [VaraaAi for salons](${SITE}/en/business): every feature, how to start, and frequently asked questions`,

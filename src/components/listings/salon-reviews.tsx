@@ -208,7 +208,7 @@ const FOOD_TEXT: Partial<Record<Lang, { first: string; source: string }>> = {
   fi: { first: "Ole ensimmäinen, joka arvostelee tämän ravintolan.", source: "Arvostelut ovat kävijöiden lähettämiä. VaraaAi ei varmista, että he ovat syöneet ravintolassa. Jos sisältö on virheellistä tai asiatonta, paina Ilmoita." },
 };
 
-/** …and when they are of a grocery store ("shop:<id>", /asian-groceries). */
+/** …and when they are of a grocery store ("shop:<id>") or second-hand place ("flea:<id>", /asian-groceries). */
 const SHOP_TEXT: typeof FOOD_TEXT = {
   vi: { first: "Hãy là người đầu tiên đánh giá cửa hàng này.", source: "Đánh giá do khách truy cập gửi. VaraaAi không xác minh khách đã mua hàng ở đây. Bạn thấy nội dung sai hoặc xấu thì bấm Báo xấu." },
   en: { first: "Be the first to review this store.", source: "Reviews are sent by visitors. VaraaAi doesn't verify that they have shopped here. If something is false or offensive, press Report." },
@@ -217,7 +217,7 @@ const SHOP_TEXT: typeof FOOD_TEXT = {
 
 /** Reviews of a directory salon or a website template. Loaded in the browser, so the page itself stays cached. */
 export function SalonReviews({ id, name, lang }: { id: string; name: string; lang: Lang }) {
-  const t = id.startsWith("tpl:") ? { ...TEXT[lang], ...TEMPLATE_TEXT[lang] } : id.startsWith("food:") ? { ...TEXT[lang], ...FOOD_TEXT[lang] } : id.startsWith("shop:") ? { ...TEXT[lang], ...SHOP_TEXT[lang] } : TEXT[lang];
+  const t = id.startsWith("tpl:") ? { ...TEXT[lang], ...TEMPLATE_TEXT[lang] } : id.startsWith("food:") ? { ...TEXT[lang], ...FOOD_TEXT[lang] } : /^(shop|flea):/.test(id) ? { ...TEXT[lang], ...SHOP_TEXT[lang] } : TEXT[lang];
   const dialog = useRef<HTMLDialogElement>(null);
   const [posts, setPosts] = useState<Post[]>([]);
   const [writing, setWriting] = useState(false);

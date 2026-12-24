@@ -6,6 +6,8 @@ import { button, emailLayout, esc, para, quote } from "@/lib/email/ui";
 import { clientIp, rateLimit } from "@/lib/rate-limit";
 import { findPlace } from "@/lib/restaurants/data";
 import { placePath } from "@/lib/restaurants/types";
+import { findFlea } from "@/lib/flea/data";
+import { fleaName, fleaPath } from "@/lib/flea/types";
 import { findStore } from "@/lib/groceries/data";
 import { storeName, storePath } from "@/lib/groceries/types";
 import { SITE } from "@/lib/seo";
@@ -30,11 +32,15 @@ async function attachment(f: Blob, i: number): Promise<MailAttachment | null> {
   return null;
 }
 
-/** The restaurant, or the grocery store ("shop:<id>", /asian-groceries), the form is about. */
+/** The restaurant, or the grocery store ("shop:<id>", /asian-groceries), or the second-hand place ("flea:<id>", /second-hand), the form is about. */
 async function subject(id: string) {
   if (id.startsWith("shop:")) {
     const s = await findStore(id.slice(5));
     return s && { name: storeName(s), path: storePath(s), who: "Chủ cửa hàng", eyebrow: "Siêu thị châu Á", badge: "🛒" };
+  }
+  if (id.startsWith("flea:")) {
+    const s = await findFlea(id.slice(5));
+    return s && { name: fleaName(s), path: fleaPath(s), who: "Chủ chợ đồ cũ", eyebrow: "Chợ đồ cũ, đồ giảm giá", badge: "🛍️" };
   }
   const p = await findPlace(id);
   return p && { name: p.name, path: placePath(p), who: "Chủ quán", eyebrow: "Nhà hàng châu Á", badge: "🍜" };

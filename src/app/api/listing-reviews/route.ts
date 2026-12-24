@@ -5,6 +5,7 @@ import { prisma } from "@/lib/prisma";
 import { clientIp, rateLimit } from "@/lib/rate-limit";
 import { LISTING_IDS } from "@/lib/listings";
 import { isFoodId } from "@/lib/restaurants/data";
+import { isFleaId } from "@/lib/flea/data";
 import { isShopId } from "@/lib/groceries/data";
 import { listLibraryWebsites } from "@/lib/website-library";
 import { MAX_REVIEW_PHOTOS, REVIEW_STICKERS } from "@/lib/listings/review-stickers";
@@ -13,12 +14,13 @@ import { MAX_PHOTO, uploadedJpeg } from "@/lib/listings/uploaded-jpeg";
 const LINK = /https?:|www\.|\w\.(com|net|org|info|xyz|top|shop|vn|fi|ru|io)\b/i;
 
 /** A directory salon, a restaurant ("food:<id>", /asian-restaurants), a grocery
- * store ("shop:<id>", /asian-groceries), or a website template
+ * store ("shop:<id>", /asian-groceries), a second-hand place ("flea:<id>", /second-hand), or a website template
  * ("tpl:<slug>", its page under /website/mau). */
 async function reviewable(id: string) {
   if (LISTING_IDS.has(id)) return true;
   if (id.startsWith("food:")) return isFoodId(id);
   if (id.startsWith("shop:")) return isShopId(id);
+  if (id.startsWith("flea:")) return isFleaId(id);
   if (!id.startsWith("tpl:")) return false;
   const slug = id.slice(4);
   return (await listLibraryWebsites().catch(() => [])).some((t) => t.slug === slug);

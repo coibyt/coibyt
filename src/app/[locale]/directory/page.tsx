@@ -8,6 +8,8 @@ import { directoryTwinSeo } from "@/lib/listings";
 import { categoryName } from "@/lib/category-names";
 import { FOOD } from "@/lib/restaurants/strings";
 import { BASE as FOOD_PATH, foodLang } from "@/lib/restaurants/types";
+import { FLEA } from "@/lib/flea/strings";
+import { FLEA_BASE } from "@/lib/flea/types";
 import { SHOP } from "@/lib/groceries/strings";
 import { SHOP_BASE } from "@/lib/groceries/types";
 import { alternatesFor } from "@/lib/seo";
@@ -178,6 +180,11 @@ export default async function SitemapPage({ params }: { params: Promise<{ locale
             <li>
               <Link href={SHOP_BASE} className={linkClass}>
                 {SHOP[foodLang(locale)].nav}
+              </Link>
+            </li>
+            <li>
+              <Link href={FLEA_BASE} className={linkClass}>
+                {FLEA[foodLang(locale)].nav}
               </Link>
             </li>
             <li className="pt-2 text-xs font-semibold uppercase tracking-wider text-ink-400">{S.byService}</li>

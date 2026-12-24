@@ -16,6 +16,8 @@ import { academyNavLabel, academyOwnerNavLabel } from "@/lib/academy/strings";
 import { wikiStrings } from "@/lib/wiki/strings";
 import { FOOD } from "@/lib/restaurants/strings";
 import { BASE as FOOD_PATH, foodLang } from "@/lib/restaurants/types";
+import { FLEA } from "@/lib/flea/strings";
+import { FLEA_BASE } from "@/lib/flea/types";
 import { SHOP } from "@/lib/groceries/strings";
 import { SHOP_BASE } from "@/lib/groceries/types";
 import { savedStrings } from "@/lib/saved-strings";
@@ -132,6 +134,7 @@ export async function Footer() {
             { href: "/saved", label: savedStrings(locale).title },
             { href: FOOD_PATH, label: FOOD[foodLang(locale)].nav },
             { href: SHOP_BASE, label: SHOP[foodLang(locale)].nav },
+            { href: FLEA_BASE, label: FLEA[foodLang(locale)].nav },
             { href: "/academy", label: academyNavLabel(locale) },
             { href: "/wiki", label: wikiStrings(locale).nav },
           ].filter((l) => l.label)}

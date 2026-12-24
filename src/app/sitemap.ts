@@ -11,6 +11,8 @@ import { courseImage } from "@/lib/academy/course-media";
 import { MIN_LIST, count, indexable, loadPlaces } from "@/lib/restaurants/data";
 import { BASE as FOOD_PATH, BUFFET, hasBuffet, placePath } from "@/lib/restaurants/types";
 import { MIN_CITY, loadStores, storeIndexable } from "@/lib/groceries/data";
+import { FLEA_MIN_CITY, fleaIndexable, loadFleas } from "@/lib/flea/data";
+import { FLEA_BASE, FLEA_DAY, fleaPath } from "@/lib/flea/types";
 import { SHOP_BASE, SHOP_DAY, storePath } from "@/lib/groceries/types";
 import { wikiAreaSitemap, wikiSitemap } from "@/lib/wiki/sitemap";
 import { listLibraryWebsites } from "@/lib/website-library";
@@ -133,6 +135,17 @@ async function groceryEntries(): Promise<Entry[]> {
     ...entry(SHOP_BASE, 0.8, "weekly", at),
     ...count(all.map((p) => p.city)).flatMap(([city, n]) => (n >= MIN_CITY ? entry(`${SHOP_BASE}/${city}`, 0.7, "weekly", at) : [])),
     ...all.filter(storeIndexable).flatMap((p) => entry(storePath(p), p.checked ? 0.6 : 0.4, "monthly", at).slice(p.checked ? 0 : -1)),
+  ];
+}
+
+/** The second-hand guide, by the same rules as the grocery stores. */
+async function fleaEntries(): Promise<Entry[]> {
+  const all = await loadFleas();
+  const at = new Date(`${FLEA_DAY}T12:00:00Z`);
+  return [
+    ...entry(FLEA_BASE, 0.8, "weekly", at),
+    ...count(all.map((p) => p.city)).flatMap(([city, n]) => (n >= FLEA_MIN_CITY ? entry(`${FLEA_BASE}/${city}`, 0.7, "weekly", at) : [])),
+    ...all.filter(fleaIndexable).flatMap((p) => entry(fleaPath(p), p.checked ? 0.6 : 0.4, "monthly", at).slice(p.checked ? 0 : -1)),
   ];
 }
 
@@ -308,6 +321,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...Object.values(MARKETS).flatMap((m) => m.listings.flatMap((l) => directoryEntries(m, profilePath(m, l.id), 0.5, "monthly", latestCheck([l.checkedAt]), true))),
     ...(await restaurantEntries()),
     ...(await groceryEntries()),
+    ...(await fleaEntries()),
     ...entry("/privacy", 0.2, "yearly"),
     ...entry("/terms", 0.2, "yearly"),
     ...categories.filter((c) => (categorySalons.get(c.slug) ?? 0) >= MIN_SALONS).flatMap((c) => entry(qs(c.slug), 0.8, "daily", byCategory.get(c.slug))),

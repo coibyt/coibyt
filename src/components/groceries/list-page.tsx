@@ -5,6 +5,8 @@ import { MissingForm } from "@/components/groceries/missing-form";
 import { StoreExplorer } from "@/components/groceries/explorer";
 import { MIN_CITY, loadStores, rankedStores, toStorePin } from "@/lib/groceries/data";
 import { cityName, inCity, join } from "@/lib/groceries/names";
+import { FLEA } from "@/lib/flea/strings";
+import { FLEA_BASE } from "@/lib/flea/types";
 import { SHOP } from "@/lib/groceries/strings";
 import { approvedTips, withTips } from "@/lib/groceries/tips";
 import { SHOP_BASE, SHOP_DAY, storeName, storePath, type Lang, type Store } from "@/lib/groceries/types";
@@ -96,7 +98,10 @@ export async function GroceryListPage({ city, lang }: { city?: string; lang: Lan
             </div>
           </section>
         )}
-        <p>
+        <p className="flex flex-wrap gap-2">
+          <Link href={FLEA_BASE} className={linkRow}>
+            {FLEA[lang].nav} <span aria-hidden className="text-[#b08a3e]">→</span>
+          </Link>
           <Link href={BASE} className={linkRow}>
             {t.restaurantsToo} <span aria-hidden className="text-[#b08a3e]">→</span>
           </Link>
