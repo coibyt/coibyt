@@ -3,9 +3,11 @@
 // A town is "Name", "Name=slug" where the slug is not simply the name, or "Name=slug=in Name" where the
 // country's language inflects it. Only the server knows these names (data.ts loads this file), so that a list
 // of thousands of towns doesn't travel to every phone; the browser gets them with each restaurant (Pin.town).
+import de from "../../content/restaurants/de/cities.json";
 import fr from "../../content/restaurants/fr/cities.json";
 import pl from "../../content/restaurants/pl/cities.json";
 import { frSlug } from "./france";
+import { deSlug } from "./germany";
 import { REGIONS, type Region } from "./regions";
 
 function add(region: Region, files: Record<string, string>, slug: (name: string) => string) {
@@ -18,3 +20,4 @@ function add(region: Region, files: Record<string, string>, slug: (name: string)
 add(REGIONS.FR, fr, frSlug);
 // Every Polish town has its slug and its inflected name in the file; a town stands for its whole gmina.
 add(REGIONS.PL, pl, frSlug);
+add(REGIONS.DE, de, deSlug);

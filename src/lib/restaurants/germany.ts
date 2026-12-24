@@ -1,8 +1,10 @@
-// Germany: the cities of the guide. Restaurants' own pictures are not shown in Germany unless the
+// Germany: the big cities, each with a data file of its own. All other towns are in de/cities.json (towns.ts),
+// in files named after their state ("by-1"), which the public holidays go by. Restaurants' own pictures are not shown in Germany unless the
 // restaurant agrees, so the data has no `photos`.
 import type { City } from "./regions";
 
-const deSlug = (name: string) => name.toLowerCase().replace(/ö/g, "oe").replace(/ü/g, "ue").replace(/[^a-z]+/g, "-");
+export const deSlug = (name: string) =>
+  name.toLowerCase().replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue").replace(/ß/g, "ss").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
 /** The twelve boroughs of Berlin. */
 const BERLIN: NonNullable<City["districts"]> = Object.fromEntries(
