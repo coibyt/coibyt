@@ -14,6 +14,7 @@ import { visitorCountry } from "@/lib/visitor-country";
 import { directoryHrefForCategory, langOf } from "@/lib/listings";
 import { HomeMap } from "@/components/listings/home-map";
 import { HomeRestaurants } from "@/components/restaurants/home-band";
+import { HomeShopping } from "@/components/home-shopping";
 import { restaurantRegion } from "@/lib/home-restaurants";
 import { regionBase } from "@/lib/restaurants/types";
 import { HomeWebsiteShowcase } from "@/components/home-website-showcase";
@@ -124,6 +125,9 @@ export default async function HomePage({
 
       {/* Asian restaurants in the visitor's country (owner, 2026-12-24). */}
       {food && <HomeRestaurants locale={locale} region={food} />}
+
+      {/* Asian groceries and second-hand places: these guides cover Finland only (owner, 2026-12-24). */}
+      {food?.id === "FI" && <HomeShopping locale={locale} />}
 
       {/* Free website templates, high on the page so owners see them (owner, 2026-12-09). */}
       <HomeWebsiteShowcase locale={locale} country={country} />
