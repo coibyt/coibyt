@@ -29,8 +29,27 @@ const ALSACE_MOSELLE = new Set("strasbourg|horbourg-wihr|geispolsheim|metz|jouy-
 export const frenchHoliday = (iso: string, city?: string) =>
   fixed(iso, ["01-01", "05-01", "05-08", "07-14", "08-15", "11-01", "11-11", "12-25"]) || [0, 1, 39, 49, 50].includes(fromEaster(iso)) || (!!city && ALSACE_MOSELLE.has(city) && (fixed(iso, ["12-26"]) || fromEaster(iso) === -2));
 
-/** Holidays only some states have, by city. */
-const GERMAN_CITY_DAYS: Record<string, string[]> = { berlin: ["03-08"], hamburg: ["10-31"] };
-/** Germany's national holidays, with Christmas Eve and New Year's Eve, when many restaurants close early. */
-export const germanHoliday = (iso: string, city = "") =>
-  fixed(iso, ["01-01", "05-01", "10-03", "12-24", "12-25", "12-26", "12-31", ...(GERMAN_CITY_DAYS[city] ?? [])]) || [-2, 0, 1, 39, 49, 50].includes(fromEaster(iso));
+/** Holidays only some German states have: fixed days, and days after Easter (60 = Corpus Christi). */
+const GERMAN_STATES: Record<string, { days: string[]; easter?: number[] }> = {
+  BW: { days: ["01-06", "11-01"], easter: [60] }, BY: { days: ["01-06", "11-01"], easter: [60] }, BE: { days: ["03-08"] },
+  BB: { days: ["10-31"] }, HB: { days: ["10-31"] }, HH: { days: ["10-31"] }, HE: { days: [], easter: [60] },
+  MV: { days: ["03-08", "10-31"] }, NI: { days: ["10-31"] }, NW: { days: ["11-01"], easter: [60] }, RP: { days: ["11-01"], easter: [60] },
+  SL: { days: ["08-15", "11-01"], easter: [60] }, SN: { days: ["10-31"] }, ST: { days: ["01-06", "10-31"] }, SH: { days: ["10-31"] }, TH: { days: ["09-20", "10-31"] },
+};
+const GERMAN_CITY_STATE: Record<string, string> = {
+  berlin: "BE", hamburg: "HH", muenchen: "BY", nuernberg: "BY", koeln: "NW", duesseldorf: "NW", dortmund: "NW", essen: "NW",
+  frankfurt: "HE", stuttgart: "BW", leipzig: "SN", dresden: "SN", bremen: "HB", hannover: "NI",
+};
+/** Repentance Day in Saxony: the Wednesday before 23 November. */
+const repentanceDay = (iso: string) => iso.slice(5) >= "11-16" && iso.slice(5) <= "11-22" && new Date(`${iso}T12:00:00Z`).getUTCDay() === 3;
+/** Germany's national holidays, with Christmas Eve and New Year's Eve, when many restaurants close early.
+ * `area`: a big city, or the data file of a small town, which starts with its state ("by-1"). */
+export const germanHoliday = (iso: string, area = "") => {
+  const state = GERMAN_CITY_STATE[area] ?? area.match(/^([a-z]{2})(-\d+)?$/)?.[1].toUpperCase() ?? "";
+  const own = GERMAN_STATES[state];
+  return (
+    fixed(iso, ["01-01", "05-01", "10-03", "12-24", "12-25", "12-26", "12-31", ...(own?.days ?? []), ...(area === "muenchen" ? ["08-15"] : [])]) ||
+    [-2, 0, 1, 39, 49, 50, ...(own?.easter ?? [])].includes(fromEaster(iso)) ||
+    (state === "SN" && repentanceDay(iso))
+  );
+};
