@@ -86,7 +86,7 @@ export const REGIONS: Record<RegionId, Region> = {
   DE: {
     id: "DE", path: "germany", prefix: "de-", langs: ["de", "en", "vi"], currency: "EUR", timeZone: "Europe/Berlin", holiday: germanHoliday, postcode: /\b\d{5}\b/,
     name: { vi: "Đức", en: "Germany", fi: "Saksa", pl: "Niemcy", fr: "Allemagne", de: "Deutschland" }, in: { vi: "ở Đức", en: "in Germany", fi: "Saksassa", pl: "w Niemczech", fr: "en Allemagne", de: "in Deutschland" },
-    cities: DE_CITIES, cityFiles: true, lunch: true, index: "read", day: "2026-12-24", center: [52.51, 13.4],
+    cities: DE_CITIES, cityFiles: true, lunch: true, index: "read", day: "2026-12-24", center: [51.2, 10.4],
   },
 };
 export const REGION_LIST = Object.values(REGIONS);
