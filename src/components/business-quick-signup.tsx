@@ -7,6 +7,7 @@ import { signIn } from "next-auth/react";
 import { ArrowRight, CheckCircle2, Eye, EyeOff, Loader2, Lock, MessageCircle, Sparkles, X } from "lucide-react";
 import { Link, useRouter } from "@/i18n/navigation";
 import { COUNTRIES } from "@/lib/countries";
+import { currentZoneName } from "@/lib/same-timezone";
 import { trackAdsConversion, trackSetupLead } from "@/lib/ads-conversions";
 import { firstTouch } from "@/lib/owner-start/first-touch";
 import { quickSignupStrings, type QuickSignupStrings } from "@/lib/business-landing/quick-signup-strings";
@@ -75,7 +76,7 @@ function track(event: string) {
  * Helsinki is Finnish), else from the page language. */
 function guessCountry(locale: string) {
   try {
-    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
+    const tz = currentZoneName(Intl.DateTimeFormat().resolvedOptions().timeZone);
     const hit = COUNTRIES.find((c) => c.timezone === tz);
     if (hit) return hit.code;
   } catch {}

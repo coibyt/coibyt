@@ -1,4 +1,5 @@
 import { COUNTRIES } from "@/lib/countries";
+import { currentZoneName } from "@/lib/same-timezone";
 
 /** The countries VaraaAi's salon map covers, and the city it opens on in each. */
 export type MapCountry = "FI" | "VN" | "DE" | "PL" | "CZ" | "GB" | "AU";
@@ -35,7 +36,7 @@ export function mapCountryFor(country: string | null | undefined, locale?: strin
  * server could not tell (no CDN header, IP lookup failed). */
 export function countryFromTimezone(): string | null {
   try {
-    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
+    const tz = currentZoneName(Intl.DateTimeFormat().resolvedOptions().timeZone);
     const known = COUNTRIES.find((x) => x.timezone === tz)?.code;
     if (known) return known;
     // Perth, Brisbane, Adelaide… have their own zones; the list above knows only Sydney's.

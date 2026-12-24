@@ -31,6 +31,7 @@ import { formatMoney, toSmallestUnit, fromSmallestUnit } from "@/lib/money";
 import { BookingStatusBadge } from "@/components/booking-status-badge";
 import { CUSTOMER_REVIEW_EVENT, type CustomerReviewEventDetail } from "@/components/pending-customer-reviews";
 import { useViewerTimezone } from "@/hooks/use-viewer-timezone";
+import { sameClock } from "@/lib/same-timezone";
 import { activeStaffPeriod, groupStaffHours, type StaffHourRow } from "@/lib/staff-hours";
 import { IncomeReportButton } from "@/components/income-report";
 import { leftToCollect, OutsideCardWarning, priceBefore, PriceLines, PricePreview } from "@/components/booking-price-lines";
@@ -2448,7 +2449,7 @@ export function BookingCalendar({
   }
 
   const activeVisit = activeBooking ? visitOf.get(`${activeBooking.id}|${(activeBooking as Partial<CalendarBlock>).slotKey ?? "primary"}`) : undefined;
-  const showLocalTime = !!viewerTimezone && viewerTimezone !== businessTimezone;
+  const showLocalTime = !!viewerTimezone && !sameClock(viewerTimezone, businessTimezone, [new Date(), rangeStart, rangeEnd]);
 
   // Colour key: who made the booking.
   const sourceLabels =

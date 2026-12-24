@@ -8,6 +8,7 @@ import { BookingStatusBadge } from "@/components/booking-status-badge";
 import { ReviewModal } from "@/components/review-modal";
 import { Link, useRouter } from "@/i18n/navigation";
 import { useViewerTimezone } from "@/hooks/use-viewer-timezone";
+import { sameClock } from "@/lib/same-timezone";
 import { X } from "lucide-react";
 
 interface BookingRow {
@@ -111,7 +112,7 @@ export function CustomerBookingsList({
             <p className="text-sm text-ink-700">{b.serviceName}</p>
             <p className="text-xs text-ink-400">
               {formatDateTime(b.startsAt, b.businessTimezone)}
-              {viewerTimezone && viewerTimezone !== b.businessTimezone && (
+              {viewerTimezone && !sameClock(viewerTimezone, b.businessTimezone, [b.startsAt]) && (
                 <span>
                   {" · "}
                   {locale === "vi" ? "giờ của bạn: " : locale === "fi" ? "oma aikasi: " : "your time: "}

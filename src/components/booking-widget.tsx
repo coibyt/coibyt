@@ -29,6 +29,7 @@ import { EmbedBookingProgress } from "@/components/embed-booking-progress";
 import { formatMoney, formatServicePrice } from "@/lib/money";
 import { BOOKING_DAYS_AHEAD } from "@/lib/booking-window";
 import { useViewerTimezone } from "@/hooks/use-viewer-timezone";
+import { sameClock } from "@/lib/same-timezone";
 import { embedFrameClass, toYoutubeEmbedUrl } from "@/lib/youtube";
 import { Landmark, Banknote, Loader2, PlayCircle, X, Check, Users, ChevronLeft, ChevronRight, AlertCircle, Eye, EyeOff } from "lucide-react";
 
@@ -192,7 +193,6 @@ export function BookingWidget({
   const tAuth = useTranslations("auth");
   const { status } = useSession();
   const viewerTimezone = useViewerTimezone();
-  const showLocalTime = !!viewerTimezone && viewerTimezone !== businessTimezone;
 
   // "Today" and every date/time shown here is anchored to the SALON's
   // timezone, not the visitor's device — a customer booking a Hanoi salon
@@ -222,6 +222,12 @@ export function BookingWidget({
   const [selectedAddOnIds, setSelectedAddOnIds] = useState<Set<string>>(new Set());
   const [selectedDate, setSelectedDate] = useState(initialDay ?? todayInBusinessTz);
   const [slots, setSlots] = useState<Slot[]>([]);
+  const showLocalTime = useMemo(
+    () =>
+      !!viewerTimezone &&
+      !sameClock(viewerTimezone, businessTimezone, slots.length > 0 ? slots.map((s) => s.startsAt) : [selectedDate]),
+    [viewerTimezone, businessTimezone, slots, selectedDate]
+  );
   const [loadingSlots, setLoadingSlots] = useState(false);
   const [selectedSlot, setSelectedSlot] = useState<Slot | null>(null);
   const [provider, setProvider] = useState<(typeof PAYMENT_METHODS)[number]["id"]>("CASH");
