@@ -5,12 +5,13 @@ import { RestaurantPhoto } from "@/components/restaurants/restaurant-photo";
 import { TAGS, cityName, cuisine } from "@/lib/restaurants/names";
 import { regionOf } from "@/lib/restaurants/regions";
 import { FOOD } from "@/lib/restaurants/strings";
-import { distance, money, moneyRange, placePath, runningSushi, type FoodLang, type Pin } from "@/lib/restaurants/types";
+import { auAddress, distance, money, moneyRange, placePath, runningSushi, type FoodLang, type Pin } from "@/lib/restaurants/types";
 
 export function RestaurantCard({ p, lang, now, away }: { p: Pin; lang: FoodLang; now: Date | null; away?: number }) {
   const t = FOOD[lang];
   const region = regionOf(p.id);
   const city = p.town ?? cityName(p.city, region, lang);
+  const au = auAddress(p.address);
   const kind = cuisine(p.countries, lang);
   const tags = (p.tags ?? []).filter((x) => x !== "buffet" && x !== "vegetarian").slice(0, 3);
   return (
@@ -28,8 +29,8 @@ export function RestaurantCard({ p, lang, now, away }: { p: Pin; lang: FoodLang;
         <p className="mt-1 flex items-start gap-1.5 text-sm text-ink-500">
           <MapPin className="mt-0.5 h-4 w-4 shrink-0" aria-hidden />
           <span>
-            {p.address?.split(",")[0] ?? city}
-            {p.address && `, ${city}`}
+            {au ? `${au[1]}, ${au[2]}` : (p.address?.split(",")[0] ?? city)}
+            {!au && p.address && `, ${city}`}
             {away != null && <strong className="font-semibold text-ink-900"> · {distance(away, lang)}</strong>}
           </span>
         </p>

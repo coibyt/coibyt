@@ -17,6 +17,7 @@ import { NextTimes } from "@/components/listings/next-times";
 import { LocationPicker } from "@/components/listings/location-picker";
 import { DirectoryMap, ShowOnMapButton } from "@/components/listings/directory-map";
 import { varaaaiMapBusinesses } from "@/lib/listings/varaaai-map";
+import { AU_NAIL_CITIES } from "@/lib/restaurants/australia";
 import { listingIntro } from "@/lib/listings/intro";
 import { relatedGuides } from "@/lib/listings/guides";
 import { cityPrices, priceLinkLabel, pricePath } from "@/lib/listings/prices";
@@ -325,6 +326,8 @@ const PAGE_CARDS = 48;
 
 export async function ListingPage({ marketId, params }: { marketId: MarketId; params: ListingParams }) {
   const m = MARKETS[marketId];
+  // Australia: the same city in the restaurant guide.
+  const food = marketId.startsWith("au-") && AU_NAIL_CITIES.has(marketId.slice(3)) ? marketId.slice(3) : null;
   const p = await params;
   const d = await load(m, p);
   if (!d) notFound();
@@ -559,6 +562,12 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
             ))}
           </div>
         </section>
+
+        {food && (
+          <Link href={`/asian-restaurants/australia/${food}`} className="inline-flex min-h-[44px] items-center rounded-2xl border border-ink-100 bg-white px-4 py-2 text-sm font-semibold text-ink-900 hover:border-primary-200">
+            {lang === "vi" ? "Nhà hàng châu Á ở" : "Asian restaurants in"} {m.cityTail[lang] ?? m.cityTail.en} →
+          </Link>
+        )}
 
         <nav className="grid gap-6 sm:grid-cols-3">
           <div className={otherPlaces.length === 0 ? "hidden" : undefined}>

@@ -43,7 +43,9 @@ export const inScope = (p: Place, s: Scope) => (!s.country || p.countries.includ
 export const placesIn = async (region: Region, s: Scope) => (s.city || !region.cityFiles ? (await loadPlaces(region, s.city)).filter((p) => inScope(p, s)) : pickPlaces(region, (p) => inScope(p, s)));
 
 /** The numbers of one city. */
-export interface CitySums { n: number; kitchens: Record<string, number>; buffet: number; lunch: number; districts: Record<string, number>; lat: number; lng: number }
+export interface CitySums { n: number; kitchens: Record<string, number>; buffet: number; lunch: number; districts: Record<string, number>; lat: number; lng: number;
+  /** The middle of each part of a big city. */
+  at: Record<string, { lat: number; lng: number }> }
 export interface RegionSums {
   total: number; buffet: number; lunch: number; cities: Record<string, CitySums>;
   /** Biggest first. */
@@ -71,12 +73,17 @@ async function work(region: Region): Promise<RegionSums> {
   for (const f of filesOf(region)) {
     const places = await file(f);
     for (const p of places) {
-      const c = (cities[p.city] ??= { n: 0, kitchens: {}, buffet: 0, lunch: 0, districts: {}, lat: 0, lng: 0 });
+      const c = (cities[p.city] ??= { n: 0, kitchens: {}, buffet: 0, lunch: 0, districts: {}, lat: 0, lng: 0, at: {} });
       total++;
       c.n++;
       c.lat += p.lat;
       c.lng += p.lng;
-      if (p.district) c.districts[p.district] = (c.districts[p.district] ?? 0) + 1;
+      if (p.district) {
+        const n = (c.districts[p.district] = (c.districts[p.district] ?? 0) + 1);
+        const at = (c.at[p.district] ??= { lat: 0, lng: 0 });
+        at.lat += (p.lat - at.lat) / n;
+        at.lng += (p.lng - at.lng) / n;
+      }
       if (hasBuffet(p)) buffet++, c.buffet++;
       if (hasLunch(p)) lunch++, c.lunch++;
       for (const k of p.countries) add(kitchens, k), (c.kitchens[k] = (c.kitchens[k] ?? 0) + 1);

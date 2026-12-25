@@ -8,7 +8,7 @@ import { Link } from "@/i18n/navigation";
 import { cityName, cuisine } from "@/lib/restaurants/names";
 import { REGIONS, type RegionId } from "@/lib/restaurants/regions";
 import { FOOD } from "@/lib/restaurants/strings";
-import { placePath, type Dot, type FoodLang } from "@/lib/restaurants/types";
+import { auAddress, placePath, type Dot, type FoodLang } from "@/lib/restaurants/types";
 
 function Fit({ pins, me, focus }: { pins: Dot[]; me: [number, number] | null; focus?: string }) {
   const map = useMap();
@@ -36,7 +36,7 @@ export default function RestaurantMap({ pins, me = null, focus, lang, region = "
             <Popup>
               <span className="block text-sm font-bold text-ink-900">{p.name}</span>
               <span className="block text-xs text-ink-500">
-                {p.size ? p.sub : <>{p.sub ?? cuisine(p.countries, lang)} · {p.address?.split(",")[0] ?? p.town ?? cityName(p.city, REGIONS[region], lang)}</>}
+                {p.size ? p.sub : <>{p.sub ?? cuisine(p.countries, lang)} · {auAddress(p.address)?.slice(1, 3).join(", ") ?? p.address?.split(",")[0] ?? p.town ?? cityName(p.city, REGIONS[region], lang)}</>}
               </span>
               {p.id !== focus && (
                 <Link href={p.href ?? placePath(p)} className="mt-1 inline-block py-1 text-sm font-semibold underline">

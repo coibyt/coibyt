@@ -24,7 +24,8 @@ export interface Place {
   countries: string[];
   lat: number;
   lng: number;
-  osm: string;
+  /** Its object on OpenStreetMap; without one the place comes from Overture Maps. */
+  osm?: string;
   address?: string;
   phone?: string;
   website?: string;
@@ -95,6 +96,12 @@ export const eventId = (id: string) => `food-${id}`;
 export const foodLang = (locale: string): Lang => (locale === "vi" || locale === "fi" ? locale : "en");
 export const osmUrl = (osm: string) => `https://www.openstreetmap.org/${osm[0] === "n" ? "node" : osm[0] === "w" ? "way" : "relation"}/${osm.slice(1)}`;
 
+/** The parts of an Australian address, "<shop, street>, <suburb> <STATE> <postcode>": the street, the suburb and the state. */
+export const auAddress = (a?: string) => a?.match(/^(.+), (.+?) (NSW|VIC|QLD|WA|SA|TAS|ACT|NT)( \d{4})?$/) ?? null;
+
+/** Where part of the Australian data comes from. */
+export const OVERTURE = "https://docs.overturemaps.org/attribution/";
+
 export function km(a: { lat: number; lng: number }, b: { lat: number; lng: number }) {
   const r = Math.PI / 180;
   const h = Math.sin(((b.lat - a.lat) * r) / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin(((b.lng - a.lng) * r) / 2) ** 2;
@@ -103,7 +110,7 @@ export function km(a: { lat: number; lng: number }, b: { lat: number; lng: numbe
 export const distance = (d: number, lang: FoodLang) => (d < 1 ? `${Math.max(10, Math.round(d * 100) * 10)} m`.replace(/^(\d+) m$/, (_, n) => `${Math.min(Number(n), 990)} m`) : `${d.toLocaleString(lang, { maximumFractionDigits: d < 10 ? 1 : 0 })} km`);
 /** A price in the country's own currency. */
 export const money = (n: number, lang: FoodLang, region: Region) =>
-  new Intl.NumberFormat(lang === "en" ? "en-GB" : lang, { style: "currency", currency: region.currency, minimumFractionDigits: Number.isInteger(n) ? 0 : 2 }).format(n);
+  new Intl.NumberFormat(lang === "en" ? (region.id === "AU" ? "en-AU" : "en-GB") : lang, { style: "currency", currency: region.currency, minimumFractionDigits: Number.isInteger(n) ? 0 : 2 }).format(n);
 /** "32–58 zł"; Finland keeps the sign on both ends, as its pages always had it. */
 export const moneyRange = ([a, b]: [number, number], lang: FoodLang, region: Region) => {
   if (a === b) return money(a, lang, region);

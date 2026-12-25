@@ -101,7 +101,7 @@ export const REGIONS: Record<RegionId, Region> = {
   AU: {
     id: "AU", path: "australia", prefix: "au-", langs: ["en", "vi"], currency: "AUD", timeZone: auTimeZone, holiday: australianHoliday, postcode: /\b\d{4}$/,
     name: { vi: "Úc", en: "Australia", fi: "Australia", pl: "Australia", fr: "Australie", de: "Australien", cs: "Austrálie" }, in: { vi: "ở Úc", en: "in Australia", fi: "Australiassa", pl: "w Australii", fr: "en Australie", de: "in Australien", cs: "v Austrálii" },
-    cities: AU_CITIES, cityFiles: true, lunch: false, index: "read", day: "2026-12-25", center: [-28.5, 134.5], soon: true,
+    cities: AU_CITIES, cityFiles: true, lunch: true, index: "read", day: "2026-12-25", center: [-27.5, 134.5],
   },
 };
 /** The countries with restaurant pages. */

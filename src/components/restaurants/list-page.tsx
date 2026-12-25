@@ -5,12 +5,13 @@ import { Link } from "@/i18n/navigation";
 import { BuffetTable } from "@/components/restaurants/buffet-table";
 import { RestaurantExplorer } from "@/components/restaurants/explorer";
 import { BIG_LIST, HUGE_LIST, MIN_LIST, cityCounts, count, placesIn, ranked, sumsOf, toPin } from "@/lib/restaurants/data";
+import { AU_NAIL_CITIES } from "@/lib/restaurants/australia";
 import { kitchenOf } from "@/lib/restaurants/kitchens";
-import { COUNTRIES, cityName, districtName } from "@/lib/restaurants/names";
+import { COUNTRIES, cityName, districtName, inCity } from "@/lib/restaurants/names";
 import { REGIONS, REGION_LIST, foodLangIn } from "@/lib/restaurants/regions";
 import { FOOD } from "@/lib/restaurants/strings";
 import { hubLead, listLead, listTitle, listed, scopePath, type Scope } from "@/lib/restaurants/titles";
-import { fmtDay, foodLang, hasBuffet, hasLunch, km, placePath, regionBase, type FoodLang } from "@/lib/restaurants/types";
+import { fmtDay, foodLang, hasBuffet, hasLunch, km, placePath, regionBase, OVERTURE, type FoodLang } from "@/lib/restaurants/types";
 import { liveShopRegions } from "@/lib/groceries/data";
 import { shopBase, shopLangIn } from "@/lib/groceries/regions";
 import { shopNav } from "@/lib/groceries/strings";
@@ -48,6 +49,11 @@ export async function RestaurantListPage({ scope, lang }: { scope: Scope; lang: 
   const byCity = count(places.map((p) => p.city));
   // The parts of a big city, in their own order (the 1st arrondissement first).
   const parts = scope.city && !scope.country && !offer ? Object.keys(region.cities[scope.city].districts ?? {}).filter((d) => d !== scope.district).map((d) => [d, here?.districts[d] ?? 0] as const).filter(([, n]) => n > 0) : [];
+  // Hundreds of suburbs (Australia): the biggest first, on a suburb's own page the nearest.
+  const mid = scope.district && here?.at[scope.district];
+  if (parts.length > 40) parts.sort(mid ? (a, b) => km(here.at[a[0]], mid) - km(here.at[b[0]], mid) : (a, b) => b[1] - a[1]);
+  const shownParts = parts.length > 40 ? parts.slice(0, mid ? 20 : 40) : parts;
+  const moreParts = mid ? [] : parts.slice(shownParts.length).map(([d]) => [d, districtName(scope.city!, d, lang, region)]).sort((a, b) => a[1].localeCompare(b[1]));
   // Too many names for one page: the pages of the parts, cities and kitchens list them.
   const tooMany = (places.length > 900 && (scope.city ? parts.length > 0 || !!region.cities[scope.city].districts : others.length > 1)) || (!scope.city && byCity.length > 150);
 
@@ -107,9 +113,9 @@ export async function RestaurantListPage({ scope, lang }: { scope: Scope; lang: 
 
         {parts.length > 0 && (
           <section>
-            <h2 className="text-2xl font-extrabold tracking-tight text-ink-900">{t.byDistrict}</h2>
+            <h2 className="text-2xl font-extrabold tracking-tight text-ink-900">{region.id === "AU" ? t.bySuburb : t.byDistrict}</h2>
             <ul className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-5">
-              {parts.map(([d, n]) => (
+              {shownParts.map(([d, n]) => (
                 <li key={d} className="grid">
                   <Link href={scopePath({ region, city: scope.city, district: d })} className={linkRow}>
                     {districtName(scope.city!, d, lang, region)} <span className="font-normal text-ink-500">{n}</span>
@@ -117,6 +123,18 @@ export async function RestaurantListPage({ scope, lang }: { scope: Scope; lang: 
                 </li>
               ))}
             </ul>
+            {moreParts.length > 0 && (
+              <details className="mt-4 rounded-3xl border border-ink-100 bg-white p-6">
+                <summary className="min-h-[44px] cursor-pointer py-2 font-semibold text-ink-900">{t.moreSuburbs} ({moreParts.length})</summary>
+                <ul className="mt-2 columns-2 gap-6 text-sm sm:columns-3 lg:columns-5">
+                  {moreParts.map(([d, name]) => (
+                    <li key={d} className="break-inside-avoid">
+                      <Link href={scopePath({ region, city: scope.city, district: d })} prefetch={false} className="inline-block py-1.5 text-ink-700 hover:underline">{name}</Link>
+                    </li>
+                  ))}
+                </ul>
+              </details>
+            )}
           </section>
         )}
         {offer && <BuffetTable places={places} city={scope.city} region={region} lunch={scope.lunch} lang={lang} />}
@@ -206,6 +224,13 @@ export async function RestaurantListPage({ scope, lang }: { scope: Scope; lang: 
             </Link>
           </p>
         )}
+        {region.id === "AU" && scope.city && !scope.country && !offer && AU_NAIL_CITIES.has(scope.city) && (
+          <p>
+            <Link href={`/australia/nail-salons/${scope.city}`} className={linkRow}>
+              {lang === "vi" ? "Tiệm nail" : "Nail salons"} {inCity(scope.city, lang, region)} <span aria-hidden className="text-[#b08a3e]">→</span>
+            </Link>
+          </p>
+        )}
         {hub && (
           <section>
             <h2 className="text-lg font-bold text-ink-900">{t.otherCountries}</h2>
@@ -222,6 +247,7 @@ export async function RestaurantListPage({ scope, lang }: { scope: Scope; lang: 
         )}
         <p className="text-sm text-ink-500">
           {t.checkedOn(fmtDay(region.day, lang)).split(",")[0]}. <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener" className="underline underline-offset-4">{t.osm}</a>
+          {region.id === "AU" && <> <a href={OVERTURE} target="_blank" rel="noopener" className="underline underline-offset-4">© Overture Maps Foundation</a>. {lang === "vi" ? "Ranh giới khu phố" : "Suburb boundaries"}: Australian Bureau of Statistics, CC BY 4.0.</>}
         </p>
       </div>
     </div>

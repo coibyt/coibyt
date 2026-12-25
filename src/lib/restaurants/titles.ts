@@ -33,6 +33,8 @@ const frPlural = (adj: string) => adj.replace(/enne$/, "ens").replace(/(ai|oi)se
 export function listTitle(s: Scope, lang: FoodLang) {
   const region = s.region ?? REGIONS.FI;
   const place = s.city && s.district ? inDistrict(s.city, s.district, lang, region) : s.city ? inCity(s.city, lang, region) : region.in[lang];
+  // What people in Australia type: "all you can eat", "lunch specials".
+  if (region.id === "AU" && lang === "en" && (s.buffet || s.lunch)) return `${s.buffet ? "Asian buffets and all you can eat" : "Asian lunch specials"} ${place}`;
   if (s.buffet) return `${FOOD[lang].buffets} ${place}`;
   if (s.lunch) return `${FOOD[lang].lunches} ${place}`;
   const c = s.country && s.country !== "asian" ? s.country : null;

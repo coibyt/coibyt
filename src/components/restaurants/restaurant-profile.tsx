@@ -21,7 +21,7 @@ import { COUNTRIES, TAGS, cityName, cuisine, districtName } from "@/lib/restaura
 import { regionOf } from "@/lib/restaurants/regions";
 import { DAYS, FOOD } from "@/lib/restaurants/strings";
 import { listTitle, scopePath } from "@/lib/restaurants/titles";
-import { distance, eventId, fmtDay, foodLang, servesBuffet, money, moneyRange, osmUrl, placePath, regionBase, reviewId, type FoodLang, type Place } from "@/lib/restaurants/types";
+import { auAddress, distance, eventId, fmtDay, foodLang, servesBuffet, money, moneyRange, osmUrl, OVERTURE, placePath, regionBase, reviewId, type FoodLang, type Place } from "@/lib/restaurants/types";
 import { faqJsonLd, jsonLd, localizedUrl } from "@/lib/seo";
 
 const SCHEMA_DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
@@ -44,6 +44,7 @@ export async function RestaurantProfile({ p, lang }: { p: Place; lang: FoodLang 
   const c0 = p.countries[0];
   const url = localizedUrl(lang, placePath(p));
   const ev = eventId(p.id);
+  const au = auAddress(p.address);
   const directions = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(p.address ? `${p.name}, ${p.address}` : `${p.lat},${p.lng}`)}`;
   const today = region.day;
   const special = (p.special ?? []).filter(([d]) => d >= new Date().toISOString().slice(0, 10));
@@ -58,7 +59,7 @@ export async function RestaurantProfile({ p, lang }: { p: Place; lang: FoodLang 
     {
       "@context": "https://schema.org", "@type": "Restaurant", "@id": url, name: p.name, url,
       servesCuisine: p.countries.map((c) => COUNTRIES[c].adj.en),
-      address: { "@type": "PostalAddress", ...(p.address ? { streetAddress: p.address.split(",")[0] } : {}), ...(p.address?.match(region.postcode) ? { postalCode: p.address.match(region.postcode)![0] } : {}), addressLocality: cityName(p.city, region), addressCountry: region.id },
+      address: { "@type": "PostalAddress", ...(p.address ? { streetAddress: au?.[1] ?? p.address.split(",")[0] } : {}), ...(p.address?.match(region.postcode) ? { postalCode: p.address.match(region.postcode)![0] } : {}), addressLocality: au?.[2] ?? cityName(p.city, region), ...(au ? { addressRegion: au[3] } : {}), addressCountry: region.id },
       geo: { "@type": "GeoCoordinates", latitude: p.lat, longitude: p.lng },
       hasMap: directions,
       ...(p.phone ? { telephone: p.phone } : {}),
@@ -67,7 +68,7 @@ export async function RestaurantProfile({ p, lang }: { p: Place; lang: FoodLang 
       ...(p.menu ? { hasMenu: p.menu } : {}),
       ...(p.since ? { foundingDate: String(p.since) } : {}),
       ...(p.booking ? { acceptsReservations: p.booking } : {}),
-      sameAs: [p.website, p.facebook, p.instagram, osmUrl(p.osm)].filter(Boolean),
+      sameAs: [p.website, p.facebook, p.instagram, p.osm && osmUrl(p.osm)].filter(Boolean),
       ...(p.hours ? { openingHoursSpecification: p.hours.flatMap((h, i) => h.split(",").filter(Boolean).map((x) => ({ "@type": "OpeningHoursSpecification", dayOfWeek: `https://schema.org/${SCHEMA_DAYS[i]}`, opens: x.trim().split("-")[0], closes: x.trim().split("-")[1].replace("24:00", "23:59") }))) } : {}),
       ...(rating?._count.rating ? { aggregateRating: { "@type": "AggregateRating", ratingValue: Number(rating._avg.rating!.toFixed(1)), reviewCount: rating._count.rating } } : {}),
     },
@@ -245,11 +246,12 @@ export async function RestaurantProfile({ p, lang }: { p: Place; lang: FoodLang 
           <section className="text-sm leading-relaxed text-ink-500">
             <p className="flex items-start gap-2">
               {p.checked && <BadgeCheck className="mt-0.5 h-4 w-4 shrink-0 text-[#b08a3e]" aria-hidden />}
-              <span>{p.checked ? t.checkedOn(fmtDay(p.checked, lang)) : t.unchecked(fmtDay(today, lang))}</span>
+              <span>{p.checked ? t.checkedOn(fmtDay(p.checked, lang)) : (region.id === "AU" ? t.unchecked(fmtDay(today, lang)).replace("OpenStreetMap", lang === "vi" ? "OpenStreetMap và Overture Maps" : "OpenStreetMap and Overture Maps") : t.unchecked(fmtDay(today, lang)))}</span>
             </p>
             <p className="mt-2">
               {t.source}: {p.checked && p.website && <><a href={p.website} target="_blank" rel="noopener" className="underline underline-offset-4">{host(p.website)}</a>, </>}
-              <a href={osmUrl(p.osm)} target="_blank" rel="noopener" className="underline underline-offset-4">OpenStreetMap</a>. {t.osm}
+              {p.osm && <a href={osmUrl(p.osm)} target="_blank" rel="noopener" className="underline underline-offset-4">OpenStreetMap</a>}
+              {region.id === "AU" && <>{p.osm && ", "}<a href={OVERTURE} target="_blank" rel="noopener" className="underline underline-offset-4">Overture Maps Foundation</a></>}. {p.osm && t.osm}
             </p>
             <ReportClosed id={reviewId(p.id)} name={p.name} lang={lang} />
           </section>

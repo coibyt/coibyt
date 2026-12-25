@@ -80,6 +80,8 @@ const AU_DAYS: Record<string, [number, number, number][]> = {
   act: [[3, 1, 2], [6, 1, 2], [10, 1, 1]],
   // Show days of single towns
   brisbane: [[8, 3, 2]], darwin: [[7, 5, 4]], "alice-springs": [[7, 5, 1]],
+  // Royal Hobart Regatta in the south of Tasmania, Recreation Day in the north
+  hobart: [[2, 1, 2]], launceston: [[11, 1, 1]], devonport: [[11, 1, 1]], burnie: [[11, 1, 1]],
 };
 /** Australia: national days with the weekdays given for them when they fall on a weekend, Easter, and each state's own days.
  * `area`: a big town, or the data file of a small one, which is its state. */
