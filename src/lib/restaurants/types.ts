@@ -37,7 +37,9 @@ export interface Place {
   instagram?: string;
   /** Monday to Sunday, "11:00-14:00,16:00-22:00"; "" = closed. */
   hours?: string[];
-  hoursFrom?: "site" | "osm";
+  /** "social": from its Facebook page, read on `socialDay`. */
+  hoursFrom?: "site" | "osm" | "social";
+  socialDay?: string;
   /** Dated exceptions from the website: [date, hours or ""]. */
   special?: [string, string][];
   tags?: string[];

@@ -151,7 +151,7 @@ export function restaurantArticle(p: Place, lang: FoodLang, near: { place: Place
 
   // Questions people ask; answers only from the data
   const faq: ArticleFaq[] = [];
-  const src = p.hoursFrom === "osm" ? L(" theo OpenStreetMap", " according to OpenStreetMap", " OpenStreetMapin mukaan") : "";
+  const src = p.hoursFrom === "osm" ? L(" theo OpenStreetMap", " according to OpenStreetMap", " OpenStreetMapin mukaan") : p.hoursFrom === "social" ? L(" theo trang Facebook của quán", " according to its Facebook page", " ravintolan Facebook-sivun mukaan") : "";
   faq.push({ q: L(`${n} ở đâu?`, `Where is ${n}?`, `Missä ${n} sijaitsee?`), a: p.address ? L(`${n} ở ${p.address}.`, `${n} is at ${p.address}.`, `Osoite on ${p.address}.`) : L(`${n} ở ${city}, xem vị trí trên bản đồ.`, `${n} is in ${city}; see the map for its position.`, `${n} sijaitsee ${at}; katso paikka kartalta.`) });
   if (p.hours) {
     faq.push({ q: L(`${n} mở cửa mấy giờ?`, `When is ${n} open?`, `Milloin ${n} on auki?`), a: upper(`${h}${src}.`) });

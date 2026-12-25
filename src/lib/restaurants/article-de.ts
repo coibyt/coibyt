@@ -94,14 +94,14 @@ export function articleDe(p: Place, near: { place: Place; km: number }[]): { sec
   ]);
 
   const faq: ArticleFaq[] = [];
-  const src = p.hoursFrom === "osm" ? " (laut OpenStreetMap)" : "";
+  const src = p.hoursFrom === "osm" ? " (laut OpenStreetMap)" : p.hoursFrom === "social" ? " (laut Facebook-Seite des Restaurants)" : "";
   faq.push({ q: `Wo ist ${n}?`, a: p.address ? `Die Adresse ist ${p.address}.` : `In ${city}. Den genauen Ort zeigt die Karte.` });
   if (p.hours && h) {
     faq.push({ q: `Wann hat ${n} geöffnet?`, a: `Öffnungszeiten: ${h.replace(/\.$/, "")}${src}.` });
     faq.push({ q: `Hat ${n} sonntags geöffnet?`, a: p.hours[6] ? `Ja, sonntags ${showHours(p.hours[6])}${src}.` : `Nein, sonntags ist geschlossen${src}.` });
   }
   if (l) faq.push({ q: `Gibt es bei ${n} einen Mittagstisch?`, a: dot(`Ja${l.buffet ? ", als Buffet" : ""}${l.price != null ? `, ab ${price(l.price)}` : ""}${l.hours ? `, ${osmHours(l.hours, "de")}` : ""}`) });
-  if (p.allDayBuffet) faq.push({ q: `Gibt es bei ${n} All you can eat?`, a: "Ja, laut Website gibt es ein Buffet oder „All you can eat“." });
+  if (p.allDayBuffet) faq.push({ q: `Gibt es bei ${n} All you can eat?`, a: p.checked ? "Ja, laut Website gibt es ein Buffet oder „All you can eat“." : "Ja, nach eigenen Angaben bietet das Restaurant ein Buffet oder „All you can eat“ an." });
   if (p.mains) faq.push({ q: `Was kostet ein Essen bei ${n}?`, a: `Hauptgerichte: ${moneyRange(p.mains, "de", region)} laut Website des Restaurants.` });
   if (p.tags?.includes("vegan") || p.tags?.includes("vegetarian")) faq.push({ q: `Gibt es bei ${n} vegetarische Gerichte?`, a: p.tags.includes("vegan") ? "Ja, vegetarische und vegane." : "Ja, es gibt vegetarische Gerichte." });
   if (p.phone) faq.push({ q: `Wie erreiche ich ${n}?`, a: `Telefon: ${p.phone}.${p.website ? " Das Restaurant hat auch eine eigene Website." : ""}` });

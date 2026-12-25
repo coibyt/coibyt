@@ -192,7 +192,7 @@ export async function RestaurantProfile({ p, lang }: { p: Place; lang: FoodLang 
                     </dl>
                   </>
                 )}
-                <p className="mt-3 text-sm text-ink-500">{p.hoursFrom === "site" && p.checked ? t.hoursSite(fmtDay(p.checked, lang)) : t.hoursOsm}</p>
+                <p className="mt-3 text-sm text-ink-500">{p.hoursFrom === "site" && p.checked ? t.hoursSite(fmtDay(p.checked, lang)) : p.hoursFrom === "social" && p.socialDay ? t.hoursSocial(fmtDay(p.socialDay, lang)) : t.hoursOsm}</p>
               </>
             ) : (
               <p className="mt-2 text-sm text-ink-700">{t.unknown}</p>
