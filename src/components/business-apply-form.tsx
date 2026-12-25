@@ -9,6 +9,7 @@ import { AddressAutocomplete, type AddressSuggestion } from "@/components/addres
 import { COUNTRIES } from "@/lib/countries";
 import { PasswordInput } from "@/components/password-input";
 import { trackAdsConversion } from "@/lib/ads-conversions";
+import { firstTouch } from "@/lib/owner-start/first-touch";
 
 export function BusinessApplyForm({
   categories,
@@ -77,6 +78,8 @@ export function BusinessApplyForm({
         lat: pin?.lat,
         lng: pin?.lng,
         country,
+        touch: firstTouch(),
+        locale: ["vi", "en", "fi", "de"].includes(locale) ? locale : "en",
         ...(isAuthenticated
           ? {}
           : {
@@ -103,8 +106,11 @@ export function BusinessApplyForm({
         redirect: false,
       });
     }
+    // Already signed in with a verified email: the salon is live, straight to
+    // the how-to videos. Everyone else sees "check your email" (with them).
+    const live = isAuthenticated ? await res.json().catch(() => null) : null;
     setLoading(false);
-    router.push("/business/apply");
+    router.push(live?.first ? "/business/start?new=1" : "/business/apply");
     router.refresh();
   }
 

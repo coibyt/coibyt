@@ -336,7 +336,7 @@ const READY = {
       { title: "Chia sẻ liên kết đặt lịch", body: "Đặt vào Facebook, Instagram, Google — hoặc in mã QR miễn phí." },
     ],
     cta: "Vào trang quản trị",
-    guide: "Xem hướng dẫn từng bước",
+    guide: "Xem video hướng dẫn từng bước",
   },
   en: {
     subject: "Your salon is ready for bookings!",
@@ -352,7 +352,7 @@ const READY = {
       { title: "Share your booking link", body: "Add it to Facebook, Instagram and Google — or print a free QR poster." },
     ],
     cta: "Go to dashboard",
-    guide: "Read the step-by-step guide",
+    guide: "Watch the step-by-step videos",
   },
   fi: {
     subject: "Salonkisi on valmis ottamaan varauksia!",
@@ -368,7 +368,7 @@ const READY = {
       { title: "Jaa varauslinkkisi", body: "Lisää se Facebookiin, Instagramiin ja Googleen — tai tulosta ilmainen QR-juliste." },
     ],
     cta: "Siirry hallintapaneeliin",
-    guide: "Lue vaiheittainen opas",
+    guide: "Katso vaiheittaiset videot",
   },
 };
 

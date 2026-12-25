@@ -12,6 +12,7 @@ import { sendVerificationEmail } from "@/lib/email-verification";
 import { canAddBranch } from "@/lib/website-plan";
 import { approveBusiness } from "@/lib/approve-business";
 import { awardSignupBonusIfFirstBusiness, checkAndAwardReferralBonus } from "@/lib/vara-points";
+import { recordOwnerStart } from "@/lib/owner-start/record";
 import type { z } from "zod";
 
 export async function POST(req: Request) {
@@ -24,6 +25,8 @@ export async function POST(req: Request) {
   let ownerLocale: string;
   let ownerEmailVerified: Date | null;
   let businessInput: z.infer<typeof businessApplicationSchema>;
+  // The owner's first salon (not another branch).
+  let first = true;
 
   if (session?.user) {
     // An owner whose salon is already live may add further branches; one
@@ -32,6 +35,7 @@ export async function POST(req: Request) {
       where: { ownerId: session.user.id },
       select: { status: true },
     });
+    first = existing.length === 0;
     if (existing.some((b) => b.status !== "APPROVED")) {
       return NextResponse.json({ error: "ALREADY_APPLIED" }, { status: 409 });
     }
@@ -87,7 +91,7 @@ export async function POST(req: Request) {
     if (!parsed.success) {
       return NextResponse.json({ error: parsed.error.flatten() }, { status: 400 });
     }
-    const { ownerName: newOwnerName, email, password, emailMarketingOptIn, smsMarketingOptIn, ...rest } =
+    const { ownerName: newOwnerName, email, password, emailMarketingOptIn, smsMarketingOptIn, locale, ...rest } =
       parsed.data;
     businessInput = rest;
 
@@ -105,6 +109,7 @@ export async function POST(req: Request) {
         password: hashed,
         marketingOptOut: emailMarketingOptIn === false,
         smsMarketingOptOut: smsMarketingOptIn === false,
+        ...(locale ? { locale } : {}),
       },
     });
     ownerId = newUser.id;
@@ -160,8 +165,11 @@ export async function POST(req: Request) {
     },
   });
 
-  await prisma.user.update({ where: { id: ownerId }, data: { role: "BUSINESS_OWNER" } });
+  // Someone who joined with Google has the default language; their emails from now on follow the page they registered on.
+  const pageLocale = first && session?.user && ["vi", "en", "fi", "de"].includes(body?.locale) ? (body.locale as string) : null;
+  await prisma.user.update({ where: { id: ownerId }, data: { role: "BUSINESS_OWNER", ...(pageLocale ? { locale: pageLocale } : {}) } });
   await awardSignupBonusIfFirstBusiness(ownerId);
+  if (first) await recordOwnerStart(ownerId, session?.user ? "signed_in" : body?.quick === true ? "quick" : "form", body?.touch);
   await checkAndAwardReferralBonus(business.id);
 
   // A verified email (already true for Google sign-ins, which the adapter
@@ -189,5 +197,5 @@ export async function POST(req: Request) {
     maxAge: 60 * 60 * 24 * 365,
   });
 
-  return NextResponse.json({ business }, { status: 201 });
+  return NextResponse.json({ business, first }, { status: 201 });
 }

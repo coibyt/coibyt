@@ -45,7 +45,7 @@ export async function approveBusiness(businessId: string) {
     ownerName: business.owner.name,
     businessName: business.name,
     dashboardUrl: `${siteUrl}/business/dashboard`,
-    guideUrl: `${siteUrl}/help/getting-started`,
+    guideUrl: `${siteUrl}${business.owner.locale === "vi" ? "" : `/${business.owner.locale}`}/business/start`,
     locale: business.owner.locale,
   });
   // The salon is already approved at this point, so a mail-server hiccup

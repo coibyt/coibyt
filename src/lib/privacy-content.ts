@@ -20,7 +20,7 @@ export interface PrivacyContent {
 export const PRIVACY: Record<string, PrivacyContent> = {
   vi: {
     title: "Chính sách quyền riêng tư",
-    updated: "Cập nhật lần cuối: 23/12/2026",
+    updated: "Cập nhật lần cuối: 25/12/2026",
     businessIdLabel: "Mã số doanh nghiệp",
     addressLabel: "Địa chỉ",
     sections: [
@@ -37,6 +37,7 @@ export const PRIVACY: Record<string, PrivacyContent> = {
           "Thông tin tài khoản: họ tên, email, số điện thoại, mật khẩu (được mã hóa), và ảnh đại diện nếu bạn tải lên.",
           "Thông tin đặt lịch và sử dụng dịch vụ: lịch sử đặt lịch, dịch vụ đã chọn, ghi chú gửi cho salon, đánh giá và bình luận bạn để lại.",
           "Thông tin doanh nghiệp (đối với chủ salon): tên salon, địa chỉ, giờ làm việc, dịch vụ, thông tin nhân viên, thông tin ngân hàng/hóa đơn mà bạn chủ động nhập để sử dụng tính năng thanh toán và xuất hóa đơn.",
+          "Khi bạn đăng ký salon, chúng tôi lưu nguồn đưa bạn đến VaraaAi (ví dụ Google hoặc tên quảng cáo) và trang bạn mở đầu tiên. Chúng tôi cũng gửi email video hướng dẫn hằng ngày trong ba tuần đầu; bạn dừng bất cứ lúc nào bằng đường link trong email.",
           "Vị trí: nếu bạn cho phép, chúng tôi dùng vị trí thiết bị để hiển thị salon gần bạn và tính khoảng cách — bạn có thể từ chối quyền này và vẫn sử dụng được phần lớn tính năng.",
           "Camera: ứng dụng/website có thể yêu cầu quyền truy cập camera để quét mã QR (thẻ thành viên, hóa đơn) khi bạn chủ động sử dụng tính năng đó.",
           "Thông tin thanh toán: khi bạn thanh toán bằng thẻ quốc tế, thông tin thẻ được xử lý trực tiếp bởi Stripe — VaraaAi không lưu trữ số thẻ của bạn. Với chuyển khoản ngân hàng, chúng tôi chỉ ghi nhận trạng thái xác nhận thanh toán.",
@@ -97,7 +98,7 @@ export const PRIVACY: Record<string, PrivacyContent> = {
   },
   en: {
     title: "Privacy Policy",
-    updated: "Last updated: 2026-12-23",
+    updated: "Last updated: 2026-12-25",
     businessIdLabel: "Business ID",
     addressLabel: "Address",
     sections: [
@@ -114,6 +115,7 @@ export const PRIVACY: Record<string, PrivacyContent> = {
           "Account information: full name, email, phone number, password (encrypted), and a profile photo if you upload one.",
           "Booking and usage information: your booking history, chosen services, notes sent to a salon, and reviews or comments you leave.",
           "Business information (for salon owners): salon name, address, opening hours, services, staff details, and bank/invoice details you enter yourself to use payment and invoicing features.",
+          "When you register a salon, we save what brought you to VaraaAi (for example Google, or the name of an ad) and the first page you opened. We also email you a how-to video a day for the first three weeks; you can stop them at any time with the link in the email.",
           "Location: with your permission, we use your device's location to show nearby salons and calculate distance — you can decline this and still use most features.",
           "Camera: the app/website may request camera access to scan a QR code (loyalty cards, invoices) when you actively use that feature.",
           "Payment information: for international card payments, your card details are processed directly by Stripe — VaraaAi never stores your card number. For bank transfers, we only record the confirmed payment status.",

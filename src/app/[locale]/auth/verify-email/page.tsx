@@ -3,6 +3,8 @@ import { AuthCard } from "@/components/auth-card";
 import { Link } from "@/i18n/navigation";
 import { getBusinessAccess } from "@/lib/current-business";
 import { prisma } from "@/lib/prisma";
+import { START_DAYS } from "@/lib/owner-start/lessons";
+import { startStrings } from "@/lib/owner-start/strings";
 
 export default async function VerifyEmailPage({
   params,
@@ -73,6 +75,13 @@ export default async function VerifyEmailPage({
         <Link href="/business/dashboard" className="btn-primary">
             {isVi ? "Vào trang quản trị" : isFi ? "Siirry hallintapaneeliin" : "Go to dashboard"}
           </Link>
+        )}
+        {success && !isEmailChange && (
+          <div className="mt-2 w-full rounded-2xl border border-[#e8d3a6] bg-[#fdfaf3] p-4 text-sm leading-relaxed text-ink-700">
+            <Link href="/business/start" className="font-bold text-primary-700 underline-offset-2 hover:underline">
+              {startStrings(locale).all(START_DAYS)}
+            </Link>
+          </div>
         )}
       </div>
     </AuthCard>

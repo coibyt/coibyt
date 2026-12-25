@@ -54,8 +54,8 @@ export function AdminBusinessAnalyticsFilter({
         </button>
       ))}
       <div
-        className={`flex items-center gap-1.5 rounded-full px-2 py-1 text-xs ${
-          preset === "custom" ? "bg-primary-50" : ""
+        className={`flex max-w-full flex-wrap items-center gap-1.5 rounded-2xl py-1 text-xs ${
+          preset === "custom" ? "bg-primary-50 px-2" : ""
         }`}
       >
         <span className="text-ink-400">{t.custom}:</span>

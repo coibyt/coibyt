@@ -8,6 +8,7 @@ import { ArrowRight, CheckCircle2, Eye, EyeOff, Loader2, Lock, MessageCircle, Sp
 import { Link, useRouter } from "@/i18n/navigation";
 import { COUNTRIES } from "@/lib/countries";
 import { trackAdsConversion, trackSetupLead } from "@/lib/ads-conversions";
+import { firstTouch } from "@/lib/owner-start/first-touch";
 import { quickSignupStrings, type QuickSignupStrings } from "@/lib/business-landing/quick-signup-strings";
 import { PREVIEW_KINDS, previewStrings, type PreviewKind } from "@/lib/business-landing/preview-strings";
 import { BUSINESS_SIGNUP_EVENT, BUSINESS_SIGNUP_HASH } from "@/lib/business-landing/signup-link";
@@ -118,7 +119,7 @@ function QuickSignupForm({ locale, t, autoFocus = false, initialName = "" }: { l
     const res = await fetch("/api/business/apply", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ quick: true, name, email, password, country: guessCountry(locale), locale: ["vi", "en", "fi", "de"].includes(locale) ? locale : "en" }),
+      body: JSON.stringify({ quick: true, name, email, password, country: guessCountry(locale), locale: ["vi", "en", "fi", "de"].includes(locale) ? locale : "en", touch: firstTouch() }),
     }).catch(() => null);
     if (!res?.ok) {
       setLoading(false);

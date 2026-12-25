@@ -17,6 +17,7 @@ import { bookingProtectStrings } from "@/lib/booking-protect-strings";
 import { sendRebookReminders } from "@/lib/recurring";
 import { sendAftercare } from "@/lib/care/send";
 import { sendAcademyUpdates } from "@/lib/academy/notify";
+import { sendOwnerStartEmails } from "@/lib/owner-start/send";
 import { notifyClassWaitlists } from "@/lib/life/class-waitlist";
 import { sendWheelInvites } from "@/lib/wheel/server";
 
@@ -262,6 +263,12 @@ export async function GET(req: Request) {
     return 0;
   });
 
+  // New salon owners: today's how-to video (src/lib/owner-start).
+  const ownerStart = await sendOwnerStartEmails(now).catch((err) => {
+    console.error("[cron] sendOwnerStartEmails", err);
+    return 0;
+  });
+
   // VaraaAi Life group classes: tell waiting customers a place opened up.
   const classWaitlist = await notifyClassWaitlists(now).catch((err) => {
     console.error("[cron] notifyClassWaitlists", err);
@@ -283,5 +290,5 @@ export async function GET(req: Request) {
     return 0;
   });
 
-  return NextResponse.json({ ok: true, marketPurged, indexNow, wheelInvites, classWaitlist, reminder24h, autoCancelled, reminder2h, reminder15min, reviewRequests, aftercare, rebookReminders, campaigns, referrals, incomeReminders, weekScheduleAsks, telegramReminders, telegramSchedule, academyUpdates });
+  return NextResponse.json({ ok: true, marketPurged, indexNow, wheelInvites, classWaitlist, reminder24h, autoCancelled, reminder2h, reminder15min, reviewRequests, aftercare, rebookReminders, campaigns, referrals, incomeReminders, weekScheduleAsks, telegramReminders, telegramSchedule, academyUpdates, ownerStart });
 }

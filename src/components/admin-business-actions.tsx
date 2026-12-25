@@ -18,16 +18,17 @@ export function AdminBusinessActions({
   const [error, setError] = useState(false);
 
   async function run(request: () => Promise<Response>, confirmText?: string) {
-    if (confirmText && !window.confirm(confirmText)) return;
+    if (confirmText && !window.confirm(confirmText)) return false;
     setBusy(true);
     setError(false);
     const res = await request();
     setBusy(false);
     if (!res.ok) {
       setError(true);
-      return;
+      return false;
     }
     router.refresh();
+    return true;
   }
 
   const setStatus = (next: "APPROVED" | "SUSPENDED", confirmText?: string) =>
@@ -63,11 +64,14 @@ export function AdminBusinessActions({
     router.refresh();
   };
 
-  const remove = () =>
-    run(
+  const remove = async () => {
+    const gone = await run(
       () => fetch(`/api/admin/businesses/${id}`, { method: "DELETE" }),
       `Xóa vĩnh viễn "${name}" cùng toàn bộ dịch vụ, nhân viên và lịch hẹn của salon này? Không thể hoàn tác.`
     );
+    // The salon's own page is gone too.
+    if (gone) router.push("/admin/businesses");
+  };
 
   return (
     <div className="flex flex-wrap items-center gap-2">

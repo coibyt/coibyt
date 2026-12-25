@@ -49,6 +49,7 @@ export const businessApplicationWithAccountSchema = businessApplicationSchema.ex
   password: z.string().min(8).max(72),
   emailMarketingOptIn: z.boolean().optional(),
   smsMarketingOptIn: z.boolean().optional(),
+  locale: z.enum(["vi", "en", "fi", "de"]).optional(),
 });
 
 /** The 3-field sign-up on the salon-owner page (salon name, email, password).

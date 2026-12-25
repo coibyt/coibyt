@@ -121,6 +121,7 @@ model User {
   academyProgress     AcademyProgress?
   academyReviews      AcademyReview[]
   academyFollows      AcademyFollow[]
+  ownerStart          OwnerStart?
 
   @@index([role])
 }
@@ -3899,4 +3900,27 @@ model MarketAdPhoto {
   data Bytes    @db.MediumBlob
 
   @@index([adId, sort])
+}
+
+/// A new salon owner (src/lib/owner-start): where they came from, saved at
+/// sign-up, and how far the daily how-to video emails have got.
+model OwnerStart {
+  userId     String    @id
+  user       User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  /// Which form: "quick" (/business), "form" (/business/apply), "signed_in".
+  via        String    @db.VarChar(20)
+  /// utm_source, or the kind of site that linked here ("google", "facebook", "direct"…).
+  source     String    @db.VarChar(60)
+  medium     String?   @db.VarChar(60)
+  campaign   String?   @db.VarChar(120)
+  /// Host name only, never the full address.
+  referrer   String?   @db.VarChar(120)
+  /// First page opened on VaraaAi, without its query.
+  landing    String?   @db.VarChar(190)
+  emailsSent Int       @default(0)
+  lastSentAt DateTime?
+  stoppedAt  DateTime?
+  createdAt  DateTime  @default(now())
+
+  @@index([stoppedAt, emailsSent])
 }

@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
+import { rememberFirstTouch } from "@/lib/owner-start/first-touch";
 
 const VISITOR_ID_KEY = "varaaai_visitor_id";
 const PING_INTERVAL_MS = 60_000;
@@ -35,6 +36,7 @@ function ping(visitorId: string) {
  * anonymous traffic counting (see SiteVisit), no accounts or PII involved. */
 export function SiteVisitTracker() {
   useEffect(() => {
+    rememberFirstTouch();
     const visitorId = getOrCreateVisitorId();
     ping(visitorId);
     const interval = setInterval(() => ping(visitorId), PING_INTERVAL_MS);
