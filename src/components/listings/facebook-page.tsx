@@ -30,6 +30,7 @@ const FOOD: Partial<Record<keyof typeof S, { show: string; loading: string }>> =
   fi: { show: "Näytä ravintolan Facebook-sivu", loading: "Ladataan ravintolan sivua…" },
   pl: { show: "Pokaż stronę restauracji na Facebooku", loading: "Wczytywanie strony restauracji…" },
   de: { show: "Facebook-Seite des Restaurants zeigen", loading: "Seite des Restaurants wird geladen…" },
+  cs: { show: "Zobrazit facebookovou stránku restaurace", loading: "Načítání stránky restaurace…" },
   fr: { show: "Afficher la page Facebook du restaurant", loading: "Chargement de la page du restaurant…" },
 };
 

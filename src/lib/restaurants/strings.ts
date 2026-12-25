@@ -7,10 +7,12 @@ export const DAYS: Record<FoodLang, string[]> = {
   pl: ["Poniedziałek", "Wtorek", "Środa", "Czwartek", "Piątek", "Sobota", "Niedziela"],
   fr: ["Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi", "Dimanche"],
   de: ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"],
+  cs: ["Pondělí", "Úterý", "Středa", "Čtvrtek", "Pátek", "Sobota", "Neděle"],
 };
-export const DAYS_SHORT: Record<FoodLang, string[]> = { vi: ["T2", "T3", "T4", "T5", "T6", "T7", "CN"], en: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"], fi: ["ma", "ti", "ke", "to", "pe", "la", "su"], pl: ["pn.", "wt.", "śr.", "czw.", "pt.", "sob.", "nd."], fr: ["lun.", "mar.", "mer.", "jeu.", "ven.", "sam.", "dim."], de: ["Mo.", "Di.", "Mi.", "Do.", "Fr.", "Sa.", "So."] };
+export const DAYS_SHORT: Record<FoodLang, string[]> = { vi: ["T2", "T3", "T4", "T5", "T6", "T7", "CN"], en: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"], fi: ["ma", "ti", "ke", "to", "pe", "la", "su"], pl: ["pn.", "wt.", "śr.", "czw.", "pt.", "sob.", "nd."], fr: ["lun.", "mar.", "mer.", "jeu.", "ven.", "sam.", "dim."], de: ["Mo.", "Di.", "Mi.", "Do.", "Fr.", "Sa.", "So."], cs: ["po", "út", "st", "čt", "pá", "so", "ne"] };
 
 const vi = {
+  byWeight: "Tính tiền theo cân",
   lunches: "Bữa trưa món Á", lunchTag: "Bữa trưa", hasLunch: "Có suất trưa", otherCountries: "Nhà hàng châu Á ở nước khác",
   home: "Trang chủ",
   hub: "Nhà hàng châu Á",
@@ -36,6 +38,7 @@ const vi = {
 export type FoodStrings = typeof vi;
 
 const en: FoodStrings = {
+  byWeight: "Sold by weight",
   lunches: "Asian lunch", lunchTag: "Lunch", hasLunch: "Lunch", otherCountries: "Asian restaurants in other countries",
   home: "Home",
   hub: "Asian restaurants",
@@ -59,6 +62,7 @@ const en: FoodStrings = {
   form: { title: "Send restaurant details", name: "Your name", email: "Email", message: "What should we correct or add?", hint: "For example opening hours, prices, best dishes, staff who speak Vietnamese, group bookings", files: "Add pictures or a menu", filesHint: "Up to 5 JPG, PNG or PDF files", confirm: "I own or represent this restaurant and may use these files.", send: "Send", sending: "Sending…", close: "Close", remove: "Remove", thanks: "Thank you. We'll check it and reply by email.", failed: "It wasn't sent. Please check the fields and try again.", badFile: "This file can't be used. Choose a picture or a PDF under 4 MB." },
 };
 const fi: FoodStrings = {
+  byWeight: "Hinta painon mukaan",
   lunches: "Aasialainen lounas", lunchTag: "Lounas", hasLunch: "Lounas", otherCountries: "Aasialaisia ravintoloita muissa maissa",
   home: "Etusivu",
   hub: "Aasialaiset ravintolat",
@@ -85,6 +89,7 @@ const fi: FoodStrings = {
 export const plCount = (n: number, one: string, few: string, many: string) => (n === 1 ? one : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? few : many);
 const lokale = (n: number) => `${n} ${plCount(n, "restauracja", "restauracje", "restauracji")}`;
 const pl: FoodStrings = {
+  byWeight: "Cena na wagę",
   lunches: "Azjatycki lunch", lunchTag: "Lunch", hasLunch: "Lunch", otherCountries: "Restauracje azjatyckie w innych krajach",
   home: "Strona główna",
   hub: "Restauracje azjatyckie",
@@ -108,6 +113,7 @@ const pl: FoodStrings = {
   form: { title: "Wyślij informacje o restauracji", name: "Imię", email: "E-mail", message: "Co poprawić lub dodać?", hint: "Na przykład godziny otwarcia, ceny, najlepsze dania, lunch, rezerwacje dla grup", files: "Dodaj zdjęcia lub menu", filesHint: "Do 5 plików JPG, PNG lub PDF", confirm: "Jestem właścicielem lub przedstawicielem restauracji i mam prawo używać tych plików.", send: "Wyślij", sending: "Wysyłanie…", close: "Zamknij", remove: "Usuń", thanks: "Dziękujemy. Sprawdzimy informacje i odpowiemy e-mailem.", failed: "Nie udało się wysłać. Sprawdź pola i spróbuj ponownie.", badFile: "Tego pliku nie można użyć. Wybierz zdjęcie lub PDF do 4 MB." },
 };
 const fr: FoodStrings = {
+  byWeight: "Prix au poids",
   lunches: "Formules du midi asiatiques", lunchTag: "Midi", hasLunch: "Formule midi", otherCountries: "Restaurants asiatiques dans d’autres pays",
   home: "Accueil",
   hub: "Restaurants asiatiques",
@@ -132,6 +138,7 @@ const fr: FoodStrings = {
 };
 const deRest = (n: number) => (n === 1 ? "1 Restaurant" : `${n.toLocaleString("de")} Restaurants`);
 const de: FoodStrings = {
+  byWeight: "Preis nach Gewicht",
   lunches: "Asiatischer Mittagstisch", lunchTag: "Mittagstisch", hasLunch: "Mittagstisch", otherCountries: "Asiatische Restaurants in anderen Ländern",
   home: "Startseite",
   hub: "Asiatische Restaurants",
@@ -155,4 +162,32 @@ const de: FoodStrings = {
   form: { title: "Angaben zum Restaurant senden", name: "Dein Name", email: "E-Mail", message: "Was sollen wir korrigieren oder ergänzen?", hint: "Zum Beispiel Öffnungszeiten, Preise, beliebte Gerichte, Mittagstisch, Reservierungen für Gruppen", files: "Bilder oder Speisekarte hinzufügen", filesHint: "Bis zu 5 Dateien als JPG, PNG oder PDF", confirm: "Ich führe oder vertrete dieses Restaurant und darf diese Dateien verwenden.", send: "Senden", sending: "Wird gesendet…", close: "Schließen", remove: "Entfernen", thanks: "Danke. Wir prüfen die Angaben und antworten per E-Mail.", failed: "Das Senden hat nicht geklappt. Prüfe die Felder und versuche es noch einmal.", badFile: "Diese Datei geht nicht. Wähle ein Bild oder ein PDF unter 4 MB." },
 };
 
-export const FOOD: Record<FoodLang, FoodStrings> = { vi, en, fi, pl, fr, de };
+/** 1 restaurace, 2–4 restaurace, 5 restaurací, 22 restaurací. */
+export const csCount = (n: number, one: string, few: string, many: string) => (n === 1 ? one : n >= 2 && n <= 4 ? few : many);
+const csRest = (n: number) => `${n.toLocaleString("cs")} ${csCount(n, "restaurace", "restaurace", "restaurací")}`;
+const cs: FoodStrings = {
+  byWeight: "Cena podle váhy",
+  lunches: "Asijské polední menu", lunchTag: "Polední menu", hasLunch: "Polední menu", otherCountries: "Asijské restaurace v dalších zemích",
+  home: "Domů",
+  hub: "Asijské restaurace",
+  restaurants: csRest,
+  intro: (n, c, k) => `${n.toLocaleString("cs")} ${csCount(n, "asijská restaurace", "asijské restaurace", "asijských restaurací")}, ${c.toLocaleString("cs")} ${csCount(c, "město a obec", "města a obce", "měst a obcí")}, ${k} ${csCount(k, "kuchyně", "kuchyně", "kuchyní")}. Podívejte se, co má právě otevřeno a co je blízko vás, na jídla, ceny a trasu.`,
+  near: "Blízko mě", openNow: "Právě otevřeno", buffet: "Bufet", buffetTag: "Bufet", buffets: "All you can eat a asijské bufety", search: "Hledat název nebo jídlo",
+  allCountries: "Všechny kuchyně", allCities: "Všechna města", allDishes: "Všechna jídla", country: "Kuchyně", city: "Město", dish: "Jídlo",
+  map: "Zobrazit mapu", list: "Zobrazit seznam", more: "Zobrazit další", none: "Žádná restaurace neodpovídá. Zkuste některý filtr zrušit.", clear: "Zrušit filtry",
+  loading: "Načítání…", failed: "Seznam se nepodařilo načíst. Obnovte stránku.", geoFailed: "Polohu se nepodařilo zjistit. Povolte této stránce polohu a zkuste to znovu.", results: csRest,
+  open: (t) => `Otevřeno do ${t}`, opens: (t) => `Zavřeno, otevírá v ${t}`, opensDay: (d, t) => `Zavřeno, otevírá ${d} v ${t}`, closed: "Právě zavřeno", holiday: "Svátek: na otevírací dobu se zeptejte v restauraci", unknown: "Otevírací doba není známa", closedDay: "Zavřeno",
+  mains: "Hlavní jídla", details: "Zobrazit restauraci", checked: "Ověřeno na webu restaurace",
+  byCountry: "Podle kuchyně", byCity: "Podle města", byDistrict: "Podle městské části", allIn: "Celý seznam", tryFirst: "Co ochutnat jako první?",
+  directions: "Trasa", call: "Zavolat", website: "Web restaurace", menu: "Jídelní lístek", book: "Rezervovat stůl", facebook: "Facebook", instagram: "Instagram",
+  hours: "Otevírací doba", hoursSite: (d) => `Z webu restaurace, ověřeno ${d}.`, hoursOsm: "Z OpenStreetMap, restaurace nepotvrdila.", special: "Výjimky", facts: "Ve zkratce",
+  address: "Adresa", phone: "Telefon", lunch: "Polední menu", price: "Hlavní jídla", lunchBuffet: "Polední bufet", yes: "Ano", dishes: "Vybraná jídla", prices: "Ceny jsou z webu restaurace a mohly se změnit.",
+  photos: "Fotky", photoCredit: (h) => `Fotky se zobrazují přímo z ${h} a patří restauraci.`, photoAlt: (n, i) => `${n}, fotka ${i} z webu restaurace`, fbTitle: "Restaurace na Facebooku",
+  noPhoto: "Zatím bez povolené fotky", vietnamese: "Web ve vietnamštině", takeaway: "S sebou", delivery: "Rozvoz", groups: "Přijímá skupiny", catering: "Catering", kids: "Pro děti", alcohol: "Alkoholické nápoje", wheelchair: "Bezbariérový přístup", vegetarian: "Vegetariánská jídla", vegan: "Veganská jídla",
+  similar: "Asijské restaurace v okolí", away: (d) => `${d} odtud`, faq: "Časté otázky", contents: "O restauraci",
+  checkedOn: (d) => `Informace z webu restaurace a z OpenStreetMap, ověřeno ${d}.`, unchecked: (d) => `Informace z OpenStreetMap k ${d}, restaurace je nepotvrdila. Před návštěvou raději zavolejte.`, source: "Zdroj", osm: "Data © přispěvatelé OpenStreetMap, licence ODbL.",
+  ownerTitle: "Je to vaše restaurace?", ownerText: "Pošlete nám správné údaje, fotky a jídelní lístek. Stránku upravíme zdarma, nebo fotky odstraníme, pokud si to přejete.", ownerButton: "Restaurace je moje",
+  form: { title: "Poslat údaje o restauraci", name: "Vaše jméno", email: "E-mail", message: "Co máme opravit nebo doplnit?", hint: "Například otevírací dobu, ceny, nejlepší jídla, polední menu, rezervace pro skupiny", files: "Přidat fotky nebo jídelní lístek", filesHint: "Nejvýše 5 souborů JPG, PNG nebo PDF", confirm: "Restauraci vlastním nebo zastupuji a smím tyto soubory použít.", send: "Odeslat", sending: "Odesílání…", close: "Zavřít", remove: "Odebrat", thanks: "Děkujeme. Údaje ověříme a odpovíme e-mailem.", failed: "Odeslání se nepodařilo. Zkontrolujte pole a zkuste to znovu.", badFile: "Tento soubor nelze použít. Vyberte obrázek nebo PDF do 4 MB." },
+};
+
+export const FOOD: Record<FoodLang, FoodStrings> = { vi, en, fi, pl, fr, de, cs };

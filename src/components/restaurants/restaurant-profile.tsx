@@ -21,7 +21,7 @@ import { COUNTRIES, TAGS, cityName, cuisine, districtName } from "@/lib/restaura
 import { regionOf } from "@/lib/restaurants/regions";
 import { DAYS, FOOD } from "@/lib/restaurants/strings";
 import { listTitle, scopePath } from "@/lib/restaurants/titles";
-import { distance, eventId, fmtDay, foodLang, hasBuffet, money, moneyRange, osmUrl, placePath, regionBase, reviewId, type FoodLang, type Place } from "@/lib/restaurants/types";
+import { distance, eventId, fmtDay, foodLang, servesBuffet, money, moneyRange, osmUrl, placePath, regionBase, reviewId, type FoodLang, type Place } from "@/lib/restaurants/types";
 import { faqJsonLd, jsonLd, localizedUrl } from "@/lib/seo";
 
 const SCHEMA_DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
@@ -49,7 +49,7 @@ export async function RestaurantProfile({ p, lang }: { p: Place; lang: FoodLang 
   const special = (p.special ?? []).filter(([d]) => d >= new Date().toISOString().slice(0, 10));
   const photos = p.photos ?? [];
   const flags = [
-    p.vietnamese && t.vietnamese, hasBuffet(p) && t.buffet, p.groups && t.groups, p.takeaway && t.takeaway, p.delivery && t.delivery, p.catering && t.catering,
+    p.vietnamese && t.vietnamese, servesBuffet(p) && t.buffet, p.groups && t.groups, p.takeaway && t.takeaway, p.delivery && t.delivery, p.catering && t.catering,
     p.tags?.includes("vegan") ? t.vegan : p.tags?.includes("vegetarian") && t.vegetarian, p.kids && t.kids, p.alcohol && t.alcohol, p.wheelchair && t.wheelchair,
   ].filter((x): x is string => !!x);
   const crumbs: [string, string][] = [[t.home, "/"], [region.path ? listTitle({ region }, lang) : t.hub, base], [city, `${base}/${p.city}`], ...(p.district ? [[districtName(p.city, p.district, lang, region), scopePath({ region, city: p.city, district: p.district })] as [string, string]] : []), [p.name, placePath(p)]];
@@ -100,7 +100,7 @@ export async function RestaurantProfile({ p, lang }: { p: Place; lang: FoodLang 
               ))}
             </nav>
             <h1 className="mt-2 text-balance break-words text-3xl font-extrabold tracking-tight sm:text-5xl">{p.name}</h1>
-            <p className="mt-2 text-lg font-medium text-[#e8d3a6]">{lang === "vi" ? `Món ${kind}` : lang === "pl" ? `Kuchnia ${kind}` : lang === "fr" ? `Cuisine ${kind}` : kind.charAt(0).toUpperCase() + kind.slice(1) + (lang === "de" ? " Küche" : "")}</p>
+            <p className="mt-2 text-lg font-medium text-[#e8d3a6]">{lang === "vi" ? `Món ${kind}` : lang === "pl" ? `Kuchnia ${kind}` : lang === "fr" ? `Cuisine ${kind}` : kind.charAt(0).toUpperCase() + kind.slice(1) + (lang === "de" ? " Küche" : lang === "cs" ? " kuchyně" : "")}</p>
             <p className="mt-3 flex items-start gap-2 text-white/85">
               <MapPin className="mt-0.5 h-5 w-5 shrink-0" aria-hidden />
               {p.address ?? city}
@@ -172,7 +172,7 @@ export async function RestaurantProfile({ p, lang }: { p: Place; lang: FoodLang 
                 <dl className="mt-3 divide-y divide-ink-50 text-sm">
                   {groupHours(p.hours).map(([a, b, h]) => (
                     <div key={a} className="flex justify-between gap-4 py-2">
-                      <dt className="text-ink-700">{a === b ? DAYS[lang][a] : `${DAYS[lang][a]} – ${["fi", "pl", "fr"].includes(lang) ? DAYS[lang][b].toLowerCase() : DAYS[lang][b]}`}</dt>
+                      <dt className="text-ink-700">{a === b ? DAYS[lang][a] : `${DAYS[lang][a]} – ${["fi", "pl", "fr", "cs"].includes(lang) ? DAYS[lang][b].toLowerCase() : DAYS[lang][b]}`}</dt>
                       <dd className="shrink-0 text-right font-semibold tabular-nums text-ink-900">{h ? showHours(h) : t.closedDay}</dd>
                     </div>
                   ))}
@@ -204,6 +204,7 @@ export async function RestaurantProfile({ p, lang }: { p: Place; lang: FoodLang 
                 [
                   p.mains && [t.price, `${moneyRange(p.mains, lang, region)}`],
                   p.lunch && [p.lunch.buffet ? t.lunchBuffet : t.lunch, [p.lunch.price != null && money(p.lunch.price, lang, region), p.lunch.hours && osmHours(p.lunch.hours, lang)].filter(Boolean).join(", ") || t.yes],
+                  p.per100g != null && [t.byWeight, `${money(p.per100g, lang, region)} / 100 g`],
                   p.phone && [t.phone, p.phone],
                 ] as (false | 0 | undefined | "" | [string, string])[]
               )

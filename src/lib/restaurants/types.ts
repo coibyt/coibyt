@@ -7,7 +7,7 @@ import { regionByPath, regionOf, type Region } from "./regions";
 export type Lang = "vi" | "en" | "fi";
 export type Text3 = Record<Lang, string>;
 /** Every language of the restaurant guide; which country uses which is in regions.ts. */
-export type FoodLang = Lang | "pl" | "fr" | "de";
+export type FoodLang = Lang | "pl" | "fr" | "de" | "cs";
 export type FoodText = Record<FoodLang, string>;
 /** Written about one restaurant: only in the languages of its country. */
 export type PlaceText = Partial<FoodText>;
@@ -48,6 +48,8 @@ export interface Place {
   buffet?: boolean;
   /** Price of that buffet per person. */
   buffetPrice?: number;
+  /** Sold by weight: the price of 100 g. */
+  per100g?: number;
   groups?: { seats?: number; room?: number | boolean };
   catering?: boolean;
   takeaway?: boolean;
@@ -72,7 +74,10 @@ export interface Place {
 export type Pin = Pick<Place, "id" | "slug" | "city" | "district" | "name" | "countries" | "lat" | "lng" | "address" | "hours" | "special" | "tags" | "mains" | "checked"> & { photo?: string; town?: string; area?: string; buffet?: boolean; buffetPrice?: number; lunch?: boolean; lunchPrice?: number };
 /** A point on the map. `href`, `sub` and `label` are for places that are not restaurants (/asian-groceries), `size` for a whole town. */
 export type Dot = Pick<Pin, "id" | "slug" | "city" | "name" | "countries" | "lat" | "lng" | "address" | "town"> & { href?: string; sub?: string; label?: string; size?: number };
-export const hasBuffet = (p: Place) => !!(p.lunch?.buffet || p.allDayBuffet || p.buffet);
+/** Sushi on a belt: listed with the buffets, but only called all you can eat when the website says so. */
+export const runningSushi = (p: { tags?: string[] }) => !!p.tags?.includes("running-sushi");
+export const servesBuffet = (p: Place) => !!(p.lunch?.buffet || p.allDayBuffet || p.buffet);
+export const hasBuffet = (p: Place) => servesBuffet(p) || runningSushi(p);
 export const hasLunch = (p: Place) => !!p.lunch;
 
 export const BASE = "/asian-restaurants";

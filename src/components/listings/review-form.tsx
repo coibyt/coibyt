@@ -329,6 +329,7 @@ const FOOD_TEXT: Partial<Record<Lang, { rating: string; MONTH: string }>> = {
   fi: { rating: "Montako tähteä annat?", MONTH: "Tällä sähköpostilla on jo arvosteltu tämä ravintola tässä kuussa. Voit arvostella sen uudelleen ensi kuussa." },
   pl: { rating: "Ile gwiazdek?", MONTH: "Z tego adresu e-mail dodano już w tym miesiącu opinię o tej restauracji. Kolejną możesz dodać w przyszłym miesiącu." },
   de: { rating: "Wie viele Sterne?", MONTH: "Mit dieser E-Mail wurde das Restaurant diesen Monat schon bewertet. Nächsten Monat können Sie es wieder bewerten." },
+  cs: { rating: "Kolik hvězdiček?", MONTH: "Z tohoto e-mailu už byla restaurace tento měsíc hodnocena. Znovu ji můžete ohodnotit příští měsíc." },
   fr: { rating: "Combien d’étoiles ?", MONTH: "Cette adresse e-mail a déjà servi à donner un avis sur ce restaurant ce mois-ci. Vous pourrez en donner un autre le mois prochain." },
 };
 

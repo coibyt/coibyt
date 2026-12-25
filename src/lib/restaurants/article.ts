@@ -2,6 +2,7 @@
 // unknown is left out, so the length differs. Drawn by components/listings/salon-article.tsx.
 import type { ArticleFaq, ArticleSection } from "@/lib/listings/article";
 import { groupHours } from "./hours";
+import { articleCs } from "./article-cs";
 import { articleDe } from "./article-de";
 import { articleFr } from "./article-fr";
 import { articlePl } from "./article-pl";
@@ -25,10 +26,10 @@ export const showHours = (h: string) => h.replace(/-/g, "–").replace(/,/g, ", 
 
 export function hoursText(p: Pick<Place, "hours">, lang: FoodLang) {
   if (!p.hours) return null;
-  const closed = { vi: "nghỉ", en: "closed", fi: "suljettu", pl: "zamknięte", fr: "fermé", de: "geschlossen" }[lang];
+  const closed = { vi: "nghỉ", en: "closed", fi: "suljettu", pl: "zamknięte", fr: "fermé", de: "geschlossen", cs: "zavřeno" }[lang];
   return groupHours(p.hours)
     .map(([a, b, h]) => {
-      const day = a === 0 && b === 6 ? { vi: "mỗi ngày", en: "every day", fi: "joka päivä", pl: "codziennie", fr: "tous les jours", de: "täglich" }[lang] : a === b ? DAYS_SHORT[lang][a] : `${DAYS_SHORT[lang][a]}–${DAYS_SHORT[lang][b]}`;
+      const day = a === 0 && b === 6 ? { vi: "mỗi ngày", en: "every day", fi: "joka päivä", pl: "codziennie", fr: "tous les jours", de: "täglich", cs: "denně" }[lang] : a === b ? DAYS_SHORT[lang][a] : `${DAYS_SHORT[lang][a]}–${DAYS_SHORT[lang][b]}`;
       return `${day} ${h ? showHours(h) : closed}`;
     })
     .join("; ");
@@ -39,6 +40,7 @@ export function restaurantArticle(p: Place, lang: FoodLang, near: { place: Place
   if (lang === "pl") return articlePl(p, near);
   if (lang === "de") return articleDe(p, near);
   if (lang === "fr") return articleFr(p, near);
+  if (lang === "cs") return articleCs(p, near);
   const region = regionOf(p.id);
   const base = regionBase(region);
   const euro = (n: number, l: FoodLang) => money(n, l, region);
@@ -83,6 +85,7 @@ export function restaurantArticle(p: Place, lang: FoodLang, near: { place: Place
     [
       p.mains && (p.mains[0] === p.mains[1] ? L(`Món chính trên website có giá khoảng **${euro(p.mains[0], lang)}**.`, `Main courses on the website cost about **${euro(p.mains[0], lang)}**.`, `Pääruoat maksavat verkkosivujen mukaan noin **${euro(p.mains[0], lang)}**.`)
         : L(`Món chính trên website có giá từ **${euro(p.mains[0], lang)}** đến **${euro(p.mains[1], lang)}**.`, `Main courses on the website cost from **${euro(p.mains[0], lang)}** to **${euro(p.mains[1], lang)}**.`, `Pääruoat maksavat verkkosivujen mukaan **${euro(p.mains[0], lang)}–${euro(p.mains[1], lang)}**.`)),
+      p.per100g != null && L(`Quán tính tiền theo cân: **${euro(p.per100g, lang)}** cho 100 g.`, `Food is sold by weight: **${euro(p.per100g, lang)}** per 100 g.`, `Ruoka hinnoitellaan painon mukaan: **${euro(p.per100g, lang)}** / 100 g.`),
       dishTags.length > 0 && L(`Quán được biết đến với: ${join(dishTags, lang).toLowerCase()}.`, `Known for: ${join(dishTags, lang)}.`, `Tarjolla muun muassa: ${join(dishTags, lang).toLowerCase()}.`),
       p.dishes && L("Một số món trên thực đơn:", "Some dishes from the menu:", "Poimintoja ruokalistalta:"),
     ],

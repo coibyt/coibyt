@@ -15,9 +15,8 @@ export const homeTabs = (locale: string) => TABS[locale as keyof typeof TABS] ??
 
 /** The visitor's own country's part of the guide; null where the guide has none. With no country
  * known, the language decides: Polish means Poland, French France, German Germany,
- * and the language of a market without a part gets nothing. */
+ * Czech the Czech Republic. */
 export function restaurantRegion(country: string | null, locale: string): Region | null {
   if (country) return Object.values(REGIONS).find((r) => r.id === country) ?? null;
-  if (locale === "cs") return null;
-  return locale === "pl" ? REGIONS.PL : locale === "fr" ? REGIONS.FR : locale === "de" ? REGIONS.DE : REGIONS.FI;
+  return locale === "cs" ? REGIONS.CZ : locale === "pl" ? REGIONS.PL : locale === "fr" ? REGIONS.FR : locale === "de" ? REGIONS.DE : REGIONS.FI;
 }

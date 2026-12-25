@@ -51,6 +51,15 @@ const S = {
     neutral: null,
     lunch: { title: "Prix et horaires du midi", time: "Horaires du midi", about: "Le midi dans les restaurants asiatiques", text: "Les formules du midi sont en général servies en semaine et coûtent moins cher que la carte du soir. Les plats changent souvent, alors regardez le site du restaurant ou appelez avant de venir.", range: (n: number, a: string, b: string, m: string) => `${n} restaurants publient le prix de leur formule du midi, de ${a} à ${b}. Le prix médian est de ${m}.` },
   },
+  cs: {
+    title: "Ceny a časy bufetů", place: "Restaurace", town: "Město", price: "Cena", time: "Čas", allDay: "I mimo dobu oběda", ask: "Zeptejte se v restauraci",
+    about: "Jak funguje all you can eat?",
+    text: "Zaplatíte jednu cenu a nabíráte si sami, nebo si k stolu objednáváte, kolik chcete. U running sushi si berete talířky z pásu. Některé restaurace omezují dobu a účtují si jídlo, které zbude na talíři, proto se před návštěvou podívejte na web podniku nebo zavolejte.",
+    range: (n: number, a: string, b: string, m: string) => `Počet restaurací, které uvádějí cenu bufetu: ${n}. Ceny od ${a} do ${b}, prostřední cena je ${m}.`,
+    note: (d: string) => `Ceny a časy jsou z webů restaurací (${d}) a mohly se změnit. „Zeptejte se v restauraci“ znamená, že je podnik neuvádí.`,
+    neutral: null,
+    lunch: { title: "Ceny a časy poledního menu", time: "Čas poledního menu", about: "Polední menu v asijských restauracích", text: "Polední menu bývá v pracovní dny a stojí méně než jídla večer. Nabídka se často mění každý den nebo týden, proto se před návštěvou podívejte na web podniku nebo zavolejte.", range: (n: number, a: string, b: string, m: string) => `Počet restaurací, které uvádějí cenu poledního menu: ${n}. Ceny od ${a} do ${b}, prostřední cena je ${m}.` },
+  },
   de: {
     title: "Buffetpreise und Zeiten", place: "Restaurant", town: "Stadt", price: "Preis", time: "Buffetzeiten", allDay: "Auch außerhalb der Mittagszeit", ask: "Im Restaurant fragen",
     about: "Wie funktioniert All you can eat?",

@@ -24,6 +24,10 @@ export function finnishHoliday(iso: string) {
 export const polishHoliday = (iso: string) =>
   fixed(iso, ["01-01", "01-06", "05-01", "05-03", "08-15", "11-01", "11-11", "12-24", "12-25", "12-26"]) || [0, 1, 49, 60].includes(fromEaster(iso));
 
+/** The Czech Republic, with Easter Sunday, when many places close too. */
+export const czechHoliday = (iso: string) =>
+  fixed(iso, ["01-01", "05-01", "05-08", "07-05", "07-06", "09-28", "10-28", "11-17", "12-24", "12-25", "12-26"]) || [-2, 0, 1].includes(fromEaster(iso));
+
 /** Alsace and Moselle (Strasbourg, and the towns of départements 57, 67 and 68) also keep Good Friday and 26 December. */
 const ALSACE_MOSELLE = new Set(["strasbourg", "d57", "d67", "d68"]);
 export const frenchHoliday = (iso: string, area?: string) =>

@@ -4,12 +4,13 @@
 // To add a country: an entry here (and its language in FoodLang, types.ts; TypeScript then lists
 // every text that is missing), its holidays, and src/content/restaurants/<code>/<city>.json with
 // ids "<code>-<slug>-<city>" (small towns: towns.ts). The rest (pages, map, sitemap, llms.txt, forms) follows by itself.
+import { CZ_CITIES } from "./czechia";
 import { FR_CITIES } from "./france";
 import { DE_CITIES } from "./germany";
-import { finnishHoliday, frenchHoliday, germanHoliday, polishHoliday } from "./holidays";
+import { czechHoliday, finnishHoliday, frenchHoliday, germanHoliday, polishHoliday } from "./holidays";
 import type { FoodLang } from "./types";
 
-export type RegionId = "FI" | "PL" | "FR" | "DE";
+export type RegionId = "FI" | "PL" | "FR" | "DE" | "CZ";
 
 export interface City {
   name: string;
@@ -60,12 +61,12 @@ const FI_CITIES: Record<string, City> = Object.fromEntries(
 export const REGIONS: Record<RegionId, Region> = {
   FI: {
     id: "FI", path: "", prefix: "", langs: ["fi", "en", "vi"], currency: "EUR", timeZone: "Europe/Helsinki", holiday: finnishHoliday, postcode: /\b\d{5}\b/,
-    name: { vi: "Phần Lan", en: "Finland", fi: "Suomi", pl: "Finlandia", fr: "Finlande", de: "Finnland" }, in: { vi: "ở Phần Lan", en: "in Finland", fi: "Suomessa", pl: "w Finlandii", fr: "en Finlande", de: "in Finnland" },
+    name: { vi: "Phần Lan", en: "Finland", fi: "Suomi", pl: "Finlandia", fr: "Finlande", de: "Finnland", cs: "Finsko" }, in: { vi: "ở Phần Lan", en: "in Finland", fi: "Suomessa", pl: "w Finlandii", fr: "en Finlande", de: "in Finnland", cs: "ve Finsku" },
     cities: FI_CITIES, cityFiles: false, lunch: false, index: "any", day: "2026-12-24", center: [62.5, 25.5],
   },
   PL: {
     id: "PL", path: "poland", prefix: "pl-", langs: ["pl", "en", "vi", "fi"], currency: "PLN", timeZone: "Europe/Warsaw", holiday: polishHoliday, postcode: /\b\d{2}-\d{3}\b/,
-    name: { vi: "Ba Lan", en: "Poland", fi: "Puola", pl: "Polska", fr: "Pologne", de: "Polen" }, in: { vi: "ở Ba Lan", en: "in Poland", fi: "Puolassa", pl: "w Polsce", fr: "en Pologne", de: "in Polen" },
+    name: { vi: "Ba Lan", en: "Poland", fi: "Puola", pl: "Polska", fr: "Pologne", de: "Polen", cs: "Polsko" }, in: { vi: "ở Ba Lan", en: "in Poland", fi: "Puolassa", pl: "w Polsce", fr: "en Pologne", de: "in Polen", cs: "v Polsku" },
     cities: {
       warszawa: { name: "Warszawa", names: { en: "Warsaw", fi: "Varsova" }, in: { pl: "w Warszawie", fi: "Varsovassa" } },
       wroclaw: { name: "Wrocław", in: { pl: "we Wrocławiu", fi: "Wrocławissa" } },
@@ -80,13 +81,18 @@ export const REGIONS: Record<RegionId, Region> = {
   },
   FR: {
     id: "FR", path: "france", prefix: "fr-", langs: ["fr", "en", "vi"], currency: "EUR", timeZone: "Europe/Paris", holiday: frenchHoliday, postcode: /\b\d{5}\b/,
-    name: { vi: "Pháp", en: "France", fi: "Ranska", pl: "Francja", fr: "France", de: "Frankreich" }, in: { vi: "ở Pháp", en: "in France", fi: "Ranskassa", pl: "we Francji", fr: "en France", de: "in Frankreich" },
+    name: { vi: "Pháp", en: "France", fi: "Ranska", pl: "Francja", fr: "France", de: "Frankreich", cs: "Francie" }, in: { vi: "ở Pháp", en: "in France", fi: "Ranskassa", pl: "we Francji", fr: "en France", de: "in Frankreich", cs: "ve Francii" },
     cities: FR_CITIES, cityFiles: true, lunch: false, index: "read", day: "2026-12-24", center: [46.6, 2.4],
   },
   DE: {
     id: "DE", path: "germany", prefix: "de-", langs: ["de", "en", "vi"], currency: "EUR", timeZone: "Europe/Berlin", holiday: germanHoliday, postcode: /\b\d{5}\b/,
-    name: { vi: "Đức", en: "Germany", fi: "Saksa", pl: "Niemcy", fr: "Allemagne", de: "Deutschland" }, in: { vi: "ở Đức", en: "in Germany", fi: "Saksassa", pl: "w Niemczech", fr: "en Allemagne", de: "in Deutschland" },
+    name: { vi: "Đức", en: "Germany", fi: "Saksa", pl: "Niemcy", fr: "Allemagne", de: "Deutschland", cs: "Německo" }, in: { vi: "ở Đức", en: "in Germany", fi: "Saksassa", pl: "w Niemczech", fr: "en Allemagne", de: "in Deutschland", cs: "v Německu" },
     cities: DE_CITIES, cityFiles: true, lunch: true, index: "read", day: "2026-12-24", center: [51.2, 10.4],
+  },
+  CZ: {
+    id: "CZ", path: "czechia", prefix: "cz-", langs: ["cs", "en", "vi"], currency: "CZK", timeZone: "Europe/Prague", holiday: czechHoliday, postcode: /\b\d{3} \d{2}\b/,
+    name: { vi: "Séc", en: "Czech Republic", fi: "Tšekki", pl: "Czechy", fr: "Tchéquie", de: "Tschechien", cs: "Česko" }, in: { vi: "ở Séc", en: "in the Czech Republic", fi: "Tšekissä", pl: "w Czechach", fr: "en Tchéquie", de: "in Tschechien", cs: "v Česku" },
+    cities: CZ_CITIES, cityFiles: true, lunch: true, index: "contact", day: "2026-12-24", center: [49.8, 15.5],
   },
 };
 export const REGION_LIST = Object.values(REGIONS);
