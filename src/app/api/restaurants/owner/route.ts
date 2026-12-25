@@ -8,6 +8,9 @@ import { findPlace } from "@/lib/restaurants/data";
 import { placePath } from "@/lib/restaurants/types";
 import { findFlea } from "@/lib/flea/data";
 import { fleaName, fleaPath } from "@/lib/flea/types";
+import { findImport } from "@/lib/imports/data";
+import { importName } from "@/lib/imports/names";
+import { importPath } from "@/lib/imports/types";
 import { findStore } from "@/lib/groceries/data";
 import { storeName, storePath } from "@/lib/groceries/types";
 import { SITE } from "@/lib/seo";
@@ -41,6 +44,10 @@ async function subject(id: string) {
   if (id.startsWith("flea:")) {
     const s = await findFlea(id.slice(5));
     return s && { name: fleaName(s), path: fleaPath(s), who: "Chủ chợ đồ cũ", eyebrow: "Chợ đồ cũ, đồ giảm giá", badge: "🛍️" };
+  }
+  if (id.startsWith("import:")) {
+    const s = await findImport(id.slice(7));
+    return s && { name: importName(s), path: importPath(s), who: "Quản lý cửa hàng", eyebrow: "Siêu thị hàng nhập khẩu ở Việt Nam", badge: "🛒" };
   }
   const p = await findPlace(id);
   return p && { name: p.name, path: placePath(p), who: "Chủ quán", eyebrow: "Nhà hàng châu Á", badge: "🍜" };

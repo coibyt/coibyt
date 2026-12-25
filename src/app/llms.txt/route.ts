@@ -16,6 +16,10 @@ import { groceryTitle, listPath } from "@/lib/groceries/titles";
 import { SHOP_BASE } from "@/lib/groceries/types";
 import { FLEA_MIN_CITY, loadFleas } from "@/lib/flea/data";
 import { FLEA_BASE } from "@/lib/flea/types";
+import { loadImports } from "@/lib/imports/data";
+import { CHAINS, CITIES } from "@/lib/imports/names";
+import { IMPORTS } from "@/lib/imports/strings";
+import { IMPORT_BASE } from "@/lib/imports/types";
 import { wikiLlmsLines } from "@/lib/wiki/sitemap";
 
 // Lists the live salons, so it is built per request (and cached for an hour).
@@ -47,6 +51,7 @@ export async function GET() {
   const food = await loadPlaces();
   const shops = await loadStores();
   const fleas = await loadFleas();
+  const imports = await loadImports();
   // Every other country of the restaurant guide.
   const abroad = (
     await Promise.all(
@@ -113,6 +118,10 @@ export async function GET() {
     "## Flea markets and second-hand shops in Finland",
     `- [Flea markets and second-hand shops in Finland](${SITE}/en${FLEA_BASE}): ${fleas.length} self-service flea markets, charity shops, reuse centres, second-hand clothes shops and outlets with address, opening hours, what they sell, and student discounts and table prices where a source says so. Data from OpenStreetMap and the shops' own pages; each page says when it was checked`,
     ...count(fleas.map((p) => p.city)).filter(([, n]) => n >= FLEA_MIN_CITY).map(([c, n]) => `- [Flea markets and second-hand shops in ${cityName(c)}](${SITE}/en${FLEA_BASE}/${c}): ${n}`),
+    "",
+    "## Imported goods stores in Vietnam",
+    `- [${IMPORTS.en.title}](${SITE}/en${IMPORT_BASE}): ${imports.length} stores of ${Object.values(CHAINS).map((c) => c.name).join(", ")} with address, opening hours, countries of origin and what they sell where the chain says so, and how to read the Vietnamese supplementary label (Decree 37/2026/NĐ-CP). Data from the chains' own sites. VaraaAi does not verify that goods are genuine`,
+    ...Object.entries(CITIES).map(([c, { in: where }]) => `- [${IMPORTS.en.cityTitle(where.en)}](${SITE}/en${IMPORT_BASE}/${c}): ${imports.filter((p) => p.city === c).length}`),
     "",
     "## For salon owners",
     `- [VaraaAi for salons](${SITE}/en/business): every feature, how to start, and frequently asked questions`,

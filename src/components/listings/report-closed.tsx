@@ -129,7 +129,7 @@ const SHOP_TEXT: typeof FOOD_TEXT = {
 /** Asks the visitor to confirm, with an optional photo. A report hides nothing
  * by itself: it goes to /admin/listing-reports. */
 export function ReportClosed({ id, name, lang }: { id: string; name: string; lang: "vi" | "en" | "fi" | "de" | "pl" | "cs" | "fr" }) {
-  const t = { ...TEXT[lang], ...(id.startsWith("food:") ? FOOD_TEXT[lang] : /^(shop|flea):/.test(id) ? SHOP_TEXT[lang] : {}) };
+  const t = { ...TEXT[lang], ...(id.startsWith("food:") ? FOOD_TEXT[lang] : /^(shop|flea|import):/.test(id) ? SHOP_TEXT[lang] : {}) };
   const dialog = useRef<HTMLDialogElement>(null);
   const [photo, setPhoto] = useState<{ blob: Blob; url: string } | null>(null);
   const [busy, setBusy] = useState(false);

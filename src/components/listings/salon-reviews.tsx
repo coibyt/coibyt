@@ -239,7 +239,7 @@ const SHOP_TEXT: typeof FOOD_TEXT = {
 
 /** Reviews of a directory salon or a website template. Loaded in the browser, so the page itself stays cached. */
 export function SalonReviews({ id, name, lang }: { id: string; name: string; lang: Lang }) {
-  const t = id.startsWith("tpl:") ? { ...TEXT[lang], ...TEMPLATE_TEXT[lang] } : id.startsWith("food:") ? { ...TEXT[lang], ...FOOD_TEXT[lang] } : /^(shop|flea):/.test(id) ? { ...TEXT[lang], ...SHOP_TEXT[lang] } : TEXT[lang];
+  const t = id.startsWith("tpl:") ? { ...TEXT[lang], ...TEMPLATE_TEXT[lang] } : id.startsWith("food:") ? { ...TEXT[lang], ...FOOD_TEXT[lang] } : /^(shop|flea|import):/.test(id) ? { ...TEXT[lang], ...SHOP_TEXT[lang] } : TEXT[lang];
   const dialog = useRef<HTMLDialogElement>(null);
   const [posts, setPosts] = useState<Post[]>([]);
   const [writing, setWriting] = useState(false);

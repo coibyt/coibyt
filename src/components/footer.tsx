@@ -16,6 +16,8 @@ import { academyNavLabel, academyOwnerNavLabel } from "@/lib/academy/strings";
 import { wikiStrings } from "@/lib/wiki/strings";
 import { FLEA } from "@/lib/flea/strings";
 import { FLEA_BASE } from "@/lib/flea/types";
+import { IMPORTS } from "@/lib/imports/strings";
+import { IMPORT_BASE, importLang } from "@/lib/imports/types";
 import { restaurantRegion } from "@/lib/home-restaurants";
 import { REGIONS, foodLangIn } from "@/lib/restaurants/regions";
 import { listTitle } from "@/lib/restaurants/titles";
@@ -141,6 +143,8 @@ export async function Footer() {
             ...(["vi", "en"].includes(locale) ? [{ href: VN_BASE, label: vnWords(foodLang(locale)).nav }] : []),
             { href: SHOP_BASE, label: shopNav(foodLang(locale)) },
             { href: FLEA_BASE, label: FLEA[foodLang(locale)].nav },
+            // Written in Vietnamese and English only.
+            { href: IMPORT_BASE, label: locale === "vi" || locale === "en" ? IMPORTS[importLang(locale)].nav : "" },
             { href: "/academy", label: academyNavLabel(locale) },
             { href: "/wiki", label: wikiStrings(locale).nav },
           ].filter((l) => l.label)}

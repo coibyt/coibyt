@@ -8,6 +8,8 @@ import { directoryTwinSeo } from "@/lib/listings";
 import { categoryName } from "@/lib/category-names";
 import { FLEA } from "@/lib/flea/strings";
 import { FLEA_BASE } from "@/lib/flea/types";
+import { IMPORTS } from "@/lib/imports/strings";
+import { IMPORT_BASE, importLang } from "@/lib/imports/types";
 import { REGION_LIST, foodLangIn } from "@/lib/restaurants/regions";
 import { listTitle } from "@/lib/restaurants/titles";
 import { foodLang, regionBase } from "@/lib/restaurants/types";
@@ -190,6 +192,13 @@ export default async function SitemapPage({ params }: { params: Promise<{ locale
                 {FLEA[foodLang(locale)].nav}
               </Link>
             </li>
+            {(locale === "vi" || locale === "en") && (
+              <li>
+                <Link href={IMPORT_BASE} className={linkClass}>
+                  {IMPORTS[importLang(locale)].nav}
+                </Link>
+              </li>
+            )}
             <li className="pt-2 text-xs font-semibold uppercase tracking-wider text-ink-400">{S.byService}</li>
             {sortedCategories.map((c) => (
               <li key={c.slug}>

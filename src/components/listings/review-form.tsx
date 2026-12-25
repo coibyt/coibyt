@@ -346,7 +346,7 @@ const SHOP_TEXT: typeof FOOD_TEXT = {
 /** A new review of a salon (or a website template) or, with parentId, a comment under a review or another comment. */
 export function ReviewForm({ listingId, parentId, lang, onSent }: { listingId: string; parentId?: string; lang: Lang; onSent: () => void }) {
   const base = TEXT[lang];
-  const tpl = listingId.startsWith("tpl:") ? TEMPLATE_TEXT[lang] : listingId.startsWith("food:") ? FOOD_TEXT[lang] : /^(shop|flea):/.test(listingId) ? SHOP_TEXT[lang] : null;
+  const tpl = listingId.startsWith("tpl:") ? TEMPLATE_TEXT[lang] : listingId.startsWith("food:") ? FOOD_TEXT[lang] : /^(shop|flea|import):/.test(listingId) ? SHOP_TEXT[lang] : null;
   const t = tpl ? { ...base, rating: tpl.rating, errors: { ...base.errors, MONTH: tpl.MONTH } } : base;
   const text = useRef<HTMLTextAreaElement>(null);
   const form = useRef<HTMLFormElement>(null);

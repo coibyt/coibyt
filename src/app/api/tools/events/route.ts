@@ -3,6 +3,7 @@ import { prisma } from "@/lib/prisma";
 import { clientIp, rateLimit } from "@/lib/rate-limit";
 import { isFoodId } from "@/lib/restaurants/data";
 import { isFleaId } from "@/lib/flea/data";
+import { isImportId } from "@/lib/imports/data";
 import { isShopId } from "@/lib/groceries/data";
 import { LISTING_IDS, MARKETS, VARAAAI_SLUGS, places, serviceSlugs } from "@/lib/listings";
 
@@ -35,6 +36,9 @@ async function listingEventOk(event: string) {
   // A place of the second-hand guide: "out:flea-<id>".
   const flea = /^(?:out|gmaps|fb|ig|tel):(flea-[a-z0-9-]{2,100})$/.exec(event);
   if (flea && (await isFleaId(flea[1], "flea-"))) return true;
+  // A store with imported goods in Vietnam: "out:import-<id>".
+  const imported = /^(?:out|gmaps|tel):(import-[a-z0-9-]{2,100})$/.exec(event);
+  if (imported && (await isImportId(imported[1], "import-"))) return true;
   const m = /^(out|claim|book|map|gmaps|profile|newtab|zalo|wa|fb|fbshow|tt|ig|tab|closed|view|tel):([a-z0-9-]{2,80})$/.exec(event);
   if (!m) return false;
   if (m[1] === "map" && DIRECTORY_PAGES.has(m[2])) return true; // a directory page's map

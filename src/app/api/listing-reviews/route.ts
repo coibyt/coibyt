@@ -6,6 +6,7 @@ import { clientIp, rateLimit } from "@/lib/rate-limit";
 import { LISTING_IDS } from "@/lib/listings";
 import { isFoodId } from "@/lib/restaurants/data";
 import { isFleaId } from "@/lib/flea/data";
+import { isImportId } from "@/lib/imports/data";
 import { isShopId } from "@/lib/groceries/data";
 import { listLibraryWebsites } from "@/lib/website-library";
 import { MAX_REVIEW_PHOTOS, REVIEW_STICKERS } from "@/lib/listings/review-stickers";
@@ -21,6 +22,8 @@ async function reviewable(id: string) {
   if (id.startsWith("food:")) return isFoodId(id);
   if (id.startsWith("shop:")) return isShopId(id);
   if (id.startsWith("flea:")) return isFleaId(id);
+  // A store with imported goods in Vietnam (/imported-goods/vietnam)
+  if (id.startsWith("import:")) return isImportId(id);
   if (!id.startsWith("tpl:")) return false;
   const slug = id.slice(4);
   return (await listLibraryWebsites().catch(() => [])).some((t) => t.slug === slug);
