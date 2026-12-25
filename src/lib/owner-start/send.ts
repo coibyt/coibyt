@@ -1,9 +1,9 @@
 import { prisma } from "@/lib/prisma";
 import { sendMail } from "@/lib/mailer";
-import { profileChecklist } from "@/lib/profile-completeness";
-import { START_DAYS } from "@/lib/owner-start/lessons";
 import { ownerStartEmail } from "@/lib/owner-start/mail";
 import { ensureOwnerStart } from "@/lib/owner-start/setup";
+import { salonState } from "@/lib/owner-start/state";
+import { topicsLeft } from "@/lib/owner-start/topics";
 
 const HOUR = 60 * 60 * 1000;
 
@@ -15,21 +15,35 @@ function local(at: Date, timeZone: string) {
   return { day: `${parts.year}-${parts.month}-${parts.day}`, hour: Number(parts.hour) };
 }
 
-/** One how-to video a day to owners who registered lately, between 9 and 18 in
- * their salon's time zone, starting the day after the salon went live. Run by
- * the reminders cron as often as it likes: each email is claimed first, so two
+/** Owners from before these emails join too. New ones get their row at sign-up
+ * (record.ts, with their source), so only salons over an hour old are added here. */
+async function addOlderOwners(now: Date) {
+  const owners = await prisma.user.findMany({
+    where: { isGuest: false, ownerStart: null, businesses: { some: { status: "APPROVED", isDemo: false, createdAt: { lt: new Date(now.getTime() - HOUR) } } } },
+    select: { id: true },
+    take: 500,
+  });
+  if (owners.length) await prisma.ownerStart.createMany({ data: owners.map((o) => ({ userId: o.id, via: "earlier", source: "unknown" })), skipDuplicates: true });
+}
+
+/** Owners with nothing left to hear about, until their next day: saves asking on every run. */
+const quiet = new Map<string, string>();
+
+/** One email a day to each salon owner, between 9 and 18 in their salon's time
+ * zone, starting the day after the salon went live: what the profile still
+ * misses first, then the features they don't use yet (topics.ts). Run by the
+ * reminders cron as often as it likes: each email is claimed first, so two
  * runs at once never send it twice. */
 export async function sendOwnerStartEmails(now: Date, max = 40) {
   if (!(await ensureOwnerStart())) return 0;
+  await addOlderOwners(now);
   const due = await prisma.ownerStart.findMany({
     where: {
       stoppedAt: null,
-      emailsSent: { lt: START_DAYS },
       OR: [{ lastSentAt: null }, { lastSentAt: { lt: new Date(now.getTime() - 12 * HOUR) } }],
       user: { marketingOptOut: false, isGuest: false, businesses: { some: { status: "APPROVED", isDemo: false } } },
     },
     orderBy: { createdAt: "asc" },
-    take: 500,
     select: {
       userId: true,
       emailsSent: true,
@@ -39,7 +53,8 @@ export async function sendOwnerStartEmails(now: Date, max = 40) {
           name: true,
           email: true,
           locale: true,
-          businesses: { where: { status: "APPROVED", isDemo: false }, orderBy: { createdAt: "asc" }, take: 1, select: { id: true, timezone: true, approvedAt: true, createdAt: true } },
+          ownerStartMails: { select: { topic: true } },
+          businesses: { where: { status: "APPROVED", isDemo: false }, orderBy: { createdAt: "asc" }, take: 1, select: { id: true, name: true, timezone: true, approvedAt: true, createdAt: true } },
         },
       },
     },
@@ -50,22 +65,35 @@ export async function sendOwnerStartEmails(now: Date, max = 40) {
     const salon = row.user.businesses[0];
     if (!salon) continue;
     const here = local(now, salon.timezone);
-    if (here.hour < 9 || here.hour >= 18) continue;
+    if (here.hour < 9 || here.hour >= 18 || quiet.get(row.userId) === here.day) continue;
     if (local(row.lastSentAt ?? salon.approvedAt ?? salon.createdAt, salon.timezone).day >= here.day) continue;
-    const claimed = await prisma.ownerStart.updateMany({
-      where: { userId: row.userId, emailsSent: row.emailsSent, stoppedAt: null },
-      data: { emailsSent: { increment: 1 }, lastSentAt: now },
-    });
-    if (claimed.count === 0) continue;
+    let topic: string | undefined;
     try {
-      const mail = ownerStartEmail({ userId: row.userId, name: row.user.name, locale: row.user.locale, day: row.emailsSent + 1, profile: await profileChecklist(salon.id) });
-      if (!mail) continue;
-      await sendMail({ to: row.user.email, ...mail });
-      sent++;
+      const state = await salonState(salon.id);
+      const left = topicsLeft(state, new Set(row.user.ownerStartMails.map((m) => m.topic)));
+      topic = left[0];
+      const mail = topic && ownerStartEmail({ userId: row.userId, name: row.user.name, locale: row.user.locale, salon: salon.name, topic, state, last: left.length === 1 });
+      if (!topic || !mail) {
+        quiet.set(row.userId, here.day);
+        continue;
+      }
+      const claimed = await prisma.ownerStart.updateMany({
+        where: { userId: row.userId, emailsSent: row.emailsSent, stoppedAt: null },
+        data: { emailsSent: { increment: 1 }, lastSentAt: now },
+      });
+      if (claimed.count === 0) continue;
+      await prisma.ownerStartMail.create({ data: { userId: row.userId, topic, sentAt: now } });
+      try {
+        await sendMail({ to: row.user.email, ...mail });
+        sent++;
+      } catch (err) {
+        // The same topic again tomorrow (lastSentAt stays, so a broken address is not tried all day).
+        await prisma.ownerStartMail.deleteMany({ where: { userId: row.userId, topic } });
+        await prisma.ownerStart.updateMany({ where: { userId: row.userId }, data: { emailsSent: row.emailsSent } });
+        throw err;
+      }
     } catch (err) {
-      // Same video again tomorrow (lastSentAt stays, so a broken address is not tried all day).
-      console.error("[owner-start] email", row.userId, err);
-      await prisma.ownerStart.updateMany({ where: { userId: row.userId }, data: { emailsSent: row.emailsSent } });
+      console.error("[owner-start] email", row.userId, topic, err);
     }
   }
   return sent;

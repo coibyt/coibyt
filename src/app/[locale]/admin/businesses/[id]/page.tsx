@@ -7,9 +7,10 @@ import { adminDateTime, adminDay, daysAgo } from "@/lib/admin-dates";
 import { adminOnly } from "@/lib/admin-only";
 import { STATUS_COLORS, STATUS_NAMES } from "@/lib/business-status";
 import { formatMoney } from "@/lib/money";
-import { START_DAYS } from "@/lib/owner-start/lessons";
 import { ensureOwnerStart } from "@/lib/owner-start/setup";
 import { VIA_NAMES, guessedSource, sourceName } from "@/lib/owner-start/source";
+import { salonState } from "@/lib/owner-start/state";
+import { topicName, topicsLeft } from "@/lib/owner-start/topics";
 import { prisma } from "@/lib/prisma";
 import { profileChecklist } from "@/lib/profile-completeness";
 import { settingsStrings } from "@/lib/settings-strings";
@@ -110,6 +111,19 @@ export default async function AdminBusinessPage({ params }: { params: Promise<{ 
     guessedSource(b.createdAt),
   ]);
 
+  // The daily how-to emails follow the owner's first salon (src/lib/owner-start/send.ts).
+  const mails = start ? await prisma.ownerStartMail.findMany({ where: { userId: b.ownerId }, orderBy: { sentAt: "desc" } }) : [];
+  const mailSalon = await prisma.business.findFirst({ where: { ownerId: b.ownerId, status: "APPROVED", isDemo: false }, orderBy: { createdAt: "asc" }, select: { id: true } });
+  const coming = mailSalon ? topicsLeft(await salonState(mailSalon.id), new Set(mails.map((m) => m.topic))) : [];
+  const mailStatus = start?.stoppedAt
+    ? `Chủ salon đã dừng ngày ${adminDay(start.stoppedAt)}`
+    : b.owner.marketingOptOut
+      ? "Không gửi, chủ salon đã từ chối email"
+      : !mailSalon
+        ? "Chưa gửi, chờ salon hoạt động"
+        : coming.length
+          ? "Đang gửi, mỗi ngày một email"
+          : "Đã gửi hết";
   const labels = settingsStrings("vi").checklist;
   const total = byStatus.reduce((n, s) => n + s._count, 0);
   const online = bySource.find((s) => s.source === "WEBSITE")?._count ?? 0;
@@ -322,23 +336,34 @@ export default async function AdminBusinessPage({ params }: { params: Promise<{ 
       </Card>
 
       <div className="grid gap-5 lg:grid-cols-2">
-        <Card title="Video hướng dẫn">
+        <Card title="Email và video hướng dẫn" note="Phần còn thiếu trước, rồi mỗi ngày một chức năng tiệm chưa dùng.">
           <Rows
             items={[
-              [
-                "Email hằng ngày",
-                !start
-                  ? "Không nhận (đăng ký trước 25/12/2026)"
-                  : `Đã gửi ${start.emailsSent}/${START_DAYS}${start.stoppedAt ? `, chủ salon đã dừng ngày ${adminDay(start.stoppedAt)}` : b.owner.marketingOptOut ? ", không gửi vì đã từ chối email" : ""}`,
-              ],
+              ["Email hằng ngày", mailStatus],
+              ["Đã gửi", mails.length],
+              ["Sắp tới", coming.length ? `${topicName(coming[0])}${coming.length > 1 ? ` (còn ${coming.length} email)` : ""}` : "—"],
               ["Gửi lần cuối", adminDateTime(start?.lastSentAt)],
               ["Video đã mở trên web", watched.length],
               ["Xem hết", watched.filter((v) => v.completed).length],
               ["Tổng thời gian xem", `${Math.round(learner.reduce((n, l) => n + l.seconds, 0) / 60)} phút`],
             ]}
           />
+          {mails.length > 0 && (
+            <>
+              <h3 className="mt-5 text-sm font-bold text-ink-900">Email đã gửi</h3>
+              <ul className="mt-2 max-h-64 space-y-1.5 overflow-y-auto text-sm text-ink-700">
+                {mails.map((m) => (
+                  <li key={m.topic} className="flex justify-between gap-3">
+                    <span className="min-w-0 break-words">{topicName(m.topic)}</span>
+                    <span className="shrink-0 text-ink-400">{adminDay(m.sentAt)}</span>
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
+          {watched.length > 0 && <h3 className="mt-5 text-sm font-bold text-ink-900">Video đã xem</h3>}
           {watched.length > 0 && (
-            <ul className="mt-4 space-y-1.5 text-sm text-ink-700">
+            <ul className="mt-2 space-y-1.5 text-sm text-ink-700">
               {watched.slice(0, 8).map((v) => (
                 <li key={`${v.slug}${+v.lastAt}`} className="flex justify-between gap-3">
                   <span className="min-w-0 break-words">{findLesson(v.slug)?.title.vi ?? v.slug}</span>

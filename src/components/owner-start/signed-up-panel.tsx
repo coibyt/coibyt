@@ -20,7 +20,7 @@ export function SignedUpVideos({ locale, daily }: { locale: string; daily: boole
       {daily && (
         <p className="mt-4 flex gap-2.5 text-sm leading-relaxed text-ink-500">
           <Mail className="mt-0.5 h-4 w-4 shrink-0 text-[#b08a3e]" />
-          {S.daily(START_DAYS)}
+          {S.daily}
         </p>
       )}
     </section>

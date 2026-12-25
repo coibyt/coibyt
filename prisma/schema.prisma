@@ -122,6 +122,7 @@ model User {
   academyReviews      AcademyReview[]
   academyFollows      AcademyFollow[]
   ownerStart          OwnerStart?
+  ownerStartMails     OwnerStartMail[]
 
   @@index([role])
 }
@@ -3923,4 +3924,14 @@ model OwnerStart {
   createdAt  DateTime  @default(now())
 
   @@index([stoppedAt, emailsSent])
+}
+
+/// Which topic of the daily owner emails went out (src/lib/owner-start/topics.ts): each one once.
+model OwnerStartMail {
+  userId String
+  user   User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  topic  String   @db.VarChar(40)
+  sentAt DateTime @default(now())
+
+  @@id([userId, topic])
 }

@@ -263,7 +263,7 @@ export async function GET(req: Request) {
     return 0;
   });
 
-  // New salon owners: today's how-to video (src/lib/owner-start).
+  // Salon owners: today's how-to email (src/lib/owner-start).
   const ownerStart = await sendOwnerStartEmails(now).catch((err) => {
     console.error("[cron] sendOwnerStartEmails", err);
     return 0;

@@ -69,7 +69,7 @@ export default async function OwnerStartPage({ params, searchParams }: { params:
         {salon && daily && (
           <p className="mt-8 flex gap-3 rounded-2xl border border-[#e8d3a6] bg-white p-4 text-sm leading-relaxed text-ink-700">
             <Mail className="mt-0.5 h-5 w-5 shrink-0 text-[#b08a3e]" />
-            {S.daily(START_DAYS)}
+            {S.daily}
           </p>
         )}
         {weeks.map((lessons, i) => (
