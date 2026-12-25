@@ -8,10 +8,10 @@ export const dynamic = "force-static";
 export const generateStaticParams = () => [];
 
 const scopeOf = (part: string, region: Region): Scope | null =>
-  isCity(part, region) ? { city: part } : Object.hasOwn(COUNTRIES, part) ? { country: part } : part === "buffet" ? { buffet: true } : part === "lunch" && region.lunch ? { lunch: true } : null;
+  isCity(part, region) ? { city: part } : Object.hasOwn(COUNTRIES, part) ? { country: part } : part === "buffet" ? { buffet: true } : part === "lunch" && region.lunch ? { lunch: true } : part === "halal" && region.halal ? { halal: true } : null;
 
 /** Public: what the list and the map need (Finland: …/pins).
- *   …/pins/<country>[/<city | kitchen | buffet | lunch>]   the restaurants
+ *   …/pins/<country>[/<city | kitchen | buffet | lunch | halal>]   the restaurants
  *   …/pins/<country>/near/<lat>,<lng>                      those around a point, in steps of half a degree
  *   …/pins/<country>/cities                                [slug, name, restaurants, lat, lng] of every city */
 export async function GET(_: Request, { params }: { params: Promise<{ region: string; city?: string[] }> }) {

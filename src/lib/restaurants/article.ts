@@ -12,6 +12,8 @@ import { regionOf } from "./regions";
 import { DAYS, DAYS_SHORT } from "./strings";
 import { distance, hasBuffet, money, placePath, regionBase, type FoodLang, type Place } from "./types";
 
+import { vnWords } from "./vietnam-texts";
+
 /** The same place always gets the same wording. */
 export function pick<T>(id: string, salt: string, variants: T[]): T {
   let h = 7;
@@ -51,7 +53,8 @@ export function restaurantArticle(p: Place, lang: FoodLang, near: { place: Place
   const city = cityName(p.city, region, lang);
   const at = inCity(p.city, lang, region);
   const c0 = p.countries[0];
-  const cityLink = `[${L(`nhà hàng châu Á ở ${city}`, `Asian restaurants in ${city}`, `aasialaiset ravintolat ${at}`)}](${base}/${p.city})`;
+  const vn = region.id === "VN";
+  const cityLink = `[${L(`nhà hàng ${vn ? "món nước ngoài" : "châu Á"} ở ${city}`, `${vn ? "international" : "Asian"} restaurants in ${city}`, `aasialaiset ravintolat ${at}`)}](${base}/${p.city})`;
   const countryLink = `[${L(`nhà hàng ${COUNTRIES[c0].adj.vi} ${inRegion}`, `${COUNTRIES[c0].adj.en} restaurants ${inRegion}`, `${COUNTRIES[c0].adj.fi} ruoka ${inRegion}`)}](${base}/${c0})`;
   const sections: ArticleSection[] = [];
   const add = (id: string, title: string, paragraphs: (string | false | null | undefined)[], list?: string[]) => {
@@ -104,9 +107,10 @@ export function restaurantArticle(p: Place, lang: FoodLang, near: { place: Place
   const l = p.lunch;
   if (l || p.allDayBuffet || p.buffet) {
     const lunch = l?.buffet ? L("buffet trưa", "a lunch buffet", "lounasbuffet") : L("suất ăn trưa", "lunch", "lounas");
-    add("bua-trua", region.id === "FI" || hasBuffet(p) ? L("Bữa trưa và buffet", "Lunch and buffet", "Lounas ja buffet") : L("Bữa trưa", "Lunch", "Lounas"), [
+    add("bua-trua", vn && !l ? "Buffet" : region.id === "FI" || hasBuffet(p) ? L("Bữa trưa và buffet", "Lunch and buffet", "Lounas ja buffet") : L("Bữa trưa", "Lunch", "Lounas"), [
       l && L(`${n} có **${lunch}**${l.hours ? ` (${osmHours(l.hours, lang)})` : ""}${l.price != null ? `, giá ${euro(l.price, lang)}` : ""}.`, `${n} serves **${lunch}**${l.hours ? ` (${osmHours(l.hours, lang)})` : ""}${l.price != null ? ` for ${euro(l.price, lang)}` : ""}.`, `Tarjolla on **${lunch}**${l.hours ? ` (${osmHours(l.hours, lang)})` : ""}${l.price != null ? `, hinta ${euro(l.price, lang)}` : ""}.`),
-      p.allDayBuffet && L(`Buffet phục vụ cả ngoài giờ trưa${p.buffetPrice ? `, giá ${euro(p.buffetPrice, lang)} một người` : ""}.`, `The buffet is also served outside lunch hours${p.buffetPrice ? `, at ${euro(p.buffetPrice, lang)} per person` : ""}.`, `Buffet on tarjolla myös lounasajan ulkopuolella${p.buffetPrice ? `, hinta ${euro(p.buffetPrice, lang)} hengeltä` : ""}.`),
+      vn && hasBuffet(p) && L(`Quán có buffet${p.buffetPrice ? `, giá từ ${euro(p.buffetPrice, lang)} một người lớn` : ""}.`, `The restaurant has a buffet${p.buffetPrice ? `, from ${euro(p.buffetPrice, lang)} per adult` : ""}.`, ""),
+      !vn && p.allDayBuffet && L(`Buffet phục vụ cả ngoài giờ trưa${p.buffetPrice ? `, giá ${euro(p.buffetPrice, lang)} một người` : ""}.`, `The buffet is also served outside lunch hours${p.buffetPrice ? `, at ${euro(p.buffetPrice, lang)} per person` : ""}.`, `Buffet on tarjolla myös lounasajan ulkopuolella${p.buffetPrice ? `, hinta ${euro(p.buffetPrice, lang)} hengeltä` : ""}.`),
       p.buffet && L("Theo OpenStreetMap, quán có buffet. Bạn hỏi quán về giá và giờ trước khi đến nhé.", "OpenStreetMap says this restaurant has a buffet. Ask them about the price and hours before you go.", "OpenStreetMapin mukaan ravintolassa on buffet. Kysy hinta ja ajat ravintolasta ennen kuin lähdet."),
     ]);
   }
@@ -157,6 +161,7 @@ export function restaurantArticle(p: Place, lang: FoodLang, near: { place: Place
   if (l?.buffet) faq.push({ q: L(`${n} có buffet trưa không?`, `Does ${n} have a lunch buffet?`, `Onko ravintolassa lounasbuffet?`), a: L(`Có${l.price != null ? `, giá ${euro(l.price, lang)}` : ""}${l.hours ? `, ${osmHours(l.hours, lang)}` : ""}.`, `Yes${l.price != null ? `, for ${euro(l.price, lang)}` : ""}${l.hours ? `, ${osmHours(l.hours, lang)}` : ""}.`, `Kyllä${l.price != null ? `, hinta ${euro(l.price, lang)}` : ""}${l.hours ? `, ${osmHours(l.hours, lang)}` : ""}.`) });
   if (p.mains) faq.push({ q: L(`Ăn ở ${n} hết bao nhiêu tiền?`, `How much does it cost to eat at ${n}?`, `Paljonko syöminen maksaa?`), a: L(`Món chính khoảng ${euro(p.mains[0], lang)} đến ${euro(p.mains[1], lang)} theo website của quán.`, `Main courses are about ${euro(p.mains[0], lang)} to ${euro(p.mains[1], lang)} according to the restaurant's website.`, `Pääruoat maksavat noin ${euro(p.mains[0], lang)}–${euro(p.mains[1], lang)} ravintolan verkkosivujen mukaan.`) });
   if (p.tags?.includes("vegan") || p.tags?.includes("vegetarian")) faq.push({ q: L(`${n} có món chay không?`, `Does ${n} have vegetarian food?`, `Onko tarjolla kasvisruokaa?`), a: p.tags.includes("vegan") ? L("Có, cả món chay và thuần chay.", "Yes, both vegetarian and vegan dishes.", "Kyllä, sekä kasvis- että vegaaniruokia.") : L("Có, quán có món chay.", "Yes, there are vegetarian dishes.", "Kyllä, kasvisruokia on tarjolla.") });
+  if (p.halal) faq.push({ q: vnWords(lang).halalQ(n), a: p.halal === "site" ? vnWords(lang).halalSite : vnWords(lang).halalOsm });
   if (p.phone) faq.push({ q: L(`Liên hệ ${n} bằng cách nào?`, `How can I contact ${n}?`, `Miten ravintolaan saa yhteyden?`), a: L(`Gọi số ${p.phone}${p.website ? " hoặc xem website của quán" : ""}.`, `Call ${p.phone}${p.website ? " or see the restaurant's website" : ""}.`, `Soita numeroon ${p.phone}${p.website ? " tai katso ravintolan verkkosivut" : ""}.`) });
   return { sections, faq };
 }

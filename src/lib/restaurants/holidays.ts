@@ -60,6 +60,18 @@ export const germanHoliday = (iso: string, area = "") => {
   );
 };
 
+/** First day of the lunar year in Vietnam (sometimes a day off the Chinese one), and the Hung Kings' day (10th of the 3rd lunar month). */
+const VN_LUNAR: Record<string, [string, string]> = {
+  "2026": ["2026-02-17", "2026-04-26"], "2027": ["2027-02-06", "2027-04-16"], "2028": ["2028-01-26", "2028-04-04"],
+  "2029": ["2029-02-13", "2029-04-23"], "2030": ["2030-02-02", "2030-04-12"], "2031": ["2031-01-23", "2031-04-01"],
+};
+/** Vietnam, with 27 July and 24 November, days off since 2026/2027, and Tết from two days before New Year to the fifth day. */
+export const vietnameseHoliday = (iso: string) => {
+  const [tet, kings] = VN_LUNAR[iso.slice(0, 4)] ?? [];
+  const day = tet ? Math.round((Date.parse(iso) - Date.parse(tet)) / 864e5) : 99;
+  return fixed(iso, ["01-01", "04-30", "05-01", "07-27", "09-01", "09-02", "09-03", "11-24"]) || iso === kings || (day >= -2 && day <= 4);
+};
+
 /** The nth weekday of a month (0 = Sunday), or the last one (n = -1): nth("2027-06-14", 6, 1, 2) is the second Monday of June. */
 function nth(iso: string, month: number, day: number, n: number) {
   const d = new Date(`${iso}T12:00:00Z`);

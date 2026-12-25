@@ -8,10 +8,11 @@ import { AU_CITIES, auTimeZone } from "./australia";
 import { CZ_CITIES } from "./czechia";
 import { FR_CITIES } from "./france";
 import { DE_CITIES } from "./germany";
-import { australianHoliday, czechHoliday, finnishHoliday, frenchHoliday, germanHoliday, polishHoliday } from "./holidays";
+import { australianHoliday, czechHoliday, finnishHoliday, frenchHoliday, germanHoliday, polishHoliday, vietnameseHoliday } from "./holidays";
 import type { FoodLang } from "./types";
+import { VN_BASE, VN_CITIES } from "./vietnam";
 
-export type RegionId = "FI" | "PL" | "FR" | "DE" | "CZ" | "AU";
+export type RegionId = "FI" | "PL" | "FR" | "DE" | "CZ" | "AU" | "VN";
 
 export interface City {
   name: string;
@@ -29,6 +30,10 @@ export interface Region {
   id: RegionId;
   /** Address part after /asian-restaurants; "" for Finland. */
   path: string;
+  /** The whole address of a part outside /asian-restaurants, because it isn't about Asian food (Vietnam: vietnam.ts). */
+  base?: string;
+  /** Has pages of restaurants with halal food (…/halal). */
+  halal?: boolean;
   /** Start of every restaurant id; "" for Finland. */
   prefix: string;
   /** The country's own language first. A page exists in these; other visitors get English. */
@@ -103,10 +108,17 @@ export const REGIONS: Record<RegionId, Region> = {
     name: { vi: "Úc", en: "Australia", fi: "Australia", pl: "Australia", fr: "Australie", de: "Australien", cs: "Austrálie" }, in: { vi: "ở Úc", en: "in Australia", fi: "Australiassa", pl: "w Australii", fr: "en Australie", de: "in Australien", cs: "v Austrálii" },
     cities: AU_CITIES, cityFiles: true, lunch: true, index: "read", day: "2026-12-25", center: [-27.5, 134.5],
   },
+  VN: {
+    id: "VN", path: "vietnam", base: VN_BASE, halal: true, prefix: "vn-", langs: ["en", "vi"], currency: "VND", timeZone: "Asia/Ho_Chi_Minh", holiday: vietnameseHoliday, postcode: /\b\d{5}$/,
+    name: { vi: "Việt Nam", en: "Vietnam", fi: "Vietnam", pl: "Wietnam", fr: "Vietnam", de: "Vietnam", cs: "Vietnam" }, in: { vi: "tại Việt Nam", en: "in Vietnam", fi: "Vietnamissa", pl: "w Wietnamie", fr: "au Vietnam", de: "in Vietnam", cs: "ve Vietnamu" },
+    cities: VN_CITIES, cityFiles: true, lunch: false, index: "read", day: "2026-12-25", center: [16.2, 107.2],
+  },
 };
 /** The countries with restaurant pages. */
 export const REGION_LIST = Object.values(REGIONS).filter((r) => !r.soon);
 export const regionByPath = (path: string) => REGION_LIST.find((r) => r.path && r.path === path) ?? null;
+/** The countries of the Asian guide itself. */
+export const ASIAN_REGIONS = REGION_LIST.filter((r) => !r.base);
 /** The country of a restaurant, from its id. */
 export const regionOf = (id: string) => REGION_LIST.find((r) => r.prefix && id.startsWith(r.prefix)) ?? REGIONS.FI;
 /** The page's language: the visitor's when the country's part is written in it, else English. */

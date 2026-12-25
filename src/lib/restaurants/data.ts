@@ -39,15 +39,15 @@ export async function placesNear(region: Region, lat: number, lng: number): Prom
   for (const f of files) out.push(...(await file(f)).filter((p) => inside(p)));
   return out;
 }
-export const inScope = (p: Place, s: Scope) => (!s.country || p.countries.includes(s.country)) && (!s.city || p.city === s.city) && (!s.district || p.district === s.district) && (!s.buffet || hasBuffet(p)) && (!s.lunch || hasLunch(p));
+export const inScope = (p: Place, s: Scope) => (!s.country || p.countries.includes(s.country)) && (!s.city || p.city === s.city) && (!s.district || p.district === s.district) && (!s.buffet || hasBuffet(p)) && (!s.lunch || hasLunch(p)) && (!s.halal || !!p.halal);
 export const placesIn = async (region: Region, s: Scope) => (s.city || !region.cityFiles ? (await loadPlaces(region, s.city)).filter((p) => inScope(p, s)) : pickPlaces(region, (p) => inScope(p, s)));
 
 /** The numbers of one city. */
-export interface CitySums { n: number; kitchens: Record<string, number>; buffet: number; lunch: number; districts: Record<string, number>; lat: number; lng: number;
+export interface CitySums { n: number; kitchens: Record<string, number>; buffet: number; lunch: number; halal: number; districts: Record<string, number>; lat: number; lng: number;
   /** The middle of each part of a big city. */
   at: Record<string, { lat: number; lng: number }> }
 export interface RegionSums {
-  total: number; buffet: number; lunch: number; cities: Record<string, CitySums>;
+  total: number; buffet: number; lunch: number; halal: number; cities: Record<string, CitySums>;
   /** Biggest first. */
   kitchens: [string, number][]; dishes: [string, number][];
   /** The best known restaurants, for the country's front page and the home page. */
@@ -68,12 +68,12 @@ async function work(region: Region): Promise<RegionSums> {
   const cities: Record<string, CitySums> = {};
   const kitchens = new Map<string, number>(), dishes = new Map<string, number>();
   const add = (m: Map<string, number>, k: string) => m.set(k, (m.get(k) ?? 0) + 1);
-  let total = 0, buffet = 0, lunch = 0, first: Place[] = [];
+  let total = 0, buffet = 0, lunch = 0, halal = 0, first: Place[] = [];
   const best: Record<string, Place> = {};
   for (const f of filesOf(region)) {
     const places = await file(f);
     for (const p of places) {
-      const c = (cities[p.city] ??= { n: 0, kitchens: {}, buffet: 0, lunch: 0, districts: {}, lat: 0, lng: 0, at: {} });
+      const c = (cities[p.city] ??= { n: 0, kitchens: {}, buffet: 0, lunch: 0, halal: 0, districts: {}, lat: 0, lng: 0, at: {} });
       total++;
       c.n++;
       c.lat += p.lat;
@@ -86,6 +86,7 @@ async function work(region: Region): Promise<RegionSums> {
       }
       if (hasBuffet(p)) buffet++, c.buffet++;
       if (hasLunch(p)) lunch++, c.lunch++;
+      if (p.halal) halal++, c.halal++;
       for (const k of p.countries) add(kitchens, k), (c.kitchens[k] = (c.kitchens[k] ?? 0) + 1);
       p.tags?.forEach((x) => add(dishes, x));
     }
@@ -96,11 +97,11 @@ async function work(region: Region): Promise<RegionSums> {
     }
   }
   for (const c of Object.values(cities)) (c.lat /= c.n), (c.lng /= c.n);
-  return { total, buffet, lunch, cities, kitchens: sorted(kitchens), dishes: sorted(dishes), first: first.slice(0, 24), best };
+  return { total, buffet, lunch, halal, cities, kitchens: sorted(kitchens), dishes: sorted(dishes), first: first.slice(0, 24), best };
 }
 /** Cities with their numbers for a list page, biggest first. */
 export const cityCounts = (s: RegionSums, of: Scope = {}): [string, number][] =>
-  sorted(new Map(Object.entries(s.cities).map(([c, x]) => [c, of.country ? (x.kitchens[of.country] ?? 0) : of.buffet ? x.buffet : of.lunch ? x.lunch : x.n] as const).filter(([, n]) => n > 0)));
+  sorted(new Map(Object.entries(s.cities).map(([c, x]) => [c, of.country ? (x.kitchens[of.country] ?? 0) : of.buffet ? x.buffet : of.lunch ? x.lunch : of.halal ? x.halal : x.n] as const).filter(([, n]) => n > 0)));
 
 export async function findPlace(id: string) {
   const region = regionOf(id);
@@ -151,7 +152,7 @@ export const toPin = (p: Place): Pin => {
   const region = regionOf(p.id);
   return {
     id: p.id, slug: p.slug, city: p.city, district: p.district, name: p.name, countries: p.countries, lat: p.lat, lng: p.lng,
-    address: p.address, hours: p.hours, special: p.special, tags: p.tags, mains: p.mains, checked: p.checked,
+    address: p.address, hours: p.hours, special: p.special, tags: p.tags, mains: p.mains, checked: p.checked, halal: p.halal,
     photo: p.photos?.[0], buffet: hasBuffet(p) || undefined, buffetPrice: p.lunch?.buffet ? p.lunch.price : p.buffetPrice,
     ...(region.lunch && hasLunch(p) ? { lunch: true, lunchPrice: p.lunch!.price } : {}),
     // The browser doesn't know the names of the small towns (towns.ts).

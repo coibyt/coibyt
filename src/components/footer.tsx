@@ -20,6 +20,8 @@ import { restaurantRegion } from "@/lib/home-restaurants";
 import { REGIONS, foodLangIn } from "@/lib/restaurants/regions";
 import { listTitle } from "@/lib/restaurants/titles";
 import { foodLang, regionBase } from "@/lib/restaurants/types";
+import { VN_BASE } from "@/lib/restaurants/vietnam";
+import { vnWords } from "@/lib/restaurants/vietnam-texts";
 import { shopNav } from "@/lib/groceries/strings";
 import { SHOP_BASE } from "@/lib/groceries/types";
 import { savedStrings } from "@/lib/saved-strings";
@@ -136,6 +138,7 @@ export async function Footer() {
             { href: "/account/bookings", label: "" },
             { href: "/saved", label: savedStrings(locale).title },
             { href: regionBase(food), label: listTitle({ region: food }, foodLangIn(locale, food)) },
+            ...(["vi", "en"].includes(locale) ? [{ href: VN_BASE, label: vnWords(foodLang(locale)).nav }] : []),
             { href: SHOP_BASE, label: shopNav(foodLang(locale)) },
             { href: FLEA_BASE, label: FLEA[foodLang(locale)].nav },
             { href: "/academy", label: academyNavLabel(locale) },

@@ -3,6 +3,7 @@
 import { KITCHEN } from "./countries";
 import type { Region } from "./regions";
 import type { FoodLang, Lang } from "./types";
+import { VN_KITCHENS } from "./vietnam-texts";
 
 type Kitchen = { text: string; dishes: [string, string][] };
 
@@ -143,6 +144,7 @@ export function kitchenOf(country: string, lang: FoodLang, region: Region): Kitc
   if (lang === "de") return DE[country];
   if (lang === "fr") return FR[country];
   if (lang === "cs") return CS[country];
+  if (VN_KITCHENS[country]) return VN_KITCHENS[country][lang === "vi" ? "vi" : "en"];
   const k = KITCHEN[country][lang];
   return region.id === "FI" || !NEUTRAL[country] ? k : { text: NEUTRAL[country][lang], dishes: k.dishes };
 }

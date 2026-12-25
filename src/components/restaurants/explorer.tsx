@@ -8,7 +8,7 @@ import { useNow } from "@/components/restaurants/open-badge";
 import { openState } from "@/lib/restaurants/hours";
 import { COUNTRIES, DISH_TAGS, TAGS, cityName } from "@/lib/restaurants/names";
 import { REGIONS, type RegionId } from "@/lib/restaurants/regions";
-import { FOOD } from "@/lib/restaurants/strings";
+import { foodText } from "@/lib/restaurants/strings";
 import { km, regionBase, type Dot, type FoodLang, type Pin } from "@/lib/restaurants/types";
 
 const PAGE = 24;
@@ -18,9 +18,9 @@ const field = "h-12 w-full min-w-0 rounded-2xl border border-ink-200 bg-white px
 /** Filters, list and map. `facets`: a list so long that it is only loaded when it is needed, with the numbers for the filters
  * (cities with their names). `huge`: a whole country, of which only the part that the visitor asks for is loaded.
  * The server draws the first cards; the rest comes from /api/restaurants/pins (one country, or one city of it). */
-export function RestaurantExplorer({ initial, total, scope, facets, huge = false, regionId, lang, hasBuffet }: { initial: Pin[]; total: number; hasBuffet: boolean; facets?: { countries: [string, number][]; dishes: [string, number][]; cities: [string, number, string][] }; huge?: boolean; scope: { country?: string; city?: string; district?: string; buffet?: boolean; lunch?: boolean }; regionId: RegionId; lang: FoodLang }) {
+export function RestaurantExplorer({ initial, total, scope, facets, huge = false, regionId, lang, hasBuffet }: { initial: Pin[]; total: number; hasBuffet: boolean; facets?: { countries: [string, number][]; dishes: [string, number][]; cities: [string, number, string][] }; huge?: boolean; scope: { country?: string; city?: string; district?: string; buffet?: boolean; lunch?: boolean; halal?: boolean }; regionId: RegionId; lang: FoodLang }) {
   const region = REGIONS[regionId];
-  const t = FOOD[lang];
+  const t = foodText(lang, region);
   const now = useNow();
   const [loaded, setLoaded] = useState<{ part: string; pins: Pin[] } | null>(null);
   const [towns, setTowns] = useState<Dot[]>([]);
@@ -52,7 +52,7 @@ export function RestaurantExplorer({ initial, total, scope, facets, huge = false
     if (active || wide || mobileMap) setNeed(true);
   }, [active, wide, mobileMap]);
   // Which part of the country the list needs; in a huge one the smallest that holds the answer.
-  const offer = scope.buffet ? "buffet" : scope.lunch ? "lunch" : "";
+  const offer = scope.buffet ? "buffet" : scope.lunch ? "lunch" : scope.halal ? "halal" : "";
   const wanted = city || (me && `near/${Math.round(me[0] * 2) / 2},${Math.round(me[1] * 2) / 2}`) || country || (buffet && "buffet") || (lunch && "lunch") || "";
   const part = !region.path ? "" : huge ? wanted : scope.city || scope.country || offer;
   const all = initial.length >= total ? initial : loaded?.part === part ? loaded.pins : null;
@@ -63,12 +63,12 @@ export function RestaurantExplorer({ initial, total, scope, facets, huge = false
     setFailed(false);
     fetch(["/api/restaurants/pins", region.path, part].filter(Boolean).join("/"))
       .then((r) => (r.ok ? r.json() : Promise.reject()))
-      .then((d: Pin[]) => live && setLoaded({ part, pins: d.filter((p) => (!scope.country || p.countries.includes(scope.country)) && (!scope.city || p.city === scope.city) && (!scope.district || p.district === scope.district) && (!scope.buffet || p.buffet) && (!scope.lunch || p.lunch)) }))
+      .then((d: Pin[]) => live && setLoaded({ part, pins: d.filter((p) => (!scope.country || p.countries.includes(scope.country)) && (!scope.city || p.city === scope.city) && (!scope.district || p.district === scope.district) && (!scope.buffet || p.buffet) && (!scope.lunch || p.lunch) && (!scope.halal || p.halal)) }))
       .catch(() => live && setFailed(true));
     return () => {
       live = false;
     };
-  }, [has, need, huge, active, part, region.path, scope.country, scope.city, scope.district, scope.buffet, scope.lunch]);
+  }, [has, need, huge, active, part, region.path, scope.country, scope.city, scope.district, scope.buffet, scope.lunch, scope.halal]);
   // Before that, the map of a huge country shows its towns.
   const map = wide || mobileMap;
   useEffect(() => {

@@ -1,4 +1,6 @@
+import type { Region } from "./regions";
 import type { FoodLang } from "./types";
+import { VN_STRINGS } from "./vietnam-texts";
 
 export const DAYS: Record<FoodLang, string[]> = {
   vi: ["Thứ Hai", "Thứ Ba", "Thứ Tư", "Thứ Năm", "Thứ Sáu", "Thứ Bảy", "Chủ nhật"],
@@ -191,3 +193,6 @@ const cs: FoodStrings = {
 };
 
 export const FOOD: Record<FoodLang, FoodStrings> = { vi, en, fi, pl, fr, de, cs };
+/** The guide's words in one country: Vietnam's part is about foreign food, not Asian food. */
+const VN_FOOD = { ...FOOD, vi: { ...FOOD.vi, ...VN_STRINGS.vi }, en: { ...FOOD.en, ...VN_STRINGS.en } };
+export const foodText = (lang: FoodLang, region: Region): FoodStrings => (region.id === "VN" ? VN_FOOD : FOOD)[lang];

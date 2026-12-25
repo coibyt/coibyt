@@ -5,6 +5,12 @@ import { cityName } from "@/lib/restaurants/names";
 import type { Region } from "@/lib/restaurants/regions";
 import { fmtDay, money, placePath, type FoodLang, type Place } from "@/lib/restaurants/types";
 
+/** Vietnam: buffets run all day, and the published price is often the lowest of several. */
+const VN = {
+  vi: { title: "Giá buffet", price: "Giá từ", time: "Giờ buffet", allDay: "Theo giờ mở cửa của quán", about: "Đi ăn buffet cần biết gì?", text: "Phần lớn buffet ở Việt Nam là lẩu, nướng hoặc sushi, gọi món không giới hạn tại bàn. Quán thường có vài mức giá, giới hạn thời gian ăn, tính riêng đồ uống và thuế VAT, và có giá riêng cho trẻ em. Giá cuối tuần có thể cao hơn, nên bạn xem website hoặc gọi hỏi trước.", range: (n: number, a: string, b: string, m: string) => `${n} quán công bố giá buffet, từ ${a} đến ${b} một người. Mức giá ở giữa là ${m}.` },
+  en: { title: "Buffet prices", price: "From", time: "Buffet times", allDay: "During opening hours", about: "Good to know", text: "Most buffets in Vietnam are hot pot, barbecue or sushi, ordered at the table as often as you like. Restaurants usually have several price levels, a time limit and a children's price, and charge for drinks and VAT on top. Weekend prices can be higher, so check the website or call first.", range: (n: number, a: string, b: string, m: string) => `${n} restaurants publish their buffet price, from ${a} to ${b} per person. The middle price is ${m}.` },
+};
+
 const S = {
   vi: {
     title: "Giá và giờ buffet trưa", place: "Quán", town: "Thành phố", price: "Giá", time: "Giờ buffet trưa", allDay: "Có cả ngoài giờ trưa", ask: "Hỏi quán",
@@ -74,12 +80,12 @@ const S = {
 export function BuffetTable({ places, city, region, lunch = false, lang }: { places: Place[]; city?: string; region: Region; lunch?: boolean; lang: FoodLang }) {
   const texts = S[lang];
   // Finland's lunch buffets have a text of their own.
-  const s = { ...texts, ...(region.id !== "FI" ? texts.neutral : {}), ...(lunch ? texts.lunch : {}) };
+  const s = { ...texts, ...(region.id !== "FI" ? texts.neutral : {}), ...(lunch ? texts.lunch : {}), ...(region.id === "VN" ? VN[lang === "vi" ? "vi" : "en"] : {}) };
   const euro = (n: number) => money(n, lang, region);
   const shows = (p: Place) => !!p.lunch && (lunch || !!p.lunch.buffet);
   const price = (p: Place) => (shows(p) ? p.lunch!.price : lunch ? undefined : p.buffetPrice);
   // The lunch table only has the restaurants that publish a price or the hours; the rest are in the list above.
-  const rows = places.filter((p) => !lunch || p.lunch?.price != null || p.lunch?.hours).sort((a, b) => (price(a) ?? 1e3) - (price(b) ?? 1e3) || a.name.localeCompare(b.name));
+  const rows = places.filter((p) => !lunch || p.lunch?.price != null || p.lunch?.hours).sort((a, b) => (price(a) ?? 1e9) - (price(b) ?? 1e9) || a.name.localeCompare(b.name));
   const prices = rows.map(price).filter((n): n is number => n != null);
   return (
     <>

@@ -2,14 +2,14 @@ import { BadgeCheck, MapPin } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { OpenBadge } from "@/components/restaurants/open-badge";
 import { RestaurantPhoto } from "@/components/restaurants/restaurant-photo";
-import { TAGS, cityName, cuisine } from "@/lib/restaurants/names";
+import { TAGS, cityName, cuisine, districtName } from "@/lib/restaurants/names";
 import { regionOf } from "@/lib/restaurants/regions";
-import { FOOD } from "@/lib/restaurants/strings";
+import { foodText } from "@/lib/restaurants/strings";
 import { auAddress, distance, money, moneyRange, placePath, runningSushi, type FoodLang, type Pin } from "@/lib/restaurants/types";
 
 export function RestaurantCard({ p, lang, now, away }: { p: Pin; lang: FoodLang; now: Date | null; away?: number }) {
-  const t = FOOD[lang];
   const region = regionOf(p.id);
+  const t = foodText(lang, region);
   const city = p.town ?? cityName(p.city, region, lang);
   const au = auAddress(p.address);
   const kind = cuisine(p.countries, lang);
@@ -30,7 +30,7 @@ export function RestaurantCard({ p, lang, now, away }: { p: Pin; lang: FoodLang;
           <MapPin className="mt-0.5 h-4 w-4 shrink-0" aria-hidden />
           <span>
             {au ? `${au[1]}, ${au[2]}` : (p.address?.split(",")[0] ?? city)}
-            {!au && p.address && `, ${city}`}
+            {!au && p.address && `, ${region.base && p.district ? `${districtName(p.city, p.district, lang, region)}, ` : ""}${city}`}
             {away != null && <strong className="font-semibold text-ink-900"> · {distance(away, lang)}</strong>}
           </span>
         </p>

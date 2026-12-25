@@ -19,17 +19,18 @@ import { loadPlaces, nearest } from "@/lib/restaurants/data";
 import { groupHours } from "@/lib/restaurants/hours";
 import { COUNTRIES, TAGS, cityName, cuisine, districtName } from "@/lib/restaurants/names";
 import { regionOf } from "@/lib/restaurants/regions";
-import { DAYS, FOOD } from "@/lib/restaurants/strings";
+import { DAYS, foodText } from "@/lib/restaurants/strings";
 import { listTitle, scopePath } from "@/lib/restaurants/titles";
-import { auAddress, distance, eventId, fmtDay, foodLang, servesBuffet, money, moneyRange, osmUrl, OVERTURE, placePath, regionBase, reviewId, type FoodLang, type Place } from "@/lib/restaurants/types";
+import { auAddress, distance, eventId, fmtDay, foodLang, servesBuffet, money, moneyRange, osmUrl, usesOverture, OVERTURE, placePath, regionBase, reviewId, type FoodLang, type Place } from "@/lib/restaurants/types";
+import { vnWords } from "@/lib/restaurants/vietnam-texts";
 import { faqJsonLd, jsonLd, localizedUrl } from "@/lib/seo";
 
 const SCHEMA_DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
 const host = (u: string) => new URL(u).host.replace(/^www\./, "");
 
 export async function RestaurantProfile({ p, lang }: { p: Place; lang: FoodLang }) {
-  const t = FOOD[lang];
   const region = regionOf(p.id);
+  const t = foodText(lang, region);
   // This country's part of the grocery guide, if there is one.
   const shops = SHOP_REGION_LIST.find((r) => r.food.id === region.id);
   const base = regionBase(region);
@@ -51,7 +52,7 @@ export async function RestaurantProfile({ p, lang }: { p: Place; lang: FoodLang 
   const photos = p.photos ?? [];
   const flags = [
     p.vietnamese && t.vietnamese, servesBuffet(p) && t.buffet, p.groups && t.groups, p.takeaway && t.takeaway, p.delivery && t.delivery, p.catering && t.catering,
-    p.tags?.includes("vegan") ? t.vegan : p.tags?.includes("vegetarian") && t.vegetarian, p.kids && t.kids, p.alcohol && t.alcohol, p.wheelchair && t.wheelchair,
+    p.tags?.includes("vegan") ? t.vegan : p.tags?.includes("vegetarian") && t.vegetarian, p.kids && t.kids, p.alcohol && t.alcohol, p.halal && vnWords(lang).halal, p.wheelchair && t.wheelchair,
   ].filter((x): x is string => !!x);
   const crumbs: [string, string][] = [[t.home, "/"], [region.path ? listTitle({ region }, lang) : t.hub, base], [city, `${base}/${p.city}`], ...(p.district ? [[districtName(p.city, p.district, lang, region), scopePath({ region, city: p.city, district: p.district })] as [string, string]] : []), [p.name, placePath(p)]];
 
@@ -246,12 +247,12 @@ export async function RestaurantProfile({ p, lang }: { p: Place; lang: FoodLang 
           <section className="text-sm leading-relaxed text-ink-500">
             <p className="flex items-start gap-2">
               {p.checked && <BadgeCheck className="mt-0.5 h-4 w-4 shrink-0 text-[#b08a3e]" aria-hidden />}
-              <span>{p.checked ? t.checkedOn(fmtDay(p.checked, lang)) : (region.id === "AU" ? t.unchecked(fmtDay(today, lang)).replace("OpenStreetMap", lang === "vi" ? "OpenStreetMap và Overture Maps" : "OpenStreetMap and Overture Maps") : t.unchecked(fmtDay(today, lang)))}</span>
+              <span>{p.checked ? t.checkedOn(fmtDay(p.checked, lang)) : (usesOverture(region) ? t.unchecked(fmtDay(today, lang)).replace("OpenStreetMap", lang === "vi" ? "OpenStreetMap và Overture Maps" : "OpenStreetMap and Overture Maps") : t.unchecked(fmtDay(today, lang)))}</span>
             </p>
             <p className="mt-2">
               {t.source}: {p.checked && p.website && <><a href={p.website} target="_blank" rel="noopener" className="underline underline-offset-4">{host(p.website)}</a>, </>}
               {p.osm && <a href={osmUrl(p.osm)} target="_blank" rel="noopener" className="underline underline-offset-4">OpenStreetMap</a>}
-              {region.id === "AU" && <>{p.osm && ", "}<a href={OVERTURE} target="_blank" rel="noopener" className="underline underline-offset-4">Overture Maps Foundation</a></>}. {p.osm && t.osm}
+              {usesOverture(region) && <>{p.osm && ", "}<a href={OVERTURE} target="_blank" rel="noopener" className="underline underline-offset-4">Overture Maps Foundation</a></>}. {p.osm && t.osm}
             </p>
             <ReportClosed id={reviewId(p.id)} name={p.name} lang={lang} />
           </section>

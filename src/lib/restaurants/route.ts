@@ -12,8 +12,9 @@ import { placePath, splitPath, type FoodLang, type Place } from "./types";
 
 export type Found = { region: Region; lang: FoodLang } & ({ place: Place; scope?: undefined } | { place?: undefined; scope: Scope; places: Place[] });
 
-export async function findPage(locale: string, parts: string[]): Promise<Found | null> {
-  const { region, rest } = splitPath(parts);
+/** `own`: a country whose pages are not under /asian-restaurants (Region.base); then the parts are those after its address. */
+export async function findPage(locale: string, parts: string[], own?: Region): Promise<Found | null> {
+  const { region, rest } = own ? { region: own, rest: parts } : splitPath(parts);
   const lang = foodLangIn(locale, region);
   const [a, b, ...more] = rest;
   if (more.length) return null;
@@ -23,7 +24,7 @@ export async function findPage(locale: string, parts: string[]): Promise<Found |
   };
   // A country's front page works with its numbers (sumsOf), not with every restaurant.
   if (!a) return { region, lang, scope: { region }, places: [] };
-  const kind: Scope | null = a === "buffet" ? { buffet: true } : a === "lunch" && region.lunch ? { lunch: true } : Object.hasOwn(COUNTRIES, a) ? { country: a } : null;
+  const kind: Scope | null = a === "buffet" ? { buffet: true } : a === "lunch" && region.lunch ? { lunch: true } : a === "halal" && region.halal ? { halal: true } : Object.hasOwn(COUNTRIES, a) ? { country: a } : null;
   if (kind) return b && !isCity(b, region) ? null : list({ ...kind, city: b });
   if (!isCity(a, region)) return null;
   if (!b) return list({ city: a });
@@ -32,11 +33,11 @@ export async function findPage(locale: string, parts: string[]): Promise<Found |
   return place ? { region, lang, place } : null;
 }
 
-export async function pageMeta(locale: string, parts: string[]): Promise<Metadata> {
-  const f = await findPage(locale, parts);
+export async function pageMeta(locale: string, parts: string[], own?: Region): Promise<Metadata> {
+  const f = await findPage(locale, parts, own);
   if (!f) return {};
   const { region, lang } = f;
-  if (!f.scope?.country && !f.scope?.city && !f.scope?.buffet && !f.scope?.lunch && f.scope) return foodMeta({ title: listTitle(f.scope, lang), description: hubLead(await sumsOf(region), lang), path: scopePath(f.scope), lang, region });
+  if (!f.scope?.country && !f.scope?.city && !f.scope?.buffet && !f.scope?.lunch && !f.scope?.halal && f.scope) return foodMeta({ title: listTitle(f.scope, lang), description: hubLead(await sumsOf(region), lang, region), path: scopePath(f.scope), lang, region });
   if (f.scope) return foodMeta({ title: listTitle(f.scope, lang), description: listLead(f.scope, f.places, lang), path: scopePath(f.scope), lang, region, index: f.places.length >= MIN_LIST && listed(f.scope) });
   const p = f.place;
   const kind = cuisine(p.countries, lang);

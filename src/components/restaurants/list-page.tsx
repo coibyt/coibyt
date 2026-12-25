@@ -8,21 +8,23 @@ import { BIG_LIST, HUGE_LIST, MIN_LIST, cityCounts, count, placesIn, ranked, sum
 import { AU_NAIL_CITIES } from "@/lib/restaurants/australia";
 import { kitchenOf } from "@/lib/restaurants/kitchens";
 import { COUNTRIES, cityName, districtName, inCity } from "@/lib/restaurants/names";
-import { REGIONS, REGION_LIST, foodLangIn } from "@/lib/restaurants/regions";
-import { FOOD } from "@/lib/restaurants/strings";
+import { ASIAN_REGIONS, REGIONS, foodLangIn } from "@/lib/restaurants/regions";
+import { foodText } from "@/lib/restaurants/strings";
 import { hubLead, listLead, listTitle, listed, scopePath, type Scope } from "@/lib/restaurants/titles";
-import { fmtDay, foodLang, hasBuffet, hasLunch, km, placePath, regionBase, OVERTURE, type FoodLang } from "@/lib/restaurants/types";
+import { fmtDay, foodLang, hasBuffet, hasLunch, km, placePath, regionBase, usesOverture, OVERTURE, type FoodLang } from "@/lib/restaurants/types";
 import { liveShopRegions } from "@/lib/groceries/data";
 import { shopBase, shopLangIn } from "@/lib/groceries/regions";
 import { shopNav } from "@/lib/groceries/strings";
+import { vnWords } from "@/lib/restaurants/vietnam-texts";
+import { VN_WARDS } from "@/lib/restaurants/vietnam-wards";
 import { jsonLd, localizedUrl } from "@/lib/seo";
 
 export async function RestaurantListPage({ scope, lang }: { scope: Scope; lang: FoodLang }) {
-  const t = FOOD[lang];
   const region = scope.region ?? REGIONS.FI;
+  const t = foodText(lang, region);
   const shops = (await liveShopRegions()).find((x) => x.region.food.id === region.id)?.region;
   const base = regionBase(region);
-  const offer = scope.buffet || scope.lunch;
+  const offer = scope.buffet || scope.lunch || scope.halal;
   const hub = !scope.country && !scope.city && !offer;
   const s = await sumsOf(region);
   const here = scope.city ? s.cities[scope.city] : null;
@@ -32,17 +34,17 @@ export async function RestaurantListPage({ scope, lang }: { scope: Scope; lang: 
   const [lunches, buffets] = scope.district ? [0, 0] : [here?.lunch ?? s.lunch, here?.buffet ?? s.buffet];
   const offers = scope.country || scope.district || offer
     ? []
-    : ([region.lunch && [{ region, lunch: true, city: scope.city }, lunches], [{ region, buffet: true, city: scope.city }, buffets]] as (false | [Scope, number])[]).filter((x): x is [Scope, number] => !!x && x[1] >= MIN_LIST);
+    : ([region.lunch && [{ region, lunch: true, city: scope.city }, lunches], [{ region, buffet: true, city: scope.city }, buffets], region.halal && [{ region, halal: true, city: scope.city }, here?.halal ?? s.halal]] as (false | [Scope, number])[]).filter((x): x is [Scope, number] => !!x && x[1] >= MIN_LIST);
   const title = listTitle(scope, lang);
   const countries = (offer ? [] : here ? Object.entries(here.kitchens).sort((a, b) => b[1] - a[1]) : s.kitchens).filter(([c]) => c !== scope.country);
-  const others = cityCounts(s, scope).filter(([c]) => c !== scope.city && listed({ region, city: c, buffet: scope.buffet }));
+  const others = cityCounts(s, scope).filter(([c]) => c !== scope.city && listed({ region, city: c, buffet: scope.buffet, halal: scope.halal }));
   // In a country with hundreds of towns: the nearest ones on a town's page, those with a page for search engines elsewhere.
   const many = others.length > 60;
   const cities = !many ? others : here ? [...others].sort((a, b) => km(s.cities[a[0]], here) - km(s.cities[b[0]], here)).slice(0, 24) : others.filter(([, n]) => n >= MIN_LIST);
   const kitchen = scope.country ? kitchenOf(scope.country, lang, region) : null;
   const crumbs: [string, string][] = [[region.path ? listTitle({ region }, lang) : t.hub, base]];
   if (scope.country) crumbs.push([COUNTRIES[scope.country].name[lang], `${base}/${scope.country}`]);
-  if (offer) crumbs.push([scope.buffet ? t.buffets : t.lunches, scopePath({ ...scope, city: undefined })]);
+  if (offer) crumbs.push([scope.halal ? vnWords(lang).halalTitle : scope.buffet ? t.buffets : t.lunches, scopePath({ ...scope, city: undefined })]);
   if (scope.city) crumbs.push([cityName(scope.city, region, lang), scopePath({ ...scope, district: undefined })]);
   if (scope.city && scope.district) crumbs.push([districtName(scope.city, scope.district, lang, region), scopePath(scope)]);
   const url = localizedUrl(lang, scopePath(scope));
@@ -71,7 +73,7 @@ export async function RestaurantListPage({ scope, lang }: { scope: Scope; lang: 
       ))}
       <header className="relative overflow-hidden bg-primary-800 text-white">
         <span aria-hidden className="pointer-events-none absolute -right-4 top-1/2 hidden -translate-y-1/2 select-none text-[13rem] font-bold leading-none text-[#e8d3a6]/10 md:block">
-          {scope.country ? COUNTRIES[scope.country].own : "亞洲"}
+          {scope.country ? COUNTRIES[scope.country].own : region.base ? region.name.vi : "亞洲"}
         </span>
         <div className="container relative py-10 sm:py-14">
           <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-x-2 text-sm text-white/80">
@@ -84,7 +86,7 @@ export async function RestaurantListPage({ scope, lang }: { scope: Scope; lang: 
             ))}
           </nav>
           <h1 className="mt-3 max-w-3xl text-balance text-3xl font-extrabold tracking-tight sm:text-5xl">{title.replace("châu Á", "châu\u00a0Á").replace("Phần Lan", "Phần\u00a0Lan").replace("Ba Lan", "Ba\u00a0Lan")}</h1>
-          <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/85 sm:text-lg">{hub ? hubLead(s, lang) : listLead(scope, places, lang)}</p>
+          <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/85 sm:text-lg">{hub ? hubLead(s, lang, region) : listLead(scope, places, lang)}</p>
           {offers.length > 0 && (
             <p className="mt-6 flex flex-wrap gap-3">
               {offers.map(([s, n]) => (
@@ -109,8 +111,11 @@ export async function RestaurantListPage({ scope, lang }: { scope: Scope; lang: 
       </header>
 
       <div className="container space-y-12 py-8 sm:py-10">
-        <RestaurantExplorer initial={places.slice(0, 24).map(toPin)} total={total} scope={{ country: scope.country, city: scope.city, district: scope.district, buffet: scope.buffet, lunch: scope.lunch }} facets={total > BIG_LIST ? { countries: hub ? s.kitchens : count(places.flatMap((p) => p.countries)), cities: (hub ? cityCounts(s) : byCity).filter(([, n], i) => n >= MIN_LIST || i < 300).map(([c, n]): [string, number, string] => [c, n, cityName(c, region, lang)]), dishes: hub ? s.dishes : count(places.flatMap((p) => p.tags ?? [])) } : undefined} huge={hub && total > HUGE_LIST} regionId={region.id} lang={lang} hasBuffet={region.id === "FI" || (hub ? s.buffet > 0 : places.some(hasBuffet))} />
+        <RestaurantExplorer initial={places.slice(0, 24).map(toPin)} total={total} scope={{ country: scope.country, city: scope.city, district: scope.district, buffet: scope.buffet, lunch: scope.lunch, halal: scope.halal }} facets={total > BIG_LIST ? { countries: hub ? s.kitchens : count(places.flatMap((p) => p.countries)), cities: (hub ? cityCounts(s) : byCity).filter(([, n], i) => n >= MIN_LIST || i < 300).map(([c, n]): [string, number, string] => [c, n, cityName(c, region, lang)]), dishes: hub ? s.dishes : count(places.flatMap((p) => p.tags ?? [])) } : undefined} huge={hub && total > HUGE_LIST} regionId={region.id} lang={lang} hasBuffet={region.id === "FI" || (hub ? s.buffet > 0 : places.some(hasBuffet))} />
 
+        {region.id === "VN" && scope.city && scope.district && VN_WARDS[scope.city]?.[scope.district] && (
+          <p className="max-w-3xl leading-relaxed text-ink-700">{vnWords(lang).wards(districtName(scope.city, scope.district, lang, region), VN_WARDS[scope.city][scope.district].split("|").join(", "))}</p>
+        )}
         {parts.length > 0 && (
           <section>
             <h2 className="text-2xl font-extrabold tracking-tight text-ink-900">{region.id === "AU" ? t.bySuburb : t.byDistrict}</h2>
@@ -137,7 +142,8 @@ export async function RestaurantListPage({ scope, lang }: { scope: Scope; lang: 
             )}
           </section>
         )}
-        {offer && <BuffetTable places={places} city={scope.city} region={region} lunch={scope.lunch} lang={lang} />}
+        {region.id === "VN" && scope.halal && <p className="max-w-3xl rounded-3xl border border-ink-100 bg-white p-6 leading-relaxed text-ink-700">{vnWords(lang).halalNote}</p>}
+        {(scope.buffet || scope.lunch) && <BuffetTable places={places} city={scope.city} region={region} lunch={scope.lunch} lang={lang} />}
 
         {kitchen && (
           <section className="rounded-3xl border border-ink-100 bg-white p-6 sm:p-8">
@@ -235,7 +241,7 @@ export async function RestaurantListPage({ scope, lang }: { scope: Scope; lang: 
           <section>
             <h2 className="text-lg font-bold text-ink-900">{t.otherCountries}</h2>
             <ul className="mt-3 flex flex-wrap gap-2">
-              {REGION_LIST.filter((r) => r.id !== region.id).map((r) => (
+              {ASIAN_REGIONS.filter((r) => r.id !== region.id).map((r) => (
                 <li key={r.id}>
                   <Link href={regionBase(r)} className={linkRow}>
                     {listTitle({ region: r }, foodLangIn(lang, r))} <span aria-hidden className="text-[#b08a3e]">→</span>
@@ -247,7 +253,8 @@ export async function RestaurantListPage({ scope, lang }: { scope: Scope; lang: 
         )}
         <p className="text-sm text-ink-500">
           {t.checkedOn(fmtDay(region.day, lang)).split(",")[0]}. <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener" className="underline underline-offset-4">{t.osm}</a>
-          {region.id === "AU" && <> <a href={OVERTURE} target="_blank" rel="noopener" className="underline underline-offset-4">© Overture Maps Foundation</a>. {lang === "vi" ? "Ranh giới khu phố" : "Suburb boundaries"}: Australian Bureau of Statistics, CC BY 4.0.</>}
+          {usesOverture(region) && <> <a href={OVERTURE} target="_blank" rel="noopener" className="underline underline-offset-4">© Overture Maps Foundation</a>.</>}
+          {region.id === "AU" && <> {lang === "vi" ? "Ranh giới khu phố" : "Suburb boundaries"}: Australian Bureau of Statistics, CC BY 4.0.</>}
         </p>
       </div>
     </div>

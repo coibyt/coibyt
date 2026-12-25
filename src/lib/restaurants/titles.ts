@@ -2,8 +2,9 @@
 import { ranked, type RegionSums } from "./data";
 import { COUNTRIES, inCity, inDistrict } from "./names";
 import { REGIONS, type Region } from "./regions";
-import { FOOD, csCount, plCount } from "./strings";
-import { BASE, hasBuffet, runningSushi, money, type FoodLang, type Place } from "./types";
+import { csCount, foodText, plCount } from "./strings";
+import { hasBuffet, regionBase, runningSushi, money, type FoodLang, type Place } from "./types";
+import { vnWords } from "./vietnam-texts";
 
 export interface Scope {
   /** The country the restaurants are in; Finland when left out. */
@@ -16,10 +17,12 @@ export interface Scope {
   /** Only restaurants with a buffet (…/buffet) or a lunch offer (…/lunch). */
   buffet?: boolean;
   lunch?: boolean;
+  /** Only restaurants with halal food (…/halal), where the country has those pages. */
+  halal?: boolean;
 }
-export const scopePath = (s: Scope) => [BASE, s.region?.path, s.buffet && "buffet", s.lunch && "lunch", s.country, s.city, s.district].filter(Boolean).join("/");
+export const scopePath = (s: Scope) => [regionBase(s.region ?? REGIONS.FI), s.buffet && "buffet", s.lunch && "lunch", s.halal && "halal", s.country, s.city, s.district].filter(Boolean).join("/");
 /** In a country with one city so far, the country's kitchen, buffet and lunch pages say the same as the city's, so only those are listed. */
-export const listed = (s: Scope) => !!s.city || !(s.country || s.buffet || s.lunch) || Object.keys((s.region ?? REGIONS.FI).cities).length > 1;
+export const listed = (s: Scope) => !!s.city || !(s.country || s.buffet || s.lunch || s.halal) || Object.keys((s.region ?? REGIONS.FI).cities).length > 1;
 
 /** Polish: "wietnamska" → "wietnamskie". */
 const plPlural = (adj: string) => adj.replace(/a$/, "ie").replace(/([^k])ie$/, "$1e");
@@ -33,10 +36,17 @@ const frPlural = (adj: string) => adj.replace(/enne$/, "ens").replace(/(ai|oi)se
 export function listTitle(s: Scope, lang: FoodLang) {
   const region = s.region ?? REGIONS.FI;
   const place = s.city && s.district ? inDistrict(s.city, s.district, lang, region) : s.city ? inCity(s.city, lang, region) : region.in[lang];
+  if (region.id === "VN") {
+    const kind = s.country && COUNTRIES[s.country].adj[lang];
+    if (s.halal) return `${vnWords(lang).halalTitle} ${place}`;
+    if (s.buffet) return `${foodText(lang, region).buffets} ${place}`;
+    if (lang === "vi") return kind ? `Nhà hàng ${kind} ${place}` : `Nhà hàng món nước ngoài ${place}`;
+    return `${kind || "International"} restaurants ${place}`;
+  }
   // What people in Australia type: "all you can eat", "lunch specials".
   if (region.id === "AU" && lang === "en" && (s.buffet || s.lunch)) return `${s.buffet ? "Asian buffets and all you can eat" : "Asian lunch specials"} ${place}`;
-  if (s.buffet) return `${FOOD[lang].buffets} ${place}`;
-  if (s.lunch) return `${FOOD[lang].lunches} ${place}`;
+  if (s.buffet) return `${foodText(lang, region).buffets} ${place}`;
+  if (s.lunch) return `${foodText(lang, region).lunches} ${place}`;
   const c = s.country && s.country !== "asian" ? s.country : null;
   if (lang === "vi") return `Nhà hàng ${c ? COUNTRIES[c].adj.vi : s.country ? "châu Á tổng hợp" : "châu Á"} ${place}`;
   if (lang === "en") return `${c ? COUNTRIES[c].adj.en : s.country ? "Mixed Asian" : "Asian"} restaurants ${place}`;
@@ -50,17 +60,19 @@ export function listTitle(s: Scope, lang: FoodLang) {
 }
 
 /** The lead of a country's front page. */
-export const hubLead = (s: RegionSums, lang: FoodLang) => FOOD[lang].intro(s.total, Object.keys(s.cities).length, s.kitchens.length);
+export const hubLead = (s: RegionSums, lang: FoodLang, region: Region = REGIONS.FI) => foodText(lang, region).intro(s.total, Object.keys(s.cities).length, s.kitchens.length);
 
 export function listLead(s: Scope, places: Place[], lang: FoodLang) {
   const region = s.region ?? REGIONS.FI;
-  const t = FOOD[lang];
+  const t = foodText(lang, region);
   const n = places.length;
   /** Running sushi is on the buffet lists too. */
   const belt = places.some(runningSushi);
+  if (s.halal) return vnWords(lang).halalLead(t.restaurants(n));
   if (s.buffet) {
     const prices = places.flatMap((p) => (p.lunch?.buffet ? [p.lunch.price] : [p.buffetPrice])).filter((x): x is number => x != null).sort((a, b) => a - b);
     const from = prices.length ? money(prices[0], lang, region) : "";
+    if (region.id === "VN") return vnWords(lang).buffetLead(t.restaurants(n), from);
     return {
       vi: `${t.restaurants(n)} có buffet châu Á${belt ? " hoặc sushi băng chuyền" : ""}${from ? `, ${region.id === "FI" ? "buffet trưa" : "giá"} từ ${from}` : ""}. Xem giá, giờ buffet, bản đồ và đường đi.`,
       en: `${t.restaurants(n)} with an Asian buffet${belt ? " or running sushi" : ""}${from ? `, ${region.id === "FI" ? "lunch" : "prices"} from ${from}` : ""}. See prices, buffet times, map and directions.`,

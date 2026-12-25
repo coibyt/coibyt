@@ -21,6 +21,7 @@ export async function regionPages(region: Region): Promise<{ path: string; place
       ...cities.flatMap(([city, c]): [Scope, number][] => [[{ city }, c.n], ...Object.entries(c.districts).map(([district, n]): [Scope, number] => [{ city, district }, n]), ...Object.entries(c.kitchens).map(([country, n]): [Scope, number] => [{ country, city }, n])]),
       [{ buffet: true }, s.buffet],
       ...cities.map(([city, c]): [Scope, number] => [{ buffet: true, city }, c.buffet]),
+      ...(region.halal ? [[{ halal: true }, s.halal] as [Scope, number], ...cities.map(([city, c]): [Scope, number] => [{ halal: true, city }, c.halal])] : []),
       ...(region.lunch ? [[{ lunch: true }, s.lunch] as [Scope, number], ...cities.map(([city, c]): [Scope, number] => [{ lunch: true, city }, c.lunch])] : []),
     ]),
     ...(await pickPlaces(region, indexable)).map((place) => ({ path: placePath(place), place })),

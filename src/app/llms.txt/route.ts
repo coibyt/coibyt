@@ -54,8 +54,9 @@ export async function GET() {
         const s = await sumsOf(region);
         const line = (of: Scope, n: number) => `- [${listTitle({ ...of, region }, "en")}](${SITE}/en${scopePath({ ...of, region })}): ${n}`;
         return [
-          `## Asian restaurants ${region.in.en}`,
+          region.base ? `## ${listTitle({ region }, "en")}` : `## Asian restaurants ${region.in.en}`,
           `${line({}, s.total)} restaurants with address, opening hours, dishes and prices where the restaurant publishes them. Data from OpenStreetMap and the restaurants' own websites; each page says when it was checked`,
+          ...(region.halal ? [line({ halal: true }, s.halal)] : []),
           ...(region.lunch ? [line({ lunch: true }, s.lunch)] : []),
           ...(s.buffet ? [line({ buffet: true }, s.buffet)] : []),
           ...s.kitchens.filter(([c, n]) => c !== "asian" && n >= 3).map(([c, n]) => line({ country: c }, n)),

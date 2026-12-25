@@ -58,6 +58,8 @@ export interface Place {
   alcohol?: boolean;
   kids?: boolean;
   wheelchair?: boolean;
+  /** Halal food: from its website or its name, or only from OpenStreetMap. */
+  halal?: "site" | "osm";
   /** Its website has a Vietnamese version. */
   vietnamese?: boolean;
   since?: number;
@@ -72,7 +74,7 @@ export interface Place {
 
 /** What the list and the map need (/api/restaurants/pins). `town` and `area`: the name
  * of a small town and the data file it is in (towns.ts), which also tells its holidays. */
-export type Pin = Pick<Place, "id" | "slug" | "city" | "district" | "name" | "countries" | "lat" | "lng" | "address" | "hours" | "special" | "tags" | "mains" | "checked"> & { photo?: string; town?: string; area?: string; buffet?: boolean; buffetPrice?: number; lunch?: boolean; lunchPrice?: number };
+export type Pin = Pick<Place, "id" | "slug" | "city" | "district" | "name" | "countries" | "lat" | "lng" | "address" | "hours" | "special" | "tags" | "mains" | "checked" | "halal"> & { photo?: string; town?: string; area?: string; buffet?: boolean; buffetPrice?: number; lunch?: boolean; lunchPrice?: number };
 /** A point on the map. `href`, `sub` and `label` are for places that are not restaurants (/asian-groceries), `size` for a whole town. */
 export type Dot = Pick<Pin, "id" | "slug" | "city" | "name" | "countries" | "lat" | "lng" | "address" | "town"> & { href?: string; sub?: string; label?: string; size?: number };
 /** Sushi on a belt: listed with the buffets, but only called all you can eat when the website says so. */
@@ -84,12 +86,12 @@ export const hasLunch = (p: Place) => !!p.lunch;
 export const BASE = "/asian-restaurants";
 export const BUFFET = `${BASE}/buffet`;
 /** The front page of one country's part. */
-export const regionBase = (r: Region) => (r.path ? `${BASE}/${r.path}` : BASE);
+export const regionBase = (r: Region) => r.base ?? (r.path ? `${BASE}/${r.path}` : BASE);
 export const placePath = (p: Pick<Place, "id" | "city" | "slug">) => `${regionBase(regionOf(p.id))}/${p.city}/${p.slug}`;
 /** Address parts after /asian-restaurants → the country, and the parts inside it. */
 export function splitPath(parts: string[]): { region: Region; rest: string[] } {
   const r = regionByPath(parts[0] ?? "");
-  return r ? { region: r, rest: parts.slice(1) } : { region: regionOf(""), rest: parts };
+  return r && !r.base ? { region: r, rest: parts.slice(1) } : { region: regionOf(""), rest: parts };
 }
 export const reviewId = (id: string) => `food:${id}`;
 export const eventId = (id: string) => `food-${id}`;
@@ -99,7 +101,8 @@ export const osmUrl = (osm: string) => `https://www.openstreetmap.org/${osm[0] =
 /** The parts of an Australian address, "<shop, street>, <suburb> <STATE> <postcode>": the street, the suburb and the state. */
 export const auAddress = (a?: string) => a?.match(/^(.+), (.+?) (NSW|VIC|QLD|WA|SA|TAS|ACT|NT)( \d{4})?$/) ?? null;
 
-/** Where part of the Australian data comes from. */
+/** Countries with places from Overture Maps besides OpenStreetMap. */
+export const usesOverture = (r: Region) => r.id === "AU" || r.id === "VN";
 export const OVERTURE = "https://docs.overturemaps.org/attribution/";
 
 export function km(a: { lat: number; lng: number }, b: { lat: number; lng: number }) {
