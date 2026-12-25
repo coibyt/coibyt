@@ -4,6 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import { CookingPot, Droplets, Fish, Leaf, List, LocateFixed, Map as MapIcon, Nut, Search, Snowflake, Soup, Wheat, type LucideIcon } from "lucide-react";
 import { PlaceMap } from "@/components/restaurants/place-map";
 import { useNow } from "@/components/restaurants/open-badge";
+import { facetsOf, type Facets } from "@/lib/groceries/facets";
 import { StoreCard } from "@/components/groceries/store-card";
 import { FILTER_GOODS, GOODS, SHOP_COUNTRIES, cityName, originText } from "@/lib/groceries/names";
 import { SHOP_REGIONS, type ShopRegionId } from "@/lib/groceries/regions";
@@ -17,20 +18,20 @@ const PAGE = 24;
 const ICONS: Record<string, LucideIcon> = { herbs: Leaf, fishsauce: Droplets, rice: Wheat, noodles: Soup, frozen: Snowflake, seafood: Fish, spices: Nut, household: CookingPot };
 const plain = (s: string) => s.toLowerCase().replace(/đ/g, "d").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 const field = "h-12 w-full min-w-0 rounded-2xl border border-ink-200 bg-white px-3 text-base text-ink-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#b08a3e]";
-const tally = (keys: string[]) => {
-  const m = new Map<string, number>();
-  keys.forEach((k) => m.set(k, (m.get(k) ?? 0) + 1));
-  return [...m].sort((a, b) => b[1] - a[1]);
-};
 
-/** What to buy, filters, list and map. All stores come with the page: there are about a hundred. */
-export function StoreExplorer({ stores, city: fixedCity, region: regionId, lang }: { stores: StorePin[]; city?: string; region: ShopRegionId; lang: Lang }) {
+/** What to buy, filters, list and map. The stores come with the page. In a big country only the best known ones do,
+ * with `facets` for the filters; the rest is fetched for the map, a filter or "show more". */
+export function StoreExplorer({ stores: first, facets, city: fixedCity, region: regionId, lang }: { stores: StorePin[]; facets?: Facets; city?: string; region: ShopRegionId; lang: Lang }) {
   const t = SHOP[lang];
   const region = SHOP_REGIONS[regionId];
   const now = useNow();
+  const [all, setAll] = useState<StorePin[] | null>(null);
+  const [failed, setFailed] = useState(false);
+  const stores = all ?? first;
   const [goods, setGoods] = useState<string[]>([]);
   const [country, setCountry] = useState("");
   const [city, setCity] = useState("");
+  const [suburb, setSuburb] = useState("");
   const [q, setQ] = useState("");
   const [open, setOpen] = useState(false);
   const [delivery, setDelivery] = useState(false);
@@ -48,30 +49,47 @@ export function StoreExplorer({ stores, city: fixedCity, region: regionId, lang 
     m.addEventListener("change", on);
     // A town without a page of its own links here with ?city=.
     const c = new URLSearchParams(window.location.search).get("city");
-    if (c && !fixedCity && stores.some((p) => p.city === c)) setCity(c);
+    if (c && !fixedCity && (facets ? facets.cities.some(([k]) => k === c) : first.some((p) => p.city === c))) setCity(c);
     return () => m.removeEventListener("change", on);
-  }, [fixedCity, stores]);
+  }, [fixedCity, first, facets]);
 
   const options = useMemo(
-    () => ({ goods: new Map(tally(stores.flatMap((p) => p.goods ?? []))), countries: tally(stores.flatMap((p) => p.countries)), cities: tally(stores.map((p) => p.city)), towns: new Map(stores.map((p) => [p.city, p.town ?? cityName(p.city, region, lang)])) }),
-    [stores, region, lang],
+    () => {
+      const f = facets ?? facetsOf(first, (c) => cityName(c, region, lang));
+      return { ...f, goods: new Map(f.goods), towns: new Map(f.cities.map(([c, name]) => [c, name])) };
+    },
+    [first, facets, region, lang],
   );
-  const active = !!(goods.length || country || city || q || open || delivery || me);
+  const active = !!(goods.length || country || city || suburb || q || open || delivery || me);
+  const missing = !!facets && !all;
+  const need = missing && !failed && (wide || mobileMap || active || shown > PAGE);
+  useEffect(() => {
+    if (!need) return;
+    let on = true;
+    fetch(`/api/groceries/pins/${region.path}`)
+      .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
+      .then((d: StorePin[]) => on && setAll(d))
+      .catch(() => on && setFailed(true));
+    return () => {
+      on = false;
+    };
+  }, [need, region.path]);
+  const waiting = missing && !failed && active;
   const found = useMemo(() => {
     const words = plain(q).split(/\s+/).filter(Boolean);
     const list = stores
-      .filter((p) => goods.every((g) => p.goods?.includes(g)) && (!country || p.countries.includes(country)) && (!city || p.city === city) && (!delivery || p.delivery))
+      .filter((p) => goods.every((g) => p.goods?.includes(g)) && (!country || p.countries.includes(country)) && (!city || p.city === city) && (!suburb || p.district === suburb) && (!delivery || p.delivery))
       .filter((p) => {
         if (!words.length) return true;
-        const text = plain([storeName(p), p.address, options.towns.get(p.city), ...p.countries.map((c) => SHOP_COUNTRIES[c].name[lang]), ...(p.goods ?? []).map((x) => GOODS[x][lang])].join(" "));
+        const text = plain([storeName(p), p.address, p.suburb, options.towns.get(p.city), ...p.countries.map((c) => SHOP_COUNTRIES[c].name[lang]), ...(p.goods ?? []).map((x) => GOODS[x][lang])].join(" "));
         return words.every((w) => text.includes(w));
       })
       .filter((p) => !open || (now && openState(openHours(p, now), now, region.food).state === "open"))
       .map((p) => ({ p, away: me ? km({ lat: me[0], lng: me[1] }, p) : undefined }));
     return me ? list.sort((a, b) => a.away! - b.away!) : list;
-  }, [stores, goods, country, city, delivery, q, open, now, me, lang, region, options]);
+  }, [stores, goods, country, city, suburb, delivery, q, open, now, me, lang, region, options]);
   const pins = useMemo(() => found.map(({ p }) => ({ ...p, name: storeName(p), href: storePath(p), sub: originText(p.countries.slice(0, 3), lang), label: t.details })), [found, lang, t]);
-  useEffect(() => setShown(PAGE), [goods, country, city, q, open, delivery, me]);
+  useEffect(() => setShown(PAGE), [goods, country, city, suburb, q, open, delivery, me]);
 
   function locate() {
     if (me) return setMe(null);
@@ -91,7 +109,7 @@ export function StoreExplorer({ stores, city: fixedCity, region: regionId, lang 
     );
   }
   function clear() {
-    setGoods([]); setCountry(""); setCity(""); setQ(""); setOpen(false); setDelivery(false); setMe(null);
+    setGoods([]); setCountry(""); setCity(""); setSuburb(""); setQ(""); setOpen(false); setDelivery(false); setMe(null);
   }
 
   const chip = (on: boolean) => `inline-flex min-h-[44px] items-center gap-2 rounded-full border px-4 text-sm font-semibold ${on ? "border-primary-800 bg-primary-800 text-white" : "border-ink-200 bg-white text-ink-700 hover:border-[#b08a3e]"}`;
@@ -146,7 +164,8 @@ export function StoreExplorer({ stores, city: fixedCity, region: regionId, lang 
             <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder={t.search} className={`${field} pl-10 placeholder:text-ink-400`} />
           </label>
           {select(t.country, t.allCountries, country, setCountry, options.countries.map(([k, n]) => [k, SHOP_COUNTRIES[k].name[lang], n]))}
-          {!fixedCity && select(t.city, t.allCities, city, setCity, options.cities.map(([k, n]) => [k, options.towns.get(k)!, n]))}
+          {!fixedCity && select(t.city, t.allCities, city, setCity, options.cities)}
+          {fixedCity && select(t.suburb, t.allSuburbs, suburb, setSuburb, options.suburbs)}
         </div>
         <div className="mt-3 flex flex-wrap items-center gap-2">
           <button type="button" onClick={locate} aria-pressed={!!me} disabled={locating} className={chip(!!me)}>
@@ -169,7 +188,7 @@ export function StoreExplorer({ stores, city: fixedCity, region: regionId, lang 
       </div>
 
       <div className="mt-5 flex min-h-[44px] items-center justify-between gap-3">
-        <p role="status" className="font-semibold text-ink-900">{t.stores(found.length)}</p>
+        <p role="status" className="font-semibold text-ink-900">{waiting ? t.loading : t.stores(missing && !active ? facets.total : found.length)}</p>
         <button type="button" onClick={() => setMobileMap(!mobileMap)} className={`${chip(false)} lg:hidden`}>
           {mobileMap ? <List className="h-4 w-4" aria-hidden /> : <MapIcon className="h-4 w-4" aria-hidden />}
           {mobileMap ? t.list : t.map}
@@ -178,7 +197,7 @@ export function StoreExplorer({ stores, city: fixedCity, region: regionId, lang 
 
       <div className="mt-3 lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,26rem)] lg:items-start lg:gap-6">
         <div className={mobileMap ? "hidden lg:block" : ""}>
-          {found.length === 0 ? (
+          {waiting ? null : found.length === 0 ? (
             <p className="rounded-3xl border border-ink-100 bg-white p-6 text-ink-700">{t.none}</p>
           ) : (
             <ul className="grid gap-5 sm:grid-cols-2">
@@ -189,7 +208,7 @@ export function StoreExplorer({ stores, city: fixedCity, region: regionId, lang 
               ))}
             </ul>
           )}
-          {shown < found.length && (
+          {!waiting && shown < (missing && !failed ? facets.total : found.length) && (
             <button type="button" onClick={() => setShown(shown + PAGE)} className="mt-6 min-h-[48px] w-full rounded-full bg-primary-900 px-6 text-sm font-bold text-white hover:bg-primary-800">
               {t.more}
             </button>

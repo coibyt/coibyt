@@ -5,6 +5,8 @@ const shops = (n: number) => (n === 1 ? "1 Laden" : `${n} Läden`);
 const asianShops = (n: number) => (n === 1 ? "1 Laden für asiatische Lebensmittel" : `${n} Läden für asiatische Lebensmittel`);
 
 export const de: ShopStrings = {
+  hoursCentre: "Von der Seite des Einkaufszentrums oder Marktes, nicht vom Laden bestätigt.",
+  bySuburb: "Nach Stadtteil", suburb: "Stadtteil", allSuburbs: "Alle Stadtteile", otherSuburbs: "Läden in anderen Stadtteilen", loading: "Liste wird geladen…",
   home: "Startseite",
   hub: "Asiamärkte",
   title: (where) => `Asiamärkte ${where}`,

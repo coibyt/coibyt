@@ -4,13 +4,14 @@
 // To add a country: an entry here (and its language in FoodLang, types.ts; TypeScript then lists
 // every text that is missing), its holidays, and src/content/restaurants/<code>/<city>.json with
 // ids "<code>-<slug>-<city>" (small towns: towns.ts). The rest (pages, map, sitemap, llms.txt, forms) follows by itself.
+import { AU_CITIES, auTimeZone } from "./australia";
 import { CZ_CITIES } from "./czechia";
 import { FR_CITIES } from "./france";
 import { DE_CITIES } from "./germany";
-import { czechHoliday, finnishHoliday, frenchHoliday, germanHoliday, polishHoliday } from "./holidays";
+import { australianHoliday, czechHoliday, finnishHoliday, frenchHoliday, germanHoliday, polishHoliday } from "./holidays";
 import type { FoodLang } from "./types";
 
-export type RegionId = "FI" | "PL" | "FR" | "DE" | "CZ";
+export type RegionId = "FI" | "PL" | "FR" | "DE" | "CZ" | "AU";
 
 export interface City {
   name: string;
@@ -33,7 +34,8 @@ export interface Region {
   /** The country's own language first. A page exists in these; other visitors get English. */
   langs: FoodLang[];
   currency: string;
-  timeZone: string;
+  /** A function where the time differs within the country; `area` as in `holiday`. */
+  timeZone: string | ((area?: string) => string);
   /** `area` is there for countries whose holidays differ by region: a small town's data file ("d67"), or a big city's slug. */
   holiday: (iso: string, area?: string) => boolean;
   postcode: RegExp;
@@ -50,6 +52,8 @@ export interface Region {
   /** The day the OpenStreetMap data and the websites were read. */
   day: string;
   center: [number, number];
+  /** No restaurants yet: the country has no /asian-restaurants pages, only its part of the grocery guide. */
+  soon?: boolean;
 }
 
 const FI_CITIES: Record<string, City> = Object.fromEntries(
@@ -94,8 +98,14 @@ export const REGIONS: Record<RegionId, Region> = {
     name: { vi: "Séc", en: "Czech Republic", fi: "Tšekki", pl: "Czechy", fr: "Tchéquie", de: "Tschechien", cs: "Česko" }, in: { vi: "ở Séc", en: "in the Czech Republic", fi: "Tšekissä", pl: "w Czechach", fr: "en Tchéquie", de: "in Tschechien", cs: "v Česku" },
     cities: CZ_CITIES, cityFiles: true, lunch: true, index: "contact", day: "2026-12-24", center: [49.8, 15.5],
   },
+  AU: {
+    id: "AU", path: "australia", prefix: "au-", langs: ["en", "vi"], currency: "AUD", timeZone: auTimeZone, holiday: australianHoliday, postcode: /\b\d{4}$/,
+    name: { vi: "Úc", en: "Australia", fi: "Australia", pl: "Australia", fr: "Australie", de: "Australien", cs: "Austrálie" }, in: { vi: "ở Úc", en: "in Australia", fi: "Australiassa", pl: "w Australii", fr: "en Australie", de: "in Australien", cs: "v Austrálii" },
+    cities: AU_CITIES, cityFiles: true, lunch: false, index: "read", day: "2026-12-25", center: [-28.5, 134.5], soon: true,
+  },
 };
-export const REGION_LIST = Object.values(REGIONS);
+/** The countries with restaurant pages. */
+export const REGION_LIST = Object.values(REGIONS).filter((r) => !r.soon);
 export const regionByPath = (path: string) => REGION_LIST.find((r) => r.path && r.path === path) ?? null;
 /** The country of a restaurant, from its id. */
 export const regionOf = (id: string) => REGION_LIST.find((r) => r.prefix && id.startsWith(r.prefix)) ?? REGIONS.FI;

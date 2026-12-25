@@ -4,6 +4,8 @@ import { pl } from "./strings-pl";
 import type { Lang } from "./types";
 
 const vi = {
+  hoursCentre: "Theo trang của trung tâm thương mại hoặc chợ nơi có cửa hàng, chưa xác nhận với cửa hàng.",
+  bySuburb: "Chọn theo khu", suburb: "Khu", allSuburbs: "Mọi khu", otherSuburbs: "Cửa hàng ở các khu khác", loading: "Đang tải danh sách…",
   home: "Trang chủ",
   hub: "Siêu thị châu Á",
   title: (where: string) => `Siêu thị châu Á ${where}`,
@@ -35,6 +37,8 @@ const vi = {
 export type ShopStrings = typeof vi;
 
 const en: ShopStrings = {
+  hoursCentre: "From the page of the shopping centre or market, not confirmed with the store.",
+  bySuburb: "Browse by suburb", suburb: "Suburb", allSuburbs: "All suburbs", otherSuburbs: "Stores in other suburbs", loading: "Loading the list…",
   home: "Home",
   hub: "Asian grocery stores",
   title: (where) => `Asian grocery stores ${where}`,
@@ -65,6 +69,8 @@ const en: ShopStrings = {
 };
 
 const fi: ShopStrings = {
+  hoursCentre: "Kauppakeskuksen tai torin sivulta, ei vahvistettu kaupalta.",
+  bySuburb: "Selaa kaupunginosittain", suburb: "Kaupunginosa", allSuburbs: "Kaikki kaupunginosat", otherSuburbs: "Kaupat muissa kaupunginosissa", loading: "Ladataan listaa…",
   home: "Etusivu",
   hub: "Aasialaiset ruokakaupat",
   title: (where) => `Aasialaiset ruokakaupat ${where}`,

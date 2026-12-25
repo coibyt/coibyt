@@ -17,6 +17,9 @@ export interface Store {
   city: string;
   name: string;
   branch?: string;
+  /** The suburb it stands in, and its slug where the city is made of many (Australia). */
+  suburb?: string;
+  district?: string;
   countries: string[];
   /** What the store sells according to a source (keys of GOODS). */
   goods?: string[];
@@ -32,7 +35,8 @@ export interface Store {
   instagram?: string;
   /** Monday to Sunday, "10:00-19:00"; "" = closed. */
   hours?: string[];
-  hoursFrom?: "site" | "osm" | "social";
+  /** "centre": the page of the shopping centre or market it stands in. */
+  hoursFrom?: "site" | "osm" | "social" | "centre";
   /** Dated exceptions from the store's own page: [date, hours or ""]. */
   special?: [string, string][];
   /** The Sunday hours are only for the Sundays when shops may open (regions.ts: openSundays). */
@@ -65,7 +69,7 @@ export interface Store {
 }
 
 /** What the list and the map need. */
-export type StorePin = Pick<Store, "id" | "slug" | "city" | "name" | "branch" | "countries" | "goods" | "lat" | "lng" | "address" | "hours" | "special" | "tradingSundays" | "checked"> & {
+export type StorePin = Pick<Store, "id" | "slug" | "city" | "suburb" | "district" | "name" | "branch" | "countries" | "goods" | "lat" | "lng" | "address" | "hours" | "special" | "tradingSundays" | "checked"> & {
   photo?: string;
   delivery?: boolean;
   /** The town's name, where the browser doesn't know it (restaurants/towns.ts). */

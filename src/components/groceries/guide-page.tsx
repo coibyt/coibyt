@@ -12,5 +12,5 @@ export async function ShopGuidePage({ locale, parts }: { locale: string; parts: 
   if (!f) notFound();
   if (f.kind === "store") return <StoreProfile p={f.store} lang={f.lang} />;
   if (f.kind === "market") return <MarketPage m={f.market} lang={f.lang} />;
-  return <GroceryListPage region={f.region} city={f.city} lang={f.lang} />;
+  return <GroceryListPage region={f.region} city={f.city} suburb={f.suburb} lang={f.lang} />;
 }

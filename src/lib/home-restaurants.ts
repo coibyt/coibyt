@@ -1,4 +1,4 @@
-import { REGIONS, type Region } from "./restaurants/regions";
+import { REGIONS, REGION_LIST, type Region } from "./restaurants/regions";
 
 /** Where the home page and the menu lead to the restaurant guide (owner, 2026-12-24). */
 const TABS = {
@@ -17,6 +17,6 @@ export const homeTabs = (locale: string) => TABS[locale as keyof typeof TABS] ??
  * known, the language decides: Polish means Poland, French France, German Germany,
  * Czech the Czech Republic. */
 export function restaurantRegion(country: string | null, locale: string): Region | null {
-  if (country) return Object.values(REGIONS).find((r) => r.id === country) ?? null;
+  if (country) return REGION_LIST.find((r) => r.id === country) ?? null;
   return locale === "cs" ? REGIONS.CZ : locale === "pl" ? REGIONS.PL : locale === "fr" ? REGIONS.FR : locale === "de" ? REGIONS.DE : REGIONS.FI;
 }

@@ -11,7 +11,7 @@
 import { REGIONS, type City, type Region } from "@/lib/restaurants/regions";
 import type { Lang, ShopText } from "./types";
 
-export type ShopRegionId = "FI" | "PL" | "DE";
+export type ShopRegionId = "FI" | "PL" | "DE" | "AU";
 
 export interface ShopRegion {
   id: ShopRegionId;
@@ -33,7 +33,16 @@ export interface ShopRegion {
   openSundays?: string[];
   /** What the country's Sunday and holiday rules mean for visitors, where there is no list of open Sundays. */
   sundayRule?: ShopText;
+  /** Hundreds of stores: the front page comes with the best known ones, and the browser fetches the rest when they are needed. */
+  lazyPins?: boolean;
+  /** Open data besides OpenStreetMap: [name, address]. */
+  credits?: [string, string][];
+  /** Address of the salon directory's page for a city, which has the same city names. */
+  salons?: { base: string; cities: string[]; langs: Lang[]; label: ShopText };
 }
+
+/** The cities of lib/listings/au-cities.ts (AU_IDS without "au-"); that file would bring its salons to the browser. */
+const AU_NAIL_CITIES = ["sydney", "melbourne", "brisbane", "perth", "adelaide", "gold-coast", "sunshine-coast", "central-coast", "canberra", "newcastle", "wollongong", "geelong", "hobart", "darwin", "moreton-bay", "mornington-peninsula", "mandurah", "cairns", "mackay", "bundaberg", "mildura", "traralgon", "albury-wodonga", "maitland", "coffs-harbour", "port-stephens", "tamworth", "byron-bay", "tweed-heads", "launceston", "albany", "nowra"];
 
 export const SHOP_REGIONS: Record<ShopRegionId, ShopRegion> = {
   FI: { id: "FI", food: REGIONS.FI, path: "", prefix: "", file: "stores", langs: ["fi", "en", "vi"], day: "2026-12-24" },
@@ -47,6 +56,18 @@ export const SHOP_REGIONS: Record<ShopRegionId, ShopRegion> = {
       de: "In Deutschland bleiben die meisten Läden an Sonntagen und gesetzlichen Feiertagen geschlossen. Ausnahmen gibt es zum Beispiel an Bahnhöfen. Welche Feiertage gelten, hängt vom Bundesland ab.",
       en: "In Germany most shops stay closed on Sundays and public holidays. There are exceptions, for example at railway stations. Which holidays apply depends on the state.",
       vi: "Ở Đức, phần lớn cửa hàng nghỉ Chủ nhật và ngày lễ. Một số nơi vẫn được mở, ví dụ ở nhà ga. Mỗi bang có ngày lễ riêng.",
+    },
+  },
+  AU: {
+    id: "AU", food: REGIONS.AU, path: "australia", prefix: "au-", file: "au", langs: ["en", "vi"], day: "2026-12-25", lazyPins: true,
+    sundayRule: {
+      en: "Most Asian grocery stores in Australia open on Sundays, some with shorter hours. Public holidays are different: larger shops have to close on days such as Good Friday and Christmas Day, while small shops may often open. The rules and some of the holidays depend on the state, so call before you go on a holiday.",
+      vi: "Phần lớn siêu thị châu Á ở Úc mở cửa Chủ nhật, có nơi đóng sớm hơn. Ngày lễ thì khác: tiệm lớn phải nghỉ vào những ngày như Thứ Sáu Tuần Thánh và Giáng sinh, còn tiệm nhỏ thường vẫn được mở. Mỗi bang có quy định và một số ngày lễ riêng, nên bạn gọi trước khi đi vào ngày lễ.",
+    },
+    credits: [["Overture Maps", "https://overturemaps.org/"], ["Australian Bureau of Statistics (CC BY 4.0)", "https://www.abs.gov.au/"]],
+    salons: {
+      base: "/australia/nail-salons", langs: ["en", "vi"], label: { en: "Nail salons", vi: "Tiệm nail" },
+      cities: AU_NAIL_CITIES,
     },
   },
 };

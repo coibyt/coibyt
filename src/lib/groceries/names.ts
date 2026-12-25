@@ -1,7 +1,7 @@
 import { COUNTRIES, cityName as foodCityName, inCity as foodInCity, join } from "@/lib/restaurants/names";
 import type { Region } from "@/lib/restaurants/regions";
 import { SHOP_REGIONS, type ShopRegion } from "./regions";
-import type { Lang } from "./types";
+import type { Lang, Store } from "./types";
 
 const t = (vi: string, en: string, fi: string, pl: string, de: string): Record<Lang, string> => ({ vi, en, fi, pl, de });
 
@@ -41,4 +41,8 @@ const withTowns = (r: ShopRegion, slug: string): Region => (r.towns?.[slug] ? { 
 export const cityName = (slug: string, r: ShopRegion = SHOP_REGIONS.FI, lang?: Lang) => foodCityName(slug, withTowns(r, slug), lang);
 /** "ở Tampere" / "in Tampere" / "Tampereella" / "w Warszawie" */
 export const inCity = (slug: string, lang: Lang, r: ShopRegion = SHOP_REGIONS.FI) => foodInCity(slug, lang, withTowns(r, slug));
+/** A suburb of a big city: "Cabramatta, Sydney". */
+export const inSuburb = (suburb: string, city: string, lang: Lang, r: ShopRegion) => `${lang === "vi" ? "ở" : "in"} ${suburb}, ${cityName(city, r, lang)}`;
+/** "in Cabramatta, Sydney" for a store whose suburb is known, else "in Sydney". */
+export const inPlace = (p: Pick<Store, "suburb" | "city">, lang: Lang, r: ShopRegion) => (p.suburb && p.suburb !== cityName(p.city, r) ? inSuburb(p.suburb, p.city, lang, r) : inCity(p.city, lang, r));
 export { join };

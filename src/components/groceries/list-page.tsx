@@ -1,24 +1,25 @@
-// The front page of a country's part of the grocery guide, or a town: hero, what to buy + filters + list + map, towns,
+// The front page of a country's part of the grocery guide, a town or a big city's suburb: hero, what to buy + filters + list + map, towns,
 // "add a missing store", and plain links to every store for search engines.
 import { Link } from "@/i18n/navigation";
 import { MissingForm } from "@/components/groceries/missing-form";
 import { StoreExplorer } from "@/components/groceries/explorer";
-import { MIN_CITY, liveShopRegions, loadStores, rankedStores, toStorePin } from "@/lib/groceries/data";
+import { facetsOf } from "@/lib/groceries/facets";
+import { MIN_CITY, liveShopRegions, loadStores, rankedStores, suburbPages, toStorePin } from "@/lib/groceries/data";
 import { marketsOf } from "@/lib/groceries/markets";
-import { cityName } from "@/lib/groceries/names";
+import { cityName, inCity } from "@/lib/groceries/names";
 import { shopBase, shopLangIn, type ShopRegion } from "@/lib/groceries/regions";
 import { FLEA } from "@/lib/flea/strings";
 import { FLEA_BASE } from "@/lib/flea/types";
 import { SHOP, shopNav } from "@/lib/groceries/strings";
 import { nextOpenSundays } from "@/lib/groceries/sundays";
 import { approvedTips, withTips } from "@/lib/groceries/tips";
-import { groceryLead, groceryTitle, listPath } from "@/lib/groceries/titles";
+import { groceryLead, groceryTitle, listPath, type Suburb } from "@/lib/groceries/titles";
 import { storeName, storePath, type Lang } from "@/lib/groceries/types";
 import { count } from "@/lib/restaurants/data";
 import { fmtDay, foodLang, regionBase } from "@/lib/restaurants/types";
 import { jsonLd, localizedUrl } from "@/lib/seo";
 
-export async function GroceryListPage({ region, city, lang }: { region: ShopRegion; city?: string; lang: Lang }) {
+export async function GroceryListPage({ region, city, suburb, lang }: { region: ShopRegion; city?: string; suburb?: Suburb; lang: Lang }) {
   const t = SHOP[lang];
   const base = shopBase(region);
   const where = region.food.in[lang];
@@ -26,14 +27,19 @@ export async function GroceryListPage({ region, city, lang }: { region: ShopRegi
   const others = countries.filter((x) => x.region.id !== region.id);
   const markets = marketsOf(region.id).filter((m) => !city || m.city === city);
   const sundays = nextOpenSundays(region, 6);
-  const stores = rankedStores(city ? all.filter((p) => p.city === city) : all).map((p) => withTips(p, tips));
+  const stores = rankedStores(city ? all.filter((p) => p.city === city && (!suburb || p.district === suburb.slug)) : all).map((p) => withTips(p, tips));
+  const suburbs = city ? suburbPages(all, city).filter(([s]) => s !== suburb?.slug) : [];
+  // The stores in suburbs without a page get their link on the city's page.
+  const rest = suburbs.length && !suburb ? stores.filter((p) => !suburbs.some(([s]) => s === p.district)).sort((a, b) => (a.suburb ?? "").localeCompare(b.suburb ?? "") || a.name.localeCompare(b.name)) : [];
   const cities = count(all.map((p) => p.city)).filter(([c]) => c !== city);
   const cityPages = cities.filter(([, n]) => n >= MIN_CITY);
   // Every store has a link here for search engines; in a big country the towns with a page of their own list theirs there.
   const listed = all.length > 300 ? cities.filter(([, n]) => n < MIN_CITY).sort((a, b) => cityName(a[0], region, lang).localeCompare(cityName(b[0], region, lang), lang)) : cities;
-  const title = groceryTitle(city, lang, region);
-  const path = listPath(region, city);
-  const crumbs: [string, string][] = [[t.home, "/"], [region.path ? shopNav(lang, region) : t.hub, base], ...(city ? [[cityName(city, region, lang), path] as [string, string]] : [])];
+  const title = groceryTitle(city, lang, region, suburb);
+  const path = listPath(region, city, suburb);
+  const pins = stores.map(toStorePin);
+  const salons = city && region.salons?.cities.includes(city) && region.salons.langs.includes(lang) ? region.salons : null;
+  const crumbs: [string, string][] = [[t.home, "/"], [region.path ? shopNav(lang, region) : t.hub, base], ...(city ? [[cityName(city, region, lang), listPath(region, city)] as [string, string]] : []), ...(suburb ? [[suburb.name, path] as [string, string]] : [])];
   const ld = [
     { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: crumbs.map(([name, p], i) => ({ "@type": "ListItem", position: i + 1, name, item: localizedUrl(lang, p === "/" ? "" : p) })) },
     { "@context": "https://schema.org", "@type": "CollectionPage", name: title, url: localizedUrl(lang, path), inLanguage: lang, mainEntity: { "@type": "ItemList", numberOfItems: stores.length, itemListElement: stores.slice(0, 50).map((p, i) => ({ "@type": "ListItem", position: i + 1, name: storeName(p), url: localizedUrl(lang, storePath(p)) })) } },
@@ -64,7 +70,11 @@ export async function GroceryListPage({ region, city, lang }: { region: ShopRegi
       </header>
 
       <div className="container space-y-12 py-8 sm:py-10">
-        <StoreExplorer stores={stores.map(toStorePin)} city={city} region={region.id} lang={lang} />
+        {!city && region.lazyPins ? (
+          <StoreExplorer stores={pins.slice(0, 48)} facets={facetsOf(pins, (c) => cityName(c, region, lang))} region={region.id} lang={lang} />
+        ) : (
+          <StoreExplorer stores={pins} city={city} region={region.id} lang={lang} />
+        )}
         {sundays.length > 0 && (
           <section className="rounded-3xl border border-[#eadfc6] bg-[#fdfaf2] p-6">
             <h2 className="text-xl font-extrabold tracking-tight text-ink-900">{t.sundayTitle}</h2>
@@ -95,7 +105,36 @@ export async function GroceryListPage({ region, city, lang }: { region: ShopRegi
         )}
         <MissingForm lang={lang} country={region.path ? region.id : undefined} />
 
-        {cityPages.length > 0 && (
+        {suburbs.length > 0 && (
+          <section>
+            <h2 className="text-2xl font-extrabold tracking-tight text-ink-900">{t.bySuburb}</h2>
+            <ul className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-5">
+              {suburbs.map(([slug, name, n]) => (
+                <li key={slug} className="grid">
+                  <Link href={listPath(region, city, { slug, name })} className={linkRow}>
+                    {name} <span className="font-normal text-ink-500">{n}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+        {rest.length > 0 && (
+          <section>
+            <h2 className="text-2xl font-extrabold tracking-tight text-ink-900">{t.otherSuburbs}</h2>
+            <ul className="mt-4 columns-1 gap-8 rounded-3xl border border-ink-100 bg-white p-6 text-sm sm:columns-2 lg:columns-3">
+              {rest.map((p) => (
+                <li key={p.id} className="break-inside-avoid">
+                  <Link href={storePath(p)} prefetch={false} className="inline-block py-1.5 text-ink-700 underline-offset-4 hover:text-primary-700 hover:underline">
+                    {p.name}{p.suburb && <span className="text-ink-500">, {p.suburb}</span>}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
+        {!suburb && cityPages.length > 0 && (
           <section>
             <h2 className="text-2xl font-extrabold tracking-tight text-ink-900">{t.byCity}</h2>
             <ul className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-5">
@@ -137,9 +176,16 @@ export async function GroceryListPage({ region, city, lang }: { region: ShopRegi
               {FLEA[foodLang(lang)].nav} <span aria-hidden className="text-[#b08a3e]">→</span>
             </Link>
           )}
-          <Link href={regionBase(region.food)} className={linkRow}>
-            {t.restaurants(where)} <span aria-hidden className="text-[#b08a3e]">→</span>
-          </Link>
+          {!region.food.soon && (
+            <Link href={regionBase(region.food)} className={linkRow}>
+              {t.restaurants(where)} <span aria-hidden className="text-[#b08a3e]">→</span>
+            </Link>
+          )}
+          {salons && (
+            <Link href={`${salons.base}/${city}`} className={linkRow}>
+              {salons.label[lang]} {inCity(city!, lang, region)} <span aria-hidden className="text-[#b08a3e]">→</span>
+            </Link>
+          )}
         </p>
         {!city && others.length > 0 && (
           <section>
@@ -157,6 +203,9 @@ export async function GroceryListPage({ region, city, lang }: { region: ShopRegi
         )}
         <p className="text-sm text-ink-500">
           {t.dataOn(fmtDay(region.day, lang))}. <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener" className="underline underline-offset-4">{t.osm}</a>
+          {region.credits?.map(([name, href]) => (
+            <span key={href}>, <a href={href} target="_blank" rel="noopener" className="underline underline-offset-4">{name}</a></span>
+          ))}
         </p>
       </div>
     </div>

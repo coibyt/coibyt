@@ -6,7 +6,7 @@ import { distance, placePath, regionBase, type Place } from "@/lib/restaurants/t
 import { storeArticleDe } from "./article-de";
 import { storeArticlePl } from "./article-pl";
 import type { Market } from "./markets";
-import { SHOP_COUNTRIES, cityName, goodsText, inCity, join } from "./names";
+import { SHOP_COUNTRIES, cityName, goodsText, inPlace, join } from "./names";
 import { shopBase, shopRegionOf } from "./regions";
 import { shopNav } from "./strings";
 import { storeName, type Lang, type Store } from "./types";
@@ -24,10 +24,10 @@ export function storeArticle(p: Store, lang: Lang, nearFood: { place: Place; km:
   const region = shopRegionOf(p.id);
   const base = shopBase(region);
   const street = p.address?.replace(new RegExp(`, ${region.food.postcode.source} `), ", ");
-  const food = regionBase(region.food);
   const n = storeName(p);
   const city = cityName(p.city, region, lang);
-  const at = inCity(p.city, lang, region);
+  const at = inPlace(p, lang, region);
+  const food = region.food.soon ? null : regionBase(region.food);
   const spot = street ? L(`tại ${street}`, `at ${street}`, `osoitteessa ${street}`) : at;
   const from = p.countries.length ? join(p.countries.map((c) => SHOP_COUNTRIES[c].name[lang]), lang) : null;
   const h = hoursText(weekHours(p) as unknown as Place, lang);
@@ -54,7 +54,7 @@ export function storeArticle(p: Store, lang: Lang, nearFood: { place: Place; km:
     market && L(`Cửa hàng nằm trong khu [${market.name}](${base}/${market.slug}).`, `The store is at [${market.name}](${base}/${market.slug}).`, `Kauppa on alueella [${market.name}](${base}/${market.slug}).`),
     hasCityPage
       ? L(`Xem thêm [siêu thị châu Á ở ${city}](${base}/${p.city}).`, `See all [Asian grocery stores in ${city}](${base}/${p.city}).`, `Katso kaikki [aasialaiset ruokakaupat ${at}](${base}/${p.city}).`)
-      : L(`Xem thêm [siêu thị châu Á ${region.food.in.vi}](${base}) và [nhà hàng châu Á](${food}).`, `See all [${shopNav("en", region)}](${base}) and [Asian restaurants](${food}).`, `Katso kaikki [aasialaiset ruokakaupat ${region.food.in.fi}](${base}) ja [aasialaiset ravintolat](${food}).`),
+      : L(`Xem thêm [siêu thị châu Á ${region.food.in.vi}](${base})${food ? ` và [nhà hàng châu Á](${food})` : ""}.`, `See all [${shopNav("en", region)}](${base})${food ? ` and [Asian restaurants](${food})` : ""}.`, `Katso kaikki [aasialaiset ruokakaupat ${region.food.in.fi}](${base}) ja [aasialaiset ravintolat](${food}).`),
   ]);
 
   // Answers only from the data

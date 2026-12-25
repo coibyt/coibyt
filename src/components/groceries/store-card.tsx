@@ -26,7 +26,7 @@ export function StoreCard({ p, lang, now, away }: { p: StorePin; lang: Lang; now
         <p className="mt-1 flex items-start gap-1.5 text-sm text-ink-500">
           <MapPin className="mt-0.5 h-4 w-4 shrink-0" aria-hidden />
           <span>
-            {p.address ? `${p.address.split(",")[0]}, ${town}` : town}
+            {p.suburb ? (p.address ?? (p.suburb === town ? town : `${p.suburb}, ${town}`)) : p.address ? `${p.address.split(",")[0]}, ${town}` : town}
             {away != null && <strong className="font-semibold text-ink-900"> · {distance(away, lang)}</strong>}
           </span>
         </p>

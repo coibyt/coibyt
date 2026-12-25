@@ -6,6 +6,8 @@ const shops = (n: number) => `${n} ${plCount(n, "sklep", "sklepy", "sklepów")}`
 const asianShops = (n: number) => `${n} ${plCount(n, "sklep z azjatycką żywnością", "sklepy z azjatycką żywnością", "sklepów z azjatycką żywnością")}`;
 
 export const pl: ShopStrings = {
+  hoursCentre: "Ze strony centrum handlowego lub targu, niepotwierdzone ze sklepem.",
+  bySuburb: "Przeglądaj według dzielnic", suburb: "Dzielnica", allSuburbs: "Wszystkie dzielnice", otherSuburbs: "Sklepy w innych dzielnicach", loading: "Wczytywanie listy…",
   home: "Strona główna",
   hub: "Sklepy azjatyckie",
   title: (where) => `Sklepy azjatyckie ${where}`,

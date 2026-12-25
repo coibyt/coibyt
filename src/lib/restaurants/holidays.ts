@@ -1,4 +1,6 @@
 // Public holidays of each country of the guide. On these days the opening hours are "ask first".
+import { auState } from "./australia";
+
 const fixed = (iso: string, days: string[]) => days.includes(iso.slice(5));
 
 /** Days since Easter Sunday (Good Friday is -2). */
@@ -55,5 +57,42 @@ export const germanHoliday = (iso: string, area = "") => {
     fixed(iso, ["01-01", "05-01", "10-03", "12-24", "12-25", "12-26", "12-31", ...(own?.days ?? []), ...(area === "muenchen" ? ["08-15"] : [])]) ||
     [-2, 0, 1, 39, 49, 50, ...(own?.easter ?? [])].includes(fromEaster(iso)) ||
     (state === "SN" && repentanceDay(iso))
+  );
+};
+
+/** The nth weekday of a month (0 = Sunday), or the last one (n = -1): nth("2027-06-14", 6, 1, 2) is the second Monday of June. */
+function nth(iso: string, month: number, day: number, n: number) {
+  const d = new Date(`${iso}T12:00:00Z`);
+  if (d.getUTCMonth() + 1 !== month || d.getUTCDay() !== day) return false;
+  const date = d.getUTCDate();
+  return n > 0 ? Math.ceil(date / 7) === n : date + 7 > new Date(Date.UTC(d.getUTCFullYear(), month, 0)).getUTCDate();
+}
+/** The Australian states' own days: [month, weekday, which one], from the states' official lists for 2026 to 2028. */
+const AU_DAYS: Record<string, [number, number, number][]> = {
+  nsw: [[6, 1, 2], [10, 1, 1]],
+  // Friday before the AFL Grand Final (usually the last one in September), Melbourne Cup Day
+  vic: [[3, 1, 2], [6, 1, 2], [9, 5, -1], [11, 2, 1]],
+  qld: [[5, 1, 1], [10, 1, 1]],
+  wa: [[3, 1, 1], [6, 1, 1], [9, 1, -1]],
+  sa: [[3, 1, 2], [6, 1, 2], [10, 1, 1]],
+  tas: [[3, 1, 2], [6, 1, 2]],
+  nt: [[5, 1, 1], [6, 1, 2], [8, 1, 1]],
+  act: [[3, 1, 2], [6, 1, 2], [10, 1, 1]],
+  // Show days of single towns
+  brisbane: [[8, 3, 2]], darwin: [[7, 5, 4]], "alice-springs": [[7, 5, 1]],
+};
+/** Australia: national days with the weekdays given for them when they fall on a weekend, Easter, and each state's own days.
+ * `area`: a big town, or the data file of a small one, which is its state. */
+export const australianHoliday = (iso: string, area = "") => {
+  const state = auState(area);
+  const md = iso.slice(5), wd = new Date(`${iso}T12:00:00Z`).getUTCDay();
+  return (
+    fixed(iso, ["01-01", "01-26", "04-25", "12-25", "12-26", ...(["qld", "sa", "nt"].includes(state) ? ["12-24"] : []), ...(["sa", "nt"].includes(state) ? ["12-31"] : [])]) ||
+    (wd === 1 && ["01-02", "01-03", "01-27", "01-28"].includes(md)) ||
+    ((wd === 1 || wd === 2) && (md === "12-27" || md === "12-28")) ||
+    (wd === 1 && ((md === "04-26" && state !== "vic" && state !== "tas") || (md === "04-27" && (state === "wa" || state === "act")))) ||
+    [-2, 0, 1, ...(state === "wa" || state === "tas" ? [] : [-1])].includes(fromEaster(iso)) ||
+    (state === "act" && wd === 1 && md >= "05-27" && md <= "06-02") ||
+    [...(AU_DAYS[state] ?? []), ...(AU_DAYS[area] ?? [])].some(([m, d, n]) => nth(iso, m, d, n))
   );
 };

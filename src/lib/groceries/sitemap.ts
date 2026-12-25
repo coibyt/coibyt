@@ -3,7 +3,7 @@
 import { FALLBACK_LOCALE, SITE, localizedUrl } from "@/lib/seo";
 import { regionLanguages } from "@/lib/restaurants/meta";
 import { count } from "@/lib/restaurants/data";
-import { MIN_CITY, liveShopRegions, loadStores, storeIndexable } from "./data";
+import { MIN_CITY, liveShopRegions, loadStores, storeIndexable, suburbPages } from "./data";
 import { marketsOf } from "./markets";
 import { shopBase, type ShopRegion } from "./regions";
 import { listPath } from "./titles";
@@ -17,7 +17,7 @@ export async function shopPages(r: ShopRegion): Promise<{ path: string; store?: 
   if (!all.length) return [];
   return [
     { path: shopBase(r) },
-    ...count(all.map((p) => p.city)).filter(([, n]) => n >= MIN_CITY).map(([city]) => ({ path: listPath(r, city) })),
+    ...count(all.map((p) => p.city)).filter(([, n]) => n >= MIN_CITY).flatMap(([city]) => [{ path: listPath(r, city) }, ...suburbPages(all, city).map(([slug, name]) => ({ path: listPath(r, city, { slug, name }) }))]),
     ...marketsOf(r.id).map((m) => ({ path: `${shopBase(r)}/${m.slug}` })),
     ...all.filter(storeIndexable).map((store) => ({ path: storePath(store), store })),
   ];

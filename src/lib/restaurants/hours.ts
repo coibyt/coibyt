@@ -36,7 +36,7 @@ function onDate(p: HoursOf, iso: string, holiday: Region["holiday"]): string | n
 
 export function openState(p: HoursOf, now: Date, region: Region = REGIONS.FI): OpenState {
   if (!p.hours) return { state: "unknown" };
-  const { iso, minutes } = local(now, region.timeZone);
+  const { iso, minutes } = local(now, typeof region.timeZone === "string" ? region.timeZone : region.timeZone(p.area ?? p.city));
   for (const s of spans(onDate(p, shift(iso, -1), region.holiday) ?? "")) if (s.to > 1440 && minutes < s.to - 1440) return { state: "open", until: s.b };
   const today = onDate(p, iso, region.holiday);
   if (today === null) return { state: "holiday" };

@@ -15,11 +15,12 @@ import { TipForm } from "@/components/groceries/tip-form";
 import { OwnerForm } from "@/components/restaurants/owner-form";
 import { PlaceMap } from "@/components/restaurants/place-map";
 import { storeArticle } from "@/lib/groceries/article";
-import { MIN_CITY, around, loadStores } from "@/lib/groceries/data";
+import { MIN_CITY, around, loadStores, suburbPages } from "@/lib/groceries/data";
 import { GOODS, SHOP_COUNTRIES, cityName, join, originText } from "@/lib/groceries/names";
 import { marketsOf } from "@/lib/groceries/markets";
 import { shopBase, shopRegionOf } from "@/lib/groceries/regions";
 import { SHOP, shopNav } from "@/lib/groceries/strings";
+import { listPath } from "@/lib/groceries/titles";
 import { nextOpenSundays } from "@/lib/groceries/sundays";
 import { approvedTips } from "@/lib/groceries/tips";
 import { shopEventId, shopReviewId, storeName, storePath, type Lang, type Store } from "@/lib/groceries/types";
@@ -39,6 +40,7 @@ export async function StoreProfile({ p, lang }: { p: Store; lang: Lang }) {
   const region = shopRegionOf(p.id);
   const base = shopBase(region);
   const town = cityName(p.city, region, lang);
+  const place = p.suburb && p.suburb !== town ? `${p.suburb}, ${town}` : town;
   const [stores, places, tips, rating] = await Promise.all([
     loadStores(region),
     placesNear(region.food, p.lat, p.lng),
@@ -55,6 +57,7 @@ export async function StoreProfile({ p, lang }: { p: Store; lang: Lang }) {
   const market = marketsOf(region.id).find((m) => m.slug === p.market);
   const cityPage = stores.filter((s) => s.city === p.city).length >= MIN_CITY;
   const name = storeName(p);
+  const suburb = p.district && suburbPages(stores, p.city).some(([s]) => s === p.district) ? { slug: p.district, name: p.suburb! } : null;
   const { sections, faq } = storeArticle(p, lang, nearFood.slice(0, 3), cityPage, market);
   const url = localizedUrl(lang, storePath(p));
   const ev = shopEventId(p.id);
@@ -65,15 +68,17 @@ export async function StoreProfile({ p, lang }: { p: Store; lang: Lang }) {
   const photos = p.photos ?? [];
   const cityHref = cityPage ? `${base}/${p.city}` : `${base}?city=${p.city}`;
   const hub = region.path ? shopNav(lang, region) : t.hub;
-  const crumbs: [string, string][] = [[hub, base], [town, cityHref]];
+  const crumbs: [string, string][] = [[hub, base], [town, cityHref], ...(suburb ? [[suburb.name, listPath(region, p.city, suburb)] as [string, string]] : [])];
   // One link per website: several pages of one site would show the same name again and again.
   const sources = [...(p.sources ?? []), ...(p.osm ? [osmUrl(p.osm)] : [])].filter((s, i, all) => all.findIndex((o) => host(o) === host(s)) === i);
   const postcode = p.address?.match(region.food.postcode)?.[0];
 
+  // Where the suburb is known, the address is "<shop, street>, <suburb> <STATE> <postcode>".
+  const local = p.suburb ? p.address?.match(/^(.+), (.+?) ([A-Z]{2,3})( \d{4})?$/) : null;
   const ld = [
     {
       "@context": "https://schema.org", "@type": "GroceryStore", "@id": url, name, url,
-      address: { "@type": "PostalAddress", ...(p.address ? { streetAddress: p.address.split(",")[0] } : {}), ...(postcode ? { postalCode: postcode } : {}), addressLocality: cityName(p.city, region), addressCountry: region.id },
+      address: { "@type": "PostalAddress", ...(p.address ? { streetAddress: local?.[1] ?? p.address.split(",")[0] } : {}), ...(postcode ? { postalCode: postcode } : {}), addressLocality: local?.[2] ?? p.suburb ?? cityName(p.city, region), ...(local ? { addressRegion: local[3] } : {}), addressCountry: region.id },
       geo: { "@type": "GeoCoordinates", latitude: p.lat, longitude: p.lng },
       hasMap: directions,
       ...(p.story?.[lang] ? { description: p.story[lang] } : {}),
@@ -86,7 +91,7 @@ export async function StoreProfile({ p, lang }: { p: Store; lang: Lang }) {
       ...(rating?._count.rating ? { aggregateRating: { "@type": "AggregateRating", ratingValue: Number(rating._avg.rating!.toFixed(1)), reviewCount: rating._count.rating } } : {}),
     },
     ...(faq.length ? [faqJsonLd(faq.map((f) => [f.q, f.a] as const))] : []),
-    { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [[t.home, ""] as [string, string], [hub, base] as [string, string], ...(cityPage ? [[town, cityHref] as [string, string]] : []), [name, storePath(p)] as [string, string]].map(([n, path], i) => ({ "@type": "ListItem", position: i + 1, name: n, item: localizedUrl(lang, path) })) },
+    { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [[t.home, ""] as [string, string], [hub, base] as [string, string], ...(cityPage ? [[town, cityHref] as [string, string]] : []), ...(suburb ? [[suburb.name, listPath(region, p.city, suburb)] as [string, string]] : []), [name, storePath(p)] as [string, string]].map(([n, path], i) => ({ "@type": "ListItem", position: i + 1, name: n, item: localizedUrl(lang, path) })) },
   ];
   const gold = "inline-flex min-h-[48px] items-center gap-2 rounded-full bg-[#e8d3a6] px-5 text-sm font-bold text-primary-900 hover:bg-[#f0dfba]";
   const line = "inline-flex min-h-[48px] items-center gap-2 rounded-full border border-white/35 px-5 text-sm font-bold text-white hover:bg-white/10";
@@ -128,7 +133,7 @@ export async function StoreProfile({ p, lang }: { p: Store; lang: Lang }) {
             <p className="mt-2 text-lg font-medium text-[#e8d3a6]">{originText(p.countries, lang)}</p>
             <p className="mt-3 flex items-start gap-2 text-white/85">
               <MapPin className="mt-0.5 h-5 w-5 shrink-0" aria-hidden />
-              {p.address ?? town}
+              {p.address ?? place}
             </p>
             {p.hours && (
               <div className="mt-3">
@@ -192,7 +197,7 @@ export async function StoreProfile({ p, lang }: { p: Store; lang: Lang }) {
                     </dl>
                   </>
                 )}
-                <p className="mt-3 text-sm text-ink-500">{p.hoursFrom === "site" && p.checked ? t.hoursSite(fmtDay(p.checked, lang)) : p.hoursFrom === "social" ? t.hoursSocial : t.hoursOsm}</p>
+                <p className="mt-3 text-sm text-ink-500">{p.hoursFrom === "site" && p.checked ? t.hoursSite(fmtDay(p.checked, lang)) : p.hoursFrom === "social" ? t.hoursSocial : p.hoursFrom === "centre" ? t.hoursCentre : t.hoursOsm}</p>
               </>
             ) : (
               <p className="mt-2 text-sm text-ink-700">{t.hoursUnknown}</p>

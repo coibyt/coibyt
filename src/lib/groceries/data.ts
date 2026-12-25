@@ -44,11 +44,22 @@ export const cityStores = (all: Store[], city: string) => {
   return list.length >= MIN_CITY ? list : null;
 };
 
+/** The suburbs with enough stores for a page of their own (/<city>/<suburb>), biggest first: [slug, name, stores]. */
+export function suburbPages(all: Store[], city: string): [string, string, number][] {
+  const m = new Map<string, [string, string, number]>();
+  for (const p of all) {
+    if (p.city !== city || !p.district || !p.suburb) continue;
+    const s = m.get(p.district) ?? m.set(p.district, [p.district, p.suburb, 0]).get(p.district)!;
+    s[2]++;
+  }
+  return [...m.values()].filter((s) => s[2] >= MIN_CITY).sort((a, b) => b[2] - a[2] || a[1].localeCompare(b[1]));
+}
+
 export const toStorePin = (p: Store): StorePin => {
   const r = shopRegionOf(p.id);
   const small = r.towns?.[p.city] ?? (r.food.cities[p.city]?.file ? r.food.cities[p.city] : null);
   return {
-    id: p.id, slug: p.slug, city: p.city, name: p.name, branch: p.branch, countries: p.countries, goods: p.goods, lat: p.lat, lng: p.lng,
+    id: p.id, slug: p.slug, city: p.city, suburb: p.suburb, district: p.district, name: p.name, branch: p.branch, countries: p.countries, goods: p.goods, lat: p.lat, lng: p.lng,
     address: p.address, hours: p.hours, special: p.special, tradingSundays: p.tradingSundays, checked: p.checked, photo: p.photos?.[0], delivery: p.delivery || !!p.onlineShop || undefined,
     ...(small ? { town: small.name, area: small.file } : {}),
   };
