@@ -445,6 +445,7 @@ model Business {
   resources               Resource[]
   classSchedules          ClassSchedule[]
   classWaitlist           ClassWaitlist[]
+  listingClaim            ListingClaim?
 
   @@index([ownerId])
   @@index([status])
@@ -3934,4 +3935,41 @@ model OwnerStartMail {
   sentAt DateTime @default(now())
 
   @@id([userId, topic])
+}
+
+/// Someone asking for a salon's page in the directory (src/content/listings,
+/// src/lib/claims): "Nhận trang này". An admin decides; once approved the owner may
+/// link their VaraaAi salon to the page.
+model ListingClaim {
+  id          String    @id @default(cuid())
+  /// The secret in the applicant's own link (/claim/status/<token>), only ever sent to their email.
+  token       String    @unique @db.VarChar(64)
+  listingId   String    @db.VarChar(100)
+  /// listingId while APPROVED, otherwise null: a page has one confirmed owner at most.
+  approvedFor String?   @unique @db.VarChar(100)
+  name        String    @db.VarChar(80)
+  role        String    @db.VarChar(10) // OWNER | MANAGER | AGENT
+  email       String    @db.VarChar(191)
+  phone       String    @db.VarChar(40)
+  note        String?   @db.Text
+  locale      String    @db.VarChar(8)
+  /// A business paper (JPEG or PDF); deleted as soon as the admin has decided.
+  proof       Bytes?    @db.MediumBlob
+  proofType   String?   @db.VarChar(40)
+  status      String    @default("NEW") @db.VarChar(10) // NEW (email not confirmed) | PENDING | ASKED | APPROVED | REJECTED | REVOKED
+  confirmedAt DateTime?
+  question    String?   @db.Text
+  answer      String?   @db.Text
+  /// How the admin checked: EMAIL | PHONE | PAPER.
+  method      String?   @db.VarChar(10)
+  /// Why it was turned down or taken back, as told to the applicant.
+  reason      String?   @db.Text
+  decidedAt   DateTime?
+  businessId  String?   @unique
+  business    Business? @relation(fields: [businessId], references: [id], onDelete: SetNull)
+  linkedAt    DateTime?
+  createdAt   DateTime  @default(now())
+
+  @@index([listingId])
+  @@index([status, createdAt])
 }

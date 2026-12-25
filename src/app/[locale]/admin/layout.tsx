@@ -3,6 +3,7 @@ import { redirect } from "@/i18n/navigation";
 import { getTranslations } from "next-intl/server";
 import { DashboardSidebar } from "@/components/dashboard-sidebar";
 import { adminSupportUnreadCount } from "@/lib/support";
+import { waitingClaims } from "@/lib/claims/server";
 import { prisma } from "@/lib/prisma";
 
 export default async function AdminLayout({
@@ -29,6 +30,11 @@ export default async function AdminLayout({
     { href: "/admin/marketing-email", label: locale === "vi" ? "Hộp thư email marketing" : locale === "fi" ? "Markkinoinnin postilaatikko" : "Marketing mailbox" },
     { href: "/admin/vara-points", label: locale === "vi" ? "Điểm Vara & email" : locale === "fi" ? "Vara-pisteet ja sähköposti" : "Vara points & email" },
     { href: "/admin/loyalty-lite", label: locale === "vi" ? "Thẻ tích điểm miễn phí" : locale === "fi" ? "Ilmaiset kanta-asiakaskortit" : "Free loyalty cards" },
+    {
+      href: "/admin/listing-claims",
+      label: locale === "vi" ? "Nhận trang tiệm" : locale === "fi" ? "Sivujen hallintapyynnöt" : "Salon page requests",
+      badge: await waitingClaims(),
+    },
     {
       href: "/admin/listing-reviews",
       label: locale === "vi" ? "Đánh giá tiệm" : locale === "fi" ? "Salonkiarvostelut" : "Salon reviews",

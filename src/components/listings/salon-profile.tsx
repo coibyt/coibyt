@@ -6,9 +6,14 @@
 // a button instead.
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { BadgeCheck } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { alternatesFor, faqJsonLd, jsonLd, localizedUrl, metaDescription, SEO_LOCALES } from "@/lib/seo";
 import { prisma } from "@/lib/prisma";
+import { LinkedSalonBooking } from "@/components/claims/linked-salon";
+import { claimPath } from "@/lib/claims/code";
+import { claimOf } from "@/lib/claims/public";
+import { CLAIM } from "@/lib/claims/strings";
 import { SalonPhoto } from "@/components/listings/salon-photo";
 import { SalonArticle } from "@/components/listings/salon-article";
 import { ARTICLE_STRINGS, salonArticle } from "@/lib/listings/article";
@@ -70,7 +75,7 @@ const APPROX = {
 
 export type ProfileParams = Promise<{ locale: string; id: string }>;
 
-/** Owners in Germany, Poland, the Czech Republic, the UK and Australia can ask for changes or removal without an account. */
+/** Owners in every country but Vietnam can ask for changes or removal without an account. */
 const CHANGE: Record<Lang, string> = {
   vi: "Yêu cầu sửa hoặc xóa thông tin của tiệm",
   en: "Ask us to change or remove this information",
@@ -97,10 +102,14 @@ export async function profileMetadata(marketId: MarketId, params: ProfileParams)
   const from = amounts.length ? ` ${lang === "fi" ? "Alk." : lang === "en" ? "From" : lang === "de" ? "Ab" : lang === "pl" ? "Od" : lang === "cs" ? "Od" : "Từ"} ${fmtMoney(Math.min(...amounts), m.currency, lang)}.` : "";
   const description = metaDescription(`${l.name}, ${l.address}. ${services}.${from}`);
   const path = profilePath(m, l.id);
+  // Once the owner has linked their VaraaAi salon, /b/… is this salon's page for Google.
+  const { salon } = await claimOf(l.id);
+  const seo = directorySeo(m, path, p.locale);
   return {
     title: { absolute: title },
     description,
-    ...directorySeo(m, path, p.locale),
+    ...seo,
+    ...(salon ? { alternates: { canonical: localizedUrl(p.locale, `/b/${salon.slug}`) } } : {}),
     openGraph: { title, description, url: localizedUrl(p.locale, path), siteName: "VaraaAi", type: "website", images: [ogImage(p.locale)] },
   };
 }
@@ -149,7 +158,9 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
   const nearby = nearbyListings(m, l);
   const area = placeName(m, l.area, lang);
   const firstService = l.services[0];
-  const [mapOwn, reviewRows] = await Promise.all([
+  const c = CLAIM[lang].page;
+  const [{ claimed, salon }, mapOwn, reviewRows] = await Promise.all([
+    claimOf(l.id),
     varaaaiMapBusinesses(m, null),
     prisma.listingReview.findMany({ where: { listingId: l.id, parentId: null, status: "VISIBLE" }, select: { rating: true } }).catch(() => []),
   ]);
@@ -166,7 +177,7 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
       ? [{ app: "facebook" as const, href: l.facebook, headerOnly: l.openData && !FB_POSTS.has(l.id) }]
       : []),
     ...socialPages(l).map((x) => ({ app: x.app, href: x.href, src: x.embed })),
-    ...(site && site !== l.bookingUrl ? [{ app: "website" as const, href: site, src: (siteEmbeds as Record<string, string>)[l.id] }] : []),
+    ...(site && (salon || site !== l.bookingUrl) ? [{ app: "website" as const, href: site, src: (siteEmbeds as Record<string, string>)[l.id] }] : []),
   ];
 
   const structured = {
@@ -184,8 +195,12 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
 
   return (
     <div className="bg-mist-50">
-      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(structured)} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(faqJsonLd(article.faq.map((f) => [f.q, f.a] as const)))} />
+      {!salon && (
+        <>
+          <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(structured)} />
+          <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(faqJsonLd(article.faq.map((f) => [f.q, f.a] as const)))} />
+        </>
+      )}
 
       <section className="relative overflow-hidden bg-primary-800">
         <div className="pointer-events-none absolute -right-24 -top-32 h-96 w-96 rounded-full bg-coral-400/25 blur-3xl" />
@@ -198,6 +213,11 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
             </Link>
           </nav>
           <h1 className="max-w-3xl text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl">{l.name}</h1>
+          {claimed && (
+            <p className="mt-3 inline-flex items-center gap-1.5 rounded-full border border-[#e8d3a6]/60 bg-[#e8d3a6]/15 px-3 py-1 text-sm font-semibold text-[#e8d3a6]">
+              <BadgeCheck className="h-4 w-4" aria-hidden /> {c.badge}
+            </p>
+          )}
           <p className="mt-3 text-sm text-primary-100 sm:text-base">{l.address}</p>
           <SalonActions id={l.id} name={l.name} address={l.address} path={profilePath(m, l.id)} lang={lang} />
           <SalonStats id={l.id} lang={lang} />
@@ -209,7 +229,7 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
             ))}
           </div>
           <div className="mt-5 flex flex-wrap gap-2">
-            {l.bookingUrl && (
+            {(salon || l.bookingUrl) && (
               <a href="#varaus" className="rounded-full bg-[#e8d3a6] px-5 py-2.5 text-sm font-bold text-primary-900 hover:bg-[#f0dfba]">
                 {t.bookTitle(l.name)} ↓
               </a>
@@ -228,13 +248,13 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
               </TrackLink>
             )}
           </div>
-          <p className="mt-5 max-w-2xl text-xs leading-relaxed text-primary-100/80">{l.openData ? OPEN_DATA[lang] : t.notOnVaraaai}</p>
+          <p className="mt-5 max-w-2xl text-xs leading-relaxed text-primary-100/80">{salon ? c.onVaraaai : l.openData ? OPEN_DATA[lang] : t.notOnVaraaai}</p>
         </div>
       </section>
 
       <div className="container max-w-4xl space-y-10 py-10">
-        {photo && <SalonPhoto name={l.name} photo={photo} lang={lang} tall />}
-        <section id="varaus" className="scroll-mt-20">
+        {photo && !salon?.coverUrl && <SalonPhoto name={l.name} photo={photo} lang={lang} tall />}
+        {salon ? <LinkedSalonBooking listingId={l.id} salon={salon} title={t.bookTitle(l.name)} lang={lang} t={c} /> : <section id="varaus" className="scroll-mt-20">
           <h2 className="text-2xl font-extrabold tracking-tight text-ink-900">{t.bookTitle(l.name)}</h2>
           {l.bookingUrl ? (
             <>
@@ -268,11 +288,11 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
           ) : (
             <p className="mt-2 text-sm text-ink-600">{l.facebook && !ownWebsite(l) ? (l.phone ? PHONE_OR_FACEBOOK : FACEBOOK_ONLY)[lang] : ownWebsite(l) ? SEE_WEBSITE[lang] : t.noOnline}</p>
           )}
-        </section>
+        </section>}
 
         {pages.length > 0 && <SalonPages id={l.id} name={l.name} pages={pages} lang={lang} />}
 
-        {l.prices.length === 0 && l.services.some((sv) => referencePrice(m, sv, lang)) && (
+        {!salon && l.prices.length === 0 && l.services.some((sv) => referencePrice(m, sv, lang)) && (
           <section>
             <h2 className="text-2xl font-extrabold tracking-tight text-ink-900">{REFERENCE_STRINGS[lang].title}</h2>
             <div className="mt-4 rounded-3xl border border-[#e8d3a6] bg-white p-5">
@@ -292,7 +312,7 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
           </section>
         )}
 
-        {l.prices.length > 0 && (
+        {!salon && l.prices.length > 0 && (
           <section>
             <h2 className="text-2xl font-extrabold tracking-tight text-ink-900">{t.prices}</h2>
             <div className="mt-4 space-y-5 rounded-3xl border border-ink-100 bg-white p-5">
@@ -354,19 +374,20 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
           <ReportClosed id={l.id} name={l.name} lang={lang} />
         </section>
 
-        <SalonArticle sections={article.sections} faq={article.faq} faqTitle={ARTICLE_STRINGS[lang].faq} />
+        {/* Written from the directory's data (other booking pages, older prices), so not next to the salon's own. */}
+        {!salon && <SalonArticle sections={article.sections} faq={article.faq} faqTitle={ARTICLE_STRINGS[lang].faq} />}
 
         <SalonReviews id={l.id} name={l.name} lang={lang} />
 
         {nearby.length > 0 && (
           <section>
             <h2 className="text-2xl font-extrabold tracking-tight text-ink-900">{t.nearby}</h2>
-            <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+            <ul className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">
               {nearby.map((n) => (
                 <li key={n.id}>
                   <Link href={profilePath(m, n.id)} className="block h-full rounded-2xl border border-ink-100 bg-white px-4 py-3 hover:border-primary-200">
-                    <span className="block font-semibold text-ink-900">{n.name}</span>
-                    <span className="block truncate text-xs text-ink-500">{n.address}</span>
+                    <span className="block break-words font-semibold text-ink-900">{n.name}</span>
+                    <span className="block break-words text-xs text-ink-500">{n.address}</span>
                   </Link>
                 </li>
               ))}
@@ -374,24 +395,31 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
           </section>
         )}
 
-        <section className="rounded-3xl bg-primary-800 p-6 text-white sm:p-8">
+        {claimed ? (
+          <p>
+            <Link href={claimPath(l.id)} rel="nofollow" prefetch={false} className="inline-flex min-h-[44px] items-center text-sm font-semibold text-ink-600 underline underline-offset-4 hover:text-primary-700">
+              {c.dispute}
+            </Link>
+          </p>
+        ) : <section className="rounded-3xl bg-primary-800 p-6 text-white sm:p-8">
           <h2 className="text-xl font-extrabold">{s.ownerTitle}</h2>
           <p className="mt-2 max-w-2xl text-sm leading-relaxed text-primary-100">{s.claim}</p>
           <TrackLink
-            href={`/${lang === "vi" ? "" : `${lang}/`}business?claim=${l.id}`}
+            href={`${lang === "vi" ? "" : `/${lang}`}${claimPath(l.id)}`}
+            nofollow
             event={`claim:${l.id}`}
             className="mt-4 inline-flex rounded-full bg-[#e8d3a6] px-5 py-2.5 text-sm font-bold text-primary-900 hover:bg-[#f0dfba]"
           >
             {s.claimCta} →
           </TrackLink>
-          {(countryOf(m) === "DE" || countryOf(m) === "PL" || countryOf(m) === "CZ" || countryOf(m) === "GB" || countryOf(m) === "AU") && (
+          {countryOf(m) !== "VN" && (
             <p className="mt-4 text-sm">
               <Link href="/support" className="text-primary-100 underline underline-offset-4 hover:text-white">
                 {CHANGE[lang]}
               </Link>
             </p>
           )}
-        </section>
+        </section>}
       </div>
     </div>
   );

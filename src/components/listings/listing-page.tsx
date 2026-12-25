@@ -2,8 +2,11 @@
 // Vietnam: /salon/…). Route files only pick the market.
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { ArrowRight, CalendarCheck } from "lucide-react";
+import { ArrowRight, BadgeCheck, CalendarCheck } from "lucide-react";
 import { prisma } from "@/lib/prisma";
+import { claimPath } from "@/lib/claims/code";
+import { claimedListings } from "@/lib/claims/public";
+import { CLAIM } from "@/lib/claims/strings";
 import { Link } from "@/i18n/navigation";
 import { faqJsonLd, jsonLd, localizedUrl, metaDescription } from "@/lib/seo";
 import { ogImage } from "@/lib/og-image";
@@ -229,7 +232,7 @@ function FromPrice({ l, m, service, lang }: { l: Listing; m: Market; service: st
 const PHOTOS = salonPhotos as Record<string, string>;
 const FB_NONE = new Set<string>(facebookEmbeds.none);
 
-function OtherSalonCard({ l, m, service, lang, rating }: { l: Listing; m: Market; service: string; lang: Lang; rating?: Rating }) {
+function OtherSalonCard({ l, m, service, lang, rating, claimed }: { l: Listing; m: Market; service: string; lang: Lang; rating?: Rating; claimed: boolean }) {
   const t = LISTING_STRINGS[lang];
   const profile = `${lang === "vi" ? "" : `/${lang}`}${profilePath(m, l.id)}`;
   const prices = l.prices.filter((x) => x.service === service);
@@ -307,10 +310,18 @@ function OtherSalonCard({ l, m, service, lang, rating }: { l: Listing; m: Market
       </div>
       <ShowOnMapButton id={l.id} center={mapFocus(m, l)} lang={lang} />
       <p className="mt-3 border-t border-ink-50 pt-3 text-xs text-ink-500">
-        {t.claim}{" "}
-        <TrackLink href={`/${lang === "vi" ? "" : `${lang}/`}business?claim=${l.id}`} event={`claim:${l.id}`} className="font-semibold text-primary-700 underline-offset-2 hover:underline">
-          {t.claimCta} →
-        </TrackLink>
+        {claimed ? (
+          <span className="inline-flex items-center gap-1 font-semibold text-[#8a6a2a]">
+            <BadgeCheck className="h-4 w-4" aria-hidden /> {CLAIM[lang].page.badge}
+          </span>
+        ) : (
+          <>
+            {t.claim}{" "}
+            <TrackLink href={`${lang === "vi" ? "" : `/${lang}`}${claimPath(l.id)}`} nofollow event={`claim:${l.id}`} className="font-semibold text-primary-700 underline-offset-2 hover:underline">
+              {t.claimCta} →
+            </TrackLink>
+          </>
+        )}
       </p>
     </li>
   );
@@ -332,7 +343,7 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
   const d = await load(m, p);
   if (!d) notFound();
   const { lang, service, place, own, range, total } = d;
-  const [mapOwn, ratings] = await Promise.all([varaaaiMapBusinesses(m, service), visitorRatings(d.others)]);
+  const [mapOwn, ratings, { claimed }] = await Promise.all([varaaaiMapBusinesses(m, service), visitorRatings(d.others), claimedListings()]);
   const others = bestRatedFirst(d.others, ratings);
   const t = LISTING_STRINGS[lang];
   const h1 = pageHeading(m, service, place, lang);
@@ -501,7 +512,7 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
                 )}
                 <ul className="grid grid-cols-1 gap-4">
                   {g.items.slice(0, fullCards).map((l) => (
-                    <OtherSalonCard key={l.id} l={l} m={m} service={service} lang={lang} rating={ratings.get(l.id)} />
+                    <OtherSalonCard key={l.id} l={l} m={m} service={service} lang={lang} rating={ratings.get(l.id)} claimed={claimed.has(l.id)} />
                   ))}
                 </ul>
                 {g.items.length > fullCards && (

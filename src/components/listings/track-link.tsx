@@ -36,12 +36,14 @@ export function TrackLink({
   href,
   event,
   external,
+  nofollow,
   className,
   children,
 }: {
   href: string;
   event: string;
   external?: boolean;
+  nofollow?: boolean;
   className?: string;
   children: React.ReactNode;
 }) {
@@ -50,7 +52,7 @@ export function TrackLink({
       href={href}
       className={className}
       onClick={() => trackListing(event)}
-      {...(external ? { target: "_blank", rel: "nofollow noopener noreferrer" } : {})}
+      {...(external ? { target: "_blank", rel: "nofollow noopener noreferrer" } : nofollow ? { rel: "nofollow" } : {})}
     >
       {children}
     </a>

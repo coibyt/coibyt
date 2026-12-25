@@ -1,3 +1,4 @@
+import { claimedListings } from "@/lib/claims/public";
 import { liveWhere } from "@/lib/market/server";
 import { FORMS_PAGES } from "@/lib/toolkit/forms";
 import { TOOLKIT_PAGES, toolkitLang } from "@/lib/toolkit/paths";
@@ -208,6 +209,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const byCategory = new Map<string, Date | undefined>();
   const categorySalons = new Map<string, number>();
   const salonEntries: Entry[] = [];
+  // Directory salons whose owner linked a VaraaAi salon: /b/… is listed for them instead.
+  const { linked } = await claimedListings();
   let newest: Date | undefined;
 
   for (const b of businesses) {
@@ -318,7 +321,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     // What a service costs in a city (/prices/…): only cities where enough salons publish prices.
     ...pricePages().flatMap(({ m, service, prices }) => directoryEntries(m, pricePath(m, service), 0.7, "monthly", new Date(`${prices.checkedTo}T12:00:00Z`))),
     // One page per directory salon (/salonki/…, /tiem/…).
-    ...Object.values(MARKETS).flatMap((m) => m.listings.flatMap((l) => directoryEntries(m, profilePath(m, l.id), 0.5, "monthly", latestCheck([l.checkedAt]), true))),
+    ...Object.values(MARKETS).flatMap((m) => m.listings.filter((l) => !linked.has(l.id)).flatMap((l) => directoryEntries(m, profilePath(m, l.id), 0.5, "monthly", latestCheck([l.checkedAt]), true))),
     ...(await restaurantEntries()),
     ...(await groceryEntries()),
     ...(await fleaEntries()),

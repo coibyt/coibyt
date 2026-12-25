@@ -29,6 +29,9 @@ const META_PIXEL_ID = "7997185890363074";
 
 const RTL_LOCALES = new Set(["ar", "he"]);
 
+/** A salon owner's secret link (/claim/status/<token>), also while signing in on the way there: its address isn't sent to Google or Meta. */
+const SECRET_ADDRESS = "/claim(\\/|%2F)status/i.test(location.href)";
+
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations("meta");
@@ -85,7 +88,7 @@ export default async function LocaleLayout({
         <script
           dangerouslySetInnerHTML={{
             __html: `gtag('js', new Date());
-gtag('config', '${GOOGLE_TAG_ID}');`,
+if(!${SECRET_ADDRESS})gtag('config', '${GOOGLE_TAG_ID}');`,
           }}
         />
         {/* Meta Pixel for Facebook/Instagram Ads — same /embed exclusion
@@ -101,8 +104,8 @@ t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
 fbq('consent', window.__varaaaiConsent && window.__varaaaiConsent.granted ? 'grant' : 'revoke');
-fbq('init', '${META_PIXEL_ID}');
-fbq('track', 'PageView');`,
+if(!${SECRET_ADDRESS}){fbq('init', '${META_PIXEL_ID}');
+fbq('track', 'PageView');}`,
           }}
         />
       </head>

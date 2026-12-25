@@ -26,7 +26,7 @@ const AI_CRAWLERS = [
 
 export default async function robots(): Promise<MetadataRoute.Robots> {
   // Private areas, both unprefixed (vi) and under a locale prefix (/en/...).
-  const privatePaths = ["/business/dashboard", "/admin", "/account", "/auth", "/booking"];
+  const privatePaths = ["/business/dashboard", "/admin", "/account", "/auth", "/booking", "/claim/"];
   const disallow = ["/api/", "/embed/", ...privatePaths, ...privatePaths.map((p) => `/*${p}`)];
   return {
     rules: [

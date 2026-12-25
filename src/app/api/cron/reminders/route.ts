@@ -1,3 +1,5 @@
+import { ensureClaims } from "@/lib/claims/setup";
+import { tidyClaims } from "@/lib/claims/server";
 import { purgeOldAds } from "@/lib/market/server";
 import { submitChangedPages } from "@/lib/indexnow";
 import { NextResponse } from "next/server";
@@ -289,6 +291,9 @@ export async function GET(req: Request) {
     console.error("[cron] purgeOldAds", err);
     return 0;
   });
+
+  // Requests for a salon's page that were turned down or never confirmed (src/lib/claims).
+  if (await ensureClaims()) await tidyClaims().catch((err) => console.error("[cron] tidyClaims", err));
 
   return NextResponse.json({ ok: true, marketPurged, indexNow, wheelInvites, classWaitlist, reminder24h, autoCancelled, reminder2h, reminder15min, reviewRequests, aftercare, rebookReminders, campaigns, referrals, incomeReminders, weekScheduleAsks, telegramReminders, telegramSchedule, academyUpdates, ownerStart });
 }
