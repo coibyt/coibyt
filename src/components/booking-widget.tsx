@@ -66,7 +66,9 @@ interface Slot {
   startsAt: string;
   endsAt: string;
   staffId: string;
+  /** The main service alone, at this staff member's price. */
   priceCents: number;
+  /** The whole visit: main service, add-ons and extra services together. */
   durationMin: number;
   /** Present only when this slot splits the selected services across
    * different staff members, back-to-back — no single staff could do
@@ -278,8 +280,8 @@ export function BookingWidget({
   const hasBankInfo = !!(bankInfo?.bankName && bankInfo?.bankAccountNumber);
   const paymentMethods = PAYMENT_METHODS.filter((m) => m.id !== "BANK_TRANSFER" || hasBankInfo);
 
-  // What the service actually costs/takes depends on which staff member ends
-  // up doing it — each can have their own price/duration override. Once a
+  // What the service actually costs depends on which staff member ends up
+  // doing it — each can have their own price override. Once a
   // slot is picked, trust that (the server already resolved the real staff
   // for "any staff" bookings); before that, preview either the selected
   // staff's own numbers, or the cheapest staff's when "any" is still picked.
@@ -293,9 +295,6 @@ export function BookingWidget({
   const effectiveServicePriceCents = selectedSlot
     ? selectedSlot.priceCents
     : previewStaff?.priceCentsOverride ?? service.priceCents;
-  const effectiveServiceDurationMin = selectedSlot
-    ? selectedSlot.durationMin
-    : previewStaff?.durationMinOverride ?? service.durationMin;
 
   function toggleAddOn(id: string) {
     setSelectedAddOnIds((prev) => {
@@ -1060,9 +1059,7 @@ export function BookingWidget({
             <p className="text-sm text-primary-100">
               {staffOptions.find((s) => s.id === selectedSlot.staffId)?.name ?? (selectedStaff?.name || t("anyStaff"))}
               {" · "}
-              {effectiveServiceDurationMin + selectedAddOns.reduce((sum, a) => sum + a.durationMin, 0) +
-                extraServices.reduce((sum, s) => sum + s.durationMin, 0)}{" "}
-              {tCommon("min")}
+              {selectedSlot.durationMin} {tCommon("min")}
             </p>
           )}
         </div>

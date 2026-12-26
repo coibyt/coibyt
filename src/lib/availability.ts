@@ -31,10 +31,13 @@ export interface AvailableSlot {
   /** staffId that would take this booking when the customer picked "any staff"
    * — for a split/combo slot, this is the PRIMARY service's staff. */
   staffId: string;
-  /** This staff member's own price/duration for the base service (their
-   * StaffService override, or the service's own price/duration otherwise) —
-   * add-ons and extra services are summed on top of this by the caller. */
+  /** This staff member's own price for the base service (their StaffService
+   * override, or the service's own price otherwise) — add-ons and extra
+   * services are summed on top of this by the caller. */
   priceCents: number;
+  /** The whole visit as the customer sees it, startsAt to endsAt: the base
+   * service (with this staff member's override), add-ons and extra services
+   * already included, the salon's buffer not. Never add those on top. */
   durationMin: number;
   /** Present only when no single staff member could do every selected
    * service back-to-back, so each one is done by whichever staff is free,
