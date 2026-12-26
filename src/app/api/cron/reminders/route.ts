@@ -5,6 +5,7 @@ import { submitChangedPages } from "@/lib/indexnow";
 import { NextResponse } from "next/server";
 import { deleteStaleTrials } from "@/lib/loyalty-lite";
 import { prisma } from "@/lib/prisma";
+import { visitEndsAt } from "@/lib/visit-end";
 import { sendMail, appointmentReminderEmail, reviewRequestEmail } from "@/lib/mailer";
 import { localeForCountry } from "@/lib/countries";
 import { sendDueCampaigns } from "@/lib/marketing-send";
@@ -88,7 +89,7 @@ export async function GET(req: Request) {
       businessCity: b.business.city,
       googleMapsUrl: b.business.googleMapsUrl,
       businessPhone: b.business.phone,
-      endsAt: b.endsAt,
+      endsAt: await visitEndsAt(b),
       bookingId: b.id,
       businessLogoUrl: b.business.logoUrl,
       salonUrl: `${siteUrl}/b/${b.business.slug}`,
@@ -133,7 +134,7 @@ export async function GET(req: Request) {
       businessCity: b.business.city,
       googleMapsUrl: b.business.googleMapsUrl,
       businessPhone: b.business.phone,
-      endsAt: b.endsAt,
+      endsAt: await visitEndsAt(b),
       bookingId: b.id,
       businessLogoUrl: b.business.logoUrl,
       salonUrl: `${siteUrl}/b/${b.business.slug}`,
@@ -165,7 +166,7 @@ export async function GET(req: Request) {
       businessCity: b.business.city,
       googleMapsUrl: b.business.googleMapsUrl,
       businessPhone: b.business.phone,
-      endsAt: b.endsAt,
+      endsAt: await visitEndsAt(b),
       bookingId: b.id,
       businessLogoUrl: b.business.logoUrl,
       salonUrl: `${siteUrl}/b/${b.business.slug}`,

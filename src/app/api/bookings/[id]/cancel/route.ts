@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { auth } from "@/auth";
 import { prisma } from "@/lib/prisma";
+import { visitEndsAt } from "@/lib/visit-end";
 import { sendMail, ownerBookingCancelledEmail, bookingCancelledEmail } from "@/lib/mailer";
 import { localeForCountry } from "@/lib/countries";
 import { emailStaffAboutBooking } from "@/lib/staff-booking-email";
@@ -59,7 +60,7 @@ export async function POST(
           currency: booking.currency,
           bookingId: booking.id,
           startsAt: booking.startsAt,
-          endsAt: booking.endsAt,
+          endsAt: await visitEndsAt(booking),
           locale,
           businessTimezone: booking.business.timezone,
           businessName: booking.business.name,
@@ -78,7 +79,7 @@ export async function POST(
           businessName: booking.business.name,
           serviceName: booking.service.name,
           startsAt: booking.startsAt,
-          endsAt: booking.endsAt,
+          endsAt: await visitEndsAt(booking),
           bookingId: booking.id,
           locale: localeForCountry(booking.business.country),
           businessTimezone: booking.business.timezone,

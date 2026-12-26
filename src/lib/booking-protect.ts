@@ -1,6 +1,7 @@
 import { randomBytes } from "crypto";
 import { formatInTimeZone } from "date-fns-tz";
 import { prisma } from "@/lib/prisma";
+import { visitEndsAt } from "@/lib/visit-end";
 import { awardPoints } from "@/lib/vara-points";
 import { sendPushToUser } from "@/lib/push";
 import { localeForCountry } from "@/lib/countries";
@@ -206,7 +207,7 @@ async function afterCancellation(b: ConfirmPageBooking, by: "customer" | "auto")
           currency: b.currency,
           bookingId: b.id,
           startsAt: b.startsAt,
-          endsAt: b.endsAt,
+          endsAt: await visitEndsAt(b),
           locale,
           businessTimezone: b.business.timezone,
           businessName: b.business.name,
@@ -223,9 +224,9 @@ async function afterCancellation(b: ConfirmPageBooking, by: "customer" | "auto")
 
 /* ---------- emails ---------- */
 
-function appointmentPanel(b: ConfirmPageBooking, locale: string, eyebrow: string, accent: string) {
+async function appointmentPanel(b: ConfirmPageBooking, locale: string, eyebrow: string, accent: string) {
   const S = bookingProtectStrings(locale);
-  const d = dateParts(b.startsAt, b.endsAt, locale, b.business.timezone);
+  const d = dateParts(b.startsAt, await visitEndsAt(b), locale, b.business.timezone);
   return panel(
     appointmentHeader(d, eyebrow, accent) +
       hairline(18) +
@@ -251,7 +252,7 @@ export async function sendPendingApprovalEmail(bookingId: string) {
   const body = [
     greeting(bookingHi(locale), b.customer.name),
     para(S.pendingIntro(esc(b.service.name), esc(b.business.name))),
-    appointmentPanel(b, locale, S.pendingEyebrow, C.gold),
+    await appointmentPanel(b, locale, S.pendingEyebrow, C.gold),
     notice(null, esc(S.pendingNote), "gold", 20),
   ].join("");
   await sendMail({
@@ -280,7 +281,7 @@ export async function sendClosedEmail(bookingId: string, kind: "declined" | "aut
   const body = [
     greeting(bookingHi(locale), b.customer.name),
     para(intro),
-    `<div style="opacity:.75">${appointmentPanel(b, locale, S.closedEyebrow, "#9b93a8")}</div>`,
+    `<div style="opacity:.75">${await appointmentPanel(b, locale, S.closedEyebrow, "#9b93a8")}</div>`,
     button(`${siteUrl()}/b/${b.business.slug}`, esc(S.pageBookAgain)),
   ].join("");
   await sendMail({

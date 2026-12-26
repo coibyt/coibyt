@@ -6,6 +6,7 @@ import { rememberBookingCreator } from "@/lib/booking-creators";
 import { findCampaignOffer, salonDay } from "@/lib/campaign-offer";
 import { findUsableVoucher, notifyVoucherUsed, takeVoucher } from "@/lib/loyalty-voucher";
 import { prisma } from "@/lib/prisma";
+import { visitEndsAt } from "@/lib/visit-end";
 import { inviteForMail } from "@/lib/share/invite-mail";
 import { addMinutes, format } from "date-fns";
 import { createStripeCheckoutSession } from "@/lib/payments/stripe";
@@ -429,7 +430,7 @@ export async function createBookingAndPayment(params: {
           currency: booking.currency,
           bookingId: booking.id,
           startsAt: booking.startsAt,
-          endsAt: booking.endsAt,
+          endsAt: await visitEndsAt(booking),
           businessCountry: service.business.country,
           businessTimezone: service.business.timezone,
           businessName: service.business.name,
@@ -447,7 +448,7 @@ export async function createBookingAndPayment(params: {
         serviceName: visitServiceName(service.name, extraServices, addOns),
         serviceDescription: extraServices.length || addOns.length ? null : service.description,
         startsAt: booking.startsAt,
-        endsAt: booking.endsAt,
+        endsAt: await visitEndsAt(booking),
         bookingId: booking.id,
         businessLogoUrl: service.business.logoUrl,
         salonUrl: `${params.siteUrl}/b/${service.business.slug}`,
@@ -492,7 +493,7 @@ export async function createBookingAndPayment(params: {
         currency: booking.currency,
         bookingId: booking.id,
         startsAt: booking.startsAt,
-        endsAt: booking.endsAt,
+        endsAt: await visitEndsAt(booking),
         businessCountry: service.business.country,
         businessTimezone: service.business.timezone,
         businessName: service.business.name,
@@ -662,7 +663,7 @@ export async function sendBookingConfirmationEmail(bookingId: string) {
     serviceName,
     serviceDescription: full.extraServices.length || full.addOns.length ? null : full.service.description,
     startsAt: full.startsAt,
-    endsAt: full.endsAt,
+    endsAt: await visitEndsAt(full),
     bookingId: full.id,
     businessLogoUrl: full.business.logoUrl,
     salonUrl: `${siteUrl}/b/${full.business.slug}`,
@@ -697,7 +698,7 @@ export async function sendBookingConfirmationEmail(bookingId: string) {
     currency: full.currency,
     bookingId: full.id,
     startsAt: full.startsAt,
-    endsAt: full.endsAt,
+    endsAt: await visitEndsAt(full),
     businessCountry: full.business.country,
     businessTimezone: full.business.timezone,
     businessName: full.business.name,
@@ -740,7 +741,7 @@ export async function sendBookingRescheduledEmail(bookingId: string, opts?: { fo
     serviceName: visitServiceName(full.service.name, full.extraServices, full.addOns),
     serviceDescription: full.extraServices.length || full.addOns.length ? null : full.service.description,
     startsAt: full.startsAt,
-    endsAt: full.endsAt,
+    endsAt: await visitEndsAt(full),
     bookingId: full.id,
     businessLogoUrl: full.business.logoUrl,
     salonUrl: `${siteUrl}/b/${full.business.slug}`,
