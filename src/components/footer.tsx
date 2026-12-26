@@ -27,6 +27,7 @@ import { vnWords } from "@/lib/restaurants/vietnam-texts";
 import { shopNav } from "@/lib/groceries/strings";
 import { SHOP_BASE } from "@/lib/groceries/types";
 import { savedStrings } from "@/lib/saved-strings";
+import { videoStrings } from "@/lib/video/strings";
 
 export async function Footer() {
   const [t, locale] = await Promise.all([getTranslations("footer"), getLocale()]);
@@ -147,6 +148,7 @@ export async function Footer() {
             { href: IMPORT_BASE, label: locale === "vi" || locale === "en" ? IMPORTS[importLang(locale)].nav : "" },
             { href: "/academy", label: academyNavLabel(locale) },
             { href: "/wiki", label: wikiStrings(locale).nav },
+            { href: "/video", label: videoStrings(locale).nav },
           ].filter((l) => l.label)}
         />
         <FooterColumn

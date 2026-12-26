@@ -15,6 +15,9 @@ import { AreaPostCard } from "@/components/wiki/area-views";
 import { FEATURED, START_HERE } from "@/lib/wiki/featured";
 import { wikiStrings } from "@/lib/wiki/strings";
 import type { WikiArticle } from "@/lib/wiki/types";
+import { VideoCard } from "@/components/video/card";
+import { VIDEOS, VIDEO_PATH } from "@/lib/video";
+import { videoStrings } from "@/lib/video/strings";
 import { ArticleCard, ArticleRow, GOLD, SERIF, cardMeta } from "@/components/wiki/parts";
 
 type Params = Promise<{ locale: string }>;
@@ -310,6 +313,25 @@ export default async function WikiHubPage({ params, searchParams }: { params: Pa
             </section>
           ))}
         </>
+      )}
+
+      {/* the videos are in Vietnamese only */}
+      {lang === "vi" && !query && VIDEOS.length > 0 && (
+        <section className="container pt-16">
+          <div className="flex flex-wrap items-end justify-between gap-3">
+            <h2 className={`${SERIF} text-3xl font-bold text-ink-900`}>{videoStrings(lang).title}</h2>
+            <Link href={VIDEO_PATH} className="text-sm font-extrabold text-primary-600 hover:text-primary-800">
+              {videoStrings(lang).all}
+            </Link>
+          </div>
+          <ul className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {VIDEOS.slice(0, 3).map((v) => (
+              <li key={v.slug}>
+                <VideoCard v={v} />
+              </li>
+            ))}
+          </ul>
+        </section>
       )}
 
       {/* where the knowledge comes from, and the product behind it */}

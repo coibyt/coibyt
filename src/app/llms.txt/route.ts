@@ -20,6 +20,7 @@ import { loadImports } from "@/lib/imports/data";
 import { CHAINS, CITIES } from "@/lib/imports/names";
 import { IMPORTS } from "@/lib/imports/strings";
 import { IMPORT_BASE } from "@/lib/imports/types";
+import { videoLlmsLines } from "@/lib/video/feeds";
 import { wikiLlmsLines } from "@/lib/wiki/sitemap";
 
 // Lists the live salons, so it is built per request (and cached for an hour).
@@ -142,6 +143,7 @@ export async function GET() {
     `- [Support](${SITE}/en/support)`,
     `- [VaraaAi Academy](${SITE}/en/academy): free video courses for salon owners, beauty professionals and customers`,
     "",
+    ...videoLlmsLines(),
     ...wikiLlmsLines(),
     "## Salons on VaraaAi",
     ...salons.map((s) => {

@@ -52,3 +52,6 @@ public/social/**/*.mp4
 
 # Explainer videos of /loyalty-lite and /business (src/lib/explainer-videos.ts): uploaded like the others
 public/explainer/**/*.mp4
+
+# Videos of /video (src/lib/video): uploaded like the others
+public/video/**/*.mp4

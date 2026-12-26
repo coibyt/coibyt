@@ -15,6 +15,7 @@ import { MIN_CITY, loadStores, storeIndexable } from "@/lib/groceries/data";
 import { FLEA_MIN_CITY, fleaIndexable, loadFleas } from "@/lib/flea/data";
 import { FLEA_BASE, FLEA_DAY, fleaPath } from "@/lib/flea/types";
 import { SHOP_BASE, SHOP_DAY, storePath } from "@/lib/groceries/types";
+import { videoSitemap } from "@/lib/video/feeds";
 import { wikiAreaSitemap, wikiSitemap } from "@/lib/wiki/sitemap";
 import { listLibraryWebsites } from "@/lib/website-library";
 import { INDUSTRIES } from "@/lib/template-seo";
@@ -307,6 +308,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     // The Wiki: one written article per Academy lesson, only in the languages it is written in.
     ...wikiSitemap().map((e) => ({ ...e, url: e.url.replace(/&/g, "&amp;") })),
     ...(await wikiAreaSitemap()),
+    ...videoSitemap(),
     ...entry("/support", 0.4, "monthly"),
     ...entry("/directory", 0.3, "daily", newest),
     // Salon directories (/salongit/…, /salon/…): only pages with enough salons to be indexed.
