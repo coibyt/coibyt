@@ -218,6 +218,21 @@ export async function staffBranches(userId: string) {
     .map((b) => ({ id: b.id, name: b.name }));
 }
 
+/** Their rows at the other branches that follow this row's hours (none when
+ * Staff.syncBranchHours is off). */
+export async function syncedBranchRows(staffId: string): Promise<string[]> {
+  const s = await prisma.staff.findUnique({
+    where: { id: staffId },
+    select: { branchGroup: true, syncBranchHours: true, business: { select: { ownerId: true } } },
+  });
+  if (!s?.branchGroup || !s.syncBranchHours) return [];
+  const others = await prisma.staff.findMany({
+    where: { branchGroup: s.branchGroup, id: { not: staffId }, active: true, business: { ownerId: s.business.ownerId } },
+    select: { id: true },
+  });
+  return others.map((o) => o.id);
+}
+
 /** For someone whose hours are kept the same at every branch
  * (Staff.syncBranchHours): copies this row's whole schedule onto their other
  * active rows. A row with no schedule of its own follows its salon's opening

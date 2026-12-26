@@ -634,6 +634,19 @@ function OwnShiftBanner({ window, locale }: { window: DayWindow | null; locale: 
   );
 }
 
+/** One person's own hours; tried twice. Null when they can't be read — never
+ * an empty list, which would show them as working all the salon's hours. */
+async function fetchStaffHours(staffId: string): Promise<StaffHourRow[] | null> {
+  for (let i = 0; i < 2; i++) {
+    if (i > 0) await new Promise((r) => setTimeout(r, 1500));
+    const d = await fetch(`/api/business/staff/${staffId}/hours`)
+      .then((r) => (r.ok ? r.json() : null))
+      .catch(() => null);
+    if (d) return d.hours ?? [];
+  }
+  return null;
+}
+
 export function BookingCalendar({
   staff,
   services,
@@ -794,6 +807,14 @@ export function BookingCalendar({
   const [customerDetail, setCustomerDetail] = useState<CustomerDetail | null>(null);
   const [loadingCustomerDetail, setLoadingCustomerDetail] = useState(false);
   const [businessHours, setBusinessHours] = useState<DayWindow[]>([]);
+  // Hours may have been changed in another tab: read them again when the
+  // owner comes back to this one.
+  const [hoursRefresh, setHoursRefresh] = useState(0);
+  useEffect(() => {
+    const onShow = () => document.visibilityState === "visible" && setHoursRefresh((n) => n + 1);
+    document.addEventListener("visibilitychange", onShow);
+    return () => document.removeEventListener("visibilitychange", onShow);
+  }, []);
   const [staffHoursMap, setStaffHoursMap] = useState<Map<string, StaffHourRow[]>>(new Map());
   const [resizing, setResizing] = useState<{ staffId: string; edge: "open" | "close" } | null>(null);
   const [pendingHoursChange, setPendingHoursChange] = useState<{
@@ -907,15 +928,10 @@ export function BookingCalendar({
         .then((r) => (r.ok ? r.json() : { hours: [] }))
         .then((d) => setBusinessHours(d.hours ?? []))
         .catch(() => setBusinessHours([])),
-      ...staff.map((s) =>
-        fetch(`/api/business/staff/${s.id}/hours`)
-          .then((r) => (r.ok ? r.json() : { hours: [] }))
-          .then((d) => [s.id, d.hours ?? []] as const)
-          .catch(() => [s.id, []] as const)
-      ),
+      ...staff.map((s) => fetchStaffHours(s.id).then((h) => [s.id, h] as const)),
     ]).then((results) => {
-      const entries = results.slice(1) as (readonly [string, StaffHourRow[]])[];
-      setStaffHoursMap(new Map(entries));
+      const entries = results.slice(1) as (readonly [string, StaffHourRow[] | null])[];
+      setStaffHoursMap(new Map(entries.filter((e): e is [string, StaffHourRow[]] => e[1] !== null)));
       setOwnHoursLoaded(true);
     });
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -923,16 +939,19 @@ export function BookingCalendar({
 
   useEffect(() => {
     if (!isOwner || staff.length === 0) return;
-    Promise.all(
-      staff.map((s) =>
-        fetch(`/api/business/staff/${s.id}/hours`)
-          .then((r) => (r.ok ? r.json() : { hours: [] }))
-          .then((d) => [s.id, d.hours ?? []] as const)
-          .catch(() => [s.id, []] as const)
-      )
-    ).then((entries) => setStaffHoursMap(new Map(entries)));
+    // Each column gets its hours as soon as they arrive; one that can't be
+    // read keeps what it showed before.
+    let alive = true;
+    for (const s of staff) {
+      fetchStaffHours(s.id).then((h) => {
+        if (alive && h) setStaffHoursMap((prev) => new Map(prev).set(s.id, h));
+      });
+    }
+    return () => {
+      alive = false;
+    };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [isOwner, staff.map((s) => s.id).join(",")]);
+  }, [isOwner, staff.map((s) => s.id).join(","), hoursRefresh]);
 
   const staffColor = useMemo(() => {
     const map = new Map<string, string>();
@@ -1032,18 +1051,43 @@ export function BookingCalendar({
       .map((t) => ({ ...t, from: Math.max(new Date(t.startsAt).getTime(), start), to: Math.min(new Date(t.endsAt).getTime(), end) }));
   }
 
-  // The staff member's working window for the currently displayed day — from
-  // their own custom schedule if they have one, else the business's own
-  // hours. Only a single continuous window is supported here (most salons
-  // run one shift a day), matching what the two drag handles can represent.
-  function getStaffWindow(staffId: string, date: Date): DayWindow | null {
+  // The staff member's shifts for the given day, earliest first — from their
+  // own schedule if they have one, else the business's own hours. An empty
+  // window at midnight is how a fully closed week is stored: no shift.
+  function getStaffWindows(staffId: string, date: Date): DayWindow[] {
     const period = activeStaffPeriod(
       groupStaffHours(staffHoursMap.get(staffId) ?? []),
       format(date, "yyyy-MM-dd")
     );
     const weekday = date.getDay();
-    if (period) return period.windows.find((r) => r.weekday === weekday) ?? null;
-    return businessHours.find((r) => r.weekday === weekday) ?? null;
+    return (period ? period.windows : businessHours)
+      .filter((r) => r.weekday === weekday && r.closeMinute > 0)
+      .sort((a, b) => a.openMinute - b.openMinute);
+  }
+
+  // The first shift, which is what the two drag handles change.
+  function getStaffWindow(staffId: string, date: Date): DayWindow | null {
+    return getStaffWindows(staffId, date)[0] ?? null;
+  }
+
+  // The parts of a day (in px on the grid) when none of these people work.
+  function offHours(staffIds: string[], date: Date, edited?: DayWindow): { top: number; height: number }[] {
+    const windows = staffIds
+      .flatMap((id) => (edited ? [edited, ...getStaffWindows(id, date).slice(1)] : getStaffWindows(id, date)))
+      .filter((w) => w.closeMinute > w.openMinute)
+      .sort((a, b) => a.openMinute - b.openMinute);
+    const gaps: { top: number; height: number }[] = [];
+    const end = endHour * 60;
+    let at = startHour * 60;
+    const add = (a: number, b: number) => {
+      if (b > a) gaps.push({ top: ((a - startHour * 60) / 60) * HOUR_HEIGHT, height: ((b - a) / 60) * HOUR_HEIGHT });
+    };
+    for (const w of windows) {
+      add(at, Math.min(w.openMinute, end));
+      at = Math.max(at, w.closeMinute);
+    }
+    add(at, end);
+    return gaps;
   }
 
   async function reloadStaffHours(staffId: string) {
@@ -2833,18 +2877,13 @@ export function BookingCalendar({
                       style={{ top: (h - startHour + 0.5) * HOUR_HEIGHT }}
                     />
                   ))}
-                  {!isOwner && viewerStaffId && s.id && ownHoursLoaded && (
+                  {!isOwner && viewerStaffId && s.id && ownHoursLoaded && staffHoursMap.has(s.id) && (
                     <>
-                      {openPx !== null && closePx !== null ? (
+                      {offHours([s.id], anchorDate).map((g) => (
+                        <div key={g.top} className={`pointer-events-none absolute left-0 right-0 z-10 ${OFF_HOURS_BG}`} style={g} />
+                      ))}
+                      {openPx !== null && closePx !== null && (
                         <>
-                          <div
-                            className={`pointer-events-none absolute left-0 right-0 top-0 z-10 ${OFF_HOURS_BG}`}
-                            style={{ height: Math.max(0, openPx) }}
-                          />
-                          <div
-                            className={`pointer-events-none absolute left-0 right-0 z-10 ${OFF_HOURS_BG}`}
-                            style={{ top: Math.max(0, closePx), bottom: 0 }}
-                          />
                           <div
                             className="pointer-events-none absolute left-0 right-0 z-20 border-t-2 border-primary-400"
                             style={{ top: Math.max(0, openPx) }}
@@ -2854,28 +2893,18 @@ export function BookingCalendar({
                             style={{ top: Math.max(0, closePx) }}
                           />
                         </>
-                      ) : (
-                        <div className={`pointer-events-none absolute inset-0 z-10 ${OFF_HOURS_BG}`} />
                       )}
                     </>
                   )}
-                  {isOwner && s.id && (
+                  {isOwner && s.id && staffHoursMap.has(s.id) && (
                     <>
-                      {openPx !== null && (
-                        <div
-                          className={`pointer-events-none absolute left-0 right-0 top-0 z-10 ${OFF_HOURS_BG}`}
-                          style={{ height: Math.max(0, openPx) }}
-                        />
-                      )}
-                      {closePx !== null && (
-                        <div
-                          className={`pointer-events-none absolute left-0 right-0 z-10 ${OFF_HOURS_BG}`}
-                          style={{ top: Math.max(0, closePx), bottom: 0 }}
-                        />
-                      )}
-                      {openPx === null && closePx === null && (
-                        <div className={`pointer-events-none absolute inset-0 z-10 ${OFF_HOURS_BG}`} />
-                      )}
+                      {offHours(
+                        [s.id],
+                        anchorDate,
+                        staffWindow && openMinute !== undefined && closeMinute !== undefined ? { ...staffWindow, openMinute, closeMinute } : undefined
+                      ).map((g) => (
+                        <div key={g.top} className={`pointer-events-none absolute left-0 right-0 z-10 ${OFF_HOURS_BG}`} style={g} />
+                      ))}
                       {/* Each handle is a tall, invisible touch target around a thin
                           visible bar — a 6px line is far too small to grab with a
                           finger. touch-none stops the page scrolling mid-drag. */}
@@ -3008,6 +3037,11 @@ export function BookingCalendar({
                 {...gridPressHandlers(`week-${format(day, "yyyy-MM-dd")}`, day, undefined, startHour)}
               >
                 {renderPressMarker(`week-${format(day, "yyyy-MM-dd")}`)}
+                {/* Hours when none of the people shown work. */}
+                {visibleStaff.length > 0 && businessHours.length > 0 && visibleStaff.every((s) => staffHoursMap.has(s.id)) &&
+                  offHours(visibleStaff.map((s) => s.id), day).map((g) => (
+                    <div key={g.top} className={`pointer-events-none absolute left-0 right-0 ${OFF_HOURS_BG}`} style={g} />
+                  ))}
                 {hourMarks.map((h) => (
                   <div
                     key={h}

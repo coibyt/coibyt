@@ -24,7 +24,7 @@ import {
   UserCog,
   X,
 } from "lucide-react";
-import { activeStaffPeriod, groupStaffHours, type HoursPeriod, type StaffHourRow } from "@/lib/staff-hours";
+import { activeStaffPeriod, groupStaffHours, isOneDay, weekdayOf, type HoursPeriod, type StaffHourRow } from "@/lib/staff-hours";
 import { minutesLabel } from "@/lib/hours-format";
 import { fill } from "@/lib/shop-strings";
 import { staffScheduleStrings } from "@/lib/staff-schedule-strings";
@@ -120,6 +120,15 @@ function daysBetween(a: string, b: string) {
   return Math.round((Date.parse(`${b}T00:00:00Z`) - Date.parse(`${a}T00:00:00Z`)) / 86400000);
 }
 
+/** One weekday's working time as text, to tell whether it was changed. */
+function dayKey(windows: HourWindow[], weekday: number) {
+  return windows
+    .filter((w) => w.weekday === weekday && w.closeMinute > w.openMinute)
+    .map((w) => `${w.openMinute}-${w.closeMinute}`)
+    .sort()
+    .join(",");
+}
+
 function weeklyMinutes(windows: HourWindow[]) {
   return windows.reduce((n, w) => n + Math.max(0, w.closeMinute - w.openMinute), 0);
 }
@@ -148,6 +157,13 @@ export function StaffHoursModal({
   const [loading, setLoading] = useState(true);
   const [tab, setTab] = useState<"week" | "leave">("week");
   const [periods, setPeriods] = useState<HoursPeriod[]>([]);
+  // Changes made for one date by dragging on the calendar. They win over the
+  // weekly schedule that day, so they are listed apart instead of posing as
+  // a weekly schedule of their own.
+  const [oneDays, setOneDays] = useState<HoursPeriod[]>([]);
+  // The owner's own choice per date; without one, a day makes way when the
+  // hours of its weekday were changed.
+  const [dropChoice, setDropChoice] = useState<Record<string, boolean>>({});
   const [salon, setSalon] = useState<HourWindow[]>([]);
   const [selected, setSelected] = useState<string>(NEW_PERIOD);
   const [from, setFrom] = useState("");
@@ -218,7 +234,9 @@ export function StaffHoursModal({
         if (cancelled) return;
         if (br) setBranchSync({ on: !!br.syncHours, travelMinutes: br.travelMinutes ?? 0, branches: br.branches ?? [] });
         const rows: StaffHourRow[] = mine.hours ?? [];
-        const list = groupStaffHours(rows).sort((a, b) => (a.validFrom ?? "").localeCompare(b.validFrom ?? ""));
+        const all = groupStaffHours(rows).sort((a, b) => (a.validFrom ?? "").localeCompare(b.validFrom ?? ""));
+        const list = all.filter((p) => !isOneDay(p));
+        setOneDays(all.filter((p) => isOneDay(p) && p.validFrom! >= today));
         const salonRows: HourWindow[] = (biz.hours ?? []).map((h: HourWindow) => ({ weekday: h.weekday, openMinute: h.openMinute, closeMinute: h.closeMinute }));
         setPeriods(list);
         setSalon(salonRows);
@@ -269,6 +287,24 @@ export function StaffHoursModal({
   const errors = useMemo(() => days.map(dayErrors), [days]);
   const hasErrors = custom && errors.some((e) => e.length > 0);
   const effective = custom ? windowsFrom(days) : salon;
+  const allOff = custom && effective.length === 0;
+
+  // What applied before this edit: the opened period, else the one in force.
+  const before = (periods.find((p) => periodKey(p) === selected) ?? activeStaffPeriod(periods, today))?.windows ?? salon;
+  const inRange = (d: string) => (!from || from <= d) && (!until || d <= until);
+  const dayChanges = oneDays
+    .filter((p) => inRange(p.validFrom!))
+    .map((p) => {
+      const date = p.validFrom!;
+      const wd = weekdayOf(date);
+      const own = p.windows.filter((w) => w.weekday === wd && w.closeMinute > w.openMinute).sort((a, b) => a.openMinute - b.openMinute);
+      return { date, wd, own, drop: dropChoice[date] ?? dayKey(before, wd) !== dayKey(effective, wd) };
+    });
+  const keptDays = dayChanges.filter((d) => !d.drop);
+  // Another schedule that starts later and takes over from this one.
+  const later = periods.find(
+    (p) => periodKey(p) !== selected && !!p.validFrom && p.validFrom > (from || "") && (!until || p.validFrom <= until) && (!p.validUntil || p.validUntil >= today)
+  );
   const weekly = weeklyMinutes(effective);
   const workingDays = new Set(effective.map((w) => w.weekday)).size;
   const upcomingLeave = leave.filter((l) => new Date(l.endsAt) > new Date());
@@ -295,7 +331,6 @@ export function StaffHoursModal({
 
   async function save() {
     if (from && until && from > until) return setError(S.errRange);
-    if (custom && windowsFrom(days).length === 0) return setError(S.errNoDays);
     if (hasErrors) return;
     const old = selected !== NEW_PERIOD ? periods.find((p) => periodKey(p) === selected) : null;
     setSaving(true);
@@ -308,8 +343,10 @@ export function StaffHoursModal({
         until: until || null,
         oldFrom: old ? old.validFrom : from || null,
         oldUntil: old ? old.validUntil : until || null,
-        // No windows means "no own schedule": the salon's hours apply.
-        hours: custom ? windowsFrom(days) : [],
+        // No windows means "no own schedule": the salon's hours apply. A week
+        // with every day off keeps one empty window, so it stays closed.
+        hours: allOff ? [{ weekday: 1, openMinute: 0, closeMinute: 0 }] : custom ? windowsFrom(days) : [],
+        dropDays: dayChanges.filter((d) => d.drop).map((d) => d.date),
       }),
     });
     setSaving(false);
@@ -400,6 +437,10 @@ export function StaffHoursModal({
 
   const dateFmt = (d: string) =>
     new Intl.DateTimeFormat(locale, { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }).format(new Date(`${d}T00:00:00Z`));
+
+  /** "T5 31/12": enough for a day in the coming weeks. */
+  const dayFmt = (d: string, weekday: number) =>
+    `${S.dayShort[weekday]} ${new Intl.DateTimeFormat(locale, { day: "numeric", month: locale === "vi" || locale === "fi" ? "numeric" : "short", timeZone: "UTC" }).format(new Date(`${d}T00:00:00Z`))}`;
 
   function periodLabel(p: { validFrom: string | null; validUntil: string | null }) {
     if (!p.validFrom && !p.validUntil) return S.always;
@@ -585,7 +626,46 @@ export function StaffHoursModal({
                   </label>
                 </div>
                 <p className="mt-1.5 text-[11px] text-ink-400">{S.dateHint}</p>
+                {later && (
+                  <p className="mt-2 flex items-start gap-1.5 rounded-2xl bg-amber-50 px-3 py-2 text-xs font-medium text-amber-800">
+                    <Info className="mt-px h-3.5 w-3.5 shrink-0" />
+                    {fill(S.laterPeriod, { date: dateFmt(later.validFrom!), label: periodLabel(later) })}
+                  </p>
+                )}
               </section>
+
+              {/* One-day changes from the calendar */}
+              {dayChanges.length > 0 && (
+                <section className="rounded-3xl border border-[#ecd9ad] bg-[#fffaf0] p-4">
+                  <p className="flex items-center gap-2 text-sm font-bold text-ink-900">
+                    <CalendarClock className="h-4 w-4 text-[#b08a3e]" />
+                    {S.oneDays}
+                  </p>
+                  <p className="mt-0.5 text-xs text-ink-500">{S.oneDaysHint}</p>
+                  <ul className="mt-2 max-h-64 divide-y divide-[#ecd9ad]/60 overflow-y-auto">
+                    {dayChanges.map((d) => (
+                      <li key={d.date} className="flex items-center justify-between gap-3 py-2.5">
+                        <span className="min-w-0">
+                          <span className="flex flex-wrap gap-x-2 text-sm font-semibold text-ink-900">
+                            {dayFmt(d.date, d.wd)}
+                            <span className={`whitespace-nowrap tabular-nums ${d.drop ? "text-ink-300 line-through" : "text-ink-700"}`}>
+                              {d.own.length ? d.own.map((w) => `${minutesLabel(w.openMinute)}–${minutesLabel(w.closeMinute)}`).join(", ") : S.off}
+                            </span>
+                          </span>
+                          <span className={`block text-[11px] font-semibold ${d.drop ? "text-emerald-700" : "text-amber-700"}`}>{d.drop ? S.dayDropped : S.dayKept}</span>
+                        </span>
+                        <button
+                          type="button"
+                          onClick={() => setDropChoice((prev) => ({ ...prev, [d.date]: !d.drop }))}
+                          className="shrink-0 rounded-full bg-white px-3 py-1.5 text-xs font-bold text-[#6b5221] ring-1 ring-[#ecd9ad] hover:bg-[#f8eedb]"
+                        >
+                          {d.drop ? S.dayKeep : S.dayDrop}
+                        </button>
+                      </li>
+                    ))}
+                  </ul>
+                </section>
+              )}
 
               {/* Mode */}
               <div className="grid grid-cols-2 gap-2">
@@ -603,7 +683,7 @@ export function StaffHoursModal({
                       onClick={() => {
                         setCustom(m.on);
                         setError(null);
-                        if (m.on && windowsFrom(days).length === 0) setDays(daysFrom(salon));
+                        if (m.on && !custom && windowsFrom(days).length === 0) setDays(daysFrom(salon));
                       }}
                       className={`rounded-3xl p-3.5 text-left transition ${
                         active ? "bg-white shadow-[0_14px_30px_-22px_rgba(31,24,45,0.7)] ring-2 ring-[#c99a3f]" : "bg-white/60 ring-1 ring-ink-100 hover:bg-white"
@@ -958,6 +1038,18 @@ export function StaffHoursModal({
               <p className="mb-2 flex items-start gap-1.5 text-xs font-semibold text-berry-500">
                 <AlertCircle className="mt-px h-3.5 w-3.5 shrink-0" />
                 {error}
+              </p>
+            )}
+            {allOff && (
+              <p className="mb-2 flex items-start gap-1.5 text-xs font-semibold text-amber-700">
+                <Info className="mt-px h-3.5 w-3.5 shrink-0" />
+                {S.allOff}
+              </p>
+            )}
+            {keptDays.length > 0 && (
+              <p className="mb-2 flex items-start gap-1.5 text-xs font-medium text-amber-700">
+                <Info className="mt-px h-3.5 w-3.5 shrink-0" />
+                <span className="line-clamp-2">{fill(S.keptNote, { n: keptDays.length, days: keptDays.map((d) => dayFmt(d.date, d.wd)).join(", ") })}</span>
               </p>
             )}
             <div className="flex items-center gap-2">

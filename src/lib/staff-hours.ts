@@ -42,3 +42,14 @@ export function activeStaffPeriod(periods: HoursPeriod[], dateStr: string): Hour
   covering.sort((a, b) => (b.validFrom ?? "").localeCompare(a.validFrom ?? "") || (a.validUntil ?? "9999").localeCompare(b.validUntil ?? "9999"));
   return covering[0];
 }
+
+/** A change made for one date only (dragging the hours on the calendar). It
+ * wins over the weekly schedule on that date. */
+export function isOneDay(p: { validFrom: string | null; validUntil: string | null }): boolean {
+  return !!p.validFrom && p.validFrom === p.validUntil;
+}
+
+/** Weekday (0 = Sunday) of a plain YYYY-MM-DD. */
+export function weekdayOf(date: string): number {
+  return new Date(`${date}T00:00:00Z`).getUTCDay();
+}

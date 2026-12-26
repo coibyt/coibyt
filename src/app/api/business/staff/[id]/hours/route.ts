@@ -3,7 +3,7 @@ import { z } from "zod";
 import { getBusinessAccess, requireOwnerOnly } from "@/lib/current-business";
 import { prisma } from "@/lib/prisma";
 import { staffHoursSchema } from "@/lib/validations";
-import { copyPeriodToBranches, mirrorBranchHours } from "@/lib/staff-branches";
+import { copyPeriodToBranches, mirrorBranchHours, syncedBranchRows } from "@/lib/staff-branches";
 
 const dateString = z.string().regex(/^\d{4}-\d{2}-\d{2}$/).nullable();
 
@@ -18,6 +18,8 @@ const putSchema = z.object({
   /** From the calendar's drag: the other branches (business ids) to give the
    * same change; when given, the usual whole-schedule sync is skipped. */
   branches: z.array(z.string().cuid()).max(50).optional(),
+  /** Dates whose one-day change makes way for the weekly schedule being saved. */
+  dropDays: z.array(z.string().regex(/^\d{4}-\d{2}-\d{2}$/)).max(400).optional(),
 });
 
 async function assertOwnership(businessId: string, staffId: string) {
@@ -69,6 +71,7 @@ export async function PUT(
   }
   const { hours, from, until, oldFrom, oldUntil } = parsed.data;
   const branches = "branches" in parsed.data ? parsed.data.branches : undefined;
+  const dropDays = ("dropDays" in parsed.data ? parsed.data.dropDays : undefined) ?? [];
 
   if (from && until && from > until) {
     return NextResponse.json({ error: "INVALID_RANGE" }, { status: 400 });
@@ -76,7 +79,12 @@ export async function PUT(
   const newFrom = from ?? null;
   const newUntil = until ?? null;
 
+  // With the branches kept the same, a dropped day goes there too — or it
+  // would go on hiding the new schedule at the other branch.
+  const dropIds = dropDays.length ? [id, ...(await syncedBranchRows(id))] : [];
+
   await prisma.$transaction([
+    ...dropDays.map((d) => prisma.staffHours.deleteMany({ where: { staffId: { in: dropIds }, validFrom: d, validUntil: d } })),
     prisma.staffHours.deleteMany({
       where: {
         staffId: id,
