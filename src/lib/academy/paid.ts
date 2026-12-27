@@ -19,7 +19,7 @@ export interface PaidConfig {
   courses: PaidCourse[];
   /** All the courses together. */
   bundleCents: number;
-  /** The six Salon Owner's Notebook courses together. */
+  /** The seven Salon Owner's Notebook courses together. */
   notebookCents: number;
   /** Secret part of the address of the locked videos, once they have been moved there. */
   videoKey: string | null;
@@ -37,7 +37,7 @@ export const DEFAULT_PAID: PaidConfig = {
     { id: "p-lash", free: 12, cents: 1900 },
     { id: "p-hair", free: 12, cents: 1900 },
     { id: "p-spa", free: 8, cents: 1500 },
-    ...[1, 2, 3, 4, 5, 6].map((n) => ({ id: `o-so-tay-${n}`, free: 7, cents: 500 })),
+    ...[1, 2, 3, 4, 5, 6, 7].map((n) => ({ id: `o-so-tay-${n}`, free: 7, cents: 500 })),
   ],
   bundleCents: 4900,
   notebookCents: 1500,
@@ -48,7 +48,7 @@ export const DEFAULT_PAID: PaidConfig = {
 
 export const ALL = "all";
 export const PAID_IDS = DEFAULT_PAID.courses.map((c) => c.id);
-/** The six notebook courses as one thing to buy or give. Until 2026-12-16 they were one course with this id, so older grants and codes keep working. */
+/** The seven notebook courses as one thing to buy or give. Until 2026-12-16 they were one course with this id, so older grants and codes keep working. */
 export const NOTEBOOK = "o-so-tay";
 export const inNotebook = (courseId: string) => courseId.startsWith(`${NOTEBOOK}-`);
 /** What can be bought, given or chosen with a code, apart from everything at once. */

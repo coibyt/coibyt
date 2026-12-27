@@ -517,7 +517,7 @@ export function PaidSettings({ initial, titles, vi, stripe }: { initial: PaidCon
             </li>
           ))}
           <li className="grid gap-x-4 gap-y-2 py-3 sm:grid-cols-[1fr_130px] sm:items-end">
-            <b className="text-[15px] sm:pb-3">{L("Trọn bộ Sổ tay chủ tiệm (6 khóa)", "All 6 Notebook courses")}</b>
+            <b className="text-[15px] sm:pb-3">{L("Trọn bộ Sổ tay chủ tiệm (7 khóa)", "All 7 Notebook courses")}</b>
             <label className={LB}>
               {L("Giá €", "Price €")}
               <input type="number" min={1} step="0.5" value={c.notebookCents / 100} onChange={(e) => setC({ ...c, notebookCents: Math.round(Number(e.target.value) * 100) })} className={IN} />
@@ -563,7 +563,7 @@ export function PaidSettings({ initial, titles, vi, stripe }: { initial: PaidCon
             {L("Khóa học", "Course")}
             <select value={gift.courseId} onChange={(e) => setGift({ ...gift, courseId: e.target.value })} className={IN}>
               <option value="all">{L("Tất cả khóa học", "All courses")}</option>
-              <option value={NOTEBOOK}>{L("Trọn bộ Sổ tay chủ tiệm (6 khóa)", "All 6 Notebook courses")}</option>
+              <option value={NOTEBOOK}>{L("Trọn bộ Sổ tay chủ tiệm (7 khóa)", "All 7 Notebook courses")}</option>
               {c.courses.map((k) => (
                 <option key={k.id} value={k.id}>
                   {titles[k.id]}

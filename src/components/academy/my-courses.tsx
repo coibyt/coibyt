@@ -47,7 +47,7 @@ export function MyCourses({ courses, bundleCents, notebookCents, sell, locale, i
   const off = found && found.percentOff < 100 ? found : null;
   /** What this one costs with the code that was entered, or null when the code doesn't change it. */
   const cut = (id: string, cents: number) => (off && codeFits(off.courseId, id) ? discounted(cents, off.percentOff) : null);
-  // The six notebook courses are also sold and given as one set, while none of them is open yet.
+  // The seven notebook courses are also sold and given as one set, while none of them is open yet.
   const notebook = courses.filter((c) => inNotebook(c.id));
   const set = notebook.length && notebook.every((c) => !c.grant) ? { id: NOTEBOOK, title: s.notebookSet, lessons: notebook.flatMap((c) => c.lessons), free: 0, cents: notebookCents } : null;
   const picks = [...open, ...(set ? [set] : [])];

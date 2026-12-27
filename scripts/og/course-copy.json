@@ -808,6 +808,41 @@
       "cta": "Aloita opiskelu"
     }
   },
+  "quan-ly-tiem-nhieu-nghe": {
+    "vi": {
+      "eyebrow": "Học viện VaraaAi · Chủ salon",
+      "title": "Một tiệm, nhiều nghề",
+      "accent": "Sổ tay chủ tiệm 7",
+      "chips": [
+        "Học thử 7 bài",
+        "10 bài video",
+        "10 phút"
+      ],
+      "cta": "Vào học ngay"
+    },
+    "en": {
+      "eyebrow": "VaraaAi Academy · Salon owners",
+      "title": "One salon, many trades",
+      "accent": "The Salon Owner's Notebook 7",
+      "chips": [
+        "Try 7 lessons free",
+        "10 video lessons",
+        "10 min"
+      ],
+      "cta": "Start learning"
+    },
+    "fi": {
+      "eyebrow": "VaraaAi Akatemia · Salongin omistajat",
+      "title": "Yksi salonki, monta alaa",
+      "accent": "Salonkiyrittäjän muistikirja 7",
+      "chips": [
+        "Kokeile 7 oppituntia",
+        "10 videotuntia",
+        "10 min"
+      ],
+      "cta": "Aloita opiskelu"
+    }
+  },
   "huong-dan-day-du-chu-salon": {
     "vi": {
       "eyebrow": "Học viện VaraaAi · Chủ salon",

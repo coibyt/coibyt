@@ -62,8 +62,8 @@ const vi = {
   mailGiftBody: (c: string) => `VaraaAi tặng bạn ${c}. Đăng nhập rồi vào học, hoặc nhập mã dưới đây nếu bạn chưa có tài khoản.`,
   mailCta: "Vào học",
   allCourses: "tất cả khóa học của Học viện",
-  notebookSet: "Trọn bộ Sổ tay chủ tiệm (6 khóa, 60 bài)",
-  lockNotebook: (p: string) => `Trọn bộ 6 khóa Sổ tay chủ tiệm: ${p}`,
+  notebookSet: "Trọn bộ Sổ tay chủ tiệm (7 khóa, 70 bài)",
+  lockNotebook: (p: string) => `Trọn bộ 7 khóa Sổ tay chủ tiệm: ${p}`,
   anyCourse: "một khóa học tự chọn",
 };
 
@@ -131,8 +131,8 @@ const en: S = {
   mailGiftBody: (c) => `VaraaAi gives you ${c}. Sign in and start, or enter the code below if you don't have an account yet.`,
   mailCta: "Start learning",
   allCourses: "all the Academy courses",
-  notebookSet: "The Salon Owner's Notebook, all 6 courses (60 lessons)",
-  lockNotebook: (p) => `All 6 Notebook courses: ${p}`,
+  notebookSet: "The Salon Owner's Notebook, all 7 courses (70 lessons)",
+  lockNotebook: (p) => `All 7 Notebook courses: ${p}`,
   anyCourse: "one course of your choice",
 };
 
@@ -198,8 +198,8 @@ const fi: S = {
   mailGiftBody: (c) => `VaraaAi antaa sinulle lahjan: ${c}. Kirjaudu sisään ja aloita, tai syötä alla oleva koodi, jos sinulla ei ole vielä tiliä.`,
   mailCta: "Aloita opiskelu",
   allCourses: "kaikki Academyn kurssit",
-  notebookSet: "Salonkiyrittäjän muistikirja, kaikki 6 kurssia (60 oppituntia)",
-  lockNotebook: (p) => `Muistikirjan kaikki 6 kurssia: ${p}`,
+  notebookSet: "Salonkiyrittäjän muistikirja, kaikki 7 kurssia (70 oppituntia)",
+  lockNotebook: (p) => `Muistikirjan kaikki 7 kurssia: ${p}`,
   anyCourse: "yksi valitsemasi kurssi",
 };
 

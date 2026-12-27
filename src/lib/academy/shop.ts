@@ -2,7 +2,7 @@
  * The numbers (learners, ratings, prices) are the real ones; see shop-server.ts. */
 import type { Audience } from "@/lib/academy/types";
 
-/** The topics people can choose. "notebook" = the six Salon Owner's Notebook courses. */
+/** The topics people can choose. "notebook" = the seven Salon Owner's Notebook courses. */
 export type ShopTopic = "trade" | "owner" | "notebook" | "customer";
 export const TOPICS: { id: ShopTopic; param: string }[] = [
   { id: "trade", param: "nghe" },

@@ -1,6 +1,6 @@
-/** "Sổ tay chủ tiệm" / "The Salon Owner's Notebook" (owner, 2026-12-12; season two from 2026-12-13, episodes 31-50 from 2026-12-14, 51-60 from 2026-12-16): short vertical videos that follow one
+/** "Sổ tay chủ tiệm" / "The Salon Owner's Notebook" (owner, 2026-12-12; season two from 2026-12-13, episodes 31-50 from 2026-12-14, 51-60 from 2026-12-16, 61-70 from 2026-12-27): short vertical videos that follow one
  * salon owner (chị Thu in Vietnamese, Hanna in English and Finnish) through pricing, pay, bookings, reviews and staff.
- * Six small standalone courses in the Academy's "owner" tab, numbered 1-60 as one series; every lesson has a wiki article.
+ * Seven small standalone courses in the Academy's "owner" tab, numbered 1-70 as one series; every lesson has a wiki article.
  *
  * Videos are made outside this repo (C:\\Users\\thehi\\video-use\\area-videos, so-tay-chu-tiem-NN[-fi|-en]); they are
  * 1080×1920. The characters are illustrative and every figure in them is an example. Finnish and English recordings:
@@ -71,6 +71,16 @@ const VIDEOS: Record<string, [number, string]> = {
   "dat-ten-tiem": [55, "2026-12-16"],
   "gia-tiem-moi": [55, "2026-12-16"],
   "ngay-khai-truong": [55, "2026-12-16"],
+  "chu-nail-quan-tho-toc": [57, "2026-12-27"],
+  "lam-toc-va-mong-cung-buoi": [60, "2026-12-27"],
+  "khach-che-mau-toc": [56, "2026-12-27"],
+  "noi-mi-bi-ngua-mat": [56, "2026-12-27"],
+  "hoa-hong-ban-san-pham": [60, "2026-12-27"],
+  "combo-van-co-loi": [58, "2026-12-27"],
+  "nguoi-moi-dung-quay": [58, "2026-12-27"],
+  "lan-dau-lam-quan-ly": [59, "2026-12-27"],
+  "quy-trinh-mot-trang": [58, "2026-12-27"],
+  "vang-mat-xem-gi-moi-toi": [54, "2026-12-27"],
 };
 
 const video = (slug: string): LessonVideo => ({
@@ -137,6 +147,15 @@ const PARTS: [CourseIcon, L3, L3][] = [
       "Cần bao nhiêu tiền, vay, hùn vốn, chọn mặt bằng, sang tiệm cũ, sửa tiệm, đặt tên và ngày khai trương.",
       "How much money, a loan, a partner, the place, taking over an old salon, renovation, the name and opening day.",
       "Paljonko rahaa, laina, yhtiökumppani, tila, vanhan salongin osto, remontti, nimi ja avajaispäivä."
+    ),
+  ],
+  [
+    "scissors",
+    l3("Một tiệm, nhiều nghề", "One salon, many trades", "Yksi salonki, monta alaa"),
+    l3(
+      "Quản nghề mình không rành, hai thợ cho một khách, khách chê màu tóc, mắt ngứa sau nối mi, hoa hồng, combo và quy trình một trang.",
+      "Managing a trade you don't know, two techs for one client, a hated hair colour, itchy eyes after lashes, commission, combos and a one-page guide.",
+      "Vieraan alan johtaminen, kaksi tekijää yhdelle asiakkaalle, väärä hiusväri, kutisevat silmät, myyntipalkkio, yhdistelmähinnat ja yhden sivun ohje."
     ),
   ],
 ];

@@ -1,4 +1,4 @@
-/** Course pages of the six Salon Owner's Notebook courses (so-tay.ts). They are sold
+/** Course pages of the seven Salon Owner's Notebook courses (so-tay.ts). They are sold
  * one by one, so each has its own page like the other courses (2026-12-17). The
  * introduction, audience and FAQ are shared; titles and outcomes are per course. */
 import { l3, type L3 } from "@/lib/academy/types";
@@ -136,6 +136,26 @@ const PARTS: Part[] = [
     ],
     keywords: ["mở tiệm nail cần bao nhiêu tiền", "mở tiệm nail", "chọn mặt bằng mở tiệm", "sang tiệm nail", "đặt tên tiệm nail", "khai trương tiệm nail"],
   },
+  {
+    slug: "quan-ly-tiem-nhieu-nghe",
+    meta: ["Quản lý tiệm nhiều nghề: tóc, móng, mi", "Running a Salon with Hair, Nails and Lashes", "Monen alan salongin johtaminen: hiukset, kynnet, ripset"],
+    description: [
+      "10 video ngắn: quản thợ tóc khi chủ làm nail, xếp hai thợ cho một khách, khách chê màu tóc, hoa hồng bán sản phẩm, combo có lời, quy trình một trang.",
+      "10 short videos: managing a hairdresser when you do nails, two techs for one client, a hated hair colour, retail commission, combos that earn and a one-page guide.",
+      "10 lyhyttä videota: kampaajan johtaminen, kaksi tekijää yhdelle asiakkaalle, väärä hiusväri, myyntipalkkio, kannattava yhdistelmä ja yhden sivun ohje.",
+    ],
+    headline: ["Một tiệm, nhiều nghề: tóc, móng và mi dưới một mái nhà", "One salon, many trades: hair, nails and lashes under one roof", "Yksi salonki, monta alaa: hiukset, kynnet ja ripset saman katon alla"],
+    tagline: ["Quản được cả nghề mình không rành, và tiệm vẫn chạy khi chủ vắng mặt.", "Manage a trade you don't know, and keep the salon running when you're away.", "Johdat alaa, jota et itse osaa, ja salonki pyörii myös ilman sinua."],
+    outcomes: [
+      ["Quản thợ tóc bằng ba con số mỗi tuần.", "Manage a hairdresser with three numbers a week.", "Johdat kampaajaa kolmella luvulla viikossa."],
+      ["Xếp làm tóc và làm móng trong cùng một buổi.", "Book hair and nails into one visit.", "Järjestät hiukset ja kynnet samalle käynnille."],
+      ["Biết khi nào sửa, khi nào bớt giá, khi nào hoàn tiền.", "Know when to fix, when to discount and when to refund.", "Tiedät, milloin korjataan, milloin annetaan alennus ja milloin rahat takaisin."],
+      ["Có bốn luật chia hoa hồng rõ ràng.", "Have four clear rules for sharing commission.", "Sinulla on neljä selvää sääntöä myyntipalkkioille."],
+      ["Tính combo để tiệm vẫn còn lời.", "Price a combo so the salon still earns.", "Hinnoittelet yhdistelmän niin, että salongille jää voittoa."],
+      ["Viết quy trình một trang mà thợ chịu đọc.", "Write a one-page guide your team will read.", "Kirjoitat yhden sivun ohjeen, jonka tiimi lukee."],
+    ],
+    keywords: ["quản lý tiệm tóc và nail", "chia hoa hồng bán sản phẩm", "combo làm tóc làm móng", "khách chê màu tóc", "quy trình tiệm nail", "đào tạo lễ tân tiệm nail"],
+  },
 ];
 
 const t = (x: T3): L3 => l3(...x);
@@ -150,9 +170,9 @@ const intro = (p: Part): L3[] => [
     "Kurssilla seurataan pientä salonkia pitävää Hannaa kymmenessä tilanteessa, jotka jokainen yrittäjä tunnistaa. Jokainen video kestää noin minuutin: mitä tapahtui, miksi, ja kolme tai neljä asiaa, jotka voit tehdä heti. Hahmot ovat kuvitettuja ja luvut esimerkkejä, jotka vaihdat omiisi."
   ),
   l3(
-    "Dưới mỗi video có phần tóm tắt từng bước, vài câu hỏi ôn tập và một bài viết để đọc lại khi cần. Đây là một trong sáu khóa của bộ Sổ tay chủ tiệm. Bạn có thể học riêng khóa này hoặc lấy trọn bộ.",
-    "Under each video you get the steps in writing, a short quiz and an article to come back to. This is one of the six courses in The Salon Owner's Notebook. Take it on its own or get the whole set.",
-    "Jokaisen videon alla on vaiheet kirjallisena, lyhyt visa ja artikkeli, johon voi palata. Tämä on yksi Salonkiyrittäjän muistikirjan kuudesta kurssista. Voit ottaa sen yksinään tai koko sarjan."
+    "Dưới mỗi video có phần tóm tắt từng bước, vài câu hỏi ôn tập và một bài viết để đọc lại khi cần. Đây là một trong bảy khóa của bộ Sổ tay chủ tiệm. Bạn có thể học riêng khóa này hoặc lấy trọn bộ.",
+    "Under each video you get the steps in writing, a short quiz and an article to come back to. This is one of the seven courses in The Salon Owner's Notebook. Take it on its own or get the whole set.",
+    "Jokaisen videon alla on vaiheet kirjallisena, lyhyt visa ja artikkeli, johon voi palata. Tämä on yksi Salonkiyrittäjän muistikirjan seitsemästä kurssista. Voit ottaa sen yksinään tai koko sarjan."
   ),
 ];
 

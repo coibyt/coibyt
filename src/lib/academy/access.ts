@@ -63,7 +63,7 @@ export interface Lock {
   free: number;
   price: string | null;
   bundle: string | null;
-  /** Price of the six notebook courses together, on a notebook lesson. */
+  /** Price of the seven notebook courses together, on a notebook lesson. */
   notebook: string | null;
   signedIn: boolean;
 }
