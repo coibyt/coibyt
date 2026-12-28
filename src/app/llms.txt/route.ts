@@ -32,7 +32,7 @@ function directoryLines(): string[] {
   return [...new Set(all.map(countryOf))].map((c: Country) => {
     const cities = all.filter((m) => countryOf(m) === c).sort((a, b) => b.listings.length - a.listings.length);
     const links = cities.slice(0, 8).map((m) => `[${m.placeNames[m.city].en}](${SITE}/en${pagePath(m, serviceSlugs(m)[0], m.city)})`);
-    const kind = c === "AU" || c === "TH" ? "nail salons" : "beauty salons";
+    const kind = c === "AU" || c === "TH" || c === "JP" ? "nail salons" : "beauty salons";
     return `- ${COUNTRY_NAME[c].en}: ${cities.reduce((n, m) => n + m.listings.length, 0)} ${kind} in ${cities.length} cities: ${links.join(", ")}`;
   });
 }

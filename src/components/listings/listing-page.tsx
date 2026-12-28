@@ -25,6 +25,7 @@ import { listingIntro } from "@/lib/listings/intro";
 import { relatedGuides } from "@/lib/listings/guides";
 import { cityPrices, priceLinkLabel, pricePath } from "@/lib/listings/prices";
 import {
+  fullPrices,
   FROM_LABEL,
   LISTING_STRINGS,
   MARKETS,
@@ -131,7 +132,7 @@ async function load(m: Market, p: Awaited<ListingParams>) {
   const others = shuffled(listingsFor(m, service, place));
   const amounts = [
     ...own.flatMap((o) => o.all),
-    ...others.flatMap((l) => l.prices.filter((x) => x.service === service).map((x) => x.amount)),
+    ...others.flatMap((l) => fullPrices(l, service).map((x) => x.amount)),
   ].filter((n) => n > 0);
   const range = amounts.length >= 3 ? { lo: fmtMoney(Math.min(...amounts), m.currency, lang), hi: fmtMoney(Math.max(...amounts), m.currency, lang) } : null;
   return { lang, service, place, own, others, range, total: own.length + others.length };
@@ -151,7 +152,7 @@ export async function listingMetadata(marketId: MarketId, params: ListingParams)
   if (!d) return {};
   const t = LISTING_STRINGS[d.lang];
   const h1 = pageHeading(m, d.service, d.place, d.lang);
-  const title = d.lang === "fi" ? `${h1} – vertaa hintoja ja varaa aika | VaraaAi` : d.lang === "en" ? `${h1} – compare prices & book | VaraaAi` : d.lang === "de" ? `${h1} – Preise vergleichen & buchen | VaraaAi` : d.lang === "pl" ? `${h1} – porównaj ceny i umów wizytę | VaraaAi` : d.lang === "cs" ? `${h1} – srovnejte ceny a objednejte se | VaraaAi` : d.lang === "th" ? `${h1} – เทียบราคาและจองคิว | VaraaAi` : `${h1} – so sánh giá & đặt lịch | VaraaAi`;
+  const title = d.lang === "fi" ? `${h1} – vertaa hintoja ja varaa aika | VaraaAi` : d.lang === "en" ? `${h1} – compare prices & book | VaraaAi` : d.lang === "de" ? `${h1} – Preise vergleichen & buchen | VaraaAi` : d.lang === "pl" ? `${h1} – porównaj ceny i umów wizytę | VaraaAi` : d.lang === "cs" ? `${h1} – srovnejte ceny a objednejte se | VaraaAi` : d.lang === "th" ? `${h1} – เทียบราคาและจองคิว | VaraaAi` : d.lang === "ja" ? `${h1}|料金と予約方法 | VaraaAi` : `${h1} – so sánh giá & đặt lịch | VaraaAi`;
   const description = metaDescription(
     `${introOf(m, d.service, d.place, d.lang, d.total).lead}${d.range ? ` ${t.priceRange(d.range.lo, d.range.hi)}.` : ""}`,
   );
@@ -235,7 +236,8 @@ const FB_NONE = new Set<string>(facebookEmbeds.none);
 function OtherSalonCard({ l, m, service, lang, rating, claimed }: { l: Listing; m: Market; service: string; lang: Lang; rating?: Rating; claimed: boolean }) {
   const t = LISTING_STRINGS[lang];
   const profile = `${lang === "vi" ? "" : `/${lang}`}${profilePath(m, l.id)}`;
-  const prices = l.prices.filter((x) => x.service === service);
+  // Price lists in Japan are long: the card has the first lines, the salon's page has them all.
+  const prices = l.prices.filter((x) => x.service === service).slice(0, m.currency === "JPY" ? 5 : undefined);
   const platform = l.bookingPlatform ? PLATFORM_NAME[l.bookingPlatform] : null;
   return (
     <li className="rounded-2xl border border-ink-100 bg-white p-5 shadow-sm">
@@ -328,7 +330,7 @@ function OtherSalonCard({ l, m, service, lang, rating, claimed }: { l: Listing; 
 }
 
 /** Salons of a city outside its named areas. */
-const OTHER_AREAS = { fi: "Muut alueet", en: "Other areas", vi: "Khu vực khác", de: "Weitere Stadtteile", pl: "Inne dzielnice", cs: "Další čtvrti", th: "พื้นที่อื่น" } as const;
+const OTHER_AREAS = { fi: "Muut alueet", en: "Other areas", vi: "Khu vực khác", de: "Weitere Stadtteile", pl: "Inne dzielnice", cs: "Další čtvrti", th: "พื้นที่อื่น" , ja: "その他のエリア"} as const;
 /** Cards shown in full per area; the rest of a long list is name and address only. */
 const FULL_CARDS = 25;
 /** Full cards on one page in all. Google reads only the first 2 MB of a page, and a long page is

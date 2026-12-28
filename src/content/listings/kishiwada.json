@@ -1,0 +1,164 @@
+[
+  {
+    "id": "nice-nail-kishiwada",
+    "name": "ジェルネイル専門店 NICE NAIL 岸和田店",
+    "area": "kishiwada",
+    "address": "〒596-0823 大阪府岸和田市下松町 5058MM88ビル4階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nice-nail.com/salonlp/kansai/kishiwada/",
+    "bookingUrl": "https://page.line.me/462nigaw",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "うるつやオーロラネイル",
+        "amount": 5200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ソフトジェルネイルオフ",
+        "amount": 3990,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ソフトジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "長さ出し・2~10本",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nice-nail.com/salonlp/kansai/kishiwada/",
+    "sourceUrls": [
+      "https://www.nice-nail.com/salonlp/kansai/kishiwada/",
+      "https://www.instagram.com/nicenail_official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.455128,
+    "lng": 135.387726,
+    "chain": "nice-nail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "paragel",
+        "fillin",
+        "men"
+      ],
+      "hours": "10:00-20:00",
+      "tax": "incl",
+      "card": true
+    }
+  },
+  {
+    "id": "happy-nail-kishiwada",
+    "name": "ハッピーネイル",
+    "area": "kishiwada",
+    "address": "〒596-0001 大阪府岸和田市磯上町2丁目14-6",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://happy-nail.jp/",
+    "bookingUrl": "https://lin.ee/VChjELVv",
+    "bookingPlatform": "line",
+    "phone": "+81 80 3847 5527",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.happy-nail.jp",
+      "https://happy-nail.jp/",
+      "https://www.facebook.com/151371948320643",
+      "https://www.instagram.com/happynail_kishiwada"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.487251,
+    "lng": 135.389526,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "ingrown",
+        "men",
+        "bridal",
+        "kids"
+      ]
+    }
+  },
+  {
+    "id": "hot-yoga-studio-tiara-kishiwada",
+    "name": "岸和田市のネイルサロン&HOT YOGA Studio TIARA(ティアラ)",
+    "area": "kishiwada",
+    "address": "〒596-0054 大阪府岸和田市宮本町10-13",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.beauty-tiara.com/",
+    "bookingUrl": "https://coubic.com/tiarayoyaku/services",
+    "bookingPlatform": "coubic",
+    "phone": "+81 72 422 1245",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.beauty-tiara.com/",
+      "https://www.beauty-tiara.com/",
+      "https://www.facebook.com/NaturalBeautyComplexTIARA",
+      "https://www.instagram.com/tiara_natural_beauty_complex"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.461723,
+    "lng": 135.376587,
+    "facebook": "https://www.facebook.com/NaturalBeautyComplexTIARA",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "lashes",
+        "brows",
+        "wax",
+        "facial"
+      ],
+      "hours": "10:00-21:00",
+      "reserve": true
+    }
+  }
+]

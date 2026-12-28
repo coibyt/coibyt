@@ -1,0 +1,321 @@
+[
+  {
+    "id": "charm-deco-nail-salon-kurume",
+    "name": "Charm - deco Nail Salon",
+    "area": "kurume",
+    "address": "〒839-0862 福岡県久留米市 Nonakamachi 1270-1 202号 室",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://privee.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ドライ甘皮ケア含",
+        "amount": 9000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フィルイン",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルオフ / 付け替え時",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルオフのみ(当店でつけたジェル)",
+        "amount": 4000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://privee.jp/",
+    "sourceUrls": [
+      "http://privee.jp/",
+      "https://www.facebook.com/205709006196523"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.307724,
+    "lng": 130.528381,
+    "japan": {
+      "offers": [
+        "gel",
+        "care",
+        "foot",
+        "fillin",
+        "ingrown",
+        "bridal"
+      ]
+    }
+  },
+  {
+    "id": "coconail-kurume",
+    "name": "Coconail_kurume",
+    "area": "kurume",
+    "address": "〒830-0033 福岡県久留米市天神町53 大光ビル2F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://coconail.jp/",
+    "bookingUrl": "https://line.me/R/ti/p/%40kmw6668n",
+    "bookingPlatform": "line",
+    "phone": "+81 942 38 8224",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ラメワンカラーコース",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション",
+        "amount": 3000
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーリング",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スクラブケア",
+        "amount": 1500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質ケア",
+        "amount": 3000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://coconail.jp/",
+    "sourceUrls": [
+      "http://coconail.jp/",
+      "https://coconail.jp/",
+      "https://www.facebook.com/nailsalon.coconail",
+      "https://www.instagram.com/coconail_kurume"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.267368,
+    "lng": 130.503616,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "facial"
+      ],
+      "hours": "09:30-18:00",
+      "closed": "su"
+    }
+  },
+  {
+    "id": "vieru-private-nail-salon-kurume",
+    "name": "Vieru -private nail salon",
+    "area": "kurume",
+    "address": "〒830-0054 福岡県久留米市藤光町1320-6",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailsalon.vieru-design.com/",
+    "bookingUrl": "https://page.line.me/610sgoad",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 5000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー (ハンド)",
+        "amount": 6000
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション",
+        "amount": 6000
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 7000
+      },
+      {
+        "service": "nail-salons",
+        "label": "マグネット (ハンド)",
+        "amount": 7000
+      },
+      {
+        "service": "nail-salons",
+        "label": "インクアート 10本",
+        "amount": 8000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー (フット)",
+        "amount": 7000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "マグネット (フット)",
+        "amount": 8000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://nailsalon.vieru-design.com/",
+    "sourceUrls": [
+      "https://nailsalon.vieru-design.com/",
+      "https://www.facebook.com/744143318774207"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.262993,
+    "lng": 130.514221,
+    "facebook": "https://www.facebook.com/744143318774207",
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "foot",
+        "paragel",
+        "fillin"
+      ],
+      "hours": "10:00-18:00",
+      "tax": "incl",
+      "card": true,
+      "parking": true
+    }
+  },
+  {
+    "id": "afurodite-kurume",
+    "name": "アフロディーテ",
+    "area": "kurume",
+    "address": "〒830-0037 福岡県久留米市諏訪野町2429-2久冨勝ビル202",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://aphrodite-tychenail.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 942 80 5397",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://aphrodite-tychenail.com/",
+      "https://www.facebook.com/aphrodite.tychenail",
+      "https://www.instagram.com/aphrodite8.7"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.309231,
+    "lng": 130.523972,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "facial"
+      ],
+      "hours": "09:00-19:00",
+      "closed": "irregular"
+    }
+  },
+  {
+    "id": "bee-kurume",
+    "name": "ネイルサロンBee",
+    "area": "kurume",
+    "address": "〒830-0046 福岡県久留米市 Harankogamachi 30-1 イケダビル 2F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://nailsalon-bee.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 942 27 8485",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 4400
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 6050
+      },
+      {
+        "service": "nail-salons",
+        "label": "ナチュラル・クリア",
+        "amount": 9900
+      },
+      {
+        "service": "nail-salons",
+        "label": "マグネット",
+        "amount": 7700
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルオフ",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットオフ",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプオフ",
+        "amount": 3850,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ミラー",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "エクステオフのみ",
+        "amount": 1650,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://nailsalon-bee.com/",
+    "sourceUrls": [
+      "http://nailsalon-bee.com/",
+      "https://www.facebook.com/1572067259691836"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.310783,
+    "lng": 130.511444,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "lashes"
+      ],
+      "tax": "incl"
+    }
+  }
+]

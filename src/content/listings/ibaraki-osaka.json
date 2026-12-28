@@ -1,0 +1,117 @@
+[
+  {
+    "id": "hair-nail-mode-ks-improve-ibaraki-osaka",
+    "name": "Hair & Nail MODE K's Improve",
+    "area": "ibaraki-osaka",
+    "address": "〒567-0032 大阪府茨木市西駅前町9-29",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.modeks.jp/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000814864/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 72 631 3303",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.modeks.jp/",
+      "https://www.modeks.jp/",
+      "https://www.facebook.com/MODE-Ks-186248524764519",
+      "https://www.instagram.com/modeks_press"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.815765,
+    "lng": 135.559387,
+    "facebook": "https://www.facebook.com/MODE-Ks-186248524764519",
+    "japan": {
+      "offers": [
+        "extensions",
+        "lashes",
+        "brows",
+        "wax",
+        "hair",
+        "facial",
+        "men",
+        "kids"
+      ],
+      "hours": "09:30-19:00"
+    }
+  },
+  {
+    "id": "loulou-nail-ibaraki-osaka",
+    "name": "loulou nail",
+    "area": "ibaraki-osaka",
+    "address": "〒567-0821 大阪府茨木市末広町2-14",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/loulou-nail/",
+    "bookingUrl": "https://line.me/ti/p/%40xat.0000187304.1we",
+    "bookingPlatform": "line",
+    "phone": "+81 72 658 2094",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ameblo.jp/loulou-nail",
+      "https://ameblo.jp/loulou-nail/",
+      "https://www.facebook.com/pages/loulou-nail-%E3%83%AB%E3%83%AB%E3%83%8D%E3%82%A4%E3%83%AB/372879572879817",
+      "https://www.instagram.com/_loulou_nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.818787,
+    "lng": 135.577927,
+    "facebook": "https://www.facebook.com/pages/loulou-nail-%E3%83%AB%E3%83%AB%E3%83%8D%E3%82%A4%E3%83%AB/372879572879817",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions"
+      ],
+      "stations": [
+        [
+          "阪急茨木市駅",
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "id": "petal-ibaraki-osaka",
+    "name": "福祉ネイルスペースPetal",
+    "area": "ibaraki-osaka",
+    "address": "〒567-0883 大阪府茨木市大手町9-26 吉川ビル2階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://fukushi-nail-petal.jimdofree.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 72 648 7713",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://fukushi-nail-petal.jimdofree.com/",
+      "https://www.facebook.com/411571919285561"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.816853,
+    "lng": 135.569977,
+    "facebook": "https://www.facebook.com/411571919285561",
+    "japan": {
+      "offers": [
+        "art",
+        "care"
+      ],
+      "stations": [
+        [
+          "茨木市駅",
+          6
+        ],
+        [
+          "茨木駅",
+          8
+        ]
+      ],
+      "hours": "09:30-17:00"
+    }
+  }
+]

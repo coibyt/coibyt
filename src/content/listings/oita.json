@@ -1,0 +1,172 @@
+[
+  {
+    "id": "milieu-oita",
+    "name": "MILIEU",
+    "area": "oita",
+    "address": "〒870-0932 大分県大分市東浜2丁目8−16",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://milieu.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 97 503 0553",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://milieu.jp/",
+      "https://milieu.jp/",
+      "https://www.facebook.com/Milieu.ykr917",
+      "https://www.instagram.com/yuko_milieu"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.248222,
+    "lng": 131.634979,
+    "facebook": "https://www.facebook.com/Milieu.ykr917",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "care",
+        "foot",
+        "ingrown",
+        "lashes"
+      ],
+      "hours": "10:00-19:00"
+    }
+  },
+  {
+    "id": "nailsalon-twinkle-oita",
+    "name": "Nailsalon twinkle",
+    "area": "oita",
+    "address": "〒870-0035 大分県大分市中央町1-4-8 シャンテビル3F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/twinkle0207/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 97 537 7114",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ameblo.jp/twinkle0207/",
+      "https://ameblo.jp/twinkle0207/",
+      "https://www.facebook.com/pages/Nail-salon-twinkle/209401162523654"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.219128,
+    "lng": 131.612885,
+    "facebook": "https://www.facebook.com/pages/Nail-salon-twinkle/209401162523654",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "care",
+        "hair",
+        "bridal"
+      ],
+      "hours": "10:00-21:00"
+    }
+  },
+  {
+    "id": "nail-salon-oita-7940d",
+    "name": "T−NAIL",
+    "area": "oita",
+    "address": "〒870-0021 大分県大分市府内町1-3-18",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.t-nail.net/",
+    "bookingUrl": "https://line.me/R/ti/p/%40t-nail",
+    "bookingPlatform": "line",
+    "phone": "+81 97 585 5166",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.t-nail.net/",
+      "https://www.facebook.com/224224290935989",
+      "https://www.instagram.com/fukutaki.t_nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.235611,
+    "lng": 131.610062,
+    "facebook": "https://www.facebook.com/224224290935989",
+    "japan": {
+      "offers": [
+        "gel",
+        "foot"
+      ]
+    }
+  },
+  {
+    "id": "toransumodo-nail-oita",
+    "name": "トランスモード ネイル",
+    "area": "oita",
+    "address": "〒870-0127 大分県大分市森町577-1 エラシ-パレット内",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.threecan.jp/",
+    "bookingUrl": "https://line.me/ti/p/kpSl7su-aT",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.threecan.jp/",
+      "https://www.threecan.jp/",
+      "https://www.facebook.com/269390633176344"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.22393,
+    "lng": 131.680725,
+    "japan": {
+      "offers": [
+        "care",
+        "lashes",
+        "brows",
+        "hair",
+        "facial",
+        "men"
+      ],
+      "closed": "mo"
+    }
+  },
+  {
+    "id": "nail-salon-kurosu-oita",
+    "name": "ネイルサロン クロス",
+    "area": "oita",
+    "address": "〒870-0026 大分県大分市金池町5丁目1-21",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nailsalon-cross.com/",
+    "bookingUrl": "https://line.me/ti/p/Y0dnHoKtju",
+    "bookingPlatform": "line",
+    "phone": "+81 90 9592 0856",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.nailsalon-cross.com/",
+      "https://www.nailsalon-cross.com/",
+      "https://www.facebook.com/Cross.nail2",
+      "https://www.instagram.com/Nailsalon_cross"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.234688,
+    "lng": 131.615891,
+    "facebook": "https://www.facebook.com/Cross.nail2",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown"
+      ],
+      "reserve": true
+    }
+  }
+]

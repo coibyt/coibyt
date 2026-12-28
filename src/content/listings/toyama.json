@@ -1,0 +1,516 @@
+[
+  {
+    "id": "gracenail-toyama",
+    "name": "Gracenail",
+    "area": "toyama",
+    "address": "〒930-0803 富山県富山市下新本町6-51",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.gracenail.com/",
+    "bookingUrl": "https://lin.ee/lWK4mGm",
+    "bookingPlatform": "line",
+    "phone": "+81 90 9763 9302",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "爪・甘皮・爪周りのお手入れ",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェル・アクリル リムーブ(オフ) (ハンド)",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "足裏角質ケア",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットネイルケア",
+        "amount": 7150,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットSPA",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質ケアメニューと同時施術で オフ",
+        "amount": 1000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェル・アクリル リムーブ(オフ) (フット)",
+        "amount": 2750,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "手の爪お手入れ主にファイリング",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "足の爪お手入れ",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "子供の爪噛み相談",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.gracenail.com/",
+    "sourceUrls": [
+      "http://www.gracenail.com/",
+      "https://www.gracenail.com/",
+      "https://www.facebook.com/profile.php?id=100054400994883",
+      "https://www.instagram.com/gracenailtomo"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 36.708733,
+    "lng": 137.222046,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown"
+      ],
+      "hours": "10:00-19:00",
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "nailtink-toyama",
+    "name": "NAILTINK",
+    "area": "toyama",
+    "address": "〒930-0033 富山県富山市元町1丁目4-6",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nailtink.jp/",
+    "bookingUrl": "https://lin.ee/mRDGBfn",
+    "bookingPlatform": "line",
+    "phone": "+81 76 493 8826",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "clear gel",
+        "amount": 8000
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ジェルオフ付け替え(10本)",
+        "amount": 1650,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ジェルオフのみ(10本)",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店付け替え(オフor フィルイン・10本)",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ジェルオフのみ(10本)",
+        "amount": 6500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェル・アクリル付け替え(10本)",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェル・アクリルオフのみ(10本)",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンド甘皮ケア",
+        "amount": 5000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット甘皮ケア",
+        "amount": 5000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.nailtink.jp/",
+    "sourceUrls": [
+      "http://www.nailtink.jp/",
+      "https://www.nailtink.jp/",
+      "https://www.facebook.com/194703030601567",
+      "https://www.instagram.com/kayo__nailtink"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 36.688374,
+    "lng": 137.229828,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "fillin",
+        "ingrown",
+        "kids"
+      ],
+      "hours": "09:30-18:00",
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-salon-dokuichigo-toyama",
+    "name": "Nail Salon dokuichigo",
+    "area": "toyama",
+    "address": "〒939-8207 富山県富山市布瀬本町4−18",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://naildig.amebaownd.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://naildig.amebaownd.com/",
+      "https://www.facebook.com/708554565975998"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 36.677898,
+    "lng": 137.201584,
+    "facebook": "https://www.facebook.com/708554565975998",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "foot",
+        "men"
+      ],
+      "hours": "10:00-18:00",
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-salon-asamile-toyama",
+    "name": "Nail salon asamile",
+    "area": "toyama",
+    "address": "〒939-8049 富山県富山市15-108 Horikawahongo",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://asamile.aikotoba.jp/",
+    "bookingUrl": "https://lin.ee/WhejZSl",
+    "bookingPlatform": "line",
+    "phone": "+81 76 456 1771",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "天然石アート4本",
+        "amount": 8800
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリアジェル",
+        "amount": 7500
+      },
+      {
+        "service": "nail-salons",
+        "label": "ラメグラデ",
+        "amount": 7500
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー",
+        "amount": 7500
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデ",
+        "amount": 9000
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチORシンプルデザイン",
+        "amount": 9000
+      },
+      {
+        "service": "nail-salons",
+        "label": "アートコースA(2H)",
+        "amount": 9000
+      },
+      {
+        "service": "nail-salons",
+        "label": "アートコースB(2.5H)",
+        "amount": 10000
+      },
+      {
+        "service": "nail-salons",
+        "label": "アートコースC(3H)",
+        "amount": 11000,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店オフのみ 10本",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドケア",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットケア",
+        "amount": 4500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドケア&ベースコート",
+        "amount": 3500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドケア&シャイナー磨き",
+        "amount": 4500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://asamile.aikotoba.jp/",
+    "sourceUrls": [
+      "http://asamile.aikotoba.jp/",
+      "https://www.facebook.com/247393161997043",
+      "https://www.instagram.com/nail_asamile"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 36.654503,
+    "lng": 137.23317,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "bridal"
+      ],
+      "hours": "10:00-18:00",
+      "tax": "incl",
+      "parking": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-salon-stationery-ivory-toyama",
+    "name": "nail salon & stationery IVORY",
+    "area": "toyama",
+    "address": "〒930-0897 富山県富山市田刈屋206-16",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.ivory-msg.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 76 431 0177",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ハンドシェラック (クリア 10本)",
+        "amount": 4000
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーリング",
+        "amount": 2500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "デラックスケアカラー",
+        "amount": 6200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ノーマルケア",
+        "amount": 2500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "メンズケア",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルケア",
+        "amount": 1800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "手の美肌ケア",
+        "amount": 1600,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットケア",
+        "amount": 5000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ペディキュア",
+        "amount": 5000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "デラックスフットケア",
+        "amount": 8000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質ケア",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットマッサージのみ",
+        "amount": 2500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルスカルプ (クリア10本)",
+        "amount": 12500,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店オフ、ジェルオフのみの場合(10本)",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルやオフが困難な場合(10本)",
+        "amount": 4000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットジェル (クリア 10本)",
+        "amount": 7500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.ivory-msg.com/",
+    "sourceUrls": [
+      "http://www.ivory-msg.com/",
+      "https://www.ivory-msg.com/",
+      "https://www.facebook.com/Nail-salon-Stationery-IVORY-165388826920057",
+      "https://www.instagram.com/nailsalon_ivory"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 36.709782,
+    "lng": 137.200378,
+    "facebook": "https://www.facebook.com/Nail-salon-Stationery-IVORY-165388826920057",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "men"
+      ],
+      "hours": "10:00-18:00",
+      "tax": "excl",
+      "parking": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "shizu-toyama",
+    "name": "シーズ",
+    "area": "toyama",
+    "address": "〒930-0044 富山県富山市中央通り2-3-39 中教院モルティ1F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.cznail.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 76 423 8281",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.cznail.jp/",
+      "https://www.cznail.jp/",
+      "https://www.facebook.com/cz1998",
+      "https://www.instagram.com/cznail1996"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 36.689743,
+    "lng": 137.220398,
+    "facebook": "https://www.facebook.com/cz1998",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "lashes",
+        "hair",
+        "bridal"
+      ],
+      "hours": "09:30-18:00",
+      "closed": "tu",
+      "reserve": true
+    }
+  }
+]

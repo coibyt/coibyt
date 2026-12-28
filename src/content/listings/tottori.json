@@ -1,0 +1,98 @@
+[
+  {
+    "id": "room-101-nails-tottori",
+    "name": "Room-101-Nails",
+    "area": "tottori",
+    "address": "〒680-0915 鳥取県鳥取市緑ケ丘3丁目8-11 コーポ緑ヶ丘A101",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://room-101-nails.com/",
+    "bookingUrl": "https://lin.ee/mVPaH9uI",
+    "bookingPlatform": "line",
+    "phone": "+81 50 3145 1688",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://room-101-nails.com/",
+      "https://www.facebook.com/796023643594798"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.491482,
+    "lng": 134.223038,
+    "facebook": "https://www.facebook.com/796023643594798",
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "care",
+        "fillin",
+        "ingrown"
+      ],
+      "hours": "09:30-18:30",
+      "closed": "tu",
+      "card": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-salon-kureo-tottori",
+    "name": "ネイルサロン クレオ",
+    "area": "tottori",
+    "address": "〒680-0905 鳥取県鳥取市賀露町4041",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://cleo-nail.jimdofree.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 857 30 7557",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://cleo-nail.jimdofree.com/",
+      "https://www.facebook.com/400912323794000",
+      "https://www.instagram.com/nailsalon_cleo_0507"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.528011,
+    "lng": 134.197174,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "paragel"
+      ]
+    }
+  },
+  {
+    "id": "pinkheart-tottori",
+    "name": "ネイルサロンPinkHeart",
+    "area": "tottori",
+    "address": "〒680-0864 鳥取県鳥取市吉成2丁目9-47",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/nail-pinkheart/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 857 50 1678",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ameblo.jp/nail-pinkheart",
+      "https://ameblo.jp/nail-pinkheart/",
+      "https://www.facebook.com/115036546589369"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.484638,
+    "lng": 134.225906,
+    "japan": {
+      "offers": [
+        "gel"
+      ]
+    }
+  }
+]

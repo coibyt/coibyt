@@ -1,0 +1,127 @@
+[
+  {
+    "id": "frankincense-nail-narita",
+    "name": "Frankincense NAIL 成田店",
+    "area": "narita",
+    "address": "〒286-0035 千葉県成田市囲護台1-1-2 U-シティホテル1階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.frankin.net",
+    "bookingUrl": "https://line.me/R/ti/p/%40nta5954l",
+    "bookingPlatform": "line",
+    "phone": "+81 476 20 2623",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.frankin.net",
+      "https://www.facebook.com/フランキンセンス-504289769644246",
+      "https://www.instagram.com/frankincense.eyelash.nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.777599,
+    "lng": 140.311615,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "lashes",
+        "bridal"
+      ],
+      "hours": "09:30-18:00",
+      "parking": true
+    }
+  },
+  {
+    "id": "tiara-narita",
+    "name": "Tiara (ティアラ)",
+    "area": "narita",
+    "address": "〒286-0048 千葉県成田市公津の杜3-38-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.e-tiara.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 476 29 5340",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.e-tiara.com/",
+      "https://www.facebook.com/2525tiara"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.757401,
+    "lng": 140.298355,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "care",
+        "foot",
+        "lashes",
+        "brows",
+        "facial",
+        "bridal"
+      ],
+      "closed": "we",
+      "parking": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-quick-1-narita",
+    "name": "ネイルクイック成田第1ターミナル店",
+    "area": "narita",
+    "address": "〒282-0011 千葉県成田市成田国際空港内 第1旅客ターミナル 中央ビル本館4F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nailquick.co.jp/salon/chiba/narita/q-narita1/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 476 33 8335",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "フットジェル定額コース",
+        "amount": 11000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットポリッシュジェル定額コース",
+        "amount": 9900,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nailquick.co.jp/salon/narita1.html",
+    "sourceUrls": [
+      "https://www.nailquick.co.jp/salon/narita1.html",
+      "https://www.nailquick.co.jp/salon/chiba/narita/q-narita1/",
+      "https://www.facebook.com/NailQuick"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.765179,
+    "lng": 140.386551,
+    "facebook": "https://www.facebook.com/NailQuick",
+    "chain": "nailquick.co.jp",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "men",
+        "bridal"
+      ],
+      "tax": "incl",
+      "card": true
+    }
+  }
+]

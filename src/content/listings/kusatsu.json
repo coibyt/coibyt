@@ -1,0 +1,208 @@
+[
+  {
+    "id": "nail-salon-angot-kusatsu",
+    "name": "nail salon angot",
+    "area": "kusatsu",
+    "address": "〒525-0059 滋賀県草津市野路1丁目5-24 サンシャイン1F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nailsalon-angot.jp/",
+    "bookingUrl": "https://page.line.me/874ujrjd?oat_content=url&openQrModal=true",
+    "bookingPlatform": "line",
+    "phone": "+81 77 563 5855",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "【オプション】長さ出し10本",
+        "amount": 8800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "施術内容:甘皮ケア、ファイル、爪磨き、ハンドパック保湿",
+        "amount": 4800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "施術内容:甘皮ケア、ファイル、角質ケア、爪磨き、フットパック保湿",
+        "amount": 6800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンド、フットどちらでも可",
+        "amount": 4400,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nailsalon-angot.jp/",
+    "sourceUrls": [
+      "https://www.nailsalon-angot.jp/",
+      "https://www.facebook.com/122742044155435",
+      "https://www.instagram.com/angot_nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.004398,
+    "lng": 135.949326,
+    "facebook": "https://www.facebook.com/122742044155435",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "fillin"
+      ],
+      "hours": "09:00-20:00",
+      "closed": "irregular",
+      "tax": "incl",
+      "card": true,
+      "parking": true
+    }
+  },
+  {
+    "id": "uluca-nail-kusatsu",
+    "name": "uluca nail",
+    "area": "kusatsu",
+    "address": "〒525-0014 滋賀県草津市駒井沢町380-23",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://uluca-nail.com/",
+    "bookingUrl": "https://line.me/R/ti/p/@679iuprv",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ネイルケア",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルオフ",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ジェルオフ",
+        "amount": 5500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://uluca-nail.com/",
+    "sourceUrls": [
+      "https://uluca-nail.com/",
+      "https://www.facebook.com/1149078511622167",
+      "https://www.instagram.com/uluca.nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.0438,
+    "lng": 135.959244,
+    "facebook": "https://www.facebook.com/1149078511622167",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "care",
+        "ingrown"
+      ],
+      "hours": "09:00-18:00",
+      "closed": "irregular",
+      "tax": "incl",
+      "parking": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "nice-nail-kusatsu",
+    "name": "ジェルネイル専門店 NICE NAIL 草津エイスクエア店",
+    "area": "kusatsu",
+    "address": "〒525-0025 滋賀県草津市西渋川1丁目23-1エイスクエアSARA東館2階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nice-nail.com/salonlp/kansai/kusatsu/",
+    "bookingUrl": "https://page.line.me/462nigaw",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "うるつやオーロラネイル",
+        "amount": 5200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ソフトジェルネイルオフ",
+        "amount": 3990,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ソフトジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "長さ出し・2~10本",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nice-nail.com/salonlp/kansai/kusatsu/",
+    "sourceUrls": [
+      "https://www.nice-nail.com/salonlp/kansai/kusatsu/",
+      "https://www.instagram.com/nicenail_official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.025429,
+    "lng": 135.960114,
+    "chain": "nice-nail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "paragel",
+        "fillin",
+        "men"
+      ],
+      "hours": "10:00-20:00",
+      "tax": "incl",
+      "card": true
+    }
+  }
+]

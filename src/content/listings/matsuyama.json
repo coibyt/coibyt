@@ -1,0 +1,282 @@
+[
+  {
+    "id": "frames-eyelash-and-nail-matsuyama",
+    "name": "Frames Eyelash and Nail",
+    "area": "matsuyama",
+    "address": "〒790-0942 愛媛県松山市古川北4-6-3 1F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://frames-eyelash.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000502518/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 89 950 4860",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ジェルネイル(クリア)",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルネイル(ワンカラー)",
+        "amount": 6600
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルネイル(グラデーション)",
+        "amount": 7150
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルネイル(フレンチ)",
+        "amount": 7700
+      },
+      {
+        "service": "nail-salons",
+        "label": "こだわり持ち込みデザインネイル",
+        "amount": 8360,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプ付け替えオフ",
+        "amount": 2750,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【リピーター様】ジェルオフ",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【自店】オフのみ",
+        "amount": 2640,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【他店】オフのみ",
+        "amount": 3850,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプ オフのみ",
+        "amount": 3850,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "甘皮処理のみ",
+        "amount": 1580,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "強度のあるアクリルを使用して長さ出し",
+        "amount": 1080,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス付",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット角質除去",
+        "amount": 3300,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://frames-eyelash.com/",
+    "sourceUrls": [
+      "https://frames-eyelash.com/",
+      "https://www.facebook.com/frameseyelashnail",
+      "https://www.instagram.com/frames_eyelash_nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.808781,
+    "lng": 132.766296,
+    "facebook": "https://www.facebook.com/frameseyelashnail",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "lashes",
+        "brows",
+        "wax",
+        "men",
+        "bridal"
+      ],
+      "hours": "09:00-19:00",
+      "card": true,
+      "parking": true
+    }
+  },
+  {
+    "id": "nail-factory-pinkberry-matsuyama",
+    "name": "Nail Factory PINKBERRY",
+    "area": "matsuyama",
+    "address": "〒790-0011 愛媛県松山市千舟町2丁目6-3",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nf-pinkberry.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 89 915 2015",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://nf-pinkberry.com/",
+      "https://nf-pinkberry.com/",
+      "https://www.facebook.com/nf.pinkberry",
+      "https://www.instagram.com/nf.pinkberry"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.83675,
+    "lng": 132.770599,
+    "facebook": "https://www.facebook.com/nf.pinkberry",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot"
+      ],
+      "hours": "10:00-19:00"
+    }
+  },
+  {
+    "id": "nail-amble-matsuyama",
+    "name": "nail amble",
+    "area": "matsuyama",
+    "address": "〒790-0821 愛媛県松山市木屋町2丁目4-8",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailamble.com/",
+    "bookingUrl": "https://page.line.me/403vusbu?oat_content=url&openQrModal=true",
+    "bookingPlatform": "line",
+    "phone": "+81 89 904 7501",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "極上ワンカラーネイル",
+        "amount": 9000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ニュアンスデザインネイル",
+        "amount": 12000
+      }
+    ],
+    "priceSourceUrl": "https://nailamble.com/",
+    "sourceUrls": [
+      "https://nailamble.com/",
+      "https://www.instagram.com/nail_amble"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.849854,
+    "lng": 132.759674,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "ingrown",
+        "bridal"
+      ],
+      "stations": [
+        [
+          "丁目駅",
+          2
+        ]
+      ],
+      "hours": "09:00-18:00",
+      "closed": "mo,su",
+      "tax": "incl",
+      "reserve": true
+    }
+  },
+  {
+    "id": "fezado-furenzu-matsuyama",
+    "name": "フェザード・フレンズ",
+    "area": "matsuyama",
+    "address": "〒790-0014 愛媛県松山市柳井町1丁目12-7",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://feathered-friends.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 89 947 1160",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.feathered-friends.jp/",
+      "https://feathered-friends.jp/",
+      "https://www.facebook.com/profile.php?id=100026017472333"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.834682,
+    "lng": 132.769989,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "lashes",
+        "wax",
+        "facial",
+        "men"
+      ],
+      "closed": "irregular",
+      "parking": true
+    }
+  },
+  {
+    "id": "mina-nail-matsuyama",
+    "name": "ミーナネイル",
+    "area": "matsuyama",
+    "address": "〒790-0911 愛媛県松山市 Kuwabara 7-6-1 1ー201",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/lililas-nail/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 70 5357 0242",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ameblo.jp/lililas-nail/",
+      "https://ameblo.jp/lililas-nail/",
+      "https://www.facebook.com/1591940947683985"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.828808,
+    "lng": 132.790054,
+    "facebook": "https://www.facebook.com/1591940947683985",
+    "japan": {
+      "offers": [
+        "gel"
+      ],
+      "hours": "10:00-17:00"
+    }
+  }
+]

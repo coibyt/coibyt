@@ -1,0 +1,269 @@
+[
+  {
+    "id": "nailsalon-payu-kamakura",
+    "name": "NAILSALON Payu",
+    "area": "kamakura",
+    "address": "〒248-0012 神奈川県鎌倉市御成町8-5",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nail-payu.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 467 22 6960",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ジェル フローターコース",
+        "amount": 7000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルコース",
+        "amount": 9900
+      },
+      {
+        "service": "nail-salons",
+        "label": "ファイリング",
+        "amount": 1000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "アート代は含まれておりません (フット)",
+        "amount": 7300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーリング(単品無し)",
+        "amount": 1500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルケアコース",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットケアコース",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットキューティクルケア",
+        "amount": 4200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "足裏角質ケア",
+        "amount": 2000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nail-payu.com",
+    "sourceUrls": [
+      "https://www.nail-payu.com"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.317089,
+    "lng": 139.549133,
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "care",
+        "foot",
+        "men"
+      ],
+      "stations": [
+        [
+          "鎌倉駅",
+          3
+        ]
+      ],
+      "hours": "10:30-19:00"
+    }
+  },
+  {
+    "id": "nail-salon-linda-kamakura",
+    "name": "Nail Salon Linda",
+    "area": "kamakura",
+    "address": "〒247-0061 神奈川県鎌倉市台3-12-10 富士見ビル2階 202号",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://linda-shonan.com/",
+    "bookingUrl": "https://page.line.me/600avlxu",
+    "bookingPlatform": "line",
+    "phone": "+81 467 80 2242",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://linda-shonan.com/",
+      "https://www.facebook.com/profile.php?id=61559727128610",
+      "https://www.instagram.com/_linda.nail_"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.344479,
+    "lng": 139.528488,
+    "facebook": "https://www.facebook.com/profile.php?id=61559727128610",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "kids"
+      ],
+      "stations": [
+        [
+          "大船駅",
+          14
+        ]
+      ],
+      "hours": "10:00-20:00"
+    }
+  },
+  {
+    "id": "nail-chera-kamakura",
+    "name": "ネイルチェラ 鎌倉店",
+    "area": "kamakura",
+    "address": "〒248-0016 神奈川県鎌倉市長谷1丁目11-50",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nailcela.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 467 50 0987",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ハンドジェル",
+        "amount": 5000,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリアジェルコース (ハンド)",
+        "amount": 7000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラーコース",
+        "amount": 8000
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション カラー/ラメコース (ハンド)",
+        "amount": 8500
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ/マーブルコース (ハンド)",
+        "amount": 9000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー",
+        "amount": 11000
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 7000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケア",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットジェル",
+        "amount": 5500,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルオフ永久無料パスポート",
+        "amount": 5000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "巻爪矯正",
+        "amount": 5000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "自店ジェルオフ",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ジェルオフ",
+        "amount": 2500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリアジェルコース (フット)",
+        "amount": 10000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション カラー/ラメコース (フット)",
+        "amount": 12000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ/マーブルコース (フット)",
+        "amount": 12000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nailcela.com",
+    "sourceUrls": [
+      "https://www.nailcela.com",
+      "https://www.facebook.com/nailcela",
+      "https://www.instagram.com/nailcela_aco"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.31358,
+    "lng": 139.537506,
+    "facebook": "https://www.facebook.com/nailcela",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "care",
+        "foot",
+        "paragel",
+        "fillin",
+        "ingrown"
+      ],
+      "stations": [
+        [
+          "鎌倉駅",
+          18
+        ]
+      ],
+      "tax": "incl",
+      "parking": true
+    }
+  }
+]

@@ -1,0 +1,263 @@
+[
+  {
+    "id": "beautiful-me-kashiwa",
+    "name": "Beautiful Me",
+    "area": "kashiwa",
+    "address": "〒277-0005 千葉県柏市柏5丁目1-11 ゼネラルビル4A",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://beautiful-me.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 42 000 2231",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beautiful-me.jp/",
+      "https://www.facebook.com/387025664493219",
+      "https://www.instagram.com/beautifulme2024"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.864361,
+    "lng": 139.975616,
+    "facebook": "https://www.facebook.com/387025664493219",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "fillin",
+        "lashes",
+        "brows",
+        "facial",
+        "men",
+        "bridal"
+      ],
+      "stations": [
+        [
+          "柏駅",
+          6
+        ]
+      ],
+      "hours": "09:30-18:30",
+      "closed": "none",
+      "card": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "private-nail-salon-l-o-k-kashiwa",
+    "name": "Private Nail Salon L.O.K",
+    "area": "kashiwa",
+    "address": "〒277-0841 千葉県柏市あけぼの4丁目4-5",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://kashiwanail-lok.shopinfo.jp/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000348483/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 4 7189 7240",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kashiwanail-lok.shopinfo.jp/",
+      "https://www.facebook.com/317364415364725",
+      "https://www.instagram.com/lok_ayaka"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.866653,
+    "lng": 139.970001,
+    "facebook": "https://www.facebook.com/317364415364725",
+    "japan": {
+      "offers": [
+        "gel",
+        "art"
+      ],
+      "stations": [
+        [
+          "柏駅",
+          5
+        ]
+      ],
+      "hours": "11:00-21:00",
+      "closed": "su",
+      "reserve": true
+    }
+  },
+  {
+    "id": "jelita-nail-kashiwa",
+    "name": "jelita nail 〜ジェリタネイル〜",
+    "area": "kashiwa",
+    "address": "〒270-1447 千葉県柏市手賀の杜3丁目",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/rkk19801225/",
+    "bookingUrl": "https://line.me/R/ti/p/%40xgn5406m",
+    "bookingPlatform": "line",
+    "phone": "+81 90 5302 6977",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ameblo.jp/rkk19801225?frm_id=v.jpameblo&device_id=e19497f2345140f8b0a499dddb86078e",
+      "https://ameblo.jp/rkk19801225/"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.846123,
+    "lng": 140.025131,
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "fillin",
+        "kids"
+      ],
+      "hours": "09:30-17:00"
+    }
+  },
+  {
+    "id": "la-lune-kashiwa",
+    "name": "la lune ラリューヌ",
+    "area": "kashiwa",
+    "address": "〒277-0923 千葉県柏市塚崎 1310-20",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailsalon-lalune.com/",
+    "bookingUrl": "https://line.me/R/ti/p/@395mhojl?oat_content=url",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー",
+        "amount": 11000
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション",
+        "amount": 11000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケアのみ",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店付け替え時のジェルオフ",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "付け替え時の他店ジェルオフ",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ジェルオフのみ",
+        "amount": 4000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://nailsalon-lalune.com/",
+    "sourceUrls": [
+      "https://nailsalon-lalune.com/",
+      "https://www.facebook.com/344168515456880",
+      "https://www.instagram.com/la_lune32248"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.866699,
+    "lng": 139.982986,
+    "facebook": "https://www.facebook.com/344168515456880",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "ingrown"
+      ],
+      "hours": "09:00-21:00",
+      "closed": "irregular",
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "nail-salon-kashiwa-9b096",
+    "name": "ネイルサロンディ",
+    "area": "kashiwa",
+    "address": "〒277-0852 千葉県柏市旭町1丁目5-4",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/nailsalon-di/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 4 7141 2670",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ameblo.jp/nailsalon-di",
+      "https://ameblo.jp/nailsalon-di/",
+      "https://www.facebook.com/117550144967211"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.861786,
+    "lng": 139.969772,
+    "japan": {
+      "offers": [
+        "extensions",
+        "art"
+      ],
+      "stations": [
+        [
+          "柏駅",
+          4
+        ]
+      ]
+    }
+  },
+  {
+    "id": "nail-salon-kashiwa-96870",
+    "name": "青山ネイル",
+    "area": "kashiwa",
+    "address": "〒277-0842 千葉県柏市末広町3-16",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://aoyama-nail.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 4 7148 2424",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://aoyama-nail.com",
+      "https://www.instagram.com/aoyama_nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.864037,
+    "lng": 139.970474,
+    "chain": "aoyama-nail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "care",
+        "foot",
+        "paragel"
+      ],
+      "hours": "10:00-20:00",
+      "card": true,
+      "parking": true
+    }
+  }
+]

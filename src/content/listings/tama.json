@@ -1,0 +1,227 @@
+[
+  {
+    "id": "nailsqoo-tama",
+    "name": "NailsQoo",
+    "area": "tama",
+    "address": "〒206-0002 東京都多摩市一ノ宮1-23-10",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nails-qoo.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 42 339 3635",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション",
+        "amount": 7150
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 7700
+      },
+      {
+        "service": "nail-salons",
+        "label": "【当店ジェル】",
+        "amount": 3300
+      },
+      {
+        "service": "nail-salons",
+        "label": "【他店ジェル】",
+        "amount": 4400
+      },
+      {
+        "service": "nail-salons",
+        "label": "ファイリング",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ベーシックケアコース",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットケア",
+        "amount": 3850,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットジェルカラー",
+        "amount": 8800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットOPIジェルカラー",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質除去",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット角質ケアコース",
+        "amount": 5500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://nails-qoo.com/",
+    "sourceUrls": [
+      "http://nails-qoo.com/",
+      "https://www.nails-qoo.com/",
+      "https://www.facebook.com/nailsqoo",
+      "https://www.instagram.com/nailsqoo"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.651115,
+    "lng": 139.442017,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot"
+      ],
+      "stations": [
+        [
+          "聖蹟桜ヶ丘駅",
+          5
+        ]
+      ],
+      "hours": "09:00-21:00",
+      "closed": "mo,su",
+      "tax": "incl",
+      "card": true,
+      "parking": true
+    }
+  },
+  {
+    "id": "nail-salon-tama-7037d",
+    "name": "ネイルクイック聖蹟桜ヶ丘店",
+    "area": "tama",
+    "address": "〒206-0011 東京都多摩市関戸1丁目10−1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nailquick.co.jp/salon/tokyo/tama/q-seiseki/",
+    "bookingUrl": "https://page.line.me/nailquick",
+    "bookingPlatform": "line",
+    "phone": "+81 42 337 2352",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "フットジェル定額コース",
+        "amount": 11000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットポリッシュジェル定額コース",
+        "amount": 9900,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nailquick.co.jp/salon/seiseki.html",
+    "sourceUrls": [
+      "https://www.nailquick.co.jp/salon/seiseki.html",
+      "https://www.nailquick.co.jp/salon/tokyo/tama/q-seiseki/",
+      "https://www.facebook.com/NailQuick"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.651459,
+    "lng": 139.446991,
+    "facebook": "https://www.facebook.com/NailQuick",
+    "chain": "nailquick.co.jp",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "men",
+        "bridal"
+      ],
+      "tax": "incl",
+      "card": true
+    }
+  },
+  {
+    "id": "sem123-tama",
+    "name": "聖蹟桜ヶ丘ネイルサロン Sem123",
+    "area": "tama",
+    "address": "〒206-0002 東京都多摩市一ノ宮1-10-8",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://sem123-nail.com/",
+    "bookingUrl": "https://line.me/R/ti/p/@992ddbew",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ネイルケア",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店付け替えオフ",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店様ジェルオフ",
+        "amount": 5500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://sem123-nail.com/",
+    "sourceUrls": [
+      "https://sem123-nail.com/",
+      "https://www.facebook.com/1219503611240102",
+      "https://www.instagram.com/sem123_nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.654121,
+    "lng": 139.44075,
+    "facebook": "https://www.facebook.com/1219503611240102",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "care",
+        "ingrown"
+      ],
+      "stations": [
+        [
+          "聖蹟桜ヶ丘駅",
+          12
+        ]
+      ],
+      "hours": "09:00-18:00",
+      "closed": "irregular",
+      "tax": "incl",
+      "parking": true
+    }
+  }
+]

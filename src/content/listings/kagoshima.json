@@ -1,0 +1,102 @@
+[
+  {
+    "id": "nail-tips-kagoshima",
+    "name": "NAIL TIPS",
+    "area": "kagoshima",
+    "address": "〒892-0842 鹿児島県鹿児島市東千石町16-14",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nailtips.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 99 223 1373",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.nailtips.jp/",
+      "https://www.nailtips.jp/",
+      "https://www.facebook.com/267120316736302",
+      "https://www.instagram.com/nailtips.jp"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 31.588596,
+    "lng": 130.557068,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot"
+      ],
+      "hours": "10:00-19:00",
+      "parking": true
+    }
+  },
+  {
+    "id": "nails-buffet-kagoshima",
+    "name": "Nails Buffet",
+    "area": "kagoshima",
+    "address": "〒899-2701 鹿児島県鹿児島市石谷町3133-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailsbuffet.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 99 813 7746",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nailsbuffet.com/",
+      "https://www.facebook.com/nailsbuffet0410",
+      "https://www.instagram.com/nails_buffet__"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 31.61569,
+    "lng": 130.457275,
+    "facebook": "https://www.facebook.com/nailsbuffet0410",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot"
+      ],
+      "hours": "09:30-16:00",
+      "card": true
+    }
+  },
+  {
+    "id": "unnails-kagoshima",
+    "name": "unnails天文館",
+    "area": "kagoshima",
+    "address": "〒892-0842 鹿児島県鹿児島市東千石町17-13",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/unnails-tenmonkan/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 99 225 5522",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ameblo.jp/unnails-tenmonkan",
+      "https://ameblo.jp/unnails-tenmonkan/",
+      "https://www.facebook.com/957256607664669"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 31.592422,
+    "lng": 130.554733,
+    "facebook": "https://www.facebook.com/957256607664669",
+    "japan": {
+      "offers": [
+        "gel",
+        "foot"
+      ],
+      "hours": "10:00-22:00"
+    }
+  }
+]

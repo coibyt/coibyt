@@ -1,0 +1,300 @@
+[
+  {
+    "id": "nailsalon-classy-yamagata",
+    "name": "Nailsalon Classy",
+    "area": "yamagata",
+    "address": "〒990-2432 山形県山形市荒楯町2丁目19-14",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailsalon-classy.com/",
+    "bookingUrl": "https://lin.ee/1D3Q4WJ",
+    "bookingPlatform": "line",
+    "phone": "+81 23 673 0433",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ジェル作成〔ラメグラデーション〕",
+        "amount": 7500,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリア〔10本〕",
+        "amount": 8000
+      },
+      {
+        "service": "nail-salons",
+        "label": "単色&グラデーション〔10本〕",
+        "amount": 10000
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ〔クリアベース/10本〕",
+        "amount": 12000
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション/2色以上〔10本〕",
+        "amount": 11550
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ〔カラーベース/10本〕",
+        "amount": 13500
+      },
+      {
+        "service": "nail-salons",
+        "label": "マニキュア作成〔単 色〕",
+        "amount": 4000,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "キャラネイル・痛ネイルetc",
+        "amount": 1500,
+        "from": true,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://nailsalon-classy.com/",
+    "sourceUrls": [
+      "https://nailsalon-classy.com/",
+      "https://www.facebook.com/1645330322345698",
+      "https://www.instagram.com/nailsalon.classy"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 38.231495,
+    "lng": 140.337173,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "fillin",
+        "wax",
+        "bridal"
+      ],
+      "hours": "10:00-19:00"
+    }
+  },
+  {
+    "id": "nailsalon-favori-yamagata",
+    "name": "Nailsalon Favori",
+    "area": "yamagata",
+    "address": "〒990-0042 山形県山形市七日町2-2-11",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/nailsalon-favori/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 23 674 7397",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ラメグラ、ラメフレンチ",
+        "amount": 5000
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーグラ、カラーフレンチ",
+        "amount": 6000
+      },
+      {
+        "service": "nail-salons",
+        "label": "単色カラー",
+        "amount": 6000
+      }
+    ],
+    "priceSourceUrl": "http://ameblo.jp/nailsalon-favori/",
+    "sourceUrls": [
+      "http://ameblo.jp/nailsalon-favori/",
+      "https://ameblo.jp/nailsalon-favori/",
+      "https://www.facebook.com/935604113188919"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 38.251175,
+    "lng": 140.340744,
+    "facebook": "https://www.facebook.com/935604113188919",
+    "japan": {
+      "offers": [
+        "gel",
+        "foot"
+      ],
+      "tax": "excl",
+      "parking": true
+    }
+  },
+  {
+    "id": "anjeri-nailsalon-yamagata",
+    "name": "アンジェリ花・NailSalon",
+    "area": "yamagata",
+    "address": "〒990-0075 山形県山形市落合町505-3",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nail-angelica.com/70847/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 23 676 5533",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.nail-angelica.com",
+      "https://www.nail-angelica.com/70847/",
+      "https://www.facebook.com/nail.angelica",
+      "https://www.instagram.com/angerica.nailsalon"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 38.28595,
+    "lng": 140.347321,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "ingrown",
+        "bridal",
+        "kids"
+      ],
+      "hours": "09:30-18:00",
+      "closed": "th,fr",
+      "card": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-salon-yamagata-da9c5",
+    "name": "ソワン山形店",
+    "area": "yamagata",
+    "address": "〒990-2432 山形県山形市荒楯町1丁目1-14",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://soin-y.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000395730/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 23 642 9601",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "単色フレンチ・マーブル(ライン込)",
+        "amount": 6800
+      },
+      {
+        "service": "nail-salons",
+        "label": "単色フレンチ(ライン込) ・マーブル(2色まで)",
+        "amount": 6000
+      },
+      {
+        "service": "nail-salons",
+        "label": "アート定額コース(カラー自由・アート3本まで)",
+        "amount": 6500
+      },
+      {
+        "service": "nail-salons",
+        "label": "ファイリング・バッフィング・カラーリング",
+        "amount": 4000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ファイリング・バッフィング・キューティクルクリーン、カラーリング",
+        "amount": 4800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ファイリング",
+        "amount": 1000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "キューティクルクリーン (ファイリング・バッフィング込)",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーリング",
+        "amount": 2500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルスカルプ時のカラー 1色",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルスカルプ時のフレンチ・マーブル",
+        "amount": 3500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルチップ 10本(制作10日必要)",
+        "amount": 7000,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドフットセット(単色・単色色変え)",
+        "amount": 11000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドフットセット(アート手足合計5本まで)",
+        "amount": 13000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "クイックピーリング角質ケア",
+        "amount": 1500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットかかと角質つるつるケア",
+        "amount": 3000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.soin-y.com",
+    "sourceUrls": [
+      "http://www.soin-y.com",
+      "https://soin-y.com/",
+      "https://www.facebook.com/%E3%83%8D%E3%82%A4%E3%83%AB%E3%83%95%E3%83%83%E3%83%88%E3%82%B5%E3%83%AD%E3%83%B3-%E3%82%BD%E3%83%AF%E3%83%B3%E5%B1%B1%E5%BD%A2%E5%BA%97-595558387237915",
+      "https://www.instagram.com/soin_yamagata"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 38.234337,
+    "lng": 140.332367,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "lashes",
+        "facial",
+        "bridal"
+      ],
+      "hours": "10:00-20:00",
+      "closed": "we",
+      "tax": "incl"
+    }
+  }
+]

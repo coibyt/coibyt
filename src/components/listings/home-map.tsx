@@ -112,6 +112,17 @@ const T = {
     other: "ประเทศอื่น", area: "พื้นที่", allAreas: "ทุกพื้นที่",
     salons: (n: number) => `${n} ร้าน`,
   },
+  ja: {
+    eyebrow: "VaraaAiマップ",
+    title: "近くのサロンを探す",
+    sub: "すべてのサロンを料金とあわせて地図に表示しています。サロンをタップすると詳細と予約方法が見られます。",
+    near: "現在地の近く",
+    locating: "現在地を確認しています…",
+    denied: "現在地を取得できませんでした。ブラウザで位置情報を許可してください。",
+    list: "一覧を見る",
+    other: "ほかの国", area: "エリア", allAreas: "すべてのエリア",
+    salons: (n: number) => `${n}件`,
+  },
 } as const;
 
 function km(a: [number, number], b: [number, number]) {
@@ -135,7 +146,7 @@ export function HomeMap({
   /** The visitor's country: its regions come first, other countries below. */
   country: string | null;
 }) {
-  const lang = locale === "fi" || locale === "en" || locale === "de" || locale === "pl" || locale === "cs" || locale === "th" ? locale : "vi";
+  const lang = locale === "fi" || locale === "en" || locale === "de" || locale === "pl" || locale === "cs" || locale === "th" || locale === "ja" ? locale : "vi";
   const t = T[lang];
   const [city, setCity] = useState(cities.find((c) => c.market === initial)?.market ?? cities[0]?.market);
   const [visible, setVisible] = useState(false);

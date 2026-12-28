@@ -3,6 +3,7 @@
 // VaraaAi): nothing is made up, and what the salon has not published (prices above all) is said to be
 // unknown, never guessed. Text may carry two inline marks, **bold** and [label](/path), drawn by
 // <SalonArticle>. Wording varies steadily per salon so that pages don't all read the same.
+import { japaneseSalonArticle } from "./article-ja";
 import { thaiSalonArticle } from "./article-th";
 import {
   PLATFORM_NAME,
@@ -63,7 +64,7 @@ function pick<T>(id: string, salt: number, xs: T[]): T {
   return xs[h % xs.length];
 }
 
-const AND: Record<Lang, string> = { vi: "và", en: "and", fi: "ja", de: "und", pl: "i", cs: "a", th: "และ" };
+const AND: Record<Lang, string> = { vi: "và", en: "and", fi: "ja", de: "und", pl: "i", cs: "a", th: "และ" , ja: "と"};
 function join(xs: string[], lang: Lang) {
   return xs.length <= 1 ? xs.join("") : `${xs.slice(0, -1).join(", ")} ${AND[lang]} ${xs[xs.length - 1]}`;
 }
@@ -684,10 +685,29 @@ const th: Writer = (c) => ({
   ],
 });
 
-const WRITERS: Record<Lang, Writer> = { vi, en, fi, de, pl, cs, th };
+/** Japanese texts are for Japan (article-ja.ts); a salon elsewhere read in Japanese gets this short version. */
+const ja: Writer = (c) => ({
+  sections: [
+    {
+      id: "gioi-thieu",
+      title: `${c.name}について`,
+      paragraphs: [`**${c.name}**の住所は${c.address}(${c.where})です。メニュー:${c.services.join("、")}。`, `ほかのサロンは[${c.city}の${c.services[0]}](${c.cityLink})をご覧ください。`],
+    },
+    ...(c.priceLines.length
+      ? [{ id: "gia", title: `${c.name}の料金`, paragraphs: [`サロンのページに掲載されている料金です(${c.checked}確認)。最新の料金はサロンへご確認ください。`], list: c.priceLines.map((p) => `**${p.service}:** ${p.from}から`) }]
+      : []),
+  ],
+  faq: [
+    { q: `${c.name}はどこにありますか?`, a: `${c.name}の住所は${c.address}です。` },
+    { q: `${c.name}の予約方法は?`, a: c.booking ? "このページからオンラインで予約できます。" : c.phone ? `お電話(${c.phone})でお問い合わせください。` : "サロンのページからお問い合わせください。" },
+  ],
+});
+
+const WRITERS: Record<Lang, Writer> = { vi, en, fi, de, pl, cs, th, ja };
 
 export function salonArticle(m: Market, l: Listing, lang: Lang, facts: ArticleFacts) {
   if (countryOf(m) === "TH") return thaiSalonArticle(m, l, lang === "vi" || lang === "fi" || lang === "th" ? lang : "en", facts.reviews);
+  if (countryOf(m) === "JP") return japaneseSalonArticle(m, l, lang === "vi" || lang === "fi" || lang === "ja" ? lang : "en", facts.reviews);
   return WRITERS[lang](context(m, l, lang, facts), l.id);
 }
 
@@ -700,5 +720,6 @@ export const ARTICLE_STRINGS: Record<Lang, { faq: string }> = {
   pl: { faq: "Najczęstsze pytania" },
   cs: { faq: "Časté otázky" },
   th: { faq: "คำถามที่พบบ่อย" },
+  ja: { faq: "よくある質問" },
 };
 

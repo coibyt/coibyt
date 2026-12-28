@@ -1,0 +1,297 @@
+[
+  {
+    "id": "lindo-tokushima",
+    "name": "Lindo",
+    "area": "tokushima",
+    "address": "〒770-0872 徳島県徳島市2-chome-3-44 Kitaokinosu",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://nailsalon-lindo.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 88 664 0033",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ハンドネイルお手入れ",
+        "amount": 1500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドネイルカラーリング",
+        "amount": 1500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドネイルお手入れカラーリング",
+        "amount": 2500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットネイルお手入れ",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットネイルカラーリング",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットネイルお手入れカラーリング",
+        "amount": 4000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットジェル",
+        "amount": 8000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェル取り外しのみ/他店装着",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプチュア",
+        "amount": 8000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://nailsalon-lindo.com/",
+    "sourceUrls": [
+      "http://nailsalon-lindo.com/",
+      "https://www.facebook.com/309032929471703"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.066677,
+    "lng": 134.586075,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot"
+      ],
+      "hours": "10:30-19:30",
+      "closed": "irregular",
+      "reserve": true
+    }
+  },
+  {
+    "id": "nails-be-tokushima",
+    "name": "Nail's be本店",
+    "area": "tokushima",
+    "address": "〒770-0944 徳島県徳島市南昭和町3丁目23−5",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://nails-be.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 88 624 7714",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリアジェル",
+        "amount": 6600
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケア・ファイリング・ジェルカラー1色",
+        "amount": 8800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス・ケア・ファイリング・バッフィング・保湿",
+        "amount": 3850,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション(ラメ込み)",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ(ライン込み)",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ファイリング・甘皮ケア・バッフィング・メンズ保湿込み",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ファイリング・甘皮ケア・バッフィング・保湿込み",
+        "amount": 3300,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.nails-be.com/",
+    "sourceUrls": [
+      "http://www.nails-be.com/",
+      "http://nails-be.com/",
+      "https://www.facebook.com/Nails-be-%E3%83%8D%E3%82%A4%E3%83%AB%E3%82%BA%E3%83%93%E3%83%BC-602985066448894"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.058559,
+    "lng": 134.558258,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "lashes",
+        "facial",
+        "men",
+        "bridal",
+        "kids"
+      ],
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "nail-salon-vinasu-tokushima",
+    "name": "ネイルサロン ヴィーナス",
+    "area": "tokushima",
+    "address": "〒770-0044 徳島県徳島市1-7-2 Shomachi",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.nailvenus.jp",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 88 631 7010",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.nailvenus.jp",
+      "https://www.facebook.com/421954094845686"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.075855,
+    "lng": 134.513077,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "ingrown",
+        "lashes",
+        "men",
+        "bridal"
+      ],
+      "hours": "09:00-22:00"
+    }
+  },
+  {
+    "id": "gem-tokushima",
+    "name": "ネイルサロンGem",
+    "area": "tokushima",
+    "address": "〒770-8083 徳島県徳島市 Hotsuke-135-11 Hachiman-chō",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/gem-nail/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 88 669 0087",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ameblo.jp/gem-nail",
+      "https://ameblo.jp/gem-nail/",
+      "https://www.facebook.com/1085392688233331"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.039639,
+    "lng": 134.538376,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot"
+      ],
+      "hours": "11:00-19:00",
+      "closed": "tu"
+    }
+  },
+  {
+    "id": "yunibasaru-nail-tokushima",
+    "name": "ユニバーサルネイル",
+    "area": "tokushima",
+    "address": "〒770-0026 徳島県徳島市佐古六番町5-27",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/nail-universal/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000385245/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 88 655 1234",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ジェルネイル・・・カラー・ラメ・単色",
+        "amount": 6000
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 5000
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラー、ラメ、グラデーション",
+        "amount": 6000
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 7000
+      }
+    ],
+    "priceSourceUrl": "http://ameblo.jp/nail-universal/",
+    "sourceUrls": [
+      "http://ameblo.jp/nail-universal/",
+      "https://ameblo.jp/nail-universal/",
+      "https://www.facebook.com/211021208940563"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.078434,
+    "lng": 134.526855,
+    "facebook": "https://www.facebook.com/211021208940563",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "lashes"
+      ],
+      "closed": "irregular",
+      "tax": "excl"
+    }
+  }
+]

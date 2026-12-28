@@ -1,0 +1,140 @@
+[
+  {
+    "id": "k-com-nail-by-huit-suita",
+    "name": "K-com Nail by Huit",
+    "area": "suita",
+    "address": "〒565-0824 大阪府吹田市山田西1-31-A101",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.k-com2001.co.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 6 6877 8301",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.k-com2001.co.jp/",
+      "https://www.k-com2001.co.jp/",
+      "https://www.facebook.com/kcom.corporation",
+      "https://www.instagram.com/kcom.corporation"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.789623,
+    "lng": 135.528061,
+    "facebook": "https://www.facebook.com/kcom.corporation",
+    "japan": {
+      "offers": [
+        "care",
+        "lashes",
+        "hair"
+      ],
+      "hours": "09:00-18:30"
+    }
+  },
+  {
+    "id": "nail-salon-aico-suita",
+    "name": "Nail Salon Aico",
+    "area": "suita",
+    "address": "〒565-0816 大阪府吹田市長野東11-25-101",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://nailsalonaico.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 6 6816 7735",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 4000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー・グラデーション",
+        "amount": 4300
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルケア(整爪・甘皮処理)",
+        "amount": 1800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリア(爪の補強)",
+        "amount": 3800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットネイル",
+        "amount": 4300,
+        "from": true,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://nailsalonaico.com/",
+    "sourceUrls": [
+      "http://nailsalonaico.com/",
+      "https://www.facebook.com/nailsalonaico",
+      "https://www.instagram.com/n.s.aico"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.79258,
+    "lng": 135.543945,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "bridal",
+        "kids"
+      ],
+      "stations": [
+        [
+          "千里丘駅",
+          10
+        ]
+      ],
+      "hours": "09:00-18:00",
+      "closed": "irregular",
+      "tax": "excl",
+      "parking": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "noe-nail-care-salon-suita",
+    "name": "Noe' nail care salon",
+    "area": "suita",
+    "address": "〒564-0062 大阪府吹田市3-35-35 Tarumicho",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://noenailcaresalon.my.canva.site/noe-nailcaresalon",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 6 6310 0770",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://noenailcaresalon.my.canva.site/noe-nailcaresalon",
+      "https://www.facebook.com/217809631423126"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.758072,
+    "lng": 135.500671,
+    "japan": {
+      "offers": [
+        "extensions",
+        "care",
+        "foot"
+      ],
+      "hours": "09:00-17:00"
+    }
+  }
+]

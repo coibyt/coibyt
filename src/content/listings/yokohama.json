@@ -1,0 +1,2734 @@
+[
+  {
+    "id": "nail-salon-yokohama-aoba-f6354",
+    "name": "Lnail青葉台東急スクエア店",
+    "area": "yokohama-aoba",
+    "address": "〒227-0062 神奈川県横浜市青葉区青葉台1-7-1 青葉台東急スクエアNorth-1 2階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.l-nail.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 45 985 8588",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 5940
+      },
+      {
+        "service": "nail-salons",
+        "label": "ラメグラデーション",
+        "amount": 8140
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデーション",
+        "amount": 8690
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 8690
+      },
+      {
+        "service": "nail-salons",
+        "label": "逆フレンチ",
+        "amount": 9240
+      },
+      {
+        "service": "nail-salons",
+        "label": "ファイリング",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーリング",
+        "amount": 2750,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ウォーターケア",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドパラフィンパック",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットパラフィンパック",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドマッサージ(ピーリング付き)",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット角質ケア",
+        "amount": 3850,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドパック",
+        "amount": 1100,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.l-nail.net/",
+    "sourceUrls": [
+      "http://www.l-nail.net/",
+      "https://www.l-nail.net/",
+      "https://www.facebook.com/NeirusaronLnailtunashima",
+      "https://www.instagram.com/lnail_luxuriouslairsalon"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.542652,
+    "lng": 139.516846,
+    "facebook": "https://www.facebook.com/NeirusaronLnailtunashima",
+    "chain": "l-nail.net",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "lashes"
+      ],
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "nailmuseum-yokohama-aoba",
+    "name": "NailMuseum",
+    "area": "yokohama-aoba",
+    "address": "〒225-0003 神奈川県横浜市青葉区新石川3丁目15-16",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailmuseum.com/",
+    "bookingUrl": "https://lin.ee/pvnqACo",
+    "bookingPlatform": "line",
+    "phone": "+81 45 532 5171",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "HANDソフトジェルコース(カルジェル、バイオジェルなど)",
+        "amount": 6600
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリア(10pc)",
+        "amount": 6600
+      },
+      {
+        "service": "nail-salons",
+        "label": "フォームフレンチ(10pc)",
+        "amount": 22000
+      },
+      {
+        "service": "nail-salons",
+        "label": "FOOTソフトジェルコース(カルジェル、バイオジェルなど)",
+        "amount": 9900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "FOOTソフトジェルフルコース(カルジェル、バイオジェルなど)",
+        "amount": 15400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "セットケア",
+        "amount": 2750,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルコート",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "キッズネイル(ハンド)",
+        "amount": 1650,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "キッズネイル(フット)",
+        "amount": 1980,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ(10pc)",
+        "amount": 2750,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション(10pc)",
+        "amount": 2200,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ソフトジェルオフ(10pc) (当店)",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ソフトジェルオフ(10pc) (他店)",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルコーティング(10pc)",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット長さ出し(1pc)",
+        "amount": 1650,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "キッズネイル(アート2本込)",
+        "amount": 1200,
+        "from": true,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://nailmuseum.com/",
+    "sourceUrls": [
+      "https://nailmuseum.com/",
+      "https://www.facebook.com/nailmuseum",
+      "https://www.instagram.com/nailmuseum.nailmuseum"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.575569,
+    "lng": 139.559464,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "fillin",
+        "ingrown",
+        "wax",
+        "men",
+        "kids"
+      ],
+      "stations": [
+        [
+          "たまプラーザ駅",
+          2
+        ]
+      ],
+      "hours": "10:00-20:00",
+      "tax": "incl",
+      "card": true
+    }
+  },
+  {
+    "id": "carenail-yokohama-aoba",
+    "name": "青葉台ネイルサロン CareNailケアネル",
+    "area": "yokohama-aoba",
+    "address": "〒227-0062 神奈川県横浜市青葉区青葉台2-5-10 フォーリアベルデ403",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.salon-carenail.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 45 984 7220",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.salon-carenail.com/",
+      "https://www.salon-carenail.com/",
+      "https://www.facebook.com/338671352877550"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.542915,
+    "lng": 139.515625,
+    "facebook": "https://www.facebook.com/338671352877550",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin"
+      ],
+      "stations": [
+        [
+          "青葉台駅",
+          2
+        ]
+      ],
+      "hours": "10:00-20:00",
+      "reserve": true
+    }
+  },
+  {
+    "id": "fast-nail-yokohama-asahi",
+    "name": "FAST NAIL 二俣川店",
+    "area": "yokohama-asahi",
+    "address": "〒241-0821 神奈川県横浜市旭区二俣川2-91-7",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://fastnail.jp/salon/futamatagawa/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "【定額】ライトコース",
+        "amount": 5170
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー/グラデーション",
+        "amount": 5990
+      },
+      {
+        "service": "nail-salons",
+        "label": "マグネットネイル(ワンカラー)",
+        "amount": 6540
+      },
+      {
+        "service": "nail-salons",
+        "label": "【定額】シンプルコース",
+        "amount": 6990
+      },
+      {
+        "service": "nail-salons",
+        "label": "【定額】スタンダードコース",
+        "amount": 7990
+      },
+      {
+        "service": "nail-salons",
+        "label": "【定額】アートコース",
+        "amount": 8990
+      },
+      {
+        "service": "nail-salons",
+        "label": "【ケアのみ】シャイナー仕上げ",
+        "amount": 1100,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://fastnail.jp/salon/futamatagawa/",
+    "sourceUrls": [
+      "https://fastnail.jp/salon/futamatagawa/",
+      "https://www.instagram.com/fastnail_official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.463459,
+    "lng": 139.532364,
+    "chain": "fastnail.jp",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "lashes",
+        "hair",
+        "men",
+        "bridal"
+      ],
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "kamaainanail-yokohama-hodogaya",
+    "name": "Kamaainanail",
+    "area": "yokohama-hodogaya",
+    "address": "〒240-0023 神奈川県横浜市保土ケ谷区保土ヶ谷区岩井町86-15 kamaaina101",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.kamaainanail.com/",
+    "bookingUrl": "https://coubic.com/kamaainabeauty",
+    "bookingPlatform": "coubic",
+    "phone": "+81 50 3746 2615",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.kamaainanail.com/",
+      "https://www.kamaainanail.com/",
+      "https://www.facebook.com/325575564263892"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.441887,
+    "lng": 139.596436,
+    "facebook": "https://www.facebook.com/325575564263892",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "ingrown",
+        "lashes",
+        "brows",
+        "facial",
+        "bridal"
+      ],
+      "stations": [
+        [
+          "保土ヶ谷駅",
+          8
+        ]
+      ],
+      "hours": "10:00-20:00",
+      "parking": true
+    }
+  },
+  {
+    "id": "n-mode-yokohama-kanagawa",
+    "name": "N-mode",
+    "area": "yokohama-kanagawa",
+    "address": "〒221-0002 神奈川県横浜市神奈川区大口通134-11",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nmodesite.wordpress.com/",
+    "bookingUrl": "https://lin.ee/C1eEisi",
+    "bookingPlatform": "line",
+    "phone": "+81 45 947 3352",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "パラジェルワンカラー",
+        "amount": 7700
+      },
+      {
+        "service": "nail-salons",
+        "label": "パラジェルグラデーション",
+        "amount": 7700
+      },
+      {
+        "service": "nail-salons",
+        "label": "パラジェルフレンチ",
+        "amount": 7700,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリア、ナチュラル",
+        "amount": 8800
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション",
+        "amount": 11000
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 15400
+      },
+      {
+        "service": "nail-salons",
+        "label": "[2回目以降付替えオフ](自店)ハンド・フット共に同",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "[2回目以降付替えオフ](他店)ハンド・フット共に同",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプオフ(自店)",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプ・ハードジェルオフ(他店)",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "3D nailart",
+        "amount": 1650,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "3D nailart DX",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://nmodesite.wordpress.com/",
+    "sourceUrls": [
+      "https://nmodesite.wordpress.com/",
+      "https://www.facebook.com/nail.nmode",
+      "https://www.instagram.com/nmode_nailsalon"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.491745,
+    "lng": 139.645981,
+    "facebook": "https://www.facebook.com/nail.nmode",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel"
+      ]
+    }
+  },
+  {
+    "id": "nail-salon-gurashutan-yokohama-kanagawa",
+    "name": "ネイルサロン グラシュータン",
+    "area": "yokohama-kanagawa",
+    "address": "〒221-0834 神奈川県横浜市神奈川区台町8-14",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://gracieux-temps.com/?utm_source=Google-Map&utm_medium=MEO-ONE",
+    "bookingUrl": "https://lin.ee/vMi5JYy",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー・グラデーション・ラメグラデーション",
+        "amount": 9000
+      },
+      {
+        "service": "nail-salons",
+        "label": "マグネットネイル",
+        "amount": 10650
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチネイル",
+        "amount": 10650
+      },
+      {
+        "service": "nail-salons",
+        "label": "白・濃色グラデーション",
+        "amount": 10650
+      },
+      {
+        "service": "nail-salons",
+        "label": "手描き・こだわりアートコース人気No.1",
+        "amount": 14000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー・グラデーション",
+        "amount": 13000
+      },
+      {
+        "service": "nail-salons",
+        "label": "持ち込みアート10本やり放題",
+        "amount": 15000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー・ラメ",
+        "amount": 9000
+      },
+      {
+        "service": "nail-salons",
+        "label": "シンプル・アート2本",
+        "amount": 7990
+      },
+      {
+        "service": "nail-salons",
+        "label": "ミラー・オーロラ",
+        "amount": 10650,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットアートコース",
+        "amount": 12100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドネイルケア",
+        "amount": 4000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットスペシャルケア",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "足裏角質ケアのみ",
+        "amount": 4000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ステップ1|深爪・美爪育成",
+        "amount": 13000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ステップ2|美爪育成・継続ケア",
+        "amount": 12000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.gracieux-temps.com/?utm_source=Google-Map&utm_medium=MEO-ONE",
+    "sourceUrls": [
+      "http://www.gracieux-temps.com/?utm_source=Google-Map&utm_medium=MEO-ONE",
+      "https://gracieux-temps.com/?utm_source=Google-Map&utm_medium=MEO-ONE",
+      "https://www.instagram.com/yuumi_takasaki"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.470482,
+    "lng": 139.624603,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "bridal"
+      ],
+      "stations": [
+        [
+          "神奈川駅",
+          3
+        ],
+        [
+          "横浜駅",
+          5
+        ]
+      ],
+      "hours": "10:00-19:30",
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "pedi-care-yokohama-kanagawa",
+    "name": "ペディケア",
+    "area": "yokohama-kanagawa",
+    "address": "〒221-0835 神奈川県横浜市神奈川区鶴屋町2丁目22-3",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.pedicare.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0800-123-4210",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "薄い爪、亀裂爪の補強",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "欠損爪(部分)",
+        "amount": 6600,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "欠損爪(全体)",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "パック塗布~オフまで",
+        "amount": 3500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.pedicare.jp/",
+    "sourceUrls": [
+      "https://www.pedicare.jp/",
+      "https://www.facebook.com/pedicareyokohamaeki"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.469097,
+    "lng": 139.621307,
+    "facebook": "https://www.facebook.com/pedicareyokohamaeki",
+    "japan": {
+      "offers": [
+        "gel",
+        "care",
+        "foot",
+        "ingrown"
+      ],
+      "stations": [
+        [
+          "横浜駅",
+          4
+        ]
+      ],
+      "hours": "09:30-20:00",
+      "card": true
+    }
+  },
+  {
+    "id": "hikaru-nail-yokohama-kohoku",
+    "name": "Hikaru Nail",
+    "area": "yokohama-kohoku",
+    "address": "〒222-0033 神奈川県横浜市港北区新横浜2-5-26",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://pinkream.wixsite.com/hikarunail",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 45 471 5445",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ジェルオフのみ 10本",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプオフのみ 10本",
+        "amount": 4000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ウェットケア",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプMサイズ以上",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフ",
+        "amount": 1500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://pinkream.wixsite.com/hikarunail",
+    "sourceUrls": [
+      "https://pinkream.wixsite.com/hikarunail",
+      "https://www.facebook.com/HIKARU-NAIL-928044223991631",
+      "https://www.instagram.com/hikaru_nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.509579,
+    "lng": 139.616302,
+    "facebook": "https://www.facebook.com/HIKARU-NAIL-928044223991631",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot"
+      ]
+    }
+  },
+  {
+    "id": "eru-nail-yokohama-kohoku",
+    "name": "エルネイル",
+    "area": "yokohama-kohoku",
+    "address": "〒223-0053 神奈川県横浜市港北区綱島西1丁目8-12",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.l-nail.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 5940
+      },
+      {
+        "service": "nail-salons",
+        "label": "ラメグラデーション",
+        "amount": 8140
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデーション",
+        "amount": 8690
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 8690
+      },
+      {
+        "service": "nail-salons",
+        "label": "逆フレンチ",
+        "amount": 9240
+      },
+      {
+        "service": "nail-salons",
+        "label": "ファイリング",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーリング",
+        "amount": 2750,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ウォーターケア",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドパラフィンパック",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットパラフィンパック",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドマッサージ(ピーリング付き)",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット角質ケア",
+        "amount": 3850,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドパック",
+        "amount": 1100,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.l-nail.net/",
+    "sourceUrls": [
+      "http://www.l-nail.net/",
+      "https://www.l-nail.net/",
+      "https://www.facebook.com/NeirusaronLnailtunashima",
+      "https://www.instagram.com/lnail_luxuriouslairsalon"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.536781,
+    "lng": 139.633408,
+    "facebook": "https://www.facebook.com/NeirusaronLnailtunashima",
+    "chain": "l-nail.net",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "lashes"
+      ],
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "nail-quick-yokohama-kohoku",
+    "name": "ネイルクイック 東急百貨店 日吉店",
+    "area": "yokohama-kohoku",
+    "address": "〒223-0061 神奈川県横浜市港北区日吉2-1-1 東急百貨店 日吉店 2F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nailquick.co.jp/salon/kanagawa/yokohama/q-hiyoshi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 45 560 1652",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "フットジェル定額コース",
+        "amount": 11000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットポリッシュジェル定額コース",
+        "amount": 9900,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nailquick.co.jp/salon/hiyoshi.html",
+    "sourceUrls": [
+      "https://www.nailquick.co.jp/salon/hiyoshi.html",
+      "https://www.nailquick.co.jp/salon/kanagawa/yokohama/q-hiyoshi/",
+      "https://www.facebook.com/NailQuick"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.554066,
+    "lng": 139.647064,
+    "facebook": "https://www.facebook.com/NailQuick",
+    "chain": "nailquick.co.jp",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "men",
+        "bridal"
+      ],
+      "tax": "incl",
+      "card": true
+    }
+  },
+  {
+    "id": "aqua-rise-yokohama-konan",
+    "name": "Aqua/Rise(アクアライズ)上大岡店",
+    "area": "yokohama-konan",
+    "address": "〒233-0007 神奈川県横浜市港南区大久保1丁目11-3-104",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.aquarise.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 45 848 0658",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.aquarise.com/",
+      "https://www.aquarise.com/"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.409237,
+    "lng": 139.594223,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown"
+      ],
+      "closed": "irregular",
+      "card": true
+    }
+  },
+  {
+    "id": "hermy-nail-yokohama-konan",
+    "name": "Hermy Nail",
+    "area": "yokohama-konan",
+    "address": "〒233-0002 神奈川県横浜市港南区上大岡西 3-3-22",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://hermynail.salon/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 45 298 4486",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "定額コース",
+        "amount": 9000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー",
+        "amount": 7000
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション",
+        "amount": 8000
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 8000
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフ(自店)",
+        "amount": 1000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフ(他店)",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフのみ",
+        "amount": 4000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルケア",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "foot角質除去",
+        "amount": 4500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "長さ出し",
+        "amount": 1000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://hermynail.salon/",
+    "sourceUrls": [
+      "https://hermynail.salon/",
+      "https://www.facebook.com/1585247918195253"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.403286,
+    "lng": 139.594803,
+    "facebook": "https://www.facebook.com/1585247918195253",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "fillin"
+      ],
+      "stations": [
+        [
+          "京急上大岡駅",
+          7
+        ]
+      ],
+      "hours": "10:00-18:00",
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "lily-nail-yokohama-konan",
+    "name": "Lily nail",
+    "area": "yokohama-konan",
+    "address": "〒233-0002 神奈川県横浜市港南区上大岡西1-10-9 ニューパース上大岡402",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/salon-lilynail/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリアジェル",
+        "amount": 3000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー(全体塗り)",
+        "amount": 4000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ラメグラデーション (ハンド)",
+        "amount": 4000
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ (ラメライン込み)",
+        "amount": 5000
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデーション",
+        "amount": 5000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー",
+        "amount": 5000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドマッサージ",
+        "amount": 1000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプチュア(他店)",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ラメグラデーション (フット)",
+        "amount": 5000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質除去",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットマッサージ",
+        "amount": 1000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://ameblo.jp/salon-lilynail/",
+    "sourceUrls": [
+      "http://ameblo.jp/salon-lilynail/",
+      "https://ameblo.jp/salon-lilynail/",
+      "https://www.facebook.com/1222967751109562",
+      "https://www.instagram.com/lilynail730"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.410442,
+    "lng": 139.596298,
+    "facebook": "https://www.facebook.com/1222967751109562",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "ingrown",
+        "kids"
+      ],
+      "hours": "11:00-20:00",
+      "closed": "mo",
+      "reserve": true
+    }
+  },
+  {
+    "id": "sugar-nail-yokohama-konan",
+    "name": "Sugar Nail",
+    "area": "yokohama-konan",
+    "address": "〒233-0013 神奈川県横浜市港南区丸山台2-1-4-302",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.9ties.org/sugarnail/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.9ties.org/sugarnail/",
+      "https://www.facebook.com/2025934560750146"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.400051,
+    "lng": 139.571014,
+    "facebook": "https://www.facebook.com/2025934560750146",
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "foot"
+      ]
+    }
+  },
+  {
+    "id": "nail-quick-yokohama-konan",
+    "name": "ネイルクイック 港南台バーズ店",
+    "area": "yokohama-konan",
+    "address": "〒234-0054 神奈川県横浜市港南区港南台3丁目1-3 港南台バーズ2F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nailquick.co.jp/salon/kanagawa/yokohama/q-konandai/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 45 831 7522",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "フットジェル定額コース",
+        "amount": 11000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットポリッシュジェル定額コース",
+        "amount": 9900,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.nailquick.co.jp/salon/konandai.html",
+    "sourceUrls": [
+      "http://www.nailquick.co.jp/salon/konandai.html",
+      "https://www.nailquick.co.jp/salon/kanagawa/yokohama/q-konandai/",
+      "https://www.facebook.com/NailQuick"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.374886,
+    "lng": 139.577499,
+    "facebook": "https://www.facebook.com/NailQuick",
+    "chain": "nailquick.co.jp",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "men",
+        "bridal"
+      ],
+      "tax": "incl",
+      "card": true
+    }
+  },
+  {
+    "id": "nail-salon-yokohama-minami-d2c75",
+    "name": "T's Nail",
+    "area": "yokohama-minami",
+    "address": "〒232-0061 神奈川県横浜市南区大岡2丁目14-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/tsnail-t/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000313058/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 45 716 1077",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ameblo.jp/tsnail-t/",
+      "https://ameblo.jp/tsnail-t/",
+      "https://www.facebook.com/685806274870586"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.421455,
+    "lng": 139.601456,
+    "facebook": "https://www.facebook.com/685806274870586",
+    "japan": {
+      "offers": [
+        "gel",
+        "care"
+      ]
+    }
+  },
+  {
+    "id": "gift-nail-salon-yokohama-naka",
+    "name": "Gift Nail Salon",
+    "area": "yokohama-naka",
+    "address": "〒231-0023 神奈川県横浜市中区山下町28-2",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailsalon-gift.jp/index.html",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 45 681 7056",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://nailsalon-gift.jp/index.html",
+      "https://nailsalon-gift.jp/index.html",
+      "https://www.facebook.com/382711365101543"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.445168,
+    "lng": 139.648087,
+    "facebook": "https://www.facebook.com/382711365101543",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot"
+      ],
+      "stations": [
+        [
+          "中華街駅",
+          3
+        ]
+      ],
+      "hours": "10:00-19:00",
+      "reserve": true
+    }
+  },
+  {
+    "id": "nailsalon-rounge-kannai-yokohama-naka",
+    "name": "NailSalon RounGe 関内店-Kannai",
+    "area": "yokohama-naka",
+    "address": "〒231-0017 神奈川県横浜市中区港町4-16 馬車道トクナガビル10F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.rounge.jp/salonlist/kannai_salon",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 80 4008 5543",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.rounge.jp/salonlist/kannai_salon",
+      "https://www.rounge.jp/salonlist/kannai_salon",
+      "https://www.facebook.com/788211071310677",
+      "https://www.instagram.com/rounge_nail_tokyo"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.44672,
+    "lng": 139.632233,
+    "chain": "rounge.jp",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "foot",
+        "lashes",
+        "hair"
+      ]
+    }
+  },
+  {
+    "id": "spartir-yokohama-naka",
+    "name": "Spartir",
+    "area": "yokohama-naka",
+    "address": "〒231-0063 神奈川県横浜市中区 Hanasakicho 3-87 桜木町SSビル 7F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.spartir.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000086163/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 45 262 8142",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Spring Nail ALL 5月31日まで",
+        "amount": 6900
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店でつけたジェル",
+        "amount": 3300
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店でつけたジェル",
+        "amount": 3800
+      },
+      {
+        "service": "nail-salons",
+        "label": "ファイル・甘皮ケア・保湿",
+        "amount": 2800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店でつけたハードジェル・スカルプ",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店でつけたハードジェル・スカルプル",
+        "amount": 4900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス・ファイル・バフィング・甘皮ケア・保湿",
+        "amount": 3800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質除去",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.spartir.com/",
+    "sourceUrls": [
+      "http://www.spartir.com/",
+      "https://www.spartir.com/",
+      "https://www.facebook.com/135884429850153",
+      "https://www.instagram.com/spartir_nailsalon"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.451057,
+    "lng": 139.629486,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "bridal"
+      ],
+      "stations": [
+        [
+          "桜木町駅",
+          2
+        ]
+      ],
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "nail-art-museum-waizuwan-yokohama-naka",
+    "name": "ネイルアートミュージアムワイズワン",
+    "area": "yokohama-naka",
+    "address": "〒231-0007 神奈川県横浜市中区弁天通2-28",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.hama-nail.jp/",
+    "bookingUrl": "https://lin.ee/jyvOzo4",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "フィルイン(クリア)",
+        "amount": 10000
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ・マーブル等",
+        "amount": 6200
+      },
+      {
+        "service": "nail-salons",
+        "label": "デザインスカルプチュア",
+        "amount": 18000,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルスカルプチュア(クリア)",
+        "amount": 15000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルオフ 他店",
+        "amount": 4500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "A. ネイルケア",
+        "amount": 4200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "B. ホットオイルマニキュア",
+        "amount": 3800,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://hama-nail.jp/",
+    "sourceUrls": [
+      "http://hama-nail.jp/",
+      "https://www.hama-nail.jp/",
+      "https://www.facebook.com/198651496887244",
+      "https://www.instagram.com/ync_hamanail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.44751,
+    "lng": 139.639053,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "ingrown",
+        "lashes"
+      ],
+      "hours": "09:00-20:00"
+    }
+  },
+  {
+    "id": "nail-quick-oputibonuru-joinasu-yokohama-naka",
+    "name": "ネイルクイックオープティボヌール横浜相鉄ジョイナス",
+    "area": "yokohama-naka",
+    "address": "〒231-0017 神奈川県横浜市中区南幸1丁目5-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nailquick.co.jp/salon/kanagawa/yokohama/q-yokohama/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 45 317 5919",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "フットジェル定額コース",
+        "amount": 11000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットポリッシュジェル定額コース",
+        "amount": 9900,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nailquick.co.jp/salon/yokohama.html",
+    "sourceUrls": [
+      "https://www.nailquick.co.jp/salon/yokohama.html",
+      "https://www.nailquick.co.jp/salon/kanagawa/yokohama/q-yokohama/",
+      "https://www.facebook.com/NailQuick"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.46439,
+    "lng": 139.620453,
+    "facebook": "https://www.facebook.com/NailQuick",
+    "chain": "nailquick.co.jp",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "men",
+        "bridal"
+      ],
+      "tax": "incl",
+      "card": true
+    }
+  },
+  {
+    "id": "inails-yokohama-yokohama-nishi",
+    "name": "Inails yokohama",
+    "area": "yokohama-nishi",
+    "address": "〒220-0005 神奈川県横浜市西区南幸2丁目11−11",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.i-nails-co.jp/yokohama/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 45 548 8070",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "単色orラメグラコース2回目以降も同",
+        "amount": 5225
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデーションコース2回目以降も同",
+        "amount": 5775,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "http://www.i-nails-co.jp/yokohama/",
+    "sourceUrls": [
+      "http://www.i-nails-co.jp/yokohama/",
+      "https://www.i-nails-co.jp/yokohama/",
+      "https://www.facebook.com/107278574335296"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.463024,
+    "lng": 139.616837,
+    "facebook": "https://www.facebook.com/107278574335296",
+    "chain": "i-nails-co.jp",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "lashes",
+        "bridal"
+      ],
+      "stations": [
+        [
+          "横浜駅",
+          7
+        ]
+      ],
+      "hours": "10:00-21:00"
+    }
+  },
+  {
+    "id": "liko-nails-yokohama-nishi",
+    "name": "Liko Nails",
+    "area": "yokohama-nishi",
+    "address": "〒220-0073 神奈川県横浜市西区南幸2-17-8 翠雲堂横浜ビル5F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://plumeria-nails.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 70 9195 5877",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "カルジェル クリア(10本)",
+        "amount": 5000
+      },
+      {
+        "service": "nail-salons",
+        "label": "カルジェル カラー(10本)",
+        "amount": 7000
+      },
+      {
+        "service": "nail-salons",
+        "label": "カルジェル グラデーション(10本)",
+        "amount": 8000
+      },
+      {
+        "service": "nail-salons",
+        "label": "カルジェル ラメカラー(10本)",
+        "amount": 8000
+      },
+      {
+        "service": "nail-salons",
+        "label": "カルジェル ラメグラデーション(10本)",
+        "amount": 8000
+      },
+      {
+        "service": "nail-salons",
+        "label": "カルジェル フレンチ(10本)",
+        "amount": 8000
+      },
+      {
+        "service": "nail-salons",
+        "label": "カルジェル オフ(オフのみ,他店オフ)",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "カルジェル オフ(付替え)",
+        "amount": 2000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://plumeria-nails.com/",
+    "sourceUrls": [
+      "http://plumeria-nails.com/",
+      "https://plumeria-nails.com/",
+      "https://www.facebook.com/205386013189299",
+      "https://www.instagram.com/plumerianails"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.46373,
+    "lng": 139.616089,
+    "facebook": "https://www.facebook.com/205386013189299",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "bridal"
+      ],
+      "stations": [
+        [
+          "横浜駅",
+          5
+        ]
+      ],
+      "hours": "10:00-21:00",
+      "tax": "excl"
+    }
+  },
+  {
+    "id": "nail-men-yokohama-nishi",
+    "name": "NAIL MEN",
+    "area": "yokohama-nishi",
+    "address": "〒220-0073 神奈川県横浜市西区岡野1-12-11",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://motemayu.jp/access/nail-men/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 45 624 8887",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://motemayu.jp/access/nail-men",
+      "https://motemayu.jp/access/nail-men/"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.463226,
+    "lng": 139.615433,
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "care",
+        "foot",
+        "brows",
+        "wax",
+        "facial",
+        "men"
+      ],
+      "stations": [
+        [
+          "横浜駅",
+          5
+        ],
+        [
+          "平沼橋駅",
+          5
+        ]
+      ],
+      "hours": "11:00-20:00"
+    }
+  },
+  {
+    "id": "nails-inc-yokohama-nishi",
+    "name": "NAILS INC",
+    "area": "yokohama-nishi",
+    "address": "〒220-0011 神奈川県横浜市西区高島2-16-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailsinc.jp/pages/store-list",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 45 620 2214",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nailsinc.jp/pages/store-list",
+      "https://www.instagram.com/nailsinc.jp"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.465557,
+    "lng": 139.622986,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot"
+      ],
+      "hours": "10:00-21:00"
+    }
+  },
+  {
+    "id": "nail-salon-nina-yokohama-nishi",
+    "name": "Nail Salon Nina",
+    "area": "yokohama-nishi",
+    "address": "〒220-0011 神奈川県横浜市西区高島2丁目11-2",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://nailsalon-very.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000760787/",
+    "bookingPlatform": "hotpepper",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.nailsalon-very.com",
+      "http://nailsalon-very.com/",
+      "https://www.facebook.com/257474151075163",
+      "https://www.instagram.com/akane.very"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.462845,
+    "lng": 139.621964,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "ingrown",
+        "hair",
+        "bridal"
+      ]
+    }
+  },
+  {
+    "id": "nail-and-eyelash-luxury-yokohama-nishi",
+    "name": "Nail and Eyelash Luxury",
+    "area": "yokohama-nishi",
+    "address": "〒220-0011 神奈川県横浜市西区513 2-11-2 Takashima",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/luxury0454536346/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 45 453 6346",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ameblo.jp/luxury0454536346/",
+      "https://www.facebook.com/pages/NailEyelash-salon-Luxury/430997570252892",
+      "https://www.instagram.com/nail_eyelash_luxury"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.462826,
+    "lng": 139.622055,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "lashes",
+        "bridal",
+        "kids"
+      ],
+      "stations": [
+        [
+          "横浜駅",
+          2
+        ]
+      ],
+      "hours": "09:00-20:00"
+    }
+  },
+  {
+    "id": "vita-nail-and-beauty-yokohama-nishi",
+    "name": "Vita Nail and Beauty",
+    "area": "yokohama-nishi",
+    "address": "〒220-0011 神奈川県横浜市西区高島2-19-12スカイビル14F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.skyspa.co.jp/vita/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000311534/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 45 450 7320",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.skyspa.co.jp/vita/",
+      "https://www.facebook.com/407290336013723"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.464432,
+    "lng": 139.624924,
+    "facebook": "https://www.facebook.com/407290336013723",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "lashes",
+        "brows",
+        "wax",
+        "facial",
+        "men"
+      ],
+      "stations": [
+        [
+          "横浜駅",
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "id": "bloomie-nails-yokohama-nishi",
+    "name": "bloomie nails",
+    "area": "yokohama-nishi",
+    "address": "〒220-0031 神奈川県横浜市西区宮崎町 40-2",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.bloomienails.jp/",
+    "bookingUrl": "https://lin.ee/BMhKNsx",
+    "bookingPlatform": "line",
+    "phone": "+81 45 299 9857",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 7000
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション",
+        "amount": 9000
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 11000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケアコース",
+        "amount": 3500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットケアコース",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットジェルコース",
+        "amount": 10000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質除去",
+        "amount": 4000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.bloomienails.jp/",
+    "sourceUrls": [
+      "http://www.bloomienails.jp/",
+      "https://www.bloomienails.jp/",
+      "https://www.facebook.com/768170649978478",
+      "https://www.instagram.com/bloomienails_yokohama"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.45182,
+    "lng": 139.628036,
+    "facebook": "https://www.facebook.com/768170649978478",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "hair",
+        "facial"
+      ],
+      "stations": [
+        [
+          "桜木町駅",
+          5
+        ]
+      ],
+      "hours": "11:00-20:00",
+      "tax": "incl",
+      "reserve": true
+    }
+  },
+  {
+    "id": "nice-nail-yokohama-nishi",
+    "name": "ジェルネイル専門店 NICE NAIL 横浜店",
+    "area": "yokohama-nishi",
+    "address": "〒220-0004 神奈川県横浜市西区北幸1丁目11-1 水信ビル8階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nice-nail.com/salonlp/kanto/yokohama/",
+    "bookingUrl": "https://page.line.me/462nigaw",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ワンカラーネイル",
+        "amount": 4200
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーションネイル",
+        "amount": 4200
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチネイル",
+        "amount": 4200
+      },
+      {
+        "service": "nail-salons",
+        "label": "うるつやオーロラネイル",
+        "amount": 5200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラーマグネットネイル",
+        "amount": 5200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ソフトジェルネイルオフ",
+        "amount": 3990,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ソフトジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "長さ出し・2~10本",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nice-nail.com/salonlp/kanto/yokohama/",
+    "sourceUrls": [
+      "https://www.nice-nail.com/salonlp/kanto/yokohama/",
+      "https://www.instagram.com/nicenail_official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.467812,
+    "lng": 139.618896,
+    "chain": "nice-nail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "paragel",
+        "fillin",
+        "men"
+      ],
+      "stations": [
+        [
+          "横浜駅",
+          2
+        ]
+      ],
+      "hours": "10:00-19:00",
+      "tax": "incl",
+      "card": true
+    }
+  },
+  {
+    "id": "nice-nail-yokohama-nishi-43902",
+    "name": "ジェルネイル専門店 NICE NAIL 横浜西口店",
+    "area": "yokohama-nishi",
+    "address": "〒220-0005 神奈川県横浜市西区南幸町1丁目5-39, 太洋ビル4階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nice-nail.com/salonlp/kanto/yokohamanishiguchi/",
+    "bookingUrl": "https://page.line.me/462nigaw",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "うるつやオーロラネイル",
+        "amount": 5200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ソフトジェルネイルオフ",
+        "amount": 3990,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ソフトジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "長さ出し・2~10本",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nice-nail.com/salonlp/kanto/yokohamanishiguchi/",
+    "sourceUrls": [
+      "https://www.nice-nail.com/salonlp/kanto/yokohamanishiguchi/",
+      "https://www.instagram.com/nicenail_official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.463818,
+    "lng": 139.619705,
+    "chain": "nice-nail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "paragel",
+        "fillin",
+        "men"
+      ],
+      "stations": [
+        [
+          "横浜駅",
+          7
+        ]
+      ],
+      "hours": "10:00-19:00",
+      "tax": "incl",
+      "card": true
+    }
+  },
+  {
+    "id": "anjerikamissheru-yokohama-sakae",
+    "name": "アンジェリカミッシェル 大船店",
+    "area": "yokohama-sakae",
+    "address": "〒247-0006 神奈川県横浜市栄区笠間2丁目2-1 GRAND SHIP 2F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://angelica-michelle.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://angelica-michelle.com/",
+      "https://www.instagram.com/angelicamichelle_official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.35511,
+    "lng": 139.533203,
+    "chain": "angelica-michelle.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "lashes",
+        "brows"
+      ],
+      "stations": [
+        [
+          "大船駅",
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "ital-hair-and-nail-yokohama-totsuka",
+    "name": "Ital Hair and Nail",
+    "area": "yokohama-totsuka",
+    "address": "〒244-0002 神奈川県横浜市戸塚区矢部町87丁目20-201",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ital-yokohama.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 45 410 6765",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラーorラメグラデーション",
+        "amount": 6600
+      },
+      {
+        "service": "nail-salons",
+        "label": "ストレートフレンチor斜めフレンチ",
+        "amount": 7700
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチor逆フレンチorカラーグラデーション",
+        "amount": 8250
+      },
+      {
+        "service": "nail-salons",
+        "label": "マニキュア",
+        "amount": 6600,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドケアコース(ファイリング・ウォーターケア・バッフィング)",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットケア(フットバス・ファイリング・キューティクルケア・角質ケア)",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "キューティクルケア(ウォーターケア)",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://ital-yokohama.com/",
+    "sourceUrls": [
+      "http://ital-yokohama.com/",
+      "https://ital-yokohama.com/",
+      "https://www.facebook.com/ital4432",
+      "https://www.instagram.com/italnails"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.402699,
+    "lng": 139.535416,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "lashes",
+        "wax",
+        "hair"
+      ],
+      "hours": "10:00-20:00"
+    }
+  },
+  {
+    "id": "ms-slash-feel-yokohama-totsuka",
+    "name": "M's Slash Feel",
+    "area": "yokohama-totsuka",
+    "address": "〒244-0801 神奈川県横浜市戸塚区品濃町515-1-3-109",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://mslash.co.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 45 821 0020",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.mslash.co.jp/",
+      "https://mslash.co.jp/",
+      "https://www.facebook.com/%E3%82%A8%E3%83%A0%E3%82%B9%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5-MSLASH-%E3%83%88%E3%83%BC%E3%82%BF%E3%83%AB%E3%83%93%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%BC-238607019552333",
+      "https://www.instagram.com/mslash_press"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.42733,
+    "lng": 139.557251,
+    "facebook": "https://www.facebook.com/%E3%82%A8%E3%83%A0%E3%82%B9%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5-MSLASH-%E3%83%88%E3%83%BC%E3%82%BF%E3%83%AB%E3%83%93%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%BC-238607019552333",
+    "japan": {
+      "offers": [
+        "gel",
+        "paragel",
+        "hair",
+        "men"
+      ]
+    }
+  },
+  {
+    "id": "impress-yokohama-tsurumi",
+    "name": "Impress",
+    "area": "yokohama-tsurumi",
+    "address": "〒230-0062 神奈川県横浜市鶴見区豊岡町17-19",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nail-impress.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 45 642 7453",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://nail-impress.com/",
+      "https://nail-impress.com/",
+      "https://www.facebook.com/108326170588514"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.509377,
+    "lng": 139.675903,
+    "facebook": "https://www.facebook.com/108326170588514",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "care",
+        "fillin"
+      ],
+      "stations": [
+        [
+          "鶴見駅",
+          1
+        ],
+        [
+          "京急鶴見駅",
+          3
+        ]
+      ],
+      "hours": "10:00-21:00"
+    }
+  },
+  {
+    "id": "hair-accessory-relations-yokohama-tsuzuki",
+    "name": "HAIR&ACCESSORY Relations",
+    "area": "yokohama-tsuzuki",
+    "address": "〒224-0032 神奈川県横浜市都筑区 Chigasakichuo 24-10 シャトルセンター南",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://relations-039.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000417530/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 45 942 6355",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 4400
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデーション",
+        "amount": 6600
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 7370
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプケア",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://relations-039.com/",
+    "sourceUrls": [
+      "http://relations-039.com/",
+      "https://relations-039.com/",
+      "https://www.facebook.com/597632840412196"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.543331,
+    "lng": 139.571182,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "lashes",
+        "hair",
+        "men"
+      ],
+      "tax": "incl",
+      "card": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "hawaiian-nail-pua-manu-yokohama-tsuzuki",
+    "name": "Hawaiian Nail Pua Manu",
+    "area": "yokohama-tsuzuki",
+    "address": "〒224-0141 神奈川県横浜市都筑区 Nakamachidai 1-23-13 4D",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://puamanu.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 45 513 7620",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.puamanu.com/",
+      "https://puamanu.com/",
+      "https://www.facebook.com/516303121719432"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.535507,
+    "lng": 139.588196,
+    "facebook": "https://www.facebook.com/516303121719432",
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "ingrown",
+        "kids"
+      ],
+      "stations": [
+        [
+          "仲町台駅",
+          1
+        ]
+      ],
+      "hours": "10:00-18:00",
+      "closed": "mo,su",
+      "reserve": true
+    }
+  },
+  {
+    "id": "nailed-it-yokohama-tsuzuki",
+    "name": "Nailed It",
+    "area": "yokohama-tsuzuki",
+    "address": "〒224-0003 神奈川県横浜市都筑区中川中央1-1-5 Yokohama GRC 4F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailed-it.me/",
+    "bookingUrl": "https://lin.ee/6ltzhi1",
+    "bookingPlatform": "line",
+    "phone": "+81 45 530 3236",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー",
+        "amount": 6600
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション",
+        "amount": 6600
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 7900
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンアート",
+        "amount": 7700
+      },
+      {
+        "service": "nail-salons",
+        "label": "スリーアート",
+        "amount": 8800
+      },
+      {
+        "service": "nail-salons",
+        "label": "マニーアート",
+        "amount": 12000
+      },
+      {
+        "service": "nail-salons",
+        "label": "爪先だけ色を変える上品なデザイン",
+        "amount": 7900
+      },
+      {
+        "service": "nail-salons",
+        "label": "の目安 ハンド 〜/フット",
+        "amount": 6600,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケアのみ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット角質ケア",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ジェルオフ",
+        "amount": 1100,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://nailed-it.me/",
+    "sourceUrls": [
+      "https://nailed-it.me/",
+      "https://www.facebook.com/profile.php?id=61554848973695",
+      "https://www.instagram.com/nailed.it_nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.55368,
+    "lng": 139.579041,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "kids"
+      ],
+      "hours": "10:00-19:00",
+      "closed": "we",
+      "tax": "incl",
+      "card": true
+    }
+  },
+  {
+    "id": "nailsalon-mahalo-yokohama-tsuzuki",
+    "name": "Nailsalon Mahalo",
+    "area": "yokohama-tsuzuki",
+    "address": "〒224-0021 神奈川県横浜市都筑区北山田3丁目1-50",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/nailsalon-mahalo/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 90 3222 1313",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ameblo.jp/nailsalon-mahalo/",
+      "https://ameblo.jp/nailsalon-mahalo/",
+      "https://www.facebook.com/372523276122726"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.561871,
+    "lng": 139.586777,
+    "japan": {
+      "offers": [
+        "gel",
+        "foot"
+      ],
+      "hours": "10:00-17:00"
+    }
+  },
+  {
+    "id": "nail-fikapaus-yokohama-tsuzuki",
+    "name": "nail fikapaus",
+    "area": "yokohama-tsuzuki",
+    "address": "〒224-0032 神奈川県横浜市都筑区茅ケ崎中央45-10ミオカステーロセンター南 total beauty eclat内",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailfikapaus.com/",
+    "bookingUrl": "https://lin.ee/X2lSvLG",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nailfikapaus.com/",
+      "https://www.facebook.com/121595357714320"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.545952,
+    "lng": 139.574295,
+    "facebook": "https://www.facebook.com/121595357714320",
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "fillin",
+        "facial",
+        "men"
+      ],
+      "stations": [
+        [
+          "センター南駅",
+          1
+        ]
+      ],
+      "hours": "09:30-19:00"
+    }
+  },
+  {
+    "id": "nail-quick-nosupoto-yokohama-tsuzuki",
+    "name": "ネイルクイック ノースポート・モール店",
+    "area": "yokohama-tsuzuki",
+    "address": "〒224-0003 神奈川県横浜市都筑区中川中央1-25",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nailquick.co.jp/salon/kanagawa/yokohama/q-npm/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 45 915 9555",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "フットジェル定額コース",
+        "amount": 11000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットポリッシュジェル定額コース",
+        "amount": 9900,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nailquick.co.jp/salon/npm.html",
+    "sourceUrls": [
+      "https://www.nailquick.co.jp/salon/npm.html",
+      "https://www.nailquick.co.jp/salon/kanagawa/yokohama/q-npm/",
+      "https://www.facebook.com/NailQuick"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.55209,
+    "lng": 139.579422,
+    "facebook": "https://www.facebook.com/NailQuick",
+    "chain": "nailquick.co.jp",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "men",
+        "bridal"
+      ],
+      "tax": "incl",
+      "card": true
+    }
+  }
+]

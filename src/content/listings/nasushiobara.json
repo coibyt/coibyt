@@ -1,0 +1,223 @@
+[
+  {
+    "id": "precious-nail-nasushiobara",
+    "name": "Precious Nail",
+    "area": "nasushiobara",
+    "address": "〒329-2711 栃木県那須塩原市石林市512",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://precious-nail.org/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 80 1133 5131",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ファイリング(爪の整形)",
+        "amount": 1500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "バッフィング(爪の磨き)",
+        "amount": 1500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "キューティクルケア(甘皮ケア)",
+        "amount": 3500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ポリッシュカラーリング(ワンカラー) (ハンド)",
+        "amount": 2000,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ポリッシュカラーリング(グラデーション) (ハンド)",
+        "amount": 2500,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ポリッシュカラーリング(フレンチ) (ハンド)",
+        "amount": 3500,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドマッサージ",
+        "amount": 3000,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ファイリング・キューティクルケア・自爪コート",
+        "amount": 3500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス(足浴)",
+        "amount": 1000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "1趾(厚くなった爪を削る)",
+        "amount": 1500,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "足裏角質除去",
+        "amount": 3000,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "キューティクルケア",
+        "amount": 4000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ポリッシュカラーリング(ワンカラー) (フット)",
+        "amount": 2500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ポリッシュカラーリング(グラデーション) (フット)",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ポリッシュカラーリング(フレンチ) (フット)",
+        "amount": 4000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットマッサージ",
+        "amount": 3500,
+        "from": true,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://precious-nail.org/",
+    "sourceUrls": [
+      "https://precious-nail.org/",
+      "https://www.facebook.com/102855089268206",
+      "https://www.instagram.com/preciousnail5131"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 36.888027,
+    "lng": 140.006531,
+    "facebook": "https://www.facebook.com/102855089268206",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "hair",
+        "facial"
+      ],
+      "hours": "09:00-18:00",
+      "reserve": true
+    }
+  },
+  {
+    "id": "fairy-nails-eyelash-nasushiobara",
+    "name": "fairy nails & eyelash",
+    "area": "nasushiobara",
+    "address": "〒329-2754 栃木県那須塩原市西大和2-14",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://fairynails.co/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000392882/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 287 39 5955",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://fairynails.co",
+      "https://fairynails.co/",
+      "https://www.facebook.com/254347245028434",
+      "https://www.instagram.com/fairynails_eyelash"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 36.887348,
+    "lng": 139.981308,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "lashes",
+        "brows",
+        "wax",
+        "facial",
+        "bridal"
+      ],
+      "hours": "09:00-18:00",
+      "closed": "irregular",
+      "parking": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "doctor-nail-nasushiobara",
+    "name": "ドクターネイル爪革命 那須白河店",
+    "area": "nasushiobara",
+    "address": "〒325-0013 栃木県那須塩原市鍋掛1091−43",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://dr-nail.jp/salon/fukushima/shirakawa",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000459741/",
+    "bookingPlatform": "hotpepper",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://dr-nail.jp/salon/fukushima/shirakawa",
+      "https://dr-nail.jp/salon/fukushima/shirakawa",
+      "https://www.facebook.com/215716956045208"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 36.961678,
+    "lng": 140.063919,
+    "facebook": "https://www.facebook.com/215716956045208",
+    "chain": "dr-nail.jp",
+    "japan": {
+      "offers": [
+        "care",
+        "foot",
+        "ingrown",
+        "lashes",
+        "wax",
+        "hair"
+      ],
+      "closed": "irregular",
+      "parking": true
+    }
+  }
+]

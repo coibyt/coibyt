@@ -1,0 +1,369 @@
+[
+  {
+    "id": "abc-kawaguchi",
+    "name": "ABCネイル",
+    "area": "kawaguchi",
+    "address": "〒332-8511 埼玉県川口市栄町3-5-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.abcnail.jp",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 48 446 9824",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Price 安心の定額制",
+        "amount": 3980,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Hand Nail ハンドネイル",
+        "amount": 3980
+      },
+      {
+        "service": "nail-salons",
+        "label": "ミラー",
+        "amount": 4980,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Foot Nail フットネイル",
+        "amount": 4980,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケアと一緒 ドライケア・ウォーターケアと一緒のオフ(当店のジェル)",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケアと一緒 ドライケア・ウォーターケアと一緒のオフ(他店のジェル)",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフのみ ジェルオフ(当店でつけたジェル)",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフのみ ジェルオフ(他店でつけたジェル)",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Care ケアメニュー",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "甘皮ケア・ファイリング・ベースコート込み",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "甘皮ケア・ファイリング・ハンドマッサージ込み",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバスで角質をやわらかくし除去、保湿クリームで仕上げ",
+        "amount": 3300,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.abcnail.jp",
+    "sourceUrls": [
+      "https://www.abcnail.jp"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.80294,
+    "lng": 139.718628,
+    "chain": "abcnail.jp",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "lashes",
+        "bridal"
+      ],
+      "hours": "10:00-20:00",
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "mihana-kawaguchi",
+    "name": "Mihanaネイルサロン 西川口店",
+    "area": "kawaguchi",
+    "address": "〒332-0034 埼玉県川口市並木4丁目1-5 木村ビル102",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://mihana-nail.jp/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000798720/",
+    "bookingPlatform": "hotpepper",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "【他店・40日以降再来】チップ・ハードジェル・スカルプ",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "長さだし エクストラロング",
+        "amount": 1000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://mihana-nail.jp/",
+    "sourceUrls": [
+      "https://mihana-nail.jp/",
+      "https://www.facebook.com/755144301017784",
+      "https://www.instagram.com/mihana_nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.818611,
+    "lng": 139.708054,
+    "facebook": "https://www.facebook.com/755144301017784",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "paragel",
+        "fillin",
+        "lashes"
+      ],
+      "hours": "11:00-20:00",
+      "closed": "none",
+      "tax": "incl",
+      "card": true
+    }
+  },
+  {
+    "id": "nailmoco-kawaguchi",
+    "name": "NailMoco",
+    "area": "kawaguchi",
+    "address": "〒333-0801 埼玉県川口市 Higashikawaguchi 1-26-20 103号室",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailmoco.com/",
+    "bookingUrl": "https://line.me/ti/p/Ouq4MA0u8a",
+    "bookingPlatform": "line",
+    "phone": "+81 80 2253 2446",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリア (ハンド)",
+        "amount": 4400
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー (ハンド)",
+        "amount": 6050
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデーション (ハンド)",
+        "amount": 6600
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ (ハンド)",
+        "amount": 7700
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフのみ(自店)",
+        "amount": 2750,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリア (フット)",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー (フット)",
+        "amount": 7150,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデーション (フット)",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ (フット)",
+        "amount": 8800,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://nailmoco.com/",
+    "sourceUrls": [
+      "http://nailmoco.com/",
+      "https://nailmoco.com/",
+      "https://www.facebook.com/1616336141920711"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.876308,
+    "lng": 139.74147,
+    "facebook": "https://www.facebook.com/1616336141920711",
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "care",
+        "foot"
+      ],
+      "hours": "09:00-18:00",
+      "parking": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "nice-nail-kawaguchi",
+    "name": "ジェルネイル専門店 NICE NAIL 川口駅前店",
+    "area": "kawaguchi",
+    "address": "〒332-0012 埼玉県川口市本町4丁目1-6 第一ビル5階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nice-nail.com/salonlp/kanto/kawaguchi/",
+    "bookingUrl": "https://page.line.me/462nigaw",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "うるつやオーロラネイル",
+        "amount": 5200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ソフトジェルネイルオフ",
+        "amount": 3990,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ソフトジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "長さ出し・2~10本",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nice-nail.com/salonlp/kanto/kawaguchi/",
+    "sourceUrls": [
+      "https://www.nice-nail.com/salonlp/kanto/kawaguchi/",
+      "https://www.instagram.com/nicenail_official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.801384,
+    "lng": 139.719696,
+    "chain": "nice-nail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "paragel",
+        "fillin",
+        "men"
+      ],
+      "hours": "10:00-19:00",
+      "tax": "incl",
+      "card": true
+    }
+  },
+  {
+    "id": "nail-kuroru-kawaguchi",
+    "name": "ネイルクロール",
+    "area": "kawaguchi",
+    "address": "〒333-0833 埼玉県川口市西新井宿988",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nail-crawl.la.coocan.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://nail-crawl.la.coocan.jp/",
+      "https://nail-crawl.la.coocan.jp/",
+      "https://www.facebook.com/438076826244028"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.850464,
+    "lng": 139.733627,
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "care",
+        "foot",
+        "bridal"
+      ],
+      "hours": "09:30-17:00",
+      "closed": "su",
+      "parking": true
+    }
+  }
+]

@@ -1,14 +1,15 @@
 import type { Country, Lang, Market } from "./index";
 
 export const COUNTRY_NAME: Record<Country, Record<Lang, string>> = {
-  FI: { fi: "Suomi", en: "Finland", vi: "Phần Lan", de: "Finnland", pl: "Finlandia", cs: "Finsko", th: "ฟินแลนด์" },
-  VN: { fi: "Vietnam", en: "Vietnam", vi: "Việt Nam", de: "Vietnam", pl: "Wietnam", cs: "Vietnam", th: "เวียดนาม" },
-  DE: { fi: "Saksa", en: "Germany", vi: "Đức", de: "Deutschland", pl: "Niemcy", cs: "Německo", th: "เยอรมนี" },
-  PL: { fi: "Puola", en: "Poland", vi: "Ba Lan", de: "Polen", pl: "Polska", cs: "Polsko", th: "โปแลนด์" },
-  CZ: { fi: "Tšekki", en: "Czech Republic", vi: "Cộng hòa Séc", de: "Tschechien", pl: "Czechy", cs: "Česko", th: "สาธารณรัฐเช็ก" },
-  GB: { fi: "Iso-Britannia", en: "United Kingdom", vi: "Vương quốc Anh", de: "Großbritannien", pl: "Wielka Brytania", cs: "Velká Británie", th: "สหราชอาณาจักร" },
-  AU: { fi: "Australia", en: "Australia", vi: "Úc", de: "Australien", pl: "Australia", cs: "Austrálie", th: "ออสเตรเลีย" },
-  TH: { fi: "Thaimaa", en: "Thailand", vi: "Thái Lan", de: "Thailand", pl: "Tajlandia", cs: "Thajsko", th: "ประเทศไทย" },
+  FI: { fi: "Suomi", en: "Finland", vi: "Phần Lan", de: "Finnland", pl: "Finlandia", cs: "Finsko", th: "ฟินแลนด์" , ja: "フィンランド"},
+  VN: { fi: "Vietnam", en: "Vietnam", vi: "Việt Nam", de: "Vietnam", pl: "Wietnam", cs: "Vietnam", th: "เวียดนาม" , ja: "ベトナム"},
+  DE: { fi: "Saksa", en: "Germany", vi: "Đức", de: "Deutschland", pl: "Niemcy", cs: "Německo", th: "เยอรมนี" , ja: "ドイツ"},
+  PL: { fi: "Puola", en: "Poland", vi: "Ba Lan", de: "Polen", pl: "Polska", cs: "Polsko", th: "โปแลนด์" , ja: "ポーランド"},
+  CZ: { fi: "Tšekki", en: "Czech Republic", vi: "Cộng hòa Séc", de: "Tschechien", pl: "Czechy", cs: "Česko", th: "สาธารณรัฐเช็ก" , ja: "チェコ"},
+  GB: { fi: "Iso-Britannia", en: "United Kingdom", vi: "Vương quốc Anh", de: "Großbritannien", pl: "Wielka Brytania", cs: "Velká Británie", th: "สหราชอาณาจักร" , ja: "イギリス"},
+  AU: { fi: "Australia", en: "Australia", vi: "Úc", de: "Australien", pl: "Australia", cs: "Austrálie", th: "ออสเตรเลีย" , ja: "オーストラリア"},
+  TH: { fi: "Thaimaa", en: "Thailand", vi: "Thái Lan", de: "Thailand", pl: "Tajlandia", cs: "Thajsko", th: "ประเทศไทย" , ja: "タイ"},
+  JP: { fi: "Japani", en: "Japan", vi: "Nhật Bản", de: "Japan", pl: "Japonia", cs: "Japonsko", th: "ญี่ปุ่น", ja: "日本" },
 };
 
 // Which province, region or state each directory city belongs to, for the area

@@ -1,0 +1,1846 @@
+[
+  {
+    "id": "brille-nagoya-atsuta",
+    "name": "Brille",
+    "area": "nagoya-atsuta",
+    "address": "〒456-0002 愛知県名古屋市熱田区金山町1丁目3-6",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.nailsalon-brille.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000182835/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 52 681 6660",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ジェルクリア(10本)",
+        "amount": 4400
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェル(ラメグラデーション/カラー1色)(10本)",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデーション/フレンチ(10本)",
+        "amount": 6600
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプ(クリア/ラメ/ナチュラル)(10本)",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプグラデーション(10本)",
+        "amount": 6600,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "[フットジェル]クリア(10本)",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "[フットジェル]ラメグラデーション/カラー1色(10本)",
+        "amount": 5500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.nailsalon-brille.com/",
+    "sourceUrls": [
+      "http://www.nailsalon-brille.com/",
+      "https://www.facebook.com/NailsalonBrille"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.141705,
+    "lng": 136.902069,
+    "facebook": "https://www.facebook.com/NailsalonBrille",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "hair",
+        "men"
+      ],
+      "card": true
+    }
+  },
+  {
+    "id": "nail-salon-nagoya-atsuta-1c276",
+    "name": "MU5-nail 金山ネイルサロン",
+    "area": "nagoya-atsuta",
+    "address": "〒456-0018 愛知県名古屋市熱田区新尾頭1丁目6-10 金山伏見通りビル1103",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://mu5nail.crayonsite.com/",
+    "bookingUrl": "https://lin.ee/zrFOQPN",
+    "bookingPlatform": "line",
+    "phone": "+81 52 684 4491",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "アート(手描き10本など)により が上限",
+        "amount": 15000
+      },
+      {
+        "service": "nail-salons",
+        "label": "親指以外はワンカラー親指アート持ち込み可能",
+        "amount": 10000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ニュアンス・韓国ネイルスカルプ ニュアンス系・韓国系デザイン",
+        "amount": 14500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプやり放題 ドライケア込み",
+        "amount": 18000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ベイビーブーマー スカルプで作るベイビーブーマー",
+        "amount": 15000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "オーダーチップ( ~) ジェルでのオーダーチップ",
+        "amount": 10000,
+        "from": true,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://mu5nail.crayonsite.com/",
+    "sourceUrls": [
+      "https://mu5nail.crayonsite.com/",
+      "https://www.facebook.com/112878608469935",
+      "https://www.instagram.com/mu5.nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.141712,
+    "lng": 136.898788,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "lashes",
+        "men",
+        "bridal"
+      ]
+    }
+  },
+  {
+    "id": "js-pinky-nagoya-higashi",
+    "name": "J's Pinky",
+    "area": "nagoya-higashi",
+    "address": "〒461-0001 愛知県名古屋市東区泉2丁目25-22",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.js-pinky.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 52 935 2335",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "GEL付け放題を ~5000で",
+        "amount": 3000,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "アート二本付き",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "アート四本付き",
+        "amount": 6600
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェル付け放題",
+        "amount": 7980
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラーorラメグラ",
+        "amount": 6600
+      },
+      {
+        "service": "nail-salons",
+        "label": "バイオジェルorパラジェル ワンカラー",
+        "amount": 8800
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット親指アート2本付き",
+        "amount": 5800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフのみ",
+        "amount": 3300,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.js-pinky.com/",
+    "sourceUrls": [
+      "http://www.js-pinky.com/",
+      "https://www.facebook.com/586964504668450"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.174969,
+    "lng": 136.915283,
+    "facebook": "https://www.facebook.com/586964504668450",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel"
+      ],
+      "stations": [
+        [
+          "高岳駅",
+          1
+        ]
+      ],
+      "hours": "10:00-20:00"
+    }
+  },
+  {
+    "id": "loconail-nagoya-higashi",
+    "name": "LocoNail",
+    "area": "nagoya-higashi",
+    "address": "〒461-0001 愛知県名古屋市東区泉1丁目7-34 荘苑泉303(3C)",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.loconail.com/",
+    "bookingUrl": "https://line.me/R/ti/p/%40fvp7154k",
+    "bookingPlatform": "line",
+    "phone": "+81 52 938 4104",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.loconail.com/",
+      "https://www.loconail.com/",
+      "https://www.facebook.com/Loco-Nail-1430459267272378",
+      "https://www.instagram.com/loconail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.176376,
+    "lng": 136.91304,
+    "facebook": "https://www.facebook.com/Loco-Nail-1430459267272378",
+    "japan": {
+      "offers": [
+        "gel"
+      ],
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-palette-sakae-nagoya-higashi",
+    "name": "Nail Palette Sakae",
+    "area": "nagoya-higashi",
+    "address": "〒461-0005 愛知県名古屋市東区東桜1丁目9-26",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.ema-style.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.ema-style.com/",
+      "https://www.ema-style.com/",
+      "https://www.facebook.com/249051078560661"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.17205,
+    "lng": 136.910751,
+    "japan": {
+      "offers": [
+        "gel",
+        "paragel",
+        "lashes",
+        "hair",
+        "facial",
+        "men"
+      ]
+    }
+  },
+  {
+    "id": "swallon-nail-nagoya-higashi",
+    "name": "Swallon Nail名古屋 スワロンネイルナゴヤ",
+    "area": "nagoya-higashi",
+    "address": "〒461-0004 愛知県名古屋市東区葵1丁目17−13エルブ葵502",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://swallonnail.com/swallon-nail-nagoya/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 52 755 7246",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://swallonnail.com/swallon-nail-nagoya/",
+      "https://www.facebook.com/SwallonNail",
+      "https://www.instagram.com/swallonnail_rentan"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.171188,
+    "lng": 136.92099,
+    "chain": "swallonnail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "fillin",
+        "ingrown"
+      ],
+      "hours": "11:00-20:00"
+    }
+  },
+  {
+    "id": "doctor-nail-nagoya-higashi",
+    "name": "ドクターネイル爪革命 名古屋栄店",
+    "area": "nagoya-higashi",
+    "address": "〒461-0005 愛知県名古屋市東区東桜1-10-29 パークサイドビル栄7A",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://dr-nail.jp/salon/nagoyasakae",
+    "bookingUrl": "https://lin.ee/MqEzIKZ",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://dr-nail.jp/salon/nagoyasakae",
+      "https://www.facebook.com/104847862312465"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.171833,
+    "lng": 136.9095,
+    "facebook": "https://www.facebook.com/104847862312465",
+    "chain": "dr-nail.jp",
+    "japan": {
+      "offers": [
+        "care",
+        "foot",
+        "ingrown",
+        "wax",
+        "hair",
+        "kids"
+      ],
+      "card": true,
+      "parking": true
+    }
+  },
+  {
+    "id": "hairxnail-park-nagoya-meito",
+    "name": "hairxnail Park",
+    "area": "nagoya-meito",
+    "address": "〒465-0024 愛知県名古屋市名東区本郷2−115",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.hairxnail-park.com/",
+    "bookingUrl": "https://line.me/ti/p/%40qaw6913q",
+    "bookingPlatform": "line",
+    "phone": "+81 52 725 8693",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 4200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ラメグラデーション",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデーション",
+        "amount": 7500
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 7500
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店施術(ジェル)",
+        "amount": 3200
+      },
+      {
+        "service": "nail-salons",
+        "label": "マニキュア",
+        "amount": 6500,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店施術(スカルプ)",
+        "amount": 4200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドケア(ファイリング、キューティクルクリーン、バッフィング)",
+        "amount": 2500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.hairxnail-park.com/",
+    "sourceUrls": [
+      "http://www.hairxnail-park.com/",
+      "https://www.hairxnail-park.com/",
+      "https://www.facebook.com/hair-x-nail-Park-584206814940535",
+      "https://www.instagram.com/GAKIPARK"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.176105,
+    "lng": 137.01445,
+    "facebook": "https://www.facebook.com/hair-x-nail-Park-584206814940535",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "care",
+        "brows",
+        "hair"
+      ],
+      "hours": "09:00-19:00",
+      "tax": "excl",
+      "parking": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-salon-nagoya-meito-27539",
+    "name": "オーシャンネイル一社店",
+    "area": "nagoya-meito",
+    "address": "〒465-0093 愛知県名古屋市名東区一社2丁目104",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.ocean-nail.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 52 734 3690",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.ocean-nail.com",
+      "https://www.facebook.com/oceannailsakae"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.167095,
+    "lng": 136.996445,
+    "facebook": "https://www.facebook.com/oceannailsakae",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot"
+      ],
+      "hours": "10:00-20:00",
+      "closed": "su"
+    }
+  },
+  {
+    "id": "nail-salon-banirabonika-nagoya-meito",
+    "name": "ネイルサロン バニラボニカ",
+    "area": "nagoya-meito",
+    "address": "〒465-0032 愛知県名古屋市名東区 Fujigaoka 1-1 いとうビル",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/nailsalon-vanillabonica/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 52 776 2377",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://s.ameblo.jp/nailsalon-vanillabonica/",
+      "https://ameblo.jp/nailsalon-vanillabonica/",
+      "https://www.facebook.com/1199041070107838"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.184948,
+    "lng": 137.017715,
+    "japan": {
+      "offers": [
+        "gel",
+        "foot"
+      ]
+    }
+  },
+  {
+    "id": "yunoi-nail-nagoya-meito",
+    "name": "ユノイネイル",
+    "area": "nagoya-meito",
+    "address": "〒465-0063 愛知県名古屋市名東区新宿2丁目20 イーエフジービル401",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://yunoinail.com/",
+    "bookingUrl": "https://line.me/R/ti/p/@359lrhhm",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://yunoinail.com/",
+      "https://www.facebook.com/580598311798006",
+      "https://www.instagram.com/yunoi_nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.166698,
+    "lng": 136.916977,
+    "facebook": "https://www.facebook.com/580598311798006",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "wax"
+      ],
+      "hours": "08:00-18:00",
+      "closed": "irregular",
+      "parking": true
+    }
+  },
+  {
+    "id": "night-star-lily-nail-salon-nagoya-midori",
+    "name": "Night Star Lily Nail Salon",
+    "area": "nagoya-midori",
+    "address": "〒458-0044 愛知県名古屋市緑区池上台1丁目43-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://knights-star-lily212.shopinfo.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 80 4848 5770",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリアジェル",
+        "amount": 4500
+      },
+      {
+        "service": "nail-salons",
+        "label": "ラメグラデーション",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデーション",
+        "amount": 6000
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ系",
+        "amount": 7000
+      },
+      {
+        "service": "nail-salons",
+        "label": "マグネットネイル",
+        "amount": 8000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルオフのみ",
+        "amount": 3500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://knights-star-lily212.shopinfo.jp/",
+    "sourceUrls": [
+      "https://knights-star-lily212.shopinfo.jp/",
+      "https://www.facebook.com/110458257072484",
+      "https://www.instagram.com/nailsalon.knights_star_lily"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.094547,
+    "lng": 136.965759,
+    "facebook": "https://www.facebook.com/110458257072484",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "bridal"
+      ],
+      "hours": "11:00-20:00",
+      "closed": "mo",
+      "tax": "excl",
+      "parking": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "juju-nail-nagoya-minami",
+    "name": "Juju Nail",
+    "area": "nagoya-minami",
+    "address": "〒457-0862 愛知県名古屋市南区内田橋2丁目24-21",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://jujunail.hp.peraichi.com/nail_salon_site_1p_1",
+    "bookingUrl": "https://lin.ee/TSKRi2a",
+    "bookingPlatform": "line",
+    "phone": "+81 52 693 5867",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://jujunail.hp.peraichi.com/nail_salon_site_1p_1",
+      "https://www.facebook.com/430081973776769",
+      "https://www.instagram.com/jujunailsalon"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.113495,
+    "lng": 136.910309,
+    "facebook": "https://www.facebook.com/430081973776769",
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "foot",
+        "fillin"
+      ],
+      "hours": "10:00-20:00"
+    }
+  },
+  {
+    "id": "jel2nail-nagoya-moriyama",
+    "name": "ネイルサロンJEL2NAIL",
+    "area": "nagoya-moriyama",
+    "address": "〒463-0079 愛知県名古屋市守山区幸心2丁目301",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/jell2nail/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 52 799 4848",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ameblo.jp/jell2nail",
+      "https://ameblo.jp/jell2nail/",
+      "https://www.facebook.com/538590532953448"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.210129,
+    "lng": 136.945587,
+    "facebook": "https://www.facebook.com/538590532953448",
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "care"
+      ],
+      "closed": "mo"
+    }
+  },
+  {
+    "id": "angevogue-nagoya-naka",
+    "name": "Angevogue",
+    "area": "nagoya-naka",
+    "address": "〒460-0007 愛知県名古屋市中区新栄1丁目6-3",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.angevogue.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 52 251 7400",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "フィルイン 10本",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション",
+        "amount": 14300
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケア込",
+        "amount": 9900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルオフのみ(当店)",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルオフのみ(他店)",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットプラン",
+        "amount": 6000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.angevogue.com/",
+    "sourceUrls": [
+      "http://www.angevogue.com/",
+      "https://www.angevogue.com/",
+      "https://www.facebook.com/angevogue",
+      "https://www.instagram.com/angevogue_amiko"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.169418,
+    "lng": 136.918793,
+    "facebook": "https://www.facebook.com/angevogue",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "fillin",
+        "ingrown",
+        "lashes",
+        "facial",
+        "men",
+        "bridal"
+      ],
+      "hours": "09:00-18:00",
+      "closed": "su"
+    }
+  },
+  {
+    "id": "aspii-nail-eyelash-nagoya-naka",
+    "name": "Aspii nail&eyelash 栄店",
+    "area": "nagoya-naka",
+    "address": "〒460-0008 愛知県名古屋市中区栄4-15-15",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://aspii.jp",
+    "bookingUrl": "https://page.line.me/698odrsq?openQrModal=true",
+    "bookingPlatform": "line",
+    "phone": "+81 52 228 4453",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ナチュラルカラーに白グラデーション",
+        "amount": 9000
+      },
+      {
+        "service": "nail-salons",
+        "label": "アートなし",
+        "amount": 5000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ミラーorオーロラネイル ワンカラ―",
+        "amount": 5700
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルクリア(当店オフ代込)",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプ10本長さだし、アートなし※長さ指定Mサイズまで",
+        "amount": 8300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプ10本長さだし、マグネットネイル",
+        "amount": 9000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://aspii.jp",
+    "sourceUrls": [
+      "https://aspii.jp",
+      "https://www.instagram.com/aspii_sakae"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.165527,
+    "lng": 136.905472,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "lashes",
+        "brows",
+        "wax",
+        "men"
+      ],
+      "stations": [
+        [
+          "栄駅",
+          5
+        ]
+      ],
+      "hours": "10:00-22:00",
+      "closed": "irregular",
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "lapin-nail-nagoya-naka",
+    "name": "Lapin nail",
+    "area": "nagoya-naka",
+    "address": "〒460-0012 愛知県名古屋市中区千代田2-3-7",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://lapinnail.shopinfo.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ネイルケア",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ポリッシュカラーリング",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットケア",
+        "amount": 4000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットポリッシュカラーリング",
+        "amount": 2500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質ケア",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スペシャルフットケア",
+        "amount": 8000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "メンズネイルケア",
+        "amount": 4000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "メンズフットケア",
+        "amount": 5000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "メンズフット角質ケア",
+        "amount": 4000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://lapinnail.shopinfo.jp/",
+    "sourceUrls": [
+      "https://lapinnail.shopinfo.jp/",
+      "https://www.facebook.com/451539348202836"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.156059,
+    "lng": 136.91478,
+    "facebook": "https://www.facebook.com/451539348202836",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "facial",
+        "men",
+        "kids"
+      ],
+      "hours": "10:00-17:00",
+      "reserve": true
+    }
+  },
+  {
+    "id": "le-coeur-nagoya-naka",
+    "name": "Le Coeur",
+    "area": "nagoya-naka",
+    "address": "〒460-0008 愛知県名古屋市中区栄3丁目31-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://iwai-group.co.jp/lecoeur/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 52 241 5001",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.iwai-group.co.jp/lecoeur/",
+      "https://iwai-group.co.jp/lecoeur/",
+      "https://www.facebook.com/405289389517319",
+      "https://www.instagram.com/lecoeur0713"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.164028,
+    "lng": 136.90802,
+    "facebook": "https://www.facebook.com/405289389517319",
+    "japan": {
+      "offers": [
+        "extensions",
+        "care",
+        "foot",
+        "wax",
+        "hair",
+        "facial"
+      ],
+      "hours": "10:30-17:00",
+      "closed": "mo"
+    }
+  },
+  {
+    "id": "nailx-avenir-nagoya-naka",
+    "name": "NAILX-Avenir",
+    "area": "nagoya-naka",
+    "address": "〒460-0008 愛知県名古屋市中区栄5-16-19",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nailist.co.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 52 251 2882",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.nailist.co.jp/",
+      "https://www.nailist.co.jp/",
+      "https://www.facebook.com/nailistnailschool"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.163414,
+    "lng": 136.909775,
+    "facebook": "https://www.facebook.com/nailistnailschool",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot"
+      ]
+    }
+  },
+  {
+    "id": "nailsalon-and-beauty-rafeel-sakae-nagoya-naka",
+    "name": "Nailsalon and Beauty Rafeel Sakae",
+    "area": "nagoya-naka",
+    "address": "〒460-0002 愛知県名古屋市中区丸の内3-6-17 グリーンポートビル9F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nail-rafeel.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 52 961 8778",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "オフィスシンプル",
+        "amount": 7500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "FOOT定額",
+        "amount": 8500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フィルイン",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "自店付け替えオフ スカルプ",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店オフ ジェル",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店オフ スカルプ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドケア",
+        "amount": 3500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットケア",
+        "amount": 4500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質除去",
+        "amount": 3500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "メンズハンドケア",
+        "amount": 5000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "メンズフットケア",
+        "amount": 5500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://nail-rafeel.com/",
+    "sourceUrls": [
+      "http://nail-rafeel.com/",
+      "https://www.nail-rafeel.com/",
+      "https://www.facebook.com/606057892748235",
+      "https://www.instagram.com/nailsalonrafeel"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.176147,
+    "lng": 136.907196,
+    "facebook": "https://www.facebook.com/606057892748235",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "care",
+        "foot",
+        "paragel",
+        "fillin",
+        "lashes",
+        "men"
+      ],
+      "hours": "10:00-21:00",
+      "card": true
+    }
+  },
+  {
+    "id": "petit-sourire-nagoya-naka",
+    "name": "Petit Sourire (プティットスリール)",
+    "area": "nagoya-naka",
+    "address": "〒460-0008 愛知県名古屋市中区栄3-15-4",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://petitsourire.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 52 238 0081",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://petitsourire.jp/",
+      "https://www.facebook.com/PetitSourire.Nagoya"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.166908,
+    "lng": 136.907867,
+    "japan": {
+      "offers": [
+        "extensions",
+        "art",
+        "lashes",
+        "facial"
+      ],
+      "stations": [
+        [
+          "栄駅",
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "id": "riche-trois-nagoya-naka",
+    "name": "Riche Trois",
+    "area": "nagoya-naka",
+    "address": "〒460-0003 愛知県名古屋市中区錦3-17-10錦三ビル9F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nail-riche.info/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 52 253 7119",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nail-riche.info/",
+      "https://www.facebook.com/271045932766191"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.170589,
+    "lng": 136.906403,
+    "chain": "nail-riche.info",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "lashes",
+        "facial",
+        "bridal"
+      ],
+      "hours": "10:00-21:00",
+      "closed": "tu"
+    }
+  },
+  {
+    "id": "appu-nail-nagoya-naka",
+    "name": "アップネイル",
+    "area": "nagoya-naka",
+    "address": "〒460-0002 愛知県名古屋市中区丸の内2丁目17-4 ミワ第一ビル902",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.upnail.net/",
+    "bookingUrl": "https://lin.ee/3fY9Lxg",
+    "bookingPlatform": "line",
+    "phone": "+81 52 201 7080",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.upnail.net",
+      "https://www.upnail.net/",
+      "https://www.instagram.com/upnail_nagoya"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.173901,
+    "lng": 136.897675,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "fillin",
+        "men"
+      ],
+      "closed": "irregular"
+    }
+  },
+  {
+    "id": "ekuran-nail-nagoya-naka",
+    "name": "エクランネイル",
+    "area": "nagoya-naka",
+    "address": "〒460-0008 愛知県名古屋市中区栄3丁目32-22",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nagoya-ecrin.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.nagoya-ecrin.com/",
+      "https://www.nagoya-ecrin.com/",
+      "https://www.facebook.com/371219389586358"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.162727,
+    "lng": 136.908081,
+    "japan": {
+      "offers": [
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "lashes",
+        "brows",
+        "wax",
+        "men"
+      ]
+    }
+  },
+  {
+    "id": "nice-nail-nagoya-naka",
+    "name": "ジェルネイル専門店 NICE NAIL 名古屋栄店",
+    "area": "nagoya-naka",
+    "address": "〒460-0003 愛知県名古屋市中区錦3丁目15-31 モリヤス錦ビル5階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nice-nail.com/salonlp/tokai/sakae/",
+    "bookingUrl": "https://page.line.me/462nigaw",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "うるつやオーロラネイル",
+        "amount": 5200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ソフトジェルネイルオフ",
+        "amount": 3990,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ソフトジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "長さ出し・2~10本",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nice-nail.com/salonlp/tokai/sakae/",
+    "sourceUrls": [
+      "https://www.nice-nail.com/salonlp/tokai/sakae/",
+      "https://www.instagram.com/nicenail_official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.171337,
+    "lng": 136.907013,
+    "chain": "nice-nail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "paragel",
+        "fillin",
+        "men"
+      ],
+      "stations": [
+        [
+          "栄駅",
+          2
+        ]
+      ],
+      "hours": "10:00-20:00",
+      "tax": "incl",
+      "card": true
+    }
+  },
+  {
+    "id": "ava-nail-plus-nagoya-nakamura",
+    "name": "AVA NAIL plus",
+    "area": "nagoya-nakamura",
+    "address": "〒450-0002 愛知県名古屋市中村区名駅4-16-33",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://avanail.com/",
+    "bookingUrl": "https://page.line.me/865lihmz?oat_content=url&openQrModal=true",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.avanail.com/",
+      "https://avanail.com/",
+      "https://www.facebook.com/313610698730296",
+      "https://www.instagram.com/avanail.teigakusei"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.169758,
+    "lng": 136.885757,
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "care",
+        "ingrown",
+        "lashes",
+        "facial"
+      ]
+    }
+  },
+  {
+    "id": "cran-nail-nagoya-nakamura",
+    "name": "Cran Nail",
+    "area": "nagoya-nakamura",
+    "address": "〒453-0839 愛知県名古屋市中村区長筬町1-56-4",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.crannail.com/",
+    "bookingUrl": "https://lin.ee/fWL5sBS",
+    "bookingPlatform": "line",
+    "phone": "+81 52 412 7557",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ジェルカラー",
+        "amount": 7000
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリアベースラメグラデ",
+        "amount": 7000
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーベースラメグラデ",
+        "amount": 8000
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリアベースフレンチ・カラーグラデ",
+        "amount": 8000
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーベースフレンチ・カラーグラデ",
+        "amount": 9000
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション",
+        "amount": 10000
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 11000
+      },
+      {
+        "service": "nail-salons",
+        "label": "デザインスカルプチュア",
+        "amount": 12000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットケア",
+        "amount": 5000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットケア&カラー",
+        "amount": 7000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.crannail.com/",
+    "sourceUrls": [
+      "http://www.crannail.com/",
+      "https://www.facebook.com/1410094555933557",
+      "https://www.instagram.com/cran_nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.167088,
+    "lng": 136.849899,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown"
+      ],
+      "stations": [
+        [
+          "中村公園駅",
+          5
+        ]
+      ],
+      "hours": "10:00-20:00",
+      "closed": "su",
+      "tax": "excl",
+      "card": true
+    }
+  },
+  {
+    "id": "dityca-nail-nagoya-nakamura",
+    "name": "Dityca nail",
+    "area": "nagoya-nakamura",
+    "address": "〒450-0002 愛知県名古屋市中村区名駅3-23-2 第三千福ビル5F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://dityca.com/salon/nail/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 52 990 9839",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://dityca.com/salon/nail/",
+      "https://www.facebook.com/890999330762057",
+      "https://www.instagram.com/dityca__nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.172421,
+    "lng": 136.887421,
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "paragel",
+        "lashes",
+        "brows",
+        "wax"
+      ],
+      "hours": "10:00-20:00",
+      "closed": "none",
+      "card": true
+    }
+  },
+  {
+    "id": "linda-nagoya-nakamura",
+    "name": "ネイルサロン LINDA",
+    "area": "nagoya-nakamura",
+    "address": "〒453-0067 愛知県名古屋市中村区宿跡町2丁目33−36",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nailsalon-linda.jp",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000413970/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 90 5878 6578",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "定額アート",
+        "amount": 6000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ラメグラデーション",
+        "amount": 4000
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデーション",
+        "amount": 4500
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 5000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー",
+        "amount": 4500
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフのみ",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケア(甘皮、ファイリング、バッフィング)",
+        "amount": 3000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nailsalon-linda.jp",
+    "sourceUrls": [
+      "https://www.nailsalon-linda.jp"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.175556,
+    "lng": 136.845673,
+    "japan": {
+      "offers": [
+        "art",
+        "care",
+        "foot",
+        "kids"
+      ],
+      "hours": "08:30-18:30",
+      "closed": "su"
+    }
+  },
+  {
+    "id": "nail-salon-burusuta-nagoya-nakamura",
+    "name": "ネイルサロン ブルースター",
+    "area": "nagoya-nakamura",
+    "address": "〒450-0002 愛知県名古屋市中村区名駅4丁目5-26ユニモ-ル桜ビル5F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://bluestar-nagoya.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000580630/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 52 589 8400",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "〈自店〉オフのみ",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "〈他店〉ソフトジェルオフのみ",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "〈自店〉フットネイルオフのみ",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "〈他店〉フットネイルオフのみ",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプオフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フィルインオフ",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "〈自店〉ソフトジェルオフ",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "〈他店〉ソフトジェルオフ",
+        "amount": 1650,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://bluestar-nagoya.com/",
+    "sourceUrls": [
+      "https://bluestar-nagoya.com/",
+      "https://www.instagram.com/bluestar_nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.171295,
+    "lng": 136.8862,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "fillin"
+      ],
+      "hours": "10:00-21:00"
+    }
+  },
+  {
+    "id": "madison-nagoya-nishi",
+    "name": "Madison(マディソン)",
+    "area": "nagoya-nishi",
+    "address": "〒452-0815 愛知県名古屋市西区八筋町260",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://madison-nail.net/",
+    "bookingUrl": "https://lin.ee/1ddLDpt",
+    "bookingPlatform": "line",
+    "phone": "+81 50 5360 7195",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://madison-nail.net/",
+      "https://www.facebook.com/madisonnail8",
+      "https://www.instagram.com/madison__nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.221058,
+    "lng": 136.877823,
+    "japan": {
+      "offers": [
+        "art",
+        "ingrown"
+      ],
+      "card": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "wisteria-nagoya-nishi",
+    "name": "Wisteria",
+    "area": "nagoya-nishi",
+    "address": "〒451-0024 愛知県名古屋市西区 Chichibutori 2-48-48 シュガーローフパーク浄心",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://wisteria-nail.com/",
+    "bookingUrl": "https://nailbook.jp/nail-salon/32264/menu",
+    "bookingPlatform": "nailbook",
+    "phone": "+81 50 3615 8777",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリアのみ",
+        "amount": 5000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー",
+        "amount": 6500
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション",
+        "amount": 7000
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 8000
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質除去",
+        "amount": 3500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "シンプルケアコース",
+        "amount": 4000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "リッチケアコース",
+        "amount": 5000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://wisteria-nail.com/",
+    "sourceUrls": [
+      "https://wisteria-nail.com/",
+      "https://www.facebook.com/106578259158806",
+      "https://www.instagram.com/wisteria_nail_salon"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.197411,
+    "lng": 136.893494,
+    "facebook": "https://www.facebook.com/106578259158806",
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "fillin",
+        "lashes",
+        "kids"
+      ],
+      "hours": "11:00-20:00",
+      "closed": "mo"
+    }
+  },
+  {
+    "id": "re-cia-nail-nagoya-tempaku",
+    "name": "Re-cia Nail",
+    "area": "nagoya-tempaku",
+    "address": "〒468-0011 愛知県名古屋市天白区平針2丁目1111番地 A2ビル305",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://re-cianail.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000286933/",
+    "bookingPlatform": "hotpepper",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://re-cianail.com/",
+      "https://re-cianail.com/",
+      "https://www.facebook.com/1449205558646175",
+      "https://www.instagram.com/recia_nail.kana"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.123943,
+    "lng": 137.0056,
+    "facebook": "https://www.facebook.com/1449205558646175",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "hair",
+        "facial"
+      ],
+      "parking": true
+    }
+  },
+  {
+    "id": "esu-kyuari-nail-nagoya-tempaku",
+    "name": "エス キュアリー ネイル",
+    "area": "nagoya-tempaku",
+    "address": "〒468-0011 愛知県名古屋市天白区平針2-1807番地第3オオタビル2F D号室",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://ecn-nail.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000222393/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 80 7596 8824",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ecn-nail.com/",
+      "https://www.facebook.com/125270687826759"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.121986,
+    "lng": 137.00972,
+    "facebook": "https://www.facebook.com/125270687826759",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "bridal"
+      ],
+      "parking": true
+    }
+  }
+]

@@ -5,7 +5,7 @@ import { ImagePlus, Loader2, Star, X } from "lucide-react";
 import { shrinkPhoto } from "@/lib/shrink-photo";
 import { MAX_REVIEW_PHOTOS, MAX_REVIEW_VIDEO, REVIEW_STICKERS, type ReviewSticker } from "@/lib/listings/review-stickers";
 
-type Lang = "vi" | "en" | "fi" | "de" | "pl" | "cs" | "th" | "fr";
+type Lang = "vi" | "en" | "fi" | "de" | "pl" | "cs" | "th" | "ja" | "fr";
 
 const TEXT = {
   vi: {
@@ -248,6 +248,36 @@ const TEXT = {
       FAILED: "ส่งไม่สำเร็จ กรุณาลองอีกครั้ง",
     },
   },
+  ja: {
+    rating: "星はいくつですか?",
+    stars: (n: number) => `星${n}つ`,
+    nickname: "ニックネーム",
+    email: "メールアドレス",
+    emailHide: "メールアドレスを表示しない",
+    emailShow: "メールアドレスを表示する",
+    review: "口コミ(任意)",
+    comment: "コメント",
+    icons: "絵文字を追加",
+    sticker: "スタンプを選ぶ(任意)",
+    media: "写真・動画を追加",
+    mediaHint: "写真は3枚まで、動画は1本、50 MBまで",
+    photos: "写真を追加(3枚まで)",
+    remove: "削除",
+    sendReview: "口コミを投稿",
+    sendComment: "コメントを投稿",
+    sending: "送信しています…",
+    errors: {
+      RATING: "星の数を選んでください。",
+      EMPTY: "コメントを書くか、スタンプまたは写真を追加してください。",
+      MONTH: "このメールアドレスでは今月すでに口コミが投稿されています。来月また投稿できます。",
+      LINK: "ニックネームと本文にリンクは入れられません。",
+      PHOTO: "この写真は使用できません。別の写真をお試しください。",
+      VIDEO: "この動画は使用できません。MP4、MOV、WebM形式で50 MBまでです。",
+      VIDEO_FULL: "現在、動画の追加を受け付けていません。動画なしで投稿してください。",
+      LATER: "送信回数が多すぎます。1時間ほどしてからもう一度お試しください。",
+      FAILED: "送信できませんでした。もう一度お試しください。",
+    },
+  },
 } as const;
 type ErrorCode = keyof (typeof TEXT)["vi"]["errors"];
 
@@ -300,6 +330,12 @@ const PHRASES = {
     bad: ["ผลงานยังไม่ถูกใจ", "รอนาน", "พนักงานไม่เป็นมิตร", "ไม่สะอาดพอ", "ราคาค่อนข้างสูง", "ไม่ทน", "ให้คำแนะนำน้อย", "มือหนัก"],
     goodTitle: "คุณชอบอะไร",
     badTitle: "ร้านควรปรับปรุงอะไร",
+  },
+  ja: {
+    good: ["仕上がりがきれい", "スタッフが親切", "清潔", "時間どおり", "手頃な料金", "雰囲気がよい", "相談しやすい", "施術が丁寧"],
+    bad: ["仕上がりが期待と違った", "待ち時間が長い", "接客が気になった", "清潔感が足りない", "料金が高め", "もちがよくない", "説明が少ない", "施術が痛かった"],
+    goodTitle: "よかった点",
+    badTitle: "改善してほしい点",
   },
 } as const;
 
@@ -355,7 +391,7 @@ const TEMPLATE_TEXT = {
   en: { rating: "How many stars for this template?", MONTH: "This email has already reviewed this template this month. You can review it again next month." },
   fi: { rating: "Montako tähteä annat pohjalle?", MONTH: "Tällä sähköpostilla on jo arvosteltu tämä pohja tässä kuussa. Voit arvostella sen uudelleen ensi kuussa." },
   de: { rating: "Wie viele Sterne für diese Vorlage?", MONTH: "Mit dieser E-Mail wurde die Vorlage diesen Monat schon bewertet. Nächsten Monat können Sie sie wieder bewerten." },
-  pl: { rating: "Ile gwiazdek dla tego szablonu?", MONTH: "Z tego adresu e-mail oceniono już ten szablon w tym miesiącu. Kolejną ocenę można dodać w następnym miesiącu." }, cs: { rating: "Kolik hvězdiček dáte této šabloně?", MONTH: "Z tohoto e-mailu už byla šablona tento měsíc hodnocena. Znovu ji můžete ohodnotit příští měsíc." }, th: { rating: "ให้เทมเพลตนี้กี่ดาว", MONTH: "อีเมลนี้รีวิวเทมเพลตนี้แล้วในเดือนนี้ คุณรีวิวได้อีกครั้งเดือนหน้า" },
+  pl: { rating: "Ile gwiazdek dla tego szablonu?", MONTH: "Z tego adresu e-mail oceniono już ten szablon w tym miesiącu. Kolejną ocenę można dodać w następnym miesiącu." }, cs: { rating: "Kolik hvězdiček dáte této šabloně?", MONTH: "Z tohoto e-mailu už byla šablona tento měsíc hodnocena. Znovu ji můžete ohodnotit příští měsíc." }, th: { rating: "ให้เทมเพลตนี้กี่ดาว", MONTH: "อีเมลนี้รีวิวเทมเพลตนี้แล้วในเดือนนี้ คุณรีวิวได้อีกครั้งเดือนหน้า" }, ja: { rating: "このテンプレートに星はいくつですか?", MONTH: "このメールアドレスでは今月すでにこのテンプレートの評価が投稿されています。来月また投稿できます。" },
   fr: { rating: "Combien d’étoiles pour ce modèle ?", MONTH: "Cette adresse e-mail a déjà servi à donner un avis sur ce modèle ce mois-ci. Vous pourrez en donner un autre le mois prochain." },
 } as const;
 

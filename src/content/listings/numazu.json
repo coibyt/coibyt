@@ -1,0 +1,160 @@
+[
+  {
+    "id": "aphrodite-numazu",
+    "name": "Aphrodite",
+    "area": "numazu",
+    "address": "〒410-0022 静岡県沼津市大岡1427 大嶽ビル2F・west",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://aphrodite-ne.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 55 955 9634",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://aphrodite-ne.com/",
+      "https://aphrodite-ne.com/",
+      "https://www.facebook.com/aphrodite.ne",
+      "https://www.instagram.com/aphrodite_nail_eyelash"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.103249,
+    "lng": 138.879044,
+    "japan": {
+      "offers": [
+        "extensions",
+        "art",
+        "care",
+        "lashes",
+        "bridal"
+      ],
+      "hours": "10:00-19:00",
+      "closed": "irregular"
+    }
+  },
+  {
+    "id": "hopihairmake-nail-numazu",
+    "name": "HOPIhairmake&nail",
+    "area": "numazu",
+    "address": "〒410-0033 静岡県沼津市杉崎町12-22",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.hopi-msc.jp/index.php",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 55 929 0181",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.hopi-msc.jp/",
+      "https://www.hopi-msc.jp/index.php",
+      "https://www.facebook.com/pages/HOPI-hairmakenail/699308863430777",
+      "https://www.instagram.com/hopi0181"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.108059,
+    "lng": 138.869202,
+    "facebook": "https://www.facebook.com/pages/HOPI-hairmakenail/699308863430777",
+    "japan": {
+      "offers": [
+        "extensions",
+        "lashes",
+        "wax",
+        "hair",
+        "men",
+        "kids"
+      ],
+      "hours": "09:30-18:00",
+      "parking": true
+    }
+  },
+  {
+    "id": "nail-salon-blossom-numazu",
+    "name": "Nail Salon Blossom",
+    "area": "numazu",
+    "address": "〒410-0022 静岡県沼津市大岡2825-4",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://blossomnumazu.jimdofree.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000572955/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 70 3798 6361",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "【他店】ソフトジェル",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【他店】スカルプオフ",
+        "amount": 3000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://blossomnumazu.jimdofree.com/",
+    "sourceUrls": [
+      "http://blossomnumazu.jimdofree.com/",
+      "https://blossomnumazu.jimdofree.com/",
+      "https://www.facebook.com/107840755278095",
+      "https://www.instagram.com/blossom_nail.salon"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.116161,
+    "lng": 138.881317,
+    "facebook": "https://www.facebook.com/107840755278095",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot"
+      ],
+      "hours": "09:00-19:00",
+      "closed": "we",
+      "tax": "incl",
+      "card": true
+    }
+  },
+  {
+    "id": "doctor-nail-numazu",
+    "name": "ドクターネイル爪革命 静岡沼津店",
+    "area": "numazu",
+    "address": "〒410-0802 静岡県沼津市上土町58",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://dr-nail.jp/salon/shizuokanumazu",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000459741/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 70 3790 3588",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://dr-nail.jp/salon/shizuokanumazu",
+      "https://www.facebook.com/drnail.kakumei",
+      "https://www.instagram.com/dr.nail.shizuoka.numazu"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.097317,
+    "lng": 138.858063,
+    "facebook": "https://www.facebook.com/drnail.kakumei",
+    "chain": "dr-nail.jp",
+    "japan": {
+      "offers": [
+        "care",
+        "foot",
+        "ingrown",
+        "wax",
+        "hair"
+      ],
+      "closed": "irregular",
+      "parking": true
+    }
+  }
+]

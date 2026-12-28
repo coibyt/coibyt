@@ -14,8 +14,9 @@ const ALT = {
   pl: (n: string) => `Zdjęcie ze strony salonu ${n}`,
   cs: (n: string) => `Obrázek z webu salonu ${n}`,
   th: (n: string) => `รูปภาพจากเว็บไซต์ของ ${n}`,
+  ja: (n: string) => `${n}の公式サイトの画像`,
 } as const;
-const FB_LOCALE = { vi: "vi_VN", en: "en_GB", fi: "fi_FI", de: "de_DE", pl: "pl_PL", cs: "cs_CZ", th: "th_TH" } as const;
+const FB_LOCALE = { vi: "vi_VN", en: "en_GB", fi: "fi_FI", de: "de_DE", pl: "pl_PL", cs: "cs_CZ", th: "th_TH" , ja: "ja_JP"} as const;
 
 export function SalonPhoto({
   name,

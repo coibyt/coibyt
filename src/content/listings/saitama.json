@@ -1,0 +1,704 @@
+[
+  {
+    "id": "nail-salon-saitama-kita-9d355",
+    "name": "ネイルランド大宮宮原店",
+    "area": "saitama-kita",
+    "address": "〒331-0812 埼玉県さいたま市北区宮原町1丁目854-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nailland.jp/omiya.html",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 48 653 5877",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.nailland.jp/omiya.html",
+      "https://www.nailland.jp/omiya.html",
+      "https://www.facebook.com/2047344448825804",
+      "https://www.instagram.com/nailland_oomiyamiyahara"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.933105,
+    "lng": 139.623047,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "ingrown",
+        "bridal"
+      ],
+      "hours": "10:00-20:00",
+      "parking": true
+    }
+  },
+  {
+    "id": "nail-beauty-salon-snow-saitama-midori",
+    "name": "Nail & Beauty Salon SNOW",
+    "area": "saitama-midori",
+    "address": "〒336-0967 埼玉県さいたま市緑区美園4-13-8ワークショップ浦和美園駅前店2AB",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://yukky-iz-snow.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 48 796 8600",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "【HAND】定額コースA",
+        "amount": 8300,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【HAND】定額コースB",
+        "amount": 8800,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【HAND】定額コースC",
+        "amount": 9500,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【HAND】定額コースD",
+        "amount": 9900,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【HAND】定額コースE",
+        "amount": 10500,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【HAND】クリアジェル塗布のみ",
+        "amount": 4000
+      },
+      {
+        "service": "nail-salons",
+        "label": "【HAND】ラメグラデーション(クリアベース) 10本",
+        "amount": 6100
+      },
+      {
+        "service": "nail-salons",
+        "label": "【HAND】ラメグラデーション(カラーベース) 10本",
+        "amount": 7200
+      },
+      {
+        "service": "nail-salons",
+        "label": "【HAND】カラージェル 10本",
+        "amount": 7000
+      },
+      {
+        "service": "nail-salons",
+        "label": "【HAND】カラーグラデーション(クリアーベース) 10本",
+        "amount": 7700
+      },
+      {
+        "service": "nail-salons",
+        "label": "【HAND】カラーグラデーション(カラーベース) 10本",
+        "amount": 8050
+      },
+      {
+        "service": "nail-salons",
+        "label": "【HAND】フレンチ(クリアーベース) 10本",
+        "amount": 8600
+      },
+      {
+        "service": "nail-salons",
+        "label": "【HAND】フレンチ(カラーベース) 10本",
+        "amount": 9600
+      },
+      {
+        "service": "nail-salons",
+        "label": "【HAND】ジェルコーティングA",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【HAND】ジェルコーティングB",
+        "amount": 2800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【HAND】ジェルコーティングC",
+        "amount": 3300,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://yukky-iz-snow.com/",
+    "sourceUrls": [
+      "http://yukky-iz-snow.com/",
+      "https://yukky-iz-snow.com/",
+      "https://www.facebook.com/Nail.BeautySalonSNOW"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.983898,
+    "lng": 139.703323,
+    "facebook": "https://www.facebook.com/Nail.BeautySalonSNOW",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "ingrown"
+      ],
+      "stations": [
+        [
+          "浦和美園駅",
+          2
+        ]
+      ],
+      "closed": "irregular"
+    }
+  },
+  {
+    "id": "nail-salon-shushu-saitama-minami",
+    "name": "ネイルサロン・シュシュ",
+    "area": "saitama-minami",
+    "address": "〒336-0021 埼玉県さいたま市南区別所7丁目21-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.2cvplus1.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "カラーリング",
+        "amount": 1000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション・フレンチ カラーリング",
+        "amount": 1000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "エアーブラシ カラーリング",
+        "amount": 1000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "アクリル樹脂を使用し、人気のフレンチスタイルに仕上げる人工ネイル",
+        "amount": 5200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.2cvplus1.com",
+    "sourceUrls": [
+      "http://www.2cvplus1.com",
+      "https://www.2cvplus1.com/",
+      "https://www.facebook.com/272134599863914"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.845856,
+    "lng": 139.645309,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "hair",
+        "men"
+      ],
+      "stations": [
+        [
+          "武蔵浦和駅",
+          2
+        ]
+      ],
+      "tax": "excl"
+    }
+  },
+  {
+    "id": "nail-salon-saitama-omiya-140a9",
+    "name": "A nail",
+    "area": "saitama-omiya",
+    "address": "〒330-0843 埼玉県さいたま市大宮区303 2-147 Miyacho",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/anail2010/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000194847/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 48 644 5751",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ameblo.jp/anail2010/",
+      "https://ameblo.jp/anail2010/",
+      "https://www.facebook.com/325679600882334",
+      "https://www.instagram.com/ayaka_anail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.909412,
+    "lng": 139.628922,
+    "facebook": "https://www.facebook.com/325679600882334",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions"
+      ]
+    }
+  },
+  {
+    "id": "nail-salon-antellijan-saitama-omiya",
+    "name": "Nail Salon Antellijan 大宮",
+    "area": "saitama-omiya",
+    "address": "〒330-0854 埼玉県さいたま市大宮区桜木町1丁目1-7 ON 21ビル8F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://antellijan.com/service1",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000422391/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 48 871 7086",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://antellijan.com/service1"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.905609,
+    "lng": 139.621902,
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "fillin",
+        "bridal"
+      ],
+      "stations": [
+        [
+          "大宮駅",
+          2
+        ]
+      ],
+      "hours": "10:00-21:00"
+    }
+  },
+  {
+    "id": "nailsalon-rounge-omiya-saitama-omiya",
+    "name": "NailSalon RounGe 大宮店-Omiya",
+    "area": "saitama-omiya",
+    "address": "〒330-0854 埼玉県さいたま市大宮区桜木町1-1-1 コトブキビル6F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.rounge.jp/salonlist/omiya_salon",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 3 3463 3300",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.rounge.jp/salonlist/omiya_salon",
+      "https://www.rounge.jp/salonlist/omiya_salon",
+      "https://www.facebook.com/268719153155403",
+      "https://www.instagram.com/rounge_nail_tokyo"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.905682,
+    "lng": 139.622314,
+    "facebook": "https://www.facebook.com/268719153155403",
+    "chain": "rounge.jp",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "foot",
+        "lashes",
+        "hair"
+      ],
+      "stations": [
+        [
+          "大宮駅",
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "id": "nice-nail-saitama-omiya",
+    "name": "ジェルネイル専門店 NICE NAIL 大宮東口店",
+    "area": "saitama-omiya",
+    "address": "〒330-0846 埼玉県さいたま市大宮区大門町2丁目22-1 TAiGAビル7階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nice-nail.com/salonlp/kanto/omiya/",
+    "bookingUrl": "https://page.line.me/462nigaw",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "うるつやオーロラネイル",
+        "amount": 5200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ソフトジェルネイルオフ",
+        "amount": 3990,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ソフトジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "長さ出し・2~10本",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nice-nail.com/salonlp/kanto/omiya/",
+    "sourceUrls": [
+      "https://www.nice-nail.com/salonlp/kanto/omiya/",
+      "https://www.instagram.com/nicenail_official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.907982,
+    "lng": 139.626785,
+    "chain": "nice-nail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "paragel",
+        "fillin",
+        "men"
+      ],
+      "stations": [
+        [
+          "大宮駅",
+          4
+        ]
+      ],
+      "hours": "10:00-19:00",
+      "tax": "incl",
+      "card": true
+    }
+  },
+  {
+    "id": "nail-salon-tienu-saitama-omiya",
+    "name": "ネイル サロン ティーエヌ 大宮店",
+    "area": "saitama-omiya",
+    "address": "〒330-0854 埼玉県さいたま市大宮区桜木町2丁目5-5, 大宮・第11マツモトビル 7001号室",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://salon.tn-nail.net/salon_list/%E5%A4%A7%E5%AE%AE%E5%BA%97/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000527934/",
+    "bookingPlatform": "hotpepper",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデーション (ハンド)",
+        "amount": 3850
+      },
+      {
+        "service": "nail-salons",
+        "label": "ラメグラデーション (ハンド)",
+        "amount": 3850
+      },
+      {
+        "service": "nail-salons",
+        "label": "ホログラムグラデーション (ハンド)",
+        "amount": 3850
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー (ハンド)",
+        "amount": 3850
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 6490
+      },
+      {
+        "service": "nail-salons",
+        "label": "ストレートフレンチ",
+        "amount": 6490
+      },
+      {
+        "service": "nail-salons",
+        "label": "斜めフレンチ",
+        "amount": 6490
+      },
+      {
+        "service": "nail-salons",
+        "label": "逆フレンチ",
+        "amount": 6490
+      },
+      {
+        "service": "nail-salons",
+        "label": "限定色ラメグラデーション",
+        "amount": 3300
+      },
+      {
+        "service": "nail-salons",
+        "label": "限定色ラメグラデーション/クリアジェル",
+        "amount": 3300
+      },
+      {
+        "service": "nail-salons",
+        "label": "ナチュラルネイル",
+        "amount": 2500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ラメグラデーション (フット)",
+        "amount": 4950,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ホログラムグラデーション (フット)",
+        "amount": 4950,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデーション (フット)",
+        "amount": 4950,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー (フット)",
+        "amount": 4950,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "付替えオフ(ハンド・フット)",
+        "amount": 1100,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://salon.tn-nail.net/salon_list/%E5%A4%A7%E5%AE%AE%E5%BA%97/",
+    "sourceUrls": [
+      "https://salon.tn-nail.net/salon_list/%E5%A4%A7%E5%AE%AE%E5%BA%97/",
+      "https://www.instagram.com/tn_nail_official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.906757,
+    "lng": 139.621017,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "brows",
+        "kids"
+      ],
+      "stations": [
+        [
+          "大宮駅",
+          3
+        ]
+      ],
+      "hours": "10:00-20:00",
+      "closed": "irregular",
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "nail-quick-saitama-omiya",
+    "name": "ネイルクイック 大宮西口店",
+    "area": "saitama-omiya",
+    "address": "〒330-0853 埼玉県さいたま市大宮区錦町630 改札外西口1F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nailquick.co.jp/salon/saitama/saitamacity/q-omiya/",
+    "bookingUrl": "https://page.line.me/nailquick",
+    "bookingPlatform": "line",
+    "phone": "+81 48 708 0011",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "フットジェル定額コース",
+        "amount": 11000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットポリッシュジェル定額コース",
+        "amount": 9900,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nailquick.co.jp/salon/saitama/saitamacity/q-omiya/",
+    "sourceUrls": [
+      "https://www.nailquick.co.jp/salon/saitama/saitamacity/q-omiya/",
+      "https://www.facebook.com/NailQuick"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.905365,
+    "lng": 139.623184,
+    "facebook": "https://www.facebook.com/NailQuick",
+    "chain": "nailquick.co.jp",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "men",
+        "bridal"
+      ],
+      "tax": "incl",
+      "card": true
+    }
+  },
+  {
+    "id": "nice-nail-saitama-urawa",
+    "name": "ジェルネイル専門店 NICE NAIL 浦和西口店",
+    "area": "saitama-urawa",
+    "address": "〒330-0063 埼玉県さいたま市浦和区高砂2丁目6-15, 細井ビル2階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nice-nail.com/salonlp/kanto/urawa/",
+    "bookingUrl": "https://page.line.me/462nigaw",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "うるつやオーロラネイル",
+        "amount": 5200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ソフトジェルネイルオフ",
+        "amount": 3990,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ソフトジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "長さ出し・2~10本",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nice-nail.com/salonlp/kanto/urawa/",
+    "sourceUrls": [
+      "https://www.nice-nail.com/salonlp/kanto/urawa/",
+      "https://www.instagram.com/nicenail_official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.858036,
+    "lng": 139.654556,
+    "chain": "nice-nail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "paragel",
+        "fillin",
+        "men"
+      ],
+      "hours": "10:00-19:00",
+      "tax": "incl",
+      "card": true
+    }
+  }
+]

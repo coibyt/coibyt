@@ -2,7 +2,7 @@
 // (e.g. /fi/prices/geelikynnet/helsinki). What a service costs in a city, worked
 // out from the prices the salons publish themselves (src/content/listings).
 // Nothing here is estimated: a city gets a page only when enough salons publish prices.
-import { MARKETS, areasOf, countryOf, fmtMoney, kindOf, listingsFor, placeName, serviceName, type Lang, type Listing, type Market, type ServiceSlug } from "./index";
+import { fullPrices, MARKETS, areasOf, countryOf, fmtMoney, kindOf, listingsFor, placeName, serviceName, type Lang, type Listing, type Market, type ServiceSlug } from "./index";
 import { enIn } from "./intro";
 
 /** A city needs this many salons with published prices to get a price page. */
@@ -40,7 +40,7 @@ const middle = (sorted: number[], q = 0.5) => {
 };
 /** Whole euros, 1 000 dong: a middle value is not a price list, so no cents. */
 const round = (n: number, m: Market) => {
-  const step = m.currency === "VND" ? 1000 : m.currency === "CZK" || m.currency === "THB" ? 10 : 1;
+  const step = m.currency === "VND" ? 1000 : m.currency === "CZK" || m.currency === "THB" || m.currency === "JPY" ? 10 : 1;
   return Math.round(n / step) * step;
 };
 
@@ -64,7 +64,7 @@ export function cityPrices(m: Market, service: string): CityPrices | null {
   const salons: SalonPrice[] = [];
   const all: number[] = [];
   for (const listing of listingsFor(m, service, m.city)) {
-    const own = listing.prices.filter((p) => p.service === service && p.amount > 0);
+    const own = fullPrices(listing, service).filter((p) => p.amount > 0);
     if (own.length === 0) continue;
     const cheapest = own.reduce((a, b) => (b.amount < a.amount ? b : a));
     salons.push({ listing, lo: cheapest.amount, hi: Math.max(...own.map((p) => p.amount)), loLabel: cheapest.label });
@@ -251,6 +251,26 @@ export function priceWords(m: Market, service: string, lang: Lang, p: CityPrices
           ["Jsou tyto ceny aktuální?", `Pocházejí ze stránek salonů a byly ověřeny mezi ${d.from} a ${d.to}. Mohly se změnit, proto se zeptejte v salonu.`],
         ],
       };
+    case "ja":
+      return {
+        h1: `${city}の${s}の料金(${year}年)`,
+        title: `${city}の${s}の料金(${year}年)|${n}件の公開価格 | VaraaAi`,
+        lead: `${city}の${n}件のサロンが公開している料金を調べました。最も安いメニューの中央値は${start}です。`,
+        cards: { start: "最安メニューの中央値", middle: "多くの料金の範囲", span: "最安メニューの最低と最高", salons: "料金を公開しているサロン" },
+        sourceTitle: "データの出典",
+        source: `料金はすべてサロンの公式サイトまたは公式ページに基づき、${d.from}から${d.to}の間に確認しました。料金は変更される場合がありますので、ご予約の前にサロンへご確認ください。VaraaAiが設定した料金ではありません。`,
+        areasTitle: "エリア別の料金",
+        citiesTitle: "ほかの都市との比較",
+        salonsTitle: "サロン別の料金",
+        salonsNote: `${n}件中${shown}件を、安い順に表示しています。`,
+        cols: { area: "エリア", city: "都市", salons: "サロン数", start: "最安メニューの中央値", salon: "サロン", published: "公開されている料金", cheapest: "最も安いメニュー" },
+        all: `${city}の${s}をすべて見る`,
+        faq: [
+          [`${city}の${s}の料金はどのくらいですか?`, `料金を公開している${n}件では、最も安いメニューの中央値は${start}です。多くの料金は${mid}の範囲です。`],
+          ["サロンによって料金は大きく違いますか?", `最も安いメニューは${money(p.min)}から${money(p.max)}まであります。技術、施術時間、サロンの立地によって異なります。`],
+          ["この料金は最新ですか?", `${d.from}から${d.to}の間に確認した料金です。変更されている場合がありますので、サロンへご確認ください。`],
+        ],
+      };
     case "th":
       return {
         h1: `ราคา${s} ${city} ปี ${year}`,
@@ -298,7 +318,7 @@ export function priceWords(m: Market, service: string, lang: Lang, p: CityPrices
 export function priceLinkLabel(m: Market, service: string, lang: Lang) {
   const S = serviceName(m, service, lang);
   const city = placeName(m, m.city, lang);
-  return lang === "fi" ? `${S} ${city}: katso hintavertailu` : lang === "en" ? `${S} ${enIn(city)}: see the price comparison` : lang === "de" ? `${S} ${city}: zum Preisvergleich` : lang === "pl" ? `${S} ${city}: zobacz porównanie cen` : lang === "cs" ? `${S} ${city}: srovnání cen` : lang === "th" ? `${S} ${city}: เปรียบเทียบราคา` : `Xem so sánh giá ${S.charAt(0).toLowerCase() + S.slice(1)} ở ${city}`;
+  return lang === "fi" ? `${S} ${city}: katso hintavertailu` : lang === "en" ? `${S} ${enIn(city)}: see the price comparison` : lang === "de" ? `${S} ${city}: zum Preisvergleich` : lang === "pl" ? `${S} ${city}: zobacz porównanie cen` : lang === "cs" ? `${S} ${city}: srovnání cen` : lang === "th" ? `${S} ${city}: เปรียบเทียบราคา` : lang === "ja" ? `${city}の${S}の料金を比較する` : `Xem so sánh giá ${S.charAt(0).toLowerCase() + S.slice(1)} ở ${city}`;
 }
 
 /** Which kind of salon a Wiki article is about; null for articles about running a salon. */
@@ -311,7 +331,7 @@ export function kindOfGuide(category: string, lesson: string): ServiceSlug | nul
   return null;
 }
 
-const GUIDE_COUNTRY: Record<Lang, ReturnType<typeof countryOf>> = { fi: "FI", vi: "VN", de: "DE", pl: "PL", cs: "CZ", en: "GB", th: "TH" };
+const GUIDE_COUNTRY: Record<Lang, ReturnType<typeof countryOf>> = { fi: "FI", vi: "VN", de: "DE", pl: "PL", cs: "CZ", en: "GB", th: "TH", ja: "JP" };
 const GUIDE_WORDS: Record<Lang, { title: (service: string) => string; from: string; note: string }> = {
   vi: { title: (s) => `${s}: giá ở các thành phố`, from: "thường từ", note: "Tính từ bảng giá các tiệm tự công bố. Bấm vào thành phố để xem giá từng tiệm." },
   en: { title: (s) => `${s}: prices by city`, from: "usually from", note: "Worked out from the prices salons publish themselves. Pick a city to see each salon's prices." },
@@ -320,6 +340,7 @@ const GUIDE_WORDS: Record<Lang, { title: (service: string) => string; from: stri
   pl: { title: (s) => `${s}: ceny w miastach`, from: "zwykle od", note: "Obliczone na podstawie cen publikowanych przez salony. Wybierz miasto, aby zobaczyć ceny salonów." },
   cs: { title: (s) => `${s}: ceny podle měst`, from: "obvykle od", note: "Vypočteno z cen, které salony samy zveřejňují. Vyberte město a uvidíte ceny salonů." },
   th: { title: (s) => `${s}: ราคาตามเมือง`, from: "มักเริ่มต้นที่", note: "คำนวณจากราคาที่ร้านประกาศเอง เลือกเมืองเพื่อดูราคาของแต่ละร้าน" },
+  ja: { title: (s) => `${s}の料金(都市別)`, from: "目安は", note: "サロンが公開している料金から計算しています。都市を選ぶと各サロンの料金が見られます。" },
 };
 
 /** Price pages to offer under a Wiki article: the reader's country, biggest cities first. */
@@ -341,3 +362,11 @@ export function guidePriceLinks(kind: ServiceSlug, lang: Lang, max = 8) {
     cities: found.map((f) => ({ href: pricePath(f.m, f.service), name: placeName(f.m, f.m.city, lang), price: `${w.from} ${fmtMoney(f.prices.start, f.m.currency, lang)}` })),
   };
 }
+
+/** Price lists in Japan name removal, repairs and add-ons one by one; they are no full treatment. */
+export const EXTRAS_NOTE: Partial<Record<Lang, string>> = {
+  vi: "Các mục lẻ như tháo gel, sửa móng, chăm sóc móng chân, phụ kiện đính thêm và các mục dưới 3.000 yên không được tính.",
+  en: "Extras such as removal, repairs, foot care and add-ons, and items under 3,000 yen, are left out.",
+  fi: "Lisäpalvelut, kuten poisto, korjaukset, jalkahoito ja lisäkoristeet, sekä alle 3 000 jenin palvelut on jätetty pois.",
+  ja: "オフ、お直し、フットケア、追加アートなどの単品メニューと3,000円未満のメニューは含めていません。",
+};

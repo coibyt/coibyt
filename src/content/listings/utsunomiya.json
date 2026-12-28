@@ -1,0 +1,152 @@
+[
+  {
+    "id": "jupiter-body-jewelry-nail-utsunomiya",
+    "name": "Jupiter 〜 Body Jewelry&Nail",
+    "area": "utsunomiya",
+    "address": "〒320-0846 栃木県宇都宮市滝の原3-1-9",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://bodyjewelry-jupiter.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 28 688 7574",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "スカルプやり放題",
+        "amount": 9000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプオフ(当店)【オフのみ】",
+        "amount": 2500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプオフ(他店様)【オフのみ】",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店【オフのみ】",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店【オフのみ】",
+        "amount": 2500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://bodyjewelry-jupiter.com/",
+    "sourceUrls": [
+      "http://bodyjewelry-jupiter.com/",
+      "https://www.facebook.com/jupiter.welcome"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 36.573814,
+    "lng": 139.874084,
+    "facebook": "https://www.facebook.com/jupiter.welcome",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "bridal"
+      ],
+      "closed": "irregular",
+      "tax": "excl",
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-salon-vivi-sweet-utsunomiya",
+    "name": "Nail Salon Vivi Sweet",
+    "area": "utsunomiya",
+    "address": "〒320-0861 栃木県宇都宮市1-4-8 Nishi",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nail-vivisweet.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 80 8890 7788",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.nail-vivisweet.com/",
+      "https://www.nail-vivisweet.com/",
+      "https://www.facebook.com/681228115259960"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 36.560593,
+    "lng": 139.876801,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "care",
+        "foot",
+        "ingrown"
+      ],
+      "hours": "10:00-21:00",
+      "reserve": true
+    }
+  },
+  {
+    "id": "tiara-nail-utsunomiya",
+    "name": "tiara nail",
+    "area": "utsunomiya",
+    "address": "〒321-0952 栃木県宇都宮市泉が丘2丁目2−9",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://tiaranail--nail.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000574286/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 283 06 3076",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "パラジェルワンカラー",
+        "amount": 8250
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェル1色塗り: 〜/10本",
+        "amount": 6600,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://tiaranail--nail.com/",
+    "sourceUrls": [
+      "https://tiaranail--nail.com/",
+      "https://www.facebook.com/tiaranailutsunomiyanailsalon"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 36.562695,
+    "lng": 139.921707,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "fillin",
+        "ingrown"
+      ],
+      "hours": "10:00-21:00",
+      "closed": "irregular",
+      "tax": "incl",
+      "parking": true
+    }
+  }
+]

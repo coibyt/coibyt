@@ -1,0 +1,682 @@
+[
+  {
+    "id": "solana-nail-deco-kumamoto-chuo",
+    "name": "Solana-Nail&Deco",
+    "area": "kumamoto-chuo",
+    "address": "〒862-0976 熊本県熊本市中央区九品寺6-9-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://solana.bbnavi.biz/",
+    "bookingUrl": "https://line.me/R/ti/p/%40ucn8997d",
+    "bookingPlatform": "line",
+    "phone": "+81 70 6597 9106",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー",
+        "amount": 4400
+      },
+      {
+        "service": "nail-salons",
+        "label": "マグネットワンカラー",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "定額ネイル1",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "定額ネイル2(10本アート)",
+        "amount": 6600
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 2750,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://solana.bbnavi.biz/",
+    "sourceUrls": [
+      "https://solana.bbnavi.biz/",
+      "https://www.facebook.com/433347527245135",
+      "https://www.instagram.com/solana_nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 32.787384,
+    "lng": 130.715164,
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "foot",
+        "fillin",
+        "ingrown"
+      ],
+      "hours": "10:00-21:00",
+      "closed": "th",
+      "tax": "incl",
+      "parking": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-quick-kumamoto-chuo",
+    "name": "ネイルクイック 熊本店",
+    "area": "kumamoto-chuo",
+    "address": "〒860-0808 熊本県熊本市中央区手取本町6-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nailquick.co.jp/salon/kumamoto/q-kumamoto/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 96 327 5020",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "フットジェル定額コース",
+        "amount": 11000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットポリッシュジェル定額コース",
+        "amount": 9900,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.nailquick.co.jp/salon/kumamoto.html",
+    "sourceUrls": [
+      "http://www.nailquick.co.jp/salon/kumamoto.html",
+      "https://www.nailquick.co.jp/salon/kumamoto/q-kumamoto/",
+      "https://www.facebook.com/NailQuick"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 32.802334,
+    "lng": 130.711014,
+    "facebook": "https://www.facebook.com/NailQuick",
+    "chain": "nailquick.co.jp",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "facial",
+        "men",
+        "bridal"
+      ],
+      "tax": "incl",
+      "card": true
+    }
+  },
+  {
+    "id": "magunoria-kumamoto-chuo",
+    "name": "マグノリア",
+    "area": "kumamoto-chuo",
+    "address": "〒862-0975 熊本県熊本市中央区ハイツセーヌ 1F, 2 Chome-8-18 Shinyashiki",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nail-magnolia.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000422645/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 96 202 4334",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリア 10本",
+        "amount": 4500
+      },
+      {
+        "service": "nail-salons",
+        "label": "ラメグラデーション 10本",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー 10本",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデーション/フレンチ 10本",
+        "amount": 6500
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー/ラメ",
+        "amount": 10500
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケアカラーコース",
+        "amount": 4000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質除去は単品もあり",
+        "amount": 2500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケアコース",
+        "amount": 3000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://nail-magnolia.com/",
+    "sourceUrls": [
+      "https://nail-magnolia.com/",
+      "https://www.facebook.com/215761388524200",
+      "https://www.instagram.com/magnolia_wote_nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 32.806103,
+    "lng": 130.720825,
+    "facebook": "https://www.facebook.com/215761388524200",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "care",
+        "foot",
+        "lashes",
+        "brows",
+        "wax"
+      ],
+      "hours": "10:00-20:00",
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "lili-kumamoto-chuo",
+    "name": "巻き爪・ネイルケア専門店lili",
+    "area": "kumamoto-chuo",
+    "address": "〒860-0863 熊本県熊本市中央区坪井2丁目7-11",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailcare-lili.com",
+    "bookingUrl": "https://liff.line.me/1645278921-kWRPP32q/?accountId=490avifv",
+    "bookingPlatform": "line",
+    "phone": "+81 50 8883 7500",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ハンドクリアジェル",
+        "amount": 5000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドワンカラージェル",
+        "amount": 6000
+      },
+      {
+        "service": "nail-salons",
+        "label": "二枚爪・薄く剥がれる・爪の縦横じわ",
+        "amount": 6500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "深爪・噛み癖・むしり癖-自爪育成",
+        "amount": 8000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルケア (ハンド)",
+        "amount": 4800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルスキンケア (ハンド)",
+        "amount": 5200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドトータルケア",
+        "amount": 6500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "<メンズ>ネイルケア (ハンド)",
+        "amount": 4800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "<メンズ>ネイルスキンケア (ハンド)",
+        "amount": 7300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "<メンズ>ハンドトータルケア",
+        "amount": 9000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルケア (フット)",
+        "amount": 5800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルスキンケア (フット)",
+        "amount": 6200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットトータルケア",
+        "amount": 7600,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "<メンズ>ネイルケア (フット)",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "<メンズ>ネイルスキンケア (フット)",
+        "amount": 10000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "<メンズ>フットトータルケア",
+        "amount": 12000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://nailcare-lili.com",
+    "sourceUrls": [
+      "https://nailcare-lili.com",
+      "https://www.instagram.com/lili_nailcare_salon"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 32.810802,
+    "lng": 130.712936,
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "men",
+        "bridal"
+      ],
+      "hours": "10:00-19:00",
+      "tax": "incl",
+      "card": true,
+      "parking": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "mama-nail-kumamoto-higashi",
+    "name": "Mama Nail",
+    "area": "kumamoto-higashi",
+    "address": "〒861-8037 熊本県熊本市東区 Nagaminenishi 1-6-40 ありえす西長嶺 2号",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.mama-nail.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 96 285 1839",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "【セルフジェルコース60】",
+        "amount": 6000
+      },
+      {
+        "service": "nail-salons",
+        "label": "【セルフジェルコース90】",
+        "amount": 8000
+      },
+      {
+        "service": "nail-salons",
+        "label": "アクリル・ハードのオフ",
+        "amount": 4000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.mama-nail.com/",
+    "sourceUrls": [
+      "http://www.mama-nail.com/",
+      "https://www.facebook.com/257396985119852"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 32.811756,
+    "lng": 130.762527,
+    "facebook": "https://www.facebook.com/257396985119852",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin"
+      ],
+      "hours": "09:00-16:00",
+      "tax": "incl",
+      "parking": true
+    }
+  },
+  {
+    "id": "feriche-nail-salon-kumamoto-higashi",
+    "name": "フェリーチェネイルサロン",
+    "area": "kumamoto-higashi",
+    "address": "〒861-8029 熊本県熊本市東区3-4-27 Nishibaru",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/felice-nailsalon/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 96 387 1845",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ameblo.jp/felice-nailsalon/",
+      "https://ameblo.jp/felice-nailsalon/",
+      "https://www.facebook.com/660464254014306"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 32.821442,
+    "lng": 130.760559,
+    "japan": {
+      "offers": [
+        "gel",
+        "care",
+        "foot",
+        "ingrown"
+      ],
+      "hours": "11:00-19:00"
+    }
+  },
+  {
+    "id": "ra-pyua-nail-kumamoto-higashi",
+    "name": "ラ・ピュアネイル",
+    "area": "kumamoto-higashi",
+    "address": "〒861-8010 熊本県熊本市東区上南部2丁目2-2, ゆめタウンサンピアン 3F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.lapure-nail.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ラメグラデーション (ハンド)",
+        "amount": 4950
+      },
+      {
+        "service": "nail-salons",
+        "label": "定額デザイン",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデーション",
+        "amount": 6600
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 7150
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー (フット)",
+        "amount": 6600,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ラメグラデーション (フット)",
+        "amount": 6600,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.lapure-nail.com/",
+    "sourceUrls": [
+      "https://www.lapure-nail.com/",
+      "https://www.instagram.com/la_pure.nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 32.827137,
+    "lng": 130.763397,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "foot",
+        "lashes"
+      ],
+      "hours": "11:00-19:00"
+    }
+  },
+  {
+    "id": "jasmine-kumamoto-kita",
+    "name": "JASMINE",
+    "area": "kumamoto-kita",
+    "address": "〒861-0135 熊本県熊本市北区植木町一木579-5",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.jasmin-ueki.com/",
+    "bookingUrl": "https://page.line.me/?accountId=441nbndg",
+    "bookingPlatform": "line",
+    "phone": "+81 80 2741 7019",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "《開運ネイル》シトリン",
+        "amount": 14300
+      },
+      {
+        "service": "nail-salons",
+        "label": "《開運ネイル》ローズクォーツ",
+        "amount": 14300
+      },
+      {
+        "service": "nail-salons",
+        "label": "《開運ネイル》ルビー",
+        "amount": 14300
+      },
+      {
+        "service": "nail-salons",
+        "label": "《開運ネイル》ラピスラズリ",
+        "amount": 14300
+      },
+      {
+        "service": "nail-salons",
+        "label": "《開運ネイル》ソーダライト",
+        "amount": 14300
+      },
+      {
+        "service": "nail-salons",
+        "label": "《HAND&FOOT》ワンカラー",
+        "amount": 4500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "《HAND&FOOT》グラデーション",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "《HAND&FOOT》マグネット",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "《HAND&FOOT》フレンチ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "《OTHER》当店オフのみ(ケア有り)",
+        "amount": 3000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.jasmin-ueki.com/",
+    "sourceUrls": [
+      "https://www.jasmin-ueki.com/"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 32.903793,
+    "lng": 130.688873,
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "foot",
+        "lashes",
+        "wax",
+        "facial",
+        "men"
+      ],
+      "hours": "10:00-18:00",
+      "closed": "irregular",
+      "tax": "incl",
+      "card": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "calm-kumamoto-minami",
+    "name": "ネイル&フットサロンcalm〜かぁむ〜穏",
+    "area": "kumamoto-minami",
+    "address": "〒861-4204 熊本県熊本市南区城南町下宮地784-3",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://calm-nail.net/",
+    "bookingUrl": "https://lin.ee/4FyM8cVof",
+    "bookingPlatform": "line",
+    "phone": "+81 964 27 5365",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ネイルケア",
+        "amount": 4730,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "デイリーケア",
+        "amount": 3800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "爪育(つめいく)ケア",
+        "amount": 7150,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "爪磨き",
+        "amount": 1650,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "甘皮ケア (ハンド)",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "甘皮ケア (フット)",
+        "amount": 4400,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://calm-nail.net/",
+    "sourceUrls": [
+      "http://calm-nail.net/",
+      "https://calm-nail.net/",
+      "https://www.facebook.com/1065574483493663",
+      "https://www.instagram.com/nail_calm_on"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 32.698002,
+    "lng": 130.73056,
+    "facebook": "https://www.facebook.com/1065574483493663",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "ingrown"
+      ],
+      "hours": "10:00-20:00",
+      "closed": "tu",
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "nail-salon-kumamoto-minami-d2d90",
+    "name": "ネイルガーデン西熊本店",
+    "area": "kumamoto-minami",
+    "address": "〒861-4133 熊本県熊本市南区島町3丁目1-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://nailgarden.co.jp",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 96 288 2308",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://nailgarden.co.jp",
+      "https://www.facebook.com/245878506279268"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 32.764374,
+    "lng": 130.68248,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "foot",
+        "lashes",
+        "bridal"
+      ]
+    }
+  }
+]

@@ -1,0 +1,498 @@
+[
+  {
+    "id": "nail-doux-okayama-kita",
+    "name": "Nail Doux",
+    "area": "okayama-kita",
+    "address": "〒700-0901 岡山県岡山市北区本町5-1 本町クロスビル2F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://naildoux.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 86 206 2050",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 7700
+      },
+      {
+        "service": "nail-salons",
+        "label": "ラメグラデーション",
+        "amount": 8800
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション",
+        "amount": 9900
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 13200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェル仕上げ",
+        "amount": 7700
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルワンカラー仕上げ",
+        "amount": 3300
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルグラデーション仕上げ",
+        "amount": 3300
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルフレンチ仕上げ",
+        "amount": 4400
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーリング",
+        "amount": 1650,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "足裏角質ケア",
+        "amount": 2750,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットワンカラー",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドケア",
+        "amount": 6600,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットケア",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフ(付け替えしない)",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルメニューのオプションで",
+        "amount": 4400,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://naildoux.jp/",
+    "sourceUrls": [
+      "http://naildoux.jp/",
+      "https://naildoux.jp/",
+      "https://www.facebook.com/142689445830278"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.66486,
+    "lng": 133.920288,
+    "chain": "naildoux.jp",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "fillin",
+        "ingrown",
+        "lashes",
+        "men"
+      ],
+      "hours": "09:00-18:00",
+      "card": true
+    }
+  },
+  {
+    "id": "mio-sweet-nail-okayama-kita",
+    "name": "mio sweet nail",
+    "area": "okayama-kita",
+    "address": "〒700-0822 岡山県岡山市北区 Omotecho 1-11-1 中之町第一ビル 中之町第一",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/mio-sweet-nail/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 90 4579 3030",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ameblo.jp/mio-sweet-nail/",
+      "https://ameblo.jp/mio-sweet-nail/",
+      "https://www.facebook.com/178357338893056"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.663742,
+    "lng": 133.928894,
+    "facebook": "https://www.facebook.com/178357338893056",
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "foot",
+        "fillin",
+        "ingrown",
+        "bridal"
+      ]
+    }
+  },
+  {
+    "id": "nail-salon-okayama-kita-6bd97",
+    "name": "ネイルサロン Mnail",
+    "area": "okayama-kita",
+    "address": "〒700-0013 岡山県岡山市北区伊福町4-4-34 PANIC内",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/maimaaainail/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 90 8600 1400",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ameblo.jp/maimaaainail",
+      "https://ameblo.jp/maimaaainail/",
+      "https://www.facebook.com/1519765531659210"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.67247,
+    "lng": 133.91124,
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "foot"
+      ]
+    }
+  },
+  {
+    "id": "nail-studio-anbiento-okayama-kita",
+    "name": "ネイルスタジオアンビエント",
+    "area": "okayama-kita",
+    "address": "〒700-0822 岡山県岡山市北区表町2丁目3-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nail-ambient.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 86 222 1120",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ラメグラデーション メタリックラメやオーロララメのグラデーション",
+        "amount": 7300
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデーション マットカラーやパールカラーなどのグラデーション",
+        "amount": 8500
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリア(10本)",
+        "amount": 10300
+      },
+      {
+        "service": "nail-salons",
+        "label": "ラメクリア(10本)",
+        "amount": 11800
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション(10本)",
+        "amount": 13000,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ(10本)",
+        "amount": 13000,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットジェル",
+        "amount": 8500,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルケアコース ファイル・キューティクルクリーン・バフィング",
+        "amount": 2600,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ナチュラル(10本)※カラーリング別",
+        "amount": 10300,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://nail-ambient.com/",
+    "sourceUrls": [
+      "http://nail-ambient.com/",
+      "https://nail-ambient.com/",
+      "https://www.facebook.com/786247908173037",
+      "https://www.instagram.com/ambient_nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.662201,
+    "lng": 133.929733,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "bridal"
+      ],
+      "tax": "incl",
+      "card": true
+    }
+  },
+  {
+    "id": "cocoloba-nail-beauty-salon-okayama-minami",
+    "name": "COCOLOBA Nail&Beauty salon",
+    "area": "okayama-minami",
+    "address": "〒702-8035 岡山県岡山市南区福浜町1-16",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://cocoloba.jp/",
+    "bookingUrl": "https://lin.ee/NKkaGH3",
+    "bookingPlatform": "line",
+    "phone": "+81 86 259 3887",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://cocoloba.jp/",
+      "https://www.facebook.com/Cocoloba-NailBeauty-salon-103631635343716",
+      "https://www.instagram.com/nail_and_beauty_cocoloba"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.620445,
+    "lng": 133.943466,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "facial",
+        "bridal"
+      ],
+      "hours": "09:00-22:00",
+      "closed": "irregular",
+      "card": true
+    }
+  },
+  {
+    "id": "nailn-deco-okayama-minami",
+    "name": "Nailn Deco",
+    "area": "okayama-minami",
+    "address": "〒702-8032 岡山県岡山市南区福富中1丁目2-12",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.embellirshop.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 50 7118 1950",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.embellirshop.jp/",
+      "https://www.embellirshop.jp/",
+      "https://www.facebook.com/444015012387892"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.625191,
+    "lng": 133.93782,
+    "facebook": "https://www.facebook.com/444015012387892",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art"
+      ]
+    }
+  },
+  {
+    "id": "coha-nail-and-art-okayama-naka",
+    "name": "COHA Nail and Art",
+    "area": "okayama-naka",
+    "address": "〒703-8265 岡山県岡山市中区倉田676−5",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://miii021700.amebaownd.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://miii021700.amebaownd.com/",
+      "https://miii021700.amebaownd.com/",
+      "https://www.facebook.com/111973616847911"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.634014,
+    "lng": 133.953522,
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "hair"
+      ],
+      "parking": true
+    }
+  },
+  {
+    "id": "nail-doux-okayama-naka",
+    "name": "Nail Doux",
+    "area": "okayama-naka",
+    "address": "〒702-8006 岡山県岡山市中区藤崎559-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://naildoux.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 86 276 8166",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 7700
+      },
+      {
+        "service": "nail-salons",
+        "label": "ラメグラデーション",
+        "amount": 8800
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション",
+        "amount": 9900
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 13200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェル仕上げ",
+        "amount": 7700
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルワンカラー仕上げ",
+        "amount": 3300
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルグラデーション仕上げ",
+        "amount": 3300
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルフレンチ仕上げ",
+        "amount": 4400
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーリング",
+        "amount": 1650,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "足裏角質ケア",
+        "amount": 2750,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットワンカラー",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドケア",
+        "amount": 6600,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットケア",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフ(付け替えしない)",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルメニューのオプションで",
+        "amount": 4400,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://naildoux.jp/",
+    "sourceUrls": [
+      "https://naildoux.jp/",
+      "https://www.facebook.com/104241082442620"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.612556,
+    "lng": 133.973572,
+    "chain": "naildoux.jp",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "fillin",
+        "ingrown",
+        "lashes",
+        "men"
+      ],
+      "hours": "09:00-16:00",
+      "card": true
+    }
+  }
+]

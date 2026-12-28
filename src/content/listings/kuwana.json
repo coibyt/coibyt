@@ -1,0 +1,213 @@
+[
+  {
+    "id": "aura-nail-kuwana",
+    "name": "Aura Nail",
+    "area": "kuwana",
+    "address": "〒511-0055 三重県桑名市東矢田町 10",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.auranail.com/",
+    "bookingUrl": "https://lin.ee/7W2U4Zj",
+    "bookingPlatform": "line",
+    "phone": "+81 594 22 4050",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ラメグラデーション",
+        "amount": 8500
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデーション",
+        "amount": 9500,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチネイル",
+        "amount": 9500,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリアジェル",
+        "amount": 7500
+      },
+      {
+        "service": "nail-salons",
+        "label": "シンプルジェルコース(シンプルアート2本込み)",
+        "amount": 8700
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーリング",
+        "amount": 1500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "超速乾カラーリング",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店オフ",
+        "amount": 3500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットジェル1カラー",
+        "amount": 8500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.auranail.com/",
+    "sourceUrls": [
+      "http://www.auranail.com/",
+      "https://www.auranail.com/",
+      "https://www.facebook.com/salonschoolauranail",
+      "https://www.instagram.com/auranail_"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.057358,
+    "lng": 136.684402,
+    "facebook": "https://www.facebook.com/salonschoolauranail",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "ingrown",
+        "lashes",
+        "bridal"
+      ],
+      "hours": "10:00-18:00",
+      "tax": "incl",
+      "card": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "radiensu-kuwana",
+    "name": "ラディエンス",
+    "area": "kuwana",
+    "address": "〒511-0811 三重県桑名市東方143-8",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nail-radiance.jp/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000281617/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 594 87 6443",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "爪の整形・ケア・ベースジェル・トップジェル含む",
+        "amount": 5762,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス・爪の整形・ケア・ベースジェル・トップジェル含む",
+        "amount": 6809,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店のジェルオフのみ",
+        "amount": 3143,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ジェルオフのみ",
+        "amount": 4191,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "甘皮ケア",
+        "amount": 2096,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "マニキュア",
+        "amount": 2096,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質除去",
+        "amount": 2096,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://nail-radiance.jp/",
+    "sourceUrls": [
+      "http://nail-radiance.jp/",
+      "https://nail-radiance.jp/",
+      "https://www.facebook.com/364011830346421"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.068703,
+    "lng": 136.682968,
+    "facebook": "https://www.facebook.com/364011830346421",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "wax",
+        "facial"
+      ],
+      "hours": "10:00-20:00",
+      "closed": "th",
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "riansoride-kuwana",
+    "name": "リアンソリデ",
+    "area": "kuwana",
+    "address": "〒511-0867 三重県桑名市ひだまりの丘2丁目",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://kuwanasi-yokkaichi-nailschool.com/",
+    "bookingUrl": "https://lin.ee/Zmrsmpb",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://kuwanasi-yokkaichi-nailschool.com/",
+      "https://kuwanasi-yokkaichi-nailschool.com/",
+      "https://www.facebook.com/%E4%B8%89%E9%87%8D-%E6%A1%91%E5%90%8D%E5%B8%82-%E3%83%AA%E3%82%A2%E3%83%B3%E3%82%BD%E3%83%AA%E3%83%87-129678897186548"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.047012,
+    "lng": 136.621231,
+    "facebook": "https://www.facebook.com/%E4%B8%89%E9%87%8D-%E6%A1%91%E5%90%8D%E5%B8%82-%E3%83%AA%E3%82%A2%E3%83%B3%E3%82%BD%E3%83%AA%E3%83%87-129678897186548",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown"
+      ]
+    }
+  }
+]

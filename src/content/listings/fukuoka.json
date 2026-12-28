@@ -1,0 +1,1469 @@
+[
+  {
+    "id": "bullion-nail-eye-fukuoka-chuo",
+    "name": "Bullion nail&eye",
+    "area": "fukuoka-chuo",
+    "address": "〒810-0051 福岡県福岡市中央区大濠公園2-35 The Apartment 710",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://bullion-ohori.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 92 724 6611",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Simple Gel シンプルジェル",
+        "amount": 7700
+      },
+      {
+        "service": "nail-salons",
+        "label": "Gel Nail ジェルネイル",
+        "amount": 11000
+      },
+      {
+        "service": "nail-salons",
+        "label": "Premium Gel プレミアムジェルコース",
+        "amount": 13200
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットジェル",
+        "amount": 8800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットジェルワンカラー",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットマニキュア",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットネイルケア",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "足裏角質ケア",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット巻き爪コース(両親指・ワンカラー込)",
+        "amount": 9900,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "巻き爪コース(クリアのみ)",
+        "amount": 6600,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://bullion-ohori.com/",
+    "sourceUrls": [
+      "https://bullion-ohori.com/",
+      "https://www.facebook.com/bullionnailandeye",
+      "https://www.instagram.com/bullion_eye"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.589138,
+    "lng": 130.376099,
+    "facebook": "https://www.facebook.com/bullionnailandeye",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "ingrown",
+        "lashes",
+        "brows",
+        "wax",
+        "men"
+      ],
+      "hours": "09:00-20:00",
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "lana-nail-fukuoka-chuo",
+    "name": "Lana Nail",
+    "area": "fukuoka-chuo",
+    "address": "〒810-0041 福岡県福岡市中央区大名2丁目4-38",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.lananail.jp/",
+    "bookingUrl": "https://line.me/R/ti/p/@032dgtpz?oat_content=url",
+    "bookingPlatform": "line",
+    "phone": "+81 70 4082 1608",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 7000
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 8500
+      },
+      {
+        "service": "nail-salons",
+        "label": "定額制シンプルコース",
+        "amount": 9700
+      },
+      {
+        "service": "nail-salons",
+        "label": "バーチャルフレンチ",
+        "amount": 10000
+      },
+      {
+        "service": "nail-salons",
+        "label": "定額制デザインコース",
+        "amount": 10700
+      },
+      {
+        "service": "nail-salons",
+        "label": "6本アート",
+        "amount": 11500
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルネイルやり放題",
+        "amount": 14000
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラースカルプ",
+        "amount": 11500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプやり放題",
+        "amount": 18000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットネイルやり放題",
+        "amount": 13000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフのみ(当サロン)",
+        "amount": 4000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフのみ(他店)",
+        "amount": 5000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプオフのみ(当サロン)",
+        "amount": 4700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプオフのみ(他店)",
+        "amount": 5700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "巻き爪ケア",
+        "amount": 10000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.lananail.jp/",
+    "sourceUrls": [
+      "https://www.lananail.jp/",
+      "https://www.facebook.com/103667372797858",
+      "https://www.instagram.com/lananail__yu"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.589123,
+    "lng": 130.392105,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "fillin",
+        "ingrown",
+        "kids"
+      ],
+      "hours": "10:00-18:30",
+      "closed": "irregular",
+      "card": true
+    }
+  },
+  {
+    "id": "liri-fukuoka-chuo",
+    "name": "LiRi",
+    "area": "fukuoka-chuo",
+    "address": "〒810-0021 福岡県福岡市中央区今泉1丁目9-6",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.liri-salon.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.liri-salon.com/",
+      "https://www.facebook.com/pages/Liri-naileyelash/471781949582462",
+      "https://www.instagram.com/lirinaileyelash"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.58527,
+    "lng": 130.40062,
+    "facebook": "https://www.facebook.com/pages/Liri-naileyelash/471781949582462",
+    "japan": {
+      "offers": [
+        "extensions",
+        "art",
+        "lashes"
+      ],
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-salon-bello-fukuoka-chuo",
+    "name": "Nail Salon Bello",
+    "area": "fukuoka-chuo",
+    "address": "〒810-0011 福岡県福岡市中央区1-8-8 Takasago",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailbello.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 92 791 1708",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://nailbello.com/",
+      "https://nailbello.com/",
+      "https://www.facebook.com/209862502725612",
+      "https://www.instagram.com/nail.bello"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.581142,
+    "lng": 130.406815,
+    "facebook": "https://www.facebook.com/209862502725612",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot"
+      ],
+      "card": true
+    }
+  },
+  {
+    "id": "nails-chaton-fukuoka-chuo",
+    "name": "Nail's Chaton",
+    "area": "fukuoka-chuo",
+    "address": "〒810-0021 福岡県福岡市中央区今泉1-18-35-202",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nails-chaton.jp/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000114454/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 92 577 4207",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリアジェル",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー",
+        "amount": 6380
+      },
+      {
+        "service": "nail-salons",
+        "label": "定額 A-Style",
+        "amount": 6930
+      },
+      {
+        "service": "nail-salons",
+        "label": "定額 B-Style",
+        "amount": 7700
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラージェル(ワンカラー)",
+        "amount": 6380
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーションジェル",
+        "amount": 7150
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリアベース",
+        "amount": 7700
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットジェル ※ワンカラー",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットナチュラルケア",
+        "amount": 6600,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットトータルケア",
+        "amount": 7480,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店フィルイン",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ジェルオフ",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルオフ※当店で付けたジェル",
+        "amount": 2530,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルオフ※他店で付けたジェル",
+        "amount": 3300,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "上記フットの場合、別途",
+        "amount": 1980,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "育爪コース",
+        "amount": 2530,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.nails-chaton.jp/",
+    "sourceUrls": [
+      "http://www.nails-chaton.jp/",
+      "https://www.nails-chaton.jp/",
+      "https://www.facebook.com/Nail.Chaton",
+      "https://www.instagram.com/nails_chaton"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.585796,
+    "lng": 130.397751,
+    "facebook": "https://www.facebook.com/Nail.Chaton",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "fillin",
+        "ingrown"
+      ],
+      "hours": "10:00-20:00",
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "nailbar-fukuoka-chuo",
+    "name": "NailBar 大丸福岡天神店",
+    "area": "fukuoka-chuo",
+    "address": "〒810-8717 福岡県福岡市中央区天神1丁目4-1 大丸福岡天神店 本館B1F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nailbar.co.jp",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 92 726 6080",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nailbar.co.jp"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.588745,
+    "lng": 130.401169,
+    "chain": "nailbar.co.jp",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "hair",
+        "facial",
+        "men",
+        "bridal"
+      ],
+      "hours": "10:00-19:00"
+    }
+  },
+  {
+    "id": "platinum-doll-fukuoka-chuo",
+    "name": "Platinum doll福岡警固店",
+    "area": "fukuoka-chuo",
+    "address": "〒810-0023 福岡県福岡市中央区警固1丁目6−56サウスガーデン305号",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://noism-hair.com/platinumdoll/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 92 401 0501",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://noism-hair.com/platinumdoll/",
+      "https://noism-hair.com/platinumdoll/",
+      "https://www.facebook.com/hairandmake.noism"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.584175,
+    "lng": 130.395523,
+    "chain": "noism-hair.com",
+    "japan": {
+      "offers": [
+        "extensions",
+        "lashes",
+        "brows",
+        "hair",
+        "men"
+      ],
+      "stations": [
+        [
+          "天神駅",
+          8
+        ]
+      ]
+    }
+  },
+  {
+    "id": "zero-nail-art-fukuoka-chuo",
+    "name": "ZERO-Nail Art",
+    "area": "fukuoka-chuo",
+    "address": "〒810-0014 福岡県福岡市中央区 Hirao 1-13-20 ニューライフ平尾 102",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.zeronailart.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.zeronailart.com/",
+      "https://www.facebook.com/623594324697540",
+      "https://www.instagram.com/macokwsk"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.577511,
+    "lng": 130.400864,
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "fillin"
+      ]
+    }
+  },
+  {
+    "id": "nail-salon-fukuoka-chuo-81107",
+    "name": "エリカローズネイル天神本店",
+    "area": "fukuoka-chuo",
+    "address": "〒810-0001 福岡県福岡市中央区天神2丁目4-5",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.erica-nail.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 92 714 7772",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.erica-nail.com/",
+      "https://www.erica-nail.com/",
+      "https://www.facebook.com/490871694299109",
+      "https://www.instagram.com/ERICAROSENAIL"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.58744,
+    "lng": 130.398331,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown"
+      ],
+      "closed": "irregular",
+      "reserve": true
+    }
+  },
+  {
+    "id": "doctor-nail-fukuoka-chuo",
+    "name": "ドクターネイル爪革命 福岡けやき通り店",
+    "area": "fukuoka-chuo",
+    "address": "〒814-0042 福岡県福岡市赤坂3丁目13−20 ファンファンビル 2F, 中央区",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.dr-nail-fukuoka.com/",
+    "bookingUrl": "https://lin.ee/2ItBvn5",
+    "bookingPlatform": "line",
+    "phone": "+81 92 738 5033",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "巻き爪 ケア 一ヶ所",
+        "amount": 8800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "タコ、魚の目ケア",
+        "amount": 6600,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "タコケア",
+        "amount": 4620,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "肥厚爪ケア",
+        "amount": 4950,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質ケア",
+        "amount": 4950,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットリフレ",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "香り選べるフットケア",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "トータルフットケア",
+        "amount": 14300,
+        "from": true,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.dr-nail-fukuoka.com/",
+    "sourceUrls": [
+      "https://www.dr-nail-fukuoka.com/",
+      "https://www.facebook.com/886130258125189"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.584003,
+    "lng": 130.388123,
+    "facebook": "https://www.facebook.com/886130258125189",
+    "japan": {
+      "offers": [
+        "gel",
+        "care",
+        "foot",
+        "ingrown"
+      ],
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "nail-apurozu-fukuoka-chuo",
+    "name": "ネイル アプローズ",
+    "area": "fukuoka-chuo",
+    "address": "〒810-0004 福岡県福岡市中央区渡辺通5丁目24-30",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/appnail/",
+    "bookingUrl": "https://nailbook.jp/salon/16342",
+    "bookingPlatform": "nailbook",
+    "phone": "+81 92 406 5240",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ameblo.jp/appnail",
+      "https://ameblo.jp/appnail/",
+      "https://www.facebook.com/431013097092622",
+      "https://www.instagram.com/etsukomiyazaki"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.58828,
+    "lng": 130.402298,
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "paragel",
+        "facial",
+        "bridal"
+      ],
+      "hours": "11:00-21:00"
+    }
+  },
+  {
+    "id": "hair-meikuaju-apeze-fukuoka-chuo",
+    "name": "ヘアメイクアージュ アペゼ",
+    "area": "fukuoka-chuo",
+    "address": "〒810-0041 福岡県福岡市中央区大名1丁目12−5",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.a-g-e.co.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 92 752 6767",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.a-g-e.co.jp/",
+      "https://www.facebook.com/242932675789246",
+      "https://www.instagram.com/hairmakeage__official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.588165,
+    "lng": 130.396133,
+    "facebook": "https://www.facebook.com/242932675789246",
+    "japan": {
+      "offers": [
+        "gel",
+        "paragel",
+        "lashes",
+        "hair"
+      ]
+    }
+  },
+  {
+    "id": "hair-nail-fukuoka-chuo",
+    "name": "ヘアー&ネイル樹",
+    "area": "fukuoka-chuo",
+    "address": "〒810-0004 福岡県福岡市中央区渡辺通2-9-16 1F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/hair-nail-su/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 92 733 6088",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ameblo.jp/hair-nail-su",
+      "https://ameblo.jp/hair-nail-su/"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.583839,
+    "lng": 130.40303,
+    "japan": {
+      "offers": [
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "men"
+      ]
+    }
+  },
+  {
+    "id": "riche-fukuoka-chuo",
+    "name": "リーチェ",
+    "area": "fukuoka-chuo",
+    "address": "〒810-0041 福岡県福岡市中央区大名1-2-37-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.riche-nail.com/",
+    "bookingUrl": "https://lin.ee/u1fgiow",
+    "bookingPlatform": "line",
+    "phone": "+81 92 210 2921",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "自爪に戻すオフ",
+        "amount": 3300,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "長さ出し(スカルプ、ジェル) 10本",
+        "amount": 5500,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質除去",
+        "amount": 2750,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質除去 (ジェルをする場合)",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.riche-nail.com/",
+    "sourceUrls": [
+      "http://www.riche-nail.com/",
+      "https://www.riche-nail.com/",
+      "https://www.facebook.com/287624041362377"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.585819,
+    "lng": 130.394257,
+    "facebook": "https://www.facebook.com/287624041362377",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "lashes",
+        "wax",
+        "facial"
+      ],
+      "reserve": true
+    }
+  },
+  {
+    "id": "studio-serendipiti-fukuoka-chuo",
+    "name": "爪修復スタジオ セレンディピティ",
+    "area": "fukuoka-chuo",
+    "address": "〒810-0041 福岡県福岡市中央区 Daimyo 2-4-38 チサンマンション天神III 808号",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.selendipity.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 80 3373 3370",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ジェルネイル シンプルコース",
+        "amount": 8000
+      },
+      {
+        "service": "nail-salons",
+        "label": "シンプルアートコース",
+        "amount": 9000
+      },
+      {
+        "service": "nail-salons",
+        "label": "アートコース",
+        "amount": 9500,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドケア",
+        "amount": 4500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドスパ",
+        "amount": 7500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドスパデラックス",
+        "amount": 9500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店以外で施術されたジェルネイルのオフ",
+        "amount": 5000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店で施術されたジェルネイルのオフ",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルネイルのオフのみ",
+        "amount": 5000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルポリッシュカラーリング",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケア、スパ、デラックスコースご予約の方は",
+        "amount": 1000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットケア",
+        "amount": 4500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットスパ",
+        "amount": 8500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットスパデラックス",
+        "amount": 9500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "爪修復(2回目以降)",
+        "amount": 3000,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質ケア",
+        "amount": 3000,
+        "from": true,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.selendipity.com/",
+    "sourceUrls": [
+      "http://www.selendipity.com/",
+      "https://www.selendipity.com/",
+      "https://www.facebook.com/CHIE.SELENDIPITY.NAILTHERAPY",
+      "https://www.instagram.com/chiekojima33"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.589104,
+    "lng": 130.39212,
+    "facebook": "https://www.facebook.com/CHIE.SELENDIPITY.NAILTHERAPY",
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "care",
+        "foot",
+        "ingrown"
+      ],
+      "hours": "10:00-20:00",
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "fastnail-fukuoka-hakata",
+    "name": "FASTNAIL",
+    "area": "fukuoka-hakata",
+    "address": "〒812-0012 福岡県福岡市博多区博多駅中央街9-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://fastnail.jp/salon/salon-8476/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "【定額】ライトコース",
+        "amount": 5170
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー/グラデーション",
+        "amount": 5990
+      },
+      {
+        "service": "nail-salons",
+        "label": "マグネットネイル(ワンカラー)",
+        "amount": 6540
+      },
+      {
+        "service": "nail-salons",
+        "label": "【定額】シンプルコース",
+        "amount": 6990
+      },
+      {
+        "service": "nail-salons",
+        "label": "【定額】スタンダードコース",
+        "amount": 7990
+      },
+      {
+        "service": "nail-salons",
+        "label": "【定額】アートコース",
+        "amount": 8990
+      },
+      {
+        "service": "nail-salons",
+        "label": "【ケアのみ】シャイナー仕上げ",
+        "amount": 1100,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://fastnail.jp/salon/salon-8476",
+    "sourceUrls": [
+      "http://fastnail.jp/salon/salon-8476",
+      "http://fastnail.jp/salon/salon-8476/",
+      "https://www.instagram.com/fastnail_official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.588852,
+    "lng": 130.419357,
+    "chain": "fastnail.jp",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "lashes",
+        "hair",
+        "men",
+        "bridal"
+      ],
+      "stations": [
+        [
+          "博多駅",
+          3
+        ]
+      ],
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "linob-fukuoka-hakata",
+    "name": "Lino'b",
+    "area": "fukuoka-hakata",
+    "address": "〒812-0013 福岡県福岡市博多区博多駅東Hakata-ku1丁目2-5-1003",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.linob25.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000620652/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 80 3996 6189",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.linob25.com/",
+      "https://www.instagram.com/25_lino.b"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.593102,
+    "lng": 130.421402,
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "paragel",
+        "wax"
+      ],
+      "stations": [
+        [
+          "博多駅",
+          5
+        ]
+      ],
+      "hours": "10:00-22:00",
+      "closed": "irregular",
+      "card": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-beauty-neon-fukuoka-hakata",
+    "name": "Nail&Beauty NEON",
+    "area": "fukuoka-hakata",
+    "address": "〒810-0041 福岡県福岡市博多区 Daimyo 1-1-4 605",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nail-neon.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 92 753 6689",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "【自爪】フレンチ(10本)",
+        "amount": 8000
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリア・ナチュラル(10本)",
+        "amount": 6000
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ(10本)",
+        "amount": 10000
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットネイル",
+        "amount": 3500,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルオフ(10本)",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプオフ(10本)",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【長さ出し】フレンチ(10本)",
+        "amount": 16000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ラメグラデorカラー フットバス・ファイリング・ジェル・甘皮処理",
+        "amount": 5000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーリング(10本)",
+        "amount": 1200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ファイリング(10本)",
+        "amount": 1000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス付き",
+        "amount": 2000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.nail-neon.com/",
+    "sourceUrls": [
+      "http://www.nail-neon.com/",
+      "https://www.nail-neon.com/",
+      "https://www.facebook.com/1434943220058146"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.586391,
+    "lng": 130.396973,
+    "facebook": "https://www.facebook.com/1434943220058146",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "lashes",
+        "wax",
+        "facial"
+      ],
+      "card": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "and-nail-fukuoka-hakata",
+    "name": "アンドネイル",
+    "area": "fukuoka-hakata",
+    "address": "〒812-0027 福岡県福岡市博多区下川端町8-7",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nail414.jp/",
+    "bookingUrl": "https://page.line.me/ftz3499s",
+    "bookingPlatform": "line",
+    "phone": "+81 92 260 9288",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "一般 ~の限定ジェルがこの",
+        "amount": 7000,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "05. 自由なアートジェルコース",
+        "amount": 7000,
+        "from": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nail414.jp/",
+    "sourceUrls": [
+      "https://www.nail414.jp/",
+      "https://www.facebook.com/441698699206101",
+      "https://www.instagram.com/andnailfukuoka"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.596188,
+    "lng": 130.406464,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "fillin",
+        "ingrown",
+        "lashes",
+        "bridal",
+        "kids"
+      ],
+      "stations": [
+        [
+          "中洲川端駅",
+          1
+        ]
+      ],
+      "hours": "10:00-20:00",
+      "closed": "su",
+      "card": true
+    }
+  },
+  {
+    "id": "blue-ribbon-fukuoka-minami",
+    "name": "BLUE RIBBON",
+    "area": "fukuoka-minami",
+    "address": "〒815-0033 福岡県福岡市南区大橋1-8-1 大橋中央ビル304",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://br-nail.net/",
+    "bookingUrl": "https://nailbook.jp/salon/15519/",
+    "bookingPlatform": "nailbook",
+    "phone": "+81 90 2961 3416",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 3000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラーorラメグラデーション (ハンド)",
+        "amount": 4000
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデーションorフレンチ",
+        "amount": 4700
+      },
+      {
+        "service": "nail-salons",
+        "label": "親指2本アート",
+        "amount": 5000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラーorラメグラデーション (フット)",
+        "amount": 4500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "簡単ケアのみ",
+        "amount": 2500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "徹底ケアのみ",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケア&カラーリング",
+        "amount": 3100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケア&アート2本",
+        "amount": 3450,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケア&デザイン",
+        "amount": 3000,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフのみ(シングル)",
+        "amount": 1500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://br-nail.net/",
+    "sourceUrls": [
+      "http://br-nail.net/",
+      "https://www.facebook.com/blueribbon.nail",
+      "https://www.instagram.com/nail.eye.blueribbon"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.558369,
+    "lng": 130.42717,
+    "facebook": "https://www.facebook.com/blueribbon.nail",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "paragel",
+        "lashes",
+        "brows",
+        "wax",
+        "hair",
+        "kids"
+      ],
+      "hours": "10:00-19:00",
+      "tax": "excl"
+    }
+  },
+  {
+    "id": "nail-salon-first-joy-fukuoka-sawara",
+    "name": "Nail Salon First Joy",
+    "area": "fukuoka-sawara",
+    "address": "〒811-1131 福岡県福岡市早良区西新5丁目6-30",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.firstjoy-nail.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 92 833 3110",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://firstjoy-nail.com/",
+      "https://www.firstjoy-nail.com/",
+      "https://www.facebook.com/Nail-Salon-FIRST-JOY-145505002308759"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.581985,
+    "lng": 130.356628,
+    "japan": {
+      "offers": [
+        "care"
+      ],
+      "hours": "11:00-20:00",
+      "closed": "irregular"
+    }
+  },
+  {
+    "id": "parsley-nail-care-fukuoka-sawara",
+    "name": "Parsley Nail&Care",
+    "area": "fukuoka-sawara",
+    "address": "〒814-0002 福岡県福岡市早良区西新1丁目 10-16フラワーストン西新 2F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.logatta.co.jp",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.logatta.co.jp"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.583729,
+    "lng": 130.360809,
+    "japan": {
+      "offers": [
+        "gel",
+        "care",
+        "ingrown"
+      ],
+      "stations": [
+        [
+          "西新駅",
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "sakuras-nail-fukuoka-sawara",
+    "name": "Sakura's Nail",
+    "area": "fukuoka-sawara",
+    "address": "〒814-0163 福岡県福岡市早良区千隈6丁目26-11-1 M&M一番館3F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.sakuras-nail.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000543585/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 92 716 1339",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.sakuras-nail.com/",
+      "https://www.sakuras-nail.com/",
+      "https://www.facebook.com/147779138673076"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.548637,
+    "lng": 130.345551,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin"
+      ],
+      "hours": "11:00-19:00"
+    }
+  },
+  {
+    "id": "nail-salon-buraun-fukuoka-sawara",
+    "name": "ネイルサロン ブラウン",
+    "area": "fukuoka-sawara",
+    "address": "〒814-0015 福岡県福岡市早良区室見5丁目10 (以降詳細はご予約確定時にお伝えいたします)",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailsalon-brown.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nailsalon-brown.com/",
+      "https://www.facebook.com/581030558431595",
+      "https://www.instagram.com/nailsalon.brown"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.581699,
+    "lng": 130.383286,
+    "facebook": "https://www.facebook.com/581030558431595",
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "care",
+        "ingrown",
+        "wax"
+      ],
+      "stations": [
+        [
+          "室見駅",
+          5
+        ]
+      ],
+      "hours": "09:00-19:00",
+      "closed": "irregular"
+    }
+  }
+]

@@ -1,0 +1,347 @@
+[
+  {
+    "id": "lapis-ashley-nagano",
+    "name": "Lapis Ashley本店",
+    "area": "nagano",
+    "address": "〒380-0822 長野県長野市南千歳町849-4エクセレントビル3階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://lapis.land/",
+    "bookingUrl": "https://line.me/R/ti/p/@fvf7797q",
+    "bookingPlatform": "line",
+    "phone": "+81 26 217 8777",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://lapis.land/",
+      "https://www.facebook.com/129666170512856",
+      "https://www.instagram.com/lapisashley_nagano"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 36.646336,
+    "lng": 138.188385,
+    "facebook": "https://www.facebook.com/129666170512856",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "lashes",
+        "brows",
+        "wax",
+        "facial",
+        "men",
+        "bridal"
+      ],
+      "hours": "10:00-21:00",
+      "parking": true
+    }
+  },
+  {
+    "id": "nail-and-eyelash-zen-nagano",
+    "name": "NAIL and EYELASH zen",
+    "area": "nagano",
+    "address": "〒380-0835 長野県長野市新田町1464 B2F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nail-and-eyelash-zen.com/",
+    "bookingUrl": "https://liff.line.me/1645278921-kWRPP32q/?accountId=802mvpsq",
+    "bookingPlatform": "line",
+    "phone": "+81 50 8885 4764",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "他店オフ",
+        "amount": 1500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプオフのみ",
+        "amount": 4500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店スカルプ付け替えオフ",
+        "amount": 2500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://nail-and-eyelash-zen.com/",
+    "sourceUrls": [
+      "https://nail-and-eyelash-zen.com/",
+      "https://www.facebook.com/101644229530459",
+      "https://www.instagram.com/zen.nagano_shiho"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 36.647926,
+    "lng": 138.187347,
+    "facebook": "https://www.facebook.com/101644229530459",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "lashes",
+        "brows",
+        "men"
+      ],
+      "hours": "10:00-18:00",
+      "closed": "mo",
+      "card": true,
+      "parking": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-studio-e-truth-nagano",
+    "name": "Nail Studio -e-,truth",
+    "area": "nagano",
+    "address": "〒380-0812 長野県長野市71-2 Sanaecho",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.nail-e-truth.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000513270/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 26 238 2236",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "男前ネイル",
+        "amount": 4950
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルケア&カラー",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルケア&コーティング",
+        "amount": 4620,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルケア&ハンドパック",
+        "amount": 4620,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルオフ&ネイルケア",
+        "amount": 7150,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "メンズケア",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "男前ハンド&フットセット",
+        "amount": 7150,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケアコース",
+        "amount": 6800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ペディキュアコース",
+        "amount": 6800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "LCNフットスパコース",
+        "amount": 10000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットジェル",
+        "amount": 8800,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ブライダル事前打ち合わせネイルケア",
+        "amount": 5940,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.nail-e-truth.com/",
+    "sourceUrls": [
+      "http://www.nail-e-truth.com/",
+      "https://www.facebook.com/nail.e.truth",
+      "https://www.instagram.com/nail_studio_e_truth_"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 36.64957,
+    "lng": 138.19725,
+    "facebook": "https://www.facebook.com/nail.e.truth",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "ingrown",
+        "men",
+        "bridal"
+      ],
+      "hours": "12:00-21:00",
+      "closed": "su"
+    }
+  },
+  {
+    "id": "one18eights-nagano",
+    "name": "ネイルサロンone18eights",
+    "area": "nagano",
+    "address": "〒380-0824 長野県長野市北石堂町1175-12山崎ビル1F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://one18eights.sakura.ne.jp/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000242307/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 26 219 2922",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "グラデーション (ハンド)",
+        "amount": 11940
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデーション (ハンド)",
+        "amount": 8570
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチネイル (ハンド)",
+        "amount": 9180
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス・キューティクルケア・角質ケア",
+        "amount": 6940,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット甘皮ケア",
+        "amount": 3980,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質ケア",
+        "amount": 3980,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットパラフィン",
+        "amount": 2040,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットマッサージ",
+        "amount": 2040,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション (フット)",
+        "amount": 9900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデーション (フット)",
+        "amount": 7550,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチネイル (フット)",
+        "amount": 8160,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ウォターケアセット",
+        "amount": 2960,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ウォターケア&ポリッシュ",
+        "amount": 3980,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "うるうるケア(パラフィンパック&ウォターケア)",
+        "amount": 4290,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドマッサージ(肘下)",
+        "amount": 2040,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットケア&ポリッシュセット",
+        "amount": 7650,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://one18eights.sakura.ne.jp/",
+    "sourceUrls": [
+      "http://one18eights.sakura.ne.jp/",
+      "https://one18eights.sakura.ne.jp/",
+      "https://www.facebook.com/oneeights.nailsalon",
+      "https://www.instagram.com/one18eights_nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 36.609879,
+    "lng": 138.193909,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "lashes"
+      ],
+      "closed": "th"
+    }
+  }
+]

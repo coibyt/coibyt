@@ -2,8 +2,8 @@ import { COUNTRIES } from "@/lib/countries";
 import { currentZoneName } from "@/lib/same-timezone";
 
 /** The countries VaraaAi's salon map covers, and the city it opens on in each. */
-export type MapCountry = "FI" | "VN" | "DE" | "PL" | "CZ" | "GB" | "AU" | "TH";
-export const MAP_START: Record<MapCountry, string> = { FI: "fi", VN: "vn", DE: "berlin", PL: "warszawa", CZ: "praha", GB: "london", AU: "au-sydney", TH: "bangkok" };
+export type MapCountry = "FI" | "VN" | "DE" | "PL" | "CZ" | "GB" | "AU" | "TH" | "JP";
+export const MAP_START: Record<MapCountry, string> = { FI: "fi", VN: "vn", DE: "berlin", PL: "warszawa", CZ: "praha", GB: "london", AU: "au-sydney", TH: "bangkok", JP: "tokyo" };
 
 // Neighbours of Finland: the Finnish map is nearer to them than the German one.
 // Poland is nearer to these than Germany.
@@ -22,7 +22,7 @@ const NORDIC = new Set(["SE", "NO", "DK", "IS", "EE", "LV", "LT", "AX"]);
  * or unknown, the page language decides; null when even that says nothing. */
 export function mapCountryFor(country: string | null | undefined, locale?: string): MapCountry | null {
   const c = country?.toUpperCase();
-  if (c === "FI" || c === "VN" || c === "DE" || c === "PL" || c === "CZ" || c === "GB" || c === "AU" || c === "TH") return c;
+  if (c === "FI" || c === "VN" || c === "DE" || c === "PL" || c === "CZ" || c === "GB" || c === "AU" || c === "TH" || c === "JP") return c;
   if (c && NORDIC.has(c)) return "FI";
   if (c && NEAR_PL.has(c)) return "PL";
   if (c && NEAR_CZ.has(c)) return "CZ";
@@ -32,7 +32,7 @@ export function mapCountryFor(country: string | null | undefined, locale?: strin
   if (tz?.startsWith("Europe/")) return "DE";
   if (tz?.startsWith("Asia/")) return "VN";
   if (tz?.startsWith("Pacific/")) return "AU";
-  return locale === "vi" ? "VN" : locale === "fi" ? "FI" : locale === "de" ? "DE" : locale === "pl" ? "PL" : locale === "cs" ? "CZ" : locale === "th" ? "TH" : null;
+  return locale === "vi" ? "VN" : locale === "fi" ? "FI" : locale === "de" ? "DE" : locale === "pl" ? "PL" : locale === "cs" ? "CZ" : locale === "th" ? "TH" : locale === "ja" ? "JP" : null;
 }
 
 /** In the browser: the visitor's country from its time zone, for when the

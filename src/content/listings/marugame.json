@@ -1,0 +1,132 @@
+[
+  {
+    "id": "cotton-nail-marugame",
+    "name": "Cotton nail marugame",
+    "area": "marugame",
+    "address": "〒763-0012 香川県丸亀市土居町2-2-33",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://marugamestaff.blog.shinobi.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 877 85 8032",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://marugamestaff.blog.shinobi.jp/",
+      "https://www.facebook.com/212190859128226"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.287712,
+    "lng": 133.809677,
+    "facebook": "https://www.facebook.com/212190859128226",
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "care",
+        "foot"
+      ],
+      "hours": "10:00-18:00",
+      "reserve": true
+    }
+  },
+  {
+    "id": "wish-vivant-marugame",
+    "name": "WISH&Vivant",
+    "area": "marugame",
+    "address": "〒763-0093 香川県丸亀市郡家町3150番地1G-PLAZA1F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.wish-vivant.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000168805/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 877 24 6003",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.wish-vivant.com/",
+      "https://www.wish-vivant.com/",
+      "https://www.facebook.com/185617304892153"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.260487,
+    "lng": 133.807358,
+    "facebook": "https://www.facebook.com/185617304892153",
+    "japan": {
+      "offers": [
+        "gel",
+        "foot",
+        "ingrown",
+        "wax",
+        "facial",
+        "men",
+        "bridal"
+      ],
+      "hours": "11:00-20:00",
+      "card": true
+    }
+  },
+  {
+    "id": "nail-salon-ramp-marugame",
+    "name": "nail salon Ramp",
+    "area": "marugame",
+    "address": "〒763-0084 香川県丸亀市甲1381-20 Iinocho Higashifuta",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nail-salon-ramp.webnode.jp/",
+    "bookingUrl": "https://nailbook.jp/nail-salon/10512/",
+    "bookingPlatform": "nailbook",
+    "phone": "+81 877 22 0612",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ハンドケアコース",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ソフトジェル除去",
+        "amount": 2500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェル除去",
+        "amount": 3500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプ除去",
+        "amount": 4500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://nail-salon-ramp.webnode.jp/",
+    "sourceUrls": [
+      "https://nail-salon-ramp.webnode.jp/",
+      "https://www.facebook.com/106890475516303"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.275978,
+    "lng": 133.832153,
+    "facebook": "https://www.facebook.com/106890475516303",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "kids"
+      ],
+      "card": true
+    }
+  }
+]

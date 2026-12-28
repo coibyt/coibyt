@@ -1,0 +1,558 @@
+[
+  {
+    "id": "nail-salon-tiari-hiroshima-aki",
+    "name": "ネイルサロン ティアリー",
+    "area": "hiroshima-aki",
+    "address": "〒739-0321 広島県広島市安芸区中野東1丁目11-31",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://tiary-nail.info/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000348999/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 82 892 4808",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ハンドジェル 定額",
+        "amount": 5000,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "持ち込み4本アート 両手合わせて4本アート(その他はワンカラー)",
+        "amount": 7900
+      },
+      {
+        "service": "nail-salons",
+        "label": "持ち込み6本アート 両手合わせて6本アート(その他はワンカラー)",
+        "amount": 8900
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドケア 整爪→甘皮処理→爪磨き→ハンドマッサージ",
+        "amount": 4000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットケア 整爪→甘皮処理→爪磨き",
+        "amount": 4500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "自店付替えオフ 1ヶ月以上のご来店(10本)",
+        "amount": 1000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンド自店オフのみ 整爪・爪磨き込み",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット自店オフのみ 整爪・爪磨き込み",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンド他店オフのみ 整爪・爪磨き込み",
+        "amount": 4000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット他店オフのみ 整爪・爪磨き込み",
+        "amount": 4000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.tiary-nail.info/",
+    "sourceUrls": [
+      "http://www.tiary-nail.info/",
+      "https://tiary-nail.info/",
+      "https://www.facebook.com/nailsalon.Tiary",
+      "https://www.instagram.com/total_beauty_salon_tiary"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.38702,
+    "lng": 132.562149,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "lashes",
+        "brows",
+        "bridal",
+        "kids"
+      ],
+      "stations": [
+        [
+          "安芸中野駅",
+          7
+        ]
+      ],
+      "hours": "09:00-19:00",
+      "parking": true
+    }
+  },
+  {
+    "id": "nail-salon-hiroshima-asaminami-89df9",
+    "name": "Nail Salon B",
+    "area": "hiroshima-asaminami",
+    "address": "〒731-0103 広島県広島市安佐南区緑井1丁目10-5, ロジュマン・N緑井203",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailsalon-b.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000483659/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 80 9792 1080",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nailsalon-b.com/"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.464836,
+    "lng": 132.477173,
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "foot",
+        "fillin"
+      ],
+      "hours": "10:00-20:00",
+      "closed": "irregular"
+    }
+  },
+  {
+    "id": "suncure-hiroshima-minami",
+    "name": "ネイルサロン suncure",
+    "area": "hiroshima-minami",
+    "address": "〒734-0000 広島県広島市南区宇品東3-4-34宇品天然温泉ほの湯内",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailsalonmore-suncure.jimdofree.com/",
+    "bookingUrl": "https://lin.ee/vwRjIS3",
+    "bookingPlatform": "line",
+    "phone": "+81 90 7508 0268",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nailsalonmore-suncure.jimdofree.com/",
+      "https://www.facebook.com/suncure.nailsalon",
+      "https://www.instagram.com/nailsalon_suncure"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.365307,
+    "lng": 132.474228,
+    "facebook": "https://www.facebook.com/suncure.nailsalon",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "lashes",
+        "wax",
+        "men"
+      ],
+      "hours": "10:00-17:00",
+      "closed": "irregular"
+    }
+  },
+  {
+    "id": "lato-eyelash-and-nail-art-studio-hiroshima-naka",
+    "name": "Lato Eyelash and Nail Art Studio",
+    "area": "hiroshima-naka",
+    "address": "〒730-0037 広島県広島市中区 Nakamachi 1-2 並木第2ビル 2F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.lato-hiroshima.com/",
+    "bookingUrl": "https://lin.ee/CRDXji8",
+    "bookingPlatform": "line",
+    "phone": "+81 82 249 8166",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.lato-hiroshima.com/",
+      "https://www.facebook.com/189933591162269",
+      "https://www.instagram.com/lato.hiroshima"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.390518,
+    "lng": 132.460938,
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "paragel",
+        "fillin",
+        "lashes",
+        "brows",
+        "men"
+      ]
+    }
+  },
+  {
+    "id": "nonburikku-hiroshima-naka",
+    "name": "ノンブリック",
+    "area": "hiroshima-naka",
+    "address": "〒730-0029 広島県広島市中区三川町5-7",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nomblic.com/",
+    "bookingUrl": "https://line.me/ti/p/%40ptw7516t",
+    "bookingPlatform": "line",
+    "phone": "+81 82 545 2236",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ジェルフレンチ(10本)",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルグラデーション(10本)",
+        "amount": 4500
+      },
+      {
+        "service": "nail-salons",
+        "label": "ナチュラル / クリア(10本)",
+        "amount": 8000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケア",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドマッサージ",
+        "amount": 1000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットマッサージ",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリア(自爪コーティング)",
+        "amount": 4500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチスカルプ(10本)",
+        "amount": 13000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ベイビーブーマー(長さ出し)",
+        "amount": 13000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "メンズケア",
+        "amount": 3500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルオフ(10本)",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルオフ(10本)【ジェル付替】",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "足裏角質ケアのみ",
+        "amount": 4000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "足裏角質ケア(ジェルネイルセット)",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットケア(フットバス付き)",
+        "amount": 3500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "トラブルフットケア",
+        "amount": 5000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.nomblic.com/",
+    "sourceUrls": [
+      "http://www.nomblic.com/",
+      "https://nomblic.com/",
+      "https://www.facebook.com/nomblic"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.389877,
+    "lng": 132.461212,
+    "facebook": "https://www.facebook.com/nomblic",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "facial",
+        "men",
+        "bridal"
+      ],
+      "hours": "11:00-20:00",
+      "closed": "tu",
+      "tax": "excl"
+    }
+  },
+  {
+    "id": "nail-salon-nakka-hiroshima-nishi",
+    "name": "ネイルサロン ナッカ",
+    "area": "hiroshima-nishi",
+    "address": "〒733-0821 広島県広島市西区庚午北2丁目11-11",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://fukazumehiroshima.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 90 9062 4351",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://fukazumehiroshima.com/",
+      "https://www.facebook.com/1036751589528342",
+      "https://www.instagram.com/nakka.39"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.39064,
+    "lng": 132.420013,
+    "facebook": "https://www.facebook.com/1036751589528342",
+    "japan": {
+      "offers": [
+        "gel",
+        "care",
+        "foot",
+        "ingrown",
+        "men"
+      ],
+      "stations": [
+        [
+          "東高須駅",
+          2
+        ],
+        [
+          "高須駅",
+          4
+        ]
+      ],
+      "hours": "09:00-16:00"
+    }
+  },
+  {
+    "id": "nail-salon-puromunado-hiroshima-nishi",
+    "name": "ネイルサロンプロムナード",
+    "area": "hiroshima-nishi",
+    "address": "〒733-0834 広島県広島市西区草津新町2丁目8-4",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://repronail.jp/salon_list/1256/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 80 8244 7089",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://repronail.jp/salon_list/1256/",
+      "https://www.facebook.com/214539272029418",
+      "https://www.instagram.com/repronail_hiroshima_promnade"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.374928,
+    "lng": 132.394623,
+    "facebook": "https://www.facebook.com/214539272029418",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "foot",
+        "ingrown",
+        "men"
+      ],
+      "hours": "09:00-19:30"
+    }
+  },
+  {
+    "id": "riamu-hiroshima-nishi",
+    "name": "リアム",
+    "area": "hiroshima-nishi",
+    "address": "〒733-0003 広島県広島市西区三篠町3丁目20-2",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://reiam-nails.com/",
+    "bookingUrl": "https://lin.ee/3fl38Jjjb",
+    "bookingPlatform": "line",
+    "phone": "+81 50 5374 9156",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "至福のスパ付•定額ジェルネイル",
+        "amount": 11550,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "至福のスパ付•ジェルクリア /10本",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "至福のスパ付•ジェルカラー /10本",
+        "amount": 9900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "至福のスパ付•ジェルグラデ /10本",
+        "amount": 9900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "至福のスパ付•ジェルフレンチ /10本",
+        "amount": 9900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ジェルオフ /10本",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ジェルオフ /10本",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルオフコース",
+        "amount": 6050,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ジェルオフのみ /10本",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ジェルオフのみ /10本",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スペシャルネイルケアコース",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スタンダードネイルケアコース",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "本格足裏角質処理",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "爪の整え /10本",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "甘皮ケア /10本",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "爪磨き /10本",
+        "amount": 1100,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://reiam-nails.com/",
+    "sourceUrls": [
+      "http://reiam-nails.com/",
+      "https://reiam-nails.com/",
+      "https://www.facebook.com/457162617799513",
+      "https://www.instagram.com/reiam_nails"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.414436,
+    "lng": 132.455338,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "ingrown",
+        "bridal"
+      ],
+      "hours": "10:00-18:00",
+      "closed": "mo,tu",
+      "parking": true
+    }
+  }
+]

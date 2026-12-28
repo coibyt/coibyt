@@ -1,0 +1,761 @@
+[
+  {
+    "id": "hair-and-nail-space-rizm-kawasaki-asao",
+    "name": "Hair and Nail Space Rizm",
+    "area": "kawasaki-asao",
+    "address": "〒215-0004 神奈川県川崎市麻生区万福寺1丁目12-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.rizm.info/",
+    "bookingUrl": "https://line.me/ti/p/%40nqp8393u",
+    "bookingPlatform": "line",
+    "phone": "+81 44 969 2056",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "マニキュア",
+        "amount": 6600,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケアブリーチ",
+        "amount": 12100,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフのみ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス(角質除去のみ)",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプ、ハードジェル",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ソークオフジェル 他店",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ソークオフジェル",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "付替オフジェル付替 他店",
+        "amount": 1100,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.rizm.info/",
+    "sourceUrls": [
+      "http://www.rizm.info/",
+      "https://www.facebook.com/156349111171146"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.605415,
+    "lng": 139.505981,
+    "facebook": "https://www.facebook.com/156349111171146",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "hair"
+      ]
+    }
+  },
+  {
+    "id": "hanohanorainbow-kawasaki-asao",
+    "name": "HanoHanoRainbow",
+    "area": "kawasaki-asao",
+    "address": "〒215-0004 神奈川県川崎市麻生区万福寺2丁目5-10",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://hanohanorainbow.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "LEDジェルネイル HAND",
+        "amount": 4500
+      },
+      {
+        "service": "nail-salons",
+        "label": "セルフネイル",
+        "amount": 4500
+      },
+      {
+        "service": "nail-salons",
+        "label": "LEDジェルネイル",
+        "amount": 4000,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "LEDジェルネイル FOOT",
+        "amount": 7000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドネイルケア",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットネイルケア",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフ",
+        "amount": 1000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "自店オフのみ",
+        "amount": 2500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://hanohanorainbow.com/",
+    "sourceUrls": [
+      "http://hanohanorainbow.com/",
+      "https://www.facebook.com/hanohanorainbow.jp"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.605476,
+    "lng": 139.510696,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot"
+      ],
+      "stations": [
+        [
+          "新百合ヶ丘駅",
+          4
+        ]
+      ],
+      "hours": "10:00-22:00",
+      "tax": "incl",
+      "card": true
+    }
+  },
+  {
+    "id": "nail-salon-kawasaki-asao-cb4b8",
+    "name": "Nail8",
+    "area": "kawasaki-asao",
+    "address": "〒215-0004 神奈川県川崎市麻生区万福寺1-8-1 横山ビル203",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://nail8.info/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000372221/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 44 543 8880",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ジェルネイル 〜 ハンド・フット共通",
+        "amount": 8980,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "足裏時短ケア ・足裏集中",
+        "amount": 6980,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "巻き爪補正 〜 状態によりご案内",
+        "amount": 5500,
+        "from": true,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://nail8.info/",
+    "sourceUrls": [
+      "http://nail8.info/",
+      "https://www.facebook.com/645617092270252"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.603138,
+    "lng": 139.504532,
+    "facebook": "https://www.facebook.com/645617092270252",
+    "japan": {
+      "offers": [
+        "gel",
+        "foot",
+        "ingrown"
+      ],
+      "stations": [
+        [
+          "新百合ヶ丘駅",
+          4
+        ]
+      ],
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-mana-kawasaki-asao",
+    "name": "ネイルマーナ 新百合ヶ丘",
+    "area": "kawasaki-asao",
+    "address": "〒215-0021 神奈川県川崎市麻生区上麻生1-10-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailmarna.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000271139/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 44 953 0774",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nailmarna.com/",
+      "https://www.facebook.com/nailmarna",
+      "https://www.instagram.com/nailmarna"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.599957,
+    "lng": 139.508698,
+    "facebook": "https://www.facebook.com/nailmarna",
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "fillin"
+      ],
+      "stations": [
+        [
+          "新百合ヶ丘駅",
+          6
+        ]
+      ],
+      "hours": "10:00-18:00",
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-station-kawasaki-kawasaki",
+    "name": "Nail Station アトレ川崎店",
+    "area": "kawasaki-kawasaki",
+    "address": "〒210-0007 神奈川県川崎市川崎区駅前本町26-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailstation.jp/salon/atre-kawasaki",
+    "bookingUrl": "https://lin.ee/X9hVq5O",
+    "bookingPlatform": "line",
+    "phone": "+81 44 223 1434",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://nailstation.jp/salon/atre-kawasaki/",
+      "https://nailstation.jp/salon/atre-kawasaki",
+      "https://www.instagram.com/nailstation_official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.530983,
+    "lng": 139.697632,
+    "chain": "nailstation.jp",
+    "japan": {
+      "offers": [
+        "gel",
+        "care",
+        "foot",
+        "paragel",
+        "men"
+      ],
+      "hours": "10:00-21:00",
+      "card": true
+    }
+  },
+  {
+    "id": "doctor-nail-kawasaki-kawasaki",
+    "name": "ドクターネイル爪革命",
+    "area": "kawasaki-kawasaki",
+    "address": "〒210-0003 神奈川県川崎市川崎区堀之内町12-6",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://dr-nail.jp/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000459741/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 44 211 7083",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://dr-nail.jp/",
+      "https://dr-nail.jp/",
+      "https://www.facebook.com/drnail.kakumei",
+      "https://www.instagram.com/drnail_honten"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.533306,
+    "lng": 139.706772,
+    "facebook": "https://www.facebook.com/drnail.kakumei",
+    "chain": "dr-nail.jp",
+    "japan": {
+      "offers": [
+        "care",
+        "foot",
+        "ingrown",
+        "wax",
+        "hair"
+      ],
+      "hours": "09:00-18:00",
+      "parking": true
+    }
+  },
+  {
+    "id": "doctor-nail-kawasaki-kawasaki-d1d74",
+    "name": "ドクターネイル爪革命 川崎駅前店",
+    "area": "kawasaki-kawasaki",
+    "address": "〒210-0006 神奈川県川崎市川崎区砂子2-6-2三恵ビル9F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://dr-nail.jp/salon/kawasaki/ekimae",
+    "bookingUrl": "https://airrsv.net/dr-nail-iwate/calendar",
+    "bookingPlatform": "airreserve",
+    "phone": "+81 44 223 7638",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://dr-nail.jp/salon/kawasaki/ekimae",
+      "https://www.facebook.com/101304924702055"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.530869,
+    "lng": 139.703323,
+    "chain": "dr-nail.jp",
+    "japan": {
+      "offers": [
+        "care",
+        "foot",
+        "ingrown",
+        "wax",
+        "hair"
+      ],
+      "parking": true
+    }
+  },
+  {
+    "id": "nail-salon-kawasaki-kawasaki-dd7e0",
+    "name": "青山ネイル",
+    "area": "kawasaki-kawasaki",
+    "address": "〒210-0007 神奈川県川崎市川崎区駅前本町26-2-4002",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://aoyama-nail.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 44 742 6622",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.aoyama-nail.com",
+      "https://aoyama-nail.com/",
+      "https://www.instagram.com/aoyama_nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.529877,
+    "lng": 139.697357,
+    "chain": "aoyama-nail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "care",
+        "foot",
+        "paragel"
+      ],
+      "hours": "10:00-21:00",
+      "card": true
+    }
+  },
+  {
+    "id": "nail-salon-supa-nail-raraterasu-kawasaki-nakahara",
+    "name": "ネイルサロン スパネイル ららテラス武蔵小杉",
+    "area": "kawasaki-nakahara",
+    "address": "〒211-0004 神奈川県川崎市中原区新丸子東3丁目1302",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nailquick.co.jp/salon/kanagawa/kawasaki/s-musashikosugi/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 44 750 9003",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "フットジェル定額コース",
+        "amount": 11000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットポリッシュジェル定額コース",
+        "amount": 9900,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nailquick.co.jp/salon/spanail_kosugi.html",
+    "sourceUrls": [
+      "https://www.nailquick.co.jp/salon/spanail_kosugi.html",
+      "https://www.nailquick.co.jp/salon/kanagawa/kawasaki/s-musashikosugi/",
+      "https://www.facebook.com/NailQuick"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.575821,
+    "lng": 139.662231,
+    "facebook": "https://www.facebook.com/NailQuick",
+    "chain": "nailquick.co.jp",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "men",
+        "bridal"
+      ],
+      "tax": "incl",
+      "card": true
+    }
+  },
+  {
+    "id": "akala88-kawasaki-takatsu",
+    "name": "Akala88",
+    "area": "kawasaki-takatsu",
+    "address": "〒213-0033 神奈川県川崎市高津区下作延3丁目11-15",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://akala88-nail.com/",
+    "bookingUrl": "https://line.me/R/ti/p/@718eiirt",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー",
+        "amount": 11000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルケア",
+        "amount": 3500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ジェルオフ",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店様ジェルオフ",
+        "amount": 3000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://akala88-nail.com/",
+    "sourceUrls": [
+      "https://akala88-nail.com/",
+      "https://www.facebook.com/1048181945052962",
+      "https://www.instagram.com/akala88.nailsalon"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.593704,
+    "lng": 139.600937,
+    "facebook": "https://www.facebook.com/1048181945052962",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown"
+      ],
+      "stations": [
+        [
+          "梶が谷駅",
+          7
+        ]
+      ],
+      "hours": "09:00-22:00",
+      "closed": "irregular",
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "e-komo-mai-kawasaki-takatsu",
+    "name": "e komo mai",
+    "area": "kawasaki-takatsu",
+    "address": "〒213-0001 神奈川県川崎市高津区溝口1丁目21-16",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nail-ekomomai.com/",
+    "bookingUrl": "https://lin.ee/AIUfWZ6",
+    "bookingPlatform": "line",
+    "phone": "+81 44 833 4676",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 6600
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリア、ナチュラル",
+        "amount": 8800
+      },
+      {
+        "service": "nail-salons",
+        "label": "ファイリング・甘皮処理・ミニマッサージ・保湿",
+        "amount": 3850,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ファイリング・甘皮処理・ルビッシュ照射・ミニマッサージ・保湿",
+        "amount": 7150,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ファイリング・甘皮処理・スクラブマッサージ・カラーリング・保湿",
+        "amount": 9900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス・ファイリング・甘皮処理・保湿",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス・ファイリング・甘皮処理・カラーリング・保湿",
+        "amount": 6600,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス・ファイリング・甘皮処理・角質処理・マッサージ・保湿",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチネイル",
+        "amount": 2200,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ファイリング・甘皮処理・保湿",
+        "amount": 3850,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ファイリング・甘皮処理・バッフィング・マッサージ・保湿",
+        "amount": 6710,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーリング",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.nail-ekomomai.com/",
+    "sourceUrls": [
+      "http://www.nail-ekomomai.com/",
+      "https://www.nail-ekomomai.com/",
+      "https://www.facebook.com/ネイルサロンe-komo-mai-218687811534296",
+      "https://www.instagram.com/ekomomai_nailsalon"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.599777,
+    "lng": 139.614838,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "ingrown",
+        "men",
+        "bridal",
+        "kids"
+      ],
+      "hours": "10:00-20:00",
+      "closed": "mo"
+    }
+  },
+  {
+    "id": "hearty-nail-kawasaki-takatsu",
+    "name": "hearty-nail 溝の口店",
+    "area": "kawasaki-takatsu",
+    "address": "〒213-0001 神奈川県川崎市高津区溝口1丁目13-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.hearty-nail.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 44 814 0030",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "フレンチ・マーブル",
+        "amount": 2000,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットジェルカラー",
+        "amount": 9000,
+        "from": true,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.hearty-nail.com",
+    "sourceUrls": [
+      "http://www.hearty-nail.com",
+      "https://www.hearty-nail.com/",
+      "https://www.facebook.com/nailsalonheartynail",
+      "https://www.instagram.com/heartynail27"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.599873,
+    "lng": 139.613174,
+    "chain": "hearty-nail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "ingrown",
+        "lashes"
+      ],
+      "hours": "10:30-21:00",
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "madder18-kawasaki-takatsu",
+    "name": "madder18",
+    "area": "kawasaki-takatsu",
+    "address": "〒213-0012 神奈川県川崎市高津区 Sakado 1-1-23 ハーモニーテラス坂戸 105",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://madder18.com/",
+    "bookingUrl": "https://lin.ee/niXDY1b",
+    "bookingPlatform": "line",
+    "phone": "+81 70 9038 4537",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://madder18.com/",
+      "https://www.facebook.com/585057824694049",
+      "https://www.instagram.com/madder18_nailsalon"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.599457,
+    "lng": 139.61763,
+    "facebook": "https://www.facebook.com/585057824694049",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "care",
+        "ingrown"
+      ]
+    }
+  },
+  {
+    "id": "rana-kawasaki-takatsu",
+    "name": "手と足の爪ケア専門サロン -Rana- ラナ",
+    "area": "kawasaki-takatsu",
+    "address": "〒213-0033 神奈川県川崎市高津区下作延6-29-22",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://rananailsalon.com/",
+    "bookingUrl": "https://lin.ee/RBEFpu3S",
+    "bookingPlatform": "line",
+    "phone": "+81 80 3590 3008",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://rananailsalon.com/",
+      "https://www.facebook.com/106645100983459"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.608829,
+    "lng": 139.595978,
+    "japan": {
+      "offers": [
+        "gel",
+        "care",
+        "foot",
+        "paragel",
+        "ingrown"
+      ],
+      "hours": "09:00-20:00"
+    }
+  }
+]

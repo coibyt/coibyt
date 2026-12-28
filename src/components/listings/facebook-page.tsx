@@ -11,7 +11,7 @@ const S = {
   en: { show: "Show the salon's Facebook page", note: "Loads from Facebook, which may use cookies." },
   fi: { show: "Näytä salongin Facebook-sivu", note: "Sisältö ladataan Facebookista, joka voi käyttää evästeitä." },
   de: { show: "Facebook-Seite des Salons anzeigen", note: "Der Inhalt wird von Facebook geladen, das Cookies verwenden kann." },
-  pl: { show: "Pokaż stronę salonu na Facebooku", note: "Treść wczytuje się z Facebooka, który może używać plików cookie." }, cs: { show: "Zobrazit facebookovou stránku salonu", note: "Obsah se načítá z Facebooku, který může používat cookies." }, th: { show: "ดูเพจ Facebook ของร้าน", note: "เนื้อหาโหลดจาก Facebook ซึ่งอาจใช้คุกกี้" },
+  pl: { show: "Pokaż stronę salonu na Facebooku", note: "Treść wczytuje się z Facebooka, który może używać plików cookie." }, cs: { show: "Zobrazit facebookovou stránku salonu", note: "Obsah se načítá z Facebooku, který může používat cookies." }, th: { show: "ดูเพจ Facebook ของร้าน", note: "เนื้อหาโหลดจาก Facebook ซึ่งอาจใช้คุกกี้" }, ja: { show: "サロンのFacebookページを表示", note: "内容はFacebookから読み込まれ、Cookieが使用される場合があります。" },
   fr: { show: "Afficher la page Facebook du salon", note: "Le contenu vient de Facebook, qui peut utiliser des cookies." },
 } as const;
 const SITE = {
@@ -19,7 +19,7 @@ const SITE = {
   en: { show: "Show the salon's website", note: "Loads from the salon's website, which may use cookies." },
   fi: { show: "Näytä salongin verkkosivut", note: "Sisältö ladataan salongin verkkosivuilta, jotka voivat käyttää evästeitä." },
   de: { show: "Website des Salons anzeigen", note: "Der Inhalt wird von der Website des Salons geladen, die Cookies verwenden kann." },
-  pl: { show: "Pokaż stronę internetową salonu", note: "Treść wczytuje się ze strony salonu, która może używać plików cookie." }, cs: { show: "Zobrazit web salonu", note: "Obsah se načítá z webu salonu, který může používat cookies." }, th: { show: "ดูเว็บไซต์ของร้าน", note: "เนื้อหาโหลดจากเว็บไซต์ของร้าน ซึ่งอาจใช้คุกกี้" },
+  pl: { show: "Pokaż stronę internetową salonu", note: "Treść wczytuje się ze strony salonu, która może używać plików cookie." }, cs: { show: "Zobrazit web salonu", note: "Obsah se načítá z webu salonu, který může používat cookies." }, th: { show: "ดูเว็บไซต์ของร้าน", note: "เนื้อหาโหลดจากเว็บไซต์ของร้าน ซึ่งอาจใช้คุกกี้" }, ja: { show: "サロンの公式サイトを表示", note: "内容はサロンのサイトから読み込まれ、Cookieが使用される場合があります。" },
   fr: { show: "Afficher le site du salon", note: "Le contenu vient du site du salon, qui peut utiliser des cookies." },
 } as const;
 
@@ -44,7 +44,7 @@ const SHOP: typeof FOOD = {
   cs: { show: "Zobrazit facebookovou stránku obchodu", loading: "Načítání stránky obchodu…" },
 };
 
-const LOADING = { vi: "Đang tải trang của tiệm…", en: "Loading the salon's page…", fi: "Ladataan salongin sivua…", de: "Seite des Salons wird geladen…", pl: "Wczytywanie strony salonu…", cs: "Načítání stránky salonu…", th: "กำลังโหลดเพจของร้าน…", fr: "Chargement de la page du salon…" } as const;
+const LOADING = { vi: "Đang tải trang của tiệm…", en: "Loading the salon's page…", fi: "Ladataan salongin sivua…", de: "Seite des Salons wird geladen…", pl: "Wczytywanie strony salonu…", cs: "Načítání stránky salonu…", th: "กำลังโหลดเพจของร้าน…", ja: "サロンのページを読み込んでいます…", fr: "Chargement de la page du salon…" } as const;
 
 export function FacebookPage({ id, name, href, compact, headerOnly, embed, lang }: { id: string; name: string; href: string; compact?: boolean; headerOnly?: boolean; embed?: { app: "tiktok" | "instagram" | "website"; src: string }; lang: keyof typeof S }) {
   const box = useRef<HTMLDivElement>(null);
@@ -72,7 +72,7 @@ export function FacebookPage({ id, name, href, compact, headerOnly, embed, lang 
     width: String(width),
     height: String(height),
     adapt_container_width: "true",
-    locale: lang === "vi" ? "vi_VN" : lang === "fi" ? "fi_FI" : lang === "de" ? "de_DE" : lang === "pl" ? "pl_PL" : lang === "cs" ? "cs_CZ" : lang === "th" ? "th_TH" : "en_US",
+    locale: lang === "vi" ? "vi_VN" : lang === "fi" ? "fi_FI" : lang === "de" ? "de_DE" : lang === "pl" ? "pl_PL" : lang === "cs" ? "cs_CZ" : lang === "th" ? "th_TH" : lang === "ja" ? "ja_JP" : "en_US",
   });
 
   const site = embed?.app === "website";

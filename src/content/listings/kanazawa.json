@@ -1,0 +1,166 @@
+[
+  {
+    "id": "hair-nail-style-kanazawa",
+    "name": "Hair & Nail style",
+    "area": "kanazawa",
+    "address": "〒920-0344 石川県金沢市畝田東2-110",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://hair-nail-style.shopinfo.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 80 8696 3955",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://hair-nail-style.shopinfo.jp/",
+      "https://www.facebook.com/197123403957187"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 36.55835,
+    "lng": 136.659607,
+    "facebook": "https://www.facebook.com/197123403957187",
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "care",
+        "foot",
+        "hair",
+        "men"
+      ]
+    }
+  },
+  {
+    "id": "stella45-kanazawa",
+    "name": "Stella45",
+    "area": "kanazawa",
+    "address": "〒920-0997 石川県金沢市竪町107-3 Circum Bldg 4F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://stella45.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000350075/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 76 299 7024",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://stella45.com/",
+      "https://www.facebook.com/1425807244403748",
+      "https://www.instagram.com/stella45_nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 36.558292,
+    "lng": 136.65477,
+    "facebook": "https://www.facebook.com/1425807244403748",
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "men",
+        "bridal"
+      ],
+      "hours": "09:00-19:00",
+      "card": true
+    }
+  },
+  {
+    "id": "varoque-nailsalon-kanazawa",
+    "name": "Varoque nailsalon バロックネイル",
+    "area": "kanazawa",
+    "address": "〒920-0064 石川県金沢市南新保町ロ-21-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://varoquenail.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000448910/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 76 225 8459",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデ",
+        "amount": 8250
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ(カラーベース)",
+        "amount": 9350
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルオフのみ",
+        "amount": 3300,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットオフのみ",
+        "amount": 3850,
+        "from": true,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://varoquenail.com/",
+    "sourceUrls": [
+      "https://varoquenail.com/",
+      "https://www.instagram.com/varoquenail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 36.598133,
+    "lng": 136.637695,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin"
+      ],
+      "hours": "09:30-19:30",
+      "closed": "su",
+      "tax": "incl",
+      "card": true,
+      "parking": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-salon-kanazawa-28d93",
+    "name": "ロザベラ金沢店",
+    "area": "kanazawa",
+    "address": "〒920-0999 石川県金沢市柿木畠4-12",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://rb-web.com/nail/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 76 262 7855",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://rb-web.com/nail",
+      "http://rb-web.com/nail/",
+      "https://www.facebook.com/121611624622142"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 36.560936,
+    "lng": 136.655319,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "facial",
+        "men"
+      ]
+    }
+  }
+]

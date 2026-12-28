@@ -117,6 +117,20 @@ const TEXT = {
     failed: "ส่งไม่สำเร็จ กรุณาลองใหม่ภายหลัง",
     thanks: "ขอบคุณ เราจะตรวจสอบร้านนี้",
   },
+  ja: {
+    ask: "このサロンは閉店していますか?お知らせください",
+    title: "このサロンは閉店しましたか?",
+    body: "このサロンがもう営業していないことを確認できますか?削除する前に、こちらでも確認します。",
+    add: "写真を追加(任意)",
+    hint: "例:店舗の外観、入口の閉店のお知らせ",
+    remove: "写真を削除",
+    cancel: "いいえ、戻る",
+    confirm: "はい、送信する",
+    sending: "送信しています…",
+    badPhoto: "この写真を開けませんでした。別の写真をお試しください。",
+    failed: "送信できませんでした。しばらくしてからもう一度お試しください。",
+    thanks: "ありがとうございます。このサロンを確認します。",
+  },
 } as const;
 
 /** What changes for a restaurant ("food:<id>"). */
@@ -142,7 +156,7 @@ const SHOP_TEXT: typeof FOOD_TEXT = {
 
 /** Asks the visitor to confirm, with an optional photo. A report hides nothing
  * by itself: it goes to /admin/listing-reports. */
-export function ReportClosed({ id, name, lang }: { id: string; name: string; lang: "vi" | "en" | "fi" | "de" | "pl" | "cs" | "th" | "fr" }) {
+export function ReportClosed({ id, name, lang }: { id: string; name: string; lang: "vi" | "en" | "fi" | "de" | "pl" | "cs" | "th" | "ja" | "fr" }) {
   const t = { ...TEXT[lang], ...(id.startsWith("food:") ? FOOD_TEXT[lang] : /^(shop|flea|import):/.test(id) ? SHOP_TEXT[lang] : {}) };
   const dialog = useRef<HTMLDialogElement>(null);
   const [photo, setPhoto] = useState<{ blob: Blob; url: string } | null>(null);

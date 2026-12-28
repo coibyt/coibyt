@@ -1,0 +1,578 @@
+[
+  {
+    "id": "jouir-nail-eye-chiba-chuo",
+    "name": "Jouir nail&eye 西千葉店",
+    "area": "chiba-chuo",
+    "address": "〒260-0044 千葉県千葉市中央区 Matsunami 2-10-1 ベンド西千葉 1階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.jouir-forbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 43 307 5442",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.jouir-forbeauty.com/",
+      "https://www.facebook.com/110530747524796",
+      "https://www.instagram.com/jouir_forbeauty"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.619953,
+    "lng": 140.106689,
+    "facebook": "https://www.facebook.com/110530747524796",
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "foot",
+        "paragel",
+        "lashes",
+        "brows",
+        "hair"
+      ]
+    }
+  },
+  {
+    "id": "sarusa-gureisu-chiba-chuo",
+    "name": "サルサ グレイス",
+    "area": "chiba-chuo",
+    "address": "〒260-0015 千葉県千葉市中央区富士見2丁目8-14",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.ext-salsa.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ラメグラ・ワンカラー",
+        "amount": 8250
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラグラ・フレンチ",
+        "amount": 9900
+      },
+      {
+        "service": "nail-salons",
+        "label": "ソフトジェル 【自他店】オフ付け替え10本",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットジェル【自他店】オフ付け替え10本",
+        "amount": 1650,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプ【自他店】オフ付け替え10本",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ソフトジェル 【自店】オフのみ",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットジェル 【自店】オフのみ10本",
+        "amount": 4950,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプ 【自店】オフのみ10本",
+        "amount": 6600,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットジェルコース",
+        "amount": 9350,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ベーススカルプ(クリア)",
+        "amount": 8250,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーラメグラデーション",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチスカルプ",
+        "amount": 16500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーションスカルプ",
+        "amount": 9900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラースカルプ",
+        "amount": 11000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドケアコース各種",
+        "amount": 3850,
+        "from": true,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.ext-salsa.com/",
+    "sourceUrls": [
+      "http://www.ext-salsa.com/",
+      "https://www.ext-salsa.com/",
+      "https://www.facebook.com/207877719709140"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.610111,
+    "lng": 140.11824,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "lashes"
+      ],
+      "stations": [
+        [
+          "千葉駅",
+          5
+        ]
+      ],
+      "hours": "11:00-20:00",
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "nail-quick-oashisu-chiba-chuo",
+    "name": "ネイルクイックオアシス ペリエ千葉店",
+    "area": "chiba-chuo",
+    "address": "〒260-0031 千葉県千葉市中央区新千葉1丁目1-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nailquick.co.jp/salon/chiba/chibashi/q-chiba/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 43 441 8110",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "フットジェル定額コース",
+        "amount": 11000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットポリッシュジェル定額コース",
+        "amount": 9900,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nailquick.co.jp/salon/chiba/chibashi/q-chiba/",
+    "sourceUrls": [
+      "https://www.nailquick.co.jp/salon/chiba/chibashi/q-chiba/",
+      "https://www.facebook.com/NailQuick"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.612396,
+    "lng": 140.114609,
+    "facebook": "https://www.facebook.com/NailQuick",
+    "chain": "nailquick.co.jp",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "men",
+        "bridal"
+      ],
+      "tax": "incl",
+      "card": true
+    }
+  },
+  {
+    "id": "nail-creas-chiba-hanamigawa",
+    "name": "Nail Creas",
+    "area": "chiba-hanamigawa",
+    "address": "〒262-0033 千葉県千葉市花見川区幕張本郷1丁目11-24",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailcreas.amebaownd.com/",
+    "bookingUrl": "https://lin.ee/hZW06j9",
+    "bookingPlatform": "line",
+    "phone": "+81 80 6785 8457",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "10本お好みアートコース ✨",
+        "amount": 8800
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー",
+        "amount": 6800
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション",
+        "amount": 6800
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 7000
+      },
+      {
+        "service": "nail-salons",
+        "label": "持ち込みアート",
+        "amount": 8800
+      },
+      {
+        "service": "nail-salons",
+        "label": "自店オフのみ",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店オフのみ",
+        "amount": 3800,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://nailcreas.amebaownd.com/",
+    "sourceUrls": [
+      "https://nailcreas.amebaownd.com/",
+      "https://www.facebook.com/507665719335738"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.67239,
+    "lng": 140.03978,
+    "facebook": "https://www.facebook.com/507665719335738",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "wax"
+      ],
+      "reserve": true
+    }
+  },
+  {
+    "id": "mirth-nail-eyelash-chiba-inage",
+    "name": "Mirth nail&eyelash 稲毛店",
+    "area": "chiba-inage",
+    "address": "〒263-0043 千葉県千葉市稲毛区小仲台6-1-4北澤ビル2階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://mirth-nail.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 43 239 5889",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ラメグラデーション",
+        "amount": 6600
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー・カラーグラデーション",
+        "amount": 6600
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 7700
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー・ラメグラデーション",
+        "amount": 7000
+      },
+      {
+        "service": "nail-salons",
+        "label": "親指のみアート",
+        "amount": 8000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ミラーorオーロラ",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "長さ出し10本",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプ付替オフ",
+        "amount": 1500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "再来ジェル付替オフ(他店)",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "自店ジェルオフ",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ジェルオフ",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "自店スカルプオフ",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店スカルプオフ",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "自店フットジェルオフ",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店フットジェルオフ",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "エクステオフのみ【自店】",
+        "amount": 1600,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://mirth-nail.com/",
+    "sourceUrls": [
+      "https://mirth-nail.com/",
+      "https://www.facebook.com/411884505332087",
+      "https://www.instagram.com/mirth_nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.638374,
+    "lng": 140.092896,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "lashes",
+        "brows"
+      ],
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "nice-nail-chiba-inage",
+    "name": "ジェルネイル専門店 NICE NAIL 稲毛駅前店",
+    "area": "chiba-inage",
+    "address": "〒263-0043 千葉県千葉市稲毛区小仲台6丁目2-7, 富士ビル3階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nice-nail.com/salonlp/kanto/inage/",
+    "bookingUrl": "https://page.line.me/462nigaw",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "うるつやオーロラネイル",
+        "amount": 5200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ソフトジェルネイルオフ",
+        "amount": 3990,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ソフトジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "長さ出し・2~10本",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nice-nail.com/salonlp/kanto/inage/",
+    "sourceUrls": [
+      "https://www.nice-nail.com/salonlp/kanto/inage/",
+      "https://www.instagram.com/nicenail_official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.638409,
+    "lng": 140.092697,
+    "chain": "nice-nail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "paragel",
+        "fillin",
+        "men"
+      ],
+      "hours": "10:00-19:00",
+      "tax": "incl",
+      "card": true
+    }
+  },
+  {
+    "id": "ely-nail-art-chiba-wakaba",
+    "name": "Ely nail&art",
+    "area": "chiba-wakaba",
+    "address": "〒284-0043 千葉県千葉市若葉区四街道市めいわ2-1-1 MEGAドン・キホーテ 2F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ely.amebaownd.com/",
+    "bookingUrl": "https://lin.ee/1xpmzxz",
+    "bookingPlatform": "line",
+    "phone": "+81 80 9555 6390",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー /シンプルデザイン",
+        "amount": 4000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ラメグラデーション",
+        "amount": 3500
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー /ラメグラデーション",
+        "amount": 5000
+      },
+      {
+        "service": "nail-salons",
+        "label": "マグネット/フレンチ/グラデーション",
+        "amount": 6000
+      },
+      {
+        "service": "nail-salons",
+        "label": "自店オフのみ",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店オフのみ",
+        "amount": 4000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット かかと角質ケア",
+        "amount": 4000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://ely.amebaownd.com/",
+    "sourceUrls": [
+      "https://ely.amebaownd.com/",
+      "https://www.facebook.com/187961037735944",
+      "https://www.instagram.com/nailstudio_ely"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.662964,
+    "lng": 140.160294,
+    "facebook": "https://www.facebook.com/187961037735944",
+    "japan": {
+      "offers": [
+        "extensions",
+        "art",
+        "foot"
+      ],
+      "stations": [
+        [
+          "四街道駅",
+          15
+        ]
+      ]
+    }
+  }
+]

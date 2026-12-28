@@ -1,0 +1,492 @@
+[
+  {
+    "id": "ami-by-amelie-tachikawa",
+    "name": "AMI by Amelie",
+    "area": "tachikawa",
+    "address": "〒190-0022 東京都立川市錦町2-1-35",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.fraisier.co.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 42 507 2688",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "one color nail",
+        "amount": 8800
+      },
+      {
+        "service": "nail-salons",
+        "label": "powder one color nail",
+        "amount": 9900
+      },
+      {
+        "service": "nail-salons",
+        "label": "bridal nail",
+        "amount": 13200
+      },
+      {
+        "service": "nail-salons",
+        "label": "アート両手2本まで(ドライケア込)",
+        "amount": 9680,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "アート両手3~10本まで(ドライケア込)",
+        "amount": 11000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "アート両足2本まで(ドライケア込)",
+        "amount": 10780,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "アート両足3~10本まで(ドライケア込)",
+        "amount": 12100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "foot one color nail",
+        "amount": 8800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "foot powder one color nail",
+        "amount": 9900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットジェルネイルと併用のみ予約可能",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルネイル付替えオフ(当店)",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルネイル付替えオフ(他店)",
+        "amount": 1650,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイル付替えオフ(当店)",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイル付替えオフ(他店)",
+        "amount": 3850,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.fraisier.co.jp/",
+    "sourceUrls": [
+      "http://www.fraisier.co.jp/",
+      "https://www.fraisier.co.jp/",
+      "https://www.facebook.com/fraisiergroup",
+      "https://www.instagram.com/__belle.journee__"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.695957,
+    "lng": 139.415039,
+    "chain": "fraisier.co.jp",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "fillin",
+        "lashes",
+        "brows",
+        "men",
+        "bridal"
+      ],
+      "hours": "09:00-18:00",
+      "closed": "irregular"
+    }
+  },
+  {
+    "id": "nail-salon-epice-tachikawa",
+    "name": "Nail Salon Epice(エピス)",
+    "area": "tachikawa",
+    "address": "〒190-0023 東京都立川市柴崎町2-17-6 正盛堂ビル205",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://nail-epice.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 428 43 0306",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://nail-epice.com/",
+      "https://www.facebook.com/418569404851591",
+      "https://www.instagram.com/yokosnails"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.703388,
+    "lng": 139.445831,
+    "japan": {
+      "offers": [
+        "gel",
+        "care",
+        "foot",
+        "ingrown",
+        "kids"
+      ],
+      "hours": "10:00-19:00",
+      "closed": "irregular",
+      "card": true,
+      "parking": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "shiny-nail-tachikawa",
+    "name": "Shiny Nail",
+    "area": "tachikawa",
+    "address": "〒190-0011 東京都立川市高松町3丁目21-6 RegisTachikawa 高松町802",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://shiny-nail.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 70 8505 7998",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "定額A(シンプル)コース",
+        "amount": 11000
+      },
+      {
+        "service": "nail-salons",
+        "label": "定額B(トレンド)コース",
+        "amount": 12100
+      },
+      {
+        "service": "nail-salons",
+        "label": "定額C(ゴージャス)コース",
+        "amount": 13200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ミラー・マグネット ワンカラー定額Bトレンドワンカラーコース",
+        "amount": 12100
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット【足裏つるふわケアコース】オーダーメイド角質除去",
+        "amount": 10450,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "美爪育成指先ケアコース ワンカラー",
+        "amount": 9900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "美爪育成指先ケアコース グラデーションクリアベース",
+        "amount": 9900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "美爪育成指先ケアコース フレンチクリアベース",
+        "amount": 11000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店付け替えオフ(フィルイン)",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店2回目以降付け替えオフ(アセトンオフ)",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "足裏つるふわケアコースオーダーメイド角質除去・60",
+        "amount": 10450,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://shiny-nail.com/",
+    "sourceUrls": [
+      "https://shiny-nail.com/",
+      "https://www.facebook.com/101811671547328",
+      "https://www.instagram.com/shiny_nail_care_tachikawa"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.704288,
+    "lng": 139.41806,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "ingrown",
+        "lashes",
+        "facial",
+        "kids"
+      ],
+      "stations": [
+        [
+          "立川駅",
+          7
+        ]
+      ],
+      "hours": "10:00-22:00",
+      "closed": "mo,th",
+      "tax": "incl",
+      "card": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "amerikan-beauty-aizu-tachikawa",
+    "name": "アメリカン・ビューティーアイズ",
+    "area": "tachikawa",
+    "address": "〒190-0023 東京都立川市柴崎町3丁目5-8 名取ビル 201",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nailgarden.jp/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000035227/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 42 529 9399",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "定額ジェルネイルコース",
+        "amount": 7700,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フィルイン(S)~2mm",
+        "amount": 11000
+      },
+      {
+        "service": "nail-salons",
+        "label": "フィルイン(M)~8mm",
+        "amount": 12100
+      },
+      {
+        "service": "nail-salons",
+        "label": "フィルイン(L)~12mm",
+        "amount": 13200
+      },
+      {
+        "service": "nail-salons",
+        "label": "フィルイン(LL)15mm",
+        "amount": 14300
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルフレンチ 10本",
+        "amount": 4950
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルケア",
+        "amount": 3850,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプ(S)~2mm",
+        "amount": 9900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプ(M)~9mm",
+        "amount": 12100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプ(L)~12mm",
+        "amount": 13200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプ(LL)~15mm",
+        "amount": 16500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルオフ 10本",
+        "amount": 1980,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "FOOTジェルオフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルジェル1カラー ハードコート込",
+        "amount": 6600,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "FOOTジェル1カラー",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スキニーフレンチ 10本 カラー",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.nailgarden.jp/",
+    "sourceUrls": [
+      "http://www.nailgarden.jp/",
+      "https://www.nailgarden.jp/",
+      "https://www.facebook.com/224088364391486"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.696411,
+    "lng": 139.414017,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "lashes",
+        "men"
+      ],
+      "hours": "11:00-18:00",
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "nice-nail-tachikawa",
+    "name": "ジェルネイル専門店 NICE NAIL 立川南口店",
+    "area": "tachikawa",
+    "address": "〒190-0023 東京都立川市柴崎町2丁目1-6 エルタワ-タチ4階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nice-nail.com/salonlp/kanto/tachikawa/",
+    "bookingUrl": "https://page.line.me/462nigaw",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "うるつやオーロラネイル",
+        "amount": 5200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ソフトジェルネイルオフ",
+        "amount": 3990,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ソフトジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "長さ出し・2~10本",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nice-nail.com/salonlp/kanto/tachikawa/",
+    "sourceUrls": [
+      "https://www.nice-nail.com/salonlp/kanto/tachikawa/",
+      "https://www.instagram.com/nicenail_official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.697628,
+    "lng": 139.411453,
+    "chain": "nice-nail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "paragel",
+        "fillin",
+        "men"
+      ],
+      "stations": [
+        [
+          "立川駅",
+          3
+        ]
+      ],
+      "hours": "10:00-19:00",
+      "tax": "incl",
+      "card": true
+    }
+  }
+]

@@ -1,0 +1,205 @@
+[
+  {
+    "id": "sugar-nails-asahikawa",
+    "name": "Sugar Nails",
+    "area": "asahikawa",
+    "address": "〒070-0032 北海道旭川市2 Jodori, 8-144-2 2条通りビル 2F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nail-sugar.com/",
+    "bookingUrl": "https://lin.ee/MkmIIMT",
+    "bookingPlatform": "line",
+    "phone": "+81 70 2008 0694",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nail-sugar.com/",
+      "https://www.facebook.com/116674403102095",
+      "https://www.instagram.com/nailsugar.asahikawa"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 43.765942,
+    "lng": 142.360611,
+    "facebook": "https://www.facebook.com/116674403102095",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "ingrown",
+        "bridal",
+        "kids"
+      ],
+      "hours": "10:00-18:00",
+      "closed": "irregular",
+      "reserve": true
+    }
+  },
+  {
+    "id": "dekoguresu-asahikawa",
+    "name": "デコグレース",
+    "area": "asahikawa",
+    "address": "〒079-8418 北海道旭川市永山8条5丁目アメニティプラザ1F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://carino-grace.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000125388/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 166 47 6178",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 9900
+      },
+      {
+        "service": "nail-salons",
+        "label": "[定額メニュー] 両手に2本のアート",
+        "amount": 7700
+      },
+      {
+        "service": "nail-salons",
+        "label": "[定額メニュー] 両手に4本のアート",
+        "amount": 8800
+      },
+      {
+        "service": "nail-salons",
+        "label": "[定額メニュー] フルアートまたは付け放題",
+        "amount": 13200
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 12600
+      },
+      {
+        "service": "nail-salons",
+        "label": "アートつけ放題",
+        "amount": 6600
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルケア",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドマッサージ",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケア&カラー",
+        "amount": 6600,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットケア",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットマッサージ",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質除去",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケア付フットジェル",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチスカルプチャー",
+        "amount": 16500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "デザインスカルプチャー",
+        "amount": 16500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "除去(ケア付き当店)",
+        "amount": 3300,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://carino-grace.com/",
+    "sourceUrls": [
+      "http://carino-grace.com/",
+      "https://carino-grace.com/",
+      "https://www.facebook.com/nailsaloncarino.decograce",
+      "https://www.instagram.com/nail_carino"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 43.786034,
+    "lng": 142.410583,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "brows",
+        "wax",
+        "bridal"
+      ],
+      "closed": "we",
+      "parking": true
+    }
+  },
+  {
+    "id": "nail-salon-sumisu-asahikawa",
+    "name": "ネイルサロンスミス",
+    "area": "asahikawa",
+    "address": "〒078-8211 北海道旭川市1条通り19丁目537番1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://smith-nail.com/",
+    "bookingUrl": "https://line.me/ti/p/FZFHu-lKHc",
+    "bookingPlatform": "line",
+    "phone": "+81 166 34 0770",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://smith-nail.com/",
+      "https://www.facebook.com/212702478862086",
+      "https://www.instagram.com/issei.smith"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 43.760712,
+    "lng": 142.377075,
+    "facebook": "https://www.facebook.com/212702478862086",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions"
+      ],
+      "hours": "09:00-20:00",
+      "closed": "mo",
+      "parking": true
+    }
+  }
+]

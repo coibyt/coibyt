@@ -1,0 +1,108 @@
+[
+  {
+    "id": "ciel-nail-studio-koga",
+    "name": "Ciel nail studio 古賀店",
+    "area": "koga",
+    "address": "〒811-3114 福岡県古賀市舞の里3丁目15-5",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.sara-group.jp/salon/koga/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "0120-510-221",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.sara-group.jp/salon/koga/",
+      "https://www.facebook.com/sarabeautylifestyle",
+      "https://www.instagram.com/sara21official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.745701,
+    "lng": 130.488174,
+    "facebook": "https://www.facebook.com/sarabeautylifestyle",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "lashes",
+        "brows",
+        "hair",
+        "kids"
+      ],
+      "hours": "09:00-19:00",
+      "closed": "mo"
+    }
+  },
+  {
+    "id": "nail-house-one-koga",
+    "name": "Nail house one",
+    "area": "koga",
+    "address": "〒306-0233 茨城県​茨城県古河市西牛谷755-4",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://koga-nail.wixsite.com/nailhouse-one",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 80 5492 9412",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://koga-nail.wixsite.com/nailhouse-one",
+      "https://www.facebook.com/nailhouse.one",
+      "https://www.instagram.com/nail.house.one"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 36.199589,
+    "lng": 139.741104,
+    "japan": {
+      "offers": [
+        "gel",
+        "care",
+        "foot"
+      ],
+      "hours": "09:00-18:00",
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-salon-rikka-koga",
+    "name": "深爪矯正・美人爪育成専門ネイルサロン リッカ",
+    "area": "koga",
+    "address": "〒306-0234 茨城県古河市上辺見1124-1 サン・ロードD101",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://fukatsume-care.com/nailsalonrikka",
+    "bookingUrl": "https://lin.ee/QCwqKSo",
+    "bookingPlatform": "line",
+    "phone": "+81 280 32 1402",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://fukatsume-care.com/nailsalonrikka",
+      "https://www.facebook.com/275483702568055"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 36.186562,
+    "lng": 139.735199,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "foot",
+        "ingrown"
+      ],
+      "hours": "10:00-20:00",
+      "closed": "we,th",
+      "card": true,
+      "parking": true
+    }
+  }
+]

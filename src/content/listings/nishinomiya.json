@@ -1,0 +1,647 @@
+[
+  {
+    "id": "hair-nail-code-nishinomiya",
+    "name": "Hair & Nail Code",
+    "area": "nishinomiya",
+    "address": "〒662-0822 兵庫県西宮市松籟荘11-27",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://codehair.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 50 3699 5010",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ソフトジェル コース",
+        "amount": 7900
+      },
+      {
+        "service": "nail-salons",
+        "label": "エクステのオフ",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "お爪周りのケア、かかとケア",
+        "amount": 3500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://codehair.jp/",
+    "sourceUrls": [
+      "http://codehair.jp/",
+      "https://www.facebook.com/304358229740811"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.766262,
+    "lng": 135.359238,
+    "facebook": "https://www.facebook.com/304358229740811",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "hair",
+        "men",
+        "kids"
+      ],
+      "stations": [
+        [
+          "甲東園駅",
+          2
+        ]
+      ],
+      "card": true
+    }
+  },
+  {
+    "id": "link-nail-salon-nishinomiya",
+    "name": "Link Nail Salon",
+    "area": "nishinomiya",
+    "address": "〒662-0835 兵庫県西宮市平木町8‐24",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.link-nail.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 79 881 5385",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.link-nail.com/",
+      "https://www.facebook.com/100462296051436",
+      "https://www.instagram.com/link.1206"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.746342,
+    "lng": 135.351624,
+    "facebook": "https://www.facebook.com/100462296051436",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "facial",
+        "men"
+      ],
+      "hours": "09:30-17:30",
+      "reserve": true
+    }
+  },
+  {
+    "id": "private-nailsalon-selas-nishinomiya",
+    "name": "Private nailsalon Selas",
+    "area": "nishinomiya",
+    "address": "〒663-8215 兵庫県西宮市410 3-10 Imazumizunamicho",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nail-selas.amebaownd.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 80 8707 0464",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー",
+        "amount": 8800
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション",
+        "amount": 9900
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 9900
+      },
+      {
+        "service": "nail-salons",
+        "label": "定額デザインコース",
+        "amount": 12100
+      },
+      {
+        "service": "nail-salons",
+        "label": "究極の美爪バーチャル⭐︎グラデーションorフレンチネイルコース",
+        "amount": 13200
+      },
+      {
+        "service": "nail-salons",
+        "label": "お任せジェルネイルVIPコース",
+        "amount": 16500
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドケアコース",
+        "amount": 3850,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "マニキュアコース",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "爪磨き",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットジェル ワンカラー",
+        "amount": 10000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットジェル 定額コース",
+        "amount": 11000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット角質ケアオプション",
+        "amount": 1000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットケアコース",
+        "amount": 6600,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットマニキュアコース",
+        "amount": 8250,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ジェルオフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店様ソフトジェルオフ 2回目以降、付け替え時",
+        "amount": 3300,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://nail-selas.amebaownd.com/",
+    "sourceUrls": [
+      "https://nail-selas.amebaownd.com/",
+      "https://www.facebook.com/110547298707332"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.730164,
+    "lng": 135.35202,
+    "facebook": "https://www.facebook.com/110547298707332",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "facial"
+      ],
+      "hours": "09:00-17:00",
+      "tax": "incl",
+      "reserve": true
+    }
+  },
+  {
+    "id": "welina-nishinomiya",
+    "name": "Welina (ウェリナ)",
+    "area": "nishinomiya",
+    "address": "〒663-8113 兵庫県西宮市甲子園口3-18-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.welina-nail.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 79 881 5318",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリアジェル(爪の保護にも)",
+        "amount": 7150
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション(爪先に向かってだんだん濃く)",
+        "amount": 7700
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ(爪先にデザイン)",
+        "amount": 8800
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドジェル(デザイン未定)",
+        "amount": 7150,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットジェル(デザイン未定)",
+        "amount": 8800,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルケア(爪、指先のお手入れ)",
+        "amount": 4950,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルカラー(マニキュア・ネイルケア込)",
+        "amount": 6050,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルケア(足爪のお手入れ)",
+        "amount": 6050,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.welina-nail.com/",
+    "sourceUrls": [
+      "https://www.welina-nail.com/",
+      "https://www.facebook.com/welina.athlete"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.736568,
+    "lng": 135.37146,
+    "facebook": "https://www.facebook.com/welina.athlete",
+    "japan": {
+      "offers": [
+        "gel",
+        "care",
+        "foot",
+        "paragel",
+        "ingrown"
+      ],
+      "tax": "incl",
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-salon-tal-nishinomiya",
+    "name": "nail salon Tal",
+    "area": "nishinomiya",
+    "address": "〒663-8245 兵庫県西宮市津門呉羽町1-3 井上ビル302",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailsalon-tal.com/",
+    "bookingUrl": "https://line.me/R/ti/p/@lth7480w",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ハンド【デザインAコース】自店オフ込み",
+        "amount": 4500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンド【デザインBコース】自店オフ込み",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンド【当店オフのみ】",
+        "amount": 1500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店オフ【ハードジェル・アクリル】",
+        "amount": 1000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット【ワンカラー】自店オフ込み",
+        "amount": 4500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット【デザインAコース】自店オフ込み",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット【デザインBコース】自店オフ込み",
+        "amount": 7000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットケア 【ネイルケア、足裏角質オフ】",
+        "amount": 1800,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://nailsalon-tal.com/",
+    "sourceUrls": [
+      "https://nailsalon-tal.com/",
+      "https://www.instagram.com/nailsalon_tal"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.73167,
+    "lng": 135.351913,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "facial",
+        "kids"
+      ],
+      "hours": "08:30-18:00",
+      "closed": "irregular",
+      "reserve": true
+    }
+  },
+  {
+    "id": "nonche-nishinomiya",
+    "name": "nonche (ノンチェ)",
+    "area": "nishinomiya",
+    "address": "〒663-8204 兵庫県西宮市高松町1−12",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nonche.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 79 864 6600",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ワンカラーorグラデーション",
+        "amount": 8250
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 8800
+      },
+      {
+        "service": "nail-salons",
+        "label": "アート2本以上",
+        "amount": 8250,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリアジェル",
+        "amount": 6050
+      },
+      {
+        "service": "nail-salons",
+        "label": "リピーター様 付替ジェルオフ",
+        "amount": 1650,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットジェルネイル",
+        "amount": 10780,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "オプション / 足裏ツルツル角質ケア",
+        "amount": 4180,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://nonche.net/",
+    "sourceUrls": [
+      "http://nonche.net/",
+      "https://nonche.net/",
+      "https://www.facebook.com/111931318090487"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.742558,
+    "lng": 135.355545,
+    "facebook": "https://www.facebook.com/111931318090487",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "paragel",
+        "lashes",
+        "brows",
+        "wax"
+      ],
+      "hours": "09:30-18:30",
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "kurinikaru-esthe-kerabo-nishinomiya",
+    "name": "クリニカルエステ ケーラボ",
+    "area": "nishinomiya",
+    "address": "〒662-0051 兵庫県西宮市羽衣町5-13",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://klabo.info/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 4290
+      },
+      {
+        "service": "nail-salons",
+        "label": "ラメグラデーション",
+        "amount": 5390
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー",
+        "amount": 6490
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 7590
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質除去",
+        "amount": 3850,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店付替えオフのみ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店付替えオフ",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店付替えオフのみ",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店オフ別途",
+        "amount": 1100,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://klabo.info/",
+    "sourceUrls": [
+      "http://klabo.info/",
+      "https://klabo.info/",
+      "https://www.facebook.com/koshoclinic"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.741077,
+    "lng": 135.325958,
+    "facebook": "https://www.facebook.com/koshoclinic",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "lashes",
+        "facial",
+        "bridal"
+      ],
+      "stations": [
+        [
+          "夙川駅",
+          3
+        ]
+      ],
+      "hours": "09:30-18:30",
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "nail-salon-nishinomiya-4932d",
+    "name": "ジェットネイル西宮店",
+    "area": "nishinomiya",
+    "address": "〒663-8204 兵庫県西宮市高松町3-7",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.jetnail.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 80 4562 1477",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.jetnail.jp/",
+      "https://www.facebook.com/632733953417938",
+      "https://www.instagram.com/senri.bondstreet"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.733299,
+    "lng": 135.332993,
+    "facebook": "https://www.facebook.com/632733953417938",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "fillin"
+      ],
+      "hours": "10:00-17:00"
+    }
+  },
+  {
+    "id": "souan-nishinomiya",
+    "name": "爪庵 souan",
+    "area": "nishinomiya",
+    "address": "〒662-0024 兵庫県西宮市 Natsugicho 4-12 むくの木ビル",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.souan-nail.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 79 870 1313",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "BSテープ(巻き爪矯正テープ)",
+        "amount": 3850,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ジェルオフ",
+        "amount": 3300,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.souan-nail.com/",
+    "sourceUrls": [
+      "http://www.souan-nail.com/",
+      "https://www.facebook.com/souan0601",
+      "https://www.instagram.com/kurakuen_souan"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.74921,
+    "lng": 135.331146,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "care",
+        "foot",
+        "ingrown",
+        "men"
+      ]
+    }
+  }
+]

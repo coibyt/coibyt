@@ -1,0 +1,253 @@
+[
+  {
+    "id": "hair-and-nail-forest-higashiosaka",
+    "name": "Hair and Nail Forest",
+    "area": "higashiosaka",
+    "address": "〒577-0055 大阪府東大阪市長栄寺7-25",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://forest0308.sakura.ne.jp/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000191760/",
+    "bookingPlatform": "hotpepper",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "バイオジェル(自爪)",
+        "amount": 8000
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 7000
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション",
+        "amount": 10000
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 12000
+      },
+      {
+        "service": "nail-salons",
+        "label": "マニキュア",
+        "amount": 5000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケアカラー コース",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドケア コース",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ロングバイオジェル(長さ出し)",
+        "amount": 10000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットジェル",
+        "amount": 4200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバイオジェル",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "GELコーティング",
+        "amount": 1000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://forest0308.sakura.ne.jp/",
+    "sourceUrls": [
+      "http://forest0308.sakura.ne.jp/",
+      "https://www.facebook.com/FOREST0308"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.664749,
+    "lng": 135.572128,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "care",
+        "foot",
+        "lashes"
+      ],
+      "stations": [
+        [
+          "河内永和駅",
+          1
+        ]
+      ],
+      "tax": "excl",
+      "parking": true
+    }
+  },
+  {
+    "id": "nail-salon-calypso-ii-higashiosaka",
+    "name": "Nail Salon Calypso II",
+    "area": "higashiosaka",
+    "address": "〒577-0801 大阪府東大阪市小阪本町1-7-9",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.calypsonail2.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000308630/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 6 4309 8707",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.calypsonail2.com/",
+      "https://www.calypsonail2.com/",
+      "https://www.facebook.com/calypsonail2",
+      "https://www.instagram.com/nail.salon.calypso2"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.647034,
+    "lng": 135.580307,
+    "facebook": "https://www.facebook.com/calypsonail2",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "lashes",
+        "facial"
+      ],
+      "stations": [
+        [
+          "河内小阪駅",
+          2
+        ]
+      ],
+      "hours": "11:00-19:00",
+      "closed": "su"
+    }
+  },
+  {
+    "id": "nail-eyelash-salon-queen-higashiosaka",
+    "name": "Nail&Eyelash Salon Queen",
+    "area": "higashiosaka",
+    "address": "〒579-8051 大阪府東大阪市瓢箪山町2-11井上ビル302",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/hiroayuchan/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 90 5150 9110",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ameblo.jp/hiroayuchan/",
+      "https://ameblo.jp/hiroayuchan/",
+      "https://www.facebook.com/258428224271721"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.661663,
+    "lng": 135.640961,
+    "facebook": "https://www.facebook.com/258428224271721",
+    "japan": {
+      "offers": [
+        "gel",
+        "foot",
+        "fillin",
+        "lashes",
+        "facial"
+      ],
+      "stations": [
+        [
+          "東大阪市瓢箪山駅",
+          1
+        ]
+      ],
+      "hours": "11:00-19:00",
+      "closed": "irregular"
+    }
+  },
+  {
+    "id": "rech-nail-higashiosaka",
+    "name": "RECH NAIL",
+    "area": "higashiosaka",
+    "address": "〒577-0807 大阪府東大阪市3-2-14 Hishiyanishi",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/rechnail/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000274391/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 6 6728 6452",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ameblo.jp/rechnail/",
+      "https://ameblo.jp/rechnail/",
+      "https://www.facebook.com/1416243505286760"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.663345,
+    "lng": 135.579636,
+    "facebook": "https://www.facebook.com/1416243505286760",
+    "japan": {
+      "offers": [
+        "gel",
+        "art"
+      ],
+      "hours": "09:30-18:00"
+    }
+  },
+  {
+    "id": "nail-eyelash-salon-bo-nheur-higashiosaka",
+    "name": "nail&eyelash salon bo-nheur",
+    "area": "higashiosaka",
+    "address": "〒577-0818 大阪府東大阪市3-5-16 Kowakae",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/bo-nheur8/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000391150/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 6 7181 3217",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ameblo.jp/bo-nheur8/",
+      "https://ameblo.jp/bo-nheur8/",
+      "https://www.facebook.com/1655484244687958"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.652061,
+    "lng": 135.585663,
+    "facebook": "https://www.facebook.com/1655484244687958",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "lashes"
+      ],
+      "hours": "10:00-20:00"
+    }
+  }
+]

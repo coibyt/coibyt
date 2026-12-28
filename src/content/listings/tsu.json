@@ -1,0 +1,221 @@
+[
+  {
+    "id": "galatas-nail-tsu",
+    "name": "Galatas Nail",
+    "area": "tsu",
+    "address": "〒514-2222 三重県津市豊が丘3-12-6",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://galatas-nail.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 80 5114 3243",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ガラタスメニュー(定額ネイル) (ハンド)",
+        "amount": 6600
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 4400
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー (ハンド)",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーションカラー、マグネットグラデーション",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルケア (ハンド)",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ガラタスメニュー(定額ネイル) (フット)",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルケア (フット)",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー (フット)",
+        "amount": 6600,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店オフ",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "巻き爪",
+        "amount": 1500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://galatas-nail.com/",
+    "sourceUrls": [
+      "https://galatas-nail.com/",
+      "https://www.facebook.com/profile.php?id=100071932997207",
+      "https://www.instagram.com/galatas_nails"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.802834,
+    "lng": 136.468124,
+    "facebook": "https://www.facebook.com/profile.php?id=100071932997207",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "men",
+        "kids"
+      ],
+      "hours": "09:00-19:00",
+      "tax": "incl",
+      "card": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "nice-nail-tsu",
+    "name": "ジェルネイル専門店 NICE NAIL アスト津店",
+    "area": "tsu",
+    "address": "〒514-0009 三重県津市羽所町700, アスト津1階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nice-nail.com/salonlp/tokai/tsu/",
+    "bookingUrl": "https://page.line.me/462nigaw",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "うるつやオーロラネイル",
+        "amount": 5200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ソフトジェルネイルオフ",
+        "amount": 3990,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ソフトジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "長さ出し・2~10本",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nice-nail.com/salonlp/tokai/tsu/",
+    "sourceUrls": [
+      "https://www.nice-nail.com/salonlp/tokai/tsu/",
+      "https://www.instagram.com/nicenail_official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.734585,
+    "lng": 136.51091,
+    "chain": "nice-nail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "paragel",
+        "fillin",
+        "men"
+      ],
+      "hours": "10:00-20:00",
+      "tax": "incl",
+      "card": true
+    }
+  },
+  {
+    "id": "rukina-tsu",
+    "name": "ルキナ",
+    "area": "tsu",
+    "address": "〒514-0005 三重県津市鳥居町166-2",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://luci-na.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 59 271 6868",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://luci-na.com/",
+      "https://luci-na.com/",
+      "https://www.facebook.com/607648039293574"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.725296,
+    "lng": 136.502014,
+    "facebook": "https://www.facebook.com/607648039293574",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "fillin",
+        "facial",
+        "bridal"
+      ],
+      "closed": "mo",
+      "parking": true
+    }
+  }
+]

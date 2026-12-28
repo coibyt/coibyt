@@ -1,0 +1,161 @@
+[
+  {
+    "id": "nami-nail-takaoka",
+    "name": "NAMI nail",
+    "area": "takaoka",
+    "address": "〒933-0918 富山県高岡市大坪町3丁目10-5",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nami-nail.jp/",
+    "bookingUrl": "https://lin.ee/zuqWejW",
+    "bookingPlatform": "line",
+    "phone": "+81 80 4058 2324",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "カラー無し透明ジェルのみのネイル",
+        "amount": 4400
+      },
+      {
+        "service": "nail-salons",
+        "label": "甘皮ケア、ファイリング、長さ整え、クリアコート塗布のケアメニュー",
+        "amount": 3200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店オフ",
+        "amount": 1100,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://nami-nail.jp/",
+    "sourceUrls": [
+      "https://nami-nail.jp/"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 36.757874,
+    "lng": 137.020142,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "hair"
+      ],
+      "hours": "09:00-19:30",
+      "closed": "irregular",
+      "tax": "incl",
+      "parking": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-aroma-takaoka",
+    "name": "ネイルアロマ",
+    "area": "takaoka",
+    "address": "〒933-0856 富山県高岡市鐘紡町1-19",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://nailaroma.iinaa.net",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 766 25 7317",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://nailaroma.iinaa.net",
+      "https://www.facebook.com/481225648558411"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 36.7341,
+    "lng": 137.002609,
+    "japan": {
+      "offers": [
+        "art",
+        "care"
+      ]
+    }
+  },
+  {
+    "id": "ange-clair-takaoka",
+    "name": "富山県高岡市 スカルプネイル Ange Clair",
+    "area": "takaoka",
+    "address": "〒933-0874 富山県高岡市京田639-2",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailsalon-angeclair.com/",
+    "bookingUrl": "https://line.me/R/ti/p/%40890iglke",
+    "bookingPlatform": "line",
+    "phone": "+81 80 6366 0220",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ハンドネイルBコース",
+        "amount": 8250
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリアジェル",
+        "amount": 4400
+      },
+      {
+        "service": "nail-salons",
+        "label": "デザインスカルプチュアコース",
+        "amount": 14850,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ファイリング、甘皮ケア、爪の表面磨き、足裏の角質除去",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ファイリング、甘皮ケア、爪の表面磨き",
+        "amount": 3300,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://nailsalon-angeclair.com/",
+    "sourceUrls": [
+      "https://nailsalon-angeclair.com/",
+      "https://www.facebook.com/106227131463530",
+      "https://www.instagram.com/nailsalon.ange_clair"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 36.731743,
+    "lng": 137.015579,
+    "facebook": "https://www.facebook.com/106227131463530",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "ingrown",
+        "men"
+      ],
+      "stations": [
+        [
+          "新高岡駅",
+          9
+        ],
+        [
+          "高岡駅",
+          11
+        ]
+      ],
+      "hours": "10:00-18:00",
+      "parking": true
+    }
+  }
+]

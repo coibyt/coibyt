@@ -1,0 +1,290 @@
+[
+  {
+    "id": "eyelash-nail-salon-oasis-koshigaya",
+    "name": "Eyelash & Nail Salon OASIS",
+    "area": "koshigaya",
+    "address": "〒343-0845 埼玉県越谷市南越谷4丁目8-6 キャピタル新越谷603号",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://oasis.salon/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 48 972 4062",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "複雑なアートやキャラクターデザインができるコース",
+        "amount": 19500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス付き",
+        "amount": 8500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "爪の形成、オイルでの保湿仕上げ",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプオフのみ",
+        "amount": 5500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://oasis.salon/",
+    "sourceUrls": [
+      "https://oasis.salon/",
+      "https://www.facebook.com/EYELASH.OASIS"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.874912,
+    "lng": 139.788132,
+    "facebook": "https://www.facebook.com/EYELASH.OASIS",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "fillin",
+        "lashes"
+      ],
+      "stations": [
+        [
+          "新越谷駅",
+          2
+        ],
+        [
+          "南越谷駅",
+          3
+        ]
+      ],
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "nail-salon-razuli-koshigaya",
+    "name": "Nail Salon RAZULI-ラズリ",
+    "area": "koshigaya",
+    "address": "〒343-0843 埼玉県越谷市蒲生茜町23-2",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nail-razuli.com/",
+    "bookingUrl": "https://lin.ee/nvrsO9c",
+    "bookingPlatform": "line",
+    "phone": "+81 48 973 7124",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://nail-razuli.com/",
+      "https://www.nail-razuli.com/",
+      "https://www.facebook.com/906751009387601",
+      "https://www.instagram.com/razuli_nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.865162,
+    "lng": 139.789261,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown"
+      ],
+      "stations": [
+        [
+          "蒲生駅",
+          5
+        ]
+      ],
+      "hours": "10:00-19:00",
+      "parking": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-salon-koshigaya-83c38",
+    "name": "Uknail",
+    "area": "koshigaya",
+    "address": "〒343-0026 埼玉県越谷市北越谷5-9-29",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://uknail.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 48 940 1773",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ソフトジェル クリア 10本",
+        "amount": 5980
+      },
+      {
+        "service": "nail-salons",
+        "label": "ソフトジェルカラー 10本",
+        "amount": 7000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ベーシックネイルケアコース",
+        "amount": 3980,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ガサガサ指先なめらかケア",
+        "amount": 4500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ベーシックフットケアコース",
+        "amount": 3980,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "足裏角質除去・スクラブケア",
+        "amount": 2500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【地爪戻し】",
+        "amount": 3530,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "マニキュア/ペディキュア",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店でつけたジェルのオフ(付け替え無し)",
+        "amount": 3200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "◉肘下までの極上ハンドケアコース",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "◉膝下までの極上フットケアコース",
+        "amount": 8800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルコート付",
+        "amount": 8800,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチスカルプチュア 10本",
+        "amount": 16500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "デザインスカルプチュア",
+        "amount": 19800,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://uknail.net/",
+    "sourceUrls": [
+      "https://uknail.net/",
+      "https://www.facebook.com/723270981059665",
+      "https://www.instagram.com/uknail_"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.905373,
+    "lng": 139.780838,
+    "facebook": "https://www.facebook.com/723270981059665",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "ingrown",
+        "hair"
+      ],
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "nail-salon-koshigaya-23dd5",
+    "name": "ネイルクイック新越谷店",
+    "area": "koshigaya",
+    "address": "〒343-0845 埼玉県越谷市南越谷1丁目11−4",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nailquick.co.jp/salon/saitama/koshigaya/q-shinkoshigaya/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 48 985 5713",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "フットジェル定額コース",
+        "amount": 11000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットポリッシュジェル定額コース",
+        "amount": 9900,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nailquick.co.jp/salon/koshigaya.html",
+    "sourceUrls": [
+      "https://www.nailquick.co.jp/salon/koshigaya.html",
+      "https://www.nailquick.co.jp/salon/saitama/koshigaya/q-shinkoshigaya/",
+      "https://www.facebook.com/NailQuick"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.876095,
+    "lng": 139.789703,
+    "facebook": "https://www.facebook.com/NailQuick",
+    "chain": "nailquick.co.jp",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "men",
+        "bridal"
+      ],
+      "tax": "incl",
+      "card": true
+    }
+  }
+]

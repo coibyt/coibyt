@@ -1,0 +1,168 @@
+[
+  {
+    "id": "anjerikamissheru-yokosuka",
+    "name": "アンジェリカミッシェル 横須賀中央店",
+    "area": "yokosuka",
+    "address": "〒238-0007 神奈川県横須賀市若松町2丁目30, 横須賀モア-ズシティ 3F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://angelica-michelle.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://angelica-michelle.com/",
+      "https://www.instagram.com/angelicamichelle_official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.278042,
+    "lng": 139.670547,
+    "chain": "angelica-michelle.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "lashes",
+        "brows"
+      ],
+      "stations": [
+        [
+          "横須賀中央駅",
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "nice-nail-yokosuka",
+    "name": "ジェルネイル専門店 NICE NAIL 横須賀中央店",
+    "area": "yokosuka",
+    "address": "〒238-0007 神奈川県横須賀市若松町3丁目20-16, ア-バンヒルズ横須賀中央2階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nice-nail.com/salonlp/kanto/yokosuka/",
+    "bookingUrl": "https://page.line.me/462nigaw",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "うるつやオーロラネイル",
+        "amount": 5200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ソフトジェルネイルオフ",
+        "amount": 3990,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ソフトジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "長さ出し・2~10本",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nice-nail.com/salonlp/kanto/yokosuka/",
+    "sourceUrls": [
+      "https://www.nice-nail.com/salonlp/kanto/yokosuka/",
+      "https://www.instagram.com/nicenail_official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.277332,
+    "lng": 139.670853,
+    "chain": "nice-nail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "paragel",
+        "fillin",
+        "men"
+      ],
+      "stations": [
+        [
+          "横須賀中央駅",
+          2
+        ]
+      ],
+      "hours": "10:00-19:00",
+      "tax": "incl",
+      "card": true
+    }
+  },
+  {
+    "id": "fancy-yokosuka",
+    "name": "ネイルサロンFancy",
+    "area": "yokosuka",
+    "address": "〒239-0831 神奈川県横須賀市久里浜4丁目5-4",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nail-fancy.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 46 833 7293",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://nail-fancy.com/",
+      "https://www.nail-fancy.com/",
+      "https://www.facebook.com/nail.fancy"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.230339,
+    "lng": 139.702682,
+    "facebook": "https://www.facebook.com/nail.fancy",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "ingrown",
+        "men",
+        "bridal"
+      ],
+      "hours": "10:00-17:00",
+      "card": true
+    }
+  }
+]

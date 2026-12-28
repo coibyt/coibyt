@@ -1,0 +1,3540 @@
+[
+  {
+    "id": "eyelash-nail-chouchou-osaka-abeno",
+    "name": "Eyelash&nail chouchou",
+    "area": "osaka-abeno",
+    "address": "〒546-0021 大阪府大阪市阿倍野区阪南町5-10-2 ミヤマビル2階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.chouchou-eyelash.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 80 3863 8955",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.chouchou-eyelash.com/",
+      "https://www.facebook.com/pages/Eyelashnail-chouchou/784632231644602"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.623238,
+    "lng": 135.515182,
+    "facebook": "https://www.facebook.com/pages/Eyelashnail-chouchou/784632231644602",
+    "japan": {
+      "offers": [
+        "extensions",
+        "foot",
+        "lashes",
+        "kids"
+      ],
+      "hours": "09:30-17:00",
+      "reserve": true
+    }
+  },
+  {
+    "id": "robed-osaka-abeno",
+    "name": "ROBED",
+    "area": "osaka-abeno",
+    "address": "〒545-0053 大阪府大阪市阿倍野区松崎町2-3-15 メゾンイズミ601",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://robed.jp/",
+    "bookingUrl": "https://lin.ee/z3MQ58t",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://robed.jp/",
+      "https://www.facebook.com/101344295690057",
+      "https://www.instagram.com/robed202111"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.643822,
+    "lng": 135.515335,
+    "facebook": "https://www.facebook.com/101344295690057",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "fillin",
+        "ingrown",
+        "lashes",
+        "brows",
+        "wax"
+      ],
+      "stations": [
+        [
+          "天王寺駅",
+          5
+        ]
+      ],
+      "hours": "10:00-18:00",
+      "reserve": true
+    }
+  },
+  {
+    "id": "nice-nail-osaka-abeno",
+    "name": "ジェルネイル専門店 NICE NAIL 天王寺店",
+    "area": "osaka-abeno",
+    "address": "〒545-0052 大阪府大阪市阿倍野区阿倍野筋1丁目5-36 阿倍野センタ-ビル地下1階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nice-nail.com/salonlp/kansai/kennoji/",
+    "bookingUrl": "https://page.line.me/462nigaw",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ワンカラーネイル",
+        "amount": 4200
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーションネイル",
+        "amount": 4200
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチネイル",
+        "amount": 4200
+      },
+      {
+        "service": "nail-salons",
+        "label": "うるつやオーロラネイル",
+        "amount": 5200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラーマグネットネイル",
+        "amount": 5200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ソフトジェルネイルオフ",
+        "amount": 3990,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ソフトジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "長さ出し・2~10本",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nice-nail.com/salonlp/kansai/kennoji/",
+    "sourceUrls": [
+      "https://www.nice-nail.com/salonlp/kansai/kennoji/",
+      "https://www.instagram.com/nicenail_official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.637924,
+    "lng": 135.510956,
+    "chain": "nice-nail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "paragel",
+        "fillin",
+        "men"
+      ],
+      "stations": [
+        [
+          "天王寺駅",
+          1
+        ]
+      ],
+      "hours": "10:00-20:00",
+      "tax": "incl",
+      "card": true
+    }
+  },
+  {
+    "id": "chapter-osaka-abeno",
+    "name": "ネイルサロンChapter帝塚山",
+    "area": "osaka-abeno",
+    "address": "〒545-0037 大阪府大阪市阿倍野区帝塚山1-4-13シティライフ帝塚山304",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailsalon-chapter.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 80 3867 3883",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリアジェル",
+        "amount": 6000
+      },
+      {
+        "service": "nail-salons",
+        "label": "シンプル1色塗りジェル",
+        "amount": 6000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ベーシックネイルケア",
+        "amount": 2500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "メンズハンドケア",
+        "amount": 3500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ベーシックフットケア",
+        "amount": 3500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "カロスリムーブ(角質除去)",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "メンズフットケア",
+        "amount": 4500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://nailsalon-chapter.com/",
+    "sourceUrls": [
+      "http://nailsalon-chapter.com/",
+      "https://nailsalon-chapter.com/",
+      "https://www.facebook.com/chapter.tezukayama",
+      "https://www.instagram.com/chapter_tezukayama"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.62413,
+    "lng": 135.50325,
+    "japan": {
+      "offers": [
+        "gel",
+        "care",
+        "foot",
+        "ingrown",
+        "men"
+      ],
+      "hours": "10:00-18:00",
+      "reserve": true
+    }
+  },
+  {
+    "id": "more-nail-room-osaka-asahi",
+    "name": "More Nail Room",
+    "area": "osaka-asahi",
+    "address": "〒535-0022 大阪府大阪市旭区新森2丁目17−21 ★★★★★ · ネイルサロン",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/more9239/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 70 1384 9239",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ameblo.jp/more9239?frm_id=v.jpameblo&device_id=98c34338225d4691aa1bd5207026d80d",
+      "https://ameblo.jp/more9239/",
+      "https://www.facebook.com/179357642827038"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.718079,
+    "lng": 135.555634,
+    "facebook": "https://www.facebook.com/179357642827038",
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "foot"
+      ],
+      "stations": [
+        [
+          "森小路駅",
+          6
+        ],
+        [
+          "新森古市駅",
+          6
+        ]
+      ]
+    }
+  },
+  {
+    "id": "falco-nail-nail-salon-osaka-chuo",
+    "name": "Falco Nail Nail Salon",
+    "area": "osaka-chuo",
+    "address": "〒540-0021 大阪府大阪市中央区大手通2-2-9",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://falconail.amebaownd.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 6 4792 7812",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリア(10本)",
+        "amount": 5000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ラメグラデーション(10本)",
+        "amount": 6000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー(10本)",
+        "amount": 6500
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデーション(10本)",
+        "amount": 6500
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリア、ナチュラル(10本)",
+        "amount": 7000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ラメ、カラーグラデーション(10本)",
+        "amount": 8000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ソフトジェル オフのみ",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハートジェルオフ",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプチュアオフ",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ウォーターケア(ファイリング込)",
+        "amount": 2500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "メンズネイルケアコース",
+        "amount": 3500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.falconail.com/",
+    "sourceUrls": [
+      "http://www.falconail.com/",
+      "https://falconail.amebaownd.com/",
+      "https://www.facebook.com/670542606427633"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.685913,
+    "lng": 135.513962,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "men"
+      ],
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "gouttedouce-osaka-chuo",
+    "name": "Gouttedouce",
+    "area": "osaka-chuo",
+    "address": "〒542-0086 大阪府大阪市中央区西心斎橋2-10-24 プレビュービル501",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://goutte-douce.com/",
+    "bookingUrl": "https://line.me/R/ti/p/%40263ttyez",
+    "bookingPlatform": "line",
+    "phone": "+81 70 8334 6613",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ワンカラーアート2本付きコース",
+        "amount": 5800
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチアート2本付きコース",
+        "amount": 6800
+      },
+      {
+        "service": "nail-salons",
+        "label": "デザインアート4本付きコース",
+        "amount": 7800
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー",
+        "amount": 6000
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデーション",
+        "amount": 6500
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ(ラメライン込)",
+        "amount": 7000
+      },
+      {
+        "service": "nail-salons",
+        "label": "デザインフレンチ",
+        "amount": 7500
+      },
+      {
+        "service": "nail-salons",
+        "label": "ソフトジェルオフ",
+        "amount": 3500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "各種ケア",
+        "amount": 1000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "メンズケア",
+        "amount": 3500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットケア",
+        "amount": 3500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質ケア",
+        "amount": 3500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "巻き爪強制",
+        "amount": 2500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://goutte-douce.com/",
+    "sourceUrls": [
+      "https://goutte-douce.com/",
+      "https://www.facebook.com/245554298868282",
+      "https://www.instagram.com/gouttedouce_nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.67157,
+    "lng": 135.498276,
+    "facebook": "https://www.facebook.com/245554298868282",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "men",
+        "kids"
+      ],
+      "stations": [
+        [
+          "心斎橋駅",
+          5
+        ]
+      ]
+    }
+  },
+  {
+    "id": "nail-salon-osaka-chuo-8910e",
+    "name": "M-Nail",
+    "area": "osaka-chuo",
+    "address": "〒542-0083 大阪府大阪市中央区東心斎橋1-17-17",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://m-nail.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 6 4256 2610",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "デザインチークマグネットコース",
+        "amount": 16800
+      },
+      {
+        "service": "nail-salons",
+        "label": "マグネットorミラーワンカラーコース",
+        "amount": 13800
+      },
+      {
+        "service": "nail-salons",
+        "label": "2色全面orグラデション シンプルコース",
+        "amount": 9800
+      },
+      {
+        "service": "nail-salons",
+        "label": "派手アート10本コース",
+        "amount": 13800
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプで深爪や爪の形のコンプレックス解消に",
+        "amount": 13800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプ長さMAX",
+        "amount": 2750,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "エアーブラシ1色(全面 / グラデーション)",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://m-nail.net/",
+    "sourceUrls": [
+      "http://m-nail.net/",
+      "https://m-nail.net/",
+      "https://www.facebook.com/mnailnet",
+      "https://www.instagram.com/mnail_nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.672779,
+    "lng": 135.502441,
+    "facebook": "https://www.facebook.com/mnailnet",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "men"
+      ],
+      "hours": "10:00-22:00",
+      "card": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-salon-osaka-chuo-0135a",
+    "name": "NA nail salon",
+    "area": "osaka-chuo",
+    "address": "〒542-0081 大阪府大阪市中央区南船場2-8-11",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://school.otonanail-lab.com/",
+    "bookingUrl": "https://line.me/R/ti/p/@525oeirx?oat_content=url",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://school.otonanail-lab.com/",
+      "https://www.facebook.com/112634390919913"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.677216,
+    "lng": 135.503632,
+    "facebook": "https://www.facebook.com/112634390919913",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "care",
+        "foot",
+        "fillin"
+      ],
+      "closed": "irregular"
+    }
+  },
+  {
+    "id": "nail-salon-list-osaka-chuo",
+    "name": "Nail Salon List",
+    "area": "osaka-chuo",
+    "address": "〒542-0081 大阪府大阪市中央区南船場4丁目12-8",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://list.salon/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 6 6253 0031",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ジェル除去",
+        "amount": 3500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "クイックケア",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルケア",
+        "amount": 5000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットケア",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質ケア",
+        "amount": 2500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://list.salon/",
+    "sourceUrls": [
+      "https://list.salon/",
+      "https://www.facebook.com/119307159478956"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.675388,
+    "lng": 135.498688,
+    "facebook": "https://www.facebook.com/119307159478956",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot"
+      ],
+      "hours": "12:00-21:00"
+    }
+  },
+  {
+    "id": "nail-salon-anregalo-osaka-chuo",
+    "name": "Nail salon Anregalo",
+    "area": "osaka-chuo",
+    "address": "〒541-0043 大阪府大阪市中央区高麗橋2丁目5−10",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.anregalo.com/",
+    "bookingUrl": "https://lin.ee/wo5h760",
+    "bookingPlatform": "line",
+    "phone": "+81 80 4495 6603",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "【ハンド】シンプルデザインコース",
+        "amount": 11000
+      },
+      {
+        "service": "nail-salons",
+        "label": "【ハンド】上品デザインコース",
+        "amount": 12500
+      },
+      {
+        "service": "nail-salons",
+        "label": "【ハンド】華やかデザインコース",
+        "amount": 14500
+      },
+      {
+        "service": "nail-salons",
+        "label": "【ハンド】エアジェルグラデーション",
+        "amount": 11000
+      },
+      {
+        "service": "nail-salons",
+        "label": "【ハンド】フレンチネイル",
+        "amount": 11000
+      },
+      {
+        "service": "nail-salons",
+        "label": "【フット】ワンカラー(ベースはバイオジェル)",
+        "amount": 9500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【フット】シンプルコース(ベースはバイオジェル)",
+        "amount": 10000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【フット】親指ちゃんアートコース(ベースはバイオジェル)",
+        "amount": 9500,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハード・スカルプオフ",
+        "amount": 1620,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.anregalo.com/",
+    "sourceUrls": [
+      "https://www.anregalo.com/",
+      "https://www.facebook.com/331991137370598"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.69001,
+    "lng": 135.503906,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "paragel"
+      ],
+      "hours": "10:00-22:00",
+      "closed": "irregular"
+    }
+  },
+  {
+    "id": "niuue-osaka-chuo",
+    "name": "Niuue",
+    "area": "osaka-chuo",
+    "address": "〒540-0004 大阪府大阪市中央区サンユー ビル 6F, 1 Chome-6-2 Tamatsukuri",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://niuue.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000356770/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 6 6768 0577",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 7700
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション",
+        "amount": 8800
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 9900
+      },
+      {
+        "service": "nail-salons",
+        "label": "逆フレンチ",
+        "amount": 9000
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフのみ",
+        "amount": 4400,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://niuue.com/",
+    "sourceUrls": [
+      "http://niuue.com/",
+      "https://niuue.com/",
+      "https://www.facebook.com/niuue.eye",
+      "https://www.instagram.com/niuue.eye"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.674889,
+    "lng": 135.53157,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "lashes"
+      ],
+      "hours": "10:00-19:00",
+      "closed": "we",
+      "tax": "incl",
+      "reserve": true
+    }
+  },
+  {
+    "id": "sleep-nail-osaka-chuo",
+    "name": "Sleep Nail",
+    "area": "osaka-chuo",
+    "address": "〒542-0081 大阪府大阪市中央区南船場4丁目11-5",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.sleep-nail.com/",
+    "bookingUrl": "https://line.me/ti/p/%40sleepnail",
+    "bookingPlatform": "line",
+    "phone": "+81 6 6282 7750",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://sleep-nail.com/",
+      "http://www.sleep-nail.com/",
+      "https://www.facebook.com/SLEEPNAIL.minamisenba",
+      "https://www.instagram.com/sleepnail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.676315,
+    "lng": 135.498749,
+    "facebook": "https://www.facebook.com/SLEEPNAIL.minamisenba",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "ingrown",
+        "lashes",
+        "facial"
+      ]
+    }
+  },
+  {
+    "id": "temptation-nail-studio-osaka-chuo",
+    "name": "Temptation Nail Studio",
+    "area": "osaka-chuo",
+    "address": "〒542-0086 大阪府大阪市中央区 Nishishinsaibashi 1-16-10 Shinsaibashi Loncourt 304号",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://temptation-nail-studio.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000476836/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 6 7181 1899",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "大人カジュアル定額ニュアンスコース",
+        "amount": 7200
+      },
+      {
+        "service": "nail-salons",
+        "label": "シンプルアートコース",
+        "amount": 8000
+      },
+      {
+        "service": "nail-salons",
+        "label": "こだわりアートコース",
+        "amount": 10000
+      },
+      {
+        "service": "nail-salons",
+        "label": "フルアートコース",
+        "amount": 12000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー",
+        "amount": 9800
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリアフレンチ",
+        "amount": 11800
+      },
+      {
+        "service": "nail-salons",
+        "label": "シンプルアート",
+        "amount": 12300
+      },
+      {
+        "service": "nail-salons",
+        "label": "こだわりアート",
+        "amount": 14500
+      },
+      {
+        "service": "nail-salons",
+        "label": "フルアートデザイン",
+        "amount": 16800
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー・グラデーション",
+        "amount": 6800
+      },
+      {
+        "service": "nail-salons",
+        "label": "ミラー・オーロラ・マグネット",
+        "amount": 7800
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットジェル/ワンカラー",
+        "amount": 7800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットジェル/シンプルアート",
+        "amount": 9100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットジェル/こだわりアート",
+        "amount": 11100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルケアコース",
+        "amount": 4800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【長さ出し】チップ10本",
+        "amount": 4500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://temptation-nail-studio.com/",
+    "sourceUrls": [
+      "https://temptation-nail-studio.com/",
+      "https://www.facebook.com/173573899433539"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.672882,
+    "lng": 135.497757,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "ingrown",
+        "lashes",
+        "kids"
+      ],
+      "hours": "10:00-22:00",
+      "closed": "irregular",
+      "card": true
+    }
+  },
+  {
+    "id": "amitie-osaka-chuo",
+    "name": "amitie アミティエ",
+    "area": "osaka-chuo",
+    "address": "〒542-0083 大阪府大阪市中央区 Higashishinsaibashi 1-10-1 902号",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://salon-amitie.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000307514/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 6 4708 7210",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Clear Gel",
+        "amount": 3300
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフ込アートし放題(1,5時間)",
+        "amount": 8800,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフ込長さだしジェルネイル",
+        "amount": 13200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "痛ネイル",
+        "amount": 2200,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ソフトジェルオフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルオフ",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプチュアオフ",
+        "amount": 3300,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.salon-amitie.com/",
+    "sourceUrls": [
+      "http://www.salon-amitie.com/",
+      "https://salon-amitie.com/",
+      "https://www.facebook.com/327272750686080"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.674847,
+    "lng": 135.505249,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "wax",
+        "hair",
+        "men"
+      ],
+      "hours": "11:00-22:00",
+      "card": true,
+      "parking": true
+    }
+  },
+  {
+    "id": "nail-salon-meiru-osaka-chuo",
+    "name": "nail salon meiru",
+    "area": "osaka-chuo",
+    "address": "〒540-0081 大阪府大阪市中央区南船場3丁目2-3中川ビル4F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailsalon-meiru.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000709328/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 6 6243 6606",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "【hand】ちゅるんとワンカラー",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "【hand】グラデーション",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "【hand】大人気マグネット",
+        "amount": 6600
+      },
+      {
+        "service": "nail-salons",
+        "label": "【hand】ガラスフレンチ",
+        "amount": 8800
+      },
+      {
+        "service": "nail-salons",
+        "label": "マグネット(ワンカラー)",
+        "amount": 6600
+      },
+      {
+        "service": "nail-salons",
+        "label": "自爪育成・強化・クリアジェルコース",
+        "amount": 4400
+      },
+      {
+        "service": "nail-salons",
+        "label": "【foot】大人グラデーションorフレンチ",
+        "amount": 9800,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://nailsalon-meiru.com/",
+    "sourceUrls": [
+      "https://nailsalon-meiru.com/",
+      "https://www.instagram.com/nailsalon_meiru"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.677296,
+    "lng": 135.50325,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "ingrown",
+        "men"
+      ],
+      "stations": [
+        [
+          "心斎橋駅",
+          5
+        ]
+      ],
+      "hours": "11:00-20:00",
+      "closed": "irregular",
+      "tax": "incl",
+      "card": true
+    }
+  },
+  {
+    "id": "nails-soen-osaka-chuo",
+    "name": "nails SoEN",
+    "area": "osaka-chuo",
+    "address": "〒541-0044 大阪府大阪市中央区伏見町2丁目2-3",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nails-soen.shopinfo.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 50 3698 7892",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nails-soen.shopinfo.jp/",
+      "https://www.facebook.com/595430427277343"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.688988,
+    "lng": 135.505676,
+    "facebook": "https://www.facebook.com/595430427277343",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin"
+      ]
+    }
+  },
+  {
+    "id": "chiyoda-nail-osaka-chuo",
+    "name": "チヨダネイル",
+    "area": "osaka-chuo",
+    "address": "〒542-0082 大阪府大阪市中央区島之内1丁目16-15",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://takao-osaka.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.takao-osaka.jp",
+      "https://takao-osaka.jp/"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.67453,
+    "lng": 135.507416,
+    "japan": {
+      "offers": [
+        "extensions"
+      ]
+    }
+  },
+  {
+    "id": "nail-salon-serekutoshoppu-furu-nail-osaka-chuo",
+    "name": "ネイルサロン&セレクトショップ「フルーネイル」",
+    "area": "osaka-chuo",
+    "address": "〒542-0072 大阪府大阪市中央区高津1-3-2",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/fleurs-nail-clothing/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 6 7506 3505",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ameblo.jp/fleurs-nail-clothing/",
+      "https://ameblo.jp/fleurs-nail-clothing/",
+      "https://www.facebook.com/776226239058986",
+      "https://www.instagram.com/tv"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.66301,
+    "lng": 135.515564,
+    "japan": {
+      "offers": [
+        "gel",
+        "kids"
+      ],
+      "hours": "10:00-18:00"
+    }
+  },
+  {
+    "id": "angelica-osaka-chuo",
+    "name": "ネイルサロンAngelica",
+    "area": "osaka-chuo",
+    "address": "〒542-0086 大阪府大阪市中央区西心斎橋1丁目8−22",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/anjelica2504389/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 72 250 4389",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ameblo.jp/anjelica2504389/",
+      "https://ameblo.jp/anjelica2504389/",
+      "https://www.facebook.com/184067048417193"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.673717,
+    "lng": 135.498886,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "lashes"
+      ],
+      "stations": [
+        [
+          "三国ヶ丘駅",
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "nail-salon-hapisuto-osaka-chuo",
+    "name": "ネイルサロンハピスト",
+    "area": "osaka-chuo",
+    "address": "〒542-0086 大阪府大阪市中央区西心斎橋1丁目9-28",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.nailsalon-bien.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 6 4390 4747",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.nailsalon-bien.com/",
+      "https://www.facebook.com/163351967176284"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.673416,
+    "lng": 135.498703,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "fillin"
+      ],
+      "stations": [
+        [
+          "心斎橋駅",
+          5
+        ]
+      ]
+    }
+  },
+  {
+    "id": "mintsu-osaka-chuo",
+    "name": "ミンツ 心斎橋店",
+    "area": "osaka-chuo",
+    "address": "〒542-0081 大阪府大阪市中央区南船場4丁目4-17",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://mints-nail.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "トップジェル仕上げ",
+        "amount": 8800
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプオフ",
+        "amount": 1000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "(ファイリング・キューティクルクリーン(ウォーターマニキュア))",
+        "amount": 3500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス・ファイリング・キューティクルクリーン・角質除去",
+        "amount": 7500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://mints-nail.com/",
+    "sourceUrls": [
+      "https://mints-nail.com/",
+      "https://www.facebook.com/108053842630978"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.677097,
+    "lng": 135.499664,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "lashes"
+      ],
+      "tax": "excl"
+    }
+  },
+  {
+    "id": "grand-osaka-chuo",
+    "name": "メンズネイルケアサロン大阪Grand",
+    "area": "osaka-chuo",
+    "address": "〒542-0082 大阪府大阪市中央区島之内1-18-8",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailmens.com/",
+    "bookingUrl": "https://lin.ee/MCXakuQ",
+    "bookingPlatform": "line",
+    "phone": "+81 6 6940 6369",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー(一色塗り)",
+        "amount": 8000
+      },
+      {
+        "service": "nail-salons",
+        "label": "マグネット(磁石を使った光沢ネイル)",
+        "amount": 9000
+      },
+      {
+        "service": "nail-salons",
+        "label": "グランドハンドケア",
+        "amount": 9000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ベーシックハンドケア",
+        "amount": 7000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "クイックハンドケア",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットグランドケア",
+        "amount": 12000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットベーシックケア",
+        "amount": 9000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "プラチナケアコース",
+        "amount": 18000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットジェルネイル",
+        "amount": 8000,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【フットジェル】ワンカラー(一色塗り)",
+        "amount": 8000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【フットジェル】マグネット(磁石を使った光沢ネイル)",
+        "amount": 9000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【フットジェル】デザイン(片足2本まで可)",
+        "amount": 10000,
+        "from": true,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://nailmens.com/",
+    "sourceUrls": [
+      "https://nailmens.com/",
+      "https://www.facebook.com/106940528591328",
+      "https://www.instagram.com/mensnailosaka"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.674847,
+    "lng": 135.506607,
+    "facebook": "https://www.facebook.com/106940528591328",
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "men"
+      ],
+      "hours": "11:00-21:00",
+      "tax": "incl",
+      "card": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "buddha-osaka-fukushima",
+    "name": "Buddha",
+    "area": "osaka-fukushima",
+    "address": "〒553-0003 大阪府大阪市福島区福島5丁目14-8",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.buddha-nail.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 6 6450 1136",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.buddha-nail.com/",
+      "https://www.facebook.com/147516838674985"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.696781,
+    "lng": 135.486359,
+    "facebook": "https://www.facebook.com/147516838674985",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "men",
+        "kids"
+      ],
+      "hours": "10:00-24:00"
+    }
+  },
+  {
+    "id": "nail-salon-ayame-osaka-fukushima",
+    "name": "Nail salon Ayame",
+    "area": "osaka-fukushima",
+    "address": "〒553-0002 大阪府大阪市福島区鷺洲2丁目10-6カミ-ノ鷺洲201",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nail-salon-ayame.com/",
+    "bookingUrl": "https://liff.line.me/1645278921-kWRPP32q/?accountId=106sftuh",
+    "bookingPlatform": "line",
+    "phone": "+81 6 4400 3984",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nail-salon-ayame.com/",
+      "https://www.instagram.com/nail_salon_ayame"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.697937,
+    "lng": 135.482193,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin"
+      ],
+      "hours": "10:00-20:00",
+      "closed": "irregular",
+      "card": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-rizumu-osaka-fukushima",
+    "name": "ネイル リズム",
+    "area": "osaka-fukushima",
+    "address": "〒553-0003 大阪府大阪市福島区福島7丁目5-10",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/naillism/",
+    "bookingUrl": "https://line.me/ti/p/%40azb0632l",
+    "bookingPlatform": "line",
+    "phone": "+81 6 6147 2374",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ameblo.jp/naillism/",
+      "https://ameblo.jp/naillism/",
+      "https://www.facebook.com/244980472229946"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.696945,
+    "lng": 135.485657,
+    "facebook": "https://www.facebook.com/244980472229946",
+    "japan": {
+      "offers": [
+        "gel",
+        "art"
+      ],
+      "hours": "10:00-22:00"
+    }
+  },
+  {
+    "id": "diamond-nail-osaka-higashisumiyoshi",
+    "name": "Diamond Nail",
+    "area": "osaka-higashisumiyoshi",
+    "address": "〒546-0002 大阪府大阪市東住吉区杭全5",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/diamondnail-0407/",
+    "bookingUrl": "https://nailbook.jp/online/reserves/salon/8061",
+    "bookingPlatform": "nailbook",
+    "phone": "+81 72 924 8233",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ameblo.jp/diamondnail-0407/",
+      "https://ameblo.jp/diamondnail-0407/",
+      "https://www.facebook.com/442359012463343"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.632309,
+    "lng": 135.601196,
+    "facebook": "https://www.facebook.com/442359012463343",
+    "japan": {
+      "offers": [
+        "extensions",
+        "art",
+        "foot"
+      ],
+      "stations": [
+        [
+          "近鉄八尾駅",
+          5
+        ]
+      ],
+      "reserve": true
+    }
+  },
+  {
+    "id": "jade-osaka-hirano",
+    "name": "ネイルサロンJade (ジェイド)",
+    "area": "osaka-hirano",
+    "address": "〒547-0026 大阪府大阪市平野区喜連西6",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/nailsalonjade-921/",
+    "bookingUrl": "https://line.me/ti/p/%40qzf2724v",
+    "bookingPlatform": "line",
+    "phone": "+81 90 4641 6975",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ameblo.jp/nailsalonjade-921/",
+      "https://ameblo.jp/nailsalonjade-921/",
+      "https://www.facebook.com/867341076659360"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.612091,
+    "lng": 135.547989,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "care",
+        "foot",
+        "ingrown"
+      ],
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-salon-osaka-ikuno-bab48",
+    "name": "大阪市生野区・桃谷",
+    "area": "osaka-ikuno",
+    "address": "〒544-0021 大阪府大阪市生野区勝山南4-13-8",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://kikoanail.jimdofree.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 70 7569 8099",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kikoanail.jimdofree.com/",
+      "https://www.facebook.com/175917138940547"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.652481,
+    "lng": 135.538376,
+    "facebook": "https://www.facebook.com/175917138940547",
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "care",
+        "fillin",
+        "ingrown",
+        "men"
+      ],
+      "stations": [
+        [
+          "桃谷駅",
+          15
+        ]
+      ],
+      "parking": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "fast-nail-osaka-kita",
+    "name": "FAST NAIL 大阪梅田店",
+    "area": "osaka-kita",
+    "address": "〒530-0012 大阪府大阪市北区芝田2-1-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://fastnail.jp",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://fastnail.jp",
+      "https://www.instagram.com/fastnail_official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.705349,
+    "lng": 135.496872,
+    "chain": "fastnail.jp",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "lashes",
+        "hair",
+        "men",
+        "bridal"
+      ]
+    }
+  },
+  {
+    "id": "la-chouette-osaka-kita",
+    "name": "La Chouette",
+    "area": "osaka-kita",
+    "address": "〒530-0003 大阪府大阪市北区 Dojima 2-2-38 宝寿ビル 2F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://lachouette-luveheartsandbe.net/",
+    "bookingUrl": "https://page.line.me/?accountId=750vveif",
+    "bookingPlatform": "line",
+    "phone": "+81 6 6131 5100",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://lachouette-luveheartsandbe.net/",
+      "https://lachouette-luveheartsandbe.net/",
+      "https://www.facebook.com/474331492581682"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.697197,
+    "lng": 135.495255,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "lashes",
+        "brows",
+        "wax",
+        "bridal"
+      ],
+      "hours": "10:00-20:00",
+      "card": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-salon-osaka-kita-3674f",
+    "name": "Nail Nails",
+    "area": "osaka-kita",
+    "address": "〒530-0041 大阪府大阪市北区天神橋2丁目5-15ヴィヴァンテ南森町4F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailnail-minamimorimachi.amebaownd.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 6 6353 7275",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nailnail-minamimorimachi.amebaownd.com/",
+      "https://www.facebook.com/239138579469026"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.696983,
+    "lng": 135.512482,
+    "facebook": "https://www.facebook.com/239138579469026",
+    "japan": {
+      "offers": [
+        "gel"
+      ],
+      "stations": [
+        [
+          "-南森町駅",
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "nail-salon-haute-couture-osaka-kita",
+    "name": "Nail Salon Haute Couture 北浜店",
+    "area": "osaka-kita",
+    "address": "〒530-0047 大阪府大阪市北区西天満1丁目6-1 FUJI ビル 2F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://hautecouture-nail.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000237211/",
+    "bookingPlatform": "hotpepper",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "フットバス→角質取り→甘皮処理→爪の形整え→表面磨き→オイル仕上げ",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス→甘皮処理→爪の形整え→ジェル(1カラー)→オイル仕上げ",
+        "amount": 8800,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://hautecouture-nail.com/",
+    "sourceUrls": [
+      "http://hautecouture-nail.com/",
+      "https://hautecouture-nail.com/",
+      "https://www.facebook.com/256861201036119",
+      "https://www.instagram.com/hc_nail_megu"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.694221,
+    "lng": 135.50769,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "care",
+        "foot"
+      ],
+      "hours": "12:00-22:00",
+      "closed": "irregular"
+    }
+  },
+  {
+    "id": "rino-nail-osaka-kita",
+    "name": "Rino Nail",
+    "area": "osaka-kita",
+    "address": "〒530-0012 大阪府大阪市北区 Shibata 1-12-7 8階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://rino-nail.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000273234/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 6 6376 0702",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://rino-nail.com/",
+      "https://www.facebook.com/rino.nail",
+      "https://www.instagram.com/rino_nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.707745,
+    "lng": 135.497025,
+    "facebook": "https://www.facebook.com/rino.nail",
+    "japan": {
+      "offers": [
+        "gel",
+        "care",
+        "paragel",
+        "fillin"
+      ],
+      "hours": "10:00-22:00"
+    }
+  },
+  {
+    "id": "wardrobe-by-cherie-osaka-kita",
+    "name": "Wardrobe by Cherie",
+    "area": "osaka-kita",
+    "address": "〒531-0072 大阪府大阪市北区3-5-8 Toyosaki",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.cherie.jp/salon",
+    "bookingUrl": "https://lin.ee/leoHQyk",
+    "bookingPlatform": "line",
+    "phone": "+81 6 6292 5565",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 6600
+      },
+      {
+        "service": "nail-salons",
+        "label": "ラメグラデーション",
+        "amount": 7700
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデーション",
+        "amount": 8250
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ/逆フレンチ/マーブル",
+        "amount": 8800
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェル・スカルプ",
+        "amount": 3300,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.cherie.jp/salon",
+    "sourceUrls": [
+      "http://www.cherie.jp/salon",
+      "https://www.cherie.jp/salon",
+      "https://www.facebook.com/183267625351668"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.711079,
+    "lng": 135.49884,
+    "facebook": "https://www.facebook.com/183267625351668",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "lashes"
+      ],
+      "closed": "none",
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "maninail-plus-osaka-kita",
+    "name": "maninail Plus 天満橋店",
+    "area": "osaka-kita",
+    "address": "〒530-0042 大阪府大阪市北区天満橋1丁目8-50 帝国ホテル地下1F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://maninail.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 50 3033 3314",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "整え→甘皮ケア→磨き",
+        "amount": 4800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→甘皮ケア→磨き→保湿パックorマッサージ",
+        "amount": 5900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→甘皮ケア→磨き→スクラブ→保湿パック→マッサージ",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→甘皮ケア→ジェルポリッシュ",
+        "amount": 4800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→甘皮ケア→マニキュア",
+        "amount": 5900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス→整え→甘皮ケア→磨き",
+        "amount": 5900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス→整え→甘皮ケア→磨き→足裏ケア",
+        "amount": 8100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス→整え→甘皮ケア→磨き→足裏ケア→スクラブ→マッサージ",
+        "amount": 9200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス→整え→甘皮ケア→ジェルポリッシュ",
+        "amount": 5900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス→整え→甘皮ケア→ぺディキュア",
+        "amount": 7000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→ドライケア→クリアジェル",
+        "amount": 6600,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→ドライケア→ジェル一色塗りorグラデーション (ハンド)",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→ドライケア→シンプルアート",
+        "amount": 8800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→ドライケア→アート",
+        "amount": 9900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→ドライケア→長さ出し→ジェルコース",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→ドライケア→ジェル一色塗りorグラデーション (フット)",
+        "amount": 8800,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://maninail.com/",
+    "sourceUrls": [
+      "https://maninail.com/",
+      "https://www.facebook.com/1280812051782063",
+      "https://www.instagram.com/maninail_2013"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.701756,
+    "lng": 135.518219,
+    "facebook": "https://www.facebook.com/1280812051782063",
+    "chain": "maninail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "hair",
+        "facial"
+      ]
+    }
+  },
+  {
+    "id": "maonail-osaka-kita",
+    "name": "maonail",
+    "area": "osaka-kita",
+    "address": "〒530-0047 大阪府大阪市北区西天満2-6-8",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://maonail.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 6 4397 4643",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://maonail.jp/",
+      "https://www.facebook.com/425230417623581",
+      "https://www.instagram.com/maonail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.69545,
+    "lng": 135.501373,
+    "facebook": "https://www.facebook.com/425230417623581",
+    "japan": {
+      "offers": [
+        "gel",
+        "art"
+      ],
+      "hours": "10:00-17:00",
+      "reserve": true
+    }
+  },
+  {
+    "id": "eruaru-nail-salon-osaka-kita",
+    "name": "エルアールネイルサロン",
+    "area": "osaka-kita",
+    "address": "〒530-0001 大阪府大阪市北区梅田1丁目2-2",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.lr-nailsalon.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000276057/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 6 6343 1703",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリア、ラメグラデ /1カラー",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリア/1カラー 2本のせ放題",
+        "amount": 7700
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリア/1カラー 3本のせ放題",
+        "amount": 8800
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリア/1カラー 4本のせ放題",
+        "amount": 9900
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリア/1カラー 5本のせ放題",
+        "amount": 11000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ビルダージェル(爪強化ジェル)",
+        "amount": 3300
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェル10本",
+        "amount": 5500,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフ(ファイル 長さ整え込み)",
+        "amount": 3850,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチネイル",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "2回目以降付け替えのオフは",
+        "amount": 1650,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルケア",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ピーリング(ハンドのみ)",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "パラフィンパック(ハンドのみ)",
+        "amount": 1320,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ウォーターケア",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質スタンダードコース(リフィル込)",
+        "amount": 4300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質スペシャルコース(ひざ下マッサージ、保湿、リフィル込)",
+        "amount": 6300,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://lr-nailsalon.com/",
+    "sourceUrls": [
+      "http://lr-nailsalon.com/",
+      "https://www.lr-nailsalon.com/",
+      "https://www.facebook.com/LRNAILSALON.UMEDA"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.698841,
+    "lng": 135.498001,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot"
+      ],
+      "hours": "09:00-18:00",
+      "closed": "none",
+      "tax": "incl",
+      "parking": true
+    }
+  },
+  {
+    "id": "jojo-osaka-kita",
+    "name": "ネイルサロンjojo",
+    "area": "osaka-kita",
+    "address": "〒530-0047 大阪府大阪市北区西天満4丁目11−8-204",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://jojo-nail.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー・ラメグラデーション",
+        "amount": 5300
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデーション",
+        "amount": 6500
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチネイル",
+        "amount": 7000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ミラーネイル",
+        "amount": 7500
+      },
+      {
+        "service": "nail-salons",
+        "label": "マグネット&ミラーネイル",
+        "amount": 7900
+      },
+      {
+        "service": "nail-salons",
+        "label": "ブライダルネイルコース",
+        "amount": 12000,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "O・P・I ネイルエンビー",
+        "amount": 4290,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルケアコース",
+        "amount": 4300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "メンズケア",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプチュア クリア",
+        "amount": 7000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプフィルイン",
+        "amount": 5800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルネイル オフのみ",
+        "amount": 3800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルネイル オフケア付き",
+        "amount": 4800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "FOOT ワンカラーコース",
+        "amount": 6800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "FOOT 持ち込みアート",
+        "amount": 10500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "FOOT ケアのみ",
+        "amount": 4800,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.jojo-nail.com/",
+    "sourceUrls": [
+      "http://www.jojo-nail.com/",
+      "http://jojo-nail.com/",
+      "https://www.facebook.com/269950009737159",
+      "https://www.instagram.com/mayu08240"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.697502,
+    "lng": 135.502686,
+    "facebook": "https://www.facebook.com/269950009737159",
+    "chain": "jojo-nail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "ingrown",
+        "lashes",
+        "brows",
+        "wax",
+        "men",
+        "bridal"
+      ],
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "minitto-nails-osaka-kita",
+    "name": "ミニットネイルズ",
+    "area": "osaka-kita",
+    "address": "〒530-0001 大阪府大阪市北区梅田1丁目11-4",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://minutes.co.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 6 4400 5209",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.minutes.co.jp",
+      "https://minutes.co.jp/",
+      "https://www.facebook.com/115186059028470"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.699871,
+    "lng": 135.498825,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions"
+      ]
+    }
+  },
+  {
+    "id": "runa-nail-nail-salon-osaka-kita",
+    "name": "ルナネイル -梅田 ネイルサロン",
+    "area": "osaka-kita",
+    "address": "〒530-0027 大阪府大阪市北区堂山町 大信東梅田ビル2F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/lunanailumeda/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 6 6364 7779",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ameblo.jp/lunanailumeda/",
+      "https://ameblo.jp/lunanailumeda/",
+      "https://www.facebook.com/167721540101590"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.704803,
+    "lng": 135.502396,
+    "facebook": "https://www.facebook.com/167721540101590",
+    "japan": {
+      "offers": [
+        "gel",
+        "paragel"
+      ]
+    }
+  },
+  {
+    "id": "rei-nail-serekutoshoppu-osaka-kita",
+    "name": "レイ ネイル&セレクトショップ",
+    "area": "osaka-kita",
+    "address": "〒530-0003 大阪府大阪市北区堂島2-1-34大西ビル302",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.leinail.jp/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000348485/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 6 6345 0166",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.leinail.jp/",
+      "https://www.facebook.com/655606914466945",
+      "https://www.instagram.com/leinail_0703"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.696552,
+    "lng": 135.495468,
+    "facebook": "https://www.facebook.com/655606914466945",
+    "japan": {
+      "offers": [
+        "gel",
+        "foot"
+      ],
+      "stations": [
+        [
+          "西梅田駅",
+          2
+        ],
+        [
+          "北新地駅",
+          4
+        ]
+      ]
+    }
+  },
+  {
+    "id": "salon-ramerikku-osaka-kita",
+    "name": "育爪サロン ラメリック 大阪梅田店",
+    "area": "osaka-kita",
+    "address": "〒531-0072 大阪府大阪市北区豊崎3-10-2 アイアンドエフ梅田404",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ikuzume.jp/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000725847/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 6 6371 8488",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "育爪ハンドケア",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "育爪フットケア",
+        "amount": 7700,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://ikuzume.jp/",
+    "sourceUrls": [
+      "https://ikuzume.jp/",
+      "https://www.facebook.com/146234362151815",
+      "https://www.instagram.com/ikuzume"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.70937,
+    "lng": 135.498871,
+    "japan": {
+      "offers": [
+        "gel",
+        "care",
+        "foot",
+        "ingrown",
+        "facial"
+      ],
+      "hours": "10:00-17:30",
+      "closed": "we,th",
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-salon-osaka-miyakojima-344fc",
+    "name": "LR Nail Salon 都島店",
+    "area": "osaka-miyakojima",
+    "address": "〒534-0016 大阪府大阪市都島区友渕町2-9-23",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/lr-miyakojima/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 6 6929 3009",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ameblo.jp/lr-miyakojima/",
+      "https://ameblo.jp/lr-miyakojima/",
+      "https://www.facebook.com/128513340639196"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.78326,
+    "lng": 135.648117,
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "foot"
+      ]
+    }
+  },
+  {
+    "id": "nice-nail-osaka-miyakojima",
+    "name": "ジェルネイル専門店 NICE NAIL 京橋店",
+    "area": "osaka-miyakojima",
+    "address": "〒534-0024 大阪府大阪市都島区東野田町2丁目9-13 松和京橋ビル7階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nice-nail.com/salonlp/kansai/kyobashi/",
+    "bookingUrl": "https://page.line.me/462nigaw",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "うるつやオーロラネイル",
+        "amount": 5200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ソフトジェルネイルオフ",
+        "amount": 3990,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ソフトジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "長さ出し・2~10本",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nice-nail.com/salonlp/kansai/kyobashi/",
+    "sourceUrls": [
+      "https://www.nice-nail.com/salonlp/kansai/kyobashi/",
+      "https://www.facebook.com/1325614130838989",
+      "https://www.instagram.com/nicenail_official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.69836,
+    "lng": 135.532349,
+    "chain": "nice-nail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "paragel",
+        "fillin",
+        "men"
+      ],
+      "hours": "10:00-20:00",
+      "tax": "incl",
+      "card": true
+    }
+  },
+  {
+    "id": "maninail-care-osaka-naniwa",
+    "name": "Maninail CARE なんば店",
+    "area": "osaka-naniwa",
+    "address": "〒556-0011 大阪府大阪市浪速区難波中1丁目18-8 K2ビル 3F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://maninail.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "整え→甘皮ケア→磨き",
+        "amount": 4800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→甘皮ケア→磨き→保湿パックorマッサージ",
+        "amount": 5900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→甘皮ケア→磨き→スクラブ→保湿パック→マッサージ",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→甘皮ケア→ジェルポリッシュ",
+        "amount": 4800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→甘皮ケア→マニキュア",
+        "amount": 5900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス→整え→甘皮ケア→磨き",
+        "amount": 5900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス→整え→甘皮ケア→磨き→足裏ケア",
+        "amount": 8100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス→整え→甘皮ケア→磨き→足裏ケア→スクラブ→マッサージ",
+        "amount": 9200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス→整え→甘皮ケア→ジェルポリッシュ",
+        "amount": 5900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス→整え→甘皮ケア→ぺディキュア",
+        "amount": 7000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→ドライケア→クリアジェル",
+        "amount": 6600,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→ドライケア→ジェル一色塗りorグラデーション (ハンド)",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→ドライケア→シンプルアート",
+        "amount": 8800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→ドライケア→アート",
+        "amount": 9900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→ドライケア→長さ出し→ジェルコース",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→ドライケア→ジェル一色塗りorグラデーション (フット)",
+        "amount": 8800,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://maninail.com/",
+    "sourceUrls": [
+      "http://maninail.com/",
+      "https://www.facebook.com/851158431408188",
+      "https://www.instagram.com/maninail_2013"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.668655,
+    "lng": 135.47258,
+    "chain": "maninail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "hair",
+        "facial"
+      ]
+    }
+  },
+  {
+    "id": "un-by-ao-osaka-nishi",
+    "name": "UN by ao.",
+    "area": "osaka-nishi",
+    "address": "〒550-0005 大阪府大阪市西区 Nishihonmachi 1-6-8 Ss Build. Honmachi Nishi 3階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.unbyao.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 70 3968 6385",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://unbyao.com/",
+      "https://www.unbyao.com/",
+      "https://www.facebook.com/106522562344018",
+      "https://www.instagram.com/unbyao"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.682804,
+    "lng": 135.496414,
+    "facebook": "https://www.facebook.com/106522562344018",
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "paragel",
+        "fillin"
+      ]
+    }
+  },
+  {
+    "id": "eyenail-m-osaka-nishi",
+    "name": "eyenail M",
+    "area": "osaka-nishi",
+    "address": "〒550-0002 大阪府大阪市西区江戸堀1丁目21-4 MRK EDOBORI 1F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.eyenailm.com/",
+    "bookingUrl": "https://line.me/R/ti/p/%40738cdklb",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.eyenailm.com/",
+      "https://www.facebook.com/eyenailm",
+      "https://www.instagram.com/eyenail_m"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.688583,
+    "lng": 135.494781,
+    "facebook": "https://www.facebook.com/eyenailm",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "paragel",
+        "lashes"
+      ],
+      "closed": "irregular",
+      "card": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "amu-nail-osaka-nishi",
+    "name": "アムネイル",
+    "area": "osaka-nishi",
+    "address": "〒550-0015 大阪府大阪市西区南堀江1-16-16-ゼフェロス南堀江508",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://amunail.amebaownd.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000473261/",
+    "bookingPlatform": "hotpepper",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://amunail.amebaownd.com/",
+      "https://www.facebook.com/100744648045262"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.670784,
+    "lng": 135.494812,
+    "japan": {
+      "offers": [
+        "gel",
+        "foot"
+      ],
+      "hours": "10:00-20:00"
+    }
+  },
+  {
+    "id": "embellir-osaka-nishinari",
+    "name": "Embellir アンベリール",
+    "area": "osaka-nishinari",
+    "address": "〒557-0044 大阪府大阪市西成区玉出中1丁目4-5",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.embellir37.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 70 6509 3786",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー",
+        "amount": 4200
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション(ラメ/カラー)",
+        "amount": 4200
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 4400
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店付け替えオフ",
+        "amount": 1300,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.embellir37.com/",
+    "sourceUrls": [
+      "https://www.embellir37.com/"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.628864,
+    "lng": 135.492722,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "facial"
+      ],
+      "hours": "10:00-17:30",
+      "closed": "irregular",
+      "tax": "incl",
+      "card": true
+    }
+  },
+  {
+    "id": "lefreak-osaka-nishinari",
+    "name": "Lefreak(レフリーク)",
+    "area": "osaka-nishinari",
+    "address": "〒557-0012 大阪府大阪市西成区 Shotenshita 2-10-12 三共ビル90 103",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://amaduo-llc.com/free/lefreak",
+    "bookingUrl": "https://lin.ee/PwN580P",
+    "bookingPlatform": "line",
+    "phone": "+81 6 7222 3522",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "定額ジェル〈プレミアムデザイン〉",
+        "amount": 9000
+      },
+      {
+        "service": "nail-salons",
+        "label": "定額ジェル〈スタンダードデザイン〉",
+        "amount": 7000
+      },
+      {
+        "service": "nail-salons",
+        "label": "定額ジェル〈シンプルデザイン〉",
+        "amount": 6000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェル クリア・ワンカラー・ラメグラデーション",
+        "amount": 5000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェル フレンチネイル",
+        "amount": 7000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェル カラーグラデーション",
+        "amount": 7000
+      },
+      {
+        "service": "nail-salons",
+        "label": "定額フットジェル",
+        "amount": 9900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット ジェルワンカラー",
+        "amount": 6500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "〈当店のネイル付け替え〉ソフトジェル オフ",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "〈当店/他店付け替え〉ハードジェル・スカルプチュア オフ",
+        "amount": 3850,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ソフトジェル オフ〈オフのみ〉",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェル〈オフのみ〉",
+        "amount": 3850,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットケアコース",
+        "amount": 6600,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット 爪切り",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンド ファイリング",
+        "amount": 1100,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://amaduo-llc.com/free/lefreak",
+    "sourceUrls": [
+      "https://amaduo-llc.com/free/lefreak",
+      "https://www.facebook.com/102059069202717",
+      "https://www.instagram.com/lefreak103"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.634869,
+    "lng": 135.500854,
+    "facebook": "https://www.facebook.com/102059069202717",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "wax"
+      ]
+    }
+  },
+  {
+    "id": "nail-eye-cdm-osaka-suminoe",
+    "name": "Nail & Eye cdm",
+    "area": "osaka-suminoe",
+    "address": "〒559-0016 大阪府大阪市住之江区西加賀屋1丁目1−44",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://cdm-cdmjouer.com/",
+    "bookingUrl": "https://liff.line.me/1645278921-kWRPP32q?openerPlatform=native&openerKey=urlSchema%3Aexternal&accountId=643yfpqv",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://cdm-cdmjouer.com/",
+      "https://www.facebook.com/203407019780174"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.621033,
+    "lng": 135.476074,
+    "facebook": "https://www.facebook.com/203407019780174",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "ingrown",
+        "lashes",
+        "brows",
+        "wax"
+      ],
+      "hours": "10:00-20:00"
+    }
+  },
+  {
+    "id": "nice-nail-osaka-sumiyoshi",
+    "name": "ジェルネイル専門店 NICE NAIL 長居店",
+    "area": "osaka-sumiyoshi",
+    "address": "〒558-0004 大阪府大阪市住吉区長居東4丁目6-3 阪下ビル5階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nice-nail.com/salonlp/kansai/nagai/",
+    "bookingUrl": "https://page.line.me/462nigaw",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "うるつやオーロラネイル",
+        "amount": 5200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ソフトジェルネイルオフ",
+        "amount": 3990,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ソフトジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "長さ出し・2~10本",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nice-nail.com/salonlp/kansai/nagai/",
+    "sourceUrls": [
+      "https://www.nice-nail.com/salonlp/kansai/nagai/",
+      "https://www.instagram.com/nicenail_official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.609547,
+    "lng": 135.513443,
+    "chain": "nice-nail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "paragel",
+        "fillin",
+        "men"
+      ],
+      "hours": "10:00-20:00",
+      "tax": "incl",
+      "card": true
+    }
+  },
+  {
+    "id": "private-salon-s-nail-osaka-tennoji",
+    "name": "private salon S-nail",
+    "area": "osaka-tennoji",
+    "address": "〒543-0054 大阪府大阪市天王寺区 Minamikawahoricho 9-9 是空TENNOJI 天王寺704号室",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://s-nail.info/",
+    "bookingUrl": "https://line.me/R/ti/p/%40855rjbic",
+    "bookingPlatform": "line",
+    "phone": "+81 6 6777 5599",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ハンド定額デザイン7500",
+        "amount": 7500
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンド定額デザイン9000",
+        "amount": 9000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンド持ち込みデザイン",
+        "amount": 6000,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "リピート 深爪矯正スタンダードコース(クリア)",
+        "amount": 7500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "リピート 深爪矯正プレミアム育爪コース(クリアorつや消し)",
+        "amount": 8500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "リピート 深爪矯正スタンダードコース(ワンカラー)",
+        "amount": 8000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "深爪矯正10本長さ出しコース(クリア)",
+        "amount": 12500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "深爪矯正10本長さ出しコース(ワンカラー)",
+        "amount": 13000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "深爪矯正フットコース",
+        "amount": 10500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットart2本コース",
+        "amount": 8000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット持ち込みデザイン",
+        "amount": 7000,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "お勧めの最強ネイルケア",
+        "amount": 4300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "育爪 ネイルケアパック",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【全員】深爪矯正10本長さ出しコース(クリア)",
+        "amount": 12500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【全員】深爪矯正10本長さ出しコース(ワンカラー)",
+        "amount": 13000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【全員】深爪矯正フットコース",
+        "amount": 10500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://s-nail.info/",
+    "sourceUrls": [
+      "https://s-nail.info/",
+      "https://www.facebook.com/339838020046526"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.647476,
+    "lng": 135.517715,
+    "facebook": "https://www.facebook.com/339838020046526",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "ingrown"
+      ],
+      "stations": [
+        [
+          "天王寺駅",
+          3
+        ]
+      ],
+      "hours": "10:30-18:00",
+      "closed": "mo,su",
+      "parking": true
+    }
+  },
+  {
+    "id": "nail-militam-osaka-tennoji",
+    "name": "上本町・谷町九丁目*Nail militam",
+    "area": "osaka-tennoji",
+    "address": "〒543-0002 大阪府大阪市天王寺区上汐3-8-4 316号室",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailmilitam.amebaownd.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー/ラメグラ",
+        "amount": 8800
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットワンカラー",
+        "amount": 9900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "FOOT角質ケア",
+        "amount": 4950,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットメニューへ変更",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "4週経過当オフ",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "再来店他店オフ",
+        "amount": 1650,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店•他店オフ",
+        "amount": 2750,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://nailmilitam.amebaownd.com/",
+    "sourceUrls": [
+      "https://nailmilitam.amebaownd.com/",
+      "https://www.facebook.com/646552088776339"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.665958,
+    "lng": 135.516907,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "lashes"
+      ],
+      "tax": "incl",
+      "reserve": true
+    }
+  },
+  {
+    "id": "garnet-osaka-yodogawa",
+    "name": "Garnet",
+    "area": "osaka-yodogawa",
+    "address": "〒532-0011 大阪府大阪市淀川区西中島6-7-30 SPIRA4-A",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://garnet-nail.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 6 7182 3132",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.garnet-nail.com/",
+      "https://garnet-nail.com/",
+      "https://www.facebook.com/garnet.nail.nao"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.72826,
+    "lng": 135.497147,
+    "facebook": "https://www.facebook.com/garnet.nail.nao",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "ingrown",
+        "men"
+      ],
+      "stations": [
+        [
+          "地下鉄西中島南方駅",
+          3
+        ],
+        [
+          "阪急南方駅",
+          5
+        ],
+        [
+          "新大阪駅",
+          10
+        ]
+      ],
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-salon-osaka-yodogawa-d6577",
+    "name": "Nail Salon.U",
+    "area": "osaka-yodogawa",
+    "address": "〒532-0011 大阪府大阪市淀川区西中島4丁目5-27 雲龍ビル401号室",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://u3u.co.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 6 6390 0880",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://u3u.co.jp/",
+      "https://www.facebook.com/110412491685760",
+      "https://www.instagram.com/nail_indiba_.u"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.72736,
+    "lng": 135.497253,
+    "facebook": "https://www.facebook.com/110412491685760",
+    "japan": {
+      "offers": [
+        "care",
+        "fillin"
+      ],
+      "hours": "10:00-21:00"
+    }
+  },
+  {
+    "id": "sowandu-buresu-karumu-nail-salon-kofure-osaka-yodogawa",
+    "name": "ソワンドゥ・ブレス・カルム × ネイルサロン・コフレ 西中島店",
+    "area": "osaka-yodogawa",
+    "address": "〒532-0011 大阪府大阪市淀川区西中島3丁目10−13",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://brace.co.jp/shop/%E8%A5%BF%E4%B8%AD%E5%B3%B6%E5%BA%97/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000649489/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 6 6305 6940",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ネイルケア",
+        "amount": 3850,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット角質ケア",
+        "amount": 3850,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーリング(ネイルポリッシュ)",
+        "amount": 2720,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://brace.co.jp/salon/998?tmp=1",
+    "sourceUrls": [
+      "http://brace.co.jp/salon/998?tmp=1",
+      "http://brace.co.jp/shop/%E8%A5%BF%E4%B8%AD%E5%B3%B6%E5%BA%97/",
+      "https://www.facebook.com/497144627429790"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.727901,
+    "lng": 135.500259,
+    "chain": "brace.co.jp",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "lashes",
+        "hair",
+        "men"
+      ],
+      "hours": "11:00-21:00",
+      "closed": "mo",
+      "tax": "incl",
+      "card": true
+    }
+  }
+]

@@ -1,0 +1,405 @@
+[
+  {
+    "id": "limo-nail-takamatsu",
+    "name": "Limo nail",
+    "area": "takamatsu",
+    "address": "〒760-0079 香川県高松市松縄町 1094-13-2F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://limo-nail.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 70 5512 0123",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ハンドベーシック",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドケア",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットベーシック",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットジェル",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルで長さ出し(クリア)",
+        "amount": 9900,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://limo-nail.com/",
+    "sourceUrls": [
+      "http://limo-nail.com/",
+      "https://limo-nail.com/",
+      "https://www.facebook.com/247642091957263",
+      "https://www.instagram.com/limo_nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.315701,
+    "lng": 134.063553,
+    "facebook": "https://www.facebook.com/247642091957263",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "lashes",
+        "bridal"
+      ],
+      "hours": "09:00-19:00",
+      "reserve": true
+    }
+  },
+  {
+    "id": "nudie-takamatsu",
+    "name": "Nudie (ヌーディー)",
+    "area": "takamatsu",
+    "address": "〒760-0043 香川県高松市今新町7-16 新名ビル2階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nudie.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 87 811 5859",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nudie.jp/",
+      "https://www.facebook.com/nudie.takamatsu"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.343849,
+    "lng": 134.052673,
+    "facebook": "https://www.facebook.com/nudie.takamatsu",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "hair",
+        "facial",
+        "men",
+        "bridal"
+      ],
+      "hours": "10:00-20:00",
+      "reserve": true
+    }
+  },
+  {
+    "id": "with-me-nail-takamatsu",
+    "name": "With Me Nail",
+    "area": "takamatsu",
+    "address": "〒761-0113 香川県高松市屋島西町2453-20 RENOWA-YASHIMA 102",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://with-me-nail.net/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000305565/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 87 880 6994",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://with-me-nail.net/",
+      "https://www.facebook.com/417603031632379",
+      "https://www.instagram.com/with_me_nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.350624,
+    "lng": 134.091919,
+    "facebook": "https://www.facebook.com/417603031632379",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "fillin",
+        "ingrown",
+        "men",
+        "bridal"
+      ],
+      "stations": [
+        [
+          "潟元駅",
+          15
+        ]
+      ],
+      "hours": "09:00-20:00",
+      "closed": "irregular",
+      "card": true
+    }
+  },
+  {
+    "id": "karuzu-nail-takamatsu",
+    "name": "カールズネイル 本店",
+    "area": "takamatsu",
+    "address": "〒760-0051 香川県高松市南新町1-3",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.carlsjapan.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 87 862 7222",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "シンプルジェルコース(ワンカラー・グラデーション)",
+        "amount": 6600
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリアジェルコース(透明ジェル)",
+        "amount": 4400
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリア・ナチュラル",
+        "amount": 11000
+      },
+      {
+        "service": "nail-salons",
+        "label": "自爪を育てるハンドケア・フットケア(保湿マッサージ付き)",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "爪の整形・甘皮処理・つや出し・爪強化剤",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "マニキュアカラー",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "パラフィンパック(ハンドのみ)",
+        "amount": 1650,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "足裏角質スペシャルケア(むくみ改善マッサージ付き)",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "巻き爪矯正ケア",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "付替え時のジェルオフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "自爪に戻すジェルオフ(保湿ケア込み)",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "アクリル長さだし",
+        "amount": 1100,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチスカルプ",
+        "amount": 16500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ラメスカルプ",
+        "amount": 13200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.carlsjapan.com/",
+    "sourceUrls": [
+      "http://www.carlsjapan.com/",
+      "https://www.facebook.com/280131412111043"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.341564,
+    "lng": 134.049454,
+    "facebook": "https://www.facebook.com/280131412111043",
+    "chain": "carlsjapan.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "ingrown",
+        "lashes",
+        "hair"
+      ],
+      "hours": "10:00-19:00"
+    }
+  },
+  {
+    "id": "nail-salon-takamatsu-77f2a",
+    "name": "カールズネイルレインボー店",
+    "area": "takamatsu",
+    "address": "〒761-8075 香川県高松市多肥下町1551-12",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.carlsjapan.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 87 814 4888",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "シンプルジェルコース(ワンカラー・グラデーション)",
+        "amount": 6600
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリアジェルコース(透明ジェル)",
+        "amount": 4400
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリア・ナチュラル",
+        "amount": 11000
+      },
+      {
+        "service": "nail-salons",
+        "label": "自爪を育てるハンドケア・フットケア(保湿マッサージ付き)",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "爪の整形・甘皮処理・つや出し・爪強化剤",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "マニキュアカラー",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "パラフィンパック(ハンドのみ)",
+        "amount": 1650,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "足裏角質スペシャルケア(むくみ改善マッサージ付き)",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "巻き爪矯正ケア",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "付替え時のジェルオフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "自爪に戻すジェルオフ(保湿ケア込み)",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "アクリル長さだし",
+        "amount": 1100,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチスカルプ",
+        "amount": 16500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ラメスカルプ",
+        "amount": 13200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.carlsjapan.com",
+    "sourceUrls": [
+      "http://www.carlsjapan.com"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.30006,
+    "lng": 134.06015,
+    "chain": "carlsjapan.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "ingrown",
+        "lashes",
+        "hair"
+      ],
+      "hours": "10:00-20:00",
+      "closed": "none"
+    }
+  }
+]

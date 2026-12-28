@@ -1,0 +1,101 @@
+[
+  {
+    "id": "hair-and-nail-garden-takatsuki",
+    "name": "Hair and Nail Garden",
+    "area": "takatsuki",
+    "address": "〒569-1115 大阪府高槻市 Kosobecho 1-11-20 バックス高槻古曽部 1階 旧 サポートプラザ",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/hairmake-garden/",
+    "bookingUrl": "https://lin.ee/TjaTZsO",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ameblo.jp/hairmake-garden/",
+      "https://ameblo.jp/hairmake-garden/",
+      "https://www.facebook.com/503278926404196"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.856113,
+    "lng": 135.619583,
+    "facebook": "https://www.facebook.com/503278926404196",
+    "japan": {
+      "offers": [
+        "care",
+        "hair",
+        "facial"
+      ],
+      "parking": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "nails-goo-takatsuki",
+    "name": "Nails Goo",
+    "area": "takatsuki",
+    "address": "〒569-0803 大阪府高槻市高槻町17-4-1階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.growncare.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 72 685 5959",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.growncare.jp/",
+      "https://www.growncare.jp/",
+      "https://www.facebook.com/202562086545449",
+      "https://www.instagram.com/growncare"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.85183,
+    "lng": 135.620773,
+    "facebook": "https://www.facebook.com/202562086545449",
+    "japan": {
+      "offers": [
+        "gel",
+        "hair"
+      ],
+      "hours": "10:00-18:00",
+      "closed": "irregular"
+    }
+  },
+  {
+    "id": "nail-room-cololier-takatsuki",
+    "name": "nail room cololier (コロリエ)",
+    "area": "takatsuki",
+    "address": "〒569-1123 大阪府高槻市 Akutagawacho 2-14-5 エイトビル 3E",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://colorier.amebaownd.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nail-colorier.com/",
+      "https://colorier.amebaownd.com/",
+      "https://www.facebook.com/1561007240859226"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.852497,
+    "lng": 135.615082,
+    "facebook": "https://www.facebook.com/1561007240859226",
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "care",
+        "foot"
+      ],
+      "reserve": true
+    }
+  }
+]

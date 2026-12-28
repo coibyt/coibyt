@@ -1,0 +1,268 @@
+[
+  {
+    "id": "nail-salon-murir-miyazaki",
+    "name": "Nail salon Murir",
+    "area": "miyazaki",
+    "address": "〒880-0053 宮崎県宮崎市神宮2-2-92 くすのきビル2階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://beans2-nail.com/",
+    "bookingUrl": "https://lin.ee/yZ24MpJ",
+    "bookingPlatform": "line",
+    "phone": "+81 985 32 3226",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー(1色) 色塗り",
+        "amount": 7700
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション・フレンチ・マーブル",
+        "amount": 8800
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーリング(色塗り)",
+        "amount": 1650,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーリング(フットバス込み) (フットバス込)",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "バフィング 爪磨き",
+        "amount": 1650,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://beans2-nail.com/",
+    "sourceUrls": [
+      "https://beans2-nail.com/",
+      "https://www.facebook.com/804389066256022",
+      "https://www.instagram.com/beansbeans7111"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 31.933449,
+    "lng": 131.421478,
+    "facebook": "https://www.facebook.com/804389066256022",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "lashes",
+        "men"
+      ],
+      "hours": "10:00-19:00",
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "nail-salon-noel-miyazaki",
+    "name": "Nail salon Noel",
+    "area": "miyazaki",
+    "address": "〒880-0855 宮崎県宮崎市田代町 247-3 2F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://miyazaki-noel.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 80 4277 4833",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー",
+        "amount": 4000
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション",
+        "amount": 4500
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店オフ【ソフトジェル】",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプ【長し出し10本】",
+        "amount": 5000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店付替えオフ【ソフトジェル】",
+        "amount": 1000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店付け替えオフ【ハードジェル・スカルプ】",
+        "amount": 1500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店オフ【スカルプ】",
+        "amount": 2500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店オフ【ソフトジェル】",
+        "amount": 2500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店オフ【ハードジェル・スカルプ】",
+        "amount": 3000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://miyazaki-noel.com/",
+    "sourceUrls": [
+      "https://miyazaki-noel.com/",
+      "https://www.instagram.com/noel.miyazaki"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 31.902515,
+    "lng": 131.450668,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot"
+      ],
+      "hours": "10:00-17:00",
+      "closed": "irregular",
+      "tax": "incl",
+      "parking": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "keiti-nail-miyazaki",
+    "name": "ケイティーネイル",
+    "area": "miyazaki",
+    "address": "〒880-0056 宮崎県宮崎市神宮東2-3-25",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://k-t-nail.com/",
+    "bookingUrl": "https://line.me/R/ti/p/@292ojsfh",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://k-t-nail.com/",
+      "https://www.facebook.com/1004539302749300",
+      "https://www.instagram.com/k.t.nail_saya2117"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 31.936691,
+    "lng": 131.428787,
+    "facebook": "https://www.facebook.com/1004539302749300",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "ingrown"
+      ],
+      "stations": [
+        [
+          "神宮駅",
+          2
+        ],
+        [
+          "宮崎神宮駅",
+          5
+        ]
+      ],
+      "hours": "13:00-23:00",
+      "closed": "irregular",
+      "parking": true
+    }
+  },
+  {
+    "id": "starsapphire-miyazaki",
+    "name": "ネイル&ビューティーサロン StarSapphire",
+    "area": "miyazaki",
+    "address": "〒880-0905 宮崎県宮崎市中村西2丁目6-5-1サファイアビル2階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.star-sapphire0615.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 985 64 8681",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "アートコース",
+        "amount": 6000
+      },
+      {
+        "service": "nail-salons",
+        "label": "エアブラシアート",
+        "amount": 3000,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ダブルフレンチ",
+        "amount": 7000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイル同時施術の場合",
+        "amount": 1000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.star-sapphire0615.jp/",
+    "sourceUrls": [
+      "http://www.star-sapphire0615.jp/",
+      "https://www.star-sapphire0615.jp/",
+      "https://www.facebook.com/%E3%83%8D%E3%82%A4%E3%83%AB%E3%83%93%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%BC%E3%82%B5%E3%83%AD%E3%83%B3-StarSapphire-1007220842636001",
+      "https://www.instagram.com/nail.star.sapphire"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 31.898596,
+    "lng": 131.417999,
+    "facebook": "https://www.facebook.com/%E3%83%8D%E3%82%A4%E3%83%AB%E3%83%93%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%BC%E3%82%B5%E3%83%AD%E3%83%B3-StarSapphire-1007220842636001",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "ingrown",
+        "lashes",
+        "facial",
+        "men"
+      ],
+      "hours": "10:00-20:00",
+      "tax": "excl",
+      "parking": true
+    }
+  }
+]

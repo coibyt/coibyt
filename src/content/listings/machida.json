@@ -1,0 +1,279 @@
+[
+  {
+    "id": "nail-station-machida",
+    "name": "NAIL STATION ルミネ町田店",
+    "area": "machida",
+    "address": "〒194-0013 東京都町田市原町田6-1-11 ルミネ町田10F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailstation.jp/salon/lumine-machida",
+    "bookingUrl": "https://lin.ee/X9hVq5O",
+    "bookingPlatform": "line",
+    "phone": "+81 42 710 1588",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nailstation.jp/salon/lumine-machida",
+      "https://www.instagram.com/nailstation_official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.542133,
+    "lng": 139.445984,
+    "chain": "nailstation.jp",
+    "japan": {
+      "offers": [
+        "gel",
+        "care",
+        "foot",
+        "paragel",
+        "men",
+        "kids"
+      ],
+      "hours": "10:30-20:30",
+      "closed": "irregular",
+      "card": true
+    }
+  },
+  {
+    "id": "nail-salon-dentty-machida",
+    "name": "Nail Salon Dentty",
+    "area": "machida",
+    "address": "〒194-0013 東京都町田市原町田6丁目21-18",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://dentty.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000221687/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 42 726 4960",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー・グラデーション",
+        "amount": 7150
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 7700
+      },
+      {
+        "service": "nail-salons",
+        "label": "選べるデザインアート (ハンド)",
+        "amount": 8250,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "持ち込みデザインアート (ハンド)",
+        "amount": 8800
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー",
+        "amount": 8250
+      },
+      {
+        "service": "nail-salons",
+        "label": "選べるデザインアート (フット)",
+        "amount": 8800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "持ち込みデザインアート (フット)",
+        "amount": 9350,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ソフトジェルオフ(付替)",
+        "amount": 1650,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【HAND】ジェルオフのみ",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【FOOT】ジェルオフのみ",
+        "amount": 4950,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルケア",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "巻き爪&フットケア",
+        "amount": 11000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルと同時施術の方",
+        "amount": 3300,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.dentty.com/",
+    "sourceUrls": [
+      "https://www.dentty.com/",
+      "https://dentty.com/",
+      "https://www.facebook.com/dentty203",
+      "https://www.instagram.com/kasumi_hashimoto"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.542904,
+    "lng": 139.44873,
+    "facebook": "https://www.facebook.com/dentty203",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "ingrown"
+      ],
+      "hours": "10:00-22:30",
+      "closed": "irregular",
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "nail-salon-sha-nail-machida",
+    "name": "ネイルサロン・シャネイル",
+    "area": "machida",
+    "address": "〒194-0013 東京都町田市原町田6丁目17-7 サークビル4F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.shanail.jp",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000051095/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 42 726 2226",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.shanail.jp",
+      "https://www.instagram.com/hiromi_urashima"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.545654,
+    "lng": 139.44696,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot"
+      ],
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-puranningu-machida",
+    "name": "ネイルプランニング",
+    "area": "machida",
+    "address": "〒195-0063 東京都町田市野津田町12−4",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/ever-nail-namiki/",
+    "bookingUrl": "https://lin.ee/A95mk4J",
+    "bookingPlatform": "line",
+    "phone": "+81 80 9673 2257",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ameblo.jp/ever-nail-namiki/",
+      "https://www.facebook.com/234430996430691"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.584328,
+    "lng": 139.431625,
+    "facebook": "https://www.facebook.com/234430996430691",
+    "japan": {
+      "offers": [
+        "gel",
+        "care",
+        "foot",
+        "fillin",
+        "ingrown"
+      ],
+      "hours": "09:00-18:30",
+      "parking": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "byutobatafurai-machida",
+    "name": "ビュートバタフライ",
+    "area": "machida",
+    "address": "〒194-0021 東京都町田市 Nakamachi 1-1-3 町田レオビル 5F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://beaut-butterfly.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 42 729 6642",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "【アートが選べるバイオジェルセット】",
+        "amount": 8400
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルコース (約1.5H)",
+        "amount": 12100
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドケアコース (約1.5H)",
+        "amount": 8800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプチュアコース (約2.5H)",
+        "amount": 23100,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.beaut-butterfly.jp/",
+    "sourceUrls": [
+      "http://www.beaut-butterfly.jp/",
+      "http://beaut-butterfly.jp/",
+      "https://www.facebook.com/175572382559922",
+      "https://www.instagram.com/beautbutterfly"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.545612,
+    "lng": 139.445786,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "lashes",
+        "bridal"
+      ],
+      "tax": "incl",
+      "reserve": true
+    }
+  }
+]

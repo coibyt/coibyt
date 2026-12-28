@@ -1,0 +1,563 @@
+[
+  {
+    "id": "2-by-max-beauty-musashino",
+    "name": "2 by MAX Beauty 吉祥寺",
+    "area": "musashino",
+    "address": "〒180-0004 東京都武蔵野市吉祥寺本町1-11-30",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.2by-maxbeauty.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 422 27 6332",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 4950
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー・ラメグラ",
+        "amount": 6050
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 7150
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンド定額(Design Course A)",
+        "amount": 7150
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンド定額(Design Course B)",
+        "amount": 8250
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンド定額(Design Course C)",
+        "amount": 9350
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドワンカラー",
+        "amount": 4950
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー",
+        "amount": 7700
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットワンカラー",
+        "amount": 6050,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【2回目以降の方】他店ソフトジェル付替オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "自店スカルプ付替オフ",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店スカルプ・ハードジェル付替オフ",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "自店ソフトジェルオフのみ",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ソフトジェルオフのみ",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "自店スカルプオフのみ",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店スカルプオフのみ",
+        "amount": 6600,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.2by-maxbeauty.com/",
+    "sourceUrls": [
+      "https://www.2by-maxbeauty.com/",
+      "https://www.facebook.com/2byMAXBEAUTY"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.704967,
+    "lng": 139.580154,
+    "facebook": "https://www.facebook.com/2byMAXBEAUTY",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "facial"
+      ],
+      "stations": [
+        [
+          "吉祥寺駅",
+          3
+        ]
+      ],
+      "hours": "09:00-21:00",
+      "closed": "irregular",
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "journalier-musashino",
+    "name": "Journalier-ネイル・エステ",
+    "area": "musashino",
+    "address": "〒180-0004 東京都武蔵野市吉祥寺本町1丁目11−30",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://jour-nail.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 50 3155 1899",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://jour-nail.com/",
+      "https://jour-nail.com/",
+      "https://www.facebook.com/150806505085827",
+      "https://www.instagram.com/ayasanyo"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.70446,
+    "lng": 139.57579,
+    "facebook": "https://www.facebook.com/150806505085827",
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "care",
+        "foot",
+        "facial",
+        "kids"
+      ],
+      "stations": [
+        [
+          "吉祥寺駅",
+          2
+        ]
+      ],
+      "hours": "10:00-19:30",
+      "reserve": true
+    }
+  },
+  {
+    "id": "lic-musashino",
+    "name": "Lic",
+    "area": "musashino",
+    "address": "〒180-0004 東京都武蔵野市 Sunnycitykichijoji 404 1-18-3 Kichijoji Honcho",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nail-lic.com/",
+    "bookingUrl": "https://nailbook.jp/nail-salon/16787/reservation/",
+    "bookingPlatform": "nailbook",
+    "phone": "+81 422 69 2089",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "【人気】トライアルネイル",
+        "amount": 7150
+      },
+      {
+        "service": "nail-salons",
+        "label": "トライアルネイル",
+        "amount": 7150
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデーション /10本",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ /10本",
+        "amount": 2750,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルオフのみ",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【単品】お爪磨き",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【単品】角質除去",
+        "amount": 2750,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://nail-lic.com/",
+    "sourceUrls": [
+      "https://nail-lic.com/",
+      "https://www.nail-lic.com/",
+      "https://www.facebook.com/873448086118372",
+      "https://www.instagram.com/nailsalon_lic"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.704445,
+    "lng": 139.581177,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot"
+      ],
+      "stations": [
+        [
+          "吉祥寺駅",
+          2
+        ]
+      ],
+      "hours": "10:00-19:00",
+      "closed": "irregular",
+      "tax": "incl",
+      "card": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-care-salon-miura-musashino",
+    "name": "NAIL CARE SALON miura",
+    "area": "musashino",
+    "address": "〒180-0004 東京都武蔵野市吉祥寺本町2丁目8-11",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://miuranail.jp",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 422 21 2339",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "特割Gel",
+        "amount": 8030
+      },
+      {
+        "service": "nail-salons",
+        "label": "定額アート",
+        "amount": 6380,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 6930
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ、グラデーション",
+        "amount": 9130
+      },
+      {
+        "service": "nail-salons",
+        "label": "Polish カラーリング(エナメル)",
+        "amount": 1980,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーリング",
+        "amount": 5280,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店のジェルネイルオフ(自爪戻し)",
+        "amount": 3410,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店サロン様のジェルネイルオフ(自爪戻し)",
+        "amount": 5610,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://miuranail.jp",
+    "sourceUrls": [
+      "http://miuranail.jp",
+      "https://www.facebook.com/262612897096685",
+      "https://www.instagram.com/kichijoji_nailcaresalon_miura"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.706161,
+    "lng": 139.57811,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "hair",
+        "facial"
+      ],
+      "hours": "10:00-20:00",
+      "tax": "excl"
+    }
+  },
+  {
+    "id": "nailia-neiria-musashino",
+    "name": "Nailia(ネイリア)",
+    "area": "musashino",
+    "address": "〒180-0022 東京都武蔵野市境2-2-6 EKビル2F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nail-ia.jp/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000272393/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 422 27 8735",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリア ワンカラー",
+        "amount": 6050
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション",
+        "amount": 16500
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ(クリアベース)",
+        "amount": 19800
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルポリッシュコース(ファイル、ウォーターケア付き)",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "デザインスカルプ、バーチャルフレンチ",
+        "amount": 25300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルポリッシュコース(角質ケア付き)",
+        "amount": 7150,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質ケア",
+        "amount": 2200,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "マッサージ(足首~爪先/ )",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.nail-ia.jp/",
+    "sourceUrls": [
+      "http://www.nail-ia.jp/",
+      "https://nail-ia.jp/",
+      "https://www.facebook.com/547192772037331",
+      "https://www.instagram.com/nailia_salon"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.699699,
+    "lng": 139.546936,
+    "facebook": "https://www.facebook.com/547192772037331",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "ingrown",
+        "lashes",
+        "brows",
+        "wax",
+        "men"
+      ],
+      "card": true
+    }
+  },
+  {
+    "id": "nail-salon-soreiyu-musashino",
+    "name": "ネイルサロンソレイユ",
+    "area": "musashino",
+    "address": "〒180-0004 東京都武蔵野市吉祥寺本町1丁目4-11",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.nailsalon-etoile.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 422 24 7222",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.nailsalon-etoile.com/",
+      "https://www.facebook.com/144774069015480"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.703262,
+    "lng": 139.577759,
+    "facebook": "https://www.facebook.com/144774069015480",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "fillin",
+        "ingrown",
+        "men",
+        "kids"
+      ],
+      "stations": [
+        [
+          "吉祥寺駅",
+          3
+        ]
+      ],
+      "hours": "11:00-21:00",
+      "closed": "irregular"
+    }
+  },
+  {
+    "id": "ribatiberu-musashino",
+    "name": "リバティベル 吉祥寺",
+    "area": "musashino",
+    "address": "〒180-0005 東京都武蔵野市御殿山1丁目6-9, エルドラド吉祥寺 101",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://libertybell.tokyo/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 422 26 6628",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 5000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー (ハンド)",
+        "amount": 6000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ラメグラデーション",
+        "amount": 5800
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 7500
+      },
+      {
+        "service": "nail-salons",
+        "label": "ウォーターケア",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットパス、ファイリング、甘皮ケア",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ファイリング、甘皮ケア、フットバス付きワンカラー",
+        "amount": 6500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー (フット)",
+        "amount": 5800,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://libertybell.tokyo/",
+    "sourceUrls": [
+      "https://libertybell.tokyo/",
+      "https://www.instagram.com/nailsalon_libertybell"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.702888,
+    "lng": 139.575577,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel"
+      ],
+      "stations": [
+        [
+          "吉祥寺駅",
+          2
+        ]
+      ],
+      "hours": "11:00-20:00",
+      "closed": "irregular",
+      "tax": "incl"
+    }
+  }
+]

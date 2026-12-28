@@ -1,0 +1,1242 @@
+[
+  {
+    "id": "nice-nail-kyoto-fushimi",
+    "name": "ジェルネイル専門店 NICE NAIL 伏見桃山店",
+    "area": "kyoto-fushimi",
+    "address": "〒612-8081 京都府京都市伏見区新町5-487 ト-シンビル3階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nice-nail.com/salonlp/kansai/fushimi/",
+    "bookingUrl": "https://page.line.me/462nigaw",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "うるつやオーロラネイル",
+        "amount": 5200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ソフトジェルネイルオフ",
+        "amount": 3990,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ソフトジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "長さ出し・2~10本",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nice-nail.com/salonlp/kansai/fushimi/",
+    "sourceUrls": [
+      "https://www.nice-nail.com/salonlp/kansai/fushimi/",
+      "https://www.instagram.com/nicenail_official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.93681,
+    "lng": 135.76329,
+    "chain": "nice-nail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "paragel",
+        "fillin",
+        "men"
+      ],
+      "hours": "10:00-20:00",
+      "tax": "incl",
+      "card": true
+    }
+  },
+  {
+    "id": "nail-salon-rukia-kyoto-fushimi",
+    "name": "ネイルサロンルキア",
+    "area": "kyoto-fushimi",
+    "address": "〒612-8034 京都府京都市伏見区87 Momoyamacho Taichoro",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailsalon-lucia.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000305763/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 75 604 4523",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nailsalon-lucia.com/",
+      "https://www.facebook.com/nailsalonlucia.momoyama",
+      "https://www.instagram.com/nailsalonlucia_care"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.92894,
+    "lng": 135.768204,
+    "facebook": "https://www.facebook.com/nailsalonlucia.momoyama",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "ingrown"
+      ],
+      "hours": "10:00-18:00",
+      "closed": "mo"
+    }
+  },
+  {
+    "id": "nailatelier-kiji-kyoto-higashiyama",
+    "name": "Nailatelier KIJI",
+    "area": "kyoto-higashiyama",
+    "address": "〒605-0981 京都府京都市東山区本町11丁目718",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailatelierkiji.wixsite.com/site",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000391722/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 75 541 0778",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://nailatelierkiji.wixsite.com/site",
+      "https://nailatelierkiji.wixsite.com/site",
+      "https://www.facebook.com/136123356947412",
+      "https://www.instagram.com/nailatelier_kiji"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.982635,
+    "lng": 135.770508,
+    "facebook": "https://www.facebook.com/136123356947412",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot"
+      ],
+      "stations": [
+        [
+          "東福寺駅",
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "id": "prendre-kyoto-higashiyama",
+    "name": "PRENDRE",
+    "area": "kyoto-higashiyama",
+    "address": "〒605-0088 京都府京都市東山区西之町216−2 縄手新橋大西ビル3F・4F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.prendrekyoto.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 75 533 0088",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://prendrekyoto.com/",
+      "https://www.prendrekyoto.com/",
+      "https://www.facebook.com/119493298177552",
+      "https://www.instagram.com/prendre.kyoto"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.006264,
+    "lng": 135.772949,
+    "facebook": "https://www.facebook.com/119493298177552",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "foot",
+        "lashes",
+        "brows",
+        "wax",
+        "facial",
+        "men"
+      ],
+      "hours": "10:00-19:00",
+      "closed": "none",
+      "reserve": true
+    }
+  },
+  {
+    "id": "indies-kyoto-kita",
+    "name": "Indie's",
+    "area": "kyoto-kita",
+    "address": "〒603-8061 京都府京都市北区 Kamigamo Arakusacho 76 ロイヤルハウス荒草 1F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://indies-kitayama.com/",
+    "bookingUrl": "https://line.me/R/ti/p/mFLyhX3ypk",
+    "bookingPlatform": "line",
+    "phone": "+81 75 712 3444",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ファイリング/甘皮クリーン(ドライケア)/強化コート",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ファイリング/フィンガーバス/甘皮処理/ハンドマッサージ/強化コート",
+        "amount": 3850,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "お爪の長さと形のお整え",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "お爪の長さと形の整え",
+        "amount": 1320,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンド /10本",
+        "amount": 8580,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット /10本",
+        "amount": 8800,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://indies-kitayama.com/",
+    "sourceUrls": [
+      "http://indies-kitayama.com/",
+      "https://indies-kitayama.com/",
+      "https://www.facebook.com/indies.kitayama",
+      "https://www.instagram.com/indies.kitayama"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.053848,
+    "lng": 135.759262,
+    "facebook": "https://www.facebook.com/indies.kitayama",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "ingrown",
+        "kids"
+      ],
+      "hours": "10:00-17:00",
+      "card": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "ruan-nail-salon-kyoto-kita",
+    "name": "ルアンネイルサロン",
+    "area": "kyoto-kita",
+    "address": "〒603-8052 京都府京都市北区上賀茂松本町38-2F-A",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.ruang-nail.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 75 706 5532",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.ruang-nail.com",
+      "https://www.facebook.com/1163230613802770"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.052937,
+    "lng": 135.763474,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "bridal",
+        "kids"
+      ],
+      "stations": [
+        [
+          "地下鉄北山駅",
+          5
+        ]
+      ],
+      "hours": "10:00-20:00",
+      "closed": "irregular",
+      "parking": true
+    }
+  },
+  {
+    "id": "akromatik-kyoto-nakagyo",
+    "name": "Akromatik",
+    "area": "kyoto-nakagyo",
+    "address": "〒604-8381 京都府京都市中京区西ノ京職司町67-15 1/8bldg. 1F西側",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://akromatik.org/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.akromatik.org/",
+      "http://akromatik.org/",
+      "https://www.facebook.com/558059317581928"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.011368,
+    "lng": 135.747162,
+    "facebook": "https://www.facebook.com/558059317581928",
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "foot"
+      ]
+    }
+  },
+  {
+    "id": "lian-kyoto-nakagyo",
+    "name": "Lian (リアン)",
+    "area": "kyoto-nakagyo",
+    "address": "〒604-8025 京都府京都市中京区下大阪町350-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.nail-lian.jp/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000301712/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 75 257 7997",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.nail-lian.jp/",
+      "https://www.facebook.com/pages/%E3%83%8D%E3%82%A4%E3%83%AB%E3%82%B5%E3%83%AD%E3%83%B3-%EF%BC%AC%EF%BD%89%EF%BD%81%EF%BD%8E-%E3%83%AA%E3%82%A2%E3%83%B3/1119133048104277"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.005142,
+    "lng": 135.769516,
+    "facebook": "https://www.facebook.com/pages/%E3%83%8D%E3%82%A4%E3%83%AB%E3%82%B5%E3%83%AD%E3%83%B3-%EF%BC%AC%EF%BD%89%EF%BD%81%EF%BD%8E-%E3%83%AA%E3%82%A2%E3%83%B3/1119133048104277",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "lashes"
+      ],
+      "hours": "10:00-21:00",
+      "card": true
+    }
+  },
+  {
+    "id": "total-beauty-salon-rise-kyoto-nakagyo",
+    "name": "Total Beauty Salon Rise",
+    "area": "kyoto-nakagyo",
+    "address": "〒604-0982 京都府京都市中京区御幸町通夷川上るMatsumotocho, 565-1 205",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://nailrize.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 75 212 9155",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://nailrize.jp/",
+      "https://www.facebook.com/255620891546038",
+      "https://www.instagram.com/total_beauty_salon_rize"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.015747,
+    "lng": 135.766449,
+    "facebook": "https://www.facebook.com/255620891546038",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "lashes",
+        "brows",
+        "wax",
+        "bridal"
+      ],
+      "hours": "10:00-20:00"
+    }
+  },
+  {
+    "id": "nail-jouet-kyoto-nakagyo",
+    "name": "nail Jouet",
+    "area": "kyoto-nakagyo",
+    "address": "〒604-8073 京都府京都市中京区六角通柳馬場東入るDaikokucho, 66FUWAビル 2F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://jouet-nail.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 75 748 1138",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://jouet-nail.net/",
+      "https://www.facebook.com/380879072034437"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.007317,
+    "lng": 135.764313,
+    "facebook": "https://www.facebook.com/380879072034437",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "hair"
+      ],
+      "hours": "10:00-20:00",
+      "closed": "su"
+    }
+  },
+  {
+    "id": "nail-salon-naju-kyoto-nakagyo",
+    "name": "ネイルサロン奈寿(ナージュ)",
+    "area": "kyoto-nakagyo",
+    "address": "〒604-8274 京都府京都市中京区小川通姉小路下ル西堂町496-4 エターナルコート三条 101",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nage-nail.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 75 241 3915",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.nage-nail.net/",
+      "https://www.nage-nail.net/",
+      "https://www.facebook.com/149126291818984"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.009224,
+    "lng": 135.754303,
+    "facebook": "https://www.facebook.com/149126291818984",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "kids"
+      ],
+      "stations": [
+        [
+          "烏丸御池駅",
+          7
+        ],
+        [
+          "二条城前駅",
+          7
+        ]
+      ],
+      "hours": "10:00-19:00",
+      "closed": "we",
+      "card": true
+    }
+  },
+  {
+    "id": "private-salon-y-kyoto-nishikyo",
+    "name": "Private Salon Y",
+    "area": "kyoto-nishikyo",
+    "address": "〒610-1146 京都府京都市西京区大原野西境谷町1−1−5",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nailkyoto.com/",
+    "bookingUrl": "https://reserva.be/nailkyoto",
+    "bookingPlatform": "reserva",
+    "phone": "+81 80 8323 6018",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nailkyoto.com/",
+      "https://www.facebook.com/profile.php?id=100037758502758",
+      "https://www.instagram.com/nailspace_y"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.965965,
+    "lng": 135.666229,
+    "facebook": "https://www.facebook.com/profile.php?id=100037758502758",
+    "japan": {
+      "offers": [
+        "gel",
+        "care",
+        "foot"
+      ],
+      "parking": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "nice-nail-kyoto-nishikyo",
+    "name": "ジェルネイル専門店 NICE NAIL 桂店",
+    "area": "kyoto-nishikyo",
+    "address": "〒615-8073 京都府京都市西京区桂野里町17-3 プランド-ル1階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nice-nail.com/salon/kansai/katsura/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 75 383 0077",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nice-nail.com/salon/kansai/katsura/",
+      "https://www.instagram.com/nicenail_official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.980255,
+    "lng": 135.703842,
+    "chain": "nice-nail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "paragel",
+        "fillin",
+        "lashes",
+        "men",
+        "bridal"
+      ],
+      "hours": "10:00-20:00",
+      "card": true
+    }
+  },
+  {
+    "id": "maninail-care-kyoto-shimogyo",
+    "name": "Maninail Care 五条ネイルサロン",
+    "area": "kyoto-shimogyo",
+    "address": "〒600-8177 京都府京都市下京区大坂町387-2フレール烏丸五条1F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://maninail.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "整え→甘皮ケア→磨き",
+        "amount": 4800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→甘皮ケア→磨き→保湿パックorマッサージ",
+        "amount": 5900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→甘皮ケア→磨き→スクラブ→保湿パック→マッサージ",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→甘皮ケア→ジェルポリッシュ",
+        "amount": 4800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→甘皮ケア→マニキュア",
+        "amount": 5900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス→整え→甘皮ケア→磨き",
+        "amount": 5900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス→整え→甘皮ケア→磨き→足裏ケア",
+        "amount": 8100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス→整え→甘皮ケア→磨き→足裏ケア→スクラブ→マッサージ",
+        "amount": 9200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス→整え→甘皮ケア→ジェルポリッシュ",
+        "amount": 5900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス→整え→甘皮ケア→ぺディキュア",
+        "amount": 7000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→ドライケア→クリアジェル",
+        "amount": 6600,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→ドライケア→ジェル一色塗りorグラデーション (ハンド)",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→ドライケア→シンプルアート",
+        "amount": 8800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→ドライケア→アート",
+        "amount": 9900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→ドライケア→長さ出し→ジェルコース",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→ドライケア→ジェル一色塗りorグラデーション (フット)",
+        "amount": 8800,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://maninail.com/",
+    "sourceUrls": [
+      "http://maninail.com/",
+      "https://www.facebook.com/132565917297316",
+      "https://www.instagram.com/maninail_2013"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.995178,
+    "lng": 135.759827,
+    "chain": "maninail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "hair",
+        "facial"
+      ],
+      "stations": [
+        [
+          "地下鉄五条駅",
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "nail-salon-laulea-kyoto-shimogyo",
+    "name": "nail salon laule'a",
+    "area": "kyoto-shimogyo",
+    "address": "〒600-8092 京都府京都市下京区綾小路通東洞院東入神明町241, オパス四条 201",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.laulea-nail.jp/",
+    "bookingUrl": "https://page.line.me/386xtzmp?oat_content=url&openQrModal=true",
+    "bookingPlatform": "line",
+    "phone": "+81 75 708 5530",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリアジェル",
+        "amount": 7700
+      },
+      {
+        "service": "nail-salons",
+        "label": "エアジェル",
+        "amount": 9900
+      },
+      {
+        "service": "nail-salons",
+        "label": "自爪育成ジェル",
+        "amount": 13200
+      },
+      {
+        "service": "nail-salons",
+        "label": "マグネット",
+        "amount": 9350
+      },
+      {
+        "service": "nail-salons",
+        "label": "再来他店オフ",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルされない方のオフ",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "最強ケアキープコース 1回",
+        "amount": 7300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "最強ケアキープコース 3回",
+        "amount": 21000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.laulea-nail.jp/",
+    "sourceUrls": [
+      "https://www.laulea-nail.jp/"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.002636,
+    "lng": 135.761749,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "ingrown",
+        "lashes",
+        "brows",
+        "wax",
+        "bridal"
+      ],
+      "hours": "10:00-20:00",
+      "closed": "we",
+      "tax": "incl",
+      "card": true
+    }
+  },
+  {
+    "id": "nice-nail-kyoto-shimogyo",
+    "name": "ジェルネイル専門店 NICE NAIL 京都駅前店",
+    "area": "kyoto-shimogyo",
+    "address": "〒600-8218 京都府京都市下京区西境町149 サザン京都駅前5階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nice-nail.com/salonlp/kansai/kyoto/",
+    "bookingUrl": "https://page.line.me/462nigaw",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "うるつやオーロラネイル",
+        "amount": 5200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ソフトジェルネイルオフ",
+        "amount": 3990,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ソフトジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "長さ出し・2~10本",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nice-nail.com/salonlp/kansai/kyoto/",
+    "sourceUrls": [
+      "https://www.nice-nail.com/salonlp/kansai/kyoto/",
+      "https://www.instagram.com/nicenail_official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.989048,
+    "lng": 135.757523,
+    "chain": "nice-nail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "paragel",
+        "fillin",
+        "men"
+      ],
+      "hours": "10:00-20:00",
+      "tax": "incl",
+      "card": true
+    }
+  },
+  {
+    "id": "manokorore-kyoto-shimogyo",
+    "name": "マーノコローレ",
+    "area": "kyoto-shimogyo",
+    "address": "〒600-8176 京都府京都市下京区 Kitamachi 183 烏丸六条ビル 1階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.manocorore.com/staff.html",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 75 344 6330",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリア /10本",
+        "amount": 3500
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション /10本",
+        "amount": 5000
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ /10本",
+        "amount": 6000
+      },
+      {
+        "service": "nail-salons",
+        "label": "デザインジェル ~/10本",
+        "amount": 6000,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ソフトジェル /10本",
+        "amount": 3000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェル /10本",
+        "amount": 5000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ロングスカルプ ~/10本",
+        "amount": 3000,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプチュア /10本",
+        "amount": 4000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルケア(爪の長さ形の整え・甘皮処理)",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ブライダルコース(ネイルケア・パック・マッサージ)",
+        "amount": 4000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "メンズケア(バッフィング仕上げ)",
+        "amount": 4500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドスパ(マッサージ・パック・保湿)",
+        "amount": 2500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス・爪の長さ形の整え・甘皮処理",
+        "amount": 4500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス(フットバス・爪の長さ形の整え)",
+        "amount": 1000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "オーダーチップ(デザイン貼り爪)",
+        "amount": 3000,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "本格的なケアが付いての新メニュー",
+        "amount": 5250,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.manocorore.com/staff.html",
+    "sourceUrls": [
+      "http://www.manocorore.com/staff.html",
+      "https://www.facebook.com/263856904076742"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.993935,
+    "lng": 135.759521,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "care",
+        "foot",
+        "fillin",
+        "ingrown",
+        "men",
+        "bridal"
+      ],
+      "hours": "11:00-20:00"
+    }
+  },
+  {
+    "id": "eye-studio-w-nail-kyoto-ukyo",
+    "name": "EYE STUDIO &W NAIL 西院店",
+    "area": "kyoto-ukyo",
+    "address": "〒615-0002 京都府京都市右京区西院東今田町46, リュッテビルディング",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://noism-hair.com/salon/salon-list/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 75 325 1666",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://noism-hair.com/salon/salon-list/",
+      "https://www.facebook.com/hairandmake.noism",
+      "https://www.instagram.com/noismrecruit_"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.005859,
+    "lng": 135.732147,
+    "chain": "noism-hair.com",
+    "japan": {
+      "offers": [
+        "extensions",
+        "lashes",
+        "brows",
+        "hair",
+        "men"
+      ],
+      "hours": "09:00-21:00",
+      "card": true
+    }
+  },
+  {
+    "id": "hair-and-nail-lien-kyoto-ukyo",
+    "name": "Hair and Nail Lien",
+    "area": "kyoto-ukyo",
+    "address": "〒616-8421 京都府京都市右京区 Sagashakado Monzen Setogawacho 5-5 ラ・ファルド嵯峨 1階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.hair-and-nail-lien.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 75 881 6697",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.hair-and-nail-lien.com/",
+      "https://www.facebook.com/1421856131400785",
+      "https://www.instagram.com/lien_arashiyama"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.020222,
+    "lng": 135.67807,
+    "facebook": "https://www.facebook.com/1421856131400785",
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "care",
+        "foot",
+        "hair",
+        "kids"
+      ],
+      "hours": "10:00-20:00",
+      "closed": "mo",
+      "card": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "platinum-doll-kyoto-ukyo",
+    "name": "PLATINUM DOLL",
+    "area": "kyoto-ukyo",
+    "address": "〒604-8871 京都府京都市右京区 Mibushujakucho 27-1 朱雀ハイツ 4F-A",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://noism-hair.com/index.php",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 75 812 1403",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://noism-hair.com/index.php",
+      "https://noism-hair.com/index.php",
+      "https://www.facebook.com/hairandmake.noism"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.008316,
+    "lng": 135.74234,
+    "chain": "noism-hair.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "lashes",
+        "brows",
+        "hair",
+        "men"
+      ]
+    }
+  },
+  {
+    "id": "nail-ritiemu-kyoto-ukyo",
+    "name": "西院ネイル リーティエム",
+    "area": "kyoto-ukyo",
+    "address": "〒615-0065 京都府京都市右京区西院日照町86-6おおやまビル",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://reethimm.wixsite.com/reethimm",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 90 8298 0474",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://reethimm.wixsite.com/reethimm",
+      "https://www.facebook.com/1445765405683384"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.001358,
+    "lng": 135.725342,
+    "facebook": "https://www.facebook.com/1445765405683384",
+    "japan": {
+      "offers": [
+        "gel",
+        "care",
+        "paragel",
+        "ingrown"
+      ],
+      "hours": "10:00-17:30"
+    }
+  },
+  {
+    "id": "nice-nail-kyoto-yamashina",
+    "name": "ジェルネイル専門店 NICE NAIL 山科駅前店",
+    "area": "kyoto-yamashina",
+    "address": "〒607-8080 京都府京都市山科区竹鼻竹ノ街道町18-10 山本ビル4階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nice-nail.com/salonlp/kansai/yamashina/",
+    "bookingUrl": "https://page.line.me/462nigaw",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "うるつやオーロラネイル",
+        "amount": 5200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ソフトジェルネイルオフ",
+        "amount": 3990,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ソフトジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "長さ出し・2~10本",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nice-nail.com/salonlp/kansai/yamashina/",
+    "sourceUrls": [
+      "https://www.nice-nail.com/salonlp/kansai/yamashina/",
+      "https://www.instagram.com/nicenail_official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.989674,
+    "lng": 135.817795,
+    "chain": "nice-nail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "paragel",
+        "fillin",
+        "men"
+      ],
+      "hours": "10:00-20:00",
+      "tax": "incl",
+      "card": true
+    }
+  }
+]

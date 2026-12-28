@@ -1,0 +1,239 @@
+[
+  {
+    "id": "nailsalon-ruelle-kushiro",
+    "name": "Nailsalon Ruelle",
+    "area": "kushiro",
+    "address": "〒085-0061 北海道釧路市芦野2丁目14−1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/nailsalon-ruelle/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 154 38 7003",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ameblo.jp/nailsalon-ruelle/",
+      "https://ameblo.jp/nailsalon-ruelle/",
+      "https://www.facebook.com/1597668007112352"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 43.013901,
+    "lng": 144.395493,
+    "japan": {
+      "offers": [
+        "art",
+        "foot",
+        "lashes"
+      ],
+      "hours": "10:00-19:00",
+      "closed": "tu"
+    }
+  },
+  {
+    "id": "rosso-kushiro",
+    "name": "ROSSO",
+    "area": "kushiro",
+    "address": "〒085-0832 北海道釧路市富士見1-1-24 1階左",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://nail-rosso.com/",
+    "bookingUrl": "https://line.me/ti/p/%40dff6203w",
+    "bookingPlatform": "line",
+    "phone": "+81 154 42 5152",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー",
+        "amount": 6600
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルケア(カラー無し)",
+        "amount": 3850,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルペディキュア(ケア付き)",
+        "amount": 8800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ペディキュア(ケア付き)",
+        "amount": 6600,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルオフ",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェル付け替えオフ",
+        "amount": 1650,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "巻き爪 ネイルケア",
+        "amount": 5500,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "巻き爪補正",
+        "amount": 2750,
+        "from": true,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://nail-rosso.com/",
+    "sourceUrls": [
+      "http://nail-rosso.com/",
+      "https://www.facebook.com/225380240836172",
+      "https://www.instagram.com/nailrosso"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 42.977077,
+    "lng": 144.387955,
+    "facebook": "https://www.facebook.com/225380240836172",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "fillin",
+        "ingrown",
+        "brows",
+        "wax"
+      ],
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "nailsalon-maple-kushiro",
+    "name": "nailsalon Maple",
+    "area": "kushiro",
+    "address": "〒085-0014 北海道釧路市 Suehirocho 11-2F クローバービル くしろフィス内",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://maplenailsalon.wixsite.com/mysite",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000460118/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 90 2690 3939",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ジェルクリア(10本)",
+        "amount": 7700
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルカラー(10本)",
+        "amount": 8700
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション(10本)",
+        "amount": 9000
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ(10本)",
+        "amount": 9500
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットジェル",
+        "amount": 9000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ジェルオフ付け替え",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ジェルオフのみ",
+        "amount": 6500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "マグネット(10本)",
+        "amount": 1500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドネイルケア",
+        "amount": 6500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットネイルケア",
+        "amount": 6500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "アクリルオフ(10本)",
+        "amount": 5500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://maplenailsalon.wixsite.com/mysite",
+    "sourceUrls": [
+      "https://maplenailsalon.wixsite.com/mysite",
+      "https://www.facebook.com/%E9%87%A7%E8%B7%AF-%E3%83%8D%E3%82%A4%E3%83%AB%E3%82%B5%E3%83%AD%E3%83%B3-%E3%83%A1%E3%83%BC%E3%83%97%E3%83%AB-1757783631099905",
+      "https://www.instagram.com/kyoko.nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 42.988068,
+    "lng": 144.384247,
+    "facebook": "https://www.facebook.com/%E9%87%A7%E8%B7%AF-%E3%83%8D%E3%82%A4%E3%83%AB%E3%82%B5%E3%83%AD%E3%83%B3-%E3%83%A1%E3%83%BC%E3%83%97%E3%83%AB-1757783631099905",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "bridal"
+      ],
+      "tax": "incl"
+    }
+  }
+]

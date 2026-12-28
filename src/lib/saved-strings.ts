@@ -98,6 +98,20 @@ const STRINGS = {
     find: "ค้นหาร้าน",
     remove: "ลบ",
   },
+  ja: {
+    like: "いいね",
+    liked: "いいね済み",
+    share: "シェア",
+    copied: "リンクをコピーしました",
+    save: "保存",
+    saved: "保存済み",
+    seeSaved: "保存したサロンを見る",
+    title: "保存したサロン",
+    hint: "この一覧は、お使いの端末に保存されています。",
+    empty: "保存したサロンはまだありません。サロンのページを開いて「保存」をタップしてください。",
+    find: "サロンを探す",
+    remove: "削除",
+  },
 };
 
 /** The directory exists in these languages; the rest of the site's languages read English. */

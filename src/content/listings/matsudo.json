@@ -1,0 +1,254 @@
+[
+  {
+    "id": "nail-salon-matsudo-071a5",
+    "name": "Nail Salon 10",
+    "area": "matsudo",
+    "address": "〒271-0077 千葉県松戸市根本3-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailsalon10.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000446308/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 4 7710 6620",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "〈色彩-いろどり-ワンカラー・グラデーション〉",
+        "amount": 7980
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンド付替えオフ(他店)",
+        "amount": 1500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット付替えオフ(自店)",
+        "amount": 1200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット付替えオフ(他店)",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット〈色彩-いろどり-ワンカラー〉",
+        "amount": 8980,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット〈midi-ミディ-〉",
+        "amount": 11000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット〈soir-ソワール-〉",
+        "amount": 13000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフのみ(当店のジェル)",
+        "amount": 4500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフのみ(他店さまのジェル)",
+        "amount": 5500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://nailsalon10.com/",
+    "sourceUrls": [
+      "http://nailsalon10.com/",
+      "https://nailsalon10.com/",
+      "https://www.facebook.com/519760195203533",
+      "https://www.instagram.com/nailsalon_10"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.786842,
+    "lng": 139.900085,
+    "facebook": "https://www.facebook.com/519760195203533",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "kids"
+      ],
+      "stations": [
+        [
+          "松戸駅",
+          3
+        ]
+      ],
+      "hours": "09:30-18:00",
+      "closed": "none",
+      "card": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-dinpuru-matsudo",
+    "name": "ネイルディンプル",
+    "area": "matsudo",
+    "address": "〒271-0047 千葉県松戸市 Nishimabashisaiwaicho 1 伊藤ビル1階C号室",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://naildimple.com/",
+    "bookingUrl": "https://lin.ee/vfNCKj3",
+    "bookingPlatform": "line",
+    "phone": "+81 4 7713 5342",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 6000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー",
+        "amount": 6700
+      },
+      {
+        "service": "nail-salons",
+        "label": "ポリッシュカラーリング・パウダー",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルカラーリング・パウダー",
+        "amount": 8000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "爪の形成・甘皮のお手入れ",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "爪の形成・甘皮のお手入れ・ポリッシュカラーリング",
+        "amount": 4000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプチュアオフ",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルフローターオフ",
+        "amount": 1000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフのみ",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "男性ケア(電話受付のみ)",
+        "amount": 5000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://naildimple.com/",
+    "sourceUrls": [
+      "http://naildimple.com/",
+      "https://naildimple.com/",
+      "https://www.facebook.com/1424548424502142",
+      "https://www.instagram.com/naildimple"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.811203,
+    "lng": 139.916199,
+    "facebook": "https://www.facebook.com/1424548424502142",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "men"
+      ],
+      "stations": [
+        [
+          "馬橋駅",
+          1
+        ],
+        [
+          "松戸駅",
+          1
+        ]
+      ],
+      "hours": "10:00-18:30",
+      "closed": "irregular",
+      "tax": "excl",
+      "card": true
+    }
+  },
+  {
+    "id": "notigaru-matsudo",
+    "name": "ノーティーガール",
+    "area": "matsudo",
+    "address": "〒270-0034 千葉県松戸市新松戸1-375",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://ng-nail.com/",
+    "bookingUrl": "https://line.me/R/ti/p/%40msv3925e",
+    "bookingPlatform": "line",
+    "phone": "+81 80 6612 3377",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ng-nail.com/",
+      "https://www.facebook.com/638474382961547",
+      "https://www.instagram.com/chie_works.n_girl"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.82761,
+    "lng": 139.920822,
+    "facebook": "https://www.facebook.com/638474382961547",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "facial"
+      ],
+      "stations": [
+        [
+          "新松戸駅",
+          3
+        ],
+        [
+          "幸谷駅",
+          3
+        ]
+      ]
+    }
+  }
+]

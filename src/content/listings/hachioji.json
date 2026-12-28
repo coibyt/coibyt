@@ -1,0 +1,676 @@
+[
+  {
+    "id": "eyesmore-hachioji",
+    "name": "Eye'sMore",
+    "area": "hachioji",
+    "address": "〒192-0046 東京都八王子市明神町3丁目22-10",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.eyes-more.com/",
+    "bookingUrl": "https://liff.line.me/1645278921-kWRPP32q/?accountId=btj2968y",
+    "bookingPlatform": "line",
+    "phone": "0120-103-998",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.eyes-more.com/",
+      "https://www.eyes-more.com/",
+      "https://www.facebook.com/eyesmore8",
+      "https://www.instagram.com/eyesmore_hachioji"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.657166,
+    "lng": 139.343597,
+    "facebook": "https://www.facebook.com/eyesmore8",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "lashes",
+        "brows",
+        "wax",
+        "facial",
+        "men",
+        "bridal"
+      ],
+      "stations": [
+        [
+          "八王子駅",
+          6
+        ]
+      ],
+      "hours": "10:00-19:00",
+      "parking": true
+    }
+  },
+  {
+    "id": "hair-and-nail-lucia-hachioji",
+    "name": "Hair and Nail Lucia",
+    "area": "hachioji",
+    "address": "〒193-0803 東京都八王子市楢原町1126-4 1F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://lucia.tokyo/",
+    "bookingUrl": "https://line.me/R/ti/p/@fvd7546s",
+    "bookingPlatform": "line",
+    "phone": "+81 42 686 1560",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー/グラデ/フレンチ",
+        "amount": 7260,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリアマニュキュア",
+        "amount": 3500
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルオフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプオフ",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット角質ケア",
+        "amount": 1650,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://lucia.tokyo/",
+    "sourceUrls": [
+      "http://lucia.tokyo/",
+      "https://www.facebook.com/1488690218023660",
+      "https://www.instagram.com/nail._lucia"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.676685,
+    "lng": 139.312393,
+    "facebook": "https://www.facebook.com/1488690218023660",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "lashes",
+        "hair",
+        "men"
+      ],
+      "hours": "09:00-17:00",
+      "closed": "su",
+      "tax": "incl",
+      "card": true,
+      "parking": true
+    }
+  },
+  {
+    "id": "nail-salon-salamandra-hachioji",
+    "name": "Nail Salon Salamandra",
+    "area": "hachioji",
+    "address": "〒192-0081 東京都八王子市横山町25-9ツカキ スクエア501",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://salamandranail.com/",
+    "bookingUrl": "https://lin.ee/97P66LB",
+    "bookingPlatform": "line",
+    "phone": "+81 42 645 1025",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "美爪ワンカラージェル",
+        "amount": 8000
+      },
+      {
+        "service": "nail-salons",
+        "label": "美爪ニュアンスデザインネイル",
+        "amount": 11000
+      },
+      {
+        "service": "nail-salons",
+        "label": "美爪プレミアムアートネイル",
+        "amount": 13000
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフのみ",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "トータルフットケア&美爪ワンカラージェル",
+        "amount": 15000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット美爪ワンカラーネイル",
+        "amount": 9500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "トータル美爪フットケア",
+        "amount": 12000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット美爪クリーニングケア(巻き爪相談対応)",
+        "amount": 8000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "爪切りケア",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットポリッシュカラーリング",
+        "amount": 2500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://salamandranail.com/",
+    "sourceUrls": [
+      "https://salamandranail.com/",
+      "https://www.facebook.com/514151255316862",
+      "https://www.instagram.com/salamandranail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.660461,
+    "lng": 139.339615,
+    "facebook": "https://www.facebook.com/514151255316862",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "hair"
+      ],
+      "stations": [
+        [
+          "八王子駅",
+          5
+        ]
+      ],
+      "hours": "12:00-20:00",
+      "tax": "incl",
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-up-wis-hachioji",
+    "name": "Nail up WIS'",
+    "area": "hachioji",
+    "address": "〒192-0081 東京都八王子市横山町15-8",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.nailupwis.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 42 649 6337",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.nailupwis.com/",
+      "https://www.facebook.com/216089311749776"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.660351,
+    "lng": 139.33374,
+    "facebook": "https://www.facebook.com/216089311749776",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "lashes",
+        "hair",
+        "bridal"
+      ],
+      "hours": "10:00-20:00"
+    }
+  },
+  {
+    "id": "twinkle-hachioji",
+    "name": "Twinkle",
+    "area": "hachioji",
+    "address": "〒192-0056 東京都八王子市6-11-103 Oiwakecho",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://twinkle-hachioji.com/",
+    "bookingUrl": "https://line.me/R/ti/p/%40wgy2383z",
+    "bookingPlatform": "line",
+    "phone": "+81 42 634 9910",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "グラデーション・ワンカラー",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション",
+        "amount": 13200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケアコース",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットケアコース",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットスペシャルコース",
+        "amount": 7700,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://twinkle-hachioji.com/",
+    "sourceUrls": [
+      "https://twinkle-hachioji.com/",
+      "https://www.facebook.com/TWINKLE091212"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.660389,
+    "lng": 139.31929,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "care",
+        "foot",
+        "lashes",
+        "kids"
+      ],
+      "tax": "incl",
+      "parking": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "tayunail-hachioji",
+    "name": "たゆnail",
+    "area": "hachioji",
+    "address": "〒192-0046 東京都八王子市明神町3丁目7-4",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://tayunail.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000464398/",
+    "bookingPlatform": "hotpepper",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "パラジェル・クリア",
+        "amount": 7700
+      },
+      {
+        "service": "nail-salons",
+        "label": "パラジェル・ワンカラー・ラメグラデーション",
+        "amount": 8800
+      },
+      {
+        "service": "nail-salons",
+        "label": "パラジェル・グラデーション・フレンチ",
+        "amount": 9350
+      },
+      {
+        "service": "nail-salons",
+        "label": "パラジェル・マグネットネイル(art10本)",
+        "amount": 10800
+      },
+      {
+        "service": "nail-salons",
+        "label": "monthly・パラジェル定額シンプル(art2本)",
+        "amount": 9350
+      },
+      {
+        "service": "nail-salons",
+        "label": "monthly・パラジェル定額デザイン(art4本)",
+        "amount": 10800
+      },
+      {
+        "service": "nail-salons",
+        "label": "monthly・パラジェル定額トレンド(art6本)",
+        "amount": 12100
+      },
+      {
+        "service": "nail-salons",
+        "label": "monthly・定額プレミアムコース(art10本)",
+        "amount": 14300
+      },
+      {
+        "service": "nail-salons",
+        "label": "パラジェル・ワンカラー",
+        "amount": 8800
+      },
+      {
+        "service": "nail-salons",
+        "label": "パラジェル・定額たゆnailコース(親指art2本)",
+        "amount": 11000
+      },
+      {
+        "service": "nail-salons",
+        "label": "monthly・パラジェルラグジュアリーコース(artいっぱい )",
+        "amount": 12100
+      },
+      {
+        "service": "nail-salons",
+        "label": "すっきり足裏角質コース",
+        "amount": 7150,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットネイルと同時施術で、さらに 引き",
+        "amount": 1000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプ・クリアネイル",
+        "amount": 8800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプ・ラメグラデーションネイル",
+        "amount": 13200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプ・やり放題ネイル",
+        "amount": 19800,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://tayunail.com/",
+    "sourceUrls": [
+      "https://tayunail.com/",
+      "https://www.facebook.com/239176503226964",
+      "https://www.instagram.com/yayoitayu"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.656227,
+    "lng": 139.345016,
+    "facebook": "https://www.facebook.com/239176503226964",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "fillin",
+        "ingrown"
+      ]
+    }
+  },
+  {
+    "id": "nice-nail-hachioji",
+    "name": "ジェルネイル専門店 NICE NAIL 八王子オーパ店",
+    "area": "hachioji",
+    "address": "〒192-0083 東京都八王子市旭町1-12 八王子オ-パ 4階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nice-nail.com/salonlp/kanto/hachiojiopa/",
+    "bookingUrl": "https://page.line.me/462nigaw",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "うるつやオーロラネイル",
+        "amount": 5200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ソフトジェルネイルオフ",
+        "amount": 3990,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ソフトジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "長さ出し・2~10本",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nice-nail.com/salonlp/kanto/hachiojiopa/",
+    "sourceUrls": [
+      "https://www.nice-nail.com/salonlp/kanto/hachiojiopa/",
+      "https://www.instagram.com/nicenail_official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.657478,
+    "lng": 139.341278,
+    "chain": "nice-nail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "paragel",
+        "fillin",
+        "men"
+      ],
+      "stations": [
+        [
+          "八王子駅",
+          3
+        ]
+      ],
+      "hours": "10:00-19:00",
+      "tax": "incl",
+      "card": true
+    }
+  },
+  {
+    "id": "nails-rotasu-hachioji",
+    "name": "ネイルズロータス",
+    "area": "hachioji",
+    "address": "〒193-0934 東京都八王子市小比企町482",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.nails-lotus.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ジェル",
+        "amount": 6500
+      },
+      {
+        "service": "nail-salons",
+        "label": "付替えオフ(ソフトジェル) 当店",
+        "amount": 1000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "付替えオフ(ソフトジェル) 他店",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質除去",
+        "amount": 2500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.nails-lotus.com/",
+    "sourceUrls": [
+      "http://www.nails-lotus.com/",
+      "https://www.facebook.com/nails.lotus.hachioji"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.643585,
+    "lng": 139.320663,
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "care",
+        "foot"
+      ],
+      "stations": [
+        [
+          "山田駅",
+          2
+        ]
+      ],
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "fastnail-hachioji",
+    "name": "ファストネイル 八王子店 (FASTNAIL)",
+    "area": "hachioji",
+    "address": "〒192-0082 東京都八王子市東町8-2",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://fastnail.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.fastnail.jp",
+      "http://fastnail.jp/",
+      "https://www.facebook.com/100758696748732",
+      "https://www.instagram.com/fastnail_official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.657806,
+    "lng": 139.338882,
+    "facebook": "https://www.facebook.com/100758696748732",
+    "chain": "fastnail.jp",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "lashes",
+        "hair",
+        "men",
+        "bridal"
+      ]
+    }
+  },
+  {
+    "id": "rifuyuju-re-hachioji",
+    "name": "リフュージュ 〜隠れ家〜",
+    "area": "hachioji",
+    "address": "〒192-0084 東京都八王子市三崎町5-8 キンリンビル3F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://salon-refuge.net",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000422818/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 42 657 8622",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://salon-refuge.net"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.657143,
+    "lng": 139.335419,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "ingrown",
+        "lashes",
+        "brows",
+        "wax",
+        "facial",
+        "bridal"
+      ],
+      "hours": "09:00-18:00",
+      "closed": "irregular"
+    }
+  }
+]

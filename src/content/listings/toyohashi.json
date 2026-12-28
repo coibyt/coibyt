@@ -1,0 +1,267 @@
+[
+  {
+    "id": "jewel-toyohashi",
+    "name": "Jewel エステ・脱毛・ネイル・まつげカール",
+    "area": "toyohashi",
+    "address": "〒440-0842 愛知県豊橋市岩屋町岩屋下29-32",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.jewel-salon.com/",
+    "bookingUrl": "https://page.line.me/475gdtis?openQrModal=true",
+    "bookingPlatform": "line",
+    "phone": "+81 532 66 4001",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.jewel-salon.com/",
+      "https://www.jewel-salon.com/",
+      "https://www.facebook.com/154055674776105"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.738605,
+    "lng": 137.423782,
+    "facebook": "https://www.facebook.com/154055674776105",
+    "japan": {
+      "offers": [
+        "gel",
+        "foot",
+        "lashes",
+        "wax",
+        "hair",
+        "facial",
+        "bridal"
+      ],
+      "hours": "10:00-19:00",
+      "card": true,
+      "parking": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-salon-k-sui-toyohashi",
+    "name": "Nail Salon K-sui",
+    "area": "toyohashi",
+    "address": "〒440-0831 愛知県豊橋市西岩田5丁目9-7",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://k-sui.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 532 43 6981",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリアー",
+        "amount": 4950
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "ラメグラデーション(クリアー)",
+        "amount": 6100
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデーション",
+        "amount": 7150
+      },
+      {
+        "service": "nail-salons",
+        "label": "ファイリング・キューティクル・バフィング",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店付けオフのみ",
+        "amount": 1650,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店付けオフのみ",
+        "amount": 2700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店付けオフ / ハードジェル・スカルプオフ",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットネイルと同時施術",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットネイルオフと同時施術",
+        "amount": 2530,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質除去のみ施術",
+        "amount": 2860,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://k-sui.com/",
+    "sourceUrls": [
+      "http://k-sui.com/",
+      "https://k-sui.com/",
+      "https://www.facebook.com/pages/ネイルサロンK-sui/392003624335178"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.753677,
+    "lng": 137.421753,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "lashes"
+      ],
+      "hours": "09:30-18:00",
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "chill-toyohashi",
+    "name": "chill",
+    "area": "toyohashi",
+    "address": "〒440-0835 愛知県豊橋市飯村南2丁目23-4",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://chill-beauty.jp/",
+    "bookingUrl": "https://line.me/R/ti/p/@hgp8447u?oat_content=url",
+    "bookingPlatform": "line",
+    "phone": "+81 532 22 8471",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "【ジェルネイル】定額デザインコース",
+        "amount": 7500
+      },
+      {
+        "service": "nail-salons",
+        "label": "【ジェルネイル】定額シンプルコース",
+        "amount": 6100
+      }
+    ],
+    "priceSourceUrl": "https://chill-beauty.jp/",
+    "sourceUrls": [
+      "https://chill-beauty.jp/",
+      "https://www.instagram.com/chill__eyerush_nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.743279,
+    "lng": 137.423233,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "lashes",
+        "brows",
+        "wax",
+        "facial",
+        "men",
+        "kids"
+      ],
+      "hours": "09:00-17:00",
+      "tax": "incl",
+      "card": true,
+      "parking": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "no-nail-salon-enpuresu-nail-toyohashi",
+    "name": "豊橋のネイルサロン エンプレスネイル",
+    "area": "toyohashi",
+    "address": "〒441-8151 愛知県豊橋市曙町字南松原140 マンションミツヤ201",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://empress-nail.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 90 2417 9652",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー",
+        "amount": 6600
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション各種",
+        "amount": 8250
+      },
+      {
+        "service": "nail-salons",
+        "label": "マグネットベース",
+        "amount": 8250
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ各種",
+        "amount": 8800
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルオフ付替えオフ(10本)",
+        "amount": 1000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ジェルオフ付替え(10本)",
+        "amount": 2000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://empress-nail.jp/",
+    "sourceUrls": [
+      "http://empress-nail.jp/",
+      "https://empress-nail.jp/",
+      "https://www.facebook.com/empressnail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.726318,
+    "lng": 137.403381,
+    "facebook": "https://www.facebook.com/empressnail",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "bridal"
+      ],
+      "tax": "incl",
+      "reserve": true
+    }
+  }
+]

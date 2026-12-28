@@ -1,0 +1,361 @@
+[
+  {
+    "id": "maninail-care-morioka",
+    "name": "maninail CARE/マニネイル 盛岡店",
+    "area": "morioka",
+    "address": "〒020-0022 岩手県盛岡市大通1-6-5 NOW AND THEN 1F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://maninail.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "整え→甘皮ケア→磨き",
+        "amount": 4800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→甘皮ケア→磨き→保湿パックorマッサージ",
+        "amount": 5900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→甘皮ケア→磨き→スクラブ→保湿パック→マッサージ",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→甘皮ケア→ジェルポリッシュ",
+        "amount": 4800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→甘皮ケア→マニキュア",
+        "amount": 5900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス→整え→甘皮ケア→磨き",
+        "amount": 5900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス→整え→甘皮ケア→磨き→足裏ケア",
+        "amount": 8100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス→整え→甘皮ケア→磨き→足裏ケア→スクラブ→マッサージ",
+        "amount": 9200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス→整え→甘皮ケア→ジェルポリッシュ",
+        "amount": 5900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス→整え→甘皮ケア→ぺディキュア",
+        "amount": 7000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→ドライケア→クリアジェル",
+        "amount": 6600,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→ドライケア→ジェル一色塗りorグラデーション (ハンド)",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→ドライケア→シンプルアート",
+        "amount": 8800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→ドライケア→アート",
+        "amount": 9900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→ドライケア→長さ出し→ジェルコース",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→ドライケア→ジェル一色塗りorグラデーション (フット)",
+        "amount": 8800,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://maninail.com/",
+    "sourceUrls": [
+      "http://maninail.com/",
+      "https://www.facebook.com/102647838997585",
+      "https://www.instagram.com/maninail_2013"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 39.70237,
+    "lng": 141.148758,
+    "chain": "maninail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "hair",
+        "facial"
+      ]
+    }
+  },
+  {
+    "id": "nail-salon-a-n-c-morioka",
+    "name": "nail salon a.n.c",
+    "area": "morioka",
+    "address": "〒020-0141 岩手県盛岡市中屋敷町4番41号",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailsalon-anc.com/",
+    "bookingUrl": "https://line.me/R/ti/p/%40063fxbys",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ネイルケア",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ジェルオフ",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ジェルオフ",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ジェルオフのみ",
+        "amount": 5500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://nailsalon-anc.com/",
+    "sourceUrls": [
+      "https://nailsalon-anc.com/",
+      "https://www.facebook.com/1538147762705268",
+      "https://www.instagram.com/a.n.c_atunonchi"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 39.707336,
+    "lng": 141.121368,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "care"
+      ],
+      "stations": [
+        [
+          "盛岡駅",
+          25
+        ]
+      ],
+      "hours": "09:00-22:00",
+      "closed": "irregular",
+      "tax": "incl",
+      "parking": true
+    }
+  },
+  {
+    "id": "nail-salon-morioka-9c9ac",
+    "name": "はあとねいる盛岡青山店",
+    "area": "morioka",
+    "address": "〒020-0133 岩手県盛岡市青山4丁目31-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://heartnail.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://heartnail.jp/",
+      "https://www.instagram.com/heartnail_design"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 39.729805,
+    "lng": 141.114044,
+    "chain": "heartnail.jp",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot"
+      ]
+    }
+  },
+  {
+    "id": "nail-salon-morioka-23bf9",
+    "name": "ウープスネイル盛岡カワトク店",
+    "area": "morioka",
+    "address": "〒020-8655 岩手県盛岡市菜園1-10-1 パルクアベニュー・カワトク2F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.oopsnail.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 19 681 7600",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "定額A シンプル",
+        "amount": 8800
+      },
+      {
+        "service": "nail-salons",
+        "label": "定額B スタンダード",
+        "amount": 9500
+      },
+      {
+        "service": "nail-salons",
+        "label": "定額C ボリューム",
+        "amount": 11500
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデーション",
+        "amount": 6500
+      },
+      {
+        "service": "nail-salons",
+        "label": "ラメグラデーション",
+        "amount": 7500
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ(ベースなし)",
+        "amount": 7500
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ(ベースあり)",
+        "amount": 8500
+      },
+      {
+        "service": "nail-salons",
+        "label": "爪切り・形成・甘皮処理・つや出し・マッサージ",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質除去",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットケア",
+        "amount": 6800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "贅沢フットケア",
+        "amount": 9000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.oopsnail.com/",
+    "sourceUrls": [
+      "http://www.oopsnail.com/",
+      "https://www.facebook.com/420373488148961"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 39.697891,
+    "lng": 141.150421,
+    "facebook": "https://www.facebook.com/420373488148961",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "lashes"
+      ]
+    }
+  },
+  {
+    "id": "felia-morioka",
+    "name": "ネイルサロンFelia",
+    "area": "morioka",
+    "address": "〒020-0021 岩手県盛岡市中央通3丁目5-21",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/ateliershurir/",
+    "bookingUrl": "https://lin.ee/4yFEbPt",
+    "bookingPlatform": "line",
+    "phone": "+81 19 653 1373",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ameblo.jp/ateliershurir",
+      "https://ameblo.jp/ateliershurir/",
+      "https://www.facebook.com/169113570393743",
+      "https://www.instagram.com/ateliershurir"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 39.706284,
+    "lng": 141.144485,
+    "japan": {
+      "offers": [
+        "gel",
+        "art"
+      ]
+    }
+  }
+]

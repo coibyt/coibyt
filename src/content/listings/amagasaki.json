@@ -1,0 +1,171 @@
+[
+  {
+    "id": "lety-amagasaki",
+    "name": "Lety武庫之荘",
+    "area": "amagasaki",
+    "address": "〒661-0035 兵庫県尼崎市1丁目2-7正光ビル202",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://lety-salon.com/access-mukonoso/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 72 604 9888",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://lety-salon.com/access-mukonoso/",
+      "https://www.facebook.com/1348261458365197"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.751862,
+    "lng": 135.393936,
+    "facebook": "https://www.facebook.com/1348261458365197",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "lashes",
+        "brows",
+        "wax"
+      ],
+      "stations": [
+        [
+          "武庫之荘駅",
+          1
+        ]
+      ],
+      "hours": "09:00-17:00",
+      "closed": "su"
+    }
+  },
+  {
+    "id": "total-care-salon-mahina-amagasaki",
+    "name": "Total care salon MAHINA",
+    "area": "amagasaki",
+    "address": "〒661-0033 兵庫県尼崎市南武庫之荘1-20-21 BAGUS Bld.202",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://mahina.love/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 6 6431 6060",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://mahina.love/",
+      "https://www.facebook.com/104269405719248"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.75106,
+    "lng": 135.391815,
+    "facebook": "https://www.facebook.com/104269405719248",
+    "japan": {
+      "offers": [
+        "gel",
+        "foot",
+        "lashes",
+        "wax",
+        "hair",
+        "facial",
+        "men"
+      ],
+      "stations": [
+        [
+          "武庫之荘駅",
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "nice-nail-amagasaki",
+    "name": "ジェルネイル専門店 NICE NAIL 尼崎駅前店",
+    "area": "amagasaki",
+    "address": "〒661-0976 兵庫県尼崎市潮江1丁目16-1 アミングウエスト2阪急オアシス2階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nice-nail.com/salonlp/kansai/amagasaki/",
+    "bookingUrl": "https://page.line.me/462nigaw",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "うるつやオーロラネイル",
+        "amount": 5200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ソフトジェルネイルオフ",
+        "amount": 3990,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ソフトジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "長さ出し・2~10本",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nice-nail.com/salonlp/kansai/amagasaki/",
+    "sourceUrls": [
+      "https://www.nice-nail.com/salonlp/kansai/amagasaki/",
+      "https://www.instagram.com/nicenail_official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.734653,
+    "lng": 135.433029,
+    "chain": "nice-nail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "paragel",
+        "fillin",
+        "men"
+      ],
+      "hours": "10:00-20:00",
+      "tax": "incl",
+      "card": true
+    }
+  }
+]

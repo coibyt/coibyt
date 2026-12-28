@@ -1,0 +1,231 @@
+[
+  {
+    "id": "happy-heart-gifu",
+    "name": "Happy heart",
+    "area": "gifu",
+    "address": "〒500-8276 岐阜県岐阜市加納南陽町2丁目29-2",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://happyheart-nail.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 80 4841 0333",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "梅雨を楽しむ傘フレンチ 雨や雲と合わせた可愛らしいデザイン",
+        "amount": 8500
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリアカラーにオーロラフィルムを埋め込んだ涼し気なデザイン",
+        "amount": 7900
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラーネイル",
+        "amount": 6500
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラーマグネット・グラデーション・フレンチネイル",
+        "amount": 7000
+      },
+      {
+        "service": "nail-salons",
+        "label": "逆フレンチ・変形フレンチネイル",
+        "amount": 7500
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリアフローターネイル",
+        "amount": 5000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルケアのみ",
+        "amount": 4000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルオフのみ(当店施術のみ)",
+        "amount": 3500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://happyheart-nail.com/",
+    "sourceUrls": [
+      "https://happyheart-nail.com/",
+      "https://www.facebook.com/100681531491525",
+      "https://www.instagram.com/nailhappyheart"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.398552,
+    "lng": 136.751648,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "fillin",
+        "ingrown"
+      ],
+      "tax": "incl",
+      "card": true,
+      "parking": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-salon-esthe-riche-gifu",
+    "name": "nail salon & esthe RICHE",
+    "area": "gifu",
+    "address": "〒500-8835 岐阜県岐阜市玉宮町2-1 LECLAIRビル2F中央店舗",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nail-riche.info/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 50 3591 0712",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.nail-riche.info/",
+      "https://www.nail-riche.info/",
+      "https://www.facebook.com/817707851584423"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.413265,
+    "lng": 136.758072,
+    "facebook": "https://www.facebook.com/817707851584423",
+    "chain": "nail-riche.info",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "lashes",
+        "facial",
+        "bridal"
+      ],
+      "hours": "10:00-21:00"
+    }
+  },
+  {
+    "id": "nail-salon-gifu-75655",
+    "name": "ウーア",
+    "area": "gifu",
+    "address": "〒500-8381 岐阜県岐阜市市橋 5-2-12",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.salon-ua.jp/",
+    "bookingUrl": "https://lin.ee/vl4ffYI",
+    "bookingPlatform": "line",
+    "phone": "+81 58 257 6192",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.salon-ua.jp/",
+      "https://www.facebook.com/213579969165091"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.403622,
+    "lng": 136.721695,
+    "facebook": "https://www.facebook.com/213579969165091",
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "foot",
+        "ingrown"
+      ],
+      "stations": [
+        [
+          "西岐阜駅",
+          5
+        ]
+      ],
+      "hours": "09:00-17:00",
+      "card": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "beni-gifu",
+    "name": "ネイルサロン ベニ Beni",
+    "area": "gifu",
+    "address": "〒500-8227 岐阜県岐阜市北一色3",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.ccn5.aitai.ne.jp/~beni/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.ccn5.aitai.ne.jp/~beni/",
+      "https://www.facebook.com/475095709179220"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.41095,
+    "lng": 136.787003,
+    "facebook": "https://www.facebook.com/475095709179220",
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "paragel",
+        "fillin"
+      ],
+      "hours": "10:00-19:00",
+      "parking": true
+    }
+  },
+  {
+    "id": "re-birth-gifu",
+    "name": "ネイルサロンRe:Birth",
+    "area": "gifu",
+    "address": "〒500-8283 岐阜県岐阜市茜部野瀬2-3-1-201",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.nail-rebirth.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 70 2298 1696",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.nail-rebirth.com/",
+      "https://www.facebook.com/490696227797049",
+      "https://www.instagram.com/rebirth_nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.391727,
+    "lng": 136.731354,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "bridal"
+      ],
+      "hours": "09:00-18:00",
+      "parking": true,
+      "reserve": true
+    }
+  }
+]

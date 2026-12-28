@@ -1,0 +1,119 @@
+[
+  {
+    "id": "attra-nail-kurashiki",
+    "name": "ATTRA nail",
+    "area": "kurashiki",
+    "address": "〒710-0811 岡山県倉敷市棟202, 795-6 Kawairi",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://attranail.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 86 486 2437",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://attranail.com/",
+      "https://attranail.com/",
+      "https://www.facebook.com/attranail",
+      "https://www.instagram.com/703attranail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.60733,
+    "lng": 133.758347,
+    "facebook": "https://www.facebook.com/attranail",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "bridal"
+      ]
+    }
+  },
+  {
+    "id": "nail-atelier-bon-kurashiki",
+    "name": "nail atelier bon",
+    "area": "kurashiki",
+    "address": "〒710-0833 岡山県倉敷市西中新田618-2",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://atelier-bon.jp/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000166378/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 86 436 7790",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://atelier-bon.jp",
+      "https://atelier-bon.jp/",
+      "https://www.facebook.com/101153621329640",
+      "https://www.instagram.com/atelierbon"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.585121,
+    "lng": 133.770401,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "care",
+        "foot"
+      ],
+      "hours": "10:00-17:00",
+      "closed": "we,su",
+      "reserve": true
+    }
+  },
+  {
+    "id": "noblekayo-kurashiki",
+    "name": "ネイルサロンNobleKayo",
+    "area": "kurashiki",
+    "address": "〒710-0824 岡山県倉敷市白楽町480-4",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.noblekayo.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 86 426 7557",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.noblekayo.com",
+      "https://www.noblekayo.com/",
+      "https://www.instagram.com/noblekayo1201"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.589512,
+    "lng": 133.770996,
+    "japan": {
+      "offers": [
+        "extensions",
+        "art",
+        "care",
+        "ingrown",
+        "lashes",
+        "bridal"
+      ],
+      "stations": [
+        [
+          "西阿知駅",
+          7
+        ],
+        [
+          "倉敷駅",
+          20
+        ]
+      ],
+      "hours": "09:30-18:00",
+      "parking": true,
+      "reserve": true
+    }
+  }
+]

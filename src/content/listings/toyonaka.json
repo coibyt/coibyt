@@ -1,0 +1,218 @@
+[
+  {
+    "id": "nail-salon-jadeite-toyonaka",
+    "name": "Nail Salon Jadeite",
+    "area": "toyonaka",
+    "address": "〒561-0802 大阪府豊中市 Sonehigashinocho 3-2-6 曽根コート403",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.jadeite-nail.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 6 6864 8566",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 7500
+      },
+      {
+        "service": "nail-salons",
+        "label": "Wフレンチ",
+        "amount": 8500
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデーション",
+        "amount": 6500
+      },
+      {
+        "service": "nail-salons",
+        "label": "ラメグラデーション",
+        "amount": 6000
+      }
+    ],
+    "priceSourceUrl": "http://www.jadeite-nail.com/",
+    "sourceUrls": [
+      "http://www.jadeite-nail.com/",
+      "https://www.jadeite-nail.com/",
+      "https://www.facebook.com/734322226681925"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.771614,
+    "lng": 135.46843,
+    "facebook": "https://www.facebook.com/734322226681925",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "ingrown"
+      ]
+    }
+  },
+  {
+    "id": "salon-do-diba-toyonaka",
+    "name": "サロン・ド・ディーバ",
+    "area": "toyonaka",
+    "address": "〒560-0021 大阪府豊中市本町1丁目9-21",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.deba-eden.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000193514/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 6 6857 0202",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Hand Jel Nail ラメグラ付",
+        "amount": 6300
+      },
+      {
+        "service": "nail-salons",
+        "label": "ベーシックコース(カラー・グラデーション・フレンチ)",
+        "amount": 5000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ベーシックコース(カラー・グラデーション)",
+        "amount": 7000
+      },
+      {
+        "service": "nail-salons",
+        "label": "定額Aコース",
+        "amount": 8000
+      },
+      {
+        "service": "nail-salons",
+        "label": "定額Bコース",
+        "amount": 9000
+      },
+      {
+        "service": "nail-salons",
+        "label": "定額Cコース",
+        "amount": 10000
+      }
+    ],
+    "priceSourceUrl": "http://www.deba-eden.com",
+    "sourceUrls": [
+      "http://www.deba-eden.com",
+      "https://www.deba-eden.com/",
+      "https://www.facebook.com/238743806592783"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.788059,
+    "lng": 135.462967,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "lashes",
+        "wax",
+        "facial",
+        "bridal"
+      ],
+      "stations": [
+        [
+          "阪急豊中駅",
+          5
+        ]
+      ],
+      "hours": "10:00-20:00",
+      "closed": "su",
+      "tax": "incl",
+      "reserve": true
+    }
+  },
+  {
+    "id": "nice-nail-toyonaka",
+    "name": "ジェルネイル専門店 NICE NAIL 千里中央店",
+    "area": "toyonaka",
+    "address": "〒560-0082 大阪府豊中市新千里東町1丁目1-5 大阪モノレ-ル千里中央ビル3階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nice-nail.com/salonlp/kansai/senrichuo/",
+    "bookingUrl": "https://page.line.me/462nigaw",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "うるつやオーロラネイル",
+        "amount": 5200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ソフトジェルネイルオフ",
+        "amount": 3990,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ソフトジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "長さ出し・2~10本",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nice-nail.com/salonlp/kansai/senrichuo/",
+    "sourceUrls": [
+      "https://www.nice-nail.com/salonlp/kansai/senrichuo/",
+      "https://www.instagram.com/nicenail_official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.808563,
+    "lng": 135.493546,
+    "chain": "nice-nail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "paragel",
+        "fillin",
+        "men"
+      ],
+      "hours": "10:00-20:00",
+      "tax": "incl",
+      "card": true
+    }
+  }
+]

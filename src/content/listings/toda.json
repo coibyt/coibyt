@@ -1,0 +1,174 @@
+[
+  {
+    "id": "swallon-nail-toda",
+    "name": "Swallon Nail スワロンネイル本店",
+    "area": "toda",
+    "address": "〒335-0021 埼玉県戸田市新曽339-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://swallonnail.com/",
+    "bookingUrl": "https://lin.ee/vkgl5AO",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://swallonnail.com/",
+      "https://swallonnail.com/",
+      "https://www.facebook.com/SwallonNail",
+      "https://www.instagram.com/swallonnail_rentan"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.816391,
+    "lng": 139.669724,
+    "chain": "swallonnail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "fillin",
+        "ingrown"
+      ],
+      "hours": "11:00-20:00",
+      "closed": "su"
+    }
+  },
+  {
+    "id": "nailsalon-minoaka-toda",
+    "name": "nailsalon mino'aka (ミノアッカ)",
+    "area": "toda",
+    "address": "〒335-0021 埼玉県戸田市新曽563 根岸ビル 1F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://minoaka-nail.com/",
+    "bookingUrl": "https://lin.ee/r1MqvNf",
+    "bookingPlatform": "line",
+    "phone": "+81 80 5990 4188",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://minoaka-nail.com/",
+      "https://www.instagram.com/minoaka_nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.811558,
+    "lng": 139.669479,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown"
+      ],
+      "stations": [
+        [
+          "戸田駅",
+          10
+        ],
+        [
+          "戸田公園駅",
+          13
+        ]
+      ],
+      "hours": "10:00-19:00",
+      "closed": "irregular",
+      "card": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-kururu-toda",
+    "name": "ネイルクルール",
+    "area": "toda",
+    "address": "〒335-0023 埼玉県戸田市本町3-1-27 寺尾ビル3F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailcouleur.com",
+    "bookingUrl": "https://line.me/R/ti/p/%40062nqvsx",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Couleur care クルール ケア",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Quick Foot Planクィックフットプラン(マニキュア)",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Couleur Foot Planクルールフットプラン(ジェル)",
+        "amount": 8800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Platina Foot Planプラチナフットプラン(ジェル)",
+        "amount": 11000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Beauty Foot Plan ビューティ フット プラン",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "B/S Brace Quick 巻き爪ケア",
+        "amount": 3850,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Technical Foot Plan テクニカル フット プラン",
+        "amount": 7150,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Removal (ジェル・スカルプのオフのみご希望の方)",
+        "amount": 4400,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://nailcouleur.com",
+    "sourceUrls": [
+      "https://nailcouleur.com",
+      "https://www.facebook.com/nail.couleur.27",
+      "https://www.instagram.com/nail.couleur.27"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.810661,
+    "lng": 139.674103,
+    "facebook": "https://www.facebook.com/nail.couleur.27",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown"
+      ],
+      "hours": "10:00-19:00",
+      "closed": "mo",
+      "card": true,
+      "reserve": true
+    }
+  }
+]

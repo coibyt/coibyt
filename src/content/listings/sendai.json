@@ -1,0 +1,719 @@
+[
+  {
+    "id": "care-nail-salon-enduce-sendai-aoba",
+    "name": "Care Nail Salon enDuce",
+    "area": "sendai-aoba",
+    "address": "〒980-0021 宮城県仙台市青葉区中央2丁目10-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://enduce-group.com/index.html",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://enduce-group.com/index.html",
+      "https://www.facebook.com/1730492417216699"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 38.262383,
+    "lng": 140.876678,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "wax",
+        "facial"
+      ]
+    }
+  },
+  {
+    "id": "eyelash-nail-i-feliz-feliz-sendai-aoba",
+    "name": "Eyelash & Nail I Feliz Feliz",
+    "area": "sendai-aoba",
+    "address": "〒980-0803 宮城県仙台市青葉区 Kokubuncho 3-6-19 1・5ビル 4階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.salon-feliz.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 223 93 9271",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "カラージェル",
+        "amount": 7700
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリアジェル",
+        "amount": 6600
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 9900
+      },
+      {
+        "service": "nail-salons",
+        "label": "マグネット/ミラージェル",
+        "amount": 8800
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー /グラデーション",
+        "amount": 12100
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 11000
+      },
+      {
+        "service": "nail-salons",
+        "label": "アートし放題",
+        "amount": 22000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー",
+        "amount": 7700
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質ケア",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "指先角質ケア",
+        "amount": 1100,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.salon-feliz.jp/",
+    "sourceUrls": [
+      "http://www.salon-feliz.jp/",
+      "https://www.facebook.com/%E4%BB%99%E5%8F%B0%E3%83%8D%E3%82%A4%E3%83%AB%E3%82%B5%E3%83%AD%E3%83%B3%E3%83%95%E3%82%A7%E3%83%AA%E3%82%B9--673085369374162",
+      "https://www.instagram.com/nails_feliz"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 38.267025,
+    "lng": 140.868958,
+    "facebook": "https://www.facebook.com/%E4%BB%99%E5%8F%B0%E3%83%8D%E3%82%A4%E3%83%AB%E3%82%B5%E3%83%AD%E3%83%B3%E3%83%95%E3%82%A7%E3%83%AA%E3%82%B9--673085369374162",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "lashes",
+        "wax",
+        "bridal"
+      ],
+      "closed": "irregular",
+      "card": true
+    }
+  },
+  {
+    "id": "hamanail-sendai-aoba",
+    "name": "Hamanail",
+    "area": "sendai-aoba",
+    "address": "〒980-0811 宮城県仙台市青葉区一番町1−8−32T&Rビル4F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://hamanail.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 22 797 4278",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://hamanail.com/",
+      "https://www.facebook.com/hamanail.sendai"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 38.262562,
+    "lng": 140.880692,
+    "facebook": "https://www.facebook.com/hamanail.sendai",
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "care",
+        "foot",
+        "ingrown"
+      ]
+    }
+  },
+  {
+    "id": "nail-salon-juneru-sendai-aoba",
+    "name": "ネイルサロン ジュネル",
+    "area": "sendai-aoba",
+    "address": "〒980-0014 宮城県仙台市青葉区本町2丁目6-22ベルツビル4階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nail-jenelle.com/",
+    "bookingUrl": "https://liff.line.me/1645278921-kWRPP32q/?accountId=jenelle1158",
+    "bookingPlatform": "line",
+    "phone": "+81 22 224 1158",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリアジェル",
+        "amount": 7700
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー",
+        "amount": 7700
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション",
+        "amount": 8800
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 9900
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドケア&マニキュアコース",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【オフ無料】トレンド定額",
+        "amount": 7980,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【オフ無料】ゴージャス定額",
+        "amount": 8980,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "チップでの長さ出し 10本",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ナチュラル/クリア/単色 スカルプチュア",
+        "amount": 11000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ラメグラデーション スカルプチュア",
+        "amount": 12100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデーション スカルプチュア",
+        "amount": 12100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ スカルプチュア",
+        "amount": 14300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "デザイン スカルプチュア",
+        "amount": 13200,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットジェルコース",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質除去コース",
+        "amount": 3500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質ケア",
+        "amount": 2500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://nail-jenelle.com/",
+    "sourceUrls": [
+      "http://nail-jenelle.com/",
+      "https://nail-jenelle.com/",
+      "https://www.facebook.com/jenelle.and.louise",
+      "https://www.instagram.com/nail.jenelle"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 38.260315,
+    "lng": 140.876251,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "bridal"
+      ],
+      "stations": [
+        [
+          "地下鉄広瀬通駅",
+          3
+        ]
+      ],
+      "hours": "10:00-21:00",
+      "card": true,
+      "parking": true
+    }
+  },
+  {
+    "id": "nail-salon-sendai-aoba-729b3",
+    "name": "ピュアフット仙台駅前店",
+    "area": "sendai-aoba",
+    "address": "〒980-0021 宮城県仙台市青葉区中央1丁目10-10",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://purefoot.jp/",
+    "bookingUrl": "https://page.line.me/111vxojs?openQrModal=true",
+    "bookingPlatform": "line",
+    "phone": "+81 22 712 8601",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.purefoot.jp",
+      "https://purefoot.jp/",
+      "https://www.facebook.com/145781548792186"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 38.26022,
+    "lng": 140.880371,
+    "japan": {
+      "offers": [
+        "care",
+        "foot",
+        "ingrown"
+      ],
+      "hours": "10:00-20:00"
+    }
+  },
+  {
+    "id": "rieru-sendai-aoba",
+    "name": "リエル",
+    "area": "sendai-aoba",
+    "address": "〒980-0023 宮城県仙台市青葉区北目町-2-40-301",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nail-riel.com/",
+    "bookingUrl": "https://line.me/R/ti/p/%40jwd0683x",
+    "bookingPlatform": "line",
+    "phone": "+81 70 8952 3125",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリアジェル",
+        "amount": 4500
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラージェル(1色)",
+        "amount": 6200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ラメグラデーション",
+        "amount": 6200
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデーション",
+        "amount": 7000
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 8000
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットジェル(フットバス含む)",
+        "amount": 6800,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "甘皮ケア",
+        "amount": 1700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ファイリング",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質除去",
+        "amount": 2550,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルオフ(付替)(当店)",
+        "amount": 1200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルオフ(付替)(他店)",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルオフのみ(当店)",
+        "amount": 2500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルオフのみ(他店)",
+        "amount": 3500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://nail-riel.com/",
+    "sourceUrls": [
+      "http://nail-riel.com/",
+      "https://nail-riel.com/",
+      "https://www.facebook.com/403724840437151"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 38.255131,
+    "lng": 140.876221,
+    "facebook": "https://www.facebook.com/403724840437151",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "wax",
+        "facial"
+      ],
+      "hours": "10:00-22:00"
+    }
+  },
+  {
+    "id": "nail-salon-mure-sendai-izumi",
+    "name": "Nail Salon Mure",
+    "area": "sendai-izumi",
+    "address": "〒981-3133 宮城県仙台市泉区4-1-5 Izumichuo",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/mure-c/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 80 6015 6764",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ジェルネイル",
+        "amount": 5000,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルケア",
+        "amount": 2500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケア&カラー",
+        "amount": 3500,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットケア",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットケア&カラー",
+        "amount": 6500,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットジェルネイル",
+        "amount": 7000,
+        "from": true,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://ameblo.jp/mure-c",
+    "sourceUrls": [
+      "http://ameblo.jp/mure-c",
+      "https://ameblo.jp/mure-c/",
+      "https://www.facebook.com/428409693891228"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 38.321247,
+    "lng": 140.883408,
+    "facebook": "https://www.facebook.com/428409693891228",
+    "japan": {
+      "offers": [
+        "gel",
+        "care",
+        "foot",
+        "paragel"
+      ],
+      "parking": true
+    }
+  },
+  {
+    "id": "nail-salon-poaro-sendai-izumi",
+    "name": "ネイルサロンポアロ",
+    "area": "sendai-izumi",
+    "address": "〒981-3135 宮城県仙台市泉区八乙女中央1-2",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://poaro-ss.sakura.ne.jp/",
+    "bookingUrl": "https://nailbook.jp/nail-salon/18648/design",
+    "bookingPlatform": "nailbook",
+    "phone": "+81 22 765 4000",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "Simple ホログラム・ラメグラデーション",
+        "amount": 3600,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Simple ワンカラー・カラーグラデーション",
+        "amount": 4200,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Design フレンチ・逆フレンチ・Wフレンチ",
+        "amount": 5000,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ドライケアのみ",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリアジェル",
+        "amount": 2800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットジェル ~ ※ 表示",
+        "amount": 4400,
+        "from": true,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://poaro-ss.sakura.ne.jp/",
+    "sourceUrls": [
+      "http://poaro-ss.sakura.ne.jp/",
+      "https://poaro-ss.sakura.ne.jp/",
+      "https://www.facebook.com/1654076334847308"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 38.311531,
+    "lng": 140.88298,
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "foot"
+      ],
+      "stations": [
+        [
+          "八乙女駅",
+          3
+        ]
+      ],
+      "tax": "incl",
+      "parking": true
+    }
+  },
+  {
+    "id": "una-sendai-miyagino",
+    "name": "ネイルサロンuna+",
+    "area": "sendai-miyagino",
+    "address": "〒983-0852 宮城県仙台市宮城野区502 1-6-21 Tsutsujigaoka",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://unaplus.jp/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000400020/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 223 55 9609",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "【極上ワンカラーorグラデーション】",
+        "amount": 4980
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチの場合",
+        "amount": 5980
+      },
+      {
+        "service": "nail-salons",
+        "label": "アートも入ったデザインコース 最大 もお得",
+        "amount": 4400
+      },
+      {
+        "service": "nail-salons",
+        "label": "ブライダル定額putiコース",
+        "amount": 9980
+      },
+      {
+        "service": "nail-salons",
+        "label": "⭐️ブライダル定額Princessコース",
+        "amount": 13980
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリア (ハンド)",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー (ハンド)",
+        "amount": 7700
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション",
+        "amount": 7700
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 8800
+      },
+      {
+        "service": "nail-salons",
+        "label": "デザインフレンチ",
+        "amount": 9350,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフ込み お好きなデザインで定額オーダーネイル【2時間まで】",
+        "amount": 9980,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドスパ",
+        "amount": 4950,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スパ&ケアコース",
+        "amount": 9980,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリア (フット)",
+        "amount": 6600,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー (フット)",
+        "amount": 8800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "付け替えオフ代 他店オフ",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://r.goope.jp/unaplus",
+    "sourceUrls": [
+      "http://r.goope.jp/unaplus",
+      "https://unaplus.jp/",
+      "https://www.facebook.com/1701625539859531",
+      "https://www.instagram.com/unaplus"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 38.257442,
+    "lng": 140.88472,
+    "facebook": "https://www.facebook.com/1701625539859531",
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "ingrown",
+        "facial",
+        "bridal"
+      ],
+      "stations": [
+        [
+          "仙台駅",
+          1
+        ]
+      ],
+      "hours": "11:00-21:00",
+      "card": true
+    }
+  }
+]

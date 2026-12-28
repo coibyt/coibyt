@@ -1,0 +1,242 @@
+[
+  {
+    "id": "chignon-toyota",
+    "name": "Chignon (シニョン)",
+    "area": "toyota",
+    "address": "〒471-0078 愛知県豊田市 Showamachi 4-16番地3 201号室",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://toyotasalon.com/",
+    "bookingUrl": "https://lin.ee/HxtTxm5",
+    "bookingPlatform": "line",
+    "phone": "+81 80 2591 1000",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://toyotasalon.com/",
+      "https://www.facebook.com/305000433332549",
+      "https://www.instagram.com/toyota_setsalon"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.088787,
+    "lng": 137.15712,
+    "facebook": "https://www.facebook.com/305000433332549",
+    "japan": {
+      "offers": [
+        "foot",
+        "fillin",
+        "lashes",
+        "hair"
+      ],
+      "closed": "irregular",
+      "card": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-eyelash-design-hep-toyota",
+    "name": "Nail Eyelash Design Hep",
+    "area": "toyota",
+    "address": "〒473-0901 愛知県豊田市1-171 Miyukihonmachi",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/hep-nail/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000313943/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 565 41 8113",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ameblo.jp/hep-nail/",
+      "https://ameblo.jp/hep-nail/",
+      "https://www.facebook.com/353511458015123"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.053463,
+    "lng": 137.149811,
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "lashes",
+        "bridal"
+      ]
+    }
+  },
+  {
+    "id": "pure-white-nail-salon-toyota",
+    "name": "Pure White Nail Salon",
+    "area": "toyota",
+    "address": "〒473-0904 愛知県豊田市中町中郷38番地",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nail-purewhite.com/mail/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 565 53 7197",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "アート代別(ワンカラー込み)",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルケアに除光液で落とせるマニキュア1色",
+        "amount": 6600,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "足裏角質ケアに除光液で落とせるマニキュア1色",
+        "amount": 9900,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://nail-purewhite.com/mail/",
+    "sourceUrls": [
+      "http://nail-purewhite.com/mail/",
+      "https://nail-purewhite.com/mail/",
+      "https://www.facebook.com/677840058894916"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.036903,
+    "lng": 137.112915,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot"
+      ],
+      "hours": "10:00-20:00",
+      "tax": "incl",
+      "card": true,
+      "parking": true
+    }
+  },
+  {
+    "id": "yudanail-toyota",
+    "name": "Yudanail",
+    "area": "toyota",
+    "address": "〒473-0905 愛知県豊田市住吉町1丁目13-7",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailcare-toyota.com/",
+    "bookingUrl": "https://line.me/R/ti/p/@526pphge",
+    "bookingPlatform": "line",
+    "phone": "+81 565 77 3436",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nailcare-toyota.com/",
+      "https://www.instagram.com/troublefootcaremaster.yudanail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.035954,
+    "lng": 137.11972,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "care",
+        "foot",
+        "ingrown"
+      ],
+      "hours": "10:00-23:00",
+      "closed": "irregular",
+      "card": true,
+      "parking": true
+    }
+  },
+  {
+    "id": "nice-nail-toyota",
+    "name": "ジェルネイル専門店 NICE NAIL 豊田市駅前店",
+    "area": "toyota",
+    "address": "〒471-0027 愛知県豊田市喜多町2-95 喜多町やまくらビル4階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nice-nail.com/salonlp/tokai/toyota/",
+    "bookingUrl": "https://page.line.me/462nigaw",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "うるつやオーロラネイル",
+        "amount": 5200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ソフトジェルネイルオフ",
+        "amount": 3990,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ソフトジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "長さ出し・2~10本",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nice-nail.com/salonlp/tokai/toyota/",
+    "sourceUrls": [
+      "https://www.nice-nail.com/salonlp/tokai/toyota/",
+      "https://www.instagram.com/nicenail_official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.087555,
+    "lng": 137.161407,
+    "chain": "nice-nail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "paragel",
+        "fillin",
+        "men"
+      ],
+      "hours": "10:00-20:00",
+      "tax": "incl",
+      "card": true
+    }
+  }
+]

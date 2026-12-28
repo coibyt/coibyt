@@ -1,0 +1,251 @@
+[
+  {
+    "id": "luna-nail-higashihiroshima",
+    "name": "Luna Nail ルナネイル",
+    "area": "higashihiroshima",
+    "address": "〒739-0043 広島県東広島市西条西本町23-15",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://lunanail.halfmoon.jp/",
+    "bookingUrl": "https://page.line.me/?accountId=eha6088o",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー",
+        "amount": 6600
+      },
+      {
+        "service": "nail-salons",
+        "label": "逆フレンチ・1色塗り",
+        "amount": 4500
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリアorナチュラル",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "ラメグラデーション",
+        "amount": 11000
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリアジェルのみ(自爪の補強)",
+        "amount": 4800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "デザインスカルプ / 10本",
+        "amount": 16500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプチュア 付け放題",
+        "amount": 13000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "オーダーネイルチップ(1色アート2本込)",
+        "amount": 5250,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質除去",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットジェルネイル(フットバス付)",
+        "amount": 7000,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルネイル (当店施術の場合)",
+        "amount": 2750,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプチュア (当店施術の場合)",
+        "amount": 3850,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://lunanail.halfmoon.jp/",
+    "sourceUrls": [
+      "http://lunanail.halfmoon.jp/",
+      "https://www.facebook.com/308872485894573"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.427711,
+    "lng": 132.738129,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot"
+      ],
+      "stations": [
+        [
+          "西条駅",
+          8
+        ]
+      ]
+    }
+  },
+  {
+    "id": "shieru-buru-higashihiroshima",
+    "name": "シエル・ブルー",
+    "area": "higashihiroshima",
+    "address": "〒739-0024 広島県東広島市西条町御薗宇6033-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ciel-bleu.info/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 824 23 3155",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ブライダルネイル",
+        "amount": 9900,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "お爪の整え→甘皮、指先のお手入れ→保湿",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "炭酸足浴→角質ケア(足裏)→シュガースクラブ",
+        "amount": 5000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット甘皮ケア",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフのみ",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフ(付け替える場合)",
+        "amount": 1000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://ciel-bleu.info/",
+    "sourceUrls": [
+      "http://ciel-bleu.info/",
+      "https://ciel-bleu.info/",
+      "https://www.facebook.com/1748362172107033"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.416283,
+    "lng": 132.754654,
+    "facebook": "https://www.facebook.com/1748362172107033",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "bridal"
+      ],
+      "hours": "10:00-19:00",
+      "tax": "excl"
+    }
+  },
+  {
+    "id": "lala-ua-higashihiroshima",
+    "name": "ネイルサロン Lala Ua",
+    "area": "higashihiroshima",
+    "address": "〒729-4303 広島県東広島市三良坂町灰塚21-2",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/lalaua-nail/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 824 21 2355",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ジェルネイル",
+        "amount": 6000,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "限定ジェルメニュー",
+        "amount": 4000
+      },
+      {
+        "service": "nail-salons",
+        "label": "毎月おススメアート",
+        "amount": 6800,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ベーシックなお爪ケアコース",
+        "amount": 3800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "美脚かかとケア",
+        "amount": 3500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "美爪長さだしスカルプ(10本)",
+        "amount": 9000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://ameblo.jp/lalaua-nail",
+    "sourceUrls": [
+      "http://ameblo.jp/lalaua-nail",
+      "https://ameblo.jp/lalaua-nail/",
+      "https://www.facebook.com/780601921950513"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.428032,
+    "lng": 132.735352,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "paragel"
+      ],
+      "reserve": true
+    }
+  }
+]

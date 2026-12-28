@@ -1,0 +1,344 @@
+[
+  {
+    "id": "nail-salon-coffret-lash-brow-porte269-nara",
+    "name": "NAIL SALON Coffret × LASH&BROW PORTE269 富雄店",
+    "area": "nara",
+    "address": "〒631-0078 奈良県奈良市富雄元町2丁目1-22",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://brace.co.jp/shop/%E5%AF%8C%E9%9B%84%E5%BA%97/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000649489/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 742 52 2266",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ネイルケア",
+        "amount": 3850,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット角質ケア",
+        "amount": 3850,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーリング(ネイルポリッシュ)",
+        "amount": 2720,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://brace.co.jp/shop/富雄店/",
+    "sourceUrls": [
+      "https://brace.co.jp/shop/富雄店/",
+      "https://brace.co.jp/shop/%E5%AF%8C%E9%9B%84%E5%BA%97/",
+      "https://www.facebook.com/hairsalon.brace"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.693974,
+    "lng": 135.735611,
+    "facebook": "https://www.facebook.com/hairsalon.brace",
+    "chain": "brace.co.jp",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "lashes",
+        "brows",
+        "wax",
+        "hair"
+      ],
+      "hours": "10:00-20:00",
+      "closed": "mo",
+      "card": true
+    }
+  },
+  {
+    "id": "geek-chic-atelier-nara",
+    "name": "geek.chic.atelier",
+    "area": "nara",
+    "address": "〒630-8357 奈良県奈良市杉ヶ町32ー4ブレスト1番館401",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://geek-chic-atelier.com/",
+    "bookingUrl": "https://nailbook.jp/nail-salon/23366/reservation/menu",
+    "bookingPlatform": "nailbook",
+    "phone": "+81 742 77 4679",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://geek-chic-atelier.com/",
+      "https://www.facebook.com/230129450852421",
+      "https://www.instagram.com/shokonishio"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.678375,
+    "lng": 135.820236,
+    "japan": {
+      "offers": [
+        "gel"
+      ]
+    }
+  },
+  {
+    "id": "nailsalon-calico-nara",
+    "name": "nailsalon calico",
+    "area": "nara",
+    "address": "〒630-8114 奈良県奈良市芝辻町4丁目10-6, プレミ-ル新大宮308号室",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://calico-nail.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 50 8883 6904",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 4200
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチネイル",
+        "amount": 6900
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー",
+        "amount": 11000
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプフレンチ",
+        "amount": 10900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドケア",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットケア",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店施術 ジェル、スカルプ、オフのみ(ハンド、フット)",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店施術 ジェル、スカルプ、オフのみ",
+        "amount": 3700,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://calico-nail.jp/",
+    "sourceUrls": [
+      "https://calico-nail.jp/",
+      "https://www.instagram.com/calico__nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.686829,
+    "lng": 135.808914,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot"
+      ],
+      "hours": "09:30-19:30",
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "nice-nail-nara",
+    "name": "ジェルネイル専門店 NICE NAIL 大和西大寺店",
+    "area": "nara",
+    "address": "〒631-0821 奈良県奈良市西大寺東町2丁目1-63 サンワシティ西大寺1階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nice-nail.com/salonlp/kansai/yamatosaidaiji/",
+    "bookingUrl": "https://page.line.me/462nigaw",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ワンカラーネイル",
+        "amount": 4200
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーションネイル",
+        "amount": 4200
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチネイル",
+        "amount": 4200
+      },
+      {
+        "service": "nail-salons",
+        "label": "うるつやオーロラネイル",
+        "amount": 5200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラーマグネットネイル",
+        "amount": 5200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ソフトジェルネイルオフ",
+        "amount": 3990,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ソフトジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "長さ出し・2~10本",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nice-nail.com/salonlp/kansai/yamatosaidaiji/",
+    "sourceUrls": [
+      "https://www.nice-nail.com/salonlp/kansai/yamatosaidaiji/",
+      "https://www.instagram.com/nicenail_official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.694363,
+    "lng": 135.783569,
+    "chain": "nice-nail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "paragel",
+        "fillin",
+        "men"
+      ],
+      "hours": "10:00-20:00",
+      "tax": "incl",
+      "card": true
+    }
+  },
+  {
+    "id": "nail-and-ai-salon-ekoru-nara",
+    "name": "ネイルアンドアイサロン エコル",
+    "area": "nara",
+    "address": "〒631-0065 奈良県奈良市鳥見町1丁目2-2",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ekolu-nail.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 742 41 7988",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ソフトジェル当店オフ(付替え時)",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ソフトジェル当店オフのみ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ソフトジェル他店オフ(付替え時)",
+        "amount": 1650,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ソフトジェル他店オフのみ",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ハードオフのみ",
+        "amount": 4400,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://ekolu-nail.com/",
+    "sourceUrls": [
+      "http://ekolu-nail.com/",
+      "https://ekolu-nail.com/",
+      "https://www.facebook.com/575249029225723"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.692322,
+    "lng": 135.731613,
+    "facebook": "https://www.facebook.com/575249029225723",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "paragel",
+        "lashes"
+      ],
+      "hours": "10:00-20:00",
+      "closed": "irregular",
+      "tax": "incl",
+      "parking": true
+    }
+  }
+]

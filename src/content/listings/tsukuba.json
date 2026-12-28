@@ -1,0 +1,359 @@
+[
+  {
+    "id": "nail-salon-tsukuba-06b6c",
+    "name": "eM nail",
+    "area": "tsukuba",
+    "address": "〒305-0005 茨城県つくば市 Amakubo 2-20-7 レガート ホソダ",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nail-em.jp/",
+    "bookingUrl": "https://lin.ee/onG7UaL",
+    "bookingPlatform": "line",
+    "phone": "+81 80 1114 8989",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://nail-em.jp/",
+      "https://nail-em.jp/",
+      "https://www.facebook.com/214257678916480",
+      "https://www.instagram.com/nailsalon_em"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 36.097382,
+    "lng": 140.112244,
+    "facebook": "https://www.facebook.com/214257678916480",
+    "japan": {
+      "offers": [
+        "art",
+        "foot"
+      ]
+    }
+  },
+  {
+    "id": "nail-salon-nishimura-tsukuba",
+    "name": "nail salon nishimura",
+    "area": "tsukuba",
+    "address": "〒305-0051 茨城県つくば市二の宮2丁目7-4",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nail-nishimura.com/",
+    "bookingUrl": "https://page.line.me/483txxox",
+    "bookingPlatform": "line",
+    "phone": "+81 80 1219 8919",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリアジェルコース",
+        "amount": 7000
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラージェルコース",
+        "amount": 8000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケアコース (ハンド)",
+        "amount": 4000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "マニキュアコース",
+        "amount": 5000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケアコース (フット)",
+        "amount": 5000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケア角質除去コース",
+        "amount": 8000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ペディキュアコース",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ペディキュア角質除去コース",
+        "amount": 9000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリアジェル角質除去コース",
+        "amount": 10000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラージェル角質除去コース",
+        "amount": 11000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルオフ ソフトジェルのお外し 付け替え 10本 〜",
+        "amount": 2000,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルオフ ハードジェルorスカルプチュアのお外し 10本 〜",
+        "amount": 4000,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ 10本",
+        "amount": 2000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.nail-nishimura.com/",
+    "sourceUrls": [
+      "http://www.nail-nishimura.com/",
+      "https://www.nail-nishimura.com/"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 36.064651,
+    "lng": 140.120514,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "care",
+        "foot"
+      ],
+      "hours": "10:00-22:00",
+      "closed": "irregular",
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "private-salon-nail-ivy-tsukuba",
+    "name": "private salon nail Ivy",
+    "area": "tsukuba",
+    "address": "〒305-0817 茨城県つくば市研究学園5丁目16-3",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ivy.shopinfo.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 29 869 8460",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリア / 自爪風クリア",
+        "amount": 11550
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー/変形フレンチ",
+        "amount": 13200
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション/フレンチ",
+        "amount": 13750
+      },
+      {
+        "service": "nail-salons",
+        "label": "シンプルアート",
+        "amount": 12100,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "エレガントアート",
+        "amount": 13200,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "親指アートデザイン付きワンカラーコース",
+        "amount": 13200,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドベーシックケア",
+        "amount": 4730,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "指先周りの角質除去",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "プレミアムホットハンドケア",
+        "amount": 9350,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ホット極潤ケア(甘皮・角質の除去)",
+        "amount": 5390,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットベーシックケア",
+        "amount": 5830,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "プレミアムフットケア",
+        "amount": 8030,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "カロスリムーブ(角質除去)",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "メンズケア",
+        "amount": 5830,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ホット極潤ケアに変更",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドマッサージ",
+        "amount": 1100,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://ivy.shopinfo.jp/",
+    "sourceUrls": [
+      "https://ivy.shopinfo.jp/",
+      "https://www.facebook.com/293161421123614",
+      "https://www.instagram.com/tsukuba_nail.ivy"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 36.083687,
+    "lng": 140.082397,
+    "facebook": "https://www.facebook.com/293161421123614",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "fillin",
+        "ingrown",
+        "men"
+      ],
+      "hours": "09:30-18:00",
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "nail-foot-care-su-pareha-tsukuba",
+    "name": "ネイル&フットケア ス パレハ",
+    "area": "tsukuba",
+    "address": "〒305-0044 茨城県つくば市並木2-5-5フレグランス並木A101",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/su-pareja/",
+    "bookingUrl": "https://lin.ee/skjzYGo",
+    "bookingPlatform": "line",
+    "phone": "+81 80 3346 0882",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ameblo.jp/su-pareja/",
+      "https://ameblo.jp/su-pareja/",
+      "https://www.facebook.com/502589369812829"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 36.062988,
+    "lng": 140.140198,
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "facial"
+      ],
+      "stations": [
+        [
+          "つくば駅",
+          3
+        ]
+      ],
+      "hours": "10:30-19:30",
+      "closed": "th",
+      "card": true,
+      "parking": true
+    }
+  },
+  {
+    "id": "nail-salon-zefiru-tsukuba",
+    "name": "ネイルサロンゼフィール",
+    "area": "tsukuba",
+    "address": "〒305-0817 茨城県つくば市研究学園5丁目14-2",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.hairresort-zephyr.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.hairresort-zephyr.jp/",
+      "https://www.hairresort-zephyr.jp/",
+      "https://www.facebook.com/stclub.zephyr"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 36.083687,
+    "lng": 140.084549,
+    "facebook": "https://www.facebook.com/stclub.zephyr",
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "hair",
+        "facial",
+        "men",
+        "kids"
+      ],
+      "hours": "10:00-20:00"
+    }
+  }
+]

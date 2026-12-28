@@ -1,0 +1,154 @@
+[
+  {
+    "id": "nail-eyelash-riri-free-chofu",
+    "name": "nail eyelash riri Free",
+    "area": "chofu",
+    "address": "〒182-0024 東京都調布市布田1丁目46-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.ririfree.com/",
+    "bookingUrl": "https://page.line.me/uyg3768o?openQrModal=true",
+    "bookingPlatform": "line",
+    "phone": "+81 42 499 2460",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ririfree.com/",
+      "https://www.instagram.com/riri_free_"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.65239,
+    "lng": 139.545868,
+    "japan": {
+      "offers": [
+        "extensions",
+        "ingrown",
+        "lashes",
+        "brows",
+        "wax"
+      ],
+      "stations": [
+        [
+          "調布駅",
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "id": "tamariba-nail-chofu",
+    "name": "たまリバ ネイル",
+    "area": "chofu",
+    "address": "〒182-0006 東京都調布市西つつじヶ丘2-14-5 もえぎ家 内",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://tamarivernail.amebaownd.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://tamarivernail.amebaownd.com/",
+      "https://www.facebook.com/798911273535388"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.660622,
+    "lng": 139.574142,
+    "facebook": "https://www.facebook.com/798911273535388",
+    "japan": {
+      "offers": [
+        "extensions",
+        "art",
+        "foot"
+      ],
+      "stations": [
+        [
+          "つつじヶ丘駅",
+          4
+        ]
+      ],
+      "hours": "09:30-17:00",
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-salon-chofu-0c56f",
+    "name": "ネイルR",
+    "area": "chofu",
+    "address": "〒182-0024 東京都調布市布田1丁目43-2",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nail-r-rcp.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 42 482 8840",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "グラデーション(10本)",
+        "amount": 6800,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ラメグラデーション(10本)",
+        "amount": 7300,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ(10本)",
+        "amount": 7300,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリア(10本)",
+        "amount": 4900
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフのみ(当店施術)",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフのみ(他店施術)",
+        "amount": 4000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質除去(オプション)",
+        "amount": 3500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://nail-r-rcp.com/",
+    "sourceUrls": [
+      "https://nail-r-rcp.com/",
+      "https://www.facebook.com/nail.r.jp"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.652489,
+    "lng": 139.54509,
+    "facebook": "https://www.facebook.com/nail.r.jp",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "bridal"
+      ],
+      "hours": "10:00-20:00",
+      "tax": "excl"
+    }
+  }
+]

@@ -1,0 +1,1414 @@
+[
+  {
+    "id": "g-nail-kobe-kobe-chuo",
+    "name": "G Nail Kobe",
+    "area": "kobe-chuo",
+    "address": "〒650-0021 兵庫県神戸市中央区三宮町1-9-1 センタープラザ1F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.gnail-k.com/lp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 78 332 0335",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデーション Cコース",
+        "amount": 3200
+      },
+      {
+        "service": "nail-salons",
+        "label": "マグネット(クリアベース)",
+        "amount": 4100
+      },
+      {
+        "service": "nail-salons",
+        "label": "アートデザイン Eコース",
+        "amount": 4600
+      },
+      {
+        "service": "nail-salons",
+        "label": "HAND ONE COLOR ハンド・ワンカラー",
+        "amount": 2900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリア CLコース",
+        "amount": 2300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ラメグラデーション Bコース",
+        "amount": 2700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "予約不要 ワンカラー アクセスを見る ↗",
+        "amount": 2900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ハンドジェルリムーブのみ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ハンドジェルリムーブのみ",
+        "amount": 2800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店フットジェルリムーブのみ",
+        "amount": 2800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店フットジェルリムーブのみ",
+        "amount": 3400,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.gnail-k.com/lp",
+    "sourceUrls": [
+      "http://www.gnail-k.com/lp",
+      "https://www.gnail-k.com/lp/",
+      "https://www.facebook.com/320464504668214",
+      "https://www.instagram.com/g_nail_kobe"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.691921,
+    "lng": 135.192413,
+    "facebook": "https://www.facebook.com/320464504668214",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot"
+      ],
+      "hours": "09:30-19:00",
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "grace-nail-and-eyelash-salon-kobe-chuo",
+    "name": "GRACE Nail and Eyelash Salon",
+    "area": "kobe-chuo",
+    "address": "〒650-0021 兵庫県神戸市中央区三宮町1丁目4-11 ラティス三宮302",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://specialist-grace.com/",
+    "bookingUrl": "https://line.me/R/ti/p/%40312fkgbx",
+    "bookingPlatform": "line",
+    "phone": "+81 78 335 5658",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "GIFT CARD|ジェルネイル",
+        "amount": 9091
+      },
+      {
+        "service": "nail-salons",
+        "label": "OPI ナチュラル ネイル ストレンスナー",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "SOSOハンドエッセンス",
+        "amount": 4200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "OPI ネイル&キューティクルオイル TO GO",
+        "amount": 2000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://specialist-grace.com/",
+    "sourceUrls": [
+      "https://specialist-grace.com/",
+      "https://www.facebook.com/cosmomiyagami",
+      "https://www.instagram.com/grace.nail_eyelashsalon"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.690582,
+    "lng": 135.192276,
+    "facebook": "https://www.facebook.com/cosmomiyagami",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "care",
+        "foot",
+        "lashes",
+        "brows",
+        "wax",
+        "facial",
+        "bridal"
+      ],
+      "hours": "10:00-18:00",
+      "closed": "irregular",
+      "tax": "excl",
+      "reserve": true
+    }
+  },
+  {
+    "id": "jojo-kobe-chuo",
+    "name": "JOJO",
+    "area": "kobe-chuo",
+    "address": "〒651-0094 兵庫県神戸市中央区琴ノ緒町5-4-23 サンデンビル6F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://jojo-nail.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 78 862 5382",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー・ラメグラデーション",
+        "amount": 5300
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデーション",
+        "amount": 6500
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチネイル",
+        "amount": 7000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ミラーネイル",
+        "amount": 7500
+      },
+      {
+        "service": "nail-salons",
+        "label": "マグネット&ミラーネイル",
+        "amount": 7900
+      },
+      {
+        "service": "nail-salons",
+        "label": "ブライダルネイルコース",
+        "amount": 12000,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "O・P・I ネイルエンビー",
+        "amount": 4290,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルケアコース",
+        "amount": 4300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "メンズケア",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプチュア クリア",
+        "amount": 7000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプフィルイン",
+        "amount": 5800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルネイル オフのみ",
+        "amount": 3800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルネイル オフケア付き",
+        "amount": 4800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "FOOT ワンカラーコース",
+        "amount": 6800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "FOOT 持ち込みアート",
+        "amount": 10500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "FOOT ケアのみ",
+        "amount": 4800,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.jojo-nail.com/",
+    "sourceUrls": [
+      "https://www.jojo-nail.com/",
+      "https://jojo-nail.com/",
+      "https://www.facebook.com/110780774027594",
+      "https://www.instagram.com/mayu08240"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.695751,
+    "lng": 135.194687,
+    "facebook": "https://www.facebook.com/110780774027594",
+    "chain": "jojo-nail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "ingrown",
+        "lashes",
+        "brows",
+        "wax",
+        "men",
+        "bridal"
+      ],
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "kale-nail-kobe-chuo",
+    "name": "Kale nail",
+    "area": "kobe-chuo",
+    "address": "〒650-0011 兵庫県神戸市中央区下山手通3丁目10-9",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://kalenail.wixsite.com/kale",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 78 600 2296",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://kalenail.wixsite.com/kale",
+      "https://www.facebook.com/kalenail.kobe",
+      "https://www.instagram.com/kale_nail96"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.692814,
+    "lng": 135.188034,
+    "facebook": "https://www.facebook.com/kalenail.kobe",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel"
+      ],
+      "hours": "11:00-18:30"
+    }
+  },
+  {
+    "id": "nail-salon-kobe-chuo-aff20",
+    "name": "Nail 3E",
+    "area": "kobe-chuo",
+    "address": "〒650-0012 兵庫県神戸市中央区北長狭通3丁目3-8",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nail-3e.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 78 321 3383",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://nail-3e.com/",
+      "https://nail-3e.com/",
+      "https://www.facebook.com/409775292406755",
+      "https://www.instagram.com/nail.3e"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.690941,
+    "lng": 135.188446,
+    "facebook": "https://www.facebook.com/409775292406755",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "bridal"
+      ],
+      "hours": "11:00-20:00",
+      "closed": "mo,tu"
+    }
+  },
+  {
+    "id": "nail-room-kei-kobe-chuo",
+    "name": "nail room Kei",
+    "area": "kobe-chuo",
+    "address": "〒657-0831 兵庫県神戸市中央区水道筋6丁目7-3",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://my.yoyakul.jp/hp/roomkei/index.html",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 70 4346 4353",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://my.yoyakul.jp/hp/roomkei/",
+      "https://my.yoyakul.jp/hp/roomkei/index.html",
+      "https://www.facebook.com/nailroomKei"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.711094,
+    "lng": 135.219589,
+    "facebook": "https://www.facebook.com/nailroomKei",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "care",
+        "foot",
+        "ingrown",
+        "facial"
+      ],
+      "hours": "11:00-21:00",
+      "closed": "irregular",
+      "reserve": true
+    }
+  },
+  {
+    "id": "ring-the-bell-kobe-chuo",
+    "name": "ring the bell",
+    "area": "kobe-chuo",
+    "address": "〒650-0012 兵庫県神戸市中央区北長狭通3丁目1−1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ringthebell-nail.com/",
+    "bookingUrl": "https://nailbook.jp/nail-salon/24202/",
+    "bookingPlatform": "nailbook",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://ringthebell-nail.com/",
+      "https://www.facebook.com/106684214103628"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.692688,
+    "lng": 135.190002,
+    "facebook": "https://www.facebook.com/106684214103628",
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "ingrown",
+        "men",
+        "bridal"
+      ],
+      "stations": [
+        [
+          "元町駅",
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "id": "nail-salon-kobe-chuo-12b3b",
+    "name": "はあとねいる三宮センター街店",
+    "area": "kobe-chuo",
+    "address": "〒650-0021 兵庫県神戸市中央区 Sannomiyacho 2-10-7 B1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://saishiki-nail.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 78 778 5368",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.saishiki-nail.com/",
+      "https://saishiki-nail.com/",
+      "https://www.facebook.com/308127396000997",
+      "https://www.instagram.com/saishiki_nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.690937,
+    "lng": 135.191513,
+    "japan": {
+      "offers": [
+        "gel",
+        "care",
+        "men"
+      ],
+      "closed": "we"
+    }
+  },
+  {
+    "id": "nice-nail-kobe-chuo",
+    "name": "ジェルネイル専門店 NICE NAIL 神戸三宮店",
+    "area": "kobe-chuo",
+    "address": "〒650-0021 兵庫県神戸市中央区三宮町1丁目5-1 銀泉三宮ビル6階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nice-nail.com/salonlp/kansai/sannomiya/",
+    "bookingUrl": "https://page.line.me/462nigaw",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "うるつやオーロラネイル",
+        "amount": 5200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ソフトジェルネイルオフ",
+        "amount": 3990,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ソフトジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "長さ出し・2~10本",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nice-nail.com/salonlp/kansai/sannomiya/",
+    "sourceUrls": [
+      "https://www.nice-nail.com/salonlp/kansai/sannomiya/",
+      "https://www.instagram.com/nicenail_official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.691902,
+    "lng": 135.194565,
+    "chain": "nice-nail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "paragel",
+        "fillin",
+        "men"
+      ],
+      "stations": [
+        [
+          "三ノ宮駅",
+          4
+        ]
+      ],
+      "hours": "10:00-20:00",
+      "tax": "incl",
+      "card": true
+    }
+  },
+  {
+    "id": "nails-yunikuobujapan-kobe-chuo",
+    "name": "ネイルズユニークオブジャパン",
+    "area": "kobe-chuo",
+    "address": "〒651-0087 兵庫県神戸市中央区御幸通5丁目2-10",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nailsunique.co.jp/",
+    "bookingUrl": "https://line.me/R/ti/p/%40875jqpvz",
+    "bookingPlatform": "line",
+    "phone": "+81 78 222 0151",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nailsunique.co.jp/",
+      "https://www.facebook.com/105630998636825",
+      "https://www.instagram.com/nailsunique_official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.693432,
+    "lng": 135.198135,
+    "facebook": "https://www.facebook.com/105630998636825",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "kids"
+      ],
+      "stations": [
+        [
+          "三ノ宮駅",
+          5
+        ],
+        [
+          "神戸三宮駅",
+          5
+        ],
+        [
+          "三宮駅",
+          5
+        ]
+      ]
+    }
+  },
+  {
+    "id": "puramujusu-kobe-chuo",
+    "name": "プラムジュース",
+    "area": "kobe-chuo",
+    "address": "〒650-0012 兵庫県神戸市中央区北長狭通3-7-6",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.plumjuice.jp/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000090895/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 78 391 1260",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.plumjuice.jp/",
+      "https://www.plumjuice.jp/",
+      "https://www.facebook.com/plumjuicejp"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.691544,
+    "lng": 135.187881,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "kids"
+      ],
+      "stations": [
+        [
+          "阪神元町駅",
+          3
+        ]
+      ],
+      "closed": "irregular",
+      "card": true
+    }
+  },
+  {
+    "id": "markjean-kobe-higashinada",
+    "name": "MARKJEAN",
+    "area": "kobe-higashinada",
+    "address": "〒658-0011 兵庫県神戸市東灘区森南町2丁目5-21-202",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.markjean.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 78 380 1016",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.markjean.jp/",
+      "https://www.facebook.com/1534119746899945"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.728863,
+    "lng": 135.291473,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "foot",
+        "paragel",
+        "lashes",
+        "men",
+        "kids"
+      ]
+    }
+  },
+  {
+    "id": "nananails-kobe-higashinada",
+    "name": "NaNaNails",
+    "area": "kobe-higashinada",
+    "address": "〒658-0047 兵庫県神戸市東灘区1-7-6 Mikage",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nananailsjp.wixsite.com/nananails",
+    "bookingUrl": "https://line.me/R/ti/p/%40sbz3906k",
+    "bookingPlatform": "line",
+    "phone": "+81 90 9726 7715",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nananailsjp.wixsite.com/nananails",
+      "https://www.facebook.com/nananails.jp",
+      "https://www.instagram.com/y.asuko"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.719936,
+    "lng": 135.251404,
+    "facebook": "https://www.facebook.com/nananails.jp",
+    "japan": {
+      "offers": [
+        "extensions",
+        "foot",
+        "ingrown",
+        "bridal"
+      ]
+    }
+  },
+  {
+    "id": "sweet-kobe-higashinada",
+    "name": "ネイルサロンSweet",
+    "area": "kobe-higashinada",
+    "address": "〒658-0047 兵庫県神戸市東灘区御影2-2-12 カサ御影402",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://kobe-sweet.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 78 811 2228",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "【Sweetアートコース】",
+        "amount": 10450
+      },
+      {
+        "service": "nail-salons",
+        "label": "【フレンチ】",
+        "amount": 9350
+      },
+      {
+        "service": "nail-salons",
+        "label": "【グラデーション】",
+        "amount": 9350
+      },
+      {
+        "service": "nail-salons",
+        "label": "【ワンカラー】",
+        "amount": 9350
+      },
+      {
+        "service": "nail-salons",
+        "label": "美しい自爪を育成するための指周り〜お手元 のお手入れ",
+        "amount": 8800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【フットジェルアートコース】",
+        "amount": 9900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【フットジェルワンカラー】",
+        "amount": 8800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "健康で美しいお足元のためのスペシャルフットケア",
+        "amount": 11000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【ソフトジェル除去のみ】",
+        "amount": 4400,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://kobe-sweet.com/",
+    "sourceUrls": [
+      "https://kobe-sweet.com/",
+      "https://www.facebook.com/255873031179678",
+      "https://www.instagram.com/kobenail_sweet"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.724415,
+    "lng": 135.252991,
+    "facebook": "https://www.facebook.com/255873031179678",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "lashes"
+      ],
+      "closed": "irregular",
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "nail-salon-beans-kobe-higashinada",
+    "name": "美育爪 nail salon Beans (ビーンズ)",
+    "area": "kobe-higashinada",
+    "address": "〒658-0072 兵庫県神戸市東灘区 Okamoto 2-13-18 2F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://beans-nail.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://beans-nail.com/",
+      "https://www.facebook.com/nail.salon.beans",
+      "https://www.instagram.com/beans_tomo"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.728565,
+    "lng": 135.27359,
+    "japan": {
+      "offers": [
+        "gel",
+        "foot",
+        "fillin",
+        "ingrown"
+      ],
+      "closed": "irregular"
+    }
+  },
+  {
+    "id": "nail-salon-porisshu-kobe-kita",
+    "name": "ネイルサロン ポリッシュ",
+    "area": "kobe-kita",
+    "address": "〒651-1351 兵庫県神戸市北区八多町中156-2-2",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/nail-salon-polish/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 78 950 3344",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ameblo.jp/nail-salon-polish/",
+      "https://ameblo.jp/nail-salon-polish/",
+      "https://www.facebook.com/1563520293954451"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.727417,
+    "lng": 135.144089,
+    "japan": {
+      "offers": [
+        "art",
+        "care",
+        "hair"
+      ]
+    }
+  },
+  {
+    "id": "evelynnail-kobe-kita",
+    "name": "ネイルサロンevelynnail神戸",
+    "area": "kobe-kita",
+    "address": "〒651-1233 兵庫県神戸市北区日の峰2-6-1コアキタマチ2F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://evelynnail.net/",
+    "bookingUrl": "https://lin.ee/JQPD3SK",
+    "bookingPlatform": "line",
+    "phone": "+81 78 583 3333",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー",
+        "amount": 6600
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチネイル",
+        "amount": 8250,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデーション",
+        "amount": 7700
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリアネイル",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "デザインネイル",
+        "amount": 8800,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "定額ネイル",
+        "amount": 7150
+      },
+      {
+        "service": "nail-salons",
+        "label": "巻き爪ケア /10本",
+        "amount": 3850,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットジェルネイル",
+        "amount": 7150,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【ハンド】ジェル除去(当店付替)",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【ハンド】ジェル除去(他店付替)",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【ハンド】ジェル除去(当店)のみ",
+        "amount": 2750,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【ハンド】ジェル除去(他店)のみ",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【フット】ジェル除去(当店付替)",
+        "amount": 1650,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【フット】ジェル除去(他店付替)",
+        "amount": 2750,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【フット】ジェル除去(当店)のみ",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【フット】ジェル除去(他店)のみ",
+        "amount": 3850,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.evelynnail.net/",
+    "sourceUrls": [
+      "http://www.evelynnail.net/",
+      "https://evelynnail.net/",
+      "https://www.facebook.com/evelynNail.kobe",
+      "https://www.instagram.com/evelynnail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.753063,
+    "lng": 135.146408,
+    "facebook": "https://www.facebook.com/evelynNail.kobe",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "lashes",
+        "facial"
+      ],
+      "hours": "10:00-19:00",
+      "closed": "irregular",
+      "card": true,
+      "parking": true
+    }
+  },
+  {
+    "id": "nail-salon-kobe-kita-bec43",
+    "name": "美ネイル",
+    "area": "kobe-kita",
+    "address": "〒651-1113 兵庫県神戸市北区鈴蘭台南町4-1-31",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.bnail.jp/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000196226/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 78 594 6555",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ラメグラデーション(クリア含む)",
+        "amount": 7900
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラージェルネイル",
+        "amount": 8900
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチジェルネイル",
+        "amount": 9900
+      },
+      {
+        "service": "nail-salons",
+        "label": "アート付け放題コース",
+        "amount": 19800
+      },
+      {
+        "service": "nail-salons",
+        "label": "高品質フットジェルネイルコース",
+        "amount": 7900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ダイヤモンドネイルアート",
+        "amount": 1980,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "写真ネイルアート",
+        "amount": 1200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.bnail.jp/",
+    "sourceUrls": [
+      "https://www.bnail.jp/",
+      "https://www.facebook.com/100937904744488",
+      "https://www.instagram.com/binail.n"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.723942,
+    "lng": 135.136368,
+    "facebook": "https://www.facebook.com/100937904744488",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "lashes",
+        "hair",
+        "bridal",
+        "kids"
+      ],
+      "tax": "excl"
+    }
+  },
+  {
+    "id": "diondion-kobe-nada",
+    "name": "DionDion",
+    "area": "kobe-nada",
+    "address": "〒650-0025 兵庫県神戸市灘区 Aioicho 3-1-1 JR神戸駅 PLICO内",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://dion-dion.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 78 362 2555",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ハードジェル〈クリア〉 オフ込",
+        "amount": 5500,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ソフトジェル〈クリア〉 オフ込",
+        "amount": 4300,
+        "from": true,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.dion-dion.com/",
+    "sourceUrls": [
+      "http://www.dion-dion.com/",
+      "https://dion-dion.com/",
+      "https://www.facebook.com/229616014183985",
+      "https://www.instagram.com/diondion_nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.680347,
+    "lng": 135.178375,
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "care",
+        "foot",
+        "fillin"
+      ],
+      "hours": "10:00-20:00"
+    }
+  },
+  {
+    "id": "nail-salon-leon-kobe-suma",
+    "name": "Nail Salon Leon",
+    "area": "kobe-suma",
+    "address": "〒654-0021 兵庫県神戸市須磨区平田町3丁目4-5",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://leon-nail.com/",
+    "bookingUrl": "https://accountpage.line.me/q/v0MK6z7ri1",
+    "bookingPlatform": "line",
+    "phone": "+81 78 733 2525",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー",
+        "amount": 4500
+      },
+      {
+        "service": "nail-salons",
+        "label": "ソフトジェルオフ",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプチュアオフ",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルオフ",
+        "amount": 4000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ウォーターケア(甘皮処理)",
+        "amount": 1000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ピーリング(ハンドのみ)",
+        "amount": 1000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "パラフィンパック(ハンドのみ)",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "カロスリムーブ(フットのみ)",
+        "amount": 2000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.leon-nail.com/",
+    "sourceUrls": [
+      "http://www.leon-nail.com/",
+      "http://leon-nail.com/",
+      "https://www.facebook.com/1468168853461738"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.660183,
+    "lng": 135.133133,
+    "facebook": "https://www.facebook.com/1468168853461738",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "bridal"
+      ],
+      "hours": "09:30-20:00",
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "nail-salon-kokopelli-kobe-tarumi",
+    "name": "Nail Salon Kokopelli",
+    "area": "kobe-tarumi",
+    "address": "〒655-0026 兵庫県神戸市垂水区 Kuganocho 2-31 野沢マンション1F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.nail-kokopelli.jp/",
+    "bookingUrl": "https://page.line.me/227ujifu?openQrModal=true",
+    "bookingPlatform": "line",
+    "phone": "+81 78 709 3080",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ハンドジェル(クリア)",
+        "amount": 6600
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店でつけたジェル",
+        "amount": 3300
+      },
+      {
+        "service": "nail-salons",
+        "label": "ファイル",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーリング (ハンド)",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "HANDケア",
+        "amount": 3850,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スペシャルHANDケア",
+        "amount": 8800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーリング (フット)",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "FOOTケア",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スペシャルFOOTケア",
+        "amount": 11000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットジェル(クリア)",
+        "amount": 7700,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://nail-kokopelli.jp/",
+    "sourceUrls": [
+      "http://nail-kokopelli.jp/",
+      "http://www.nail-kokopelli.jp/",
+      "https://www.facebook.com/NailSalonKokopelli",
+      "https://www.instagram.com/ta_kun0815taikun1203"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.63097,
+    "lng": 135.054214,
+    "facebook": "https://www.facebook.com/NailSalonKokopelli",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "kids"
+      ],
+      "stations": [
+        [
+          "垂水駅",
+          5
+        ]
+      ],
+      "hours": "10:00-20:00",
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "nice-nail-kobe-tarumi",
+    "name": "ジェルネイル専門店 NICE NAIL 垂水駅前店",
+    "area": "kobe-tarumi",
+    "address": "〒655-0027 兵庫県神戸市垂水区神田町2-40 磯部ビル4階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nice-nail.com/salonlp/kansai/tarumi/",
+    "bookingUrl": "https://page.line.me/462nigaw",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "うるつやオーロラネイル",
+        "amount": 5200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ソフトジェルネイルオフ",
+        "amount": 3990,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ソフトジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "長さ出し・2~10本",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nice-nail.com/salonlp/kansai/tarumi/",
+    "sourceUrls": [
+      "https://www.nice-nail.com/salonlp/kansai/tarumi/",
+      "https://www.instagram.com/nicenail_official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.629723,
+    "lng": 135.055054,
+    "chain": "nice-nail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "paragel",
+        "fillin",
+        "men"
+      ],
+      "hours": "10:00-20:00",
+      "tax": "incl",
+      "card": true
+    }
+  }
+]

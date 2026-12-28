@@ -1,0 +1,512 @@
+[
+  {
+    "id": "nail-salon-trick-odawara",
+    "name": "Nail Salon TRICK",
+    "area": "odawara",
+    "address": "〒250-0011 神奈川県小田原市栄町2丁目13-15",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://nail-trick.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000267791/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 90 3458 8734",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "爪先のみにカラーを塗るフレンチネイル",
+        "amount": 8000
+      },
+      {
+        "service": "nail-salons",
+        "label": "色をお塗りできない方や割れやすい爪の補強にも",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "マニキュアのような仕上がりで、カラーも長持ち",
+        "amount": 6500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ファイル・ドライケア・ジェルカラー",
+        "amount": 7000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス・ファイル・キューティクルクリーン・ジェルカラー",
+        "amount": 8000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス・ファイル・キューティクルクリーン・角質処理・ジェルカラー",
+        "amount": 9000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://nail-trick.com/",
+    "sourceUrls": [
+      "http://nail-trick.com/",
+      "https://www.facebook.com/NailSalonTRICK",
+      "https://www.instagram.com/nailsalon.trick"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.25544,
+    "lng": 139.159927,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "kids"
+      ],
+      "stations": [
+        [
+          "小田原駅",
+          5
+        ]
+      ],
+      "hours": "11:00-20:00",
+      "card": true
+    }
+  },
+  {
+    "id": "shan-nail-care-salon-odawara",
+    "name": "Shan Nail Care Salon",
+    "area": "odawara",
+    "address": "〒250-0872 神奈川県小田原市 Nakazato 48-2 ルーデンス 1階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.shannail.co.jp/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000329811/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 465 42 7677",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://shannail.co.jp/",
+      "https://www.shannail.co.jp/",
+      "https://www.facebook.com/561208644011181",
+      "https://www.instagram.com/shannail_caresalon"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.286003,
+    "lng": 139.184113,
+    "facebook": "https://www.facebook.com/561208644011181",
+    "japan": {
+      "offers": [
+        "gel",
+        "care",
+        "foot",
+        "ingrown"
+      ],
+      "closed": "th",
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-aroma-pipi-odawara",
+    "name": "nail&aroma PiPi",
+    "area": "odawara",
+    "address": "〒250-0045 神奈川県小田原市1, 階, 1 Chome-9-7 Shiroyama",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.pipi-nail-odawara.com/",
+    "bookingUrl": "https://page.line.me/468apcnx?oat_content=url&openQrModal=true",
+    "bookingPlatform": "line",
+    "phone": "+81 465 20 9026",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "パラジェル・キープコース",
+        "amount": 9500,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "自爪育成コース",
+        "amount": 11000
+      },
+      {
+        "service": "nail-salons",
+        "label": "自爪育成カラージェルコース",
+        "amount": 12500,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "自爪育成パラジェルコース",
+        "amount": 13200
+      },
+      {
+        "service": "nail-salons",
+        "label": "自爪育成ナチュラルコース",
+        "amount": 8800,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "自爪育成卒業後のパラジェルキープコース",
+        "amount": 9500,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "深爪育成",
+        "amount": 13000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "深爪育成カラージェルコース",
+        "amount": 14500,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "深爪育成トップクリアジェルコース",
+        "amount": 13550,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケアキープコース",
+        "amount": 6600,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "深爪・自爪育成カウンセリング",
+        "amount": 1000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットケア",
+        "amount": 7700,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "巻き爪フットケア",
+        "amount": 9900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "指先ケア",
+        "amount": 6600,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "たこ・魚の目ケア",
+        "amount": 4800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "トータルフットケア",
+        "amount": 15000,
+        "from": true,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.pipi-nail-odawara.com/",
+    "sourceUrls": [
+      "http://www.pipi-nail-odawara.com/",
+      "https://www.pipi-nail-odawara.com/",
+      "https://www.facebook.com/pipi.nail.aroma"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.257809,
+    "lng": 139.152618,
+    "facebook": "https://www.facebook.com/pipi.nail.aroma",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "ingrown",
+        "bridal"
+      ],
+      "stations": [
+        [
+          "小田原駅",
+          4
+        ]
+      ],
+      "hours": "10:00-20:00",
+      "closed": "mo,th",
+      "parking": true
+    }
+  },
+  {
+    "id": "sipini-nail-eyelash-odawara",
+    "name": "sipini Nail&Eyelash",
+    "area": "odawara",
+    "address": "〒250-0011 神奈川県小田原市 Sakaecho 2-11-14 コウジィコート GIN203",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://sipini.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 465 24 1033",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "季節の定額ネイル",
+        "amount": 8855
+      },
+      {
+        "service": "nail-salons",
+        "label": "ラメグラデーション",
+        "amount": 7000,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデーション",
+        "amount": 8350,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチネイル",
+        "amount": 8500,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー",
+        "amount": 8000
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリア 自爪補強",
+        "amount": 7000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット定額ネイル",
+        "amount": 9855,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店でつけたジェルオフ(付け替え時)",
+        "amount": 1500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店でつけたジェルオフ",
+        "amount": 3500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店でつけたジェルオフ(フィルイン)",
+        "amount": 4000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店オフ",
+        "amount": 4500,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ドイツ式フットケア クイック",
+        "amount": 5000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "巻き爪ケア",
+        "amount": 4700,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケア",
+        "amount": 4500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "オーダーネイルチップ",
+        "amount": 7000,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "メンズ・ネイルケア",
+        "amount": 5500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://sipini.net/",
+    "sourceUrls": [
+      "http://sipini.net/",
+      "https://sipini.net/",
+      "https://www.facebook.com/471740459907599",
+      "https://www.instagram.com/sipini_odawara"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.257236,
+    "lng": 139.159241,
+    "facebook": "https://www.facebook.com/471740459907599",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "ingrown",
+        "lashes",
+        "brows",
+        "wax",
+        "facial",
+        "men",
+        "bridal"
+      ],
+      "hours": "10:00-18:00",
+      "closed": "irregular",
+      "card": true
+    }
+  },
+  {
+    "id": "nail-quick-odawara",
+    "name": "ネイルクイック ラスカ小田原店",
+    "area": "odawara",
+    "address": "〒250-0011 神奈川県小田原市栄町1-1-9 ラスカ小田原4F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nailquick.co.jp/salon/kanagawa/odawara/q-odawara/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 465 21 2805",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "フットジェル定額コース",
+        "amount": 11000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットポリッシュジェル定額コース",
+        "amount": 9900,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nailquick.co.jp/salon/odawara.html",
+    "sourceUrls": [
+      "https://www.nailquick.co.jp/salon/odawara.html",
+      "https://www.nailquick.co.jp/salon/kanagawa/odawara/q-odawara/",
+      "https://www.facebook.com/NailQuick"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.256447,
+    "lng": 139.156113,
+    "facebook": "https://www.facebook.com/NailQuick",
+    "chain": "nailquick.co.jp",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "men",
+        "bridal"
+      ],
+      "tax": "incl",
+      "card": true
+    }
+  },
+  {
+    "id": "manuscure-odawara",
+    "name": "ネイルサロンManusCURE(マヌスキュア)神奈川県小田原市",
+    "area": "odawara",
+    "address": "〒250-0872 神奈川県小田原市中里296-1ダイナシティ イースト 2F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://manus-cure.com/",
+    "bookingUrl": "https://lin.ee/XAMg71h",
+    "bookingPlatform": "line",
+    "phone": "+81 465 20 3608",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリアネイル",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチネイル",
+        "amount": 7700
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフィスネイル",
+        "amount": 7150,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドケア",
+        "amount": 3300,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://manus-cure.com",
+    "sourceUrls": [
+      "http://manus-cure.com",
+      "https://manus-cure.com/",
+      "https://www.facebook.com/nailsalon.manuscure",
+      "https://www.instagram.com/manus_cure"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.281788,
+    "lng": 139.18866,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot"
+      ],
+      "tax": "incl",
+      "card": true,
+      "reserve": true
+    }
+  }
+]

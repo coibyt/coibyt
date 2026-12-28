@@ -1,0 +1,208 @@
+[
+  {
+    "id": "nail-rare-hadano",
+    "name": "NAIL・RARE",
+    "area": "hadano",
+    "address": "〒257-0003 神奈川県秦野市 Minamiyana 1-2-1 産興クリニックビル",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.toukaidaimae.com/pure-eyelash/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 463 76 0327",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.toukaidaimae.com/pure-eyelash/",
+      "https://www.facebook.com/299404883497474"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.373161,
+    "lng": 139.272018,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "care",
+        "foot",
+        "lashes",
+        "hair"
+      ],
+      "closed": "irregular"
+    }
+  },
+  {
+    "id": "nailsalon-angelique-hadano",
+    "name": "NailSalon Angelique",
+    "area": "hadano",
+    "address": "〒257-0041 神奈川県秦野市入船町9-3",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.espace-inc.com",
+    "bookingUrl": "https://lin.ee/yRrh5FE",
+    "bookingPlatform": "line",
+    "phone": "+81 463 82 1833",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "スペシャルネイル",
+        "amount": 5000,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "巻き爪矯正",
+        "amount": 4350,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルケア",
+        "amount": 8500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "クイックケアカラー",
+        "amount": 3200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質処理",
+        "amount": 1200,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドマッサージ",
+        "amount": 1800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スタンダードフット",
+        "amount": 6200,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットケア",
+        "amount": 5700,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットジェルワンカラー",
+        "amount": 7500,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ファイル",
+        "amount": 1050,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質除去",
+        "amount": 2625,
+        "from": true,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.espace-inc.com",
+    "sourceUrls": [
+      "http://www.espace-inc.com",
+      "https://www.instagram.com/espace_de_beaute.hairsalon"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.378273,
+    "lng": 139.229858,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "lashes",
+        "hair",
+        "facial",
+        "men"
+      ],
+      "tax": "incl",
+      "parking": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-salon-hadano-53b6c",
+    "name": "極美堂 秦野店",
+    "area": "hadano",
+    "address": "〒257-0046 神奈川県秦野市ひばりヶ丘8-14",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://kiwamido.com/hadano/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー",
+        "amount": 11000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルケア",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "自店オフ (オフのみ含む)",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ジェルオフ",
+        "amount": 5500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://kiwamido.com/hadano/",
+    "sourceUrls": [
+      "https://kiwamido.com/hadano/",
+      "https://www.facebook.com/681619628370917",
+      "https://www.instagram.com/kiwamido_hadano"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.374397,
+    "lng": 139.2202,
+    "facebook": "https://www.facebook.com/681619628370917",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "ingrown",
+        "wax"
+      ],
+      "hours": "09:00-18:00",
+      "closed": "irregular",
+      "tax": "incl"
+    }
+  }
+]

@@ -1,0 +1,548 @@
+[
+  {
+    "id": "aura-pro-niigata-chuo",
+    "name": "AURA PRO",
+    "area": "niigata-chuo",
+    "address": "〒950-0902 新潟県新潟市中央区南万代町1-7南万代テラスB棟1F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://aurapro.jp/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 25 247 6788",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.aurapro.jp/",
+      "https://aurapro.jp/",
+      "https://www.facebook.com/679611748758176",
+      "https://www.instagram.com/aurapro_totalbeauty"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 37.913555,
+    "lng": 139.057724,
+    "facebook": "https://www.facebook.com/679611748758176",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "care",
+        "foot",
+        "ingrown",
+        "lashes",
+        "brows",
+        "wax",
+        "hair",
+        "facial",
+        "men",
+        "bridal"
+      ],
+      "stations": [
+        [
+          "新潟駅",
+          5
+        ]
+      ],
+      "card": true,
+      "parking": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "kunstyle-nailroom-niigata-chuo",
+    "name": "Kunstyle nailroom",
+    "area": "niigata-chuo",
+    "address": "〒951-8063 新潟県新潟市中央区古町通4番町638-2 ミンツビル 2F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.kunstylenail.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 25 226 4558",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.kunstylenail.net/",
+      "https://www.facebook.com/kunstylenail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 37.918518,
+    "lng": 139.042953,
+    "facebook": "https://www.facebook.com/kunstylenail",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "lashes",
+        "bridal"
+      ],
+      "hours": "10:00-18:00"
+    }
+  },
+  {
+    "id": "nail-deco-by-avi-niigata-chuo",
+    "name": "Nail Deco by A'Vi",
+    "area": "niigata-chuo",
+    "address": "〒950-0909 新潟県新潟市中央区 Yachiyo 2-1-2 ビルボードプレイス 3F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.bp-naildeco.com/",
+    "bookingUrl": "https://line.me/R/ti/p/%40902eysdf",
+    "bookingPlatform": "line",
+    "phone": "+81 25 240 4647",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ジェルネイルハンド",
+        "amount": 7700
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質ケアコース足の角質を取り除き、うるおいを与える",
+        "amount": 6600,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "シェラックハンド",
+        "amount": 6050,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "シェラックフット",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルネイルフット",
+        "amount": 9900,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.bp-naildeco.com/",
+    "sourceUrls": [
+      "http://www.bp-naildeco.com/",
+      "https://www.facebook.com/105955847896320",
+      "https://www.instagram.com/nail_deco_by_avi"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 37.91605,
+    "lng": 139.05365,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "care",
+        "foot",
+        "ingrown",
+        "lashes",
+        "brows",
+        "wax",
+        "men"
+      ],
+      "stations": [
+        [
+          "新潟駅",
+          10
+        ]
+      ],
+      "hours": "11:00-20:00",
+      "closed": "irregular",
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "private-nail-enchante-niigata-chuo",
+    "name": "Private Nail Enchante",
+    "area": "niigata-chuo",
+    "address": "〒950-0953 新潟県新潟市中央区大島166-1コーポクワノ8号室",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://private-nail-enchante.com/",
+    "bookingUrl": "https://page.line.me/nail.enchante",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://private-nail-enchante.com/",
+      "https://private-nail-enchante.com/",
+      "https://www.facebook.com/265293700319221",
+      "https://www.instagram.com/nail.enchante"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 37.880779,
+    "lng": 139.027405,
+    "facebook": "https://www.facebook.com/265293700319221",
+    "japan": {
+      "offers": [
+        "gel",
+        "fillin"
+      ],
+      "hours": "09:00-19:00",
+      "closed": "irregular",
+      "card": true,
+      "parking": true
+    }
+  },
+  {
+    "id": "avi-nail-eyelash-niigata-chuo",
+    "name": "アヴィ ネイル&アイラッシュ",
+    "area": "niigata-chuo",
+    "address": "〒950-0973 新潟県新潟市中央区上近江2丁目2-20-2",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nail-avi.com/",
+    "bookingUrl": "https://page.line.me/aqh3031h",
+    "bookingPlatform": "line",
+    "phone": "+81 25 278 7823",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://nail-avi.com/",
+      "https://nail-avi.com/",
+      "https://www.facebook.com/nail.a.vi"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 37.900467,
+    "lng": 139.037445,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "paragel",
+        "ingrown",
+        "lashes",
+        "brows",
+        "wax",
+        "facial",
+        "men"
+      ],
+      "hours": "09:30-18:30",
+      "closed": "none",
+      "parking": true
+    }
+  },
+  {
+    "id": "nail-salon-apure-niigata-chuo",
+    "name": "ネイルサロンアプレ",
+    "area": "niigata-chuo",
+    "address": "〒950-0915 新潟県新潟市中央区鐙西2丁目35-21 フェリシア鐙1C",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://apres-n.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 25 244 5353",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.apres-n.com/",
+      "https://apres-n.com/",
+      "https://www.facebook.com/236589546464919"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 37.90007,
+    "lng": 139.058426,
+    "facebook": "https://www.facebook.com/236589546464919",
+    "japan": {
+      "offers": [
+        "gel",
+        "lashes",
+        "brows",
+        "facial"
+      ],
+      "closed": "none"
+    }
+  },
+  {
+    "id": "nail-salon-niigata-konan-95679",
+    "name": "B's Nail",
+    "area": "niigata-konan",
+    "address": "〒950-0150 新潟県新潟市江南区下早通柳田1丁目1-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://bsnail.com/",
+    "bookingUrl": "https://lin.ee/xOtQstm",
+    "bookingPlatform": "line",
+    "phone": "+81 25 383 6812",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリアジェル",
+        "amount": 6050
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー (ハンド)",
+        "amount": 7150
+      },
+      {
+        "service": "nail-salons",
+        "label": "ラメ・カラーグラデーション (クリアベース)",
+        "amount": 8250
+      },
+      {
+        "service": "nail-salons",
+        "label": "ラメ・カラーグラデーション (カラーベース)",
+        "amount": 9350
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリアベース",
+        "amount": 10450
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケア",
+        "amount": 4180,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "マニキュアワンカラー",
+        "amount": 2970,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドジェル定額デザイン(ケア込み,オフ別途)",
+        "amount": 9350,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ジェル 10本オフ",
+        "amount": 3300,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ジェル付け替えオフ 10本",
+        "amount": 2300,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ジェルオフ 10本",
+        "amount": 3300,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "アクリルオフ 10本",
+        "amount": 4950,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス込",
+        "amount": 4510,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス、マシーン込",
+        "amount": 6490,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー (フット)",
+        "amount": 9350,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス,ケア込み,オフ別途",
+        "amount": 9980,
+        "from": true,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://bsnail.com/",
+    "sourceUrls": [
+      "http://bsnail.com/",
+      "https://bsnail.com/",
+      "https://www.facebook.com/493567220766713"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 37.876083,
+    "lng": 139.081268,
+    "facebook": "https://www.facebook.com/493567220766713",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "bridal",
+        "kids"
+      ],
+      "hours": "10:00-19:30",
+      "closed": "irregular",
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "aloalo-niigata-minami",
+    "name": "Aloalo",
+    "area": "niigata-minami",
+    "address": "〒950-1241 新潟県新潟市南区下塩俵830",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://alo-alo.jp/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000420008/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 25 201 9669",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://alo-alo.jp/",
+      "https://www.facebook.com/Aloalo-Nail-Room-514333875429510"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 37.839958,
+    "lng": 139.017807,
+    "facebook": "https://www.facebook.com/Aloalo-Nail-Room-514333875429510",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot"
+      ],
+      "hours": "10:00-20:00",
+      "closed": "irregular",
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-salon-niigata-nishi-437a2",
+    "name": "ネイルズアジュールアピタ新潟西店",
+    "area": "niigata-nishi",
+    "address": "〒950-2023 新潟県新潟市西区小新5-7-21",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nails-azur.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 25 210 5587",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "グラデーション",
+        "amount": 5720
+      },
+      {
+        "service": "nail-salons",
+        "label": "定額デザインジェルA",
+        "amount": 6820
+      },
+      {
+        "service": "nail-salons",
+        "label": "定額デザインジェルB",
+        "amount": 7920
+      },
+      {
+        "service": "nail-salons",
+        "label": "定額デザインジェルC",
+        "amount": 9020
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラーコース",
+        "amount": 5720
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットジェル 1カラー",
+        "amount": 5720,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルオフ(付け替え時)",
+        "amount": 1650,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "爪の長さ・形の整え/甘皮ケア・角質除去・保湿",
+        "amount": 6600,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質除去・保湿",
+        "amount": 3850,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ファイリング",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質除去",
+        "amount": 2750,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "甘皮ケア",
+        "amount": 2750,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.nails-azur.com/",
+    "sourceUrls": [
+      "http://www.nails-azur.com/",
+      "https://www.nails-azur.com/",
+      "https://www.facebook.com/146787062410877"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 37.880531,
+    "lng": 139.003922,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "lashes",
+        "hair"
+      ],
+      "closed": "none",
+      "tax": "incl",
+      "parking": true
+    }
+  }
+]

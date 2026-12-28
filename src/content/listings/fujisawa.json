@@ -1,0 +1,298 @@
+[
+  {
+    "id": "amornail-fujisawa",
+    "name": "AmorNail",
+    "area": "fujisawa",
+    "address": "〒251-0047 神奈川県藤沢市辻堂1-1-16エイトピュア辻堂502",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://wellbeing-iam.jimdofree.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000387156/",
+    "bookingPlatform": "hotpepper",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://wellbeing-iam.jimdofree.com/",
+      "https://www.facebook.com/1648840685332791"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.320744,
+    "lng": 139.415268,
+    "japan": {
+      "offers": [
+        "gel",
+        "ingrown"
+      ]
+    }
+  },
+  {
+    "id": "nail-salon-natural-cure-fujisawa",
+    "name": "Nail Salon Natural Cure",
+    "area": "fujisawa",
+    "address": "〒251-0056 神奈川県藤沢市羽鳥3丁目1-39",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/nail-naturalcure/",
+    "bookingUrl": "https://line.me/R/ti/p/%40rrj3539h",
+    "bookingPlatform": "line",
+    "phone": "+81 90 1252 9809",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://s.ameblo.jp/nail-naturalcure/",
+      "https://ameblo.jp/nail-naturalcure/",
+      "https://www.facebook.com/1390573527867568"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.341896,
+    "lng": 139.453751,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "paragel"
+      ]
+    }
+  },
+  {
+    "id": "nail-studio-en-fujisawa",
+    "name": "Nail Studio en",
+    "area": "fujisawa",
+    "address": "〒251-0037 神奈川県藤沢市鵠沼海岸7丁目19-23",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.ennailstudio.com/",
+    "bookingUrl": "https://reserva.be/nailstudio_en",
+    "bookingPlatform": "reserva",
+    "phone": "+81 466 54 7621",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.ennailstudio.com/",
+      "https://www.facebook.com/1577155642497708",
+      "https://www.instagram.com/nail_studio_en"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.324108,
+    "lng": 139.466064,
+    "facebook": "https://www.facebook.com/1577155642497708",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel"
+      ],
+      "hours": "10:00-18:00",
+      "parking": true
+    }
+  },
+  {
+    "id": "nail-salon-cocon-de-douceur-fujisawa",
+    "name": "Nail salon ~Cocon de douceur",
+    "area": "fujisawa",
+    "address": "〒251-0037 神奈川県藤沢市 Kugenumakaigan 2-4-3 ピア 1F 鵠沼海岸2-4-3 ピア103",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/nail-cocon/",
+    "bookingUrl": "https://line.me/ti/p/iTmkh-eOf8",
+    "bookingPlatform": "line",
+    "phone": "+81 80 9713 0601",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://s.ameblo.jp/nail-cocon/",
+      "https://ameblo.jp/nail-cocon/",
+      "https://www.facebook.com/nailsalon.cocon",
+      "https://www.instagram.com/cocon_nailsalon"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.320919,
+    "lng": 139.47049,
+    "facebook": "https://www.facebook.com/nailsalon.cocon",
+    "japan": {
+      "offers": [
+        "gel"
+      ],
+      "hours": "09:00-18:00"
+    }
+  },
+  {
+    "id": "nailstudio-pixy-fujisawa",
+    "name": "NailStudio Pixy",
+    "area": "fujisawa",
+    "address": "〒252-0804 神奈川県藤沢市湘南台2丁目16−17",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/nailstudio-pixy/",
+    "bookingUrl": "https://nailbook.jp/nail-salon/19721/",
+    "bookingPlatform": "nailbook",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 10000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー",
+        "amount": 11000
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ジェル",
+        "amount": 3300
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ジェル",
+        "amount": 4400
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリアスカルプ・・・・・ /10本",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店スカルプ",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプ",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ファイリング、甘皮ケア",
+        "amount": 3850,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質ケア",
+        "amount": 5500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://ameblo.jp/nailstudio-pixy/",
+    "sourceUrls": [
+      "https://ameblo.jp/nailstudio-pixy/",
+      "https://www.facebook.com/333394720454962",
+      "https://www.instagram.com/nailstudio.pixy"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.394703,
+    "lng": 139.465683,
+    "facebook": "https://www.facebook.com/333394720454962",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "ingrown"
+      ],
+      "hours": "09:30-16:00",
+      "closed": "irregular",
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "wai-oli-nails-fujisawa",
+    "name": "wai`oli nails",
+    "area": "fujisawa",
+    "address": "〒251-0037 神奈川県藤沢市 Kugenumakaigan 3-1-13 ベルグ湘南304",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://waiolinails.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 80 2569 3423",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "定額ジェルネイル ハンド",
+        "amount": 10890,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー ~",
+        "amount": 8800,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション (",
+        "amount": 9350
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチネイル",
+        "amount": 11000
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットジェルネイル ~",
+        "amount": 11000,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "巻き爪矯正ケア 1ヶ所",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "お色の変更可 オフ代別途",
+        "amount": 13000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://waiolinails.com/",
+    "sourceUrls": [
+      "http://waiolinails.com/",
+      "https://waiolinails.com/",
+      "https://www.facebook.com/199783806832773"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.321327,
+    "lng": 139.470276,
+    "facebook": "https://www.facebook.com/199783806832773",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "ingrown",
+        "hair",
+        "facial",
+        "bridal"
+      ]
+    }
+  }
+]

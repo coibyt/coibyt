@@ -1,0 +1,1278 @@
+[
+  {
+    "id": "salon-de-ruki-sapporo-atsubetsu",
+    "name": "Salon de Ruki",
+    "area": "sapporo-atsubetsu",
+    "address": "〒004-0004 北海道札幌市厚別区厚別東4条8丁目16-14",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://rukinails.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 50 5309 5730",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 5000
+      },
+      {
+        "service": "nail-salons",
+        "label": "アートクリア(アート10本の場合)",
+        "amount": 4500
+      },
+      {
+        "service": "nail-salons",
+        "label": "丸フレンチ",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "その他変形フレンチ",
+        "amount": 6000
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリアフィル(根元クリアリタッチ)",
+        "amount": 3000
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店付け替えオフ",
+        "amount": 1300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店付け替えオフ",
+        "amount": 1000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフのみ",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "3週間以内のご来店ご予約で オフ",
+        "amount": 1000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://rukinails.com/",
+    "sourceUrls": [
+      "http://rukinails.com/",
+      "https://www.facebook.com/250524938753970"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 43.040756,
+    "lng": 141.482574,
+    "facebook": "https://www.facebook.com/250524938753970",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "wax"
+      ],
+      "closed": "su"
+    }
+  },
+  {
+    "id": "rukureru-sapporo-atsubetsu",
+    "name": "ルクレール",
+    "area": "sapporo-atsubetsu",
+    "address": "〒004-0041 北海道札幌市厚別区大谷地東3丁目1−1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://leclair-nailsalon.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "カラージェル単色",
+        "amount": 7000
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション",
+        "amount": 6440
+      }
+    ],
+    "priceSourceUrl": "https://leclair-nailsalon.com/",
+    "sourceUrls": [
+      "https://leclair-nailsalon.com/",
+      "https://www.facebook.com/322873407577689"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 43.026852,
+    "lng": 141.450592,
+    "facebook": "https://www.facebook.com/322873407577689",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "paragel",
+        "fillin",
+        "ingrown"
+      ],
+      "tax": "incl",
+      "parking": true
+    }
+  },
+  {
+    "id": "azu-nail-maruyama-sapporo-chuo",
+    "name": "AzU Nail Maruyama",
+    "area": "sapporo-chuo",
+    "address": "〒064-0801 北海道札幌市中央区 Minami 1 Jonishi 25-2-22 3F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://azunail.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://azunail.com/",
+      "https://www.facebook.com/azu.nail.maruyama",
+      "https://www.instagram.com/azu.nail.maruyama"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 43.055153,
+    "lng": 141.319046,
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "care",
+        "foot",
+        "bridal"
+      ]
+    }
+  },
+  {
+    "id": "nail-salon-sapporo-chuo-05ee0",
+    "name": "NAILS NAIL",
+    "area": "sapporo-chuo",
+    "address": "〒064-0806 北海道札幌市中央区南14条西11丁目1-16",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/nails-nail/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 11 532 4136",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ameblo.jp/nails-nail",
+      "https://ameblo.jp/nails-nail/",
+      "https://www.facebook.com/284996621936394"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 43.040993,
+    "lng": 141.342972,
+    "japan": {
+      "offers": [
+        "extensions"
+      ],
+      "parking": true
+    }
+  },
+  {
+    "id": "nail-salon-amira-sapporo-chuo",
+    "name": "Nail Salon Amira",
+    "area": "sapporo-chuo",
+    "address": "〒064-0806 北海道札幌市中央区セントラルビル 508号, 3 Chome-3-13 Minami 6 Jonishi",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://beautysalonamira.wordpress.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 11 211 6150",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://beautysalonamira.wordpress.com/",
+      "https://beautysalonamira.wordpress.com/",
+      "https://www.facebook.com/377415352685048"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 43.053371,
+    "lng": 141.354248,
+    "facebook": "https://www.facebook.com/377415352685048",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "facial"
+      ]
+    }
+  },
+  {
+    "id": "nailclounoble-sapporo-chuo",
+    "name": "nailClouNoble",
+    "area": "sapporo-chuo",
+    "address": "〒060-0061 北海道札幌市中央区 Minami 1 Jonishi 3 Chome La Galleria 5F 1階 H&M",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nail-clounoble.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 11 271 2246",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 4500
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーション",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー",
+        "amount": 7000
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 8000
+      },
+      {
+        "service": "nail-salons",
+        "label": "シンプルカルジェルコース",
+        "amount": 7000
+      },
+      {
+        "service": "nail-salons",
+        "label": "デザインカルジェルコース",
+        "amount": 8000,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルケアコース",
+        "amount": 3500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーリング (マニキュア)",
+        "amount": 2500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドスクラブ",
+        "amount": 1500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットケアコース",
+        "amount": 7500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット角質ケア",
+        "amount": 4000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットアロママッサージ",
+        "amount": 2500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットスクラブ",
+        "amount": 1500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットパラフィン",
+        "amount": 1500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットカルジェル",
+        "amount": 5000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://nail-clounoble.com/",
+    "sourceUrls": [
+      "http://nail-clounoble.com/",
+      "https://nail-clounoble.com/",
+      "https://www.facebook.com/102041264696074",
+      "https://www.instagram.com/nail_clounoble"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 43.058842,
+    "lng": 141.353897,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "bridal"
+      ],
+      "stations": [
+        [
+          "大通駅",
+          1
+        ]
+      ],
+      "tax": "excl",
+      "reserve": true
+    }
+  },
+  {
+    "id": "agurasu-nail-sapporo-chuo",
+    "name": "アグラスネイル",
+    "area": "sapporo-chuo",
+    "address": "〒064-0914 北海道札幌市中央区南14条西8丁目5-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/agracenail/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 11 522 7767",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ameblo.jp/agracenail/",
+      "https://ameblo.jp/agracenail/",
+      "https://www.facebook.com/232566310268644"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 43.041031,
+    "lng": 141.348694,
+    "facebook": "https://www.facebook.com/232566310268644",
+    "japan": {
+      "offers": [
+        "extensions"
+      ],
+      "hours": "10:00-21:00"
+    }
+  },
+  {
+    "id": "nail-company-sapporo-chuo",
+    "name": "ネイルカンパニー",
+    "area": "sapporo-chuo",
+    "address": "〒060-0063 北海道札幌市中央区南3条西3丁目11",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nail-company.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 11 219 0388",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nail-company.com/",
+      "https://www.facebook.com/nailcompany",
+      "https://www.instagram.com/glassnail_1995"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 43.057281,
+    "lng": 141.35437,
+    "facebook": "https://www.facebook.com/nailcompany",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "ingrown",
+        "facial",
+        "men",
+        "bridal"
+      ],
+      "hours": "10:00-18:00"
+    }
+  },
+  {
+    "id": "tra-pie-sapporo-chuo",
+    "name": "ネイルサロン Tra Pie",
+    "area": "sapporo-chuo",
+    "address": "〒064-0820 北海道札幌市中央区大通西21丁目1-12",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nail-artist.jp/",
+    "bookingUrl": "https://lin.ee/lwN640N",
+    "bookingPlatform": "line",
+    "phone": "+81 11 642 6230",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.nail-artist.jp",
+      "https://www.nail-artist.jp/"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 43.056629,
+    "lng": 141.324493,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "care",
+        "foot"
+      ],
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-salon-mariaru-jr-sapporo-chuo",
+    "name": "ネイルサロン マリアール JRタワーステラプレイス店",
+    "area": "sapporo-chuo",
+    "address": "〒060-0005 北海道札幌市中央区北5条西2丁目",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/nailsalon-sapporoeki/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 11 271 0114",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ameblo.jp/nailsalon-sapporoeki",
+      "https://ameblo.jp/nailsalon-sapporoeki/",
+      "https://www.facebook.com/1728039930741796"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 43.067997,
+    "lng": 141.352585,
+    "facebook": "https://www.facebook.com/1728039930741796",
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "foot",
+        "ingrown"
+      ],
+      "hours": "10:00-21:00"
+    }
+  },
+  {
+    "id": "rojikku-nail-roiyaru-salon-sapporo-chuo",
+    "name": "ロジックネイルロイヤルサロン",
+    "area": "sapporo-chuo",
+    "address": "〒060-0063 北海道札幌市中央区南3条西2丁目",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://logicnail.com/",
+    "bookingUrl": "https://liff.line.me/1645278921-kWRPP32q?accountId=374tonae&openerPlatform=native&openerKey=talkroom%3Amessage",
+    "bookingPlatform": "line",
+    "phone": "+81 11 271 8870",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ジェル クリア",
+        "amount": 3000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェル カラー",
+        "amount": 6000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェル グラデーション",
+        "amount": 6000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェル フレンチ",
+        "amount": 7000
+      },
+      {
+        "service": "nail-salons",
+        "label": "定額制ジェル",
+        "amount": 8000,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーリング",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケア",
+        "amount": 4000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質除去",
+        "amount": 4000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ソフトジェル除去",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェル除去",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプチュア クリア",
+        "amount": 10000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプチュア グラデーション",
+        "amount": 10000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプチュア フレンチ",
+        "amount": 15000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "定額制スカルプチュア",
+        "amount": 10000,
+        "from": true,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://logicnail.com/",
+    "sourceUrls": [
+      "https://logicnail.com/",
+      "https://www.facebook.com/www.logicnail",
+      "https://www.instagram.com/nklogic"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 43.056984,
+    "lng": 141.355377,
+    "facebook": "https://www.facebook.com/www.logicnail",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "ingrown",
+        "men",
+        "bridal"
+      ],
+      "hours": "10:00-22:00",
+      "closed": "su",
+      "tax": "excl"
+    }
+  },
+  {
+    "id": "ohana-nail-sapporo-higashi",
+    "name": "OHANA NAIL",
+    "area": "sapporo-higashi",
+    "address": "〒065-0023 北海道札幌市東区北23条東10丁目2-19 3階「駐車スペース有り」",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://ohana-nail.chips.jp/",
+    "bookingUrl": "https://line.me/ti/p/%40ohana.nail",
+    "bookingPlatform": "line",
+    "phone": "+81 80 3262 0087",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ohana-nail.chips.jp/",
+      "https://www.facebook.com/ohana.nail.and.school",
+      "https://www.instagram.com/ohana.nail.sapporo"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 43.092308,
+    "lng": 141.364777,
+    "facebook": "https://www.facebook.com/ohana.nail.and.school",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "ingrown",
+        "bridal"
+      ],
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-shangri-la-sapporo-kita",
+    "name": "Nail Shangri-la",
+    "area": "sapporo-kita",
+    "address": "〒060-0807 北海道札幌市北区北7条西4丁目1-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nail-shangri-la.com/",
+    "bookingUrl": "https://line.me/R/ti/p/%40gwf4456e",
+    "bookingPlatform": "line",
+    "phone": "+81 80 5589 7188",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー、グラデーション",
+        "amount": 6500
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 7000
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットジェルネイル",
+        "amount": 7500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "つけかえオフ",
+        "amount": 1000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フィルイン",
+        "amount": 1000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプオフ",
+        "amount": 2500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "痛ネイル",
+        "amount": 2000,
+        "from": true,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://nail-shangri-la.com/",
+    "sourceUrls": [
+      "https://nail-shangri-la.com/",
+      "https://www.facebook.com/426037070883040"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 43.06913,
+    "lng": 141.349655,
+    "facebook": "https://www.facebook.com/426037070883040",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "fillin"
+      ],
+      "hours": "10:00-21:00",
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "hair-and-nail-pokoj-sapporo-nishi",
+    "name": "Hair and nail Pokoj -ヘアーアンドネイルぽこい",
+    "area": "sapporo-nishi",
+    "address": "〒063-0823 北海道札幌市西区発寒3条1丁目9-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://pokoj.cc/",
+    "bookingUrl": "https://lin.ee/rF3gLUG",
+    "bookingPlatform": "line",
+    "phone": "+81 11 699 6090",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 4950
+      },
+      {
+        "service": "nail-salons",
+        "label": "ラメ&ホログラデ",
+        "amount": 5720
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー&ワンカラーグラデ",
+        "amount": 6380
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラーフレンチ",
+        "amount": 7700
+      },
+      {
+        "service": "nail-salons",
+        "label": "マグネット",
+        "amount": 7150
+      },
+      {
+        "service": "nail-salons",
+        "label": "ベーシックネイル",
+        "amount": 7150
+      },
+      {
+        "service": "nail-salons",
+        "label": "アートネイル",
+        "amount": 8800
+      },
+      {
+        "service": "nail-salons",
+        "label": "スペシャルネイル",
+        "amount": 10450
+      },
+      {
+        "service": "nail-salons",
+        "label": "フルオーダーネイル",
+        "amount": 13200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドケア",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドマッサージ",
+        "amount": 3300,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://pokoj.cc/",
+    "sourceUrls": [
+      "http://pokoj.cc/",
+      "https://pokoj.cc/",
+      "https://www.facebook.com/1395439690716181"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 43.084007,
+    "lng": 141.300034,
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "care",
+        "hair",
+        "facial",
+        "kids"
+      ],
+      "stations": [
+        [
+          "琴似駅",
+          7
+        ],
+        [
+          "地下鉄琴似駅",
+          15
+        ],
+        [
+          "地下鉄発寒南駅",
+          15
+        ]
+      ],
+      "hours": "09:00-19:00",
+      "tax": "incl",
+      "card": true,
+      "parking": true
+    }
+  },
+  {
+    "id": "nail-salon-enain-sapporo-nishi",
+    "name": "ネイルサロン エーナイン",
+    "area": "sapporo-nishi",
+    "address": "〒063-0062 北海道札幌市西区西町南6-1-1 西友西町店3F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://a-nine.jp/shop/%e3%82%a8%e3%83%bc%e3%83%8a%e3%82%a4%e3%83%b3%e3%82%a4%e3%82%aa%e3%83%b3%e8%a5%bf%e7%94%ba%e5%ba%97/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 11 676 6979",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "フレンチ/ななめ・まっすぐフレンチ",
+        "amount": 6765,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "その他フレンチ",
+        "amount": 9020,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "アート4本",
+        "amount": 11000
+      },
+      {
+        "service": "nail-salons",
+        "label": "アート6本",
+        "amount": 13200
+      },
+      {
+        "service": "nail-salons",
+        "label": "アート8本",
+        "amount": 15400
+      },
+      {
+        "service": "nail-salons",
+        "label": "逆フレンチ",
+        "amount": 7667,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "エーナイン定額デザイン",
+        "amount": 6600,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドマッサージ指圧",
+        "amount": 1000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットマッサージ指圧",
+        "amount": 1500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "アイケア(目周りの眼筋マッサージ)",
+        "amount": 1000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット角質ケア",
+        "amount": 2526,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット角質ケアベーシック",
+        "amount": 3879,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット角質ケアスペシャル",
+        "amount": 4781,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ソフトジェル(当店・他店) 付替オフ",
+        "amount": 2075,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェル・スカルプ 付替オフ",
+        "amount": 3608,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ソフトジェル オフのみ",
+        "amount": 3608,
+        "from": true,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://a-nine.jp/shop/%e3%82%a8%e3%83%bc%e3%83%8a%e3%82%a4%e3%83%b3%e6%9c%ad%e5%b9%8c%e8%a5%bf%e5%8f%8b%e8%a5%bf%e7%94%ba%e5%ba%97",
+    "sourceUrls": [
+      "https://a-nine.jp/shop/%e3%82%a8%e3%83%bc%e3%83%8a%e3%82%a4%e3%83%b3%e6%9c%ad%e5%b9%8c%e8%a5%bf%e5%8f%8b%e8%a5%bf%e7%94%ba%e5%ba%97",
+      "https://a-nine.jp/shop/%e3%82%a8%e3%83%bc%e3%83%8a%e3%82%a4%e3%83%b3%e3%82%a4%e3%82%aa%e3%83%b3%e8%a5%bf%e7%94%ba%e5%ba%97/",
+      "https://www.facebook.com/PSQanine"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 43.078079,
+    "lng": 141.289001,
+    "chain": "a-nine.jp",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "lashes",
+        "brows",
+        "wax",
+        "hair",
+        "facial"
+      ],
+      "hours": "10:00-20:00",
+      "closed": "none"
+    }
+  },
+  {
+    "id": "nail-style-sapporo-nishi",
+    "name": "ネイルスタイル",
+    "area": "sapporo-nishi",
+    "address": "〒063-0812 北海道札幌市西区琴似2条1-4-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/nailstyle-kotoni/",
+    "bookingUrl": "https://lin.ee/Ck2JumN",
+    "bookingPlatform": "line",
+    "phone": "+81 50 3748 6272",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "単色ワンカラー",
+        "amount": 6050
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデーション",
+        "amount": 6050
+      },
+      {
+        "service": "nail-salons",
+        "label": "ラメグラデーション",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリアベースフレンチネイル",
+        "amount": 8250
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーベースフレンチネイル",
+        "amount": 9350
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリアジェルネイル",
+        "amount": 4400
+      },
+      {
+        "service": "nail-salons",
+        "label": "単色ワンカラージェルネイル",
+        "amount": 7150
+      },
+      {
+        "service": "nail-salons",
+        "label": "ラメカラージェルネイル",
+        "amount": 7150
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーリング(ネイルケア込) (ハンド)",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "爪表面磨き(ネイルケア込み)",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルケア",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットネイルケア",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "足裏角質除去",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーリング(ネイルケア込) (フット)",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "BÉBÉ CARE SPA(ベベケアスパ)",
+        "amount": 12100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店様ジェルオフ",
+        "amount": 5500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://ameblo.jp/nailstyle-kotoni",
+    "sourceUrls": [
+      "https://ameblo.jp/nailstyle-kotoni",
+      "https://ameblo.jp/nailstyle-kotoni/",
+      "https://www.instagram.com/nailstyle_kotoni"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 43.080723,
+    "lng": 141.306152,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "facial"
+      ],
+      "hours": "10:30-17:30",
+      "tax": "incl",
+      "parking": true
+    }
+  },
+  {
+    "id": "nail-art-design-angel-rose-sapporo-teine",
+    "name": "Nail Art Design Angel Rose",
+    "area": "sapporo-teine",
+    "address": "〒006-0816 北海道札幌市手稲区前田6条11丁目1-25美容室NA-TSU内",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/sako35-nico25/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://s.ameblo.jp/sako35-nico25",
+      "https://ameblo.jp/sako35-nico25/",
+      "https://www.facebook.com/126360074143284"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 43.124619,
+    "lng": 141.25737,
+    "facebook": "https://www.facebook.com/126360074143284",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "hair"
+      ],
+      "card": true
+    }
+  },
+  {
+    "id": "nail-studio-enain-sapporo-toyohira",
+    "name": "ネイルスタジオ エーナイン",
+    "area": "sapporo-toyohira",
+    "address": "〒062-0932 北海道札幌市豊平区平岸2条10-3-28 西友平岸店3階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://a-nine.jp/shop/%e3%82%a8%e3%83%bc%e3%83%8a%e3%82%a4%e3%83%b3%e3%82%a4%e3%82%aa%e3%83%b3%e5%b9%b3%e5%b2%b8%e5%ba%97/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000419636/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 11 595 8699",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "フレンチ/ななめ・まっすぐフレンチ",
+        "amount": 6765,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "その他フレンチ",
+        "amount": 9020,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "アート4本",
+        "amount": 11000
+      },
+      {
+        "service": "nail-salons",
+        "label": "アート6本",
+        "amount": 13200
+      },
+      {
+        "service": "nail-salons",
+        "label": "アート8本",
+        "amount": 15400
+      },
+      {
+        "service": "nail-salons",
+        "label": "逆フレンチ",
+        "amount": 7667,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "エーナイン定額デザイン",
+        "amount": 6600,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドマッサージ指圧",
+        "amount": 1000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットマッサージ指圧",
+        "amount": 1500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "アイケア(目周りの眼筋マッサージ)",
+        "amount": 1000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット角質ケア",
+        "amount": 2526,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット角質ケアベーシック",
+        "amount": 3879,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット角質ケアスペシャル",
+        "amount": 4781,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ソフトジェル(当店・他店) 付替オフ",
+        "amount": 2075,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェル・スカルプ 付替オフ",
+        "amount": 3608,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ソフトジェル オフのみ",
+        "amount": 3608,
+        "from": true,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://a-nine.jp/shop/%E3%82%A8%E3%83%BC%E3%83%8A%E3%82%A4%E3%83%B3%E8%A5%BF%E5%8F%8B%E5%B9%B3%E5%B2%B8%E5%BA%97",
+    "sourceUrls": [
+      "https://a-nine.jp/shop/%E3%82%A8%E3%83%BC%E3%83%8A%E3%82%A4%E3%83%B3%E8%A5%BF%E5%8F%8B%E5%B9%B3%E5%B2%B8%E5%BA%97",
+      "https://a-nine.jp/shop/%e3%82%a8%e3%83%bc%e3%83%8a%e3%82%a4%e3%83%b3%e3%82%a4%e3%82%aa%e3%83%b3%e5%b9%b3%e5%b2%b8%e5%ba%97/",
+      "https://www.facebook.com/PSQanine"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 43.030075,
+    "lng": 141.368027,
+    "chain": "a-nine.jp",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "lashes",
+        "brows",
+        "wax",
+        "hair",
+        "facial"
+      ],
+      "hours": "10:00-20:00",
+      "closed": "none"
+    }
+  }
+]

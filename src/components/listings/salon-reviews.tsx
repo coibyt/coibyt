@@ -4,7 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { Star, X } from "lucide-react";
 import { ReviewForm, Sticker } from "@/components/listings/review-form";
 
-type Lang = "vi" | "en" | "fi" | "de" | "pl" | "cs" | "th" | "fr";
+type Lang = "vi" | "en" | "fi" | "de" | "pl" | "cs" | "th" | "ja" | "fr";
 interface Post {
   id: string;
   parentId: string | null;
@@ -131,6 +131,20 @@ const TEXT = {
     flagged: "รายงานแล้ว ขอบคุณ",
     photoAlt: "รูปภาพจากผู้เข้าชม",
   },
+  ja: {
+    title: "口コミ",
+    first: "このサロンの最初の口コミを書いてみませんか?",
+    count: (n: number) => `${n}件の口コミ`,
+    stars: (n: number) => `星${n}つ`,
+    write: "口コミを書く",
+    close: "閉じる",
+    thanks: "ありがとうございます。口コミが掲載されました。",
+    source: "口コミはVaraaAiの利用者が書いたものです。実際に来店したかどうかは確認していません。事実と異なる内容や不適切な内容は「報告」からお知らせください。",
+    reply: "コメントする",
+    flag: "報告",
+    flagged: "報告しました。ありがとうございます。",
+    photoAlt: "利用者の写真",
+  },
 } as const;
 
 function Stars({ value, label, className = "h-4 w-4" }: { value: number; label: string; className?: string }) {
@@ -166,7 +180,7 @@ function Entry({ post: p, posts, depth, listingId, lang, reload }: { post: Post;
     <>
       <p className="min-w-0 text-sm">
         <span className="font-bold text-ink-900">{p.nickname}</span>{" "}
-        <span className="text-ink-500">· {new Date(p.createdAt).toLocaleDateString(lang === "vi" ? "vi-VN" : lang === "fi" ? "fi-FI" : lang === "de" ? "de-DE" : lang === "pl" ? "pl-PL" : lang === "cs" ? "cs-CZ" : lang === "th" ? "th-TH" : "en-GB")}</span>
+        <span className="text-ink-500">· {new Date(p.createdAt).toLocaleDateString(lang === "vi" ? "vi-VN" : lang === "fi" ? "fi-FI" : lang === "de" ? "de-DE" : lang === "pl" ? "pl-PL" : lang === "cs" ? "cs-CZ" : lang === "th" ? "th-TH" : lang === "ja" ? "ja-JP" : "en-GB")}</span>
         {p.email && <span className="block truncate text-xs text-ink-500">{p.email}</span>}
       </p>
       {p.rating && <Stars value={p.rating} label={t.stars(p.rating)} />}
@@ -226,7 +240,7 @@ const TEMPLATE_TEXT = {
   en: { first: "Be the first to review this website template.", source: "Reviews are sent by visitors. If something is false or offensive, press Report." },
   fi: { first: "Ole ensimmäinen, joka arvostelee tämän kotisivupohjan.", source: "Arvostelut ovat kävijöiden lähettämiä. Jos sisältö on virheellistä tai asiatonta, paina Ilmoita." },
   de: { first: "Bewerten Sie diese Website-Vorlage als Erste oder Erster.", source: "Die Bewertungen stammen von Besuchern. Ist etwas falsch oder beleidigend, tippen Sie auf Melden." },
-  pl: { first: "Dodaj pierwszą opinię o tym szablonie strony.", source: "Opinie pochodzą od odwiedzających stronę. Jeśli coś jest nieprawdziwe lub obraźliwe, dotknij „Zgłoś”." }, cs: { first: "Ohodnoťte tuto šablonu webu jako první.", source: "Recenze píší návštěvníci. Pokud je něco nepravdivé nebo urážlivé, klepněte na Nahlásit." }, th: { first: "เป็นคนแรกที่รีวิวเทมเพลตเว็บไซต์นี้", source: "รีวิวเขียนโดยผู้เข้าชม หากพบข้อความเท็จหรือไม่เหมาะสม กรุณากดรายงาน" },
+  pl: { first: "Dodaj pierwszą opinię o tym szablonie strony.", source: "Opinie pochodzą od odwiedzających stronę. Jeśli coś jest nieprawdziwe lub obraźliwe, dotknij „Zgłoś”." }, cs: { first: "Ohodnoťte tuto šablonu webu jako první.", source: "Recenze píší návštěvníci. Pokud je něco nepravdivé nebo urážlivé, klepněte na Nahlásit." }, th: { first: "เป็นคนแรกที่รีวิวเทมเพลตเว็บไซต์นี้", source: "รีวิวเขียนโดยผู้เข้าชม หากพบข้อความเท็จหรือไม่เหมาะสม กรุณากดรายงาน" }, ja: { first: "このテンプレートの最初の評価を書いてみませんか?", source: "評価は利用者が書いたものです。事実と異なる内容や不適切な内容は「報告」からお知らせください。" },
   fr: { first: "Soyez la première personne à donner un avis sur ce modèle de site.", source: "Les avis viennent des visiteurs. Si un avis est faux ou insultant, appuyez sur Signaler." },
 } as const;
 

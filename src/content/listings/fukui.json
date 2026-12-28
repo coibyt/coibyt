@@ -1,0 +1,175 @@
+[
+  {
+    "id": "nail-life-salon-feel-fukui",
+    "name": "nail life salon Feel",
+    "area": "fukui",
+    "address": "〒910-0067 福井県福井市2-24 Nittazuka",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://naillifesalonfeel.wixsite.com/feelsite",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 90 1395 9503",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "(ハードジェル) /10本",
+        "amount": 4400
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質ケア(フット)",
+        "amount": 2200,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフのみ(ソークオフジェル) /10本",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "(スカルプチュア) ~/10本",
+        "amount": 3300,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ドライケア",
+        "amount": 1650,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ウェットケア(ハンド)",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ウェットケア(フット)",
+        "amount": 2750,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://naillifesalonfeel.wixsite.com/feelsite",
+    "sourceUrls": [
+      "https://naillifesalonfeel.wixsite.com/feelsite",
+      "https://www.facebook.com/963227273773224",
+      "https://www.instagram.com/nail_salon_feel"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 36.08794,
+    "lng": 136.20253,
+    "facebook": "https://www.facebook.com/963227273773224",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot"
+      ],
+      "closed": "tu",
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "naildesign-grace-fukui",
+    "name": "naildesign Grace",
+    "area": "fukui",
+    "address": "〒910-0026 福井県福井市3-9-18 Koyo",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ndgrace.com/",
+    "bookingUrl": "https://line.me/R/ti/p/%40qfp6287w",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.ndgrace.com/",
+      "https://ndgrace.com/",
+      "https://www.facebook.com/432176043501689"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 36.066227,
+    "lng": 136.195297,
+    "japan": {
+      "offers": [
+        "gel",
+        "paragel",
+        "fillin",
+        "ingrown"
+      ],
+      "hours": "10:00-20:00",
+      "reserve": true
+    }
+  },
+  {
+    "id": "salon-panse-fukui",
+    "name": "salon panseサロン パンセ",
+    "area": "fukui",
+    "address": "〒918-8004 福井県福井市4-5-23 Nishikida",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://salon-panse.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 776 33 1115",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://salon-panse.com/",
+      "https://salon-panse.com/",
+      "https://www.facebook.com/255502984460843"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 36.05249,
+    "lng": 136.209015,
+    "facebook": "https://www.facebook.com/255502984460843",
+    "japan": {
+      "offers": [
+        "extensions",
+        "wax",
+        "facial",
+        "men"
+      ],
+      "parking": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-salon-fukui-df280",
+    "name": "エムズネイル福井店",
+    "area": "fukui",
+    "address": "〒910-0005 福井県福井市大手2丁目2-15",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://www.maimis-nail.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 776 60 2929",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.maimis-nail.com/",
+      "https://www.facebook.com/231012983636413"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 36.063923,
+    "lng": 136.224442,
+    "facebook": "https://www.facebook.com/231012983636413",
+    "japan": {
+      "offers": [
+        "care"
+      ]
+    }
+  }
+]

@@ -1,0 +1,247 @@
+[
+  {
+    "id": "akka-style-shizuoka-aoi",
+    "name": "アッカスタイル",
+    "area": "shizuoka-aoi",
+    "address": "〒420-0852 静岡県静岡市葵区紺屋町3-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://acca-s.jp/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000111999/",
+    "bookingPlatform": "hotpepper",
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://acca-s.jp/",
+      "https://www.facebook.com/255052177891517",
+      "https://www.instagram.com/accastyle"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.973816,
+    "lng": 138.382111,
+    "facebook": "https://www.facebook.com/255052177891517",
+    "japan": {
+      "offers": [
+        "extensions",
+        "foot",
+        "lashes",
+        "wax"
+      ],
+      "stations": [
+        [
+          "静岡駅",
+          5
+        ]
+      ],
+      "closed": "none"
+    }
+  },
+  {
+    "id": "nail-salon-couturiere-shizuoka-aoi",
+    "name": "静岡 NAIL SALON Couturie're",
+    "area": "shizuoka-aoi",
+    "address": "〒420-0857 静岡県静岡市葵区御幸町5-17",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://couturie-re.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000147834/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 54 272 2325",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "マシーンフィルインジェル1層残し",
+        "amount": 10500
+      },
+      {
+        "service": "nail-salons",
+        "label": "安心定額アートコース",
+        "amount": 12500
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドジェルメニュー",
+        "amount": 7900
+      },
+      {
+        "service": "nail-salons",
+        "label": "ラメグラデーション (ハンド)",
+        "amount": 7100
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 6700
+      },
+      {
+        "service": "nail-salons",
+        "label": "ソフトジェル(10本)",
+        "amount": 3000
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店様ソフトジェル(10本)",
+        "amount": 4000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェル(10本)",
+        "amount": 4500
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットジェルメニュー",
+        "amount": 7980,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "アクリルスカルプ(10本)",
+        "amount": 4000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケア",
+        "amount": 1500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質",
+        "amount": 2500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケア・整爪・ポリッシュカラー (ハンド)",
+        "amount": 4000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケア・整爪・マッサージ",
+        "amount": 4000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケア・整爪・ポリッシュカラー (フット)",
+        "amount": 4500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケア・整爪・マッサージ or 角質",
+        "amount": 5000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://couturie-re.com/",
+    "sourceUrls": [
+      "https://couturie-re.com/",
+      "https://www.facebook.com/couturiere.shizuoka",
+      "https://www.instagram.com/couturie.re.shizuoka"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.989273,
+    "lng": 138.517395,
+    "facebook": "https://www.facebook.com/couturiere.shizuoka",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "ingrown"
+      ],
+      "hours": "10:00-20:00",
+      "closed": "irregular",
+      "parking": true
+    }
+  },
+  {
+    "id": "twinscure-shizuoka-suruga",
+    "name": "TwinsCure",
+    "area": "shizuoka-suruga",
+    "address": "〒422-8062 静岡県静岡市駿河区稲川3丁目1-1 第一芙蓉ビル1F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://twinscure.com/",
+    "bookingUrl": "https://lin.ee/YAUpIgL",
+    "bookingPlatform": "line",
+    "phone": "+81 54 283 0771",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.twinscure.com",
+      "https://twinscure.com/"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.967854,
+    "lng": 138.393234,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "lashes",
+        "men"
+      ],
+      "stations": [
+        [
+          "静岡駅",
+          7
+        ]
+      ],
+      "hours": "11:00-21:00",
+      "closed": "irregular"
+    }
+  },
+  {
+    "id": "bellissimo-shizuoka-suruga",
+    "name": "メンズネイルサロンBellissimo",
+    "area": "shizuoka-suruga",
+    "address": "〒422-8041 静岡県静岡市駿河区中田2-6-6 エスカイア中田102",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.bellissimo2020.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.bellissimo2020.com/",
+      "https://www.facebook.com/112502067110806"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.964527,
+    "lng": 138.394424,
+    "facebook": "https://www.facebook.com/112502067110806",
+    "japan": {
+      "offers": [
+        "gel",
+        "care",
+        "foot",
+        "men"
+      ],
+      "stations": [
+        [
+          "静岡駅",
+          10
+        ]
+      ],
+      "hours": "10:00-21:00"
+    }
+  }
+]

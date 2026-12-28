@@ -1,0 +1,301 @@
+[
+  {
+    "id": "and-ruby-nail-eyelash-tokorozawa",
+    "name": "And Ruby Nail&Eyelash -アンドルビー",
+    "area": "tokorozawa",
+    "address": "〒359-1124 埼玉県所沢市東住吉7丁目3ー110号 コニファーガーデン所沢",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/andrubysalon/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 4 2907 1755",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ameblo.jp/andrubysalon/",
+      "https://ameblo.jp/andrubysalon/",
+      "https://www.facebook.com/And-Ruby-NailEyelash-アンドルビー-1506741409584342",
+      "https://www.instagram.com/and_ruby_nail_eyelash"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.783489,
+    "lng": 139.47168,
+    "facebook": "https://www.facebook.com/And-Ruby-NailEyelash-アンドルビー-1506741409584342",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "lashes"
+      ],
+      "stations": [
+        [
+          "所沢駅",
+          4
+        ]
+      ],
+      "card": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-salon-tokorozawa-b8997",
+    "name": "はあとねいる狭山ヶ丘店",
+    "area": "tokorozawa",
+    "address": "〒359-1161 埼玉県所沢市狭山ヶ丘1-694-19",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://heartnail.jp/salon/sayamagaoka/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://heartnail.jp/salon/sayamagaoka/",
+      "https://www.facebook.com/150272848160072"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.810841,
+    "lng": 139.415131,
+    "facebook": "https://www.facebook.com/150272848160072",
+    "chain": "heartnail.jp",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "ingrown"
+      ],
+      "hours": "10:00-18:00"
+    }
+  },
+  {
+    "id": "orion-tokorozawa",
+    "name": "オリオン",
+    "area": "tokorozawa",
+    "address": "〒359-1141 埼玉県所沢市小手指町1-11-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailsalon-orion.com/",
+    "bookingUrl": "https://lin.ee/tkGmnwu0",
+    "bookingPlatform": "line",
+    "phone": "+81 4 2941 5441",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "デザインジェルコース",
+        "amount": 9350,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "DXデザインジェルコース",
+        "amount": 11000,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【ハンド】ベーシックジェル クリアジェル",
+        "amount": 6600
+      },
+      {
+        "service": "nail-salons",
+        "label": "【ハンド】ベーシックジェル ラメグラデーション",
+        "amount": 7150
+      },
+      {
+        "service": "nail-salons",
+        "label": "【ハンド】ベーシックジェル ワンカラー",
+        "amount": 8250
+      },
+      {
+        "service": "nail-salons",
+        "label": "【ハンド】ベーシックジェル カラーグラデーション",
+        "amount": 8250
+      },
+      {
+        "service": "nail-salons",
+        "label": "デザインアートコース",
+        "amount": 13000,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー (ハンド)",
+        "amount": 7150
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデーション",
+        "amount": 7150
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 8250
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリアジェル",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "【フット】フットジェル ベーシックジェルコース(ワンカラー)",
+        "amount": 8800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【フット】フットジェル シンプルジェルコース",
+        "amount": 9350,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【フット】フットジェル デザインジェルコース",
+        "amount": 9900,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【フット】季節の定額デザインコース(10種類)",
+        "amount": 8980,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー (フット)",
+        "amount": 7700,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://nailsalon-orion.com/",
+    "sourceUrls": [
+      "https://nailsalon-orion.com/",
+      "https://www.facebook.com/320143201184393"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.803936,
+    "lng": 139.437195,
+    "facebook": "https://www.facebook.com/320143201184393",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "fillin",
+        "lashes",
+        "hair",
+        "facial",
+        "men"
+      ],
+      "stations": [
+        [
+          "小手指駅",
+          7
+        ]
+      ],
+      "hours": "09:00-17:00",
+      "tax": "incl",
+      "parking": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "nice-nail-tokorozawa",
+    "name": "ジェルネイル専門店 NICE NAILトコトコスクエア所沢店",
+    "area": "tokorozawa",
+    "address": "〒359-1116 埼玉県所沢市東町5-22, トコトコスクエア地下1F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nice-nail.com/salonlp/kanto/tokorozawa/",
+    "bookingUrl": "https://page.line.me/462nigaw",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "うるつやオーロラネイル",
+        "amount": 5200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ソフトジェルネイルオフ",
+        "amount": 3990,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ソフトジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "長さ出し・2~10本",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nice-nail.com/salonlp/kanto/tokorozawa/",
+    "sourceUrls": [
+      "https://www.nice-nail.com/salonlp/kanto/tokorozawa/",
+      "https://www.instagram.com/nicenail_official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.791111,
+    "lng": 139.471039,
+    "chain": "nice-nail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "paragel",
+        "fillin",
+        "men"
+      ],
+      "hours": "10:00-19:00",
+      "tax": "incl",
+      "card": true
+    }
+  }
+]

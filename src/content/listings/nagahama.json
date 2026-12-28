@@ -1,0 +1,198 @@
+[
+  {
+    "id": "bikky-nagahama",
+    "name": "Bikky",
+    "area": "nagahama",
+    "address": "〒526-0042 滋賀県長浜市勝町867",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://bikky-nail.com/",
+    "bookingUrl": "https://line.me/R/ti/p/%40sld2648a",
+    "bookingPlatform": "line",
+    "phone": "+81 749 65 5945",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://bikky-nail.com/",
+      "https://bikky-nail.com/",
+      "https://www.facebook.com/bikkynail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.37207,
+    "lng": 136.282272,
+    "facebook": "https://www.facebook.com/bikkynail",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "ingrown",
+        "lashes",
+        "wax",
+        "facial",
+        "men",
+        "bridal",
+        "kids"
+      ]
+    }
+  },
+  {
+    "id": "coco-charme-nagahama",
+    "name": "Coco charme",
+    "area": "nagahama",
+    "address": "〒526-0046 滋賀県長浜市高橋町541-6 テックII 2F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://cococharme.attic-outernational.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://cococharme.attic-outernational.com/",
+      "https://www.facebook.com/cococharme.nagahama"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.360928,
+    "lng": 136.277802,
+    "japan": {
+      "offers": [
+        "extensions",
+        "lashes",
+        "facial"
+      ],
+      "hours": "09:30-20:00",
+      "closed": "irregular"
+    }
+  },
+  {
+    "id": "nail-studio-enne-nagahama",
+    "name": "nail studio enne",
+    "area": "nagahama",
+    "address": "〒526-0036 滋賀県長浜市地福寺町1-33",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.enne-nail.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000461972/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 70 1733 3580",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "【ハンドネイル】当日ご相談メニュー",
+        "amount": 8800,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー・シアーカラーグラデーション・ラメグラデーション",
+        "amount": 7700
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチネイル",
+        "amount": 8000
+      },
+      {
+        "service": "nail-salons",
+        "label": "nail design 2本コース",
+        "amount": 8300
+      },
+      {
+        "service": "nail-salons",
+        "label": "nail design 4本コース",
+        "amount": 8800
+      },
+      {
+        "service": "nail-salons",
+        "label": "nail design 6本コース",
+        "amount": 9900
+      },
+      {
+        "service": "nail-salons",
+        "label": "nail design 7本以上コース",
+        "amount": 12300
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリアのみ",
+        "amount": 6600
+      },
+      {
+        "service": "nail-salons",
+        "label": "【フットネイル】当日ご相談メニュー",
+        "amount": 8800,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "foot nail カラーのみ",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "foot nail design 2本コース",
+        "amount": 8500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "foot nail design 4本コース",
+        "amount": 9400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "foot nail design 5本以上コース",
+        "amount": 12300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【ハンド】当店スカルプ付け替えオフ",
+        "amount": 1000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【ハンド】他店様ネイル付け替え",
+        "amount": 1500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【ハンド】他店様スカルプ付け替えオフ",
+        "amount": 2500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.enne-nail.com/",
+    "sourceUrls": [
+      "https://www.enne-nail.com/"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.376011,
+    "lng": 136.273804,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "men",
+        "bridal"
+      ],
+      "closed": "irregular",
+      "card": true
+    }
+  }
+]

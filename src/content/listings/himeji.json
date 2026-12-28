@@ -1,0 +1,237 @@
+[
+  {
+    "id": "nail-salon-luna-himeji",
+    "name": "nail salon Luna",
+    "area": "himeji",
+    "address": "〒670-0063 兵庫県姫路市下手野4-8-66",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nailsalon-luna.jp/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000715898/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 79 227 9557",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー/グラデーション",
+        "amount": 6500
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 8500
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフィス定額",
+        "amount": 7000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットワンカラー",
+        "amount": 7500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "深爪矯正 噛み癖や深爪でお悩みの方",
+        "amount": 6600,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドケア",
+        "amount": 2750,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "しっとり角質ケア",
+        "amount": 4500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スペシャルフットケア",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェル/スカルプ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店付け替え(ハードジェル/スカルプ)",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ソフトジェルオフのみ(ケア込み)",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店/他店ハードジェル・スカルプオフのみ(ケア込み)",
+        "amount": 4500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nailsalon-luna.jp/",
+    "sourceUrls": [
+      "https://www.nailsalon-luna.jp/",
+      "https://www.facebook.com/392595253945026",
+      "https://www.instagram.com/himeji.nail_luna"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.849846,
+    "lng": 134.650696,
+    "facebook": "https://www.facebook.com/392595253945026",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "fillin",
+        "ingrown",
+        "lashes",
+        "facial"
+      ],
+      "hours": "09:30-16:30",
+      "card": true
+    }
+  },
+  {
+    "id": "nice-nail-himeji",
+    "name": "ジェルネイル専門店 NICE NAIL テラッソ姫路店",
+    "area": "himeji",
+    "address": "〒670-0927 兵庫県姫路市駅前町27, テラッソ姫路2階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nice-nail.com/salonlp/kansai/himeji/",
+    "bookingUrl": "https://page.line.me/462nigaw",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "うるつやオーロラネイル",
+        "amount": 5200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ソフトジェルネイルオフ",
+        "amount": 3990,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ソフトジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "長さ出し・2~10本",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nice-nail.com/salonlp/kansai/himeji/",
+    "sourceUrls": [
+      "https://www.nice-nail.com/salonlp/kansai/himeji/",
+      "https://www.instagram.com/nicenail_official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.827251,
+    "lng": 134.693802,
+    "chain": "nice-nail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "paragel",
+        "fillin",
+        "men"
+      ],
+      "hours": "10:00-20:00",
+      "tax": "incl",
+      "card": true
+    }
+  },
+  {
+    "id": "nail-and-matsuge-salon-ui-himeji",
+    "name": "姫路ネイルアンドまつげサロンウィ",
+    "area": "himeji",
+    "address": "〒672-8011 兵庫県姫路市白浜町神田1丁目17",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailschooloui.hp.peraichi.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000705702/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 80 8349 1525",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nailschooloui.hp.peraichi.com/",
+      "https://www.facebook.com/101220207932167"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.791359,
+    "lng": 134.707733,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "care",
+        "foot",
+        "paragel",
+        "ingrown",
+        "lashes"
+      ],
+      "hours": "09:00-19:00"
+    }
+  }
+]

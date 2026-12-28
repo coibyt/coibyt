@@ -1,0 +1,320 @@
+[
+  {
+    "id": "hair-nail-design-gem-fuji",
+    "name": "Hair&Nail design GEM",
+    "area": "fuji",
+    "address": "〒416-0921 静岡県富士市1-5-40 Mitojima",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://gem2014.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "グラデーション",
+        "amount": 7000
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 7500
+      },
+      {
+        "service": "nail-salons",
+        "label": "単色",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフのみ(当店施術)",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフ(他店施術)付け替え",
+        "amount": 1000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフのみ(他店施術)",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェル・スカルプオフ",
+        "amount": 3500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "甘皮処理 (ハンド)",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケアコース(お得なコース)",
+        "amount": 2800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケアカラーコース",
+        "amount": 3500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ペディキュアコース",
+        "amount": 2800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "甘皮処理 (フット)",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットケアコース",
+        "amount": 4500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットトータルコース",
+        "amount": 7500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://gem2014.com/",
+    "sourceUrls": [
+      "http://gem2014.com/",
+      "https://www.facebook.com/GEM201408",
+      "https://www.instagram.com/hair_nail_design_gem"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.149891,
+    "lng": 138.643875,
+    "facebook": "https://www.facebook.com/GEM201408",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "hair",
+        "bridal"
+      ],
+      "hours": "10:00-19:00"
+    }
+  },
+  {
+    "id": "colors-nail-fuji",
+    "name": "ネイルサロン COLOR'S NAIL",
+    "area": "fuji",
+    "address": "〒416-0902 静岡県富士市長通12-2",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.colors-nail.net/cafe/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 545 67 4680",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ソフトジェル (ハンド)",
+        "amount": 5500,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケアカラー",
+        "amount": 2530,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプチュア",
+        "amount": 11000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "深爪・噛爪補正(2回セット)",
+        "amount": 16500,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ソフトジェル (フット)",
+        "amount": 6600,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "爪切り&甘皮ケアコース",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "かかと角質ケア",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "魚の目&たこケアコース",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "巻爪補正(1趾)",
+        "amount": 2200,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "重度な巻爪補正(1趾)",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルと同時施術の場合",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンド・フットセット",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプ 頭皮",
+        "amount": 3300,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.colors-nail.net/cafe/",
+    "sourceUrls": [
+      "https://www.colors-nail.net/cafe/",
+      "https://www.facebook.com/102476538396266"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.172897,
+    "lng": 138.648285,
+    "facebook": "https://www.facebook.com/102476538396266",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "care",
+        "foot",
+        "ingrown",
+        "facial",
+        "men"
+      ],
+      "hours": "09:00-21:00",
+      "tax": "incl",
+      "parking": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-salon-hisui-fuji",
+    "name": "ネイルサロンヒスイ",
+    "area": "fuji",
+    "address": "〒416-0907 静岡県富士市中島209-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nail-hisui.jp/",
+    "bookingUrl": "https://lin.ee/jpiaaTS",
+    "bookingPlatform": "line",
+    "phone": "+81 545 60 0033",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.nail-hisui.jp/",
+      "https://nail-hisui.jp/",
+      "https://www.facebook.com/nailsalon.HISUI",
+      "https://www.instagram.com/hisui_nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.164898,
+    "lng": 138.649429,
+    "facebook": "https://www.facebook.com/nailsalon.HISUI",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "lashes",
+        "wax",
+        "hair",
+        "facial",
+        "men"
+      ],
+      "hours": "10:00-20:00",
+      "parking": true
+    }
+  },
+  {
+    "id": "medikaru-esthe-madonna-fuji",
+    "name": "メディカルエステ マドンナ",
+    "area": "fuji",
+    "address": "〒416-0903 静岡県富士市松本362-1高山ビル",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.e-madonna.jp/",
+    "bookingUrl": "https://reserva.be/madonna",
+    "bookingPlatform": "reserva",
+    "phone": "+81 545 63 1936",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.e-madonna.jp/",
+      "https://www.e-madonna.jp/",
+      "https://www.facebook.com/1460129360874104"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.161446,
+    "lng": 138.652191,
+    "facebook": "https://www.facebook.com/1460129360874104",
+    "japan": {
+      "offers": [
+        "gel",
+        "care",
+        "foot",
+        "lashes",
+        "wax",
+        "facial",
+        "men",
+        "bridal"
+      ],
+      "hours": "10:00-19:30",
+      "closed": "su",
+      "reserve": true
+    }
+  }
+]

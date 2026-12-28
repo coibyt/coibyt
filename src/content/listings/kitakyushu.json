@@ -1,0 +1,327 @@
+[
+  {
+    "id": "maria-kitakyushu-kokurakita",
+    "name": "Maria",
+    "area": "kitakyushu-kokurakita",
+    "address": "〒802-0006 福岡県北九州市小倉北区魚町2丁目6-5",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nailmaria.jp/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000143998/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 93 953 8476",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ハンドカラーコース",
+        "amount": 4950
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリアジェル(10本)",
+        "amount": 3850,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラージェル(10本)",
+        "amount": 4400,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーリング",
+        "amount": 1650,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドケアコース",
+        "amount": 3300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドリッチケアコース",
+        "amount": 3630,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットケアコース",
+        "amount": 4950,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ペディキュアコース",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "FOOTスパコース※FOOTジェルご利用の方のみ",
+        "amount": 2970,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットカラージェル",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "パラポリッシュ(ワンカラーのみ)",
+        "amount": 3300,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://nailmaria.jp/",
+    "sourceUrls": [
+      "http://nailmaria.jp/",
+      "https://www.nailmaria.jp/",
+      "https://www.facebook.com/360331444135191",
+      "https://www.instagram.com/nail_maria_2010"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.883392,
+    "lng": 130.880997,
+    "facebook": "https://www.facebook.com/360331444135191",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "facial",
+        "bridal"
+      ],
+      "hours": "10:00-19:00",
+      "tax": "incl",
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-relaxation-salon-crown-heart-kitakyushu-kokurakita",
+    "name": "Nail & Relaxation salon Crown Heart",
+    "area": "kitakyushu-kokurakita",
+    "address": "〒802-0065 福岡県北九州市小倉北区三萩野1-1-8 2F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/nail-crownheart/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000314179/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 70 5485 3203",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ジェルアートやり放題",
+        "amount": 4980,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "Fo otジェル",
+        "amount": 2980,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプ",
+        "amount": 3980,
+        "from": true,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://ameblo.jp/nail-crownheart/",
+    "sourceUrls": [
+      "http://ameblo.jp/nail-crownheart/",
+      "https://ameblo.jp/nail-crownheart/",
+      "https://www.facebook.com/485870618182366"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.883297,
+    "lng": 130.882996,
+    "facebook": "https://www.facebook.com/485870618182366",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art"
+      ],
+      "hours": "11:00-20:00"
+    }
+  },
+  {
+    "id": "nail-salon-karin-kitakyushu-kokuraminami",
+    "name": "ネイルサロン果艶(かりん)",
+    "area": "kitakyushu-kokuraminami",
+    "address": "〒802-0841 福岡県北九州市小倉南区北方4-3-10",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.karin-nail.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 93 965 4036",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.karin-nail.com/",
+      "https://www.karin-nail.com/",
+      "https://www.facebook.com/143343919180518"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.883297,
+    "lng": 130.882996,
+    "facebook": "https://www.facebook.com/143343919180518",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "lashes",
+        "men",
+        "bridal"
+      ],
+      "hours": "10:00-17:00",
+      "card": true
+    }
+  },
+  {
+    "id": "berry-kitakyushu-yahatahigashi",
+    "name": "Berry",
+    "area": "kitakyushu-yahatahigashi",
+    "address": "〒805-0019 福岡県北九州市八幡東区2-14-10 Central",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://berry820.com/",
+    "bookingUrl": "https://line.me/R/ti/p/%40twr2457s",
+    "bookingPlatform": "line",
+    "phone": "+81 90 9589 1007",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ハンドカラーコース",
+        "amount": 3000
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリアジェル",
+        "amount": 4000
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラージェル",
+        "amount": 5000
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデーション",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェルフレンチ(ラメライン)",
+        "amount": 6000
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 5000
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーリング",
+        "amount": 1000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドマッサージ",
+        "amount": 1500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "❤︎ 当店オフのみ・他店 付け替え",
+        "amount": 2000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "❤︎ 他店・当店オフのみ",
+        "amount": 3000,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://berry820.com/",
+    "sourceUrls": [
+      "http://berry820.com/",
+      "https://berry820.com/",
+      "https://www.facebook.com/769537819801128",
+      "https://www.instagram.com/sayaka_berry"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.865532,
+    "lng": 130.809906,
+    "facebook": "https://www.facebook.com/769537819801128",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot"
+      ],
+      "hours": "11:00-19:00",
+      "card": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-salon-kitakyushu-yahatanishi-957ae",
+    "name": "Dr.ネイル爪革命 九州本店",
+    "area": "kitakyushu-yahatanishi",
+    "address": "〒806-0051 福岡県北九州市八幡西区東鳴水2丁目5-5 1階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://dr-nail.jp/salon/kitakyusyu/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://dr-nail.jp/salon/kitakyusyu/",
+      "https://www.facebook.com/drnail.kakumei"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.858398,
+    "lng": 130.768829,
+    "facebook": "https://www.facebook.com/drnail.kakumei",
+    "chain": "dr-nail.jp",
+    "japan": {
+      "offers": [
+        "care",
+        "foot",
+        "ingrown",
+        "wax",
+        "hair"
+      ],
+      "closed": "irregular",
+      "parking": true
+    }
+  }
+]

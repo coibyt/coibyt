@@ -12,7 +12,7 @@ export function refreshListing(listingId: string) {
   if (!hit) return;
   const path = profilePath(hit.m, listingId);
   revalidatePath(path);
-  for (const l of ["vi", "en", "fi", "de", "pl", "cs", "th"]) revalidatePath(`/${l}${path}`);
+  for (const l of ["vi", "en", "fi", "de", "pl", "cs", "th", "ja"]) revalidatePath(`/${l}${path}`);
 }
 
 /** Personal data isn't kept longer than the form promises. */

@@ -1,0 +1,105 @@
+[
+  {
+    "id": "climb-hair-and-nail-hakodate",
+    "name": "Climb Hair and Nail",
+    "area": "hakodate",
+    "address": "〒041-0843 北海道函館市花園町22-1",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://climbhair.net/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 138 54 1744",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://climbhair.net/",
+      "https://climbhair.net/",
+      "https://www.facebook.com/climbhair2001",
+      "https://www.instagram.com/climb_hair"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 41.792053,
+    "lng": 140.781418,
+    "facebook": "https://www.facebook.com/climbhair2001",
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "care",
+        "foot",
+        "lashes",
+        "wax",
+        "hair"
+      ],
+      "closed": "mo",
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-salon-gurasuteiru-hakodate",
+    "name": "ネイルサロンぐらすている",
+    "area": "hakodate",
+    "address": "〒040-0071 北海道函館市追分町2-10",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.glasstail.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://www.glasstail.com",
+      "https://www.glasstail.com/"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 41.798023,
+    "lng": 140.730545,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "ingrown"
+      ],
+      "hours": "11:00-18:30",
+      "closed": "irregular",
+      "parking": true
+    }
+  },
+  {
+    "id": "nail-salon-aryuru-hakodate",
+    "name": "ネイルサロンアリュール",
+    "area": "hakodate",
+    "address": "〒040-0003 北海道函館市松陰町1-6",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/nails-allure/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 138 51 6133",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://ameblo.jp/nails-allure",
+      "https://ameblo.jp/nails-allure/"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 41.785545,
+    "lng": 140.758347,
+    "japan": {
+      "offers": [
+        "gel",
+        "art"
+      ],
+      "hours": "10:00-19:00"
+    }
+  }
+]

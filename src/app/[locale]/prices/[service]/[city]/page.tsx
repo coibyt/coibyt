@@ -9,7 +9,7 @@ import { faqJsonLd, jsonLd, localizedUrl, metaDescription } from "@/lib/seo";
 import { ogImage } from "@/lib/og-image";
 import { LISTING_STRINGS, directorySeo, kindOf, fmtDate, fmtMoney, isDirectoryLocale, langOf, pagePath, placeName, profilePath, serviceName } from "@/lib/listings";
 import { relatedGuides } from "@/lib/listings/guides";
-import { cityPrices, otherCityPrices, priceMarket, pricePath, priceWords } from "@/lib/listings/prices";
+import { EXTRAS_NOTE, cityPrices, otherCityPrices, priceMarket, pricePath, priceWords } from "@/lib/listings/prices";
 
 export const revalidate = 86400;
 
@@ -102,7 +102,7 @@ export default async function Page({ params }: { params: Params }) {
 
         <section className="rounded-2xl border border-mist-200 bg-white p-5 sm:p-6">
           <h2 className="text-lg font-bold text-ink-900">{words.sourceTitle}</h2>
-          <p className="mt-2 text-sm leading-relaxed text-ink-700">{words.source}</p>
+          <p className="mt-2 text-sm leading-relaxed text-ink-700">{words.source}{m.currency === "JPY" && EXTRAS_NOTE[lang] ? ` ${EXTRAS_NOTE[lang]}` : ""}</p>
         </section>
 
         {prices.areas.length > 1 && (

@@ -1,0 +1,130 @@
+[
+  {
+    "id": "nespa-suzuka",
+    "name": "NESPA",
+    "area": "suzuka",
+    "address": "〒510-0241 三重県鈴鹿市白子駅前5-15-101",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://nespa.biz/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000318755/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 59 380 3591",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 5000
+      },
+      {
+        "service": "nail-salons",
+        "label": "変形フレンチ",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデ",
+        "amount": 7500
+      }
+    ],
+    "priceSourceUrl": "http://nespa.biz/",
+    "sourceUrls": [
+      "http://nespa.biz/",
+      "https://www.facebook.com/NESPA-656181294507598",
+      "https://www.instagram.com/nespasalon"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.837055,
+    "lng": 136.590668,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "lashes"
+      ],
+      "hours": "10:00-19:00",
+      "tax": "excl"
+    }
+  },
+  {
+    "id": "esthe-nail-salon-anri-suzuka",
+    "name": "エステ&ネイルサロン アンリ",
+    "area": "suzuka",
+    "address": "〒510-0244 三重県鈴鹿市 Shirokocho 3203-5 1F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://anri-anri.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 59 380 3800",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ブライダルシェラックネイル",
+        "amount": 12100
+      },
+      {
+        "service": "nail-salons",
+        "label": "ブライダルジェルネイル",
+        "amount": 12100
+      }
+    ],
+    "priceSourceUrl": "http://www.anri-anri.com/",
+    "sourceUrls": [
+      "http://www.anri-anri.com/",
+      "https://anri-anri.com/",
+      "https://www.facebook.com/180685501990435",
+      "https://www.instagram.com/anri_esthetic_nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.836079,
+    "lng": 136.581802,
+    "japan": {
+      "offers": [
+        "gel",
+        "wax",
+        "facial",
+        "bridal"
+      ],
+      "hours": "10:00-18:00"
+    }
+  },
+  {
+    "id": "doctor-nail-suzuka",
+    "name": "ドクターネイル爪革命 鈴鹿店",
+    "area": "suzuka",
+    "address": "〒510-0254 三重県鈴鹿市寺家6丁目7-32",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://drnail.jp/",
+    "bookingUrl": "https://line.me/R/ti/p/@744uqyki",
+    "bookingPlatform": "line",
+    "phone": "+81 50 5896 0379",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://drnail.jp/",
+      "https://www.facebook.com/103750454585674",
+      "https://www.instagram.com/dr.nail_suzuka"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 34.835804,
+    "lng": 136.595139,
+    "facebook": "https://www.facebook.com/103750454585674",
+    "japan": {
+      "offers": [
+        "gel",
+        "foot",
+        "ingrown"
+      ],
+      "hours": "10:00-18:30",
+      "parking": true,
+      "reserve": true
+    }
+  }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "id": "naiby-sagamihara-chuo",
+    "name": "NAIBY 淵野辺店",
+    "area": "sagamihara-chuo",
+    "address": "〒252-0206 神奈川県相模原市中央区淵野辺4丁目23-7",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.naiby.jp/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000349613/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 42 704 8033",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://naiby.jp/",
+      "https://www.naiby.jp/",
+      "https://www.facebook.com/NAIBY.nail",
+      "https://www.instagram.com/MIKAHO_NAIL"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.571804,
+    "lng": 139.398697,
+    "facebook": "https://www.facebook.com/NAIBY.nail",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "bridal"
+      ],
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-eyelash-grace-sagamihara-chuo",
+    "name": "Nail & Eyelash Grace",
+    "area": "sagamihara-chuo",
+    "address": "〒252-0206 神奈川県相模原市中央区淵野辺3丁目17-7 成和スカイハイツ淵野辺102",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://grace7.jp/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000445959/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 428 61 7232",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ハンド:フレンチ/逆フレンチ/変形フレンチ",
+        "amount": 7500
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンド:カラーグラデーション",
+        "amount": 7000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンド:ワンカラー・ラメグラデーション",
+        "amount": 6500
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンド:クリア自爪補強",
+        "amount": 5000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット:ワンカラー・ラメグラデーション",
+        "amount": 7000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット:カラーグラデーション",
+        "amount": 7500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット:フレンチ",
+        "amount": 8000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ウォーターケア",
+        "amount": 2500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケアコース",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドスパ パックコース",
+        "amount": 1500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドスパ スクラブコース",
+        "amount": 1800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドスパ トータルハンドスパコース",
+        "amount": 3000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンドスパ ネイルケア付トータルハンドスパコース",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット角質ケア パックコース",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット角質ケア スクラブコース",
+        "amount": 5700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フット角質ケア トータルフットスパコース",
+        "amount": 6500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://grace7.jp/",
+    "sourceUrls": [
+      "https://grace7.jp/"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.570435,
+    "lng": 139.39415,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "lashes",
+        "brows"
+      ],
+      "stations": [
+        [
+          "淵野辺駅",
+          3
+        ]
+      ],
+      "hours": "09:00-20:00",
+      "closed": "irregular",
+      "tax": "incl",
+      "card": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "juju-sagamihara-chuo",
+    "name": "ネイルサロン Juju",
+    "area": "sagamihara-chuo",
+    "address": "〒252-0243 神奈川県相模原市中央区上溝6丁目1−5",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nail-salon-juju.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000477376/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 42 764 2200",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "グラデーション",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー",
+        "amount": 6050
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチ",
+        "amount": 6600
+      },
+      {
+        "service": "nail-salons",
+        "label": "自店オフ ネイルオフ、整爪、保湿",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店オフ ネイルオフ、整爪、保湿",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルケア、整爪、歯のセルフホワイトニング",
+        "amount": 5500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://nail-salon-juju.com/",
+    "sourceUrls": [
+      "http://nail-salon-juju.com/",
+      "https://nail-salon-juju.com/",
+      "https://www.facebook.com/129343973929716"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.557381,
+    "lng": 139.357056,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "ingrown",
+        "men",
+        "bridal"
+      ],
+      "stations": [
+        [
+          "上溝駅",
+          7
+        ]
+      ],
+      "hours": "10:00-19:00",
+      "tax": "incl",
+      "parking": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "nice-nail-sagamihara-midori",
+    "name": "ジェルネイル専門店 NICE NAIL ミウィ橋本店",
+    "area": "sagamihara-midori",
+    "address": "〒252-0143 神奈川県相模原市緑区橋本3丁目28-1, ミウィ橋本地下1階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nice-nail.com/salonlp/kanto/hashimoto/",
+    "bookingUrl": "https://page.line.me/462nigaw",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "うるつやオーロラネイル",
+        "amount": 5200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ソフトジェルネイルオフ",
+        "amount": 3990,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ソフトジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "長さ出し・2~10本",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nice-nail.com/salonlp/kanto/hashimoto/",
+    "sourceUrls": [
+      "https://www.nice-nail.com/salonlp/kanto/hashimoto/",
+      "https://www.instagram.com/nicenail_official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.594746,
+    "lng": 139.346268,
+    "chain": "nice-nail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "paragel",
+        "fillin",
+        "men"
+      ],
+      "hours": "10:00-19:00",
+      "closed": "none",
+      "tax": "incl",
+      "card": true
+    }
+  },
+  {
+    "id": "familia-sagamihara-minami",
+    "name": "Familia ファミリア",
+    "area": "sagamihara-minami",
+    "address": "〒252-0303 神奈川県相模原市南区 Sagamiono 6-18-4 Endoビル 3F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://familia-nail.com/",
+    "bookingUrl": "https://page.line.me/familia",
+    "bookingPlatform": "line",
+    "phone": "+81 428 12 9773",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://familia-nail.com/",
+      "https://familia-nail.com/",
+      "https://www.facebook.com/FamiliaNail",
+      "https://www.instagram.com/nail_salon_familia"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.529694,
+    "lng": 139.433334,
+    "facebook": "https://www.facebook.com/FamiliaNail",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "foot",
+        "ingrown",
+        "facial"
+      ],
+      "hours": "10:00-20:00",
+      "closed": "tu",
+      "card": true,
+      "reserve": true
+    }
+  },
+  {
+    "id": "luna-sagamihara-minami",
+    "name": "Luna",
+    "area": "sagamihara-minami",
+    "address": "〒252-0344 神奈川県相模原市南区古淵2-10-1イオン相模原ショッピングセンター3階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://apollo-g.com/shop/luna_sagamihara/",
+    "bookingUrl": "https://lin.ee/3zhGASoi3",
+    "bookingPlatform": "line",
+    "phone": "+81 42 769 2800",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリア",
+        "amount": 7300
+      },
+      {
+        "service": "nail-salons",
+        "label": "ラメグラデーション",
+        "amount": 8500
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデーション",
+        "amount": 9700
+      },
+      {
+        "service": "nail-salons",
+        "label": "ナチュラルネイルコース",
+        "amount": 4900
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケアカラーコース",
+        "amount": 5600,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットケアカラーコース",
+        "amount": 7300,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質ケア",
+        "amount": 3700,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://www.apollo-g.com/shop_detail.php?eid=00036&area=13",
+    "sourceUrls": [
+      "http://www.apollo-g.com/shop_detail.php?eid=00036&area=13",
+      "http://apollo-g.com/shop/luna_sagamihara/",
+      "https://www.facebook.com/129963460778612"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.553776,
+    "lng": 139.417969,
+    "facebook": "https://www.facebook.com/129963460778612",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "lashes",
+        "wax",
+        "hair",
+        "facial",
+        "men",
+        "bridal"
+      ],
+      "stations": [
+        [
+          "古淵駅",
+          3
+        ]
+      ],
+      "closed": "none",
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "nail-salon-minette-sagamihara-minami",
+    "name": "Nail Salon Minette",
+    "area": "sagamihara-minami",
+    "address": "〒252-0303 神奈川県相模原市南区11, 相模大野7-11-2 リプロ相模大野5F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://nailsalonminette.com/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000306146/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 42 748 3433",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://nailsalonminette.com/",
+      "https://www.facebook.com/312582232225246"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.5313,
+    "lng": 139.439392,
+    "facebook": "https://www.facebook.com/312582232225246",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "bridal"
+      ],
+      "hours": "10:00-21:00",
+      "closed": "irregular",
+      "reserve": true
+    }
+  },
+  {
+    "id": "nail-salon-minpiy-sagamihara-minami",
+    "name": "Nail Salon Minpiy",
+    "area": "sagamihara-minami",
+    "address": "〒252-0303 神奈川県相模原市南区 Sagamiono 8-10-20 アメニティコート402",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://minpiy.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 50 8804 7087",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "カラー(グラデーション、フレンチワンカラー)",
+        "amount": 6050
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラー、ラメ(グラデーション、フレンチワンカラー)",
+        "amount": 7150
+      },
+      {
+        "service": "nail-salons",
+        "label": "ネイルtip(オーダーtip)",
+        "amount": 5500,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "長さ出し",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ジェル付け替えオフ",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフのみ(自店ジェル)",
+        "amount": 2750,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフのみ(他店)",
+        "amount": 3850,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "甘皮処理",
+        "amount": 2750,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ファイリング(爪整形)",
+        "amount": 1650,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "バフィング(爪磨き)",
+        "amount": 1650,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "http://minpiy.com/",
+    "sourceUrls": [
+      "http://minpiy.com/",
+      "https://minpiy.com/",
+      "https://www.facebook.com/564405890257217",
+      "https://www.instagram.com/minpiy_nail"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.529541,
+    "lng": 139.438477,
+    "facebook": "https://www.facebook.com/564405890257217",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "care"
+      ],
+      "hours": "09:00-17:00",
+      "closed": "irregular",
+      "tax": "incl",
+      "card": true
+    }
+  },
+  {
+    "id": "no-matsueku-nail-atorie-miia-sagamihara-minami",
+    "name": "相模大野の 美容室 マツエク ネイル |アトリエ ミイア",
+    "area": "sagamihara-minami",
+    "address": "〒252-0303 神奈川県相模原市南区相模大野3-14-7 4F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://atelier-mia.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://atelier-mia.com/",
+      "https://www.facebook.com/AtelierMiA",
+      "https://www.instagram.com/mia.oono"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.532581,
+    "lng": 139.436401,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "lashes",
+        "brows",
+        "wax",
+        "hair",
+        "men"
+      ],
+      "hours": "09:30-19:30",
+      "closed": "tu"
+    }
+  }
+]

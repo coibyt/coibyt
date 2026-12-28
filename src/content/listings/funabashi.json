@@ -1,0 +1,598 @@
+[
+  {
+    "id": "march-funabashi",
+    "name": "March",
+    "area": "funabashi",
+    "address": "〒273-0032 千葉県船橋市葛飾町2-369-2",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailsalon-march.com",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 4 7402 3356",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://nailsalon-march.com",
+      "https://www.instagram.com/nailsalon_march"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.708038,
+    "lng": 139.956558,
+    "japan": {
+      "offers": [
+        "gel",
+        "art",
+        "foot",
+        "lashes"
+      ]
+    }
+  },
+  {
+    "id": "nail-salon-any-funabashi",
+    "name": "Nail Salon any",
+    "area": "funabashi",
+    "address": "〒273-0005 千葉県船橋市本町5-7-2 コミヤビル2階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://ameblo.jp/nailsalon-any-2014/",
+    "bookingUrl": "https://beauty.hotpepper.jp/kr/slnH000288992/",
+    "bookingPlatform": "hotpepper",
+    "phone": "+81 4 7409 3443",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://s.ameblo.jp/nailsalon-any-2014/",
+      "https://ameblo.jp/nailsalon-any-2014/",
+      "https://www.facebook.com/590301521069123"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.702583,
+    "lng": 139.987549,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "foot",
+        "ingrown"
+      ],
+      "stations": [
+        [
+          "船橋駅",
+          3
+        ]
+      ],
+      "hours": "10:00-21:00",
+      "reserve": true
+    }
+  },
+  {
+    "id": "nailsalon-in-defiage-funabashi",
+    "name": "Nailsalon in defiage",
+    "area": "funabashi",
+    "address": "〒273-0005 千葉県船橋市 Honcho 6-2-2 プレジール船橋本町 1F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "http://arena-pro.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://arena-pro.com/",
+      "https://www.facebook.com/1261440610587432"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.703686,
+    "lng": 139.986191,
+    "facebook": "https://www.facebook.com/1261440610587432",
+    "japan": {
+      "offers": [
+        "extensions",
+        "care",
+        "lashes",
+        "brows",
+        "wax",
+        "hair"
+      ],
+      "parking": true
+    }
+  },
+  {
+    "id": "welina-funabashi",
+    "name": "Welina",
+    "area": "funabashi",
+    "address": "〒273-0005 千葉県船橋市 Honcho 6-3-9 時田ビル 601号",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nail-welina.com/",
+    "bookingUrl": "https://lin.ee/OsFoDAh",
+    "bookingPlatform": "line",
+    "phone": "+81 4 7409 5538",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.nail-welina.com/",
+      "https://www.facebook.com/181161035230142",
+      "https://www.instagram.com/nail_welina"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.703953,
+    "lng": 139.987,
+    "facebook": "https://www.facebook.com/181161035230142",
+    "japan": {
+      "offers": [
+        "extensions",
+        "art",
+        "foot",
+        "lashes",
+        "brows",
+        "wax",
+        "men"
+      ],
+      "closed": "irregular"
+    }
+  },
+  {
+    "id": "elu-funabashi",
+    "name": "elu船橋店",
+    "area": "funabashi",
+    "address": "〒273-0005 千葉県船橋市本町6丁目3-10, レジデンス船橋(旧:グリーンシティときた)603号室",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://elu-info.jp/",
+    "bookingUrl": "https://lin.ee/fX0kzUc",
+    "bookingPlatform": "line",
+    "phone": "+81 70 8565 7724",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "《オフ無料》クリアのみ",
+        "amount": 4500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "《オフ無料》ワンカラー*2collarOK",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "《オフ無料》ラメグラ*2collarOK",
+        "amount": 5500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "《オフ無料》2色カラグラ",
+        "amount": 7500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "《オフ無料》2色フレンチ",
+        "amount": 8000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "《オフ無料》マグネット(design3種)",
+        "amount": 7000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "《オフ無料》ミラーワンカラーorグラデ",
+        "amount": 7000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "《オフ無料》マグフレンチ・グラデーション",
+        "amount": 7980,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "《オフ無料》定額ショート",
+        "amount": 6980,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "《オフ無料》定額トール",
+        "amount": 7980,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "《オフ無料》定額グランデ",
+        "amount": 8980,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "《オフ無料》~4本デザインコース",
+        "amount": 8980,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "《オフ無料》~6本デザインコース",
+        "amount": 9980,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "《オフ無料》~10本デザインコース",
+        "amount": 10980,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "《オフ無料》ワンカラー",
+        "amount": 7500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "《オフ無料》ラメグラ",
+        "amount": 7500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://elu-info.jp/",
+    "sourceUrls": [
+      "https://elu-info.jp/"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.703926,
+    "lng": 139.987213,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "lashes"
+      ],
+      "stations": [
+        [
+          "船橋駅",
+          4
+        ]
+      ],
+      "hours": "10:00-21:00",
+      "closed": "irregular",
+      "tax": "incl"
+    }
+  },
+  {
+    "id": "maninail-care-funabashi",
+    "name": "maninail CARE 西船橋店",
+    "area": "funabashi",
+    "address": "〒273-0025 千葉県船橋市印内町579-1 ロクロ―ビル4F",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://maninail.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "整え→甘皮ケア→磨き",
+        "amount": 4800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→甘皮ケア→磨き→保湿パックorマッサージ",
+        "amount": 5900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→甘皮ケア→磨き→スクラブ→保湿パック→マッサージ",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→甘皮ケア→ジェルポリッシュ",
+        "amount": 4800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→甘皮ケア→マニキュア",
+        "amount": 5900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス→整え→甘皮ケア→磨き",
+        "amount": 5900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス→整え→甘皮ケア→磨き→足裏ケア",
+        "amount": 8100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス→整え→甘皮ケア→磨き→足裏ケア→スクラブ→マッサージ",
+        "amount": 9200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス→整え→甘皮ケア→ジェルポリッシュ",
+        "amount": 5900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットバス→整え→甘皮ケア→ぺディキュア",
+        "amount": 7000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→ドライケア→クリアジェル",
+        "amount": 6600,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→ドライケア→ジェル一色塗りorグラデーション (ハンド)",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→ドライケア→シンプルアート",
+        "amount": 8800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→ドライケア→アート",
+        "amount": 9900,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→ドライケア→長さ出し→ジェルコース",
+        "amount": 7700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "整え→ドライケア→ジェル一色塗りorグラデーション (フット)",
+        "amount": 8800,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://maninail.com/",
+    "sourceUrls": [
+      "https://maninail.com/",
+      "https://www.facebook.com/1228098827060948",
+      "https://www.instagram.com/maninail_2013"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.706341,
+    "lng": 139.959518,
+    "facebook": "https://www.facebook.com/1228098827060948",
+    "chain": "maninail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "hair",
+        "facial"
+      ]
+    }
+  },
+  {
+    "id": "nice-nail-funabashi",
+    "name": "ジェルネイル専門店 NICE NAIL 船橋駅前店",
+    "area": "funabashi",
+    "address": "〒273-0005 千葉県船橋市本町7丁目8-14 共誠ビル3階",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.nice-nail.com/salonlp/kanto/funabashi/",
+    "bookingUrl": "https://page.line.me/462nigaw",
+    "bookingPlatform": "line",
+    "phone": null,
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "うるつやオーロラネイル",
+        "amount": 5200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイル付替時オフ",
+        "amount": 2200,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店ソフトジェルネイルオフ",
+        "amount": 3990,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店ソフトジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハードジェルネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプネイルオフ",
+        "amount": 6000,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "長さ出し・2~10本",
+        "amount": 2200,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.nice-nail.com/salonlp/kanto/funabashi/",
+    "sourceUrls": [
+      "https://www.nice-nail.com/salonlp/kanto/funabashi/",
+      "https://www.instagram.com/nicenail_official"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.703415,
+    "lng": 139.983276,
+    "chain": "nice-nail.com",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "paragel",
+        "fillin",
+        "men"
+      ],
+      "stations": [
+        [
+          "船橋駅",
+          5
+        ]
+      ],
+      "hours": "10:00-19:00",
+      "tax": "incl",
+      "card": true
+    }
+  },
+  {
+    "id": "gravis-funabashi",
+    "name": "ネイルアイラッシュサロンGravis",
+    "area": "funabashi",
+    "address": "〒273-0005 千葉県船橋市本町6-4-15 グランビル305",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nailgravis.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+81 4 7411 9955",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "http://nailgravis.com/",
+      "https://nailgravis.com/",
+      "https://www.facebook.com/1614972138780009"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.701202,
+    "lng": 139.99086,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "lashes",
+        "brows",
+        "wax",
+        "facial"
+      ],
+      "hours": "09:30-20:30",
+      "closed": "none"
+    }
+  },
+  {
+    "id": "nail-salon-amyuze-funabashi",
+    "name": "ネイルサロン アミュゼ",
+    "area": "funabashi",
+    "address": "〒273-0005 千葉県船橋市本町5丁目11-2",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://nail-amuse.com/",
+    "bookingUrl": "https://line.me/R/ti/p/%40204tbjob",
+    "bookingPlatform": "line",
+    "phone": "+81 4 7423 1753",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "【爪の整え・強化剤ベースコート・オイル保湿】",
+        "amount": 4400,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "【爪の整え・強化剤ベースコート・オイル保湿付】",
+        "amount": 3800,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://nail-amuse.com/",
+    "sourceUrls": [
+      "https://nail-amuse.com/",
+      "https://www.facebook.com/nailsalonamuse",
+      "https://www.instagram.com/nail_amuse"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 35.702614,
+    "lng": 139.988327,
+    "facebook": "https://www.facebook.com/nailsalonamuse",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "paragel",
+        "fillin",
+        "ingrown",
+        "men",
+        "bridal"
+      ],
+      "stations": [
+        [
+          "船橋駅",
+          5
+        ]
+      ],
+      "closed": "irregular",
+      "tax": "incl",
+      "card": true
+    }
+  }
+]

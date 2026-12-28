@@ -1,0 +1,327 @@
+[
+  {
+    "id": "bellezza-nail-eyelash-iizuka",
+    "name": "Bellezza -nail&eyelash",
+    "area": "iizuka",
+    "address": "〒820-0042 福岡県飯塚市本町7−26",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://bellezza-nail.com/",
+    "bookingUrl": "https://nailbook.jp/salon/21641/",
+    "bookingPlatform": "nailbook",
+    "phone": "+81 948 43 3488",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "クリア・ラメグラデーション",
+        "amount": 3100
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラー",
+        "amount": 4100
+      },
+      {
+        "service": "nail-salons",
+        "label": "カラーグラデーションorフレンチ(ラメライン込み)",
+        "amount": 4600
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンド&フット ライト",
+        "amount": 11100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンド&フット スタンダード",
+        "amount": 13100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ハンド&フット プレミアム",
+        "amount": 15100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケアのみ",
+        "amount": 1600,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケア&ワンカラー",
+        "amount": 2100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ケア&デザインコース",
+        "amount": 3100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "付替オフ(他店)",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "スカルプ&ハード",
+        "amount": 2100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフのみ(当店)簡単ケア 有",
+        "amount": 2080,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフのみ(他店)簡単ケア 有",
+        "amount": 3080,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "付け放題オフ込み",
+        "amount": 7100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフのみ(当店)",
+        "amount": 1100,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフのみ(他店)",
+        "amount": 2080,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://bellezza-nail.com/　",
+    "sourceUrls": [
+      "https://bellezza-nail.com/　",
+      "https://bellezza-nail.com/",
+      "https://www.facebook.com/453066218481311"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.640381,
+    "lng": 130.684662,
+    "facebook": "https://www.facebook.com/453066218481311",
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "paragel",
+        "lashes",
+        "kids"
+      ],
+      "hours": "09:00-19:00",
+      "closed": "irregular"
+    }
+  },
+  {
+    "id": "marble-hair-nail-iizuka",
+    "name": "MARBLE hair&nail",
+    "area": "iizuka",
+    "address": "〒820-0084 福岡県飯塚市椿309-2",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://marble2018.com",
+    "bookingUrl": "https://page.line.me/fgj0432g?openQrModal=true",
+    "bookingPlatform": "line",
+    "phone": "+81 948 21 1226",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ハンド アート",
+        "amount": 8000,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチネイル",
+        "amount": 6500
+      },
+      {
+        "service": "nail-salons",
+        "label": "グラデーションorワンカラー",
+        "amount": 6000
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットネイル アート",
+        "amount": 7000,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "オフ1回(当店・他店)",
+        "amount": 1800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "フットケア",
+        "amount": 6500,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://marble2018.com",
+    "sourceUrls": [
+      "https://marble2018.com"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.617371,
+    "lng": 130.662659,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "foot",
+        "fillin",
+        "hair",
+        "men"
+      ],
+      "reserve": true
+    }
+  },
+  {
+    "id": "nailsalon-show-nail-iizuka",
+    "name": "Nailsalon show nail",
+    "area": "iizuka",
+    "address": "〒820-0052 福岡県飯塚市相田131-2 メルトン210",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.show-nail.com/",
+    "bookingUrl": "https://line.me/R/ti/p/@036ohabv?from=page&accountId=036ohabv",
+    "bookingPlatform": "line",
+    "phone": "+81 70 8523 1806",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "人気のマグネットカラー",
+        "amount": 6800
+      },
+      {
+        "service": "nail-salons",
+        "label": "定額デザイン/シンプルバージョン",
+        "amount": 7800
+      },
+      {
+        "service": "nail-salons",
+        "label": "定額デザイン/トレンドデザイン",
+        "amount": 8900
+      },
+      {
+        "service": "nail-salons",
+        "label": "フレンチorカラーグラデーション",
+        "amount": 8000
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラーorラメベース4本持ち込みコース",
+        "amount": 8200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラーorラメベース2色2本アート持ち込みコース",
+        "amount": 8200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラーorラメベース10本持ち込みコース",
+        "amount": 9000
+      },
+      {
+        "service": "nail-salons",
+        "label": "クリアジェル",
+        "amount": 5500
+      },
+      {
+        "service": "nail-salons",
+        "label": "1色ベース 4 本アート",
+        "amount": 8500
+      },
+      {
+        "service": "nail-salons",
+        "label": "定額デザイン",
+        "amount": 14900
+      },
+      {
+        "service": "nail-salons",
+        "label": "ワンカラーベース4本アートor2色2本アートコース",
+        "amount": 15800
+      },
+      {
+        "service": "nail-salons",
+        "label": "マニキュアワンカラー",
+        "amount": 5700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "嬉しい角質ケア付 ペディキュアコース",
+        "amount": 9500,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "角質ケア",
+        "amount": 3700,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "当店オフのみ(ウォーターケア&パラフィンパック付き)",
+        "amount": 5800,
+        "extra": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "他店オフのみ(ウォーターケア&パラフィンパック付)",
+        "amount": 6800,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.show-nail.com/",
+    "sourceUrls": [
+      "https://www.show-nail.com/",
+      "https://www.facebook.com/310286935509052",
+      "https://www.instagram.com/show_nail.iizuka"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 33.66544,
+    "lng": 130.655014,
+    "japan": {
+      "offers": [
+        "gel",
+        "extensions",
+        "art",
+        "care",
+        "foot",
+        "fillin",
+        "lashes",
+        "men"
+      ],
+      "hours": "11:00-21:00",
+      "closed": "th",
+      "card": true,
+      "parking": true
+    }
+  }
+]
