@@ -3,8 +3,10 @@
 // VaraaAi): nothing is made up, and what the salon has not published (prices above all) is said to be
 // unknown, never guessed. Text may carry two inline marks, **bold** and [label](/path), drawn by
 // <SalonArticle>. Wording varies steadily per salon so that pages don't all read the same.
+import { thaiSalonArticle } from "./article-th";
 import {
   PLATFORM_NAME,
+  countryOf,
   fmtDate,
   fmtMoney,
   ownWebsite,
@@ -61,7 +63,7 @@ function pick<T>(id: string, salt: number, xs: T[]): T {
   return xs[h % xs.length];
 }
 
-const AND: Record<Lang, string> = { vi: "và", en: "and", fi: "ja", de: "und", pl: "i", cs: "a" };
+const AND: Record<Lang, string> = { vi: "và", en: "and", fi: "ja", de: "und", pl: "i", cs: "a", th: "และ" };
 function join(xs: string[], lang: Lang) {
   return xs.length <= 1 ? xs.join("") : `${xs.slice(0, -1).join(", ")} ${AND[lang]} ${xs[xs.length - 1]}`;
 }
@@ -664,9 +666,28 @@ const cs: Writer = (c, id) => {
   return { sections: s, faq };
 };
 
-const WRITERS: Record<Lang, Writer> = { vi, en, fi, de, pl, cs };
+/** Thai texts are for Thailand (article-th.ts); a salon elsewhere read in Thai gets this short version. */
+const th: Writer = (c) => ({
+  sections: [
+    {
+      id: "gioi-thieu",
+      title: `เกี่ยวกับ ${c.name}`,
+      paragraphs: [`**${c.name}** อยู่ที่ ${c.address} (${c.where}) บริการ: ${join(c.services, "th")}`, `ดูร้านอื่นได้ที่ [${c.services[0]} ${c.city}](${c.cityLink})`],
+    },
+    ...(c.priceLines.length
+      ? [{ id: "gia", title: `ราคาของ ${c.name}`, paragraphs: [`ราคาจากหน้าของร้านเอง อ่านเมื่อ ${c.checked} กรุณาสอบถามราคาล่าสุดจากร้าน`], list: c.priceLines.map((p) => `**${p.service}:** เริ่มต้น ${p.from}`) }]
+      : []),
+  ],
+  faq: [
+    { q: `${c.name} อยู่ที่ไหน`, a: `${c.name} อยู่ที่ ${c.address}` },
+    { q: `จองคิวที่ ${c.name} อย่างไร`, a: c.booking ? "จองออนไลน์ได้จากหน้านี้" : c.phone ? `โทร ${c.phone}` : "ติดต่อผ่านหน้าของร้านเอง" },
+  ],
+});
+
+const WRITERS: Record<Lang, Writer> = { vi, en, fi, de, pl, cs, th };
 
 export function salonArticle(m: Market, l: Listing, lang: Lang, facts: ArticleFacts) {
+  if (countryOf(m) === "TH") return thaiSalonArticle(m, l, lang === "vi" || lang === "fi" || lang === "th" ? lang : "en", facts.reviews);
   return WRITERS[lang](context(m, l, lang, facts), l.id);
 }
 
@@ -678,5 +699,6 @@ export const ARTICLE_STRINGS: Record<Lang, { faq: string }> = {
   de: { faq: "Häufige Fragen" },
   pl: { faq: "Najczęstsze pytania" },
   cs: { faq: "Časté otázky" },
+  th: { faq: "คำถามที่พบบ่อย" },
 };
 

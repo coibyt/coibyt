@@ -4,7 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { Star, X } from "lucide-react";
 import { ReviewForm, Sticker } from "@/components/listings/review-form";
 
-type Lang = "vi" | "en" | "fi" | "de" | "pl" | "cs" | "fr";
+type Lang = "vi" | "en" | "fi" | "de" | "pl" | "cs" | "th" | "fr";
 interface Post {
   id: string;
   parentId: string | null;
@@ -117,6 +117,20 @@ const TEXT = {
     flagged: "Nahlášeno, děkujeme",
     photoAlt: "Fotka přidaná návštěvníkem",
   },
+  th: {
+    title: "รีวิว",
+    first: "เป็นคนแรกที่รีวิวร้านนี้",
+    count: (n: number) => `${n} รีวิว`,
+    stars: (n: number) => `${n} ดาว`,
+    write: "เขียนรีวิว",
+    close: "ปิด",
+    thanks: "ขอบคุณ รีวิวของคุณแสดงแล้ว",
+    source: "รีวิวเขียนโดยผู้เข้าชมเว็บไซต์ VaraaAi ไม่ได้ตรวจสอบว่าผู้เขียนเคยใช้บริการร้านนี้จริง หากพบข้อความเท็จหรือไม่เหมาะสม กรุณากดรายงาน",
+    reply: "แสดงความคิดเห็น",
+    flag: "รายงาน",
+    flagged: "รายงานแล้ว ขอบคุณ",
+    photoAlt: "รูปภาพจากผู้เข้าชม",
+  },
 } as const;
 
 function Stars({ value, label, className = "h-4 w-4" }: { value: number; label: string; className?: string }) {
@@ -152,7 +166,7 @@ function Entry({ post: p, posts, depth, listingId, lang, reload }: { post: Post;
     <>
       <p className="min-w-0 text-sm">
         <span className="font-bold text-ink-900">{p.nickname}</span>{" "}
-        <span className="text-ink-500">· {new Date(p.createdAt).toLocaleDateString(lang === "vi" ? "vi-VN" : lang === "fi" ? "fi-FI" : lang === "de" ? "de-DE" : lang === "pl" ? "pl-PL" : lang === "cs" ? "cs-CZ" : "en-GB")}</span>
+        <span className="text-ink-500">· {new Date(p.createdAt).toLocaleDateString(lang === "vi" ? "vi-VN" : lang === "fi" ? "fi-FI" : lang === "de" ? "de-DE" : lang === "pl" ? "pl-PL" : lang === "cs" ? "cs-CZ" : lang === "th" ? "th-TH" : "en-GB")}</span>
         {p.email && <span className="block truncate text-xs text-ink-500">{p.email}</span>}
       </p>
       {p.rating && <Stars value={p.rating} label={t.stars(p.rating)} />}
@@ -212,7 +226,7 @@ const TEMPLATE_TEXT = {
   en: { first: "Be the first to review this website template.", source: "Reviews are sent by visitors. If something is false or offensive, press Report." },
   fi: { first: "Ole ensimmäinen, joka arvostelee tämän kotisivupohjan.", source: "Arvostelut ovat kävijöiden lähettämiä. Jos sisältö on virheellistä tai asiatonta, paina Ilmoita." },
   de: { first: "Bewerten Sie diese Website-Vorlage als Erste oder Erster.", source: "Die Bewertungen stammen von Besuchern. Ist etwas falsch oder beleidigend, tippen Sie auf Melden." },
-  pl: { first: "Dodaj pierwszą opinię o tym szablonie strony.", source: "Opinie pochodzą od odwiedzających stronę. Jeśli coś jest nieprawdziwe lub obraźliwe, dotknij „Zgłoś”." }, cs: { first: "Ohodnoťte tuto šablonu webu jako první.", source: "Recenze píší návštěvníci. Pokud je něco nepravdivé nebo urážlivé, klepněte na Nahlásit." },
+  pl: { first: "Dodaj pierwszą opinię o tym szablonie strony.", source: "Opinie pochodzą od odwiedzających stronę. Jeśli coś jest nieprawdziwe lub obraźliwe, dotknij „Zgłoś”." }, cs: { first: "Ohodnoťte tuto šablonu webu jako první.", source: "Recenze píší návštěvníci. Pokud je něco nepravdivé nebo urážlivé, klepněte na Nahlásit." }, th: { first: "เป็นคนแรกที่รีวิวเทมเพลตเว็บไซต์นี้", source: "รีวิวเขียนโดยผู้เข้าชม หากพบข้อความเท็จหรือไม่เหมาะสม กรุณากดรายงาน" },
   fr: { first: "Soyez la première personne à donner un avis sur ce modèle de site.", source: "Les avis viennent des visiteurs. Si un avis est faux ou insultant, appuyez sur Signaler." },
 } as const;
 

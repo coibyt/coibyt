@@ -1,13 +1,14 @@
 import type { Country, Lang, Market } from "./index";
 
 export const COUNTRY_NAME: Record<Country, Record<Lang, string>> = {
-  FI: { fi: "Suomi", en: "Finland", vi: "Phần Lan", de: "Finnland", pl: "Finlandia", cs: "Finsko" },
-  VN: { fi: "Vietnam", en: "Vietnam", vi: "Việt Nam", de: "Vietnam", pl: "Wietnam", cs: "Vietnam" },
-  DE: { fi: "Saksa", en: "Germany", vi: "Đức", de: "Deutschland", pl: "Niemcy", cs: "Německo" },
-  PL: { fi: "Puola", en: "Poland", vi: "Ba Lan", de: "Polen", pl: "Polska", cs: "Polsko" },
-  CZ: { fi: "Tšekki", en: "Czech Republic", vi: "Cộng hòa Séc", de: "Tschechien", pl: "Czechy", cs: "Česko" },
-  GB: { fi: "Iso-Britannia", en: "United Kingdom", vi: "Vương quốc Anh", de: "Großbritannien", pl: "Wielka Brytania", cs: "Velká Británie" },
-  AU: { fi: "Australia", en: "Australia", vi: "Úc", de: "Australien", pl: "Australia", cs: "Austrálie" },
+  FI: { fi: "Suomi", en: "Finland", vi: "Phần Lan", de: "Finnland", pl: "Finlandia", cs: "Finsko", th: "ฟินแลนด์" },
+  VN: { fi: "Vietnam", en: "Vietnam", vi: "Việt Nam", de: "Vietnam", pl: "Wietnam", cs: "Vietnam", th: "เวียดนาม" },
+  DE: { fi: "Saksa", en: "Germany", vi: "Đức", de: "Deutschland", pl: "Niemcy", cs: "Německo", th: "เยอรมนี" },
+  PL: { fi: "Puola", en: "Poland", vi: "Ba Lan", de: "Polen", pl: "Polska", cs: "Polsko", th: "โปแลนด์" },
+  CZ: { fi: "Tšekki", en: "Czech Republic", vi: "Cộng hòa Séc", de: "Tschechien", pl: "Czechy", cs: "Česko", th: "สาธารณรัฐเช็ก" },
+  GB: { fi: "Iso-Britannia", en: "United Kingdom", vi: "Vương quốc Anh", de: "Großbritannien", pl: "Wielka Brytania", cs: "Velká Británie", th: "สหราชอาณาจักร" },
+  AU: { fi: "Australia", en: "Australia", vi: "Úc", de: "Australien", pl: "Australia", cs: "Austrálie", th: "ออสเตรเลีย" },
+  TH: { fi: "Thaimaa", en: "Thailand", vi: "Thái Lan", de: "Thailand", pl: "Tajlandia", cs: "Thajsko", th: "ประเทศไทย" },
 };
 
 // Which province, region or state each directory city belongs to, for the area

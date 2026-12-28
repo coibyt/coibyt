@@ -40,7 +40,7 @@ const middle = (sorted: number[], q = 0.5) => {
 };
 /** Whole euros, 1 000 dong: a middle value is not a price list, so no cents. */
 const round = (n: number, m: Market) => {
-  const step = m.currency === "VND" ? 1000 : m.currency === "CZK" ? 10 : 1;
+  const step = m.currency === "VND" ? 1000 : m.currency === "CZK" || m.currency === "THB" ? 10 : 1;
   return Math.round(n / step) * step;
 };
 
@@ -251,6 +251,26 @@ export function priceWords(m: Market, service: string, lang: Lang, p: CityPrices
           ["Jsou tyto ceny aktuální?", `Pocházejí ze stránek salonů a byly ověřeny mezi ${d.from} a ${d.to}. Mohly se změnit, proto se zeptejte v salonu.`],
         ],
       };
+    case "th":
+      return {
+        h1: `ราคา${s} ${city} ปี ${year}`,
+        title: `ราคา${s} ${city} ปี ${year} – ราคาของ ${n} ร้าน | VaraaAi`,
+        lead: `เราอ่านราคาที่ร้าน ${n} แห่งใน${city}ประกาศไว้เอง ราคาเริ่มต้นที่พบบ่อยคือ ${start}`,
+        cards: { start: "ราคาเริ่มต้นที่พบบ่อย", middle: "ราคาส่วนใหญ่", span: "ราคาเริ่มต้นต่ำสุดและสูงสุด", salons: "จำนวนร้านที่ประกาศราคา" },
+        sourceTitle: "ตัวเลขนี้มาจากไหน",
+        source: `ทุกราคามาจากเว็บไซต์หรือหน้าทางการของร้านเอง ตรวจสอบระหว่าง ${d.from} ถึง ${d.to} ราคาเริ่มต้นคือรายการที่ถูกที่สุดของแต่ละร้าน ราคาอาจเปลี่ยนแปลง กรุณาตรวจสอบกับร้านก่อนจอง VaraaAi ไม่ได้เป็นผู้กำหนดราคาเหล่านี้`,
+        areasTitle: "ราคาตามพื้นที่",
+        citiesTitle: "เทียบกับเมืองอื่น",
+        salonsTitle: "ราคาของแต่ละร้าน",
+        salonsNote: `แสดง ${shown} จาก ${n} ร้าน เรียงจากราคาถูกที่สุด`,
+        cols: { area: "พื้นที่", city: "เมือง", salons: "ร้าน", start: "ราคาเริ่มต้นที่พบบ่อย", salon: "ร้าน", published: "ราคาที่ประกาศ", cheapest: "รายการที่ถูกที่สุด" },
+        all: `ดูร้านทั้งหมด: ${s} ${city}`,
+        faq: [
+          [`${S}ใน${city} ราคาเท่าไร`, `จาก ${n} ร้านที่ประกาศราคา ราคาเริ่มต้นที่พบบ่อยคือ ${start} ราคาส่วนใหญ่อยู่ระหว่าง ${mid}`],
+          ["ราคาแต่ละร้านต่างกันมากไหม", `ราคาเริ่มต้นต่ำสุดคือ ${money(p.min)} และสูงสุดคือ ${money(p.max)} ราคาขึ้นอยู่กับเทคนิค ระยะเวลา และทำเลของร้าน`],
+          ["ราคาเหล่านี้เป็นปัจจุบันหรือไม่", `ราคามาจากหน้าของร้าน ตรวจสอบระหว่าง ${d.from} ถึง ${d.to} อาจเปลี่ยนแปลงได้ กรุณาสอบถามร้าน`],
+        ],
+      };
     default:
       return {
         h1: `Giá ${s} ở ${city} năm ${year}`,
@@ -278,7 +298,7 @@ export function priceWords(m: Market, service: string, lang: Lang, p: CityPrices
 export function priceLinkLabel(m: Market, service: string, lang: Lang) {
   const S = serviceName(m, service, lang);
   const city = placeName(m, m.city, lang);
-  return lang === "fi" ? `${S} ${city}: katso hintavertailu` : lang === "en" ? `${S} ${enIn(city)}: see the price comparison` : lang === "de" ? `${S} ${city}: zum Preisvergleich` : lang === "pl" ? `${S} ${city}: zobacz porównanie cen` : lang === "cs" ? `${S} ${city}: srovnání cen` : `Xem so sánh giá ${S.charAt(0).toLowerCase() + S.slice(1)} ở ${city}`;
+  return lang === "fi" ? `${S} ${city}: katso hintavertailu` : lang === "en" ? `${S} ${enIn(city)}: see the price comparison` : lang === "de" ? `${S} ${city}: zum Preisvergleich` : lang === "pl" ? `${S} ${city}: zobacz porównanie cen` : lang === "cs" ? `${S} ${city}: srovnání cen` : lang === "th" ? `${S} ${city}: เปรียบเทียบราคา` : `Xem so sánh giá ${S.charAt(0).toLowerCase() + S.slice(1)} ở ${city}`;
 }
 
 /** Which kind of salon a Wiki article is about; null for articles about running a salon. */
@@ -291,7 +311,7 @@ export function kindOfGuide(category: string, lesson: string): ServiceSlug | nul
   return null;
 }
 
-const GUIDE_COUNTRY: Record<Lang, ReturnType<typeof countryOf>> = { fi: "FI", vi: "VN", de: "DE", pl: "PL", cs: "CZ", en: "GB" };
+const GUIDE_COUNTRY: Record<Lang, ReturnType<typeof countryOf>> = { fi: "FI", vi: "VN", de: "DE", pl: "PL", cs: "CZ", en: "GB", th: "TH" };
 const GUIDE_WORDS: Record<Lang, { title: (service: string) => string; from: string; note: string }> = {
   vi: { title: (s) => `${s}: giá ở các thành phố`, from: "thường từ", note: "Tính từ bảng giá các tiệm tự công bố. Bấm vào thành phố để xem giá từng tiệm." },
   en: { title: (s) => `${s}: prices by city`, from: "usually from", note: "Worked out from the prices salons publish themselves. Pick a city to see each salon's prices." },
@@ -299,6 +319,7 @@ const GUIDE_WORDS: Record<Lang, { title: (service: string) => string; from: stri
   de: { title: (s) => `${s}: Preise nach Stadt`, from: "meist ab", note: "Berechnet aus den Preisen, die Salons selbst veröffentlichen. Wählen Sie eine Stadt, um die Preise der Salons zu sehen." },
   pl: { title: (s) => `${s}: ceny w miastach`, from: "zwykle od", note: "Obliczone na podstawie cen publikowanych przez salony. Wybierz miasto, aby zobaczyć ceny salonów." },
   cs: { title: (s) => `${s}: ceny podle měst`, from: "obvykle od", note: "Vypočteno z cen, které salony samy zveřejňují. Vyberte město a uvidíte ceny salonů." },
+  th: { title: (s) => `${s}: ราคาตามเมือง`, from: "มักเริ่มต้นที่", note: "คำนวณจากราคาที่ร้านประกาศเอง เลือกเมืองเพื่อดูราคาของแต่ละร้าน" },
 };
 
 /** Price pages to offer under a Wiki article: the reader's country, biggest cities first. */

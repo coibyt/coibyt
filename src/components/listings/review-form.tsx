@@ -5,7 +5,7 @@ import { ImagePlus, Loader2, Star, X } from "lucide-react";
 import { shrinkPhoto } from "@/lib/shrink-photo";
 import { MAX_REVIEW_PHOTOS, MAX_REVIEW_VIDEO, REVIEW_STICKERS, type ReviewSticker } from "@/lib/listings/review-stickers";
 
-type Lang = "vi" | "en" | "fi" | "de" | "pl" | "cs" | "fr";
+type Lang = "vi" | "en" | "fi" | "de" | "pl" | "cs" | "th" | "fr";
 
 const TEXT = {
   vi: {
@@ -218,6 +218,36 @@ const TEXT = {
       FAILED: "Odeslání se nezdařilo. Zkuste to znovu.",
     },
   },
+  th: {
+    rating: "ให้กี่ดาว",
+    stars: (n: number) => `${n} ดาว`,
+    nickname: "ชื่อเล่น",
+    email: "อีเมล",
+    emailHide: "ซ่อนอีเมลของฉัน",
+    emailShow: "แสดงอีเมลของฉัน",
+    review: "รีวิวของคุณ (ไม่บังคับ)",
+    comment: "ความคิดเห็นของคุณ",
+    icons: "เพิ่มอีโมจิ",
+    sticker: "เลือกสติกเกอร์ (ไม่บังคับ)",
+    media: "เพิ่มรูปภาพหรือวิดีโอ",
+    mediaHint: "รูปภาพไม่เกิน 3 รูป และวิดีโอ 1 ไฟล์ ไม่เกิน 50 MB",
+    photos: "เพิ่มรูปภาพ (ไม่เกิน 3 รูป)",
+    remove: "ลบ",
+    sendReview: "โพสต์รีวิว",
+    sendComment: "โพสต์ความคิดเห็น",
+    sending: "กำลังส่ง…",
+    errors: {
+      RATING: "กรุณาเลือกจำนวนดาว",
+      EMPTY: "กรุณาเขียนความคิดเห็น เลือกสติกเกอร์ หรือเพิ่มรูปภาพ",
+      MONTH: "อีเมลนี้รีวิวร้านนี้แล้วในเดือนนี้ คุณรีวิวได้อีกครั้งเดือนหน้า",
+      LINK: "ชื่อเล่นและข้อความต้องไม่มีลิงก์",
+      PHOTO: "ใช้รูปนี้ไม่ได้ กรุณาลองรูปอื่น",
+      VIDEO: "ใช้วิดีโอนี้ไม่ได้ ต้องเป็นไฟล์ MP4, MOV หรือ WebM ไม่เกิน 50 MB",
+      VIDEO_FULL: "ตอนนี้ยังรับวิดีโอเพิ่มไม่ได้ กรุณาส่งรีวิวโดยไม่มีวิดีโอ",
+      LATER: "คุณส่งหลายครั้งแล้ว กรุณาลองใหม่ในอีกหนึ่งชั่วโมง",
+      FAILED: "ส่งไม่สำเร็จ กรุณาลองอีกครั้ง",
+    },
+  },
 } as const;
 type ErrorCode = keyof (typeof TEXT)["vi"]["errors"];
 
@@ -264,6 +294,12 @@ const PHRASES = {
     bad: ["Výsledek mě nepřesvědčil", "Dlouhé čekání", "Málo vstřícné", "Ne dost čisté", "Trochu drahé", "Krátce vydrželo", "Málo rad", "Příliš silné"],
     goodTitle: "Co se vám líbilo?",
     badTitle: "Co by mohlo být lepší?",
+  },
+  th: {
+    good: ["ผลงานสวย", "พนักงานเป็นมิตร", "สะอาด", "ตรงเวลา", "ราคาเหมาะสม", "บรรยากาศดี", "ให้คำแนะนำดี", "มือเบา"],
+    bad: ["ผลงานยังไม่ถูกใจ", "รอนาน", "พนักงานไม่เป็นมิตร", "ไม่สะอาดพอ", "ราคาค่อนข้างสูง", "ไม่ทน", "ให้คำแนะนำน้อย", "มือหนัก"],
+    goodTitle: "คุณชอบอะไร",
+    badTitle: "ร้านควรปรับปรุงอะไร",
   },
 } as const;
 
@@ -319,7 +355,7 @@ const TEMPLATE_TEXT = {
   en: { rating: "How many stars for this template?", MONTH: "This email has already reviewed this template this month. You can review it again next month." },
   fi: { rating: "Montako tähteä annat pohjalle?", MONTH: "Tällä sähköpostilla on jo arvosteltu tämä pohja tässä kuussa. Voit arvostella sen uudelleen ensi kuussa." },
   de: { rating: "Wie viele Sterne für diese Vorlage?", MONTH: "Mit dieser E-Mail wurde die Vorlage diesen Monat schon bewertet. Nächsten Monat können Sie sie wieder bewerten." },
-  pl: { rating: "Ile gwiazdek dla tego szablonu?", MONTH: "Z tego adresu e-mail oceniono już ten szablon w tym miesiącu. Kolejną ocenę można dodać w następnym miesiącu." }, cs: { rating: "Kolik hvězdiček dáte této šabloně?", MONTH: "Z tohoto e-mailu už byla šablona tento měsíc hodnocena. Znovu ji můžete ohodnotit příští měsíc." },
+  pl: { rating: "Ile gwiazdek dla tego szablonu?", MONTH: "Z tego adresu e-mail oceniono już ten szablon w tym miesiącu. Kolejną ocenę można dodać w następnym miesiącu." }, cs: { rating: "Kolik hvězdiček dáte této šabloně?", MONTH: "Z tohoto e-mailu už byla šablona tento měsíc hodnocena. Znovu ji můžete ohodnotit příští měsíc." }, th: { rating: "ให้เทมเพลตนี้กี่ดาว", MONTH: "อีเมลนี้รีวิวเทมเพลตนี้แล้วในเดือนนี้ คุณรีวิวได้อีกครั้งเดือนหน้า" },
   fr: { rating: "Combien d’étoiles pour ce modèle ?", MONTH: "Cette adresse e-mail a déjà servi à donner un avis sur ce modèle ce mois-ci. Vous pourrez en donner un autre le mois prochain." },
 } as const;
 

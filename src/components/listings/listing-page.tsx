@@ -151,7 +151,7 @@ export async function listingMetadata(marketId: MarketId, params: ListingParams)
   if (!d) return {};
   const t = LISTING_STRINGS[d.lang];
   const h1 = pageHeading(m, d.service, d.place, d.lang);
-  const title = d.lang === "fi" ? `${h1} – vertaa hintoja ja varaa aika | VaraaAi` : d.lang === "en" ? `${h1} – compare prices & book | VaraaAi` : d.lang === "de" ? `${h1} – Preise vergleichen & buchen | VaraaAi` : d.lang === "pl" ? `${h1} – porównaj ceny i umów wizytę | VaraaAi` : d.lang === "cs" ? `${h1} – srovnejte ceny a objednejte se | VaraaAi` : `${h1} – so sánh giá & đặt lịch | VaraaAi`;
+  const title = d.lang === "fi" ? `${h1} – vertaa hintoja ja varaa aika | VaraaAi` : d.lang === "en" ? `${h1} – compare prices & book | VaraaAi` : d.lang === "de" ? `${h1} – Preise vergleichen & buchen | VaraaAi` : d.lang === "pl" ? `${h1} – porównaj ceny i umów wizytę | VaraaAi` : d.lang === "cs" ? `${h1} – srovnejte ceny a objednejte se | VaraaAi` : d.lang === "th" ? `${h1} – เทียบราคาและจองคิว | VaraaAi` : `${h1} – so sánh giá & đặt lịch | VaraaAi`;
   const description = metaDescription(
     `${introOf(m, d.service, d.place, d.lang, d.total).lead}${d.range ? ` ${t.priceRange(d.range.lo, d.range.hi)}.` : ""}`,
   );
@@ -328,7 +328,7 @@ function OtherSalonCard({ l, m, service, lang, rating, claimed }: { l: Listing; 
 }
 
 /** Salons of a city outside its named areas. */
-const OTHER_AREAS = { fi: "Muut alueet", en: "Other areas", vi: "Khu vực khác", de: "Weitere Stadtteile", pl: "Inne dzielnice", cs: "Další čtvrti" } as const;
+const OTHER_AREAS = { fi: "Muut alueet", en: "Other areas", vi: "Khu vực khác", de: "Weitere Stadtteile", pl: "Inne dzielnice", cs: "Další čtvrti", th: "พื้นที่อื่น" } as const;
 /** Cards shown in full per area; the rest of a long list is name and address only. */
 const FULL_CARDS = 25;
 /** Full cards on one page in all. Google reads only the first 2 MB of a page, and a long page is
@@ -356,7 +356,9 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
   const filled = m.areas.filter((a) => listingsFor(m, service, a).length + varaaaiSlugsFor(m, a).length > 0);
   const otherPlaces = isCity ? filled : [m.city, ...filled.filter((a) => a !== place)];
   const groups = isCity ? [...m.areas, m.city].map((a) => ({ area: a, items: others.filter((o) => o.area === a) })) : [{ area: place, items: others }];
-  const fullCards = Math.min(FULL_CARDS, Math.max(3, Math.floor(PAGE_CARDS / Math.max(1, groups.filter((g) => g.items.length > 0).length))));
+  const shown = groups.filter((g) => g.items.length > 0).length;
+  // Bangkok has some fifty districts: one full card each there, or the page passes 3 MB.
+  const fullCards = Math.min(FULL_CARDS, Math.max(shown > 40 ? 1 : 3, Math.floor(PAGE_CARDS / Math.max(1, shown))));
   const path = (s: string, pl: string) => pagePath(m, s, pl);
   const guides = relatedGuides(kindOf(m, service), p.locale);
 

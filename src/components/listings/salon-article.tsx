@@ -6,12 +6,18 @@ import type { ArticleFaq, ArticleSection } from "@/lib/listings/article";
 
 function inline(text: string): ReactNode[] {
   const out: ReactNode[] = [];
-  const re = /\*\*([^*]+)\*\*|\[([^\]]+)\]\((\/[^)\s]*)\)/g;
+  const re = /\*\*([^*]+)\*\*|\[([^\]]+)\]\((\/[^)\s]*|https:\/\/www\.google\.com\/maps\/[^)\s]*)\)/g;
   let last = 0;
   let k = 0;
   for (let m = re.exec(text); m; m = re.exec(text)) {
     if (m.index > last) out.push(text.slice(last, m.index));
     if (m[1]) out.push(<strong key={k++} className="font-semibold text-ink-900">{m[1]}</strong>);
+    else if (m[3].startsWith("https:"))
+      out.push(
+        <a key={k++} href={m[3]} target="_blank" rel="noopener noreferrer" className="font-medium text-primary-700 underline decoration-[#e8d3a6] decoration-2 underline-offset-4 hover:text-primary-800">
+          {m[2]}
+        </a>,
+      );
     else
       out.push(
         <Link key={k++} href={m[3]} className="font-medium text-primary-700 underline decoration-[#e8d3a6] decoration-2 underline-offset-4 hover:text-primary-800">

@@ -86,7 +86,7 @@ export default async function HomePage({
       url: SITE,
       logo: `${SITE}/icons/icon-512.png`,
       description: t("heroSubtitle"),
-      areaServed: ["FI", "VN", "DE", "PL", "CZ", "GB", "AU"],
+      areaServed: ["FI", "VN", "DE", "PL", "CZ", "GB", "AU", "TH"],
       knowsLanguage: ["fi", "en", "vi"],
     },
     {

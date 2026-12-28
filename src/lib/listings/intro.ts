@@ -60,49 +60,49 @@ const WORDS: Record<ServiceSlug, Record<Lang, [string, string]>> = {
     en: ["Book eyelash extensions", "Classic, hybrid or volume lashes, or a refill?"],
     vi: ["tiệm nối mi", "Cần nối mi classic, hybrid, volume hay dặm mi?"],
     de: ["Wimpernverlängerung", "1:1-Technik, Hybrid, Volumenwimpern oder Auffüllen?"],
-    pl: ["Przedłużanie rzęs", "Metoda 1:1, rzęsy objętościowe, hybrydowe czy uzupełnienie?"], cs: ["Prodloužení řas", "Řasa na řasu, objemové řasy, hybridní set nebo doplnění?"],
+    pl: ["Przedłużanie rzęs", "Metoda 1:1, rzęsy objętościowe, hybrydowe czy uzupełnienie?"], cs: ["Prodloužení řas", "Řasa na řasu, objemové řasy, hybridní set nebo doplnění?"], th: ["ต่อขนตา", "แบบคลาสสิก ไฮบริด วอลลุ่ม หรือเติมขนตา"],
   },
   geelikynnet: {
     fi: ["Varaa geelikynnet", "Geelilakkaus, rakennekynnet vai kynsihuolto?"],
     en: ["Book gel nails", "Gel polish, nail extensions or a manicure?"],
     vi: ["tiệm nail", "Cần sơn gel, đắp móng hay chăm sóc móng?"],
     de: ["Nagelstudio", "Maniküre, Shellac, Gelnägel oder Auffüllen?"],
-    pl: ["Paznokcie", "Manicure hybrydowy, przedłużanie żelem, pedicure czy uzupełnienie?"], cs: ["Manikúra", "Gel lak, gelové nehty, P-Shine nebo pedikúra?"],
+    pl: ["Paznokcie", "Manicure hybrydowy, przedłużanie żelem, pedicure czy uzupełnienie?"], cs: ["Manikúra", "Gel lak, gelové nehty, P-Shine nebo pedikúra?"], th: ["ร้านทำเล็บ", "ทาสีเจล ต่อเล็บ เพ้นท์เล็บ หรือทำเล็บเท้า"],
   },
   hieronta: {
     fi: ["Varaa hieronta", "Klassinen hieronta, urheiluhieronta vai rentouttava hieronta?"],
     en: ["Book a massage", "Classic, sports or relaxing massage?"],
     vi: ["tiệm massage", "Cần massage thư giãn, massage body hay massage thể thao?"],
     de: ["Massage", "Klassische Massage, Sportmassage oder Entspannungsmassage?"],
-    pl: ["Masaż", "Masaż klasyczny, relaksacyjny, sportowy czy tajski?"], cs: ["Masáže", "Klasická, relaxační, sportovní nebo thajská masáž?"],
+    pl: ["Masaż", "Masaż klasyczny, relaksacyjny, sportowy czy tajski?"], cs: ["Masáže", "Klasická, relaxační, sportovní nebo thajská masáž?"], th: ["นวด", "นวดแผนไทย นวดน้ำมัน หรือนวดผ่อนคลาย"],
   },
   kasvohoidot: {
     fi: ["Varaa kasvohoito", "Syväpuhdistus, kosteuttava hoito vai anti-age-hoito?"],
     en: ["Book a facial", "Deep cleansing, a hydrating facial or anti-ageing care?"],
     vi: ["spa chăm sóc da mặt", "Cần làm sạch sâu, cấp ẩm hay chăm sóc da mụn?"],
     de: ["Kosmetikstudio", "Ausreinigung, Feuchtigkeitspflege oder Anti-Aging-Behandlung?"],
-    pl: ["Salon kosmetyczny", "Oczyszczanie twarzy, nawilżanie czy zabieg przeciwstarzeniowy?"], cs: ["Kosmetika", "Čištění pleti, hydratace nebo omlazující ošetření?"],
+    pl: ["Salon kosmetyczny", "Oczyszczanie twarzy, nawilżanie czy zabieg przeciwstarzeniowy?"], cs: ["Kosmetika", "Čištění pleti, hydratace nebo omlazující ošetření?"], th: ["ทรีตเมนต์ผิวหน้า", "ทำความสะอาดผิว เติมความชุ่มชื้น หรือดูแลผิวลดริ้วรอย"],
   },
   kampaamo: {
     fi: ["Varaa aika kampaamoon", "Hiustenleikkuu, hiusten värjäys, raidat vai balayage?"],
     en: ["Book a hair appointment", "Haircut, hair colour, highlights or balayage?"],
     vi: ["salon tóc", "Cần cắt, nhuộm, uốn hay tạo kiểu tóc?"],
     de: ["Friseur", "Haarschnitt, Farbe, Strähnen oder Balayage?"],
-    pl: ["Fryzjer", "Strzyżenie, koloryzacja, pasemka czy balayage?"], cs: ["Kadeřnictví", "Střih, barvení, melír nebo balayage?"],
+    pl: ["Fryzjer", "Strzyżenie, koloryzacja, pasemka czy balayage?"], cs: ["Kadeřnictví", "Střih, barvení, melír nebo balayage?"], th: ["ร้านทำผม", "ตัดผม ทำสี ไฮไลต์ หรือบาลายาจ"],
   },
   parturi: {
     fi: ["Varaa aika parturiin", "Miesten hiustenleikkuu, fade vai parran muotoilu?"],
     en: ["Book a barber appointment", "Men's haircut, fade or beard trim?"],
     vi: ["tiệm cắt tóc nam", "Cần cắt tóc nam, fade hay tỉa râu?"],
     de: ["Barbershop", "Herrenhaarschnitt, Fade oder Bartpflege?"],
-    pl: ["Barber shop", "Strzyżenie męskie, fade czy broda?"], cs: ["Barber shop", "Pánský střih, fade nebo úprava vousů?"],
+    pl: ["Barber shop", "Strzyżenie męskie, fade czy broda?"], cs: ["Barber shop", "Pánský střih, fade nebo úprava vousů?"], th: ["บาร์เบอร์", "ตัดผมชาย เฟด หรือโกนหนวด"],
   },
   meikkaus: {
     fi: ["Varaa meikkaus", "Juhlameikki, häämeikki vai koemeikki?"],
     en: ["Book a make-up artist", "Party make-up, bridal make-up or a trial?"],
     vi: ["nơi trang điểm", "Cần trang điểm dự tiệc, cô dâu hay trang điểm thử?"],
     de: ["Make-up-Artist", "Abend-Make-up, Braut-Make-up oder Probetermin?"],
-    pl: ["Makijaż", "Makijaż wieczorowy, ślubny czy próbny?"], cs: ["Líčení", "Večerní, svatební nebo zkušební líčení?"],
+    pl: ["Makijaż", "Makijaż wieczorowy, ślubny czy próbny?"], cs: ["Líčení", "Večerní, svatební nebo zkušební líčení?"], th: ["แต่งหน้า", "แต่งหน้าไปงาน แต่งหน้าเจ้าสาว หรือลองแต่งก่อน"],
   },
 };
 
@@ -152,6 +152,11 @@ export function listingIntro(x: { kind: ServiceSlug; lang: Lang; place: string; 
     return {
       lead: `${what} ${csWhere(x.place, x.fullName)}. Srovnejte ceny a polohu ${n ? `${n} ` : ""}salonů a objednejte se na čas, který vám vyhovuje.`,
       more: `${kinds} Služby a ceny najdete na stránce salonu.`,
+    };
+  if (x.lang === "th")
+    return {
+      lead: `${what} ${x.fullName}: เปรียบเทียบที่ตั้งและราคาของ${n ? ` ${n} ร้าน` : "ร้าน"} แล้วเลือกเวลาที่สะดวกสำหรับคุณ`,
+      more: `${kinds} ดูบริการและช่องทางติดต่อได้ในหน้าของแต่ละร้าน`,
     };
   return {
     lead: `Tìm ${what} ở ${x.fullName}? So sánh giá và vị trí của ${n ? `${n} tiệm` : "các tiệm"}, rồi đặt lịch giờ bạn muốn.`,

@@ -31,7 +31,7 @@ function searchHref(params: { category?: string | null; city?: string | null; co
 }
 
 /** Where a visitor most likely is when their country can't be told. */
-const LANGUAGE_COUNTRY: Record<string, string> = { vi: "VN", fi: "FI", de: "DE", pl: "PL", cs: "CZ" };
+const LANGUAGE_COUNTRY: Record<string, string> = { vi: "VN", fi: "FI", de: "DE", pl: "PL", cs: "CZ", th: "TH" };
 
 /** Which country's salons to show: one the visitor picked (?country=), else
  * the country they're in. Null — show every country — when that country has

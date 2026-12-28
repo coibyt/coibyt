@@ -84,6 +84,20 @@ const STRINGS = {
     find: "Najít salon",
     remove: "Odebrat",
   },
+  th: {
+    like: "ถูกใจ",
+    liked: "ถูกใจแล้ว",
+    share: "แชร์",
+    copied: "คัดลอกลิงก์แล้ว",
+    save: "บันทึก",
+    saved: "บันทึกแล้ว",
+    seeSaved: "ดูร้านที่บันทึกไว้",
+    title: "ร้านที่บันทึกไว้",
+    hint: "รายการนี้เก็บไว้ในอุปกรณ์ที่คุณใช้อยู่",
+    empty: "คุณยังไม่ได้บันทึกร้านใด เปิดหน้าของร้านแล้วแตะ “บันทึก”",
+    find: "ค้นหาร้าน",
+    remove: "ลบ",
+  },
 };
 
 /** The directory exists in these languages; the rest of the site's languages read English. */

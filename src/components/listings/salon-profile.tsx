@@ -70,7 +70,7 @@ const APPROX = {
   en: { street: "Approximate: the pin shows the street. See the address for the number.", area: "This salon isn't on the map yet. See the address." },
   fi: { street: "Likimääräinen sijainti kadulla. Tarkista numero osoitteesta.", area: "Salonki ei ole vielä kartalla. Katso osoite." },
   de: { street: "Ungefähre Lage: Die Nadel zeigt die Straße. Die Hausnummer steht in der Adresse.", area: "Dieser Salon ist noch nicht auf der Karte. Bitte beachten Sie die Adresse." },
-  pl: { street: "Położenie przybliżone: pinezka wskazuje ulicę. Numer znajdziesz w adresie.", area: "Tego salonu nie ma jeszcze na mapie. Sprawdź adres." }, cs: { street: "Přibližná poloha: špendlík ukazuje ulici. Číslo domu najdete v adrese.", area: "Tento salon ještě není na mapě. Podívejte se na adresu." },
+  pl: { street: "Położenie przybliżone: pinezka wskazuje ulicę. Numer znajdziesz w adresie.", area: "Tego salonu nie ma jeszcze na mapie. Sprawdź adres." }, cs: { street: "Přibližná poloha: špendlík ukazuje ulici. Číslo domu najdete v adrese.", area: "Tento salon ještě není na mapě. Podívejte se na adresu." }, th: { street: "ตำแหน่งโดยประมาณ: หมุดชี้ที่ถนน ดูเลขที่ร้านได้ในที่อยู่", area: "ร้านนี้ยังไม่มีบนแผนที่ กรุณาดูที่อยู่" },
 } as const;
 
 export type ProfileParams = Promise<{ locale: string; id: string }>;
@@ -81,7 +81,7 @@ const CHANGE: Record<Lang, string> = {
   en: "Ask us to change or remove this information",
   fi: "Pyydä muuttamaan tai poistamaan nämä tiedot",
   de: "Angaben ändern oder löschen lassen",
-  pl: "Poproś o zmianę lub usunięcie tych danych", cs: "Požádat o změnu nebo smazání údajů",
+  pl: "Poproś o zmianę lub usunięcie tych danych", cs: "Požádat o změnu nebo smazání údajů", th: "ขอแก้ไขหรือลบข้อมูลของร้าน",
 };
 
 function load(marketId: MarketId, p: { locale: string; id: string }) {
@@ -99,7 +99,7 @@ export async function profileMetadata(marketId: MarketId, params: ProfileParams)
   const title = PROFILE_STRINGS[lang].title(l.name);
   const services = l.services.map((s) => serviceName(m, s, lang)).join(", ");
   const amounts = l.prices.map((x) => x.amount);
-  const from = amounts.length ? ` ${lang === "fi" ? "Alk." : lang === "en" ? "From" : lang === "de" ? "Ab" : lang === "pl" ? "Od" : lang === "cs" ? "Od" : "Từ"} ${fmtMoney(Math.min(...amounts), m.currency, lang)}.` : "";
+  const from = amounts.length ? ` ${lang === "fi" ? "Alk." : lang === "en" ? "From" : lang === "de" ? "Ab" : lang === "pl" ? "Od" : lang === "cs" ? "Od" : lang === "th" ? "เริ่มต้น" : "Từ"} ${fmtMoney(Math.min(...amounts), m.currency, lang)}.` : "";
   const description = metaDescription(`${l.name}, ${l.address}. ${services}.${from}`);
   const path = profilePath(m, l.id);
   // Once the owner has linked their VaraaAi salon, /b/… is this salon's page for Google.
@@ -119,7 +119,7 @@ const OPEN_DATA = {
   en: "This salon doesn't take bookings through VaraaAi yet. The details come from Overture Maps open data.",
   fi: "Tämä salonki ei vielä ota varauksia VaraaAin kautta. Tiedot ovat avoimesta Overture Maps -aineistosta.",
   de: "Dieser Salon nimmt noch keine Buchungen über VaraaAi an. Die Angaben stammen aus den offenen Daten von Overture Maps.",
-  pl: "Ten salon nie przyjmuje jeszcze rezerwacji przez VaraaAi. Dane pochodzą z otwartego zbioru Overture Maps.", cs: "Salon zatím nepřijímá rezervace přes VaraaAi. Údaje pocházejí z otevřených dat Overture Maps.",
+  pl: "Ten salon nie przyjmuje jeszcze rezerwacji przez VaraaAi. Dane pochodzą z otwartego zbioru Overture Maps.", cs: "Salon zatím nepřijímá rezervace přes VaraaAi. Údaje pocházejí z otevřených dat Overture Maps.", th: "ร้านนี้ยังไม่รับจองผ่าน VaraaAi ข้อมูลมาจากข้อมูลเปิดของ Overture Maps",
 } as const;
 
 const PHONE_OR_FACEBOOK = {
@@ -127,7 +127,7 @@ const PHONE_OR_FACEBOOK = {
   en: "The salon has no online booking. Call it or message it on Facebook.",
   fi: "Salongilla ei ole verkkovarausta. Soita tai lähetä viesti Facebookissa.",
   de: "Der Salon hat keine Online-Buchung. Rufen Sie an oder schreiben Sie ihm auf Facebook.",
-  pl: "Salon nie ma rezerwacji online. Zadzwoń lub napisz do niego na Facebooku.", cs: "Salon nemá online rezervaci. Zavolejte nebo mu napište na Facebooku.",
+  pl: "Salon nie ma rezerwacji online. Zadzwoń lub napisz do niego na Facebooku.", cs: "Salon nemá online rezervaci. Zavolejte nebo mu napište na Facebooku.", th: "ร้านยังไม่มีระบบจองออนไลน์ กรุณาโทรหรือส่งข้อความถึงร้านทาง Facebook",
 } as const;
 
 // For a salon whose only page is on Facebook.
@@ -136,7 +136,7 @@ const FACEBOOK_ONLY = {
   en: "The salon has no online booking. Message it on Facebook.",
   fi: "Salongilla ei ole verkkovarausta. Lähetä salongille viesti Facebookissa.",
   de: "Der Salon hat keine Online-Buchung. Schreiben Sie ihm auf Facebook.",
-  pl: "Salon nie ma rezerwacji online. Napisz do niego na Facebooku.", cs: "Salon nemá online rezervaci. Napište mu na Facebooku.",
+  pl: "Salon nie ma rezerwacji online. Napisz do niego na Facebooku.", cs: "Salon nemá online rezervaci. Napište mu na Facebooku.", th: "ร้านยังไม่มีระบบจองออนไลน์ กรุณาส่งข้อความถึงร้านทาง Facebook",
 } as const;
 
 const SEE_WEBSITE = {
@@ -144,7 +144,7 @@ const SEE_WEBSITE = {
   en: "See how to book on the salon's website, or contact the salon directly.",
   fi: "Katso varausohjeet salongin verkkosivuilta tai ota yhteyttä suoraan salonkiin.",
   de: "Wie Sie buchen, steht auf der Website des Salons. Oder wenden Sie sich direkt an den Salon.",
-  pl: "Jak umówić wizytę, sprawdzisz na stronie salonu. Możesz też skontaktować się z nim bezpośrednio.", cs: "Jak se objednat, najdete na webu salonu. Můžete se na něj obrátit i přímo.",
+  pl: "Jak umówić wizytę, sprawdzisz na stronie salonu. Możesz też skontaktować się z nim bezpośrednio.", cs: "Jak se objednat, najdete na webu salonu. Můžete se na něj obrátit i přímo.", th: "ดูวิธีจองได้ที่เว็บไซต์ของร้าน หรือติดต่อร้านโดยตรง",
 } as const;
 
 export async function SalonProfile({ marketId, params }: { marketId: MarketId; params: ProfileParams }) {
