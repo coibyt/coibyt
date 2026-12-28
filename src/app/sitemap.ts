@@ -1,4 +1,3 @@
-import { claimedListings } from "@/lib/claims/public";
 import { liveWhere } from "@/lib/market/server";
 import { FORMS_PAGES } from "@/lib/toolkit/forms";
 import { TOOLKIT_PAGES, toolkitLang } from "@/lib/toolkit/paths";
@@ -19,26 +18,12 @@ import { videoSitemap } from "@/lib/video/feeds";
 import { wikiAreaSitemap, wikiSitemap } from "@/lib/wiki/sitemap";
 import { listLibraryWebsites } from "@/lib/website-library";
 import { INDUSTRIES } from "@/lib/template-seo";
-import { MARKETS, OWN_LANGUAGE, countryOf, directoryTwin, listingsFor, pagePath, places, profilePath, serviceSlugs, varaaaiSlugsFor, type Market } from "@/lib/listings";
+import { MARKETS, directoryTwin, listingsFor, pagePath, places, serviceSlugs, varaaaiSlugsFor } from "@/lib/listings";
+import { baseEntry, directoryEntries, latestCheck, type Entry, type Freq } from "@/lib/listings/sitemap";
 
 // Built from the database on every request, so a new salon, product or
 // fanpage post is in the sitemap the moment it goes live — no rebuild.
 export const dynamic = "force-dynamic";
-
-type Entry = MetadataRoute.Sitemap[number];
-type Freq = Entry["changeFrequency"];
-
-/** The newest "checked on" date of a directory page's salons (code changes
- * like the map are not tracked here). */
-// The day the directory pages last changed for every salon at once (20.12.2026:
-// photos on the cards, an introduction and FAQ on each salon's page). Move it
-// when the pages change again, so Google sees they are newer than the data.
-const DIRECTORY_PAGES_AT = "2026-12-20";
-
-function latestCheck(dates: string[]) {
-  const d = [...dates, DIRECTORY_PAGES_AT].sort().at(-1);
-  return d ? new Date(`${d}T12:00:00Z`) : undefined;
-}
 
 function latest(...dates: (Date | null | undefined)[]) {
   const t = Math.max(0, ...dates.map((d) => d?.getTime() ?? 0));
@@ -50,40 +35,6 @@ function latest(...dates: (Date | null | undefined)[]) {
 function entry(path: string, priority: number, changeFrequency: Freq, lastModified?: Date, images?: (string | null)[]): Entry[] {
   const e = baseEntry(path, priority, changeFrequency, lastModified, images);
   return SEO_LOCALES.map((l) => ({ ...e, url: localizedUrl(l, path).replace(/&/g, "&amp;") }));
-}
-
-function baseEntry(path: string, priority: number, changeFrequency: Freq, lastModified?: Date, images?: (string | null)[]): Entry {
-  // Next writes these into the XML verbatim, so a bare "&" between query
-  // params would make the whole sitemap invalid XML.
-  const url = (locale: string) => localizedUrl(locale, path).replace(/&/g, "&amp;");
-  const imgs = (images ?? []).map(absoluteUrl).filter((u): u is string => !!u).slice(0, 20);
-  return {
-    url: url("vi"),
-    ...(lastModified ? { lastModified } : {}),
-    changeFrequency,
-    priority,
-    alternates: { languages: Object.fromEntries(SEO_LOCALES.map((l) => [l, url(l)])) },
-    ...(imgs.length ? { images: imgs } : {}),
-  };
-}
-
-/** A directory page. A city's list is listed in the country's own language, English and Vietnamese. A single salon's page
- * only in the country's own language: thousands of short translations would crowd out the pages people search for
- * (the other languages still work and are linked as hreflang alternates). */
-function directoryEntries(m: Market, path: string, priority: number, freq: Freq, at?: Date, ownOnly = false): Entry[] {
-  const e = baseEntry(path, priority, freq, at);
-  const country = countryOf(m);
-  const extra = OWN_LANGUAGE[country];
-  const own = extra ?? (country === "FI" ? "fi" : country === "GB" || country === "AU" ? "en" : "vi");
-  const alternates = extra
-    ? { languages: { ...e.alternates?.languages, [extra]: localizedUrl(extra, path) } }
-    : country === "GB"
-      ? { languages: { ...e.alternates?.languages, "en-GB": localizedUrl("en", path) } }
-      : country === "AU"
-        ? { languages: { ...e.alternates?.languages, "en-AU": localizedUrl("en", path) } }
-        : e.alternates;
-  const locales = ownOnly ? [own] : [...new Set([own, "en", "vi"])];
-  return locales.map((l) => ({ ...e, url: localizedUrl(l, path), alternates }));
 }
 
 /** Template detail pages, each in the language its demo is written in, and
@@ -210,8 +161,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const byCategory = new Map<string, Date | undefined>();
   const categorySalons = new Map<string, number>();
   const salonEntries: Entry[] = [];
-  // Directory salons whose owner linked a VaraaAi salon: /b/… is listed for them instead.
-  const { linked } = await claimedListings();
   let newest: Date | undefined;
 
   for (const b of businesses) {
@@ -322,8 +271,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ),
     // What a service costs in a city (/prices/…): only cities where enough salons publish prices.
     ...pricePages().flatMap(({ m, service, prices }) => directoryEntries(m, pricePath(m, service), 0.7, "monthly", new Date(`${prices.checkedTo}T12:00:00Z`))),
-    // One page per directory salon (/salonki/…, /tiem/…).
-    ...Object.values(MARKETS).flatMap((m) => m.listings.filter((l) => !linked.has(l.id)).flatMap((l) => directoryEntries(m, profilePath(m, l.id), 0.5, "monthly", latestCheck([l.checkedAt]), true))),
+    // One page per directory salon: /sitemaps/salons/<country>.xml (lib/listings/sitemap.ts), so that no file passes 50,000 addresses.
     ...(await restaurantEntries()),
     ...(await groceryEntries()),
     ...(await fleaEntries()),

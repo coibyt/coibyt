@@ -361,6 +361,8 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
   const shown = groups.filter((g) => g.items.length > 0).length;
   // Bangkok has some fifty districts: one full card each there, or the page passes 3 MB.
   const fullCards = Math.min(FULL_CARDS, Math.max(shown > 40 ? 1 : 3, Math.floor(PAGE_CARDS / Math.max(1, shown))));
+  // Over 800 salons in one city: the short rows continue on the district's own page.
+  const rows = others.length > 800 ? 8 : Infinity;
   const path = (s: string, pl: string) => pagePath(m, s, pl);
   const guides = relatedGuides(kindOf(m, service), p.locale);
 
@@ -521,7 +523,7 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
                 </ul>
                 {g.items.length > fullCards && (
                   <ul className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
-                    {g.items.slice(fullCards).map((l) => (
+                    {g.items.slice(fullCards, g.area === m.city ? undefined : fullCards + rows).map((l) => (
                       <li key={l.id}>
                         <Link href={profilePath(m, l.id)} className="block rounded-2xl border border-ink-100 bg-white px-4 py-3 hover:border-primary-200">
                           <span className="block truncate font-semibold text-ink-900">{l.name}</span>
@@ -532,6 +534,11 @@ export async function ListingPage({ marketId, params }: { marketId: MarketId; pa
                       </li>
                     ))}
                   </ul>
+                )}
+                {g.area !== m.city && g.items.length > fullCards + rows && (
+                  <Link href={path(service, g.area)} className="mt-3 inline-block text-sm font-semibold text-primary-700 hover:underline">
+                    {placeName(m, g.area, lang)} · {t.areaCount(g.items.length)} →
+                  </Link>
                 )}
               </div>
             ),

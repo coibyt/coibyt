@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { shopSitemaps } from "@/lib/groceries/sitemap";
 import { IMPORT_SITEMAP } from "@/lib/imports/sitemap";
+import { salonSitemaps } from "@/lib/listings/sitemap";
 import { regionSitemaps } from "@/lib/restaurants/sitemap";
 
 const SITE = process.env.NEXT_PUBLIC_SITE_URL ?? "https://varaaai.com";
@@ -34,6 +35,6 @@ export default async function robots(): Promise<MetadataRoute.Robots> {
       // A named group replaces "*" for that crawler, so the private areas are repeated.
       { userAgent: AI_CRAWLERS, allow: "/", disallow },
     ],
-    sitemap: [`${SITE}/sitemap.xml`, ...regionSitemaps(), ...(await shopSitemaps()), IMPORT_SITEMAP],
+    sitemap: [`${SITE}/sitemap.xml`, ...salonSitemaps(), ...regionSitemaps(), ...(await shopSitemaps()), IMPORT_SITEMAP],
   };
 }

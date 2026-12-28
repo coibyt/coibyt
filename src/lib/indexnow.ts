@@ -3,6 +3,7 @@
 // take part; it reads the sitemap. The key is public by design: the engines
 // fetch /<key>.txt (public/) to check that the sender owns the site.
 import sitemap from "@/app/sitemap";
+import { salonPageEntries } from "@/lib/listings/sitemap";
 import { prisma } from "@/lib/prisma";
 import { REGION_LIST } from "@/lib/restaurants/regions";
 import { regionSitemapXml } from "@/lib/restaurants/sitemap";
@@ -54,7 +55,7 @@ export async function submitChangedPages(now = new Date()) {
   // Saved before the work, so a slow or failing run is not repeated every few minutes.
   const value = now.toISOString();
   await prisma.platformSetting.upsert({ where: { key: SETTING }, update: { value }, create: { key: SETTING, value } });
-  const urls = (await sitemap())
+  const urls = [...(await sitemap()), ...(await salonPageEntries())]
     .filter((e) => e.lastModified && new Date(e.lastModified).getTime() > since.getTime() && e.url.startsWith(`https://${HOST}/`))
     .map((e) => e.url)
     .concat(await changedRegionPages(since));
