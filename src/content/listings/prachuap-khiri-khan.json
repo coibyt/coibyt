@@ -1,0 +1,83 @@
+[
+  {
+    "id": "aura-nail-spa-prachuap-khiri-khan",
+    "name": "Aura Nail & Spa",
+    "area": "prachuap-khiri-khan",
+    "address": "5/54 Phet Kasem Rd, ประจวบคีรีขันธ์ 77120",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 94 663 5526",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106864321966418"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 12.387886,
+    "lng": 99.903061,
+    "facebook": "https://www.facebook.com/106864321966418",
+    "openData": true,
+    "offers": [
+      "spa"
+    ]
+  },
+  {
+    "id": "jib-massage-nail-prachuap-khiri-khan",
+    "name": "Jib Massage & Nail",
+    "area": "prachuap-khiri-khan",
+    "address": "Beach Road, ประจวบคีรีขันธ์ 77120",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 81 006 9167",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1480867182154084"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 12.248338,
+    "lng": 99.980034,
+    "facebook": "https://www.facebook.com/1480867182154084",
+    "openData": true,
+    "offers": [
+      "nails",
+      "massage"
+    ]
+  },
+  {
+    "id": "nail-salon-prachuap-khiri-khan-68e341",
+    "name": "กาญจน์บ้านเล็บ",
+    "area": "prachuap-khiri-khan",
+    "address": "125 ม.6, ประจวบคีรีขันธ์ 77230",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 82 294 1470",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112863591466800"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 11.221231,
+    "lng": 99.387733,
+    "facebook": "https://www.facebook.com/112863591466800",
+    "openData": true,
+    "offers": [
+      "gel",
+      "lashes",
+      "brows"
+    ]
+  }
+]

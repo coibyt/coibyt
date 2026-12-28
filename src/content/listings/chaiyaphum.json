@@ -1,0 +1,109 @@
+[
+  {
+    "id": "good-day-salon-and-nail-chaiyaphum",
+    "name": "Good Day Salon and Nail",
+    "area": "chaiyaphum",
+    "address": "417 4 ถ.บ.ไทยเจริญ ม.13, ชัยภูมิ 36210",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 65 530 7022",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/577558576273666"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 16.07803,
+    "lng": 101.806953,
+    "facebook": "https://www.facebook.com/577558576273666",
+    "openData": true,
+    "offers": [
+      "nails",
+      "lashes",
+      "brows",
+      "hair"
+    ]
+  },
+  {
+    "id": "may-nail-chaiyaphum",
+    "name": "May Nail",
+    "area": "chaiyaphum",
+    "address": "245/3 Ratchaphruek, ชัยภูมิ 36000",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 89 424 9078",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112453543503080"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 15.800735,
+    "lng": 102.024155,
+    "facebook": "https://www.facebook.com/112453543503080",
+    "openData": true,
+    "offers": [
+      "nails"
+    ]
+  },
+  {
+    "id": "p-k-nail-family-chaiyaphum",
+    "name": "P.K.nail family",
+    "area": "chaiyaphum",
+    "address": "ภูเขียว, ประเทศไทย, ชัยภูมิ 36110",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 99 517 6426",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100678388235733"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 16.369701,
+    "lng": 102.12384,
+    "facebook": "https://www.facebook.com/100678388235733",
+    "openData": true,
+    "offers": [
+      "nails"
+    ]
+  },
+  {
+    "id": "say-leb-nail-and-spa-chaiyaphum",
+    "name": "Say Leb Nail and Spa",
+    "area": "chaiyaphum",
+    "address": "379/269-270 ถนนโนนม่วง,ตำบล ในเมือง Non Muang Rd, ชัยภูมิ 36000",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 85 682 5415",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1181324985270795"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 15.804434,
+    "lng": 102.028336,
+    "facebook": "https://www.facebook.com/1181324985270795",
+    "openData": true,
+    "offers": [
+      "spa"
+    ]
+  }
+]

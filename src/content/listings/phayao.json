@@ -1,0 +1,212 @@
+[
+  {
+    "id": "keke-nails-studio-phayao",
+    "name": "KeKe Nails Studio",
+    "area": "phayao",
+    "address": "79 ม.4, พะเยา 56110",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 63 135 6591",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112110967175888"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 19.519773,
+    "lng": 100.300758,
+    "facebook": "https://www.facebook.com/112110967175888",
+    "openData": true,
+    "offers": [
+      "gel"
+    ]
+  },
+  {
+    "id": "nail-it-by-rab-phayao",
+    "name": "Nail It by Rab",
+    "area": "phayao",
+    "address": "7-11 เข้าไปในโครงการ ระหว่างก๋วยเตี๋ยวไก่ต.ต้อม Pjnight หน้ามหาวิยาลัยพะเยา ร้านอยู่หลัง 56000",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 95 918 8735",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/205103886665587"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 19.027166,
+    "lng": 99.922951,
+    "facebook": "https://www.facebook.com/205103886665587",
+    "openData": true,
+    "offers": [
+      "gel",
+      "extensions",
+      "art"
+    ]
+  },
+  {
+    "id": "moodnail-studio-phayao",
+    "name": "moodnail _studio",
+    "area": "phayao",
+    "address": "จุน-เชียงคำ, พะเยา 56150",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 93 173 1122",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101206142892563"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 19.345753,
+    "lng": 100.133781,
+    "facebook": "https://www.facebook.com/101206142892563",
+    "openData": true,
+    "offers": [
+      "nails"
+    ]
+  },
+  {
+    "id": "e-farang-nail-phayao",
+    "name": "ทำเล็บพะเยา E.Farang nail",
+    "area": "phayao",
+    "address": "126 เวียง 18 Rop Wiang Pratuklong, พะเยา 56000",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://www.efarangnail.com/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 99 239 4880",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ทาสีเจล",
+        "amount": 200,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ทาสีเจลพื้น ขายดี เหมาะมือใหม่",
+        "amount": 200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ทาสีเจลไซรับ ลุคธรรมชาติ",
+        "amount": 300
+      },
+      {
+        "service": "nail-salons",
+        "label": "ทาสีเจลกลิตเตอร์ ออกงาน",
+        "amount": 390
+      },
+      {
+        "service": "nail-salons",
+        "label": "ทาสีเจลลูกแก้ว เทรนด์",
+        "amount": 399
+      },
+      {
+        "service": "nail-salons",
+        "label": "ทาสีเจลขัดผง เทรนด์",
+        "amount": 399
+      },
+      {
+        "service": "nail-salons",
+        "label": "ทาสีเจลออมเบร",
+        "amount": 399
+      },
+      {
+        "service": "nail-salons",
+        "label": "เฟร้นท์ปลายขาว + ลูกแก้ว",
+        "amount": 500
+      },
+      {
+        "service": "nail-salons",
+        "label": "ต่อเล็บอะคลิลิค ไม่รวมทาสี — เลือกสีเพิ่มได้ ทนสุด",
+        "amount": 800
+      },
+      {
+        "service": "nail-salons",
+        "label": "ต่อเล็บเจล ไม่รวมทาสี — เลือกสีเพิ่มได้ ลุคธรรมชาติ",
+        "amount": 800
+      },
+      {
+        "service": "nail-salons",
+        "label": "เติมโคนสั้น เจล/อะคลิลิค",
+        "amount": 200
+      },
+      {
+        "service": "nail-salons",
+        "label": "เติมโคนยาว เจล/อะคลิลิค",
+        "amount": 300
+      },
+      {
+        "service": "nail-salons",
+        "label": "เสริมหน้าเล็บอะคลิลิค ไม่รวมทาสี เล็บบางเปราะ",
+        "amount": 450
+      },
+      {
+        "service": "nail-salons",
+        "label": "ตัดเล็บ / ตัดหนังมือ ดูแลพื้นฐาน",
+        "amount": 100
+      },
+      {
+        "service": "nail-salons",
+        "label": "ตัดเล็บ / ตัดหนังเท้า ดูแลพื้นฐาน",
+        "amount": 200
+      },
+      {
+        "service": "nail-salons",
+        "label": "สปาเท้า ผ่อนคลาย",
+        "amount": 450
+      },
+      {
+        "service": "nail-salons",
+        "label": "สปาเท้า + ทาสีเจลเท้า ได้ทุกสี คุ้มสุด",
+        "amount": 550
+      },
+      {
+        "service": "nail-salons",
+        "label": "24 ล้างสีเจล สีเจลเดิม",
+        "amount": 50
+      },
+      {
+        "service": "nail-salons",
+        "label": "25 ถอด PVC",
+        "amount": 100
+      },
+      {
+        "service": "nail-salons",
+        "label": "26 ถอดเจล / อะคลิลิค",
+        "amount": 150
+      }
+    ],
+    "priceSourceUrl": "https://www.efarangnail.com/",
+    "sourceUrls": [
+      "https://www.efarangnail.com/",
+      "https://www.facebook.com/103481545231938"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 19.171289,
+    "lng": 99.903687,
+    "offers": [
+      "gel",
+      "extensions",
+      "art",
+      "spa"
+    ]
+  }
+]

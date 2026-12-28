@@ -1,0 +1,81 @@
+[
+  {
+    "id": "originail-phrae",
+    "name": "Originail",
+    "area": "phrae",
+    "address": "140/21 หมู่ 7, แพร่ 54000",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 98 180 8298",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109270465530490"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 18.128359,
+    "lng": 100.143272,
+    "facebook": "https://www.facebook.com/109270465530490",
+    "openData": true,
+    "offers": [
+      "extensions"
+    ]
+  },
+  {
+    "id": "nail-salon-phrae-409726",
+    "name": "น้ำทองเเล็บ ตรวจเลือด",
+    "area": "phrae",
+    "address": "303/43 ต. นาจักร อ. เมือง จ. เเพร่, แพร่ 54000",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 86 430 8966",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1569929533229619"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 18.15,
+    "lng": 100.132988,
+    "facebook": "https://www.facebook.com/1569929533229619",
+    "openData": true,
+    "offers": [
+      "nails"
+    ],
+    "approx": true
+  },
+  {
+    "id": "nail-salon-phrae-2a250f",
+    "name": "เเพร่ เล็บสวย",
+    "area": "phrae",
+    "address": "700 22 ม.9, แพร่ 54000",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 62 161 0070",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/109195717919727"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 18.127851,
+    "lng": 100.15065,
+    "facebook": "https://www.facebook.com/109195717919727",
+    "openData": true,
+    "offers": [
+      "nails"
+    ]
+  }
+]

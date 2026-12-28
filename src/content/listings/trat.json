@@ -1,0 +1,108 @@
+[
+  {
+    "id": "beammee-nails-trat",
+    "name": "Beammee Nails",
+    "area": "trat",
+    "address": "80/2 หมู่1 ซอยเกาะขวาง (ห้วยแร้ง) ตำบลห้วยแร้ง อำเภอเมืองตราด จังหวัดตราด 23000 23000",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 87 582 7995",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108091618407644"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 12.333372,
+    "lng": 102.511009,
+    "facebook": "https://www.facebook.com/108091618407644",
+    "openData": true,
+    "offers": [
+      "gel",
+      "lashes"
+    ]
+  },
+  {
+    "id": "nails-bar-trat",
+    "name": "Nails.bar",
+    "area": "trat",
+    "address": "50 Soi Thetsaban 5, ตราด 23000",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 90 995 5494",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/2243249625794777"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 12.249155,
+    "lng": 102.509651,
+    "facebook": "https://www.facebook.com/2243249625794777",
+    "openData": true,
+    "offers": [
+      "nails"
+    ]
+  },
+  {
+    "id": "thansuda-nails-trat",
+    "name": "Thansuda Nails",
+    "area": "trat",
+    "address": "59 หมู่ 7 ตำบลแสนตุ้ง อำเภอเขาสมิง จังหวัดตราด 23150",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 61 547 8335",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/190026384190176"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 12.377244,
+    "lng": 102.381325,
+    "facebook": "https://www.facebook.com/190026384190176",
+    "openData": true,
+    "offers": [
+      "nails"
+    ],
+    "approx": true
+  },
+  {
+    "id": "nail-salon-trat-c25a68",
+    "name": "บ้านเล็บสวย ตราด",
+    "area": "trat",
+    "address": "บ้านล่าง, ตราด 23000",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 63 242 3535",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1626183224340564"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 12.24632,
+    "lng": 102.512657,
+    "facebook": "https://www.facebook.com/1626183224340564",
+    "openData": true,
+    "offers": [
+      "nails"
+    ]
+  }
+]

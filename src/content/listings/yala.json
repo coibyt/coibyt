@@ -1,0 +1,135 @@
+[
+  {
+    "id": "aunaun-nail-salon-yala",
+    "name": "AunAun Nail & Salon ทำเล็บยะลา",
+    "area": "yala",
+    "address": "31 ถนน ผังเมือง 4, ยะลา 95000",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 95 264 2514",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/240754949129521"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 6.536695,
+    "lng": 101.289558,
+    "facebook": "https://www.facebook.com/240754949129521",
+    "openData": true,
+    "offers": [
+      "nails"
+    ],
+    "approx": true
+  },
+  {
+    "id": "betong-nail-yala",
+    "name": "Betong Nail",
+    "area": "yala",
+    "address": "Rattanakit Road, ยะลา 95110",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 90 179 9492",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/116461543505547"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 5.7766,
+    "lng": 101.065491,
+    "facebook": "https://www.facebook.com/116461543505547",
+    "openData": true,
+    "offers": [
+      "nails"
+    ]
+  },
+  {
+    "id": "lamoonnails-yala",
+    "name": "Lamoonnails",
+    "area": "yala",
+    "address": "ถนน สันติสุข, ยะลา 95000",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 91 049 4623",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100240216261297"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 6.532815,
+    "lng": 101.292732,
+    "facebook": "https://www.facebook.com/100240216261297",
+    "openData": true,
+    "offers": [
+      "nails"
+    ]
+  },
+  {
+    "id": "nail-salon-yala-a3b091",
+    "name": "มนสิชา เนล&สปา",
+    "area": "yala",
+    "address": "31 ถ. สุขยางค์ 1, ยะลา 95000",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 80 291 9396",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104419200898138"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 6.543038,
+    "lng": 101.287788,
+    "facebook": "https://www.facebook.com/104419200898138",
+    "openData": true,
+    "offers": [
+      "gel",
+      "spa"
+    ]
+  },
+  {
+    "id": "nail-salon-yala-dafff8",
+    "name": "ร้านทำเล็บยะลา",
+    "area": "yala",
+    "address": "My home สะเตงนอก อำเภอเมือง จังหวัดยะลา 95000",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 98 707 4225",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101471281466228"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 6.540189,
+    "lng": 101.281166,
+    "facebook": "https://www.facebook.com/101471281466228",
+    "openData": true,
+    "offers": [
+      "gel"
+    ],
+    "approx": true
+  }
+]

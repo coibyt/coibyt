@@ -1,0 +1,384 @@
+[
+  {
+    "id": "alice-nail-beauty-salon-chachoengsao",
+    "name": "Alice Nail & Beauty Salon",
+    "area": "chachoengsao",
+    "address": "263 Thanon Phanit, ฉะเชิงเทรา 24000",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 80 264 9551",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/622624191512586"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 13.690403,
+    "lng": 101.079399,
+    "facebook": "https://www.facebook.com/622624191512586",
+    "openData": true,
+    "offers": [
+      "nails",
+      "wax"
+    ]
+  },
+  {
+    "id": "am-beauty-lash-nail-spa-chachoengsao",
+    "name": "Am Beauty Lash Nail & Spa สาขาแปดริ้ว",
+    "area": "chachoengsao",
+    "address": "168 หมู่1 ในปั๊มปตท PPT Station ปตท, ฉะเชิงเทรา 24140",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 93 395 6361",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/102347368880116"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 13.632105,
+    "lng": 101.029869,
+    "facebook": "https://www.facebook.com/102347368880116",
+    "openData": true,
+    "offers": [
+      "gel",
+      "spa",
+      "lashes",
+      "wax"
+    ]
+  },
+  {
+    "id": "crown-nail-s-bangwua-chachoengsao",
+    "name": "CROWN Nail's Bangwua",
+    "area": "chachoengsao",
+    "address": "ถนนบางนาตราด ติดเซเว่นตลาดเก่าบางวัว ATMกสิกร, ฉะเชิงเทรา 24180",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 66 164 4935",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107975971274117"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 13.539701,
+    "lng": 100.961876,
+    "facebook": "https://www.facebook.com/107975971274117",
+    "openData": true,
+    "offers": [
+      "gel",
+      "extensions"
+    ]
+  },
+  {
+    "id": "cha-bai-nails-chachoengsao",
+    "name": "Cha-Bai Nails",
+    "area": "chachoengsao",
+    "address": "ห้างตะวันออกคอมเพล็กซ์ \\n55/1 หมู่4 ตำบล บางตีนเป็ด, ฉะเชิงเทรา 24000",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 61 914 4716",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/113882614532625"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 13.660202,
+    "lng": 101.093361,
+    "facebook": "https://www.facebook.com/113882614532625",
+    "openData": true,
+    "offers": [
+      "gel"
+    ]
+  },
+  {
+    "id": "jelly-art-nails-chachoengsao",
+    "name": "Jelly Art Nails",
+    "area": "chachoengsao",
+    "address": "Jellyart69nails 487/47 หมู่บ้านเทพอวยพร ถ.ศุภกิจ ต.หน้าเมือง อ.เมือง, ฉะเชิงเทรา 24000",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 64 406 4317",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/118453027803632"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 13.69716,
+    "lng": 101.088554,
+    "facebook": "https://www.facebook.com/118453027803632",
+    "openData": true,
+    "offers": [
+      "nails"
+    ]
+  },
+  {
+    "id": "kamon-nails-chachoengsao",
+    "name": "Kamon.nails",
+    "area": "chachoengsao",
+    "address": "142/2/1, ฉะเชิงเทรา 24110",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 99 334 5939",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107099894099568"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 13.720092,
+    "lng": 101.201096,
+    "facebook": "https://www.facebook.com/107099894099568",
+    "openData": true,
+    "offers": [
+      "nails"
+    ]
+  },
+  {
+    "id": "lebelle-nails-house-chachoengsao",
+    "name": "Lébelle nails house - ร้านทำเล็บ เลอเบลเนลส์เฮาส์",
+    "area": "chachoengsao",
+    "address": "9/152 โครงการอภิทาวน์ หมู่ 2 ตำบล โสธร, ฉะเชิงเทรา 24000",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 65 229 9874",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/297846683423080"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 13.735868,
+    "lng": 101.057335,
+    "facebook": "https://www.facebook.com/297846683423080",
+    "openData": true,
+    "offers": [
+      "extensions",
+      "spa",
+      "wax"
+    ]
+  },
+  {
+    "id": "meenail-chachoengsao",
+    "name": "MeeNail ร้านทำเล็บต่อขนตาแปดริ้ว",
+    "area": "chachoengsao",
+    "address": "1090 ถนน เทพคุณากร, ฉะเชิงเทรา 24000",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 95 989 3564",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/101311109603859"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 13.68329,
+    "lng": 101.069336,
+    "facebook": "https://www.facebook.com/101311109603859",
+    "openData": true,
+    "offers": [
+      "nails",
+      "lashes"
+    ]
+  },
+  {
+    "id": "princess-nail-hair-by-chachoengsao",
+    "name": "Princess Nail&hair By ปู",
+    "area": "chachoengsao",
+    "address": "ตลาดบางบ่อแปลงยาว, ฉะเชิงเทรา 24190",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 96 142 4639",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/651177485245698"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 13.67745,
+    "lng": 101.220932,
+    "facebook": "https://www.facebook.com/651177485245698",
+    "openData": true,
+    "offers": [
+      "nails",
+      "hair"
+    ]
+  },
+  {
+    "id": "sweet-dream-nail-and-spa-chachoengsao",
+    "name": "Sweet Dream Nail and Spa",
+    "area": "chachoengsao",
+    "address": "Chachoengsao Provincial City Hall (primary), 2nd Floor Rueangwut, ฉะเชิงเทรา 24000",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 92 636 5688",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/658763061246130"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 13.685376,
+    "lng": 101.067871,
+    "facebook": "https://www.facebook.com/658763061246130",
+    "openData": true,
+    "offers": [
+      "gel",
+      "spa"
+    ]
+  },
+  {
+    "id": "by-pu-chachoengsao",
+    "name": "ทำเล็บเจลท่าสะอ้าน ต่อเล็บเจล ทาสีเจล By.Pu",
+    "area": "chachoengsao",
+    "address": "164/195 หมู่ 5 มายกรีนท่าสะอ้าน ถนนสิริโสธร, ฉะเชิงเทรา 24130",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 85 562 9824",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/265531116651142"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 13.547823,
+    "lng": 100.996834,
+    "facebook": "https://www.facebook.com/265531116651142",
+    "openData": true,
+    "offers": [
+      "gel",
+      "extensions",
+      "lashes"
+    ],
+    "approx": true
+  },
+  {
+    "id": "nail-salon-chachoengsao-9f19e9",
+    "name": "ร้านทำเล็บ นวดหน้า ไอ แอม เนลล์ แปดริ้ว ฉะเชิงเทรา",
+    "area": "chachoengsao",
+    "address": "77 ถนน มรุพงษ์, ฉะเชิงเทรา 24000",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 80 630 9962",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106998888132625"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 13.69022,
+    "lng": 101.080566,
+    "facebook": "https://www.facebook.com/106998888132625",
+    "openData": true,
+    "offers": [
+      "nails",
+      "massage"
+    ]
+  },
+  {
+    "id": "nan-gen-and-gel-chachoengsao",
+    "name": "ร้านเรื่องของผม Nan Gen and Gel เล็บเจล ต่อขนตา ตัดผมชาย",
+    "area": "chachoengsao",
+    "address": "ร้านเรื่องของผม Nan Gel and Gen เล็บเจล ต่อขนตา ตัดผมชาย, ฉะเชิงเทรา 24110",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 92 470 8299",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/108959635126477"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 13.631071,
+    "lng": 101.183205,
+    "facebook": "https://www.facebook.com/108959635126477",
+    "openData": true,
+    "offers": [
+      "gel",
+      "extensions",
+      "lashes",
+      "hair"
+    ]
+  },
+  {
+    "id": "family-nail-spa-chachoengsao",
+    "name": "ร้านเล็บ Family Nail & Spa",
+    "area": "chachoengsao",
+    "address": "ถนนมรุพงษ์, ฉะเชิงเทรา 24000",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 64 726 7192",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1709274972623444"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 13.682537,
+    "lng": 101.066864,
+    "facebook": "https://www.facebook.com/1709274972623444",
+    "openData": true,
+    "offers": [
+      "mani",
+      "spa"
+    ]
+  }
+]

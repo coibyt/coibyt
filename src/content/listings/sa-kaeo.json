@@ -1,0 +1,112 @@
+[
+  {
+    "id": "dollar-nails-and-spa-sa-kaeo",
+    "name": "Dollar nails and spa",
+    "area": "sa-kaeo",
+    "address": "741 วังน้ำเย็น, สระแก้ว 27210",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 65 952 9853",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/110357305157600"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 13.515546,
+    "lng": 102.17675,
+    "facebook": "https://www.facebook.com/110357305157600",
+    "openData": true,
+    "offers": [
+      "nails"
+    ],
+    "approx": true
+  },
+  {
+    "id": "eiw-beauty-eye-sa-kaeo",
+    "name": "Eiw Beauty eye อิ่วบิวตี้อาย ร้านต่อขนตา&ทำเล็บอรัญประเทศ",
+    "area": "sa-kaeo",
+    "address": "63 Jidsuwan Rd, สระแก้ว 27120",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 88 692 4541",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/112894748554636"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 13.689166,
+    "lng": 102.506348,
+    "facebook": "https://www.facebook.com/112894748554636",
+    "openData": true,
+    "offers": [
+      "gel",
+      "lashes"
+    ]
+  },
+  {
+    "id": "nails-bar-sa-kaeo",
+    "name": "Nails.Bar อรัญประเทศ",
+    "area": "sa-kaeo",
+    "address": "46/1-2 Bamrung Rat Alley, สระแก้ว 27120",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 98 912 7221",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100791162983623"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 13.687441,
+    "lng": 102.504272,
+    "facebook": "https://www.facebook.com/100791162983623",
+    "openData": true,
+    "offers": [
+      "gel",
+      "extensions",
+      "art",
+      "spa",
+      "wax"
+    ]
+  },
+  {
+    "id": "nuchy-nail-spa-sa-kaeo",
+    "name": "Nuchy nail spa",
+    "area": "sa-kaeo",
+    "address": "ต.อรัญประเทศ อ.อรัญประเทศ จ.สระแก้ว 27120",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 99 646 2898",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/837386536393473"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 13.690144,
+    "lng": 102.506821,
+    "facebook": "https://www.facebook.com/837386536393473",
+    "openData": true,
+    "offers": [
+      "spa"
+    ]
+  }
+]

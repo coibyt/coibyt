@@ -1,0 +1,285 @@
+[
+  {
+    "id": "fower-tak",
+    "name": "Fower ทำเล็บ",
+    "area": "tak",
+    "address": "601 ม.1 ต.ท่าสายลวด, ตาก 63110",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 96 663 3803",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/1736452866651918"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 16.695866,
+    "lng": 98.527428,
+    "facebook": "https://www.facebook.com/1736452866651918",
+    "openData": true,
+    "offers": [
+      "spa"
+    ]
+  },
+  {
+    "id": "missberry-nail-eyelash-tak",
+    "name": "Missberry Nail Eyelash ร้านทำเล็บ ต่อขนตา แม่สอด",
+    "area": "tak",
+    "address": "116/7 ถนนอินทรคีรี, ตาก 63110",
+    "services": [
+      "nail-salons"
+    ],
+    "website": "https://missberry-beauty.amplebatch5.chatgpt.site/",
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 96 697 6193",
+    "prices": [
+      {
+        "service": "nail-salons",
+        "label": "ทาสีพื้นเล็บมือ",
+        "amount": 200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ทาสีลูกแก้ว",
+        "amount": 250
+      },
+      {
+        "service": "nail-salons",
+        "label": "เพ้นท์เล็บติดอะไหล่",
+        "amount": 250,
+        "from": true
+      },
+      {
+        "service": "nail-salons",
+        "label": "ทาสีลูกแก้ว สีแฟลช สีกากเพชร หรือสีพิเศษ",
+        "amount": 250
+      },
+      {
+        "service": "nail-salons",
+        "label": "ต่อเล็บมือ PVC",
+        "amount": 200
+      },
+      {
+        "service": "nail-salons",
+        "label": "ต่อเล็บเท้า PVC",
+        "amount": 300
+      },
+      {
+        "service": "nail-salons",
+        "label": "ถอด PVC",
+        "amount": 150
+      },
+      {
+        "service": "nail-salons",
+        "label": "เสริมหน้าเล็บ",
+        "amount": 100
+      },
+      {
+        "service": "nail-salons",
+        "label": "เสริมหน้าเล็บแบบ Overlay",
+        "amount": 200
+      },
+      {
+        "service": "nail-salons",
+        "label": "สปามือ",
+        "amount": 300
+      },
+      {
+        "service": "nail-salons",
+        "label": "สปาเท้า",
+        "amount": 350
+      },
+      {
+        "service": "nail-salons",
+        "label": "สปามือและเท้า",
+        "amount": 500
+      }
+    ],
+    "priceSourceUrl": "https://missberry-beauty.amplebatch5.chatgpt.site/",
+    "sourceUrls": [
+      "https://missberry-beauty.amplebatch5.chatgpt.site/",
+      "https://www.facebook.com/102968962447610"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 16.716167,
+    "lng": 98.572197,
+    "facebook": "https://www.facebook.com/102968962447610",
+    "offers": [
+      "extensions",
+      "art",
+      "spa",
+      "lashes",
+      "brows"
+    ]
+  },
+  {
+    "id": "my-nail-station-tak",
+    "name": "My nail Station",
+    "area": "tak",
+    "address": "อินทรคีรี, ตาก 63110",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 63 416 6079",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/105704604120652"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 16.714876,
+    "lng": 98.569077,
+    "facebook": "https://www.facebook.com/105704604120652",
+    "openData": true,
+    "offers": [
+      "nails"
+    ]
+  },
+  {
+    "id": "nail-by-kanta-tak",
+    "name": "Nail by Kanta",
+    "area": "tak",
+    "address": "18 Phahonyothin Rd, ตาก 63000",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 84 292 9424",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103656181067169"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 16.865524,
+    "lng": 99.135452,
+    "facebook": "https://www.facebook.com/103656181067169",
+    "openData": true,
+    "offers": [
+      "gel",
+      "extensions"
+    ]
+  },
+  {
+    "id": "som-beauty-nail-spa-tak",
+    "name": "Som Beauty nail & Spa",
+    "area": "tak",
+    "address": "4 5 ซอยวัดป่า, ตาก 63110",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 91 853 4778",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/898971960494935"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 16.716396,
+    "lng": 98.570778,
+    "facebook": "https://www.facebook.com/898971960494935",
+    "openData": true,
+    "offers": [
+      "spa"
+    ]
+  },
+  {
+    "id": "tangmo-nail-eyebrow-tak",
+    "name": "Tangmo nail & eyebrow",
+    "area": "tak",
+    "address": "1090 ตำบล พระธาตุผาแดง, ตาก 63110",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 88 439 1816",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/173916463244427"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 16.688669,
+    "lng": 98.598976,
+    "facebook": "https://www.facebook.com/173916463244427",
+    "openData": true,
+    "offers": [
+      "gel",
+      "extensions",
+      "art",
+      "lashes",
+      "brows"
+    ],
+    "approx": true
+  },
+  {
+    "id": "the-nails-art-and-spa-tak",
+    "name": "The Nails Art and Spa",
+    "area": "tak",
+    "address": "68 Samaksuppakarn Rd, ตาก 63110",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 91 383 8284",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/115103174002103"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 16.715618,
+    "lng": 98.583244,
+    "facebook": "https://www.facebook.com/115103174002103",
+    "openData": true,
+    "offers": [
+      "gel",
+      "spa",
+      "lashes"
+    ]
+  },
+  {
+    "id": "sa-nail-studio-tak",
+    "name": "sa nail studio",
+    "area": "tak",
+    "address": "1/12, ตาก 63110",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 82 615 9465",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/106523522107429"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 16.715576,
+    "lng": 98.57254,
+    "facebook": "https://www.facebook.com/106523522107429",
+    "openData": true,
+    "offers": [
+      "nails",
+      "hair"
+    ]
+  }
+]

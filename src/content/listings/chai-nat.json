@@ -1,0 +1,112 @@
+[
+  {
+    "id": "nails-by-ormsap-chai-nat",
+    "name": "Nails By Ormsap",
+    "area": "chai-nat",
+    "address": "347 moo 3 tumbonbankuay, ชัยนาท 17000",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 83 532 4996",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/558465724196731"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 15.16758,
+    "lng": 100.143288,
+    "facebook": "https://www.facebook.com/558465724196731",
+    "openData": true,
+    "offers": [
+      "gel",
+      "lashes"
+    ]
+  },
+  {
+    "id": "pannails-lashes-chai-nat",
+    "name": "Pannails&lashes",
+    "area": "chai-nat",
+    "address": "ท่าฉนวน, มโนรมย์, ประเทศไทย, ชัยนาท 17110",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 83 622 6639",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/107332784727774"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 15.34338,
+    "lng": 100.16655,
+    "facebook": "https://www.facebook.com/107332784727774",
+    "openData": true,
+    "offers": [
+      "gel",
+      "lashes",
+      "brows"
+    ]
+  },
+  {
+    "id": "tan-ozh-nail-shop-chai-nat",
+    "name": "Tan&Ozh Nail Shop ร้านทำเล็บและสักคิ้วห้วยกรด",
+    "area": "chai-nat",
+    "address": "238 หมู่ที่ 9 ตำบลห้วยกรด, ชัยนาท 17140",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 97 181 8127",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/457955850932559"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 15.051136,
+    "lng": 100.160294,
+    "facebook": "https://www.facebook.com/457955850932559",
+    "openData": true,
+    "offers": [
+      "gel",
+      "extensions",
+      "brows"
+    ]
+  },
+  {
+    "id": "fasai-nails-chai-nat",
+    "name": "ร้านFasai Nail’s",
+    "area": "chai-nat",
+    "address": "88/26 ถนน พหลโยธิน, ชัยนาท 17000",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 90 917 5532",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/103725295133560"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 15.189137,
+    "lng": 100.133644,
+    "facebook": "https://www.facebook.com/103725295133560",
+    "openData": true,
+    "offers": [
+      "gel",
+      "art"
+    ]
+  }
+]

@@ -1,0 +1,111 @@
+[
+  {
+    "id": "kan-porto-hair-nails-pattani",
+    "name": "Kan Porto Hair&Nails (สาขาปัตตานี)",
+    "area": "pattani",
+    "address": "2/106 ถนน เจริญประดิษฐ์, ปัตตานี 94000",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 94 581 4677",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/100658239449215"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 6.865645,
+    "lng": 101.240944,
+    "facebook": "https://www.facebook.com/100658239449215",
+    "openData": true,
+    "offers": [
+      "nails",
+      "hair"
+    ]
+  },
+  {
+    "id": "wonderful-nail-pattani",
+    "name": "Wonderful Nail",
+    "area": "pattani",
+    "address": "143 368 ถนน โรงเหล้าสาย ข, ปัตตานี 94000",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 92 804 4255",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/104633690899620"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 6.880397,
+    "lng": 101.246498,
+    "facebook": "https://www.facebook.com/104633690899620",
+    "openData": true,
+    "offers": [
+      "gel",
+      "spa",
+      "wax"
+    ]
+  },
+  {
+    "id": "nail-salon-pattani-a49a17",
+    "name": "บ้านเล็บเจลปัตตานี",
+    "area": "pattani",
+    "address": "286/647 (ซอยไทยแลนด์3) ถนนสราญรมย์ นาเกลือ\\nตำบลบานา, ปัตตานี 94000",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 90 232 6095",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/642041659626738"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 6.881992,
+    "lng": 101.24894,
+    "facebook": "https://www.facebook.com/642041659626738",
+    "openData": true,
+    "offers": [
+      "gel"
+    ],
+    "approx": true
+  },
+  {
+    "id": "at-home-pattani",
+    "name": "ร้านทำเล็บบ่อทอง at home",
+    "area": "pattani",
+    "address": "147 1, ปัตตานี 94170",
+    "services": [
+      "nail-salons"
+    ],
+    "website": null,
+    "bookingUrl": null,
+    "bookingPlatform": null,
+    "phone": "+66 65 845 1521",
+    "prices": [],
+    "priceSourceUrl": null,
+    "sourceUrls": [
+      "https://www.facebook.com/111401617101619"
+    ],
+    "checkedAt": "2026-12-28",
+    "lat": 6.796645,
+    "lng": 101.137848,
+    "facebook": "https://www.facebook.com/111401617101619",
+    "openData": true,
+    "offers": [
+      "nails",
+      "hair"
+    ]
+  }
+]
