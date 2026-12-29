@@ -29,7 +29,9 @@ export async function stampVisitFromReport(reportId: string) {
     let card: LoyaltyCard | null = (await findOwnerCard(booking.businessId, email)) ?? null;
     if (!card) {
       // "Give every customer a card" switched on: this visit is their first ticket.
-      const issued = await autoIssueLoyaltyCard(booking.businessId, booking.customer);
+      const issued = await autoIssueLoyaltyCard(booking.businessId, booking.customer, booking.id);
+      // The welcome email already shows it.
+      if (issued?.ok && issued.visitCounted) return;
       if (issued?.ok) card = await prisma.loyaltyCard.findUnique({ where: { id: issued.cardId } });
     }
     if (!card) return;

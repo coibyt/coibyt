@@ -1,11 +1,12 @@
-import { C, buttonRow, codeTicket, emailLayout, esc, headingFont, notice, para } from "@/lib/email/ui";
+import { buttonRow, codeTicket, emailLayout, esc, notice, para } from "@/lib/email/ui";
+import { ringPanel } from "@/lib/email/loyalty-ring";
 import { givenName } from "@/lib/given-name";
 import { REFERRAL_TICKETS } from "@/lib/loyalty-referral-constants";
 
 /** The email a customer gets each time tickets land on their loyalty card:
  * after the salon scans it at a visit, or when a friend they invited has had
- * their first visit. Shows where the card stands now — tickets collected,
- * how many are left, or that the reward is ready. Written in the salon's own
+ * their first visit. Shows where the card stands now — the ticket ring of the
+ * card page, how many are left, or that the reward is ready. Written in the salon's own
  * customer language. */
 
 const T = {
@@ -27,7 +28,6 @@ const T = {
     bookWithCode: "Đặt lịch với mã",
     giftCode: "Tặng mã / xem thẻ",
     restart: "Thẻ của bạn đã bắt đầu lại từ đầu để bạn tiếp tục tích vé.",
-    tickets: "Vé đã tích",
     left: (left: number, pct: number) => `Còn ${left} vé nữa là bạn được giảm ${pct}%.`,
     readyTitle: "Bạn đã đủ vé!",
     ready: (pct: number) => `Lần tới đến salon bạn được giảm ${pct}% — nhân viên sẽ áp dụng khi bạn thanh toán. Sau đó thẻ bắt đầu lại để bạn tiếp tục tích vé.`,
@@ -57,7 +57,6 @@ const T = {
     bookWithCode: "Book with code",
     giftCode: "Give it / view card",
     restart: "Your card has started again so you can keep collecting.",
-    tickets: "Tickets collected",
     left: (left: number, pct: number) => `${left} more ${left === 1 ? "ticket" : "tickets"} and you get ${pct}% off.`,
     readyTitle: "Your reward is ready!",
     ready: (pct: number) => `On your next visit you get ${pct}% off — the staff will apply it when you pay. Then your card starts again so you can keep collecting.`,
@@ -87,7 +86,6 @@ const T = {
     bookWithCode: "Varaa koodilla",
     giftCode: "Lahjoita / näytä kortti",
     restart: "Korttisi alkoi alusta, joten voit jatkaa keräämistä.",
-    tickets: "Kerätyt liput",
     left: (left: number, pct: number) => `Vielä ${left} ${left === 1 ? "lippu" : "lippua"}, niin saat ${pct} % alennuksen.`,
     readyTitle: "Etusi on valmis!",
     ready: (pct: number) => `Seuraavalla käynnillä saat ${pct} % alennuksen — henkilökunta huomioi sen maksaessasi. Sen jälkeen kortti alkaa alusta ja voit jatkaa keräämistä.`,
@@ -103,17 +101,6 @@ const T = {
 
 function strings(locale: string) {
   return (T as Record<string, (typeof T)["en"]>)[locale] ?? T.en;
-}
-
-/** One slot per ticket (up to 12): gold when collected, dashed when not. */
-function ticketRow(points: number, required: number) {
-  const shown = Math.min(required, 12);
-  const filled = Math.round((Math.min(points, required) / required) * shown);
-  const cells = Array.from({ length: shown }, (_, i) => {
-    const on = i < filled;
-    return `<td style="padding:3px"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td width="26" height="26" align="center" valign="middle" bgcolor="${on ? C.gold : "#ffffff"}" style="width:26px;height:26px;border-radius:50%;${on ? `background:${C.gold};background-image:linear-gradient(135deg,#e8d3a6,#c9a96e 55%,#a8843f);color:${C.night}` : "border:1.5px dashed #cdbfe0;color:#a99bbd"};font-size:11px;font-weight:800;line-height:26px">${on ? "★" : i + 1}</td></tr></table></td>`;
-  }).join("");
-  return `<table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="margin:14px auto 0"><tr>${cells}</tr></table>`;
 }
 
 export function loyaltyTicketEmail(p: {
@@ -134,22 +121,20 @@ export function loyaltyTicketEmail(p: {
   bookUrl: string;
 }) {
   const t = strings(p.locale);
-  const font = headingFont(p.locale);
   const first = givenName(p.customerName) || p.customerName;
   const friend = p.friendName?.trim() || t.friend;
   const salon = p.salon.name;
   const left = Math.max(0, p.pointsRequired - p.points);
 
-  const progress = `
-  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:6px 0 4px;border-collapse:separate"><tr>
-    <td align="center" bgcolor="#2a1d3d" style="background:#2a1d3d;background-image:linear-gradient(140deg,#1f182d 0%,#40325c 55%,#6d2a6f 100%);border:1px solid ${C.gold};border-radius:22px;padding:24px 18px 22px">
-      <div style="font-size:10px;font-weight:700;letter-spacing:2.4px;text-transform:uppercase;color:rgba(255,255,255,.6)">${esc(t.tickets)}</div>
-      <div style="font-family:${font};font-size:46px;line-height:1.1;font-weight:700;color:#ffffff;margin-top:6px">${p.points}<span style="font-size:24px;color:#e8d3a6"> / ${p.pointsRequired}</span></div>
-      ${ticketRow(p.points, p.pointsRequired)}
-      <div style="margin-top:14px;font-size:14px;line-height:1.6;color:#e8d3a6;font-weight:600">${
-        p.rewardReady || p.voucher ? `♛ ${esc(t.readyTitle)}` : esc(t.left(left, p.discountPercent))
-      }</div>
-    </td></tr></table>`;
+  const progress = ringPanel({
+    locale: p.locale,
+    salon,
+    name: p.customerName,
+    points: p.points,
+    pointsRequired: p.pointsRequired,
+    caption: p.rewardReady || p.voucher ? `♛ ${t.readyTitle}` : `${t.left(left, p.discountPercent)} ✨`,
+    href: p.cardUrl,
+  });
 
   const v = p.voucher;
   const until = v ? v.expiresDay.split("-").reverse().join(".") : "";

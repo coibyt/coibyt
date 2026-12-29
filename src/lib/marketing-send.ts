@@ -1,4 +1,5 @@
 import type { EmailCampaign, LoyaltyProgram } from "@prisma/client";
+import { welcomeTickets } from "@/lib/loyalty-welcome";
 import { prisma } from "@/lib/prisma";
 import { sendMarketingMail } from "@/lib/marketing-mailer";
 import { awardPoints } from "@/lib/vara-points";
@@ -143,7 +144,7 @@ async function cardFor(businessId: string, r: { email: string; name: string }, p
     return { block: toBlock(existing, false, own), createdId: null };
   }
   const created = await prisma.loyaltyCard.create({
-    data: { businessId, customerName: r.name.trim() || email.split("@")[0], customerEmail: email, token: await newLoyaltyToken() },
+    data: { businessId, customerName: r.name.trim() || email.split("@")[0], customerEmail: email, token: await newLoyaltyToken(), points: welcomeTickets(program.pointsRequired) },
   });
   return { block: toBlock(created, true, program), createdId: created.id };
 }
@@ -159,7 +160,7 @@ export async function sampleLoyaltyCard(businessId: string, name: string): Promi
     token,
     holder: name || "Anna",
     isNew: true,
-    points: 0,
+    points: welcomeTickets(program.pointsRequired),
     pointsRequired: program.pointsRequired,
     discountPercent: program.discountPercent,
     qrUrl: `${SITE_URL}/api/email-qr/loyalty/${token}.png`,

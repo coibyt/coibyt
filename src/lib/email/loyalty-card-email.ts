@@ -1,12 +1,13 @@
 import { C, SITE_URL, button, emailLayout, esc, headingFont, notice, para, sectionTitle, steps } from "@/lib/email/ui";
+import { ringPanel } from "@/lib/email/loyalty-ring";
 import { loyaltyScanUrl } from "@/lib/loyalty";
 import { givenName } from "@/lib/given-name";
 import { REFERRAL_TICKETS } from "@/lib/loyalty-referral-constants";
 
 /** The welcome email a customer gets when a salon activates their loyalty
- * card: a VIP member card with their name and QR, how to use it (including
- * scanning it themselves to check their tickets), and the invite-a-friend
- * bonus. Written in the salon's own customer language. */
+ * card: the ticket ring with the welcome ticket already on it, a VIP member
+ * card with their name and QR, how tickets are collected, and the
+ * invite-a-friend bonus. Written in the salon's own customer language. */
 
 type L = "vi" | "en" | "fi" | "pl" | "de" | "km" | "th";
 
@@ -23,7 +24,10 @@ export interface LoyaltyCardStrings {
   cardCode: string;
   reward: string;
   rewardText: (n: number, pct: number) => string;
-  journey: (n: number) => string;
+  /** The welcome ticket the card starts with (src/lib/loyalty-welcome.ts). */
+  welcomeTitle: string;
+  welcomeText: string;
+  away: (n: number, pct: number) => string;
   viewCard: string;
   fallback: string;
   howTitle: string;
@@ -51,13 +55,15 @@ const S: Record<L, LoyaltyCardStrings> = {
     cardCode: "Mã thẻ",
     reward: "Ưu đãi",
     rewardText: (n, p) => `Đủ ${n} vé · giảm ${p}%`,
-    journey: (n) => `0 / ${n} vé — hành trình của bạn bắt đầu từ hôm nay`,
+    welcomeTitle: "Bạn đã có 1 vé đầu tiên",
+    welcomeText: "Vé này là quà chào mừng, đã nằm sẵn trong thẻ. Mỗi lần bạn đến làm dịch vụ, thẻ được cộng thêm 1 vé.",
+    away: (n, p) => `Chỉ còn ${n} vé nữa là được giảm ${p}% ✨`,
     viewCard: "Xem thẻ của tôi",
     fallback: "Nút không hoạt động? Mở đường link này:",
     howTitle: "Cách sử dụng thẻ",
     steps: (n, p) => [
-      { title: "Lưu mã QR của bạn", body: "Giữ lại email này hoặc chụp màn hình mã QR. Ảnh mã QR cũng được đính kèm để bạn lưu vào điện thoại." },
-      { title: "Đưa mã cho nhân viên mỗi lần đến", body: "Sau mỗi lần làm dịch vụ, nhân viên quét mã QR và tặng bạn 1 vé." },
+      { title: "Giữ lại email này", body: "Email này là lối vào thẻ của bạn. Bạn có thể lưu ảnh mã QR đính kèm để mở thẻ bất cứ lúc nào." },
+      { title: "Mỗi lần đến, thẻ được cộng 1 vé", body: "Bạn không cần đưa mã cho nhân viên. Khi salon xác nhận lần làm của bạn, vé tự vào thẻ và bạn nhận email báo số vé mới." },
       {
         title: "Tự kiểm tra thẻ bất cứ lúc nào",
         body: "Mở camera điện thoại và hướng vào mã QR — trang thẻ của bạn sẽ hiện ra với số vé, lịch sử và ưu đãi. Nếu đang đọc email trên điện thoại, chỉ cần bấm “Xem thẻ của tôi”.",
@@ -86,13 +92,15 @@ const S: Record<L, LoyaltyCardStrings> = {
     cardCode: "Card code",
     reward: "Reward",
     rewardText: (n, p) => `${n} tickets · ${p}% off`,
-    journey: (n) => `0 / ${n} tickets — your journey starts today`,
+    welcomeTitle: "Your first ticket is already here",
+    welcomeText: "It's our welcome gift and it is on your card now. Every time you visit, 1 more ticket is added.",
+    away: (n, p) => `Only ${n} more to go until you get ${p}% off ✨`,
     viewCard: "View my card",
     fallback: "Button not working? Open this link:",
     howTitle: "How to use your card",
     steps: (n, p) => [
-      { title: "Keep your QR code", body: "Keep this email or take a screenshot of the QR code. It's also attached as an image you can save to your phone." },
-      { title: "Show it at every visit", body: "After each treatment, the staff scan your QR code and give you 1 ticket." },
+      { title: "Keep this email", body: "It is the way into your card. You can also save the attached QR picture to open your card any time." },
+      { title: "Every visit adds 1 ticket", body: "There is no code to show the staff. Once the salon confirms your visit, the ticket lands on your card and you get an email with your new total." },
       {
         title: "Check your card any time",
         body: "Point your phone camera at the QR code and your card opens with your tickets, history and reward. Reading this on your phone? Just tap “View my card”.",
@@ -121,13 +129,15 @@ const S: Record<L, LoyaltyCardStrings> = {
     cardCode: "Kortin koodi",
     reward: "Etu",
     rewardText: (n, p) => `${n} lippua · ${p} % alennus`,
-    journey: (n) => `0 / ${n} lippua — matkasi alkaa tänään`,
+    welcomeTitle: "Ensimmäinen lippusi on jo kortilla",
+    welcomeText: "Se on tervetulolahjamme. Jokaisesta käynnistä korttiisi lisätään 1 lippu lisää.",
+    away: (n, p) => `Enää ${n} jäljellä, niin saat ${p} % alennuksen ✨`,
     viewCard: "Näytä korttini",
     fallback: "Eikö painike toimi? Avaa tämä linkki:",
     howTitle: "Näin käytät korttia",
     steps: (n, p) => [
-      { title: "Tallenna QR-koodisi", body: "Säilytä tämä sähköposti tai ota QR-koodista kuvakaappaus. Koodi on myös liitteenä kuvana, jonka voit tallentaa puhelimeesi." },
-      { title: "Näytä koodi jokaisella käynnillä", body: "Jokaisen hoidon jälkeen henkilökunta skannaa QR-koodisi ja antaa sinulle 1 lipun." },
+      { title: "Säilytä tämä sähköposti", body: "Tästä pääset korttiisi. Voit myös tallentaa liitteenä olevan QR-kuvan ja avata kortin milloin tahansa." },
+      { title: "Jokaisesta käynnistä 1 lippu", body: "Sinun ei tarvitse näyttää koodia henkilökunnalle. Kun salonki vahvistaa käyntisi, lippu siirtyy kortille ja saat sähköpostin, jossa näkyy uusi lippumääräsi." },
       {
         title: "Tarkista korttisi milloin tahansa",
         body: "Osoita puhelimen kameralla QR-koodia, niin korttisi aukeaa lippuineen, historioineen ja etuineen. Luetko tätä puhelimella? Napauta vain ”Näytä korttini”.",
@@ -156,13 +166,15 @@ const S: Record<L, LoyaltyCardStrings> = {
     cardCode: "Kod karty",
     reward: "Nagroda",
     rewardText: (n, p) => `${n} biletów · ${p}% zniżki`,
-    journey: (n) => `0 / ${n} biletów — Twoja podróż zaczyna się dziś`,
+    welcomeTitle: "Pierwszy bilet już na Ciebie czeka",
+    welcomeText: "To nasz prezent powitalny i jest już na Twojej karcie. Za każdą wizytę dodajemy kolejny 1 bilet.",
+    away: (n, p) => `Do zniżki ${p}% brakuje już tylko: ${n} ✨`,
     viewCard: "Zobacz moją kartę",
     fallback: "Przycisk nie działa? Otwórz ten link:",
     howTitle: "Jak korzystać z karty",
     steps: (n, p) => [
-      { title: "Zachowaj kod QR", body: "Zachowaj tę wiadomość lub zrób zrzut ekranu kodu QR. Kod jest też w załączniku jako obraz do zapisania w telefonie." },
-      { title: "Pokaż go przy każdej wizycie", body: "Po każdym zabiegu personel skanuje Twój kod QR i dodaje 1 bilet." },
+      { title: "Zachowaj tę wiadomość", body: "To wejście do Twojej karty. Możesz też zapisać załączony obraz z kodem QR i otwierać kartę w każdej chwili." },
+      { title: "Każda wizyta to 1 bilet", body: "Nie musisz pokazywać kodu personelowi. Gdy salon potwierdzi wizytę, bilet trafi na kartę, a Ty dostaniesz e-mail z nową liczbą biletów." },
       {
         title: "Sprawdzaj kartę w każdej chwili",
         body: "Skieruj aparat telefonu na kod QR, a otworzy się Twoja karta z biletami, historią i nagrodą. Czytasz to w telefonie? Kliknij „Zobacz moją kartę”.",
@@ -191,13 +203,15 @@ const S: Record<L, LoyaltyCardStrings> = {
     cardCode: "Kartencode",
     reward: "Prämie",
     rewardText: (n, p) => `${n} Tickets · ${p}% Rabatt`,
-    journey: (n) => `0 / ${n} Tickets — deine Reise beginnt heute`,
+    welcomeTitle: "Dein erstes Ticket ist schon da",
+    welcomeText: "Es ist unser Willkommensgeschenk und bereits auf deiner Karte. Mit jedem Besuch kommt 1 weiteres Ticket dazu.",
+    away: (n, p) => `Nur noch ${n} bis zu ${p}% Rabatt ✨`,
     viewCard: "Meine Karte ansehen",
     fallback: "Button funktioniert nicht? Öffne diesen Link:",
     howTitle: "So nutzt du deine Karte",
     steps: (n, p) => [
-      { title: "QR-Code aufbewahren", body: "Bewahre diese E-Mail auf oder mache einen Screenshot des QR-Codes. Er ist auch als Bild angehängt, das du auf deinem Handy speichern kannst." },
-      { title: "Bei jedem Besuch vorzeigen", body: "Nach jeder Behandlung scannt das Team deinen QR-Code und schenkt dir 1 Ticket." },
+      { title: "Diese E-Mail aufbewahren", body: "Über sie kommst du zu deiner Karte. Du kannst auch das angehängte QR-Bild speichern und die Karte jederzeit öffnen." },
+      { title: "Jeder Besuch bringt 1 Ticket", body: "Du musst dem Team keinen Code zeigen. Sobald der Salon deinen Besuch bestätigt, kommt das Ticket auf deine Karte und du erhältst eine E-Mail mit deinem neuen Stand." },
       {
         title: "Karte jederzeit prüfen",
         body: "Richte deine Handykamera auf den QR-Code und deine Karte öffnet sich mit Tickets, Verlauf und Prämie. Liest du das auf dem Handy? Tippe einfach auf „Meine Karte ansehen“.",
@@ -226,13 +240,15 @@ const S: Record<L, LoyaltyCardStrings> = {
     cardCode: "កូដកាត",
     reward: "រង្វាន់",
     rewardText: (n, p) => `${n} សំបុត្រ · បញ្ចុះ ${p}%`,
-    journey: (n) => `0 / ${n} សំបុត្រ — ដំណើររបស់អ្នកចាប់ផ្តើមថ្ងៃនេះ`,
+    welcomeTitle: "អ្នកមានសំបុត្រទី 1 រួចហើយ",
+    welcomeText: "នេះជាអំណោយស្វាគមន៍ ហើយវានៅក្នុងកាតរបស់អ្នករួចហើយ។ រាល់ពេលអ្នកមកប្រើសេវា កាតនឹងបន្ថែម 1 សំបុត្រ។",
+    away: (n, p) => `នៅសល់តែ ${n} សំបុត្រទៀត អ្នកនឹងទទួលបានការបញ្ចុះតម្លៃ ${p}% ✨`,
     viewCard: "មើលកាតរបស់ខ្ញុំ",
     fallback: "ប៊ូតុងមិនដំណើរការ? បើកតំណនេះ៖",
     howTitle: "របៀបប្រើកាត",
     steps: (n, p) => [
-      { title: "រក្សាទុកកូដ QR", body: "រក្សាអ៊ីមែលនេះ ឬថតអេក្រង់កូដ QR។ កូដក៏ត្រូវបានភ្ជាប់ជារូបភាពផងដែរ។" },
-      { title: "បង្ហាញរាល់ពេលមកលេង", body: "បន្ទាប់ពីប្រើសេវានីមួយៗ បុគ្គលិកនឹងស្កេនកូដ QR ហើយផ្តល់ឱ្យអ្នក 1 សំបុត្រ។" },
+      { title: "រក្សាទុកអ៊ីមែលនេះ", body: "អ៊ីមែលនេះជាផ្លូវចូលទៅកាតរបស់អ្នក។ អ្នកក៏អាចរក្សាទុករូបភាពកូដ QR ដែលភ្ជាប់មក ដើម្បីបើកកាតបានគ្រប់ពេល។" },
+      { title: "រាល់ពេលមក ទទួលបាន 1 សំបុត្រ", body: "អ្នកមិនចាំបាច់បង្ហាញកូដដល់បុគ្គលិកទេ។ ពេលហាងបញ្ជាក់ការមករបស់អ្នក សំបុត្រនឹងចូលកាត ហើយអ្នកនឹងទទួលបានអ៊ីមែលប្រាប់ចំនួនសំបុត្រថ្មី។" },
       { title: "ពិនិត្យកាតបានគ្រប់ពេល", body: "បើកកាមេរ៉ាទូរស័ព្ទហើយតម្រង់ទៅកូដ QR — កាតរបស់អ្នកនឹងបង្ហាញចំនួនសំបុត្រ ប្រវត្តិ និងរង្វាន់។ ឬចុច “មើលកាតរបស់ខ្ញុំ”។" },
       { title: "ទទួលរង្វាន់", body: `ពេលមាន ${n} សំបុត្រ អ្នកទទួលបានការបញ្ចុះតម្លៃ ${p}% សម្រាប់ការមកលើកក្រោយ។` },
     ],
@@ -257,13 +273,15 @@ const S: Record<L, LoyaltyCardStrings> = {
     cardCode: "รหัสบัตร",
     reward: "สิทธิพิเศษ",
     rewardText: (n, p) => `ครบ ${n} ตั๋ว · ลด ${p}%`,
-    journey: (n) => `0 / ${n} ตั๋ว — การเดินทางของคุณเริ่มต้นวันนี้`,
+    welcomeTitle: "คุณมีตั๋วใบแรกแล้ว",
+    welcomeText: "ตั๋วใบนี้เป็นของขวัญต้อนรับและอยู่ในบัตรของคุณแล้ว ทุกครั้งที่มาใช้บริการ บัตรจะได้รับเพิ่มอีก 1 ใบ",
+    away: (n, p) => `อีกเพียง ${n} ใบ รับส่วนลด ${p}% ✨`,
     viewCard: "ดูบัตรของฉัน",
     fallback: "ปุ่มใช้ไม่ได้? เปิดลิงก์นี้:",
     howTitle: "วิธีใช้บัตร",
     steps: (n, p) => [
-      { title: "เก็บรหัส QR ไว้", body: "เก็บอีเมลนี้ไว้หรือแคปหน้าจอรหัส QR รหัสยังแนบมาเป็นรูปภาพเพื่อบันทึกลงโทรศัพท์ได้" },
-      { title: "แสดงทุกครั้งที่มาใช้บริการ", body: "หลังใช้บริการแต่ละครั้ง พนักงานจะสแกนรหัส QR และมอบตั๋วให้คุณ 1 ใบ" },
+      { title: "เก็บอีเมลนี้ไว้", body: "อีเมลนี้คือทางเข้าสู่บัตรของคุณ และคุณยังบันทึกรูปรหัส QR ที่แนบมาเพื่อเปิดบัตรได้ทุกเมื่อ" },
+      { title: "มาทุกครั้ง รับ 1 ใบ", body: "ไม่ต้องแสดงรหัสให้พนักงาน เมื่อร้านยืนยันการมาใช้บริการ ตั๋วจะเข้าบัตร และคุณจะได้รับอีเมลแจ้งจำนวนตั๋วล่าสุด" },
       { title: "ตรวจสอบบัตรได้ทุกเมื่อ", body: "เปิดกล้องโทรศัพท์แล้วส่องที่รหัส QR บัตรของคุณจะแสดงจำนวนตั๋ว ประวัติ และสิทธิพิเศษ หรือกด “ดูบัตรของฉัน”" },
       { title: "รับสิทธิพิเศษ", body: `เมื่อครบ ${n} ตั๋ว รับส่วนลด ${p}% สำหรับการมาครั้งถัดไป จากนั้นบัตรจะเริ่มสะสมใหม่` },
     ],
@@ -319,24 +337,13 @@ export function memberCard(p: { salon: string; name: string; token: string; qrUr
   </table>`;
 }
 
-/** One numbered slot per ticket (up to 10), the last one a gold star. */
-function ticketSlots(n: number, caption: string) {
-  const shown = Math.min(n, 10);
-  const cells = Array.from({ length: shown }, (_, i) => {
-    const last = i === shown - 1;
-    return `<td style="padding:2px"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td width="24" height="24" align="center" valign="middle" style="width:24px;height:24px;border-radius:50%;border:1.5px ${last ? "solid" : "dashed"} ${last ? C.gold : "#cdbfe0"};color:${last ? C.gold : "#a99bbd"};font-size:${last ? 12 : 10}px;font-weight:700;line-height:24px">${last ? "★" : i + 1}</td></tr></table></td>`;
-  }).join("");
-  return `
-    <table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="margin:14px auto 0"><tr>${cells}</tr></table>
-    <div style="clear:both"></div>
-    <p style="margin:10px 0 0;text-align:center;font-size:12.5px;color:${C.muted};font-style:italic">${esc(caption)}</p>`;
-}
-
 export function loyaltyCardEmail(p: {
   locale: string;
   salon: { name: string; logoUrl: string | null; city: string | null };
   customerName: string;
   token: string;
+  /** Tickets already on the new card. */
+  points: number;
   pointsRequired: number;
   discountPercent: number;
   /** Formatted card price, when the salon charges for the card. */
@@ -352,8 +359,17 @@ export function loyaltyCardEmail(p: {
   const body = [
     `<p style="margin:0 0 14px;font-family:${font};font-size:19px;color:${C.ink}">${esc(t.dear)} <span style="font-style:italic">${esc(p.customerName)}</span>,</p>`,
     para(esc(t.letter(p.salon.name))),
+    ringPanel({
+      locale: p.locale,
+      salon: p.salon.name,
+      name: p.customerName,
+      points: p.points,
+      pointsRequired: p.pointsRequired,
+      caption: t.away(Math.max(0, p.pointsRequired - p.points), p.discountPercent),
+      href: cardUrl,
+    }),
+    p.points > 0 ? notice(esc(t.welcomeTitle), esc(t.welcomeText), "success", 18) : "",
     memberCard({ salon: p.salon.name, name: p.customerName, token: p.token, qrUrl, reward, t, font }),
-    ticketSlots(p.pointsRequired, t.journey(p.pointsRequired)),
     button(cardUrl, esc(t.viewCard), { variant: "gold", fallback: t.fallback }),
     sectionTitle(esc(t.howTitle), 34),
     steps(t.steps(p.pointsRequired, p.discountPercent).map((s) => ({ title: esc(s.title), body: esc(s.body) }))),

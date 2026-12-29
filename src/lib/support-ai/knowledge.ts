@@ -67,8 +67,8 @@ Mời khách đánh giá trên Google: nhập Google Place ID trong Cài đặt 
 
 ### Thẻ tích điểm — /business/dashboard/loyalty
 1. "Cài đặt chương trình": số lần đến để được giảm giá và % giảm (có thể đặt giá bán thẻ).
-2. "Kích hoạt thẻ cho khách": nhập tên, email (điện thoại không bắt buộc) → khách nhận mã QR qua email. Mỗi email chỉ có một thẻ.
-3. Mỗi lần khách đến: "Quét thẻ khi khách đến" — quét QR bằng camera điện thoại hoặc nhập mã trên thẻ → "Cộng 1 điểm".
+2. "Kích hoạt thẻ cho khách": nhập tên, email (điện thoại không bắt buộc) → khách nhận thẻ qua email, có sẵn 1 điểm chào mừng. Mỗi email chỉ có một thẻ.
+3. Mỗi lần khách đến được cộng 1 điểm: tự động khi chủ salon duyệt báo cáo thu nhập của lượt đó (khách không cần đưa mã), hoặc "Quét thẻ khi khách đến" — quét QR bằng camera điện thoại hoặc nhập mã trên thẻ → "Cộng 1 điểm".
 4. Đủ điểm → áp dụng ưu đãi, thẻ về 0 và bắt đầu chu kỳ mới.
 Quy tắc cộng điểm: mỗi lượt hẹn được quét một lần. Lượt hẹn được tính khi đã đến giờ hẹn, còn trên lịch, không bị hủy và không bị đánh dấu "Không đến" (không cần bấm Hoàn thành). Được quét bù tối đa 3 lượt khách đã làm trước ngày làm thẻ. Bấm vào khách để xem thống kê và số lượt hẹn chưa quét.
 Khách xem thẻ của mình tại /account/loyalty.

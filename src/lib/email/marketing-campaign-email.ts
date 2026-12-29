@@ -1,5 +1,6 @@
 import { C, SITE_URL, absoluteUrl, button, emailLayout, esc, headingFont, notice, sectionTitle, steps } from "@/lib/email/ui";
 import { personalize } from "@/lib/marketing-campaign";
+import { ringPanel } from "@/lib/email/loyalty-ring";
 import { loyaltyCardEmailStrings, memberCard } from "@/lib/email/loyalty-card-email";
 import { loyaltyScanUrl } from "@/lib/loyalty";
 
@@ -140,6 +141,17 @@ function loyaltyBlock(card: CampaignLoyaltyCard, salonName: string, locale: stri
       <div style="font-size:11px;font-weight:700;letter-spacing:2.4px;text-transform:uppercase;color:#7a5f2c">♛ ${esc(card.isNew ? t.cardNewTitle : t.cardOldTitle)}</div>
       <p style="margin:8px 0 0;font-size:15px;line-height:1.7;color:${C.text}">${esc(card.isNew ? t.cardNewText(salonName) : t.cardOldText(salonName, card.points, n))}</p>
     </td></tr></table>`,
+    `<div style="height:18px;line-height:18px;font-size:1px">&nbsp;</div>`,
+    ringPanel({
+      locale,
+      salon: salonName,
+      name: card.holder,
+      points: card.points,
+      pointsRequired: n,
+      caption: card.points < n ? lt.away(n - card.points, pct) : `♛ ${lt.rewardText(n, pct)}`,
+      href: loyaltyScanUrl(card.token),
+    }),
+    card.isNew && card.points > 0 ? notice(esc(lt.welcomeTitle), esc(lt.welcomeText), "success", 18) : "",
     memberCard({ salon: salonName, name: card.holder, token: card.token, qrUrl: card.qrUrl, reward: lt.rewardText(n, pct), t: lt, font }),
     card.sample ? `<p style="margin:6px 0 0;text-align:center;font-size:12px;font-style:italic;color:${C.muted}">${esc(t.sample)}</p>` : "",
     button(loyaltyScanUrl(card.token), esc(t.viewCard), { variant: "gold" }),
