@@ -129,7 +129,7 @@ export function StoreExplorer({ stores: first, facets, city: fixedCity, region: 
     );
 
   return (
-    <section id="danh-sach" aria-label={t.hub} className="scroll-mt-20">
+    <section id="danh-sach" aria-label={t.hub} className="scroll-mt-36">
       <div className="rounded-3xl border border-ink-100 bg-white p-4 sm:p-6">
         <h2 id="can-mua" className="text-xl font-extrabold tracking-tight text-ink-900">{t.need}</h2>
         <ul aria-labelledby="can-mua" className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-4">
@@ -215,7 +215,7 @@ export function StoreExplorer({ stores: first, facets, city: fixedCity, region: 
           )}
         </div>
         {(wide || mobileMap) && (
-          <div className="h-[70dvh] overflow-hidden rounded-3xl border border-ink-100 lg:sticky lg:top-24 lg:h-[calc(100dvh-8rem)]">
+          <div className="h-[70dvh] overflow-hidden rounded-3xl border border-ink-100 lg:sticky lg:top-36 lg:h-[calc(100dvh-11rem)]">
             <PlaceMap pins={pins} me={me} lang={lang} region={region.food.id} />
           </div>
         )}

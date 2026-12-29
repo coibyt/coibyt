@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
+import { GuideSwitch } from "@/components/guide-switch";
 import { ImportListPage, importLead, importTitle } from "@/components/imports/list-page";
 import { loadImports } from "@/lib/imports/data";
 import { importMeta } from "@/lib/imports/meta";
@@ -16,5 +17,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function Page({ params }: Props) {
   const { locale } = await params;
   setRequestLocale(locale);
-  return <ImportListPage lang={importLang(locale)} />;
+  return (
+    <>
+      <GuideSwitch on="shops" region="VN" locale={importLang(locale)} />
+      <ImportListPage lang={importLang(locale)} />
+    </>
+  );
 }

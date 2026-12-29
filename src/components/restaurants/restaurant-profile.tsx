@@ -2,6 +2,7 @@
 // introduction, reviews, the owner's form and "this place has closed".
 import { BadgeCheck, CalendarCheck, Globe, MapPin, Navigation, Phone, UtensilsCrossed } from "lucide-react";
 import { Link } from "@/i18n/navigation";
+import { ChannelVideos } from "@/components/listings/channel-videos";
 import { FacebookPage } from "@/components/listings/facebook-page";
 import { ReportClosed } from "@/components/listings/report-closed";
 import { SalonArticle } from "@/components/listings/salon-article";
@@ -13,6 +14,7 @@ import { PlaceMap } from "@/components/restaurants/place-map";
 import { RestaurantPhoto } from "@/components/restaurants/restaurant-photo";
 import { NearStores } from "@/components/groceries/near-stores";
 import { SHOP_REGION_LIST, shopLangIn } from "@/lib/groceries/regions";
+import { restaurantLinks } from "@/lib/guide-links";
 import { prisma } from "@/lib/prisma";
 import { osmHours, restaurantArticle, showHours } from "@/lib/restaurants/article";
 import { loadPlaces, nearest } from "@/lib/restaurants/data";
@@ -23,6 +25,7 @@ import { DAYS, foodText } from "@/lib/restaurants/strings";
 import { listTitle, scopePath } from "@/lib/restaurants/titles";
 import { auAddress, distance, eventId, fmtDay, foodLang, servesBuffet, money, moneyRange, osmUrl, usesOverture, OVERTURE, placePath, regionBase, reviewId, type FoodLang, type Place } from "@/lib/restaurants/types";
 import { vnWords } from "@/lib/restaurants/vietnam-texts";
+import { shopVideos } from "@/lib/shop-videos";
 import { faqJsonLd, jsonLd, localizedUrl } from "@/lib/seo";
 
 const SCHEMA_DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
@@ -38,6 +41,8 @@ export async function RestaurantProfile({ p, lang }: { p: Place; lang: FoodLang 
   const places = await loadPlaces(region, region.cityFiles ? p.city : undefined);
   const near = nearest(places, p);
   const { sections, faq } = restaurantArticle(p, lang, near.slice(0, 3));
+  sections.push(...(await restaurantLinks(p, region, lang)));
+  const videos = shopVideos(p.id);
   const rating = await prisma.listingReview
     .aggregate({ where: { listingId: reviewId(p.id), status: "VISIBLE", parentId: null, rating: { not: null } }, _avg: { rating: true }, _count: { rating: true } })
     .catch(() => null);
@@ -69,7 +74,7 @@ export async function RestaurantProfile({ p, lang }: { p: Place; lang: FoodLang 
       ...(p.menu ? { hasMenu: p.menu } : {}),
       ...(p.since ? { foundingDate: String(p.since) } : {}),
       ...(p.booking ? { acceptsReservations: p.booking } : {}),
-      sameAs: [p.website, p.facebook, p.instagram, p.osm && osmUrl(p.osm)].filter(Boolean),
+      sameAs: [p.website, p.facebook, p.instagram, videos?.url, p.osm && osmUrl(p.osm)].filter(Boolean),
       ...(p.hours ? { openingHoursSpecification: p.hours.flatMap((h, i) => h.split(",").filter(Boolean).map((x) => ({ "@type": "OpeningHoursSpecification", dayOfWeek: `https://schema.org/${SCHEMA_DAYS[i]}`, opens: x.trim().split("-")[0], closes: x.trim().split("-")[1].replace("24:00", "23:59") }))) } : {}),
       ...(rating?._count.rating ? { aggregateRating: { "@type": "AggregateRating", ratingValue: Number(rating._avg.rating!.toFixed(1)), reviewCount: rating._count.rating } } : {}),
     },
@@ -155,6 +160,8 @@ export async function RestaurantProfile({ p, lang }: { p: Place; lang: FoodLang 
 
           <SalonArticle sections={sections} faq={faq} faqTitle={t.faq} />
           {(p.mains || p.dishes?.some((d) => d.price != null)) && <p className="!mt-3 text-sm text-ink-500">{t.prices}</p>}
+
+          {videos && <ChannelVideos id={ev} lang={lang} from={videos} />}
 
           {p.facebook && p.fbEmbed && (
             <section>

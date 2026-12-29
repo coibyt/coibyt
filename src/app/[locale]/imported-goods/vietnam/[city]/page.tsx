@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
+import { GuideSwitch } from "@/components/guide-switch";
 import { ImportListPage, importLead, importTitle } from "@/components/imports/list-page";
 import { cityImports } from "@/lib/imports/data";
 import { importMeta } from "@/lib/imports/meta";
@@ -24,5 +25,10 @@ export default async function Page({ params }: Props) {
   const { locale, city } = await params;
   setRequestLocale(locale);
   if (!isCity(city)) notFound();
-  return <ImportListPage city={city} lang={importLang(locale)} />;
+  return (
+    <>
+      <GuideSwitch on="shops" region="VN" city={city} locale={importLang(locale)} />
+      <ImportListPage city={city} lang={importLang(locale)} />
+    </>
+  );
 }

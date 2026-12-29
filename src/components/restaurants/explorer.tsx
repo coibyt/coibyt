@@ -158,7 +158,7 @@ export function RestaurantExplorer({ initial, total, scope, facets, huge = false
     );
 
   return (
-    <section id="danh-sach" aria-label={t.hub} className="scroll-mt-20">
+    <section id="danh-sach" aria-label={t.hub} className="scroll-mt-36">
       <div className="rounded-3xl border border-ink-100 bg-white p-4 sm:p-5">
         <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
           <label className="relative col-span-2 min-w-0 sm:col-span-1">
@@ -229,7 +229,7 @@ export function RestaurantExplorer({ initial, total, scope, facets, huge = false
           )}
         </div>
         {(wide || mobileMap) && (
-          <div className="h-[70dvh] overflow-hidden rounded-3xl border border-ink-100 lg:sticky lg:top-24 lg:h-[calc(100dvh-8rem)]">
+          <div className="h-[70dvh] overflow-hidden rounded-3xl border border-ink-100 lg:sticky lg:top-36 lg:h-[calc(100dvh-11rem)]">
             <PlaceMap pins={huge && !active && towns.length ? towns : pins} me={me} region={regionId} lang={lang} />
           </div>
         )}

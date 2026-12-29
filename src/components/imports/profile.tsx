@@ -5,21 +5,25 @@ import { Link } from "@/i18n/navigation";
 import { KindIcon } from "@/components/imports/kind-icon";
 import { LiveOpenBadge } from "@/components/imports/open-badge";
 import { ReportClosed } from "@/components/listings/report-closed";
+import { ChannelVideos } from "@/components/listings/channel-videos";
 import { SalonArticle } from "@/components/listings/salon-article";
 import { SalonReviews } from "@/components/listings/salon-reviews";
 import { TrackLink } from "@/components/listings/track-link";
 import { OwnerForm } from "@/components/restaurants/owner-form";
 import { PlaceMap } from "@/components/restaurants/place-map";
 import { around } from "@/lib/groceries/data";
+import { storeLinks } from "@/lib/guide-links";
 import { cityImports } from "@/lib/imports/data";
 import { CHAINS, CITIES, GOODS, KINDS, ORIGINS, areaName, goodsText, importName, originsText } from "@/lib/imports/names";
 import { IMPORTS } from "@/lib/imports/strings";
 import { IMPORT_BASE, IMPORT_DAY, importEventId, importPath, importReviewId, onMap, type ImportStore, type Lang } from "@/lib/imports/types";
 import { prisma } from "@/lib/prisma";
+import { REGIONS } from "@/lib/restaurants/regions";
 import { showHours } from "@/lib/restaurants/article";
 import { groupHours } from "@/lib/restaurants/hours";
 import { DAYS } from "@/lib/restaurants/strings";
 import { distance, fmtDay } from "@/lib/restaurants/types";
+import { shopVideos } from "@/lib/shop-videos";
 import { faqJsonLd, jsonLd, localizedUrl } from "@/lib/seo";
 
 const SCHEMA_DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
@@ -58,6 +62,8 @@ export async function ImportProfile({ p, lang }: { p: ImportStore; lang: Lang })
   const siblings = others.filter((s) => s.chain === p.chain).sort((a, b) => Number(b.area === p.area) - Number(a.area === p.area)).slice(0, 6);
   const c = CHAINS[p.chain], name = importName(p), where = CITIES[p.city], area = areaName(p.area, lang);
   const { sections, faq } = article(p, lang);
+  const related = await storeLinks(REGIONS.VN, p.city, lang);
+  const videos = shopVideos(`import:${p.chain}`);
   const url = localizedUrl(lang, importPath(p));
   const ev = importEventId(p.id);
   const directions = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(`${c.name}, ${p.address}`)}`;
@@ -196,7 +202,8 @@ export async function ImportProfile({ p, lang }: { p: ImportStore; lang: Lang })
             </p>
           </section>
 
-          <SalonArticle sections={sections} faq={faq} faqTitle={t.faq} />
+          <SalonArticle sections={[...sections, ...related]} faq={faq} faqTitle={t.faq} />
+          {videos && <ChannelVideos id={ev} lang={lang} from={videos} />}
 
           {siblings.length > 0 && (
             <section>

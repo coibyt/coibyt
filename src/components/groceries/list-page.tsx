@@ -55,7 +55,7 @@ export async function GroceryListPage({ region, city, suburb, lang }: { region: 
         <span aria-hidden className="pointer-events-none absolute -right-4 top-1/2 hidden -translate-y-1/2 select-none text-[13rem] font-bold leading-none text-[#e8d3a6]/10 md:block">
           市場
         </span>
-        <div className="container relative py-10 sm:py-14">
+        <div className="container relative py-5 sm:py-14">
           <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-x-2 text-sm text-white/80">
             {crumbs.map(([name, p], i) => (
               <span key={p} className="flex items-center gap-2">
@@ -64,8 +64,8 @@ export async function GroceryListPage({ region, city, suburb, lang }: { region: 
               </span>
             ))}
           </nav>
-          <h1 className="mt-3 max-w-3xl text-balance text-3xl font-extrabold tracking-tight sm:text-5xl">{title.replace("châu Á", "châu\u00a0Á").replace("Phần Lan", "Phần\u00a0Lan").replace("Ba Lan", "Ba\u00a0Lan")}</h1>
-          <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/85 sm:text-lg">{groceryLead(city, stores, lang)}</p>
+          <h1 className="mt-1 max-w-3xl text-balance text-[1.7rem] font-extrabold leading-tight sm:mt-3 tracking-tight sm:text-5xl">{title.replace("châu Á", "châu\u00a0Á").replace("Phần Lan", "Phần\u00a0Lan").replace("Ba Lan", "Ba\u00a0Lan")}</h1>
+          <p className="mt-2.5 max-w-2xl text-[15px] leading-relaxed text-white/85 sm:mt-4 sm:text-lg">{groceryLead(city, stores, lang)}</p>
         </div>
       </header>
 
@@ -188,7 +188,7 @@ export async function GroceryListPage({ region, city, suburb, lang }: { region: 
           )}
         </p>
         {!city && others.length > 0 && (
-          <section>
+          <section id="countries" className="scroll-mt-36">
             <h2 className="text-lg font-bold text-ink-900">{t.otherCountries}</h2>
             <ul className="mt-3 flex flex-wrap gap-2">
               {others.map(({ region: r }) => (

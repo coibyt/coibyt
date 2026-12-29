@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
+import { GuideSwitch } from "@/components/guide-switch";
 import { RestaurantListPage } from "@/components/restaurants/list-page";
 import { RestaurantProfile } from "@/components/restaurants/restaurant-profile";
 import type { Region } from "@/lib/restaurants/regions";
@@ -10,5 +11,10 @@ export async function GuidePage({ locale, parts, region }: { locale: string; par
   setRequestLocale(locale);
   const f = await findPage(locale, parts, region);
   if (!f) notFound();
-  return f.scope ? <RestaurantListPage scope={f.scope} lang={f.lang} /> : <RestaurantProfile p={f.place} lang={f.lang} />;
+  return (
+    <>
+      <GuideSwitch on="food" region={f.region} city={f.scope ? f.scope.city : f.place.city} locale={f.lang} />
+      {f.scope ? <RestaurantListPage scope={f.scope} lang={f.lang} /> : <RestaurantProfile p={f.place} lang={f.lang} />}
+    </>
+  );
 }

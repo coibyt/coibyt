@@ -132,7 +132,7 @@ export function ImportExplorer({ initial, total, kinds, city: fixedCity, lang }:
   const missing = found.length - pins.length;
 
   return (
-    <section id="danh-sach" aria-label={t.hub} className="scroll-mt-20">
+    <section id="danh-sach" aria-label={t.hub} className="scroll-mt-36">
       <div className="rounded-3xl border border-ink-100 bg-white p-4 sm:p-6">
         <h2 id="kieu" className="text-xl font-extrabold tracking-tight text-ink-900">{t.kind}</h2>
         <ul aria-labelledby="kieu" className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-3">
@@ -216,8 +216,8 @@ export function ImportExplorer({ initial, total, kinds, city: fixedCity, lang }:
           )}
         </div>
         {(wide || mobileMap) && (
-          <div className="lg:sticky lg:top-24">
-            <div className="h-[70dvh] overflow-hidden rounded-3xl border border-ink-100 lg:h-[calc(100dvh-11rem)]">
+          <div className="lg:sticky lg:top-36">
+            <div className="h-[70dvh] overflow-hidden rounded-3xl border border-ink-100 lg:h-[calc(100dvh-14rem)]">
               <PlaceMap pins={pins} me={me} lang={lang} />
             </div>
             {all && missing > 0 && <p className="mt-2 text-sm text-ink-600">{t.notOnMap(missing)}</p>}

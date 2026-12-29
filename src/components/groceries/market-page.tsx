@@ -45,7 +45,7 @@ export async function MarketPage({ m, lang }: { m: Market; lang: Lang }) {
         <script key={i} type="application/ld+json" dangerouslySetInnerHTML={jsonLd(d)} />
       ))}
       <header className="bg-primary-800 text-white">
-        <div className="container py-10 sm:py-14">
+        <div className="container py-5 sm:py-14">
           <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-x-2 text-sm text-white/80">
             {crumbs.map(([name, p], i) => (
               <span key={p} className="flex items-center gap-2">
@@ -54,8 +54,8 @@ export async function MarketPage({ m, lang }: { m: Market; lang: Lang }) {
               </span>
             ))}
           </nav>
-          <h1 className="mt-3 max-w-3xl text-balance text-3xl font-extrabold tracking-tight sm:text-5xl">{title}</h1>
-          <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/85 sm:text-lg">{m.lead[lang]}</p>
+          <h1 className="mt-1 max-w-3xl text-balance text-[1.7rem] font-extrabold leading-tight sm:mt-3 tracking-tight sm:text-5xl">{title}</h1>
+          <p className="mt-2.5 max-w-2xl text-[15px] leading-relaxed text-white/85 sm:mt-4 sm:text-lg">{m.lead[lang]}</p>
           <p className="mt-4 flex items-start gap-2 text-white/85">
             <MapPin className="mt-0.5 h-5 w-5 shrink-0" aria-hidden />
             {m.address}

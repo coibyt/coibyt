@@ -75,7 +75,7 @@ export async function RestaurantListPage({ scope, lang }: { scope: Scope; lang: 
         <span aria-hidden className="pointer-events-none absolute -right-4 top-1/2 hidden -translate-y-1/2 select-none text-[13rem] font-bold leading-none text-[#e8d3a6]/10 md:block">
           {scope.country ? COUNTRIES[scope.country].own : region.base ? region.name.vi : "亞洲"}
         </span>
-        <div className="container relative py-10 sm:py-14">
+        <div className="container relative py-5 sm:py-14">
           <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-x-2 text-sm text-white/80">
             <Link href="/" className="py-2 hover:text-white">{t.home}</Link>
             {crumbs.map(([name, path], i) => (
@@ -85,10 +85,10 @@ export async function RestaurantListPage({ scope, lang }: { scope: Scope; lang: 
               </span>
             ))}
           </nav>
-          <h1 className="mt-3 max-w-3xl text-balance text-3xl font-extrabold tracking-tight sm:text-5xl">{title.replace("châu Á", "châu\u00a0Á").replace("Phần Lan", "Phần\u00a0Lan").replace("Ba Lan", "Ba\u00a0Lan")}</h1>
-          <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/85 sm:text-lg">{hub ? hubLead(s, lang, region) : listLead(scope, places, lang)}</p>
+          <h1 className="mt-1 max-w-3xl text-balance text-[1.7rem] font-extrabold leading-tight sm:mt-3 tracking-tight sm:text-5xl">{title.replace("châu Á", "châu\u00a0Á").replace("Phần Lan", "Phần\u00a0Lan").replace("Ba Lan", "Ba\u00a0Lan")}</h1>
+          <p className="mt-2.5 max-w-2xl text-[15px] leading-relaxed text-white/85 sm:mt-4 sm:text-lg">{hub ? hubLead(s, lang, region) : listLead(scope, places, lang)}</p>
           {offers.length > 0 && (
-            <p className="mt-6 flex flex-wrap gap-3">
+            <p className="mt-4 flex flex-wrap gap-2 sm:mt-6 sm:gap-3">
               {offers.map(([s, n]) => (
                 <Link key={scopePath(s)} href={scopePath(s)} className="inline-flex min-h-[48px] items-center gap-2 rounded-full bg-[#e8d3a6] px-6 text-sm font-bold text-primary-900 hover:bg-[#f1e2c1]">
                   <UtensilsCrossed className="h-4 w-4" aria-hidden /> {listTitle(s, lang)} <span className="font-semibold">({n})</span>
@@ -97,7 +97,7 @@ export async function RestaurantListPage({ scope, lang }: { scope: Scope; lang: 
             </p>
           )}
           {hub && (
-            <ul className="-mx-4 mt-7 flex gap-2 overflow-x-auto px-4 pb-2 sm:mx-0 sm:max-w-4xl sm:flex-wrap sm:px-0 sm:pb-0">
+            <ul className="-mx-4 mt-3 flex gap-2 overflow-x-auto px-4 [scrollbar-width:none] sm:mt-7 sm:mx-0 sm:max-w-4xl sm:flex-wrap sm:px-0 sm:pb-0">
               {countries.map(([c, n]) => (
                 <li key={c} className="shrink-0">
                   <Link href={`${base}/${c}`} className="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-[#e8d3a6]/40 bg-white/5 px-4 text-sm font-semibold text-white hover:bg-white/15">

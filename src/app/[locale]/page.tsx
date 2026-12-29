@@ -15,7 +15,7 @@ import { directoryHrefForCategory, langOf } from "@/lib/listings";
 import { HomeMap } from "@/components/listings/home-map";
 import { HomeRestaurants } from "@/components/restaurants/home-band";
 import { HomeShopping } from "@/components/home-shopping";
-import { restaurantRegion } from "@/lib/home-restaurants";
+import { homeGuides, restaurantRegion } from "@/lib/home-restaurants";
 import { regionBase } from "@/lib/restaurants/types";
 import { HomeWebsiteShowcase } from "@/components/home-website-showcase";
 import { MAP_START, mapCountryFor } from "@/lib/listings/map-country";
@@ -108,7 +108,7 @@ export default async function HomePage({
   return (
     <div className={siteSerif.variable}>
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(structured)} />
-      <HomeHero locale={locale} title={t("heroTitle")} subtitle={t("heroSubtitle")} ownerLink={promo.pill} restaurants={food ? regionBase(food) : null} />
+      <HomeHero locale={locale} title={t("heroTitle")} subtitle={t("heroSubtitle")} ownerLink={promo.pill} guides={homeGuides(country, locale)} />
 
       {/* Services: the categories, once (the hero no longer repeats them). */}
       <section className="bg-white">

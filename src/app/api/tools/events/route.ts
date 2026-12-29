@@ -28,16 +28,16 @@ const ALLOWED: Record<string, string[]> = {
  * Google map / Google Maps) — only ids that exist are counted. */
 async function listingEventOk(event: string) {
   // A restaurant of the Asian restaurant guide: "out:food-<id>".
-  const food = /^(?:out|gmaps|fb|fbshow|ig|tel):(food-[a-z0-9-]{2,100})$/.exec(event);
+  const food = /^(?:out|gmaps|fb|fbshow|ig|tel|video):(food-[a-z0-9-]{2,100})$/.exec(event);
   if (food && (await isFoodId(food[1], "food-"))) return true;
   // A store of the Asian grocery guide: "out:shop-<id>".
-  const shop = /^(?:out|gmaps|fb|fbshow|ig|tel):(shop-[a-z0-9-]{2,100})$/.exec(event);
+  const shop = /^(?:out|gmaps|fb|fbshow|ig|tel|video):(shop-[a-z0-9-]{2,100})$/.exec(event);
   if (shop && (await isShopId(shop[1], "shop-"))) return true;
   // A place of the second-hand guide: "out:flea-<id>".
   const flea = /^(?:out|gmaps|fb|ig|tel):(flea-[a-z0-9-]{2,100})$/.exec(event);
   if (flea && (await isFleaId(flea[1], "flea-"))) return true;
   // A store with imported goods in Vietnam: "out:import-<id>".
-  const imported = /^(?:out|gmaps|tel):(import-[a-z0-9-]{2,100})$/.exec(event);
+  const imported = /^(?:out|gmaps|tel|video):(import-[a-z0-9-]{2,100})$/.exec(event);
   if (imported && (await isImportId(imported[1], "import-"))) return true;
   const m = /^(out|claim|book|map|gmaps|profile|newtab|zalo|wa|fb|fbshow|tt|ig|tab|closed|view|tel):([a-z0-9-]{2,80})$/.exec(event);
   if (!m) return false;

@@ -2,6 +2,7 @@
 // visitors' tips, reviews, restaurants nearby, the owner's form and "this store has closed".
 import { BadgeCheck, Check, Globe, MapPin, Navigation, Phone, ShoppingCart } from "lucide-react";
 import { Link } from "@/i18n/navigation";
+import { ChannelVideos } from "@/components/listings/channel-videos";
 import { FacebookPage } from "@/components/listings/facebook-page";
 import { ReportClosed } from "@/components/listings/report-closed";
 import { SalonArticle } from "@/components/listings/salon-article";
@@ -24,12 +25,14 @@ import { listPath } from "@/lib/groceries/titles";
 import { nextOpenSundays } from "@/lib/groceries/sundays";
 import { approvedTips } from "@/lib/groceries/tips";
 import { shopEventId, shopReviewId, storeName, storePath, type Lang, type Store } from "@/lib/groceries/types";
+import { storeLinks } from "@/lib/guide-links";
 import { prisma } from "@/lib/prisma";
 import { showHours } from "@/lib/restaurants/article";
 import { placesNear } from "@/lib/restaurants/data";
 import { groupHours } from "@/lib/restaurants/hours";
 import { DAYS } from "@/lib/restaurants/strings";
 import { fmtDay, osmUrl } from "@/lib/restaurants/types";
+import { shopVideos } from "@/lib/shop-videos";
 import { faqJsonLd, jsonLd, localizedUrl } from "@/lib/seo";
 
 const SCHEMA_DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
@@ -59,6 +62,8 @@ export async function StoreProfile({ p, lang }: { p: Store; lang: Lang }) {
   const name = storeName(p);
   const suburb = p.district && suburbPages(stores, p.city).some(([s]) => s === p.district) ? { slug: p.district, name: p.suburb! } : null;
   const { sections, faq } = storeArticle(p, lang, nearFood.slice(0, 3), cityPage, market);
+  sections.push(...(await storeLinks(region.food, p.city, lang)));
+  const videos = shopVideos(p.id);
   const url = localizedUrl(lang, storePath(p));
   const ev = shopEventId(p.id);
   const directions = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(p.address ? `${p.name}, ${p.address}` : `${p.lat},${p.lng}`)}`;
@@ -85,7 +90,7 @@ export async function StoreProfile({ p, lang }: { p: Store; lang: Lang }) {
       ...(p.phone ? { telephone: p.phone } : {}),
       ...(photos.length ? { image: photos } : {}),
       ...(p.since ? { foundingDate: String(p.since) } : {}),
-      sameAs: [p.website, p.facebook, p.instagram, p.osm && osmUrl(p.osm)].filter(Boolean),
+      sameAs: [p.website, p.facebook, p.instagram, videos?.url, p.osm && osmUrl(p.osm)].filter(Boolean),
       ...(p.goods?.length ? { makesOffer: p.goods.map((g) => ({ "@type": "Offer", itemOffered: { "@type": "Product", name: GOODS[g][lang] } })) } : {}),
       ...(p.hours ? { openingHoursSpecification: p.hours.flatMap((h, i) => (i === 6 && p.tradingSundays ? "" : h).split(",").filter(Boolean).map((x) => ({ "@type": "OpeningHoursSpecification", dayOfWeek: `https://schema.org/${SCHEMA_DAYS[i]}`, opens: x.trim().split("-")[0], closes: x.trim().split("-")[1].replace("24:00", "23:59") }))) } : {}),
       ...(rating?._count.rating ? { aggregateRating: { "@type": "AggregateRating", ratingValue: Number(rating._avg.rating!.toFixed(1)), reviewCount: rating._count.rating } } : {}),
@@ -277,6 +282,8 @@ export async function StoreProfile({ p, lang }: { p: Store; lang: Lang }) {
           {photos.length > 0 && <p className={`text-sm text-ink-500 ${photos.length > 1 ? "!mt-3" : ""}`}>{t.photoCredit(host(p.website ?? photos[0]))}{p.chainPhotos && ` ${t.chainPhotos}`}</p>}
 
           <SalonArticle sections={sections} faq={faq} faqTitle={t.faq} />
+
+          {videos && <ChannelVideos id={ev} lang={lang} from={videos} />}
 
           {p.facebook && p.fbEmbed && (
             <section>

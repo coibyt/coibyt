@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
+import { GuideSwitch } from "@/components/guide-switch";
 import { ImportProfile } from "@/components/imports/profile";
 import { findImport, importIndexable } from "@/lib/imports/data";
 import { importMeta } from "@/lib/imports/meta";
@@ -31,5 +32,10 @@ export default async function Page({ params }: Props) {
   setRequestLocale(locale);
   const p = await find(city, store);
   if (!p) notFound();
-  return <ImportProfile p={p} lang={importLang(locale)} />;
+  return (
+    <>
+      <GuideSwitch on="shops" region="VN" city={city} locale={importLang(locale)} />
+      <ImportProfile p={p} lang={importLang(locale)} />
+    </>
+  );
 }
