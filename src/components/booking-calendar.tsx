@@ -54,6 +54,9 @@ import { MoveBranchButton } from "@/components/move-branch-button";
 import { IncomeOverdueBanner } from "@/components/income-overdue-banner";
 import { ExternalBusyEditor, type ExternalBusyBlock } from "@/components/external-busy-editor";
 import { BookingRepeatControls } from "@/components/booking-repeat";
+import { BookingLoyaltyCard } from "@/components/booking-loyalty";
+import { useBookingLoyalty } from "@/hooks/use-booking-loyalty";
+import { bookingLoyaltyStrings } from "@/lib/booking-loyalty-strings";
 import { WarrantyCustomerFields, type WarrantyCustomer } from "@/components/warranty-customer-fields";
 
 interface StaffOption {
@@ -995,6 +998,15 @@ export function BookingCalendar({
     reloadBookings();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [fromStr, toStr]);
+
+  // Loyalty cards of the customers on screen — the owner's eyes only: staff
+  // never ask, and the API refuses them. The month view shows no single booking.
+  const L = bookingLoyaltyStrings(locale);
+  const loyalty = useBookingLoyalty(
+    isOwner,
+    [...(view === "month" ? [] : bookings.map((b) => b.customerId)), ...(activeBooking ? [activeBooking.customerId] : [])],
+    bookings
+  );
 
   function minutesFromMidnight(iso: string) {
     const d = toZonedTime(new Date(iso), businessTimezone);
@@ -2418,6 +2430,7 @@ export function BookingCalendar({
     const online = b.source === "WEBSITE";
     const own = live ? (online ? onlineColors : bookingColors) : null;
     const visit = visitOf.get(blockKey(b));
+    const rewardReady = !!loyalty[b.customerId]?.ready;
     const ownStyle = own ? { backgroundColor: own.bg, color: own.text, borderColor: own.text } : {};
     return (
       <button
@@ -2430,7 +2443,9 @@ export function BookingCalendar({
           setCustomerDetail(null);
           setShowCancelPicker(false);
         }}
-        className={`absolute z-20 overflow-hidden rounded-xl border-l-[3px] px-2 py-1 text-left text-[11px] shadow-sm ring-1 ring-black/5 transition hover:z-30 hover:-translate-y-px hover:shadow-md ${
+        className={`absolute z-20 overflow-hidden rounded-xl border-l-[3px] py-1 pl-2 text-left text-[11px] shadow-sm ring-1 ring-black/5 transition hover:z-30 hover:-translate-y-px hover:shadow-md ${
+          rewardReady ? "pr-3.5" : "pr-2"
+        } ${
           lane ? "" : "left-1 right-1"
         } ${
           own
@@ -2456,6 +2471,15 @@ export function BookingCalendar({
             : { ...ownStyle, top, height }
         }
       >
+        {/* Reward waiting: sits in the block's own right margin, clear of the time and the name. */}
+        {rewardReady && (
+          <span
+            role="img"
+            aria-label={L.readyShort}
+            title={L.readyShort}
+            className="absolute right-0.5 top-1 h-2.5 w-2.5 rounded-full bg-red-600 ring-1 ring-white"
+          />
+        )}
         <p className="flex items-center gap-1 truncate font-medium leading-tight">
           <span className="truncate opacity-70">{timeLabel}</span>
           {b.recurringEveryWeeks ? <Repeat className="ml-auto h-2.5 w-2.5 shrink-0 opacity-70" aria-label="↻" /> : null}
@@ -2690,6 +2714,12 @@ export function BookingCalendar({
             </span>
             {P.legendUnconfirmed}
           </span>
+          {bookings.some((b) => loyalty[b.customerId]?.ready) && (
+            <span className="flex items-center gap-1.5">
+              <span className="h-2.5 w-2.5 rounded-full bg-red-600" />
+              {L.readyShort}
+            </span>
+          )}
           {bookings.some((b) => b.status === "PENDING_APPROVAL") && (
             <span className="flex items-center gap-1.5" title={P.pendingApproval}>
               <span className="flex h-4 w-6 items-center justify-center rounded-md border-l-[3px] border-amber-500 bg-amber-50 text-amber-800 ring-1 ring-black/5">
@@ -3268,6 +3298,7 @@ export function BookingCalendar({
                 </button>
               </div>
             </div>
+            {isOwner && <BookingLoyaltyCard glance={loyalty[activeBooking.customerId]} locale={locale} />}
             <div className="space-y-1.5 text-sm">
               {activeBooking.slots.length > 1 && (
                 <p className="flex items-center gap-1.5 rounded-lg bg-primary-50 px-2.5 py-1.5 text-xs font-semibold text-primary-800">

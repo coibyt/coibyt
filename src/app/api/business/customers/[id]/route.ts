@@ -78,7 +78,8 @@ export async function GET(
   // eligible visit in order: the last few visits from before the card was
   // made, then every visit since. A reward is applied after every Nth scan.
   const timezone = business?.timezone ?? "UTC";
-  const card = await prisma.loyaltyCard.findUnique({
+  // Loyalty points are for the owner only: staff get none of it in this answer.
+  const card = !access.isOwner ? null : await prisma.loyaltyCard.findUnique({
     where: { businessId_customerEmail: { businessId: currentId, customerEmail: customer.email.toLowerCase() } },
     select: {
       token: true,
@@ -178,7 +179,7 @@ export async function GET(
       })
     )?.note ?? "",
     card: card ? { token: card.token, points: card.points } : null,
-    loyalty: business?.loyaltyProgram
+    loyalty: access.isOwner && business?.loyaltyProgram
       ? {
           pointsRequired: business.loyaltyProgram.pointsRequired,
           discountPercent: business.loyaltyProgram.discountPercent,
