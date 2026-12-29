@@ -224,6 +224,9 @@ interface CustomerDetail {
     businessId: string;
     branchName: string;
     startsAt: string;
+    endsAt: string;
+    /** The branch's own time zone. */
+    timezone: string;
     status: string;
     staffName: string | null;
     cancelReason: string | null;
@@ -726,7 +729,13 @@ export function BookingCalendar({
   const dfLocale = locale === "vi" ? vi : locale === "fi" ? fi : undefined;
   const viewerTimezone = useViewerTimezone();
   const [view, setView] = useState<ViewMode>("day");
-  const [anchorDate, setAnchorDate] = useState(() => toZonedTime(new Date(), businessTimezone));
+  const [anchorDate, setAnchorDate] = useState(() => {
+    // ?day=2026-12-29: a link to one visit starts on that visit's day.
+    const [, y, m, d] = /^(\d{4})-(\d{2})-(\d{2})$/.exec(searchParams.get("day") ?? "") ?? [];
+    return y ? new Date(Number(y), Number(m) - 1, Number(d), 12) : toZonedTime(new Date(), businessTimezone);
+  });
+  // The booking a link pointed at: scrolled to and ringed once its day is on screen.
+  const [focusBookingId, setFocusBookingId] = useState<string | null>(() => searchParams.get("open"));
   const [bookings, setBookings] = useState<CalendarBooking[]>([]);
   const [loading, setLoading] = useState(true);
   const [activeBooking, setActiveBooking] = useState<CalendarBooking | null>(null);
@@ -1414,7 +1423,9 @@ export function BookingCalendar({
   // history — same branch jumps there in place; a visit at another of the
   // owner's branches switches the active branch first, then lands back on
   // this page with `?edit=` so the effect below picks it back up.
-  async function openBookingFromHistory(bookingId: string, bookingBusinessId: string) {
+  // `how` "open" shows the visit in the calendar on its own day instead.
+  async function openBookingFromHistory(visit: CustomerDetail["bookings"][number], how: "open" | "edit") {
+    const { id: bookingId, businessId: bookingBusinessId } = visit;
     setJumpingToBookingId(bookingId);
     try {
       if (bookingBusinessId !== businessId) {
@@ -1423,7 +1434,7 @@ export function BookingCalendar({
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ businessId: bookingBusinessId }),
         });
-        window.location.href = `${getPathname({ href: "/business/dashboard/bookings", locale })}?edit=${bookingId}`;
+        window.location.href = `${getPathname({ href: "/business/dashboard/bookings", locale })}?${how}=${bookingId}&day=${formatInTimeZone(visit.startsAt, visit.timezone, "yyyy-MM-dd")}`;
         return;
       }
       const res = await fetch(`/api/business/bookings/${bookingId}`);
@@ -1432,27 +1443,50 @@ export function BookingCalendar({
       setActiveBooking(null);
       setEditTimeOff(null);
       setCustomerDetail(null);
-      if (data.status === "CANCELLED") {
-        setActiveBooking(data);
-      } else {
-        startEditBooking(data);
-      }
+      if (how === "open") showOnItsDay(data);
+      else if (data.status === "CANCELLED") setActiveBooking(data);
+      else startEditBooking(data);
     } finally {
       setJumpingToBookingId(null);
     }
   }
 
+  /** The day view on this booking's day, with the booking ringed. Cancelled and
+   * no-show ones aren't drawn on the grid, so their details open instead. */
+  function showOnItsDay(b: CalendarBooking) {
+    setView("day");
+    setAnchorDate(toZonedTime(new Date(b.startsAt), businessTimezone));
+    if (b.status === "CANCELLED" || b.status === "NO_SHOW") setActiveBooking(b);
+    else setFocusBookingId(b.id);
+  }
+
+  // Once the linked booking is on the grid: bring it into view, and let the ring fade out after a while.
+  useEffect(() => {
+    if (!focusBookingId || !bookings.some((b) => b.id === focusBookingId)) return;
+    const raf = requestAnimationFrame(() =>
+      document.querySelector(`[data-booking="${CSS.escape(focusBookingId)}"]`)?.scrollIntoView({ block: "center", inline: "center", behavior: "smooth" })
+    );
+    const timer = setTimeout(() => setFocusBookingId(null), 9000);
+    return () => {
+      cancelAnimationFrame(raf);
+      clearTimeout(timer);
+    };
+  }, [focusBookingId, bookings]);
+
   // Lands here after `openBookingFromHistory` switched branches — picks the
   // booking back up on this (now active) branch and opens it the same way,
   // then drops the query param so a refresh doesn't reopen it.
   useEffect(() => {
-    const editId = searchParams.get("edit");
+    const openId = searchParams.get("open");
+    const editId = searchParams.get("edit") ?? openId;
     if (!editId) return;
     (async () => {
       const res = await fetch(`/api/business/bookings/${editId}`);
       if (res.ok) {
         const data: CalendarBooking = await res.json();
-        if (data.status === "CANCELLED") {
+        if (openId) {
+          showOnItsDay(data);
+        } else if (data.status === "CANCELLED") {
           setActiveBooking(data);
         } else {
           startEditBooking(data);
@@ -2308,13 +2342,21 @@ export function BookingCalendar({
                       ) : (() => { const b = item.b; return (
                       <li key={b.id}>
                         <div className="flex justify-between gap-2">
-                          <span className="truncate">
-                            {new Date(b.startsAt).toLocaleDateString(
-                              locale === "vi" ? "vi-VN" : locale === "fi" ? "fi-FI" : "en-US",
-                              { dateStyle: "medium" }
-                            )}{" "}
+                          <button
+                            type="button"
+                            disabled={jumpingToBookingId !== null}
+                            onClick={() => openBookingFromHistory(b, "open")}
+                            className="min-w-0 text-left hover:underline disabled:opacity-50"
+                          >
+                            <span className="font-semibold tabular-nums text-ink-700">
+                              {`${formatInTimeZone(b.startsAt, b.timezone, "HH:mm")}–${formatInTimeZone(b.endsAt, b.timezone, "HH:mm")}, `}
+                              {new Date(b.startsAt).toLocaleDateString(
+                                locale === "vi" ? "vi-VN" : locale === "fi" ? "fi-FI" : "en-US",
+                                { dateStyle: "medium", timeZone: b.timezone }
+                              )}
+                            </span>{" "}
                             — {b.serviceName}
-                          </span>
+                          </button>
                           <span className="shrink-0">{formatMoney(b.priceCents, b.currency, locale)}</span>
                         </div>
                         <div className="flex flex-wrap items-center gap-x-2">
@@ -2327,7 +2369,7 @@ export function BookingCalendar({
                           <button
                             type="button"
                             disabled={jumpingToBookingId === b.id}
-                            onClick={() => openBookingFromHistory(b.id, b.businessId)}
+                            onClick={() => openBookingFromHistory(b, "edit")}
                             className="font-medium text-primary-600 hover:underline disabled:opacity-50"
                           >
                             {jumpingToBookingId === b.id
@@ -2435,6 +2477,7 @@ export function BookingCalendar({
     return (
       <button
         key={b.id}
+        data-booking={b.id}
         draggable={["PENDING_PAYMENT", "CONFIRMED", "PENDING_APPROVAL"].includes(b.status) && canActOn(b.staffId)}
         onDragStart={() => (draggingId.current = `${b.id}|${b.slotKey}`)}
         onClick={(e) => {
@@ -2457,7 +2500,7 @@ export function BookingCalendar({
                 : STATUS_BG[b.status] ?? "bg-mist-100 border-ink-400 text-ink-700"
         } ${isUnconfirmed(b) ? "!border-dashed !border-amber-500 !ring-amber-300" : ""} ${
           visit && activeVisit?.id === visit.id ? "!ring-2 !ring-primary-400" : ""
-        }`}
+        } ${focusBookingId === b.id ? "!z-30 !ring-4 !ring-[#d9b25c]" : ""}`}
         title={isUnconfirmed(b) ? P.unconfirmedHint : b.status === "PENDING_APPROVAL" ? P.pendingApproval : online ? sourceLabels.online : sourceLabels.manual}
         style={
           lane

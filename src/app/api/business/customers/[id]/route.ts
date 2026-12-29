@@ -4,6 +4,7 @@ import { customerScopeBusinessIds, getBusinessAccess } from "@/lib/current-busin
 import { prisma } from "@/lib/prisma";
 import { LOYALTY_BACKDATE_VISITS } from "@/lib/loyalty";
 import { formatInTimeZone } from "date-fns-tz";
+import { serviceSlots } from "@/lib/booking-slots";
 import { invoicePublicUrl } from "@/lib/invoices";
 
 /** A customer's history across the branches this viewer can see. Loyalty
@@ -42,6 +43,24 @@ export async function GET(
       id: true,
       businessId: true,
       startsAt: true,
+      endsAt: true,
+      createdAt: true,
+      source: true,
+      staffId: true,
+      addOns: { select: { name: true, priceCents: true, durationMin: true } },
+      extraServices: {
+        select: {
+          id: true,
+          name: true,
+          priceCents: true,
+          durationMin: true,
+          staffId: true,
+          startsAt: true,
+          endsAt: true,
+          staff: { select: { name: true } },
+        },
+        orderBy: { id: "asc" },
+      },
       customerNote: true,
       status: true,
       priceCents: true,
@@ -49,7 +68,7 @@ export async function GET(
       cancelReason: true,
       service: { select: { name: true } },
       staff: { select: { name: true } },
-      business: { select: { name: true } },
+      business: { select: { name: true, timezone: true } },
       customer: { select: { name: true, phone: true, email: true } },
     },
     orderBy: { startsAt: "desc" },
@@ -157,6 +176,19 @@ export async function GET(
       businessId: b.businessId,
       branchName: b.business.name,
       startsAt: b.startsAt.toISOString(),
+      endsAt: b.endsAt.toISOString(),
+      // The branch's own clock: what the appointment's time and day are shown in.
+      timezone: b.business.timezone,
+      createdAt: b.createdAt.toISOString(),
+      online: b.source === "WEBSITE",
+      slots: serviceSlots(b).map((sl) => ({
+        name: sl.name,
+        startsAt: sl.startsAt.toISOString(),
+        endsAt: sl.endsAt.toISOString(),
+        staffName: sl.staffName,
+        priceCents: sl.priceCents,
+      })),
+      addOns: b.addOns.map((a) => ({ name: a.name, priceCents: a.priceCents })),
       status: b.status,
       staffName: b.staff?.name ?? null,
       cancelReason: b.cancelReason,

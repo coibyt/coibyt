@@ -2,11 +2,15 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { createPortal } from "react-dom";
+import { formatInTimeZone } from "date-fns-tz";
 import { useTranslations } from "next-intl";
 import {
   CalendarCheck,
   CalendarClock,
+  CalendarDays,
   Check,
+  ChevronRight,
+  Clock,
   Copy,
   Crown,
   Download,
@@ -67,6 +71,15 @@ interface CustomerDetail {
     businessId: string;
     branchName: string;
     startsAt: string;
+    endsAt: string;
+    /** The branch's own time zone: the time and day the salon sees. */
+    timezone: string;
+    createdAt: string;
+    /** Booked by the customer on the website, not added by the salon. */
+    online: boolean;
+    /** Every service of the visit with its own time, staff member and price. */
+    slots: { name: string; startsAt: string; endsAt: string; staffName: string | null; priceCents: number }[];
+    addOns: { name: string; priceCents: number }[];
     status: string;
     staffName: string | null;
     cancelReason: string | null;
@@ -242,19 +255,26 @@ export function CustomersManager({
     setResendInvoiceResult({ id: invoiceId, ok: res.ok });
   }
 
-  async function openBooking(bookingId: string, bookingBusinessId: string) {
-    setJumpingToBookingId(bookingId);
+  /** To the bookings page, on the visit's own branch and day: "open" shows it
+   * in the calendar, "edit" opens its form. */
+  async function openBooking(b: CustomerDetail["bookings"][number], how: "open" | "edit") {
+    setJumpingToBookingId(b.id);
+    const query = `?${how}=${b.id}&day=${formatInTimeZone(b.startsAt, b.timezone, "yyyy-MM-dd")}`;
     try {
-      if (bookingBusinessId !== currentBusinessId) {
-        await fetch("/api/business/switch", {
+      if (b.businessId !== currentBusinessId) {
+        const res = await fetch("/api/business/switch", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ businessId: bookingBusinessId }),
-        });
-        window.location.href = `${getPathname({ href: "/business/dashboard/bookings", locale })}?edit=${bookingId}`;
+          body: JSON.stringify({ businessId: b.businessId }),
+        }).catch(() => null);
+        if (!res?.ok) {
+          flash(S.openFailed);
+          return;
+        }
+        window.location.href = `${getPathname({ href: "/business/dashboard/bookings", locale })}${query}`;
         return;
       }
-      router.push(`/business/dashboard/bookings?edit=${bookingId}`);
+      router.push(`/business/dashboard/bookings${query}`);
     } finally {
       setJumpingToBookingId(null);
     }
@@ -477,6 +497,56 @@ export function CustomersManager({
     </div>
   );
 
+  /** One visit of the history: when (the branch's clock), what, with whom, how it was booked. */
+  function visitSummary(b: CustomerDetail["bookings"][number]) {
+    const at = (iso: string) => formatInTimeZone(iso, b.timezone, locale === "fi" ? "H.mm" : "HH:mm");
+    const day = new Intl.DateTimeFormat(locale, { weekday: "short", day: "numeric", month: "short", year: "numeric", timeZone: b.timezone });
+    const bookedAt = new Intl.DateTimeFormat(locale, { dateStyle: "short", timeStyle: "short", timeZone: b.timezone }).format(new Date(b.createdAt));
+    const start = b.slots.reduce((min, s) => (s.startsAt < min ? s.startsAt : min), b.startsAt);
+    const end = b.slots.reduce((max, s) => (s.endsAt > max ? s.endsAt : max), b.endsAt);
+    return (
+      <>
+        <span className="flex items-start justify-between gap-2">
+          <span className="min-w-0">
+            <span className="flex flex-wrap items-center gap-x-1.5 text-sm font-bold text-primary-700">
+              <Clock className="h-3.5 w-3.5 shrink-0" />
+              <span className="tabular-nums">{`${at(start)}–${at(end)}`}</span>
+              <span className="font-semibold text-ink-700">{day.format(new Date(b.startsAt))}</span>
+            </span>
+            <span className="mt-1 block break-words text-sm font-bold text-ink-900">{b.serviceName}</span>
+            <span className="text-ink-400">{[b.staffName, b.branchName].filter(Boolean).join(" · ")}</span>
+          </span>
+          <span className="shrink-0 text-right">
+            <span className="block text-sm font-bold tabular-nums text-ink-900">{formatMoney(b.priceCents, b.currency, locale)}</span>
+            <span className="font-semibold text-ink-400">{tStatus(b.status as never)}</span>
+          </span>
+        </span>
+        {(b.slots.length > 1 || b.addOns.length > 0) && (
+          <span className="mt-2 block space-y-1 rounded-xl bg-[#faf8fd] px-2.5 py-2 text-ink-700">
+            {b.slots.length > 1 &&
+              b.slots.map((s, i) => (
+                <span key={i} className="flex justify-between gap-2">
+                  <span className="min-w-0 break-words">
+                    <span className="font-semibold tabular-nums">{`${at(s.startsAt)}–${at(s.endsAt)}`}</span>
+                    {` ${s.name}`}
+                    {s.staffName && <span className="text-ink-400">{` · ${s.staffName}`}</span>}
+                  </span>
+                  <span className="shrink-0 tabular-nums">{formatMoney(s.priceCents, b.currency, locale)}</span>
+                </span>
+              ))}
+            {b.addOns.map((a, i) => (
+              <span key={`a-${i}`} className="flex justify-between gap-2">
+                <span className="min-w-0 break-words">{`+ ${a.name}`}</span>
+                <span className="shrink-0 tabular-nums">{formatMoney(a.priceCents, b.currency, locale)}</span>
+              </span>
+            ))}
+          </span>
+        )}
+        <span className="mt-1.5 block text-[11px] text-ink-400">{fill(b.online ? S.bookedOnline : S.bookedBySalon, { time: bookedAt })}</span>
+      </>
+    );
+  }
+
   // The customer's profile, sliding in from the right.
   function renderDrawer(c: CustomerRow) {
     const d = detail;
@@ -670,20 +740,24 @@ export function CustomersManager({
                       return (
                         <li key={b.id} className="relative rounded-2xl bg-white p-3.5 text-xs ring-1 ring-ink-100">
                           <span className={`absolute -left-[23px] top-4 h-3 w-3 rounded-full ring-4 ring-[#faf8fd] ${dot}`} />
-                          <div className="flex items-start justify-between gap-2">
-                            <span className="min-w-0">
-                              <span className="block text-sm font-bold text-ink-900">{b.serviceName}</span>
-                              <span className="text-ink-400">
-                                {dateFmt.format(new Date(b.startsAt))}
-                                {b.staffName && ` · ${b.staffName}`}
-                                {` · ${b.branchName}`}
+                          {canManageBookings ? (
+                            <button
+                              type="button"
+                              disabled={jumpingToBookingId !== null}
+                              onClick={() => openBooking(b, "open")}
+                              title={S.openInCalendar}
+                              className="group -m-1.5 block w-[calc(100%+0.75rem)] rounded-xl p-1.5 text-left transition hover:bg-primary-50/60 disabled:opacity-60"
+                            >
+                              {visitSummary(b)}
+                              <span className="mt-2.5 flex items-center justify-center gap-1.5 rounded-full bg-primary-50 px-3 py-2 text-xs font-bold text-primary-700 transition group-hover:bg-primary-100">
+                                {jumpingToBookingId === b.id ? <Loader2 className="h-3.5 w-3.5 animate-spin" /> : <CalendarDays className="h-3.5 w-3.5" />}
+                                {S.openInCalendar}
+                                <ChevronRight className="h-3.5 w-3.5" />
                               </span>
-                            </span>
-                            <span className="shrink-0 text-right">
-                              <span className="block text-sm font-bold tabular-nums text-ink-900">{formatMoney(b.priceCents, b.currency, locale)}</span>
-                              <span className="font-semibold text-ink-400">{tStatus(b.status as never)}</span>
-                            </span>
-                          </div>
+                            </button>
+                          ) : (
+                            visitSummary(b)
+                          )}
                           {b.cancelReason && <p className="mt-1 text-berry-500">{tCancelReason(b.cancelReason as never)}</p>}
                           {(b.loyaltyScans.length > 0 || b.rewardApplied) && (
                             <div className="mt-1.5 flex flex-wrap gap-1">
@@ -704,11 +778,11 @@ export function CustomersManager({
                             {canManageBookings && (
                               <button
                                 type="button"
-                                disabled={jumpingToBookingId === b.id}
-                                onClick={() => openBooking(b.id, b.businessId)}
+                                disabled={jumpingToBookingId !== null}
+                                onClick={() => openBooking(b, "edit")}
                                 className="font-semibold text-primary-600 hover:underline disabled:opacity-50"
                               >
-                                {jumpingToBookingId === b.id ? "…" : S.editBooking}
+                                {S.editBooking}
                               </button>
                             )}
                             {b.invoiceId && b.invoiceUrl && (
