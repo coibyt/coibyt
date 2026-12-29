@@ -36,6 +36,7 @@ import {
   X,
 } from "lucide-react";
 import { formatMoney } from "@/lib/money";
+import { looksLikePhone, phoneSimilarity } from "@/lib/phone-match";
 import { downloadXlsx } from "@/lib/xlsx-write";
 import { fill } from "@/lib/shop-strings";
 import { customersStrings, type CustomerSegment } from "@/lib/customers-strings";
@@ -202,17 +203,32 @@ export function CustomersManager({
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [customers, vipFloor]);
 
-  const filtered = useMemo(() => {
+  // `similar`: nobody has the typed number, these have one close to it.
+  const { filtered, similar } = useMemo(() => {
     const q = query.trim().toLowerCase();
-    const list = customers.filter(
+    const inGroup = customers.filter((c) => inSegment(c, segment));
+    // "046…", "46…" and "+358 46…" are the same number (src/lib/phone-match.ts).
+    const byPhone = looksLikePhone(q);
+    const list = inGroup.filter(
       (c) =>
-        inSegment(c, segment) &&
-        (!q || c.name.toLowerCase().includes(q) || (c.email ?? "").toLowerCase().includes(q) || (c.phone ?? "").replace(/\s/g, "").includes(q.replace(/\s/g, "")))
+        !q ||
+        c.name.toLowerCase().includes(q) ||
+        (c.email ?? "").toLowerCase().includes(q) ||
+        (c.phone ?? "").replace(/\s/g, "").includes(q.replace(/\s/g, "")) ||
+        (byPhone && !!c.phone && phoneSimilarity(q, c.phone) === 1)
     );
+    if (list.length === 0 && byPhone) {
+      const close = inGroup
+        .map((c) => ({ c, score: c.phone ? phoneSimilarity(q, c.phone) : 0 }))
+        .filter((x) => x.score > 0)
+        .sort((a, b) => b.score - a.score)
+        .slice(0, 10);
+      if (close.length) return { filtered: close.map((x) => x.c), similar: true };
+    }
     if (sort === "spent") list.sort((a, b) => b.spentCents - a.spentCents);
     if (sort === "visits") list.sort((a, b) => b.visits - a.visits);
     if (sort === "name") list.sort((a, b) => a.name.localeCompare(b.name, locale));
-    return list;
+    return { filtered: list, similar: false };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [customers, query, segment, sort, vipFloor]);
 
@@ -414,6 +430,7 @@ export function CustomersManager({
             <p className="rounded-3xl bg-white px-6 py-10 text-center text-sm text-ink-400 ring-1 ring-ink-100">{S.noMatch}</p>
           ) : (
             <div className="overflow-hidden rounded-3xl border border-ink-100 bg-white">
+              {similar && <p className="border-b border-[#ecd9ad] bg-[#fffaf0] px-5 py-3 text-xs font-semibold text-[#8a6a2b]">{S.similarPhones}</p>}
               <ul className="divide-y divide-ink-100">
                 {filtered.slice(0, limit).map((c) => {
                   const vip = inSegment(c, "vip");

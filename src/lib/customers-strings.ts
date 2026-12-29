@@ -44,6 +44,7 @@ const STRINGS = {
     emptyTitle: "Chưa có khách hàng",
     emptyText: "Khách sẽ hiện ở đây ngay khi họ đặt lịch tại salon.",
     noMatch: "Không tìm thấy khách hàng phù hợp.",
+    similarPhones: "Không có số nào đúng như vậy. Đây là những khách có số gần giống:",
     showMore: "Xem thêm {n} khách",
     // Drawer
     call: "Gọi",
@@ -124,6 +125,7 @@ const STRINGS = {
     emptyTitle: "No customers yet",
     emptyText: "Customers appear here as soon as they book at your salon.",
     noMatch: "No customers match.",
+    similarPhones: "Nobody has exactly that number. These customers have a similar one:",
     showMore: "Show {n} more",
     call: "Call",
     email: "Email",
@@ -203,6 +205,7 @@ const STRINGS = {
     emptyTitle: "Ei vielä asiakkaita",
     emptyText: "Asiakkaat näkyvät täällä heti, kun he varaavat salongistasi.",
     noMatch: "Ei osumia.",
+    similarPhones: "Täsmälleen samaa numeroa ei löytynyt. Näillä asiakkailla on lähes sama numero:",
     showMore: "Näytä {n} lisää",
     call: "Soita",
     email: "Sähköposti",
