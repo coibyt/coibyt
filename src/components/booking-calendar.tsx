@@ -740,6 +740,10 @@ export function BookingCalendar({
   const [loading, setLoading] = useState(true);
   const [activeBooking, setActiveBooking] = useState<CalendarBooking | null>(null);
   const [showCancelPicker, setShowCancelPicker] = useState(false);
+  // Why the open booking couldn't be cancelled; gone when another one opens.
+  const [cancelError, setCancelError] = useState<string | null>(null);
+  const activeBookingId = activeBooking?.id;
+  useEffect(() => setCancelError(null), [activeBookingId]);
   // The edit form: one tab per appointment of the customer's visit.
   // `saved` is what each tab would have sent before any change.
   const [editTabs, setEditTabs] = useState<{ draft: EditBookingDraft; saved: string }[]>([]);
@@ -1281,12 +1285,26 @@ export function BookingCalendar({
 
   async function updateStatus(id: string, status: string, cancelReason?: string) {
     setUpdating(true);
+    setCancelError(null);
     const res = await fetch(`/api/business/bookings/${id}`, {
       method: "PATCH",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ status, cancelReason }),
     });
-    if (status === "CANCELLED" && res.ok) {
+    if (!res.ok) {
+      const { error } = (await res.json().catch(() => ({}))) as { error?: unknown };
+      setUpdating(false);
+      setShowCancelPicker(false);
+      setCancelError(
+        error === "INCOME_APPROVED"
+          ? locale === "vi" ? "Chưa xoá được: báo cáo thu nhập của lịch này đã được duyệt. Hãy bỏ duyệt báo cáo trước." : locale === "fi" ? "Varausta ei voi poistaa: sen tuloraportti on hyväksytty. Peru hyväksyntä ensin." : "Can't remove it: this booking's income report is approved. Take the approval back first."
+          : error === "INVOICED"
+            ? locale === "vi" ? "Không xoá được: lịch này đã thanh toán và có hoá đơn." : locale === "fi" ? "Varausta ei voi poistaa: se on maksettu ja siitä on lasku." : "Can't remove it: this booking has been paid and has an invoice."
+            : locale === "vi" ? "Chưa lưu được, vui lòng thử lại." : locale === "fi" ? "Tallennus epäonnistui, yritä uudelleen." : "Couldn't save, please try again."
+      );
+      return;
+    }
+    if (status === "CANCELLED") {
       const { waitlistMatches } = (await res.json().catch(() => ({}))) as { waitlistMatches?: number };
       if (waitlistMatches) setWaitlistPrompt({ bookingId: id, count: waitlistMatches });
     }
@@ -3334,6 +3352,7 @@ export function BookingCalendar({
                     setActiveBooking(null);
                     setCustomerDetail(null);
                     setShowCancelPicker(false);
+                    setCancelError(null);
                   }}
                   className="text-ink-400"
                 >
@@ -3535,6 +3554,20 @@ export function BookingCalendar({
                   </button>
                 </>
               )}
+              {/* Marked completed by mistake, or the customer never came. */}
+              {activeBooking.status === "COMPLETED" && isOwner && (
+                <button
+                  disabled={updating}
+                  onClick={() => {
+                    setCancelError(null);
+                    setShowCancelPicker(true);
+                  }}
+                  className="btn-outline !border-berry-400 !px-3 !py-1.5 text-xs !text-berry-500"
+                >
+                  <Trash2 className="h-3.5 w-3.5" />
+                  {locale === "vi" ? "Xoá khỏi lịch" : locale === "fi" ? "Poista kalenterista" : "Remove from calendar"}
+                </button>
+              )}
               {/* The owner can send it to another branch where the same person works. */}
               {isOwner && ["CONFIRMED", "PENDING_PAYMENT"].includes(activeBooking.status) && (
                 <MoveBranchButton
@@ -3554,6 +3587,50 @@ export function BookingCalendar({
                 />
               )}
             </div>
+
+            {cancelError && <p className="mt-3 rounded-xl bg-berry-50 px-3 py-2 text-xs font-medium text-berry-600">{cancelError}</p>}
+            {showCancelPicker && (
+              <div className="mt-4 space-y-2 rounded-xl border border-ink-100 p-3">
+                <p className="text-sm font-medium text-ink-900">
+                  {locale === "vi" ? "Lý do hủy?" : locale === "fi" ? "Peruutuksen syy?" : "Reason for cancelling?"}
+                </p>
+                {activeBooking.status === "COMPLETED" && (
+                  <p className="text-xs text-ink-500">
+                    {locale === "vi" ? "Lịch hẹn sẽ biến mất khỏi lịch. Hồ sơ khách vẫn được giữ." : locale === "fi" ? "Varaus poistuu kalenterista. Asiakkaan tiedot säilyvät." : "The booking leaves the calendar. The customer's profile is kept."}
+                  </p>
+                )}
+                <div className="flex flex-col gap-2">
+                  <button
+                    disabled={updating}
+                    onClick={() => updateStatus(activeBooking.id, "NO_SHOW")}
+                    className="btn-outline !justify-start !px-3 !py-2 text-xs"
+                  >
+                    {locale === "vi" ? "Khách hàng không đến" : locale === "fi" ? "Asiakas ei saapunut" : "Customer didn't show up"}
+                  </button>
+                  <button
+                    disabled={updating}
+                    onClick={() => updateStatus(activeBooking.id, "CANCELLED", "CANCELLED_BY_CUSTOMER")}
+                    className="btn-outline !justify-start !px-3 !py-2 text-xs"
+                  >
+                    {locale === "vi" ? "Hủy từ phía khách hàng" : locale === "fi" ? "Asiakas perui" : "Cancelled by the customer"}
+                  </button>
+                  <button
+                    disabled={updating}
+                    onClick={() => updateStatus(activeBooking.id, "CANCELLED", "CANCELLED_BY_SALON")}
+                    className="btn-outline !justify-start !px-3 !py-2 text-xs"
+                  >
+                    {locale === "vi" ? "Hủy từ phía salon" : locale === "fi" ? "Salonki perui" : "Cancelled by the salon"}
+                  </button>
+                  <button
+                    disabled={updating}
+                    onClick={() => setShowCancelPicker(false)}
+                    className="btn-ghost !px-3 !py-2 text-xs"
+                  >
+                    {locale === "vi" ? "Đóng" : locale === "fi" ? "Sulje" : "Close"}
+                  </button>
+                </div>
+              </div>
+            )}
 
             {/* Repeat every N weeks, and "remind the customer to book again". */}
             {canActOn(activeBooking.staffId) && activeBooking.status !== "PENDING_APPROVAL" && (
@@ -3672,44 +3749,6 @@ export function BookingCalendar({
                     </p>
                   </>
                 )}
-              </div>
-            )}
-
-            {showCancelPicker && (
-              <div className="mt-4 space-y-2 rounded-xl border border-ink-100 p-3">
-                <p className="text-sm font-medium text-ink-900">
-                  {locale === "vi" ? "Lý do hủy?" : locale === "fi" ? "Peruutuksen syy?" : "Reason for cancelling?"}
-                </p>
-                <div className="flex flex-col gap-2">
-                  <button
-                    disabled={updating}
-                    onClick={() => updateStatus(activeBooking.id, "NO_SHOW")}
-                    className="btn-outline !justify-start !px-3 !py-2 text-xs"
-                  >
-                    {locale === "vi" ? "Khách hàng không đến" : locale === "fi" ? "Asiakas ei saapunut" : "Customer didn't show up"}
-                  </button>
-                  <button
-                    disabled={updating}
-                    onClick={() => updateStatus(activeBooking.id, "CANCELLED", "CANCELLED_BY_CUSTOMER")}
-                    className="btn-outline !justify-start !px-3 !py-2 text-xs"
-                  >
-                    {locale === "vi" ? "Hủy từ phía khách hàng" : locale === "fi" ? "Asiakas perui" : "Cancelled by the customer"}
-                  </button>
-                  <button
-                    disabled={updating}
-                    onClick={() => updateStatus(activeBooking.id, "CANCELLED", "CANCELLED_BY_SALON")}
-                    className="btn-outline !justify-start !px-3 !py-2 text-xs"
-                  >
-                    {locale === "vi" ? "Hủy từ phía salon" : locale === "fi" ? "Salonki perui" : "Cancelled by the salon"}
-                  </button>
-                  <button
-                    disabled={updating}
-                    onClick={() => setShowCancelPicker(false)}
-                    className="btn-ghost !px-3 !py-2 text-xs"
-                  >
-                    {locale === "vi" ? "Đóng" : locale === "fi" ? "Sulje" : "Close"}
-                  </button>
-                </div>
               </div>
             )}
           </div>

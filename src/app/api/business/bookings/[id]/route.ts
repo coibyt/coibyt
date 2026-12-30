@@ -223,6 +223,21 @@ export async function PATCH(
 
   if (data.status) {
     const now = new Date();
+    // Marked completed by mistake, the customer never came: only the owner takes
+    // it off the calendar, and not while money is on record for it.
+    const undoesVisit = booking.status === "COMPLETED" && (data.status === "CANCELLED" || data.status === "NO_SHOW");
+    if (undoesVisit) {
+      if (!access.isOwner) return NextResponse.json({ error: "FORBIDDEN" }, { status: 403 });
+      const [invoice, report] = await Promise.all([
+        prisma.invoice.findFirst({ where: { bookingId: id }, select: { id: true } }),
+        prisma.staffIncomeReport.findFirst({
+          where: { status: "APPROVED", OR: [{ bookingId: id }, { extraServiceId: { in: (await prisma.bookingExtraService.findMany({ where: { bookingId: id }, select: { id: true } })).map((x) => x.id) } }] },
+          select: { id: true },
+        }),
+      ]);
+      if (invoice) return NextResponse.json({ error: "INVOICED" }, { status: 409 });
+      if (report) return NextResponse.json({ error: "INCOME_APPROVED" }, { status: 409 });
+    }
     const updated = await prisma.booking.update({
       where: { id },
       data: {
@@ -232,7 +247,7 @@ export async function PATCH(
         ...(data.status === "CANCELLED" ? { cancelledAt: now } : {}),
       },
     });
-    if (data.status === "CANCELLED" && booking.status !== "CANCELLED") {
+    if (data.status === "CANCELLED" && booking.status !== "CANCELLED" && !undoesVisit) {
       await emailStaffAboutBooking(id, "cancelled", { actorStaffId: access.staffId });
     }
     // The salon's own reward for turning up (Settings → Booking), once.
