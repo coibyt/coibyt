@@ -1,6 +1,6 @@
 /** Read side of the "Làm đẹp theo khu vực" posts (types.ts, schedule.ts). */
 import { prisma } from "@/lib/prisma";
-import { MARKETS, fmtMoney, langOf, listingsFor, pagePath, profilePath, varaaaiSlugsFor, type MarketId } from "@/lib/listings";
+import { MARKETS, fmtMoney, fullPrices, langOf, listingsFor, pagePath, profilePath, varaaaiSlugsFor, type MarketId } from "@/lib/listings";
 import type { AreaLocale, WikiAreaBody } from "@/lib/wiki-areas/types";
 
 export const areaPostPath = (locale: AreaLocale, slug: string, hub: string) => `/wiki/${hub}/${slug}`;
@@ -50,7 +50,7 @@ export async function areaSalons(marketId: string, service: string, place: strin
     ? await prisma.business.findMany({ where: { slug: { in: slugs }, status: "APPROVED" }, select: { slug: true, name: true } }).catch(() => [])
     : [];
   const priced = list
-    .map((l) => ({ l, min: Math.min(...l.prices.filter((p) => p.service === service).map((p) => p.amount)) }))
+    .map((l) => ({ l, min: Math.min(...fullPrices(l, service).map((p) => p.amount)) }))
     .sort((a, b) => Number(isFinite(b.min)) - Number(isFinite(a.min)));
   const salons: AreaSalon[] = [
     ...own.map((b) => ({ name: b.name, href: `/b/${b.slug}`, from: null, area: "", varaaai: true })),

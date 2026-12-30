@@ -28,6 +28,13 @@ import { ReportClosed } from "@/components/listings/report-closed";
 import { SalonReviews } from "@/components/listings/salon-reviews";
 import { SalonActions } from "@/components/listings/salon-actions";
 import { SalonStats } from "@/components/listings/salon-stats";
+import { BookingMessage } from "@/components/listings/booking-message";
+import { BookAgainReminder } from "@/components/listings/book-again-reminder";
+import { SalonVisit } from "@/components/listings/salon-visit";
+import { messageProps } from "@/lib/listings/message";
+import { lowestPrices } from "@/lib/listings/lowest-prices";
+import { priceChanges, salonFacts } from "@/lib/listings/visit";
+import { VISIT } from "@/lib/listings/visit-strings";
 import siteEmbeds from "@/content/salon-site-embeds.json";
 import facebookEmbeds from "@/content/facebook-embeds.json";
 import { DirectoryMap } from "@/components/listings/directory-map";
@@ -117,6 +124,8 @@ export async function profileMetadata(marketId: MarketId, params: ProfileParams)
   };
 }
 
+const WEEKDAY = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
+
 const OPEN_DATA = {
   vi: "Tiệm này chưa nhận lịch qua VaraaAi. Thông tin từ dữ liệu mở Overture Maps.",
   en: "This salon doesn't take bookings through VaraaAi yet. The details come from Overture Maps open data.",
@@ -184,6 +193,13 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
     ...(site && (salon || site !== l.bookingUrl) ? [{ app: "website" as const, href: site, src: (siteEmbeds as Record<string, string>)[l.id] }] : []),
   ];
 
+  // The salon's own system on VaraaAi has the current hours, prices and booking.
+  const facts = salon ? null : salonFacts(l.id);
+  const changes = salon ? [] : priceChanges(l.id);
+  const message = salon ? null : messageProps(m, l, lang);
+  const v = VISIT[lang];
+  const amounts = fullPrices(l).map((x) => x.amount);
+
   const structured = {
     "@context": "https://schema.org",
     "@type": "BeautySalon",
@@ -194,6 +210,14 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
     ...(typeof l.lat === "number" && typeof l.lng === "number" && !l.approx ? { geo: { "@type": "GeoCoordinates", latitude: l.lat, longitude: l.lng } } : {}),
     ...(l.phone ? { telephone: l.phone } : {}),
     ...(photo ? { image: photo } : {}),
+    ...(amounts.length > 1 && Math.max(...amounts) > Math.min(...amounts) ? { priceRange: `${fmtMoney(Math.min(...amounts), m.currency, lang)}–${fmtMoney(Math.max(...amounts), m.currency, lang)}` } : {}),
+    ...(facts?.hours
+      ? {
+          openingHoursSpecification: facts.hours.flatMap((h, i) =>
+            h && h !== "x" ? [{ "@type": "OpeningHoursSpecification", dayOfWeek: `https://schema.org/${WEEKDAY[i]}`, opens: h.slice(0, 5), closes: h.slice(6) }] : [],
+          ),
+        }
+      : {}),
     ...(rated.length ? { aggregateRating: { "@type": "AggregateRating", ratingValue: Number((rated.reduce((a, x) => a + (x.rating ?? 0), 0) / rated.length).toFixed(1)), reviewCount: rated.length } } : {}),
   };
 
@@ -223,7 +247,7 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
             </p>
           )}
           <p className="mt-3 text-sm text-primary-100 sm:text-base">{l.address}</p>
-          <SalonActions id={l.id} name={l.name} address={l.address} path={profilePath(m, l.id)} lang={lang} />
+          <SalonActions id={l.id} name={l.name} address={l.address} path={profilePath(m, l.id)} lang={lang} prices={salon ? {} : lowestPrices(l)} />
           <SalonStats id={l.id} lang={lang} />
           <div className="mt-5 flex flex-wrap gap-2">
             {l.services.map((sv) => (
@@ -294,6 +318,8 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
           )}
         </section>}
 
+        {message && <BookingMessage {...message} lang={lang} />}
+
         {videos && <ChannelVideos id={l.id} lang={lang} from={videos} />}
 
         {pages.length > 0 && <SalonPages id={l.id} name={l.name} pages={pages} lang={lang} />}
@@ -342,10 +368,29 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
                     </ul>
                   </div>
                 ))}
+              {changes.length > 0 && (
+                <div className="rounded-2xl border border-[#e8d3a6] bg-[#fdf9f0] p-4">
+                  <h3 className="text-sm font-bold text-[#8a6a2a]">{v.priceChange}</h3>
+                  <ul className="mt-1 space-y-1 text-sm">
+                    {changes.map((x) => (
+                      <li key={`${x.label}${x.on}`} className="flex flex-wrap justify-between gap-x-3 text-ink-700">
+                        <span>{x.label}</span>
+                        <span>
+                          <s className="text-ink-400">{fmtMoney(x.was, m.currency, lang)}</s>{" "}
+                          <strong className="text-ink-900">{fmtMoney(x.now, m.currency, lang)}</strong>{" "}
+                          <span className="text-xs text-ink-500">({fmtDate(x.on, lang)})</span>
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
               <p className="text-[11px] leading-snug text-ink-400">{s.priceSource(fmtDate(l.checkedAt, lang))}</p>
             </div>
           </section>
         )}
+
+        <SalonVisit m={m} l={l} lang={lang} facts={facts} />
 
         <section>
           <h2 className="text-2xl font-extrabold tracking-tight text-ink-900">{t.location}</h2>
@@ -379,6 +424,8 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
           </div>
           <ReportClosed id={l.id} name={l.name} lang={lang} />
         </section>
+
+        <BookAgainReminder id={l.id} name={l.name} address={l.address} url={localizedUrl(p.locale, profilePath(m, l.id))} lang={lang} weeks={l.services.some((x) => /rips|lash|mi\b|kyn|nail|nagel|pazno|neht/.test(x)) ? 3 : 5} />
 
         {/* Written from the directory's data (other booking pages, older prices), so not next to the salon's own. */}
         {!salon && <SalonArticle sections={article.sections} faq={article.faq} faqTitle={ARTICLE_STRINGS[lang].faq} />}

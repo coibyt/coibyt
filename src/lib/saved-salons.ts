@@ -10,6 +10,8 @@ export interface SavedSalon {
   address: string;
   /** The salon's page without the language prefix: "/tiem/<id>". */
   path: string;
+  /** Lowest price of each service when the salon was saved, to show later whether it changed. */
+  prices?: Record<string, number>;
 }
 
 const SAVED = "varaaai_saved_salons";

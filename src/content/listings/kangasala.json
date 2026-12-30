@@ -152,14 +152,85 @@
     "bookingUrl": "https://varaa.timma.fi/hiusmestakangasala",
     "bookingPlatform": "timma",
     "phone": "045 1222 999",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 51,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus mallinmuutoksena",
+        "amount": 63,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus vaaleammaksi",
+        "amount": 131,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Leikkaus tummemmaksi",
+        "amount": 124,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Lyhyet hiukset+leikkaus (max.leukalinjaan)",
+        "amount": 135,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Lasten leikkaus alle 7-v",
+        "amount": 26.5,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Lasten leikkaus 7-12-vuotiaille",
+        "amount": 29.5,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Lasten leikkaus mallinmuutoksena",
+        "amount": 36.5,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus",
+        "amount": 31.5,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus mallinmuutoksena",
+        "amount": 36.5,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneajo ympäri",
+        "amount": 21,
+        "from": false,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.hiusmesta.com/",
     "sourceUrls": [
       "https://www.hiusmesta.com/",
       "https://hiusmesta.com/yhteystiedot",
       "https://www.instagram.com/hiusmestamonika/"
     ],
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-30",
     "facebook": "https://fi-fi.facebook.com/HiusmestaMonikaTormala",
     "lat": 61.46287,
     "lng": 24.072577,
@@ -361,6 +432,146 @@
         "label": "Koko kehon kuumakivihieronta 90 min",
         "amount": 89,
         "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripset ja kulmat",
+        "amount": 35,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Korean Lash lift",
+        "amount": 80,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsien kestotaivutus",
+        "amount": 70,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Lashliner (ripsien tyvitäyttö)",
+        "amount": 250,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Uudet Volyymit 120min",
+        "amount": 115,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Kestolakkaus",
+        "amount": 50,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Lakkaus",
+        "amount": 7,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Jalkahoidon tai manikyyrin yhteydessä",
+        "amount": 30,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Kestolakkausten yhteydessä",
+        "amount": 30,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Ihana ja pitkä hieronta decoltélle, kaulalle ja kasvoille",
+        "amount": 20,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Lymfabootsit koko hoidon ajaksi poistamaan nesteitä kehosta",
+        "amount": 25,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Ihana, lämmin kokovartalohieronta lämpöisellä öljyllä",
+        "amount": 75,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Hemmotteleva jalkahieronta",
+        "amount": 45,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Rf-mikroneulaus kasvoille",
+        "amount": 150,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "RF-Mikroneulaus kasvoille ja kaulalle",
+        "amount": 170,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "RF-Mikroneulaus kasvoille, kaulalle ja decoltélle",
+        "amount": 220,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Medikaalinen happokuorinta ja ihon puhdistus mekaanisesti",
+        "amount": 50,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Mikroneulaus",
+        "amount": 140,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Mikroneulaus + kevyt hapotus",
+        "amount": 150,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 130,
+        "from": false,
+        "extra": true
       }
     ],
     "priceSourceUrl": "http://www.satusalonki.com/hinnasto",
@@ -582,6 +793,41 @@
         "label": "Mallinmuutosleikkaus",
         "amount": 54,
         "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Otsatukan leikkaus",
+        "amount": 16,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri ja leikkaus (lyhyet)",
+        "amount": 107,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri (keskipitkät)",
+        "amount": 107,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri (pitkät)",
+        "amount": 123,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri ja leikkaus (extrapitkät)",
+        "amount": 168,
+        "from": false,
+        "extra": true
       }
     ],
     "priceSourceUrl": "https://www.hiushuoltamohelga.fi/palvelut",
@@ -590,7 +836,7 @@
       "https://www.hiushuoltamohelga.fi/palvelut",
       "https://www.instagram.com/helgahiushuoltamo/"
     ],
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-30",
     "facebook": "https://www.facebook.com/HiushuoltamoHelga/",
     "lat": 61.463178,
     "lng": 24.074023,

@@ -567,6 +567,41 @@
         "label": "Parran muotoilu",
         "amount": 18,
         "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Otsahiusten leikkaus",
+        "amount": 18,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Lasten hiusten leikk (alle 7v)",
+        "amount": 30,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Sävytys värjäyksen yhteydessä",
+        "amount": 35,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Suoristus/kiharat raudalla",
+        "amount": 45,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Nutturakampaus",
+        "amount": 77,
+        "from": true,
+        "extra": true
       }
     ],
     "priceSourceUrl": "https://www.parturi-kampaamomix.fi/tuotteet-ja-palvelut/",
@@ -600,7 +635,7 @@
       {
         "service": "kampaamo",
         "label": "Hiustenleikkaus",
-        "amount": 45,
+        "amount": 35,
         "from": false
       },
       {
@@ -650,6 +685,55 @@
         "label": "Häämeikki, sis. koemeikin",
         "amount": 120,
         "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiustenleikkaus ja pesu",
+        "amount": 40,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Otsatukan leikkaus",
+        "amount": 15,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaamo hiustenleikkaus",
+        "amount": 45,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 50,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyvivärjäys (max 2,5 cm)",
+        "amount": 65,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "parturi",
+        "label": "Fade/häivytys",
+        "amount": 35,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häät / morsiusmeikki",
+        "amount": 120,
+        "from": true,
+        "extra": true
       }
     ],
     "priceSourceUrl": "https://mobin.fi/",
@@ -847,13 +931,55 @@
         "label": "Klassinen hieronta (60 min)",
         "amount": 58,
         "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Urheiluhieronta (30 min)",
+        "amount": 38,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Urheiluhieronta (45 min)",
+        "amount": 48,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Urheiluhieronta (90 min)",
+        "amount": 84,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Urheiluhieronta (120 min)",
+        "amount": 108,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta (30 min)",
+        "amount": 38,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta (45 min)",
+        "amount": 48,
+        "from": false,
+        "extra": true
       }
     ],
     "priceSourceUrl": "https://www.tanjanhierontahuone.fi/palvelut",
     "sourceUrls": [
       "https://www.tanjanhierontahuone.fi/"
     ],
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-30",
     "lat": 61.692238,
     "lng": 27.276459,
     "embed": true

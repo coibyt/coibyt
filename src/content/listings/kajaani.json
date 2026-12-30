@@ -138,6 +138,48 @@
         "label": "Häämeikki Premium (sis. koemeikin)",
         "amount": 200,
         "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tasoitusleikkaus",
+        "amount": 42,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 82,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Otsahiusten siistiminen",
+        "amount": 27,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hääkampaus Standardi (ei koekampausta)",
+        "amount": 160,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "parturi",
+        "label": "Ylipään koneajo (samaan pituuteen)",
+        "amount": 27,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parran siistiminen koneella hiusten leikkauksen yhteydessä",
+        "amount": 10,
+        "from": true,
+        "extra": true
       }
     ],
     "priceSourceUrl": "https://studiovehkaoja.fi/hinnasto/",
@@ -189,6 +231,62 @@
         "label": "Parran ja hiusten muotoilu",
         "amount": 40,
         "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Otsahiusten leikkaus",
+        "amount": 20,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Lasten hiusten muotoilu (alle 7-v.)",
+        "amount": 30,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Föönikuivatus",
+        "amount": 10,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Fööni- ja rautakampaukset (30 min)",
+        "amount": 37,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Juhla-/nutturakampaus (1 h)",
+        "amount": 80,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyviväri",
+        "amount": 75,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kulmien värjäys",
+        "amount": 20,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parranajo tai muotoilu",
+        "amount": 20,
+        "from": false,
+        "extra": true
       }
     ],
     "priceSourceUrl": "https://www.miakomulainen.fi/parturi-kampaamopalvelut",
@@ -196,7 +294,7 @@
       "https://miakomulainen.fi",
       "https://www.miakomulainen.fi/parturi-kampaamopalvelut"
     ],
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-30",
     "facebook": "https://www.facebook.com/Parturi-kampaamo-Mia-Komulainen-145694742133149/",
     "lat": 64.225293,
     "lng": 27.729578,
@@ -277,6 +375,76 @@
         "label": "Ultraääni ihonpuhdistus",
         "amount": 78,
         "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Kasvohoitojen ja ripsihuoltojen yhteydessä",
+        "amount": 15,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsien värjäys",
+        "amount": 22,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsien kestotaivutus (ilman värjäyksiä)",
+        "amount": 58,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsien kestotaivutus ja ripsien ja kulmien värjäys",
+        "amount": 75,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Juhlaripset",
+        "amount": 55,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Timanttihionta kasvohoito",
+        "amount": 84,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Timanttihionta ihonpuhdistus",
+        "amount": 78,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Nuorten ihonpuhdistus (alle 20v)",
+        "amount": 58,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kasvojen hemmotteluhoito",
+        "amount": 48,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Selän ihonpuhdistus",
+        "amount": 47,
+        "from": false,
+        "extra": true
       }
     ],
     "priceSourceUrl": "https://kauneusvoimala.com/47-2/",
@@ -498,7 +666,7 @@
     "sourceUrls": [
       "http://www.akiluukkonen.fi/"
     ],
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-30",
     "lat": 64.225639,
     "lng": 27.742511,
     "embed": false
@@ -610,6 +778,41 @@
         "label": "Intialainen päänhieronta (25 min)",
         "amount": 33,
         "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "XMF -kasvohoito 75 min",
+        "amount": 99,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Vie Collection Acid peel -happokuorintahoito 50 min",
+        "amount": 73,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Silmänympärysihonhoito",
+        "amount": 22,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Sono Scrub -ultraääni ihonpuhdistus 55 min",
+        "amount": 65,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Silmänympärysihonhoito 40 min",
+        "amount": 41,
+        "from": true,
+        "extra": true
       }
     ],
     "priceSourceUrl": "https://evespa.fi/naisille/",
@@ -617,7 +820,7 @@
       "https://evespa.fi/ota-yhteytta/",
       "https://evespa.fi/naisille/"
     ],
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-30",
     "lat": 64.224905,
     "lng": 27.732882,
     "embed": false
@@ -716,13 +919,20 @@
         "label": "Parran ja viiksien muotoilu",
         "amount": 31,
         "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Juhla- ja koekampaukset",
+        "amount": 65,
+        "from": false,
+        "extra": true
       }
     ],
     "priceSourceUrl": "https://pkkupari.fi/",
     "sourceUrls": [
       "https://pkkupari.fi/"
     ],
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-30",
     "lat": 64.228022,
     "lng": 27.728803,
     "approx": true,

@@ -1,0 +1,9561 @@
+{
+"stooli-lahti": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "https://stooli.fi/",
+"on": "2026-12-30"
+},
+"savage-hair-lahti": {
+"noCash": true,
+"src": "https://www.savagehair.fi/",
+"on": "2026-12-30"
+},
+"hair-by-sipulish-lahti": {
+"hours": [
+"08:00-18:00",
+"08:00-18:00",
+"08:00-18:00",
+"08:00-18:00",
+"08:00-18:00",
+null,
+null
+],
+"src": "https://sipulish.fi/",
+"on": "2026-12-30"
+},
+"lelux-lahti": {
+"gift": true,
+"src": "https://www.leluxlahti.com/",
+"on": "2026-12-30"
+},
+"kide-estetic-room-lahti": {
+"gift": true,
+"src": "https://www.kideesteticroom.fi/",
+"on": "2026-12-30"
+},
+"kauneushoitola-beauty-bistro-lahti": {
+"gift": true,
+"src": "https://beautybistro.fi/",
+"on": "2026-12-30"
+},
+"kauneushoitola-bellamar-lahti": {
+"gift": true,
+"src": "https://www.kauneushoitolabellamar.fi/",
+"on": "2026-12-30"
+},
+"skole-kauneushoitola-lahti": {
+"gift": true,
+"src": "https://www.skole.fi/",
+"on": "2026-12-30"
+},
+"the-place-lahti": {
+"gift": true,
+"src": "https://www.theplace.fi/",
+"on": "2026-12-30"
+},
+"studio-fika-lahti": {
+"parking": "near",
+"src": "https://www.studiofika.fi/",
+"on": "2026-12-30"
+},
+"parturi-kampaamo-liike-lahti": {
+"hours": [
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+null,
+null
+],
+"src": "https://kampaamoliike.fi/",
+"on": "2026-12-30"
+},
+"duvet-kauneus-lahti": {
+"hours": [
+null,
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+null,
+null
+],
+"gift": true,
+"src": "https://www.duvetkauneus.fi/",
+"on": "2026-12-30"
+},
+"fysio-up-lahti": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "https://www.fysioup.fi/",
+"on": "2026-12-30"
+},
+"hyvinvointikeskus-trapeza-lahti": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"src": "https://trapeza.fi/",
+"on": "2026-12-30"
+},
+"lahden-hierojakoulu-lahti": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "https://hierojakoulu.net/toimipiste-lahti/",
+"on": "2026-12-30"
+},
+"hiusstudio-paasikulma-lahti": {
+"gift": true,
+"src": "http://www.hiusstudiopaasikulma.com/",
+"on": "2026-12-30"
+},
+"eana-center-lahti": {
+"hours": [
+"10:00-16:00",
+"10:00-18:00",
+"10:00-16:00",
+"10:00-18:00",
+"09:00-16:00",
+null,
+null
+],
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "http://www.eanacenter.com/",
+"on": "2026-12-30"
+},
+"stailis-oy-lahti": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+null,
+null
+],
+"src": "http://www.stailis.fi/",
+"on": "2026-12-30"
+},
+"snazzy-lahti": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"09:00-16:00",
+null
+],
+"src": "http://www.snazzy.fi/",
+"on": "2026-12-30"
+},
+"bd-room-hiussalonki-spa-shop-lahti": {
+"gift": true,
+"src": "http://www.bdroom.fi/",
+"on": "2026-12-30"
+},
+"studio-tanner-lahti": {
+"gift": true,
+"src": "http://www.studiotanner.fi/",
+"on": "2026-12-30"
+},
+"paju-beauty-salon-lahti": {
+"gift": true,
+"src": "https://www.pajubeautysalon.fi/",
+"on": "2026-12-30"
+},
+"kauneussalonki-vola-alice-lahti": {
+"pay": [
+"MobilePay"
+],
+"gift": true,
+"src": "http://www.volaalice.fi/",
+"on": "2026-12-30"
+},
+"b-fancy-lahti": {
+"gift": true,
+"src": "http://www.bfancy.fi/",
+"on": "2026-12-30"
+},
+"ripsihuone-saara-lahti": {
+"gift": true,
+"src": "http://www.ripsihuonesaara.fi/",
+"on": "2026-12-30"
+},
+"parturi-shala-saqi-lahti": {
+"walkIn": true,
+"src": "https://parturishala-saqi.webnode.fi/",
+"on": "2026-12-30"
+},
+"ohana-beauty-lahti": {
+"gift": true,
+"src": "http://www.ohana.fi/",
+"on": "2026-12-30"
+},
+"renu-spa-lahti": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+null,
+null
+],
+"parking": "near",
+"pay": [
+"ePassi"
+],
+"gift": true,
+"src": "https://www.renuspa.fi/",
+"on": "2026-12-30"
+},
+"lahen-urheiluhieronta-lahti": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"src": "http://www.lahenurheiluhieronta.fi/",
+"on": "2026-12-30"
+},
+"onthespot-urheiluhierojat-lahti": {
+"parking": "free",
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"noCash": true,
+"gift": true,
+"src": "http://www.onthespot.fi/",
+"on": "2026-12-30"
+},
+"fyhr-urheiluhieronta-valmennus-lahti": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred",
+"MobilePay"
+],
+"gift": true,
+"src": "https://www.fyhr.fi/",
+"on": "2026-12-30"
+},
+"ihonhoitoa-ja-kauneutta-lauralla-lahti": {
+"gift": true,
+"src": "http://www.lauralla.fi/",
+"on": "2026-12-30"
+},
+"studioglouv-lahti": {
+"gift": true,
+"src": "https://www.glouv.fi/",
+"on": "2026-12-30"
+},
+"lashfactory-lahti": {
+"gift": true,
+"src": "https://www.lashfactory.fi/",
+"on": "2026-12-30"
+},
+"beautypauliina-lahti": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "http://www.beautypauliina.com/",
+"on": "2026-12-30"
+},
+"onnen-taimi-lahti": {
+"gift": true,
+"src": "http://www.onnentaimi.fi/",
+"on": "2026-12-30"
+},
+"pieni-levykauppa-hiusateljee-lahti": {
+"gift": true,
+"src": "http://pienilevykauppajahiusateljee.fi/",
+"on": "2026-12-30"
+},
+"hierontaterapeutti-sergei-romanov-lahti": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"langs": [
+"ru"
+],
+"src": "https://romanovhieronta.fi/",
+"on": "2026-12-30"
+},
+"kauneuspalvelut-laura-lahti": {
+"pay": [
+"MobilePay"
+],
+"gift": true,
+"src": "https://www.studioluna.fi/",
+"on": "2026-12-30"
+},
+"parturi-kampaamo-hair-design-kuopio": {
+"hours": [
+"08:00-18:00",
+"08:00-18:00",
+"08:00-18:00",
+"08:00-18:00",
+"08:00-18:00",
+null,
+null
+],
+"src": "https://www.kampaamokuopio.fi/",
+"on": "2026-12-30"
+},
+"mm-kauneusstudio-kuopio": {
+"hours": [
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+null,
+null
+],
+"gift": true,
+"src": "https://mmkauneusstudio.fi/",
+"on": "2026-12-30"
+},
+"design-foga-kuopio": {
+"hours": [
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+null,
+null
+],
+"src": "https://foga.fi/",
+"on": "2026-12-30"
+},
+"studio-sabelie-kuopio": {
+"gift": true,
+"src": "https://www.studiosabelie.com/",
+"on": "2026-12-30"
+},
+"beauty-rockers-kuopio": {
+"parking": "near",
+"gift": true,
+"src": "https://www.beautyrockers.com/",
+"on": "2026-12-30"
+},
+"beautify-kuopio": {
+"gift": true,
+"src": "https://www.beautifykuopio.fi/",
+"on": "2026-12-30"
+},
+"kauneushoitola-mytkaniemi-kuopio": {
+"hours": [
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+null,
+null
+],
+"gift": true,
+"src": "https://kauneushoitolamytkaniemi.fi/",
+"on": "2026-12-30"
+},
+"elegance-parturi-kuopio": {
+"hours": [
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"10:00-18:00",
+null
+],
+"walkIn": true,
+"src": "https://eleganceparturi.fi/",
+"on": "2026-12-30"
+},
+"golden-hair-kuopio": {
+"hours": [
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"10:00-18:00",
+"x"
+],
+"walkIn": true,
+"src": "https://goldenhair.fi/",
+"on": "2026-12-30"
+},
+"hyvinvointikeskus-taika-kuopio": {
+"parking": "near",
+"gift": true,
+"src": "https://www.hyvinvointikeskustaika.fi/",
+"on": "2026-12-30"
+},
+"hemmottelupysakki-kuopio": {
+"pay": [
+"ePassi"
+],
+"gift": true,
+"src": "https://hemmottelupysakki.fi/",
+"on": "2026-12-30"
+},
+"spa-unique-kuopio": {
+"gift": true,
+"src": "http://www.spaunique.fi/",
+"on": "2026-12-30"
+},
+"studio-bohair-kuopio": {
+"gift": true,
+"src": "http://www.bohair.fi/",
+"on": "2026-12-30"
+},
+"hairlekiini-aapeli-kuopio": {
+"noCash": true,
+"gift": true,
+"src": "http://www.hairlekiini.fi/parturi-kampaamot/kuopio",
+"on": "2026-12-30"
+},
+"lumo-urban-spa-kuopio": {
+"gift": true,
+"src": "http://www.lumourbanspa.fi/",
+"on": "2026-12-30"
+},
+"parturi-kampaamo-salong-twist-kuopio": {
+"gift": true,
+"src": "http://www.salongtwist.fi/",
+"on": "2026-12-30"
+},
+"studio-blanko-kuopio": {
+"hours": [
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+null,
+null
+],
+"gift": true,
+"src": "http://www.studioblanko.fi/",
+"on": "2026-12-30"
+},
+"hius-ja-kauneushuone-havana-kuopio": {
+"gift": true,
+"src": "http://www.havana-kuopio.fi/",
+"on": "2026-12-30"
+},
+"hiusstudio-lumoava-kuopio": {
+"gift": true,
+"src": "http://www.hiusstudiolumoava.fi",
+"on": "2026-12-30"
+},
+"cuka-hair-design-kuopio": {
+"hours": [
+"09:30-18:30",
+"09:30-18:30",
+"09:30-18:30",
+"09:30-18:30",
+"09:30-18:30",
+"10:00-16:00",
+"x"
+],
+"parking": "near",
+"walkIn": true,
+"src": "http://www.cukahairdesign.com/",
+"on": "2026-12-30"
+},
+"hyvan-olon-laituri-kuopio": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "http://www.hyvanolonlaituri.fi/",
+"on": "2026-12-30"
+},
+"maison-de-beauty-kuopio": {
+"pay": [
+"MobilePay"
+],
+"gift": true,
+"src": "https://luxurypmuart.wixsite.com/ninanaukkarinen",
+"on": "2026-12-30"
+},
+"pieni-parturi-puoti-kuopio": {
+"hours": [
+"09:30-17:00",
+"09:30-17:00",
+"09:30-17:00",
+"09:30-17:00",
+"09:30-17:00",
+null,
+null
+],
+"src": "http://www.pieniparturipuoti.com/",
+"on": "2026-12-30"
+},
+"triinsaagimbeauty-kuopio": {
+"gift": true,
+"src": "https://www.triinsaagimbeauty.com/",
+"on": "2026-12-30"
+},
+"hymy-ja-hoiva-kuopio": {
+"gift": true,
+"src": "https://www.hymyjahoiva.com/",
+"on": "2026-12-30"
+},
+"hierontahko-kuopio": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred",
+"MobilePay"
+],
+"src": "https://www.hierontahko.com/",
+"on": "2026-12-30"
+},
+"hoitosulka-kuopio": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"src": "http://hoitosulka.com/",
+"on": "2026-12-30"
+},
+"fysiomaker-kuopio": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "http://fysiomaker.fi/ajanvaraus",
+"on": "2026-12-30"
+},
+"hierontahuone-raparperitaivas-kuopion-kotilo-kuopio": {
+"parking": "near",
+"gift": true,
+"src": "http://www.hierontahuoneraparperitaivas.fi/",
+"on": "2026-12-30"
+},
+"hetita-kuopio": {
+"gift": true,
+"src": "http://www.hetita.fi/",
+"on": "2026-12-30"
+},
+"hius-keskusta-jyvaskyla": {
+"noCash": true,
+"gift": true,
+"src": "https://www.hius.me/",
+"on": "2026-12-30"
+},
+"kauneushoitola-sinun-kauneus-jyvaskyla": {
+"gift": true,
+"src": "https://sinunkauneus.com/",
+"on": "2026-12-30"
+},
+"beauty-moon-jyvaskyla": {
+"gift": true,
+"src": "https://beautymoon.fi/",
+"on": "2026-12-30"
+},
+"kampaamo-kauneus-lux-jyvaskyla": {
+"gift": true,
+"src": "https://www.luxjkl.com/",
+"on": "2026-12-30"
+},
+"hiusstudio-blomstedt-jyvaskyla": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-16:00",
+null,
+null
+],
+"src": "https://parturijyvaskyla.fi/",
+"on": "2026-12-30"
+},
+"prof-jyvaskyla": {
+"stepFree": true,
+"src": "https://prof.fi/jyvaskyla/",
+"on": "2026-12-30"
+},
+"studio-valkyria-jyvaskyla": {
+"gift": true,
+"src": "https://studiovalkyria.fi/",
+"on": "2026-12-30"
+},
+"jyvaskylan-hierontapower-jyvaskyla": {
+"gift": true,
+"src": "https://www.jyvaskylanhierontapower.fi/",
+"on": "2026-12-30"
+},
+"hierontakeskus-jaaskelainen-jyvaskyla": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"src": "https://hierontakeskusjaaskelainen.com/",
+"on": "2026-12-30"
+},
+"studio-nordic-sense-jyvaskyla": {
+"gift": true,
+"src": "https://studionordicsense.fi/",
+"on": "2026-12-30"
+},
+"kuokkalan-kuntoklinikka-jyvaskyla": {
+"hours": [
+"08:00-21:00",
+"08:00-21:00",
+"08:00-21:00",
+"08:00-21:00",
+"08:00-21:00",
+"08:00-18:00",
+"x"
+],
+"parking": "free",
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "https://kuntoklinikka.fi/",
+"on": "2026-12-30"
+},
+"kauneushoitola-luonnonlumo-jyvaskyla": {
+"gift": true,
+"src": "https://luonnonlumo.fi/",
+"on": "2026-12-30"
+},
+"parturi-kampaamo-elmi-jyvaskyla": {
+"gift": true,
+"src": "https://parturikampaamoelmi.fi/",
+"on": "2026-12-30"
+},
+"mosaik-jyvaskyla": {
+"gift": true,
+"src": "http://mosaik.fi/",
+"on": "2026-12-30"
+},
+"lounge-hehku-jyvaskyla": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-14:00",
+null
+],
+"gift": true,
+"src": "http://www.loungehehku.fi/",
+"on": "2026-12-30"
+},
+"hius-parkki-jyvaskyla": {
+"gift": true,
+"src": "http://www.hiusparkki.com/",
+"on": "2026-12-30"
+},
+"golden-day-spa-salon-jyvaskyla": {
+"hours": [
+null,
+"11:00-17:00",
+null,
+null,
+"13:00-17:00",
+"10:00-13:00",
+null
+],
+"parking": "near",
+"gift": true,
+"src": "http://www.goldendayspa.fi/",
+"on": "2026-12-30"
+},
+"hairlekiini-jyvaskyla": {
+"noCash": true,
+"gift": true,
+"src": "http://www.hairlekiini.fi/parturi-kampaamot/jyvaskyla",
+"on": "2026-12-30"
+},
+"mroom-finland-jyvaskyla": {
+"noCash": true,
+"gift": true,
+"src": "https://mroom.com/fi/parturit/jyvaskyla-kuokkala",
+"on": "2026-12-30"
+},
+"kauneuden-ilo-jyvaskyla": {
+"gift": true,
+"src": "http://Www.kauneudenilo.fi/",
+"on": "2026-12-30"
+},
+"iloinen-kauneushoitola-jyvaskyla": {
+"stepFree": true,
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred",
+"MobilePay"
+],
+"noCash": true,
+"gift": true,
+"src": "http://www.studiockaari.com/",
+"on": "2026-12-30"
+},
+"kampaamo-verstas-jyvaskyla": {
+"gift": true,
+"src": "http://www.kampaamoverstas.fi/",
+"on": "2026-12-30"
+},
+"hius-jyvaskyla": {
+"noCash": true,
+"gift": true,
+"src": "http://www.hius.me/",
+"on": "2026-12-30"
+},
+"omalook-jyvaskyla": {
+"gift": true,
+"src": "http://www.omalook.fi/",
+"on": "2026-12-30"
+},
+"alaiye-turkkilainen-parturi-jyvaskyla": {
+"parking": "free",
+"gift": true,
+"src": "http://www.alaiye.fi/",
+"on": "2026-12-30"
+},
+"hius-ja-kauneusstudio-chill-jyvaskyla": {
+"gift": true,
+"src": "http://www.studiochill.fi/",
+"on": "2026-12-30"
+},
+"m-n-paja-jyvaskyla": {
+"gift": true,
+"src": "http://www.ammanpaja24.fi/",
+"on": "2026-12-30"
+},
+"rod-jyvaskyla": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-16:00",
+null
+],
+"gift": true,
+"src": "https://tukkajareika.fi/",
+"on": "2026-12-30"
+},
+"your-body-jyvaskyla": {
+"gift": true,
+"src": "https://www.yourbody.fi/",
+"on": "2026-12-30"
+},
+"zenthai-jyvaskyla": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "http://www.zenthai.fi/",
+"on": "2026-12-30"
+},
+"miss-style-jyvaskyla": {
+"gift": true,
+"src": "http://www.miss-style.fi/",
+"on": "2026-12-30"
+},
+"diran-parturi-kampaamo-jyvaskyla": {
+"hours": [
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+null,
+null
+],
+"parking": "free",
+"gift": true,
+"src": "http://www.diran.fi/",
+"on": "2026-12-30"
+},
+"keljonkankaanhieronta-jyvaskyla": {
+"gift": true,
+"src": "http://www.keljonkankaanhieronta.fi/",
+"on": "2026-12-30"
+},
+"loikoiluhieronta-jyvaskyla": {
+"hours": [
+"10:00-17:00",
+"12:00-19:00",
+"10:00-17:00",
+"12:00-19:00",
+"10:00-16:00",
+null,
+null
+],
+"parking": "near",
+"pay": [
+"Edenred"
+],
+"gift": true,
+"src": "https://www.loikoiluhieronta.fi/",
+"on": "2026-12-30"
+},
+"petrin-osaavat-kadet-jyvaskyla": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "http://www.petrinosaavatkadet.fi/",
+"on": "2026-12-30"
+},
+"studio-back2brows-jyvaskyla": {
+"gift": true,
+"src": "http://www.studioback2brows.fi/",
+"on": "2026-12-30"
+},
+"salon-amelie-pori": {
+"hours": [
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-13:00",
+null
+],
+"src": "https://salonamelie.fi/",
+"on": "2026-12-30"
+},
+"pramea-hair-design-pori": {
+"gift": true,
+"src": "https://www.prameahairdesign.fi/",
+"on": "2026-12-30"
+},
+"wehair-pori": {
+"parking": "free",
+"src": "https://www.wehairpori.fi/",
+"on": "2026-12-30"
+},
+"porin-hius-ja-kauneusklinikka-pori": {
+"gift": true,
+"src": "https://www.porinhiusklinikka.fi/",
+"on": "2026-12-30"
+},
+"kauneushuone-valotar-pori": {
+"gift": true,
+"src": "https://www.kauneushuonevalotar.fi/",
+"on": "2026-12-30"
+},
+"wiilaus-pori": {
+"gift": true,
+"src": "https://wiilaus.fi/",
+"on": "2026-12-30"
+},
+"hoitola-kauneuspiste-pori": {
+"gift": true,
+"src": "https://www.hoitolakauneuspiste.fi/",
+"on": "2026-12-30"
+},
+"studio-6-0-pori": {
+"gift": true,
+"src": "https://studiopori.fi/",
+"on": "2026-12-30"
+},
+"hyvinvointicenter-pori": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "https://hyvinvointicenter.fi/",
+"on": "2026-12-30"
+},
+"liikunta-ja-hyvinvointipalvelu-movena-pori": {
+"gift": true,
+"src": "https://www.movena.fi/",
+"on": "2026-12-30"
+},
+"sun-aika-pori": {
+"gift": true,
+"src": "https://www.sunaika.fi/",
+"on": "2026-12-30"
+},
+"ihair-pori": {
+"gift": true,
+"src": "https://www.ihair.fi/",
+"on": "2026-12-30"
+},
+"parturi-kampaamo-johanna-pori": {
+"hours": [
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-13:00",
+null
+],
+"parking": "free",
+"walkIn": true,
+"src": "https://www.kampaajapori.fi/",
+"on": "2026-12-30"
+},
+"hair-statement-pori": {
+"parking": "near",
+"src": "http://www.hairstatement.fi",
+"on": "2026-12-30"
+},
+"kauneussilta-pori": {
+"gift": true,
+"src": "http://www.kauneussilta.fi/",
+"on": "2026-12-30"
+},
+"hairlekiini-pori-puuvilla-pori": {
+"noCash": true,
+"gift": true,
+"src": "http://www.hairlekiini.fi/parturi-kampaamot/pori",
+"on": "2026-12-30"
+},
+"prisma-parturi-pori": {
+"hours": [
+"08:00-20:00",
+"08:00-20:00",
+"08:00-20:00",
+"08:00-20:00",
+"08:00-20:00",
+"08:00-18:00",
+null
+],
+"walkIn": true,
+"src": "https://satakunnanoma.fi/prisma-mikkola/",
+"on": "2026-12-30"
+},
+"kauneuskeskus-primodonna-pori": {
+"gift": true,
+"src": "http://www.primodonna.fi/",
+"on": "2026-12-30"
+},
+"hierontapalvelu-nefertum-pori": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "http://www.nefertum.fi",
+"on": "2026-12-30"
+},
+"joiku-pori": {
+"gift": true,
+"src": "http://www.joikupori.fi/",
+"on": "2026-12-30"
+},
+"studio-lilac-pori": {
+"gift": true,
+"src": "http://www.studiolilac.fi/",
+"on": "2026-12-30"
+},
+"frictio-pori": {
+"gift": true,
+"src": "http://www.frictio.fi/",
+"on": "2026-12-30"
+},
+"kauneuskeskus-pinjami-hameenlinna": {
+"gift": true,
+"src": "https://pinjami.fi",
+"on": "2026-12-30"
+},
+"hiusstudio-muoto-hameenlinna": {
+"hours": [
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"08:00-14:00",
+null
+],
+"gift": true,
+"src": "https://www.muotokampaamo.fi",
+"on": "2026-12-30"
+},
+"kasarmi-14-hameenlinna": {
+"gift": true,
+"src": "https://www.kasarmi14.fi/",
+"on": "2026-12-30"
+},
+"glow-lounge-hameenlinna": {
+"noCash": true,
+"gift": true,
+"src": "https://www.glowlounge.fi/",
+"on": "2026-12-30"
+},
+"artemis-hameenlinna": {
+"hours": [
+"10:00-12:00",
+"10:00-12:00",
+"10:00-12:00",
+"10:00-12:00",
+"10:00-12:00",
+null,
+null
+],
+"gift": true,
+"src": "https://artemishoitola.fi/",
+"on": "2026-12-30"
+},
+"dali-silver-star-hameenlinna": {
+"gift": true,
+"src": "https://dalisilverstar.webnode.fi/",
+"on": "2026-12-30"
+},
+"salon-violet-hameenlinna": {
+"gift": true,
+"src": "https://www.salonviolet.fi/",
+"on": "2026-12-30"
+},
+"bella-primavera-hameenlinna": {
+"gift": true,
+"src": "https://www.bellaprimavera.net/",
+"on": "2026-12-30"
+},
+"parturi-kampaamo-sibe-hameenlinna": {
+"hours": [
+"09:00-20:00",
+"09:00-20:00",
+"09:00-20:00",
+"09:00-20:00",
+"09:00-20:00",
+"09:00-15:00",
+"09:00-15:00"
+],
+"src": "https://www.parturikampaamosibe.fi/",
+"on": "2026-12-30"
+},
+"blomma-day-spa-hameenlinna": {
+"gift": true,
+"src": "https://blommadayspa.fi/",
+"on": "2026-12-30"
+},
+"kauneushoitola-magic-hameenlinna": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+null,
+null
+],
+"gift": true,
+"src": "https://www.kauneushoitolamagic.fi/",
+"on": "2026-12-30"
+},
+"hius-ja-kauneushuone-kristalli-hameenlinna": {
+"parking": "free",
+"gift": true,
+"src": "https://khkristalli.fi/",
+"on": "2026-12-30"
+},
+"groom-parturit-hameenlinna": {
+"pay": [
+"MobilePay"
+],
+"noCash": true,
+"gift": true,
+"src": "https://groom.fi/parturiliikkeet/parturi-hameenlinna/",
+"on": "2026-12-30"
+},
+"hiusstudio-hampton-hameenlinna": {
+"hours": [
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+null,
+null
+],
+"src": "http://www.hiusstudiohampton.fi/",
+"on": "2026-12-30"
+},
+"city-spa-silkki-hameenlinna": {
+"parking": "free",
+"gift": true,
+"src": "http://www.cityspasilkki.fi/",
+"on": "2026-12-30"
+},
+"jannen-jasenkorjaamo-hameenlinna": {
+"gift": true,
+"src": "http://www.jannenjasenkorjaamo.fi/",
+"on": "2026-12-30"
+},
+"tk-body-balance-hameenlinna": {
+"pay": [
+"ePassi"
+],
+"gift": true,
+"src": "http://www.tkbodybalance.fi/",
+"on": "2026-12-30"
+},
+"hyvinvointipalvelu-rento-hameenlinna": {
+"hours": [
+"16:00-21:00",
+"08:30-21:00",
+"16:00-21:00",
+"08:30-21:00",
+"08:30-13:30",
+null,
+null
+],
+"gift": true,
+"src": "http://www.hyvinvointipalvelurento.fi/",
+"on": "2026-12-30"
+},
+"bloomington-ihonhoitoelamyksia-ja-hoitavaa-joogaa-hameenlinna": {
+"gift": true,
+"src": "http://www.bloomington.fi/",
+"on": "2026-12-30"
+},
+"ihohuoltamo-hameenlinna": {
+"gift": true,
+"src": "https://www.ihohuoltamo.fi/",
+"on": "2026-12-30"
+},
+"meril-hameenlinna": {
+"pay": [
+"MobilePay"
+],
+"gift": true,
+"src": "http://www.meril.fi/",
+"on": "2026-12-30"
+},
+"hiusstudio-hameenlinna": {
+"walkIn": true,
+"src": "https://www.tuulosenhyvinvointi.fi/hyvinvointipalvelut/parturi-kampaamo",
+"on": "2026-12-30"
+},
+"bylauraanniina-hameenlinna": {
+"parking": "near",
+"gift": true,
+"src": "https://www.salon-utopia.fi/",
+"on": "2026-12-30"
+},
+"nordic-blush-rovaniemi": {
+"gift": true,
+"src": "https://www.nordicblush.com",
+"on": "2026-12-30"
+},
+"kajo-beauty-rovaniemi": {
+"gift": true,
+"src": "https://www.kajobeauty.fi",
+"on": "2026-12-30"
+},
+"kauneushoitola-suloinen-rovaniemi": {
+"gift": true,
+"src": "https://www.kauneushoitolasuloinen.fi",
+"on": "2026-12-30"
+},
+"studio-niina-rovaniemi": {
+"gift": true,
+"src": "https://www.studioniina.fi/",
+"on": "2026-12-30"
+},
+"bella-vida-rovaniemi": {
+"gift": true,
+"src": "https://bellavida.fi/",
+"on": "2026-12-30"
+},
+"lapin-kauneus-rovaniemi": {
+"gift": true,
+"src": "https://lapinkauneus.fi/",
+"on": "2026-12-30"
+},
+"kauneussalonki-lea-rovaniemi": {
+"gift": true,
+"src": "https://www.kauneussalonkilea.fi/",
+"on": "2026-12-30"
+},
+"sagatar-rovaniemi": {
+"hours": [
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-17:00",
+"x"
+],
+"gift": true,
+"src": "https://www.sagatar.fi/",
+"on": "2026-12-30"
+},
+"hierontaykkoset-rovaniemi": {
+"walkIn": true,
+"gift": true,
+"src": "https://hierontaykkoset.fi/",
+"on": "2026-12-30"
+},
+"kampaamo-vaula-rovaniemi": {
+"hours": [
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+null,
+null
+],
+"gift": true,
+"src": "https://kampaamovaula.fi/",
+"on": "2026-12-30"
+},
+"parturi-kampaamo-aurora-rovaniemi": {
+"gift": true,
+"src": "https://www.parturikampaamoaurora.fi/",
+"on": "2026-12-30"
+},
+"us-haircompany-rovaniemi": {
+"hours": [
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-14:00",
+null
+],
+"walkIn": true,
+"src": "https://www.ushaircompany.com/",
+"on": "2026-12-30"
+},
+"m-room-rovaniemi": {
+"noCash": true,
+"gift": true,
+"src": "https://mroom.com/fi/parturit/rovaniemi/",
+"on": "2026-12-30"
+},
+"scandinavian-beauty-rovaniemi": {
+"gift": true,
+"src": "http://www.scandinavianbeauty.fi/",
+"on": "2026-12-30"
+},
+"studio-x-rovaniemi": {
+"hours": [
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+null,
+null
+],
+"parking": "free",
+"langs": [
+"en",
+"fi"
+],
+"src": "http://www.studiox.fi/",
+"on": "2026-12-30"
+},
+"studio-arctic-style-rovaniemi": {
+"hours": [
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+null,
+null
+],
+"gift": true,
+"src": "https://www.studioarcticstyle.fi/",
+"on": "2026-12-30"
+},
+"dohair-rovaniemi": {
+"hours": [
+"09:00-21:00",
+"09:00-21:00",
+"09:00-21:00",
+"09:00-21:00",
+"09:00-21:00",
+null,
+null
+],
+"walkIn": true,
+"gift": true,
+"src": "https://www.dohair.fi/",
+"on": "2026-12-30"
+},
+"roin-trend-club-rovaniemi": {
+"hours": [
+"08:00-18:00",
+"08:00-18:00",
+"08:00-18:00",
+"08:00-18:00",
+"08:00-15:00",
+null,
+null
+],
+"src": "http://www.rointrendclub.fi/",
+"on": "2026-12-30"
+},
+"soul-rovaniemi": {
+"gift": true,
+"src": "http://www.soulrovaniemi.fi/",
+"on": "2026-12-30"
+},
+"studio-huner-rovaniemi": {
+"hours": [
+"09:00-21:00",
+"09:00-21:00",
+"09:00-21:00",
+"09:00-21:00",
+"09:00-21:00",
+"12:00-18:00",
+"x"
+],
+"walkIn": true,
+"src": "http://www.studiohuner.fi/",
+"on": "2026-12-30"
+},
+"la-bonita-ekokampaamo-rovaniemi": {
+"gift": true,
+"src": "http://www.labonita.fi/",
+"on": "2026-12-30"
+},
+"studio-jems-rovaniemi": {
+"walkIn": true,
+"src": "http://www.studiojems.com/",
+"on": "2026-12-30"
+},
+"hajusteeton-hiusvintti-rovaniemi": {
+"hours": [
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+null,
+null
+],
+"src": "http://www.hajusteetonhiusvintti.fi/",
+"on": "2026-12-30"
+},
+"hierontapiste-selekosten-tunto-rovaniemi": {
+"pay": [
+"Smartum",
+"Edenred",
+"MobilePay"
+],
+"noCash": true,
+"gift": true,
+"src": "https://www.selekostentunto.com/",
+"on": "2026-12-30"
+},
+"ailo-hieronta-rovaniemi": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"src": "http://www.ailohieronta.fi/",
+"on": "2026-12-30"
+},
+"ecobeauty-joensuu": {
+"pay": [
+"ePassi"
+],
+"gift": true,
+"src": "https://www.ecobeauty.fi/",
+"on": "2026-12-30"
+},
+"beauty-on-joensuu": {
+"gift": true,
+"src": "https://beautyon.fi/",
+"on": "2026-12-30"
+},
+"kauneushoitola-jaana-joensuu": {
+"hours": [
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+null,
+null
+],
+"gift": true,
+"src": "https://www.kauneushoitolajaana.com/",
+"on": "2026-12-30"
+},
+"kauneushoitola-mb-joensuu": {
+"gift": true,
+"src": "https://www.kauneushoitolamb.fi/",
+"on": "2026-12-30"
+},
+"joenkimallus-joensuu": {
+"gift": true,
+"src": "https://www.joenkimallus.com/",
+"on": "2026-12-30"
+},
+"orchidee-joensuu": {
+"hours": [
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+null,
+null
+],
+"src": "https://www.orchideebeauty.org/",
+"on": "2026-12-30"
+},
+"piece-of-beauty-joensuu": {
+"parking": "free",
+"src": "https://pieceofbeauty.fi/",
+"on": "2026-12-30"
+},
+"parturi-kampaamo-eine-joensuu": {
+"hours": [
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"x",
+"x"
+],
+"gift": true,
+"src": "https://www.eine.fi/",
+"on": "2026-12-30"
+},
+"style-heaven-joensuu": {
+"hours": [
+"10:00-16:00",
+"10:00-16:00",
+"10:00-16:00",
+"10:00-16:00",
+"10:00-16:00",
+null,
+null
+],
+"src": "https://styleheaven.fi/",
+"on": "2026-12-30"
+},
+"parturi-kampaamo-paananen-joensuu": {
+"hours": [
+"08:00-17:00",
+"08:00-17:00",
+"08:00-17:00",
+"08:00-17:00",
+"08:00-17:00",
+"08:00-13:00",
+null
+],
+"src": "https://www.parturikampaamopaananen.com/",
+"on": "2026-12-30"
+},
+"ykkospaikka-joensuu": {
+"gift": true,
+"src": "https://www.ykkospaikka.fi/",
+"on": "2026-12-30"
+},
+"s-parturi-kampaamo-sokos-joensuu": {
+"noCash": true,
+"gift": true,
+"src": "https://s-parturikampaamot.fi/",
+"on": "2026-12-30"
+},
+"s-parturi-kampaamo-prisma-joensuu": {
+"noCash": true,
+"gift": true,
+"src": "https://s-parturikampaamot.fi/",
+"on": "2026-12-30"
+},
+"mm-parturi-joensuu": {
+"hours": [
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-18:00",
+"11:00-17:00"
+],
+"walkIn": true,
+"src": "https://www.mmparturi.fi/",
+"on": "2026-12-30"
+},
+"ammar-parturi-joensuu": {
+"hours": [
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-17:00",
+"x"
+],
+"src": "https://ammarparturi.fi/",
+"on": "2026-12-30"
+},
+"tuukan-hieronta-joensuu": {
+"parking": "near",
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "https://www.tuukanhieronta.fi/",
+"on": "2026-12-30"
+},
+"joensuun-hierojakoulu-joensuu": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "https://hierojakoulu.net/toimipiste-joensuu/",
+"on": "2026-12-30"
+},
+"hairlekiini-iso-myy-joensuu": {
+"noCash": true,
+"gift": true,
+"langs": [
+"en"
+],
+"src": "https://www.hairlekiini.fi/parturi-kampaamot/joensuu-iso-myy/",
+"on": "2026-12-30"
+},
+"mroom-finland-joensuu": {
+"noCash": true,
+"gift": true,
+"src": "https://mroom.com/fi/parturit/joensuu-torikatu/",
+"on": "2026-12-30"
+},
+"utran-kutrit-joensuu": {
+"parking": "free",
+"gift": true,
+"src": "http://www.utrankutrit.fi/",
+"on": "2026-12-30"
+},
+"luonnon-lumossa-joensuu": {
+"parking": "free",
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "http://www.kauneushoitolaluonnonlumossa.fi/",
+"on": "2026-12-30"
+},
+"hius-ja-meikkistudio-glamour-room-joensuu": {
+"hours": [
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+null,
+null
+],
+"src": "http://www.glamourroom.fi/",
+"on": "2026-12-30"
+},
+"kauneuspiste-tiina-joensuu": {
+"gift": true,
+"src": "http://www.kauneuspistetiina.fi/",
+"on": "2026-12-30"
+},
+"hiuspiste-marie-joensuu": {
+"hours": [
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+null,
+null
+],
+"parking": "free",
+"src": "http://www.parturikampaamomarie.net",
+"on": "2026-12-30"
+},
+"hoitopiste-helmi-joensuu": {
+"gift": true,
+"src": "http://www.hoitopistehelmi.fi/",
+"on": "2026-12-30"
+},
+"eneriitta-joensuu": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "http://eneriitta.fi/",
+"on": "2026-12-30"
+},
+"block-salon-joensuu": {
+"parking": "free",
+"src": "http://www.blocksalon.fi/",
+"on": "2026-12-30"
+},
+"hair-beauty-spa-seinajoki": {
+"walkIn": true,
+"gift": true,
+"src": "https://www.hbspa.fi/",
+"on": "2026-12-30"
+},
+"kaamos-kauneus-seinajoki": {
+"gift": true,
+"src": "https://www.kaamoskauneus.fi/",
+"on": "2026-12-30"
+},
+"elamyshoitola-usva-seinajoki": {
+"parking": "free",
+"stepFree": true,
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred",
+"MobilePay"
+],
+"gift": true,
+"src": "https://elamyshoitolausva.fi/",
+"on": "2026-12-30"
+},
+"inkauneus-seinajoki": {
+"gift": true,
+"src": "https://inkauneus.fi/",
+"on": "2026-12-30"
+},
+"kauneushetkemme-seinajoki": {
+"parking": "free",
+"gift": true,
+"src": "https://www.kauneushetkemme.fi/",
+"on": "2026-12-30"
+},
+"seesday-seinajoki": {
+"pay": [
+"ePassi"
+],
+"gift": true,
+"src": "https://www.seesday.fi/",
+"on": "2026-12-30"
+},
+"pink2-seinajoki": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-15:00",
+null
+],
+"src": "https://www.pink2.fi/",
+"on": "2026-12-30"
+},
+"sweet-n-fab-seinajoki": {
+"parking": "free",
+"src": "https://sweetandfabhair.fi/",
+"on": "2026-12-30"
+},
+"hair-house-seinajoki": {
+"gift": true,
+"src": "https://www.hairhouse.net/",
+"on": "2026-12-30"
+},
+"hairlekiini-epstori-seinajoki": {
+"noCash": true,
+"gift": true,
+"src": "https://www.hairlekiini.fi/parturi-kampaamot/seinajoki-epstori/",
+"on": "2026-12-30"
+},
+"parturi-kampaamo-marja-alanko-seinajoki": {
+"hours": [
+null,
+"12:00-20:00",
+"09:00-17:00",
+"12:00-20:00",
+"09:00-17:00",
+null,
+null
+],
+"parking": "free",
+"src": "https://www.parturi-kampaamomarjaalanko.com/",
+"on": "2026-12-30"
+},
+"renma-barber-club-seinajoki": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-17:00",
+"x"
+],
+"walkIn": true,
+"src": "https://www.renmabarberclub.fi/",
+"on": "2026-12-30"
+},
+"finncut-barbershop-seinajoki": {
+"hours": [
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+"10:00-18:00",
+"12:00-18:00"
+],
+"walkIn": true,
+"src": "https://www.finncut.com/",
+"on": "2026-12-30"
+},
+"cutters-ideapark-seinajoki": {
+"pay": [
+"MobilePay"
+],
+"gift": true,
+"src": "https://cutters.fi/salonki/ideapark-seinajoki",
+"on": "2026-12-30"
+},
+"hyvanolon-hoitola-auringonkukka-seinajoki": {
+"hours": [
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+null,
+null
+],
+"pay": [
+"Edenred"
+],
+"gift": true,
+"src": "http://www.luonnon-kaunis.fi/",
+"on": "2026-12-30"
+},
+"kipina-beauty-seinajoki": {
+"gift": true,
+"src": "http://kipinabeauty.fi/",
+"on": "2026-12-30"
+},
+"royal-beauty-spa-seinajoki": {
+"gift": true,
+"src": "http://www.royalbeautyspa.fi/",
+"on": "2026-12-30"
+},
+"lihaspaja-seinajoki": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"src": "http://www.lihaspaja.fi/",
+"on": "2026-12-30"
+},
+"koulutettu-hieroja-jorma-nieminen-seinajoki": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "http://www.hierontanieminen.fi/",
+"on": "2026-12-30"
+},
+"salonki14-vaasa": {
+"parking": "free",
+"src": "https://www.salonki14.fi/",
+"on": "2026-12-30"
+},
+"day-to-day-vaasa": {
+"hours": [
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+null,
+null
+],
+"src": "https://daytoday.fi/",
+"on": "2026-12-30"
+},
+"studios-vaasa": {
+"hours": [
+"11:00-18:00",
+"11:00-18:00",
+"11:00-18:00",
+"11:00-18:00",
+"11:00-18:00",
+null,
+null
+],
+"gift": true,
+"src": "https://studios.fi/",
+"on": "2026-12-30"
+},
+"stage51-vaasa": {
+"walkIn": true,
+"src": "https://www.stage51.fi/",
+"on": "2026-12-30"
+},
+"parturi-kampaamo-manner-vaasa": {
+"walkIn": true,
+"gift": true,
+"src": "https://parturi-manner.fi/",
+"on": "2026-12-30"
+},
+"basement-barbers-vaasa": {
+"hours": [
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+null,
+null
+],
+"src": "https://www.basementbarbers.fi/",
+"on": "2026-12-30"
+},
+"kauneussalonki-momonoki-vaasa": {
+"parking": "free",
+"gift": true,
+"src": "https://momonoki.fi/",
+"on": "2026-12-30"
+},
+"beauty-salon-hanna-kalliola-vaasa": {
+"gift": true,
+"src": "https://www.hannakalliola.fi/",
+"on": "2026-12-30"
+},
+"beauty-bay-vaasa": {
+"gift": true,
+"langs": [
+"en",
+"et",
+"fi",
+"sv"
+],
+"src": "https://www.beautybayvaasa.fi/",
+"on": "2026-12-30"
+},
+"comfort-salon-vaasa": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "https://comfortsalon.fi/",
+"on": "2026-12-30"
+},
+"kauneushoitola-kreetta-vaasa": {
+"gift": true,
+"src": "https://kreetta.fi/",
+"on": "2026-12-30"
+},
+"via-beauty-vaasa": {
+"gift": true,
+"src": "https://www.viabeauty.fi/",
+"on": "2026-12-30"
+},
+"cava-hair-make-up-vaasa": {
+"gift": true,
+"src": "https://www.cava.fi/",
+"on": "2026-12-30"
+},
+"hieronta-jyrki-niemela-vaasa": {
+"hours": [
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+null,
+null
+],
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred",
+"MobilePay"
+],
+"gift": true,
+"src": "https://www.hierojajyrkiniemela.fi/",
+"on": "2026-12-30"
+},
+"mimo-hair-vaasa": {
+"hours": [
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-14:00",
+null
+],
+"src": "http://mimohair.fi/",
+"on": "2026-12-30"
+},
+"hairlab-vaasa": {
+"hours": [
+"10:30-17:00",
+"10:30-17:00",
+"10:30-17:00",
+"10:30-17:00",
+"10:30-17:00",
+"10:30-15:00",
+null
+],
+"walkIn": true,
+"src": "http://hairlab-vaasa.fi/",
+"on": "2026-12-30"
+},
+"m-room-parturi-vaasa": {
+"noCash": true,
+"gift": true,
+"src": "https://mroom.com/fi/parturit/vaasa-vaasanpuistikko/",
+"on": "2026-12-30"
+},
+"ekokampaamo-mieli-vaasa": {
+"hours": [
+"09:00-16:00",
+"09:00-16:00",
+"09:00-16:00",
+"09:00-16:00",
+"09:00-16:00",
+null,
+null
+],
+"gift": true,
+"src": "https://ekomieli.fi/",
+"on": "2026-12-30"
+},
+"salong-vaasa": {
+"hours": [
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+"12:00-19:00",
+"10:00-14:00",
+null,
+null
+],
+"src": "http://www.parturi-kampaamosalong.net/",
+"on": "2026-12-30"
+},
+"kauneuscocktail-vaasa": {
+"pay": [
+"Edenred",
+"MobilePay"
+],
+"gift": true,
+"src": "http://www.kauneuscocktail.fi/",
+"on": "2026-12-30"
+},
+"lihaswerstas-vaasa": {
+"pay": [
+"MobilePay"
+],
+"gift": true,
+"src": "http://www.lihaswerstas.fi/",
+"on": "2026-12-30"
+},
+"naturmedi-vaasa": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "http://www.wasawellness.fi/",
+"on": "2026-12-30"
+},
+"kauneushoitola-femi-kokkola": {
+"gift": true,
+"src": "https://www.femi.fi/",
+"on": "2026-12-30"
+},
+"nice-face-body-kokkola": {
+"gift": true,
+"src": "https://nicepiste.fi/",
+"on": "2026-12-30"
+},
+"lks-beauty-kokkola": {
+"gift": true,
+"src": "https://lksbeauty.fi/",
+"on": "2026-12-30"
+},
+"vip-kauneushoitola-kokkola": {
+"gift": true,
+"src": "https://viphoitola.fi/",
+"on": "2026-12-30"
+},
+"kauneushoitola-fiore-kokkola": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-17:00",
+"10:00-14:00",
+null
+],
+"gift": true,
+"src": "https://kauneushoitolafiore.fi/",
+"on": "2026-12-30"
+},
+"ressbarber-kokkola": {
+"hours": [
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00"
+],
+"parking": "near",
+"src": "https://ressbarber.fi/",
+"on": "2026-12-30"
+},
+"studio-tomi-yrjana-kokkola": {
+"gift": true,
+"src": "https://www.studiotomiyrjana.fi/",
+"on": "2026-12-30"
+},
+"hairlekiini-chydenia-kokkola": {
+"noCash": true,
+"gift": true,
+"src": "https://www.hairlekiini.fi/parturi-kampaamot/kokkola/",
+"on": "2026-12-30"
+},
+"parturi-blanco-kokkola": {
+"gift": true,
+"src": "https://parturiblanco.fi/miesten-parturi-kokkola/",
+"on": "2026-12-30"
+},
+"salon-marjo-ahola-kokkola": {
+"parking": "near",
+"gift": true,
+"src": "https://salonmarjoahola.fi/",
+"on": "2026-12-30"
+},
+"my-moveon-kokkola": {
+"pay": [
+"Smartum",
+"Edenred"
+],
+"src": "https://www.hierontamoveon.fi/",
+"on": "2026-12-30"
+},
+"tuijan-terveyshoitola-kokkola": {
+"pay": [
+"ePassi"
+],
+"gift": true,
+"src": "https://hierojakokkola.fi/",
+"on": "2026-12-30"
+},
+"m-room-kokkola": {
+"noCash": true,
+"gift": true,
+"src": "https://mroom.com/fi/parturit/kokkola/",
+"on": "2026-12-30"
+},
+"parturi-kampaamo-hiusoppi-kokkola": {
+"hours": [
+"09:00-11:00",
+"09:00-11:00",
+"09:00-11:00",
+"09:00-11:00",
+"09:00-11:00",
+null,
+null
+],
+"src": "http://www.kpedu.fi/",
+"on": "2026-12-30"
+},
+"ekokampaamo-parturi-kaisa-kokkola": {
+"gift": true,
+"src": "http://ekokampaamokaisa.com/",
+"on": "2026-12-30"
+},
+"kertukka-kokkola": {
+"gift": true,
+"src": "http://www.kertukka.fi/",
+"on": "2026-12-30"
+},
+"hierontapalvelu-anahata-kokkola": {
+"gift": true,
+"src": "https://hierojasari.fi/",
+"on": "2026-12-30"
+},
+"studio-cendre-kouvola": {
+"hours": [
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-14:00",
+null
+],
+"src": "https://cendre.fi/",
+"on": "2026-12-30"
+},
+"studio-taika-kouvola": {
+"gift": true,
+"src": "https://www.studiotaika.fi/",
+"on": "2026-12-30"
+},
+"salon-evira-kouvola": {
+"parking": "near",
+"src": "https://www.parturikampaamosalonevira.fi/",
+"on": "2026-12-30"
+},
+"parturi-kampaamo-boost-kouvola": {
+"gift": true,
+"src": "https://www.boostkouvola.fi/",
+"on": "2026-12-30"
+},
+"kauneus-ja-lymfahoitola-taru-asikainen-kouvola": {
+"hours": [
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+null,
+null
+],
+"gift": true,
+"src": "https://www.kauneusjalymfataruasikainen.fi/",
+"on": "2026-12-30"
+},
+"beauty-anniina-kouvola": {
+"gift": true,
+"src": "https://beautyanniinakouvola.fi/",
+"on": "2026-12-30"
+},
+"hiuspalvelu-prisma-kouvola": {
+"gift": true,
+"src": "https://ksohiuspalvelu.fi/toimipaikat/prisma-kouvola",
+"on": "2026-12-30"
+},
+"hiuspalvelu-manski-kouvola": {
+"gift": true,
+"src": "https://ksohiuspalvelu.fi/toimipaikat/manski",
+"on": "2026-12-30"
+},
+"koulutettu-hieroja-tiinamaija-kouvola": {
+"parking": "near",
+"pay": [
+"ePassi",
+"Edenred"
+],
+"src": "https://www.tiinamaija.com/",
+"on": "2026-12-30"
+},
+"rela-hierojat-kouvola": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"noCash": true,
+"gift": true,
+"langs": [
+"en",
+"fi",
+"ru"
+],
+"src": "https://www.relahierojat.fi/hieronta/kouvola/hieronta-kouvola/",
+"on": "2026-12-30"
+},
+"hierontaoj-kouvola": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred",
+"MobilePay"
+],
+"src": "https://www.hierontaoj.com/",
+"on": "2026-12-30"
+},
+"urheiluhieroja-elina-kouvola": {
+"parking": "near",
+"pay": [
+"ePassi",
+"Edenred",
+"MobilePay"
+],
+"gift": true,
+"src": "https://www.urheiluhierojaelina.fi/",
+"on": "2026-12-30"
+},
+"hiushuone-inci-kouvola": {
+"parking": "free",
+"gift": true,
+"src": "http://www.hiushuoneinci.fi/",
+"on": "2026-12-30"
+},
+"maijan-salonki-kouvola": {
+"gift": true,
+"src": "http://www.maijansalonki.fi/",
+"on": "2026-12-30"
+},
+"hairlekiini-kouvola": {
+"noCash": true,
+"gift": true,
+"src": "http://www.hairlekiini.fi/parturi-kampaamot/kouvola",
+"on": "2026-12-30"
+},
+"kauneusovi-kouvola": {
+"hours": [
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+null,
+null
+],
+"gift": true,
+"src": "http://www.kauneusovi.com",
+"on": "2026-12-30"
+},
+"hius-ja-kauneushuone-pixie-kouvola": {
+"pay": [
+"Smartum",
+"Edenred"
+],
+"src": "http://www.hiushuonepixie.com/",
+"on": "2026-12-30"
+},
+"ekoputiikki-ja-kauneussalonki-puro-kouvola": {
+"walkIn": true,
+"noCash": true,
+"gift": true,
+"src": "http://www.ekoputiikkipuro.fi/",
+"on": "2026-12-30"
+},
+"hiuspiste-kouvola": {
+"gift": true,
+"src": "http://hiuspistekouvola.fi/",
+"on": "2026-12-30"
+},
+"kampaamo-parturi-bardurilla-kouvola": {
+"gift": true,
+"src": "http://www.bardurilla.fi/",
+"on": "2026-12-30"
+},
+"rautainen-olo-kouvola": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "http://www.rautainenolo.fi/",
+"on": "2026-12-30"
+},
+"joanna-s-beauty-hair-kouvola": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "http://www.joannasbeauty.fi/",
+"on": "2026-12-30"
+},
+"kampelimo-kouvola": {
+"gift": true,
+"src": "http://www.kampelimo.fi/",
+"on": "2026-12-30"
+},
+"trendi-spa-kouvola": {
+"hours": [
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+null,
+null,
+null,
+null
+],
+"src": "http://www.trendispa.fi/",
+"on": "2026-12-30"
+},
+"kosmetologihoitola-blackvanilla-kouvola": {
+"gift": true,
+"src": "http://www.blackvanilla.fi/",
+"on": "2026-12-30"
+},
+"sirjabrows-kouvola": {
+"gift": true,
+"src": "https://www.dayspaolivia.com/palvelut",
+"on": "2026-12-30"
+},
+"ekoeloa-kouvola": {
+"pay": [
+"ePassi",
+"Smartum"
+],
+"gift": true,
+"src": "https://ekoeloa.fi/",
+"on": "2026-12-30"
+},
+"kauneus-ja-jalkahoitola-unique-kouvola": {
+"gift": true,
+"src": "http://www.hoitolaunique.fi/",
+"on": "2026-12-30"
+},
+"my-place-palmu-kouvola": {
+"parking": "near",
+"gift": true,
+"src": "http://www.myplacepalmu.com/",
+"on": "2026-12-30"
+},
+"kymen-hierontapalvelu-kouvola": {
+"parking": "near",
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "http://www.kymenhierontapalvelu.fi/",
+"on": "2026-12-30"
+},
+"imagoal-kouvola": {
+"gift": true,
+"src": "http://www.imagoal.fi/",
+"on": "2026-12-30"
+},
+"hiusstudio-mansku-porvoo": {
+"gift": true,
+"src": "https://www.hiusstudiomansku.fi",
+"on": "2026-12-30"
+},
+"trend-studio-porvoo": {
+"gift": true,
+"src": "https://trendstudio.fi/",
+"on": "2026-12-30"
+},
+"fiini-beauty-porvoo": {
+"pay": [
+"ePassi",
+"Smartum"
+],
+"gift": true,
+"src": "https://fiinibeauty.fi/",
+"on": "2026-12-30"
+},
+"fiini-day-spa-porvoo": {
+"pay": [
+"ePassi",
+"Smartum"
+],
+"gift": true,
+"src": "https://fiinibeauty.fi/dayspa/",
+"on": "2026-12-30"
+},
+"happy-nails-porvoo": {
+"gift": true,
+"src": "https://happynailsporvoo.fi/",
+"on": "2026-12-30"
+},
+"cht-porvoo": {
+"gift": true,
+"src": "https://www.chtporvoo.fi/",
+"on": "2026-12-30"
+},
+"maiste-porvoo": {
+"hours": [
+"x",
+"14:00-18:00",
+"14:00-18:00",
+"14:00-18:00",
+"14:00-18:00",
+"09:00-14:00",
+"x"
+],
+"src": "https://www.maiste.fi",
+"on": "2026-12-30"
+},
+"ecoskin-porvoo": {
+"pay": [
+"ePassi"
+],
+"gift": true,
+"src": "https://ecoskin.fi/",
+"on": "2026-12-30"
+},
+"kunto-werner-porvoo": {
+"parking": "near",
+"stepFree": true,
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "https://www.kuntowerner.fi/",
+"on": "2026-12-30"
+},
+"hiusstudio-jazz-up-porvoo": {
+"hours": [
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-14:00",
+null
+],
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "http://www.jazzup.fi/",
+"on": "2026-12-30"
+},
+"hiusstudio-piste-porvoo": {
+"hours": [
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+null,
+null
+],
+"parking": "free",
+"src": "http://hiusstudiopiste.fi/",
+"on": "2026-12-30"
+},
+"porvoon-soma-porvoo": {
+"parking": "near",
+"gift": true,
+"src": "http://www.porvoonsoma.fi/",
+"on": "2026-12-30"
+},
+"olo-porvoo": {
+"gift": true,
+"src": "https://www.ateljeolo.fi/",
+"on": "2026-12-30"
+},
+"ecoele-porvoo": {
+"pay": [
+"ePassi",
+"Smartum"
+],
+"gift": true,
+"src": "http://www.ecoele.fi/",
+"on": "2026-12-30"
+},
+"hieroja-ausra-tuomala-porvoo": {
+"gift": true,
+"langs": [
+"fi",
+"ru"
+],
+"src": "http://www.ausratuomala.fi",
+"on": "2026-12-30"
+},
+"mirecomodo-ihonhoitosalonki-porvoo": {
+"parking": "near",
+"gift": true,
+"src": "http://mirecomodo.fi/",
+"on": "2026-12-30"
+},
+"oma-aika-porvoo": {
+"gift": true,
+"src": "http://www.omaaika.fi/",
+"on": "2026-12-30"
+},
+"hyvahiuspaiva-porvoo": {
+"gift": true,
+"src": "http://hyvahiuspaiva.fi/",
+"on": "2026-12-30"
+},
+"artestetica-porvoo": {
+"parking": "free",
+"src": "http://artestetica.fi/",
+"on": "2026-12-30"
+},
+"kehonhuolto-fix-u-porvoo": {
+"gift": true,
+"src": "http://www.fix-u.fi/",
+"on": "2026-12-30"
+},
+"aisti-ja-taito-porvoo": {
+"gift": true,
+"src": "https://www.aistijataito.fi/ajanvaraus",
+"on": "2026-12-30"
+},
+"kauneuskammari-helmi-lappeenranta": {
+"gift": true,
+"src": "https://kauneuskammarihelmi.fi/",
+"on": "2026-12-30"
+},
+"iho-ja-kauneushoitola-lumo-lappeenranta": {
+"gift": true,
+"src": "https://www.kauneuslumo.fi/",
+"on": "2026-12-30"
+},
+"albina-rasanen-aesthetics-lappeenranta": {
+"gift": true,
+"src": "https://www.ar-studio.fi/",
+"on": "2026-12-30"
+},
+"kauneus-unelma-lappeenranta": {
+"gift": true,
+"src": "https://www.kauneusunelma.fi/",
+"on": "2026-12-30"
+},
+"kauneushoitola-bellasofi-lappeenranta": {
+"gift": true,
+"src": "https://www.bellasofi.fi/",
+"on": "2026-12-30"
+},
+"dibi-center-lappeenranta": {
+"stepFree": true,
+"gift": true,
+"src": "https://www.dibicenterlpr.com/",
+"on": "2026-12-30"
+},
+"hs-salonki-lappeenranta": {
+"stepFree": true,
+"src": "https://hs-salonki.fi/",
+"on": "2026-12-30"
+},
+"hiusmaa-lappeenranta": {
+"gift": true,
+"src": "https://www.hiusmaa.fi/",
+"on": "2026-12-30"
+},
+"priimahieronta-lappeenranta": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "https://priimahieronta.fi/",
+"on": "2026-12-30"
+},
+"hiusm-lappeenranta": {
+"stepFree": true,
+"src": "https://www.hiusm.fi/",
+"on": "2026-12-30"
+},
+"joviel-lappeenranta": {
+"hours": [
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+null,
+null
+],
+"src": "http://www.joviel.fi/",
+"on": "2026-12-30"
+},
+"studio-aito-lappeenranta": {
+"gift": true,
+"src": "https://www.studioaito.fi/",
+"on": "2026-12-30"
+},
+"osteopatiaklinikka-kasvu-lappeenranta": {
+"parking": "free",
+"stepFree": true,
+"pay": [
+"Smartum",
+"Edenred",
+"MobilePay"
+],
+"langs": [
+"en",
+"fi"
+],
+"src": "https://osteopatiaklinikkakasvu.fi/",
+"on": "2026-12-30"
+},
+"illusia-lappeenranta": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"noCash": true,
+"gift": true,
+"src": "https://www.kauneushoitolaillusia.fi/",
+"on": "2026-12-30"
+},
+"jade-beauty-lappeenranta": {
+"gift": true,
+"src": "http://www.jadebeauty.fi/",
+"on": "2026-12-30"
+},
+"villen-hierontapalvelut-lappeenranta": {
+"pay": [
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "https://villenhierontapalvelut.fi/",
+"on": "2026-12-30"
+},
+"kauneushuone-rilla-jarvenpaa": {
+"gift": true,
+"src": "https://www.kauneushuonerilla.fi/",
+"on": "2026-12-30"
+},
+"your-neighbourhood-jarvenpaa": {
+"parking": "free",
+"gift": true,
+"src": "https://www.yournbh.fi/",
+"on": "2026-12-30"
+},
+"your-beauty-artist-jarvenpaa": {
+"hours": [
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+null,
+null
+],
+"src": "https://yourbeautyartist.fi/",
+"on": "2026-12-30"
+},
+"studio-groovy-jarvenpaa": {
+"hours": [
+null,
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+null,
+"09:00-14:00",
+null
+],
+"gift": true,
+"src": "https://groovy.fi/",
+"on": "2026-12-30"
+},
+"hairhouse-jarvenpaa": {
+"gift": true,
+"src": "https://www.hairhousejarvenpaa.fi/",
+"on": "2026-12-30"
+},
+"salon-klipsi-rantakatu-jarvenpaa": {
+"gift": true,
+"src": "https://salonklipsi.fi/salon/jarvenpaa-emotion/",
+"on": "2026-12-30"
+},
+"jasmin-kauneushoitola-jarvenpaa": {
+"gift": true,
+"src": "https://jasminkauneushoitola.fi/",
+"on": "2026-12-30"
+},
+"spoil-me-jarvenpaa": {
+"gift": true,
+"src": "https://www.spoilme.fi/",
+"on": "2026-12-30"
+},
+"hyvinvointikeskus-rauha-jarvenpaa": {
+"noCash": true,
+"gift": true,
+"src": "https://rauhaan.fi/",
+"on": "2026-12-30"
+},
+"hiusbuumi-jarvenpaa": {
+"hours": [
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+null,
+null
+],
+"parking": "near",
+"src": "https://www.hiusbuumi.fi/",
+"on": "2026-12-30"
+},
+"groom-parturit-jarvenpaa": {
+"pay": [
+"MobilePay"
+],
+"noCash": true,
+"gift": true,
+"src": "https://groom.fi/parturiliikkeet/parturi-jarvenpaa-loft/",
+"on": "2026-12-30"
+},
+"relax-beauty-center-jarvenpaa": {
+"gift": true,
+"src": "http://www.relaxing.fi/",
+"on": "2026-12-30"
+},
+"ammattinaiset-ay-jarvenpaa": {
+"pay": [
+"ePassi"
+],
+"gift": true,
+"src": "https://www.anaiset.fi/",
+"on": "2026-12-30"
+},
+"xaly-kauneushoitola-hyvinkaa": {
+"gift": true,
+"src": "https://www.xalykauneushoitola.fi/",
+"on": "2026-12-30"
+},
+"hyvinkaan-hoitola-hyvinkaa": {
+"pay": [
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "https://jumissa.fi/hyvinkaa/",
+"on": "2026-12-30"
+},
+"parturi-kampaamo-pioni-hyvinkaa": {
+"gift": true,
+"src": "https://www.parturikampaamopioni.fi/",
+"on": "2026-12-30"
+},
+"hius-kauneus-tahtitaivas-hyvinkaa": {
+"parking": "near",
+"gift": true,
+"src": "https://tahtitaivas.fi/",
+"on": "2026-12-30"
+},
+"salon-klipsi-emotion-hyvinkaa": {
+"gift": true,
+"src": "https://salonklipsi.fi/salon/hyvinkaa-emotion/",
+"on": "2026-12-30"
+},
+"kauneushoitola-almond-hyvinkaa": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+null,
+null
+],
+"gift": true,
+"src": "https://www.kauneushoitola-almond.fi/",
+"on": "2026-12-30"
+},
+"worktrain-hyrina-hyvinkaa": {
+"hours": [
+"09:00-16:30",
+"09:00-16:30",
+"09:00-16:30",
+"09:00-16:30",
+"09:00-16:30",
+null,
+null
+],
+"parking": "free",
+"noCash": true,
+"gift": true,
+"src": "https://www.hyria.fi/worktrain-hyrina-hyvinkaa",
+"on": "2026-12-30"
+},
+"elixir-physique-hyvinkaa": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "https://elixirphysique.fi/",
+"on": "2026-12-30"
+},
+"ole-fit-hyvinkaa": {
+"hours": [
+"05:00-15:00",
+"05:00-15:00",
+"05:00-15:00",
+"05:00-15:00",
+"05:00-15:00",
+null,
+null
+],
+"parking": "near",
+"src": "https://www.hyvinkaa.ole.fit/",
+"on": "2026-12-30"
+},
+"pure-med-esthetics-hyvinkaa": {
+"parking": "free",
+"gift": true,
+"src": "https://www.puremedesthetics.fi/",
+"on": "2026-12-30"
+},
+"my-day-spa-hyvinkaa": {
+"pay": [
+"ePassi"
+],
+"gift": true,
+"src": "https://www.mydayspa.fi/",
+"on": "2026-12-30"
+},
+"hairlekiini-hyvinkaa": {
+"noCash": true,
+"gift": true,
+"src": "http://www.hairlekiini.fi/parturi-kampaamot/hyvinkaa",
+"on": "2026-12-30"
+},
+"villimimmi-kauneus-hyvinkaa": {
+"gift": true,
+"src": "http://www.villimimmi.fi",
+"on": "2026-12-30"
+},
+"maaritin-hieronta-ja-hyvinvointi-hyvinkaa": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "http://www.maaritin.com/",
+"on": "2026-12-30"
+},
+"marian-hierontataivas-hyvinkaa": {
+"pay": [
+"Edenred"
+],
+"gift": true,
+"src": "http://www.hierontataivas.com/",
+"on": "2026-12-30"
+},
+"fitness-body-health-hh-ky-hyvinkaa": {
+"gift": true,
+"src": "http://www.fb3h.fi/",
+"on": "2026-12-30"
+},
+"bluevian-note-hyvinkaa": {
+"parking": "free",
+"src": "https://bluevian.fi/ajanvaraus",
+"on": "2026-12-30"
+},
+"kauneuskeskus-bella-lohja": {
+"gift": true,
+"src": "https://www.kauneuskeskusbella.fi/",
+"on": "2026-12-30"
+},
+"kauneushoitola-satumaa-lohja": {
+"walkIn": true,
+"gift": true,
+"src": "https://www.kauneushoitola-satumaa.fi/",
+"on": "2026-12-30"
+},
+"pkbenetik-lohja": {
+"gift": true,
+"src": "https://benetik.fi/",
+"on": "2026-12-30"
+},
+"salon-klipsi-kauppakeskus-lohi-lohja": {
+"gift": true,
+"src": "https://salonklipsi.fi/salon/lohja-kauppakeskus-lohi/",
+"on": "2026-12-30"
+},
+"vox-lohja": {
+"hours": [
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-15:00",
+null
+],
+"src": "https://voxlohja.fi/",
+"on": "2026-12-30"
+},
+"ako-hieronta-ja-kehonhuolto-lohja": {
+"pay": [
+"Smartum",
+"Edenred"
+],
+"src": "https://www.akohieronta.fi/",
+"on": "2026-12-30"
+},
+"urheiluhieroja-lohja-lohja": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "https://urheiluhierojalohja.fi/",
+"on": "2026-12-30"
+},
+"hh-hieronta-lohja": {
+"hours": [
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+null,
+null
+],
+"src": "https://www.hh-hieronta.net/",
+"on": "2026-12-30"
+},
+"milla-hyvinvointi-lohja": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "https://www.hyvinvointimilla.fi/",
+"on": "2026-12-30"
+},
+"marenki-lounge-lohja": {
+"gift": true,
+"src": "https://www.marenkilounge.fi/",
+"on": "2026-12-30"
+},
+"so-hair-lohja": {
+"gift": true,
+"src": "http://www.sohair.fi",
+"on": "2026-12-30"
+},
+"tukka-25-lohja": {
+"walkIn": true,
+"src": "http://www.tukka25.fi/",
+"on": "2026-12-30"
+},
+"groom-parturit-lohja": {
+"pay": [
+"MobilePay"
+],
+"noCash": true,
+"gift": true,
+"src": "https://groom.fi/parturiliikkeet/parturi-lohja/",
+"on": "2026-12-30"
+},
+"timanttinen-kauneushoitola-lohja": {
+"gift": true,
+"src": "https://www.timanttinenkauneushoitola.fi/",
+"on": "2026-12-30"
+},
+"hiusstudio-tuike-lohja": {
+"gift": true,
+"src": "http://www.hiusstudiotuike.fi/",
+"on": "2026-12-30"
+},
+"kauneuskeskus-naturiana-lohja": {
+"gift": true,
+"src": "http://www.naturiana.fi/",
+"on": "2026-12-30"
+},
+"parturi-naava-salo": {
+"walkIn": true,
+"gift": true,
+"src": "https://parturinaava.fi/",
+"on": "2026-12-30"
+},
+"m-room-parturi-salo": {
+"noCash": true,
+"gift": true,
+"src": "https://mroom.com/fi/parturit/salo-salo/",
+"on": "2026-12-30"
+},
+"salon-beauty-spa-lounge-salo": {
+"hours": [
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+null
+],
+"gift": true,
+"src": "https://www.salonspa.fi/",
+"on": "2026-12-30"
+},
+"hiusstudio-sarilla-salo": {
+"gift": true,
+"src": "http://www.hiusstudiosarilla.fi/",
+"on": "2026-12-30"
+},
+"balsamia-salo": {
+"noCash": true,
+"gift": true,
+"src": "https://www.balsamia.net/",
+"on": "2026-12-30"
+},
+"natalia-piispa-salo": {
+"gift": true,
+"src": "http://www.nataliapiispa.fi/",
+"on": "2026-12-30"
+},
+"hierontahuone-hoiva-salo": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "https://www.hierontahuonehoiva.fi/",
+"on": "2026-12-30"
+},
+"hierontapalvelu-antti-utriainen-salo": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "https://www.hierontapalveluanttiutriainen.com/",
+"on": "2026-12-30"
+},
+"hieroja-saku-heikurinen-salo": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "https://hierojasaku.com/",
+"on": "2026-12-30"
+},
+"rela-hierojat-salo": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"noCash": true,
+"gift": true,
+"src": "https://www.relahierojat.fi/hieronta/salo/hieronta-salo/",
+"on": "2026-12-30"
+},
+"pk-blandos-salo": {
+"hours": [
+"09:00-17:30",
+"09:00-17:30",
+"09:00-17:30",
+"09:00-17:30",
+"09:00-17:30",
+"09:00-14:00",
+null
+],
+"src": "https://www.blandos.fi/",
+"on": "2026-12-30"
+},
+"parturi-kampaamo-mielle-salo": {
+"gift": true,
+"src": "https://www.parturikampaamomielle.com/",
+"on": "2026-12-30"
+},
+"kauneushoitola-salon-salonki-salo": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-17:00",
+null,
+null
+],
+"gift": true,
+"src": "https://www.salonsalonki.fi/",
+"on": "2026-12-30"
+},
+"beauty-studio-anna-salo": {
+"gift": true,
+"src": "https://www.beautystudioanna.fi/",
+"on": "2026-12-30"
+},
+"ihoklinikka-leila-rauma": {
+"hours": [
+"09:00-17:30",
+"09:00-17:30",
+"09:00-17:30",
+"09:00-17:30",
+"09:00-17:30",
+"09:00-13:30",
+null
+],
+"gift": true,
+"src": "https://www.leila.fi/",
+"on": "2026-12-30"
+},
+"liisan-kauneusmaa-rauma": {
+"pay": [
+"ePassi",
+"Smartum"
+],
+"gift": true,
+"src": "https://liisankauneusmaa.fi/",
+"on": "2026-12-30"
+},
+"kauneussalonki-ladybird-rauma": {
+"gift": true,
+"src": "https://www.ladybird.fi/",
+"on": "2026-12-30"
+},
+"kauneusmeri-rauma": {
+"hours": [
+"x",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"08:30-13:00",
+null
+],
+"gift": true,
+"src": "https://www.kauneusmeri.com/",
+"on": "2026-12-30"
+},
+"parturi-kampaamo-raumhair-rauma": {
+"parking": "near",
+"stepFree": true,
+"src": "https://raumhair.fi/",
+"on": "2026-12-30"
+},
+"rela-hierojat-rauma": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"noCash": true,
+"gift": true,
+"src": "https://www.relahierojat.fi/hieronta/rauma/hieronta-rauma/",
+"on": "2026-12-30"
+},
+"hyvinvoinnin-walimo-rauma": {
+"gift": true,
+"src": "https://walimo.fi/",
+"on": "2026-12-30"
+},
+"parturi-rauma": {
+"hours": [
+null,
+"08:30-17:00",
+"08:30-17:00",
+"08:30-17:00",
+"08:30-17:00",
+"08:00-13:00",
+null
+],
+"walkIn": true,
+"src": "https://parturirauma.com/",
+"on": "2026-12-30"
+},
+"hairlekiini-stella-mikkeli": {
+"noCash": true,
+"gift": true,
+"src": "https://www.hairlekiini.fi/parturi-kampaamot/mikkeli/",
+"on": "2026-12-30"
+},
+"m-room-savilahdenkatu-mikkeli": {
+"noCash": true,
+"gift": true,
+"src": "https://mroom.com/fi/parturit/mikkeli-savilahdenkatu/",
+"on": "2026-12-30"
+},
+"estetica-mikkeli": {
+"pay": [
+"ePassi"
+],
+"gift": true,
+"src": "http://www.estetica.fi/",
+"on": "2026-12-30"
+},
+"pihla-mikkeli": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "http://www.khpihla.fi/",
+"on": "2026-12-30"
+},
+"vh-hieronta-mikkeli": {
+"parking": "near",
+"gift": true,
+"src": "https://www.hierontamikkeli.fi/",
+"on": "2026-12-30"
+},
+"parturi-kampaamo-mobin-mikkeli": {
+"hours": [
+"08:00-19:00",
+"08:00-19:00",
+"08:00-19:00",
+"08:00-19:00",
+"08:00-19:00",
+"09:00-17:00",
+null
+],
+"walkIn": true,
+"gift": true,
+"src": "https://mobin.fi/",
+"on": "2026-12-30"
+},
+"emis-beauty-house-mikkeli": {
+"gift": true,
+"langs": [
+"en",
+"fi",
+"ru"
+],
+"src": "https://www.emisbeauty.fi/",
+"on": "2026-12-30"
+},
+"glow-kauneuspalvelut-mikkeli": {
+"pay": [
+"ePassi",
+"Smartum"
+],
+"gift": true,
+"src": "https://www.glowkauneuspalvelut.com/",
+"on": "2026-12-30"
+},
+"parturi-kampaamo-juniper-mikkeli": {
+"gift": true,
+"src": "https://parturikampaamojuniper.com/en",
+"on": "2026-12-30"
+},
+"tanjan-hierontahuone-mikkeli": {
+"gift": true,
+"src": "https://www.tanjanhierontahuone.fi/",
+"on": "2026-12-30"
+},
+"hoitola-laguna-mikkeli": {
+"pay": [
+"Edenred"
+],
+"gift": true,
+"src": "https://hoitola-laguna.fi/",
+"on": "2026-12-30"
+},
+"karhulan-kauneusstudio-kotka": {
+"gift": true,
+"src": "https://www.karhulankauneusstudio.fi/",
+"on": "2026-12-30"
+},
+"m-room-kotka": {
+"noCash": true,
+"gift": true,
+"src": "https://mroom.com/fi/parturit/kotka/",
+"on": "2026-12-30"
+},
+"hairlekiini-pasaati-kotka": {
+"noCash": true,
+"gift": true,
+"src": "https://www.hairlekiini.fi/parturi-kampaamot/kotka",
+"on": "2026-12-30"
+},
+"bella-nonna-kotka": {
+"gift": true,
+"src": "https://www.bellanonna.fi/",
+"on": "2026-12-30"
+},
+"kauneusmeri-kotka": {
+"parking": "near",
+"gift": true,
+"src": "https://www.kauneusmeri.fi/",
+"on": "2026-12-30"
+},
+"riviera-kotka": {
+"gift": true,
+"src": "https://rivierakotka.fi/",
+"on": "2026-12-30"
+},
+"ergo-selkaklinikka-kotka": {
+"hours": [
+"08:00-12:00",
+"08:00-12:00",
+"08:00-12:00",
+"08:00-12:00",
+"08:00-12:00",
+null,
+null
+],
+"gift": true,
+"src": "https://www.ergoselkaklinikka.fi/i/varaa-aika",
+"on": "2026-12-30"
+},
+"kauneushoitola-blanc-kotka": {
+"gift": true,
+"src": "https://www.blanckotka.fi/",
+"on": "2026-12-30"
+},
+"ritual-n-kotka": {
+"gift": true,
+"src": "https://www.ritualn.fi/",
+"on": "2026-12-30"
+},
+"karhulan-hierontaklinikka-kotka": {
+"hours": [
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+null,
+null
+],
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "https://www.karhulanhierontaklinikka.fi/",
+"on": "2026-12-30"
+},
+"mia-kainulainen-kotka": {
+"gift": true,
+"src": "https://miakainulainen.fi/",
+"on": "2026-12-30"
+},
+"fire-head-kerava": {
+"gift": true,
+"src": "https://www.firehead.fi/",
+"on": "2026-12-30"
+},
+"meribel-beauty-kerava": {
+"gift": true,
+"src": "https://meribelbeauty.com/",
+"on": "2026-12-30"
+},
+"midas-ihonhoitokeskus-kerava": {
+"parking": "free",
+"gift": true,
+"src": "https://www.midas.fi/",
+"on": "2026-12-30"
+},
+"las-nails-kerava": {
+"hours": [
+"09:30-18:00",
+"09:30-18:00",
+"09:30-18:00",
+"09:30-18:00",
+"09:30-18:00",
+"x",
+"x"
+],
+"src": "https://las-nails.fi/",
+"on": "2026-12-30"
+},
+"hairlekiini-karuselli-kerava": {
+"noCash": true,
+"gift": true,
+"src": "https://www.hairlekiini.fi/parturi-kampaamot/kerava",
+"on": "2026-12-30"
+},
+"steluxe-kerava": {
+"gift": true,
+"src": "https://www.steluxe.fi/",
+"on": "2026-12-30"
+},
+"saletti-kerava": {
+"parking": "free",
+"langs": [
+"en"
+],
+"src": "https://www.salettiparturikampaamo.com/",
+"on": "2026-12-30"
+},
+"vision-kerava": {
+"walkIn": true,
+"gift": true,
+"src": "https://www.parturikampaamovision.fi/",
+"on": "2026-12-30"
+},
+"hyvan-olon-polku-kerava": {
+"pay": [
+"ePassi",
+"Smartum"
+],
+"gift": true,
+"src": "https://hyvanolonpolku.fi/",
+"on": "2026-12-30"
+},
+"hierontabox-kerava": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred",
+"MobilePay"
+],
+"src": "http://www.hierontabox.fi/",
+"on": "2026-12-30"
+},
+"etela-suomen-hierontapalvelu-kerava": {
+"pay": [
+"ePassi",
+"Smartum"
+],
+"gift": true,
+"src": "https://www.etelasuomenhierontapalvelu.fi/",
+"on": "2026-12-30"
+},
+"beautyland-kirkkonummi": {
+"hours": [
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"10:00-15:00",
+"x"
+],
+"parking": "free",
+"walkIn": true,
+"pay": [
+"ePassi"
+],
+"gift": true,
+"src": "https://beautyland.fi/",
+"on": "2026-12-30"
+},
+"beis-kirkkonummi": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-14:00",
+null
+],
+"parking": "free",
+"pay": [
+"Smartum",
+"Edenred"
+],
+"src": "https://www.beis.fi/",
+"on": "2026-12-30"
+},
+"hairstyle4-kirkkonummi": {
+"gift": true,
+"src": "https://www.hairstyle4.com/",
+"on": "2026-12-30"
+},
+"tukkataiturit-kirkkonummi": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-17:00",
+"10:00-17:00",
+null,
+null
+],
+"parking": "near",
+"src": "https://www.tukkataiturit.fi/",
+"on": "2026-12-30"
+},
+"toritien-salonki-kirkkonummi": {
+"walkIn": true,
+"src": "https://www.kampaajasusanne.com/",
+"on": "2026-12-30"
+},
+"salon-satuhanna-kirkkonummi": {
+"gift": true,
+"src": "https://salonsatuhanna.fi/",
+"on": "2026-12-30"
+},
+"asan-hiuspalvelut-kirkkonummi": {
+"gift": true,
+"src": "https://www.xn--sanhiuspalvelut-glb.fi/",
+"on": "2026-12-30"
+},
+"hierontakulma-veikkola-kirkkonummi": {
+"hours": [
+"09:00-21:00",
+"09:00-21:00",
+"09:00-21:00",
+"09:00-21:00",
+"09:00-21:00",
+"10:00-18:00",
+"10:00-18:00"
+],
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "https://www.hierontakulma.fi/",
+"on": "2026-12-30"
+},
+"oxid-tuusula": {
+"gift": true,
+"src": "https://www.oxid.fi/",
+"on": "2026-12-30"
+},
+"the-lounge-tuusula": {
+"gift": true,
+"src": "https://loungesalongit.fi/Kampaamo-Tuusula",
+"on": "2026-12-30"
+},
+"ritas-tuusula": {
+"gift": true,
+"src": "https://ritas.fi/",
+"on": "2026-12-30"
+},
+"k2k-kosmetologi-tuusula": {
+"gift": true,
+"src": "https://k2k.fi/",
+"on": "2026-12-30"
+},
+"studio-linja-tuusula": {
+"walkIn": true,
+"src": "https://www.studiolinja.fi/",
+"on": "2026-12-30"
+},
+"studio-valo-tuusula": {
+"gift": true,
+"src": "https://www.studiovalo.fi/",
+"on": "2026-12-30"
+},
+"salon-colorcut-tuusula": {
+"gift": true,
+"src": "https://www.colorcut.fi/",
+"on": "2026-12-30"
+},
+"hyrylan-hiusshop-tuusula": {
+"hours": [
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-15:00",
+null
+],
+"src": "https://hyrylanhiusshop.fi/",
+"on": "2026-12-30"
+},
+"studio-me-tuusula": {
+"parking": "free",
+"src": "https://www.studiome.fi/",
+"on": "2026-12-30"
+},
+"kampaamo-pilke-tuusula": {
+"stepFree": true,
+"src": "https://kampaamopilke.fi/",
+"on": "2026-12-30"
+},
+"kauneushoitola-armida-tuusula": {
+"gift": true,
+"src": "https://kauneushoitolaarmida.fi/",
+"on": "2026-12-30"
+},
+"hetki-sinulle-tuusula": {
+"gift": true,
+"src": "https://www.hetkisinulle.fi/",
+"on": "2026-12-30"
+},
+"hierontapalvelut-dreams-tuusula": {
+"gift": true,
+"src": "https://hierontapalvelutdreams.fi/",
+"on": "2026-12-30"
+},
+"kauneusbreikki-nurmijarvi": {
+"gift": true,
+"src": "https://www.kauneusbreikki.fi/",
+"on": "2026-12-30"
+},
+"kauneushuone-livia-nurmijarvi": {
+"gift": true,
+"src": "https://www.kauneushuonelivia.fi/",
+"on": "2026-12-30"
+},
+"kampaamo-love-nurmijarvi": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+null,
+null
+],
+"src": "https://www.kampaamolove.fi/",
+"on": "2026-12-30"
+},
+"silver-beauty-nurmijarvi": {
+"gift": true,
+"src": "https://silverbeauty.fi/",
+"on": "2026-12-30"
+},
+"salon-rina-nurmijarvi": {
+"hours": [
+"09:00-17:00",
+"09:00-17:00",
+"10:00-19:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-14:00",
+"x"
+],
+"src": "https://www.salonrina.fi/",
+"on": "2026-12-30"
+},
+"eleganni-nurmijarvi": {
+"gift": true,
+"src": "https://eleganni.fi/",
+"on": "2026-12-30"
+},
+"vetree-nurmijarvi": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "https://vetree.fi/",
+"on": "2026-12-30"
+},
+"hieronta-m-latvala-nurmijarvi": {
+"hours": [
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+null,
+null
+],
+"pay": [
+"Edenred",
+"MobilePay"
+],
+"gift": true,
+"src": "https://www.hierontamlatvala.com/",
+"on": "2026-12-30"
+},
+"viirinhius-nurmijarvi": {
+"hours": [
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+null,
+null
+],
+"walkIn": true,
+"src": "https://www.viirinhius.fi/",
+"on": "2026-12-30"
+},
+"kauneushoitola-olohuone-vihti": {
+"gift": true,
+"src": "https://www.olohuone.info/",
+"on": "2026-12-30"
+},
+"ori-g-nails-vihti": {
+"pay": [
+"Smartum"
+],
+"src": "https://www.orignails.fi/",
+"on": "2026-12-30"
+},
+"hiusatelje-monica-heiskari-vihti": {
+"hours": [
+"09:00-20:00",
+"09:00-20:00",
+"09:00-20:00",
+"09:00-20:00",
+"09:00-18:00",
+"08:30-15:00",
+"x"
+],
+"src": "https://hiusatelje.fi/",
+"on": "2026-12-30"
+},
+"studio-ny-gloss-vihti": {
+"gift": true,
+"src": "https://studiogloss.fi/",
+"on": "2026-12-30"
+},
+"valoa-hair-vihti": {
+"parking": "near",
+"walkIn": true,
+"gift": true,
+"src": "https://valoahair.fi/",
+"on": "2026-12-30"
+},
+"salon-klipsi-nummela-vihti": {
+"gift": true,
+"src": "https://salonklipsi.fi/salon/nummela/",
+"on": "2026-12-30"
+},
+"vihdin-hiushuolto-vihti": {
+"hours": [
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-15:00",
+null,
+null
+],
+"parking": "free",
+"walkIn": true,
+"src": "https://www.vihdinhiushuolto.net/",
+"on": "2026-12-30"
+},
+"hius-studio-lumoisa-vihti": {
+"gift": true,
+"src": "https://www.hiusstudiolumoisa.fi/",
+"on": "2026-12-30"
+},
+"kauneushoitola-fredos-vihti": {
+"gift": true,
+"src": "https://fredos.fi/",
+"on": "2026-12-30"
+},
+"jalka-ja-kauneushoitola-tyyni-vihti": {
+"parking": "near",
+"stepFree": true,
+"gift": true,
+"src": "https://tyynihoitola.fi/",
+"on": "2026-12-30"
+},
+"kauneushoitola-my-spa-vihti": {
+"gift": true,
+"src": "https://kauneushoitolamyspa.fi/",
+"on": "2026-12-30"
+},
+"flowtila-vihti": {
+"gift": true,
+"src": "https://www.flowtila.fi/",
+"on": "2026-12-30"
+},
+"fysiotalent-vihti": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "https://fysiotalent.fi/",
+"on": "2026-12-30"
+},
+"edit-beauty-lounge-riihimaki": {
+"hours": [
+null,
+"12:00-16:00",
+"12:00-16:00",
+"12:00-16:00",
+"12:00-16:00",
+null,
+null
+],
+"src": "https://editbeauty.fi/",
+"on": "2026-12-30"
+},
+"adelian-beauty-riihimaki": {
+"gift": true,
+"src": "https://www.adelianbeauty.fi/",
+"on": "2026-12-30"
+},
+"kehonhuolto-jumissa-riihimaki": {
+"pay": [
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"langs": [
+"en",
+"fi"
+],
+"src": "https://jumissa.fi/riihimaki/",
+"on": "2026-12-30"
+},
+"voxyhair-riihimaki": {
+"langs": [
+"fi",
+"ru"
+],
+"src": "https://voxyhair.fi/pages/voxyhair-riihimaki",
+"on": "2026-12-30"
+},
+"flame-riihimaki": {
+"hours": [
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+null,
+null
+],
+"parking": "free",
+"gift": true,
+"src": "http://www.flameriihimaki.fi/",
+"on": "2026-12-30"
+},
+"eino-heikkinen-riihimaki": {
+"gift": true,
+"src": "https://hierojariihimaki.fi/",
+"on": "2026-12-30"
+},
+"soilen-pieni-hierontahuone-riihimaki": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"src": "http://www.sphierontahuone.fi/",
+"on": "2026-12-30"
+},
+"m-room-nokia": {
+"noCash": true,
+"gift": true,
+"src": "https://mroom.com/fi/parturit/nokia/valikatu/",
+"on": "2026-12-30"
+},
+"kaunis-iho-nokia": {
+"hours": [
+null,
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+"10:00-13:30",
+null
+],
+"gift": true,
+"src": "https://www.kaunisiho.fi/",
+"on": "2026-12-30"
+},
+"freya-beauty-nokia": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "https://www.freyabeauty.fi/",
+"on": "2026-12-30"
+},
+"kauneushoitola-selene-nokia": {
+"parking": "free",
+"gift": true,
+"src": "https://www.kauneushoitolaselene.fi/",
+"on": "2026-12-30"
+},
+"liikuntamaailma-nokia": {
+"pay": [
+"Smartum",
+"Edenred"
+],
+"src": "https://liikuntamaailma.fi/palvelut/hieronta-nokia/",
+"on": "2026-12-30"
+},
+"hieroja-nokia": {
+"parking": "free",
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "https://www.hierojanokia.fi/",
+"on": "2026-12-30"
+},
+"kauneuskeskus-anubis-nokia": {
+"gift": true,
+"src": "https://www.kauneuskeskus-anubis.fi/",
+"on": "2026-12-30"
+},
+"kenan-parturi-ylojarvi": {
+"walkIn": true,
+"src": "https://kenanparturi.fi/ylojarvi/",
+"on": "2026-12-30"
+},
+"liia-beauty-co-ylojarvi": {
+"gift": true,
+"src": "https://liiabeauty.fi/",
+"on": "2026-12-30"
+},
+"hairhouse-lumo-ylojarvi": {
+"hours": [
+null,
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+null,
+null
+],
+"walkIn": true,
+"gift": true,
+"src": "https://www.hairhouselumo.fi/",
+"on": "2026-12-30"
+},
+"good-feelings-center-ylojarvi": {
+"hours": [
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+null,
+null
+],
+"parking": "near",
+"stepFree": true,
+"gift": true,
+"src": "https://www.goodfc.fi/",
+"on": "2026-12-30"
+},
+"ylojarven-osteopatiakeskus-ylojarvi": {
+"parking": "free",
+"pay": [
+"ePassi",
+"Smartum",
+"MobilePay"
+],
+"src": "https://ylojarvenosteopatiakeskus.fi/",
+"on": "2026-12-30"
+},
+"hop2fit-ylojarvi": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"src": "https://hop2fit.fi/hieroja-ylojarvi-kuru/",
+"on": "2026-12-30"
+},
+"ruutanan-parturi-kampaamo-kangasala": {
+"parking": "free",
+"src": "https://www.ruutananparturikampaamo.fi/",
+"on": "2026-12-30"
+},
+"kauneushuone-hella-kangasala": {
+"parking": "free",
+"gift": true,
+"src": "https://www.kauneushuonehella.fi/",
+"on": "2026-12-30"
+},
+"hiusmesta-kangasala": {
+"parking": "free",
+"gift": true,
+"src": "https://www.hiusmesta.com/",
+"on": "2026-12-30"
+},
+"satusalonki-kangasala": {
+"gift": true,
+"src": "http://www.satusalonki.com/",
+"on": "2026-12-30"
+},
+"studio-lux-kangasala": {
+"parking": "free",
+"gift": true,
+"src": "https://www.studio-lux.fi/",
+"on": "2026-12-30"
+},
+"iholle-kauneushoitola-kangasala": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-14:00",
+null,
+null
+],
+"gift": true,
+"src": "https://iholle.com/",
+"on": "2026-12-30"
+},
+"kauneushoitola-beauty-ocean-kangasala": {
+"hours": [
+"11:00-19:00",
+"11:00-19:00",
+"11:00-19:00",
+"11:00-19:00",
+"11:00-19:00",
+"10:00-15:00",
+"x"
+],
+"src": "https://beautyocean.fi/",
+"on": "2026-12-30"
+},
+"hieronta-kangasala": {
+"parking": "near",
+"pay": [
+"ePassi"
+],
+"gift": true,
+"src": "https://hierontakangasala.fi/",
+"on": "2026-12-30"
+},
+"pr-salonki-sastamala": {
+"gift": true,
+"src": "https://www.prsalonki.com/",
+"on": "2026-12-30"
+},
+"hiuslinja-sastamala": {
+"gift": true,
+"src": "https://www.hiuslinja.com/",
+"on": "2026-12-30"
+},
+"parturi-kampaamo-dami-sastamala": {
+"hours": [
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+null,
+null
+],
+"gift": true,
+"src": "https://www.dami.fi/web/",
+"on": "2026-12-30"
+},
+"bjuuti-sastamala": {
+"gift": true,
+"src": "https://kauneushoitolabjuuti.com/",
+"on": "2026-12-30"
+},
+"hyvinvoiva-terve-iho-sastamala": {
+"gift": true,
+"src": "https://www.terveiho.fi/",
+"on": "2026-12-30"
+},
+"kauneushoitola-kuvastin-sastamala": {
+"gift": true,
+"src": "https://www.kauneuskuvastin.net/",
+"on": "2026-12-30"
+},
+"hoitola-daily-sastamala": {
+"gift": true,
+"src": "https://www.hoitoladaily.fi/",
+"on": "2026-12-30"
+},
+"kehoisa-sastamala": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "https://kehoisa.fi/",
+"on": "2026-12-30"
+},
+"diosa-raisio": {
+"hours": [
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+null,
+null
+],
+"parking": "near",
+"gift": true,
+"src": "https://www.diosa.fi/",
+"on": "2026-12-30"
+},
+"sininen-hetki-raisio": {
+"hours": [
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+null,
+null
+],
+"gift": true,
+"src": "https://sininenhetki.net/",
+"on": "2026-12-30"
+},
+"studio-fresa-raisio": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"src": "https://studiofresa.fi/",
+"on": "2026-12-30"
+},
+"adamantas-raisio": {
+"gift": true,
+"src": "https://www.adamantas.fi/",
+"on": "2026-12-30"
+},
+"hoitola-ihanina-raisio": {
+"gift": true,
+"src": "https://ihanina.fi/",
+"on": "2026-12-30"
+},
+"ihoklinikka-lumi-raisio": {
+"parking": "free",
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "https://www.ihoklinikkalumi.fi/",
+"on": "2026-12-30"
+},
+"next-raisio": {
+"hours": [
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+null,
+null
+],
+"walkIn": true,
+"src": "https://www.parturikampaamonext.fi/",
+"on": "2026-12-30"
+},
+"hairlekiini-raisio": {
+"noCash": true,
+"gift": true,
+"src": "https://www.hairlekiini.fi/parturi-kampaamot/raisio",
+"on": "2026-12-30"
+},
+"studio-naava-raisio": {
+"gift": true,
+"src": "https://studionaava.fi/",
+"on": "2026-12-30"
+},
+"extensia-raisio": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred",
+"MobilePay"
+],
+"gift": true,
+"src": "https://www.extensia.fi/",
+"on": "2026-12-30"
+},
+"hieroja-harri-nevalainen-raisio": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"src": "https://hierojaharrinevalainen.com/",
+"on": "2026-12-30"
+},
+"matias-pakarinen-raisio": {
+"parking": "free",
+"pay": [
+"MobilePay"
+],
+"gift": true,
+"src": "https://www.hierojaraisio.fi/",
+"on": "2026-12-30"
+},
+"salonki-henrietta-forssa": {
+"gift": true,
+"src": "https://www.salonkihenrietta.fi/",
+"on": "2026-12-30"
+},
+"lumottu-salonki-forssa": {
+"parking": "free",
+"gift": true,
+"src": "https://www.lumottusalonki.net/",
+"on": "2026-12-30"
+},
+"kauneuskeskus-marisa-forssa": {
+"gift": true,
+"src": "https://www.kauneuskeskusmarisa.fi/",
+"on": "2026-12-30"
+},
+"parturi-kampaamo-emilia-forssa": {
+"walkIn": true,
+"src": "https://www.kampaamoforssa.fi/",
+"on": "2026-12-30"
+},
+"kauneus-ja-hyvinvointikeskus-me-forssa": {
+"hours": [
+"10:00-16:00",
+"10:00-16:00",
+"10:00-16:00",
+"10:00-16:00",
+"10:00-16:00",
+null,
+null
+],
+"gift": true,
+"src": "https://m-e.fi/",
+"on": "2026-12-30"
+},
+"tazzi-forssa": {
+"hours": [
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-14:00",
+null
+],
+"stepFree": true,
+"src": "https://tazzi.fi/",
+"on": "2026-12-30"
+},
+"ihonhoito-glow-forssa": {
+"gift": true,
+"src": "https://ihonhoitoglow.fi/",
+"on": "2026-12-30"
+},
+"studiokuus-forssa": {
+"gift": true,
+"src": "https://www.studiokuus.fi/",
+"on": "2026-12-30"
+},
+"m-room-forssa": {
+"noCash": true,
+"gift": true,
+"src": "https://mroom.com/fi/parturit/forssa-forssa/",
+"on": "2026-12-30"
+},
+"ekokampaamo-aura-forssa": {
+"pay": [
+"ePassi"
+],
+"src": "http://www.ekokampaamoaura.fi/",
+"on": "2026-12-30"
+},
+"wellness-training-saari-forssa": {
+"stepFree": true,
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "https://www.hierontasaari.fi/",
+"on": "2026-12-30"
+},
+"kauneussalonki-magnolia-imatra": {
+"gift": true,
+"src": "https://www.kauneussalonkimagnolia.fi/",
+"on": "2026-12-30"
+},
+"fysioniska-imatra": {
+"pay": [
+"Edenred"
+],
+"src": "https://fysioniska.fi/",
+"on": "2026-12-30"
+},
+"vt-salon-imatra": {
+"hours": [
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"08:00-13:00",
+null
+],
+"src": "https://www.vtsalon.net/",
+"on": "2026-12-30"
+},
+"kauneushoitola-mirror-imatra": {
+"hours": [
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+null,
+null
+],
+"gift": true,
+"src": "https://www.kauneushoitolamirror.fi/",
+"on": "2026-12-30"
+},
+"kauneushoitola-dreams-imatra": {
+"gift": true,
+"src": "https://www.kauneushoitoladreams.fi/",
+"on": "2026-12-30"
+},
+"kauneuden-vuoksi-imatra": {
+"gift": true,
+"src": "https://kauneudenvuoksi.fi",
+"on": "2026-12-30"
+},
+"kauneushoitola-paula-imatra": {
+"gift": true,
+"src": "https://kauneushoitolapaula.fi/",
+"on": "2026-12-30"
+},
+"hiusassat-prisma-imatra": {
+"gift": true,
+"src": "https://hiusassat.fi/",
+"on": "2026-12-30"
+},
+"hairteam-imatra": {
+"gift": true,
+"src": "https://www.hairteam.fi/",
+"on": "2026-12-30"
+},
+"kehopro-imatra": {
+"gift": true,
+"src": "https://www.kehopro.fi/",
+"on": "2026-12-30"
+},
+"terveystalo-rela-hierojat-imatra": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"noCash": true,
+"gift": true,
+"src": "https://www.relahierojat.fi/hieronta/imatra/hieronta-imatra/",
+"on": "2026-12-30"
+},
+"boho-lifestyle-tanen-parturi-kampaamo-savonlinna": {
+"hours": [
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+null,
+null
+],
+"src": "https://www.boholifestyle.fi/",
+"on": "2026-12-30"
+},
+"kauneuskeskus-ruusunen-savonlinna": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-15:00",
+null
+],
+"gift": true,
+"src": "https://ruusunen.info/",
+"on": "2026-12-30"
+},
+"room304-savonlinna": {
+"gift": true,
+"src": "https://room304.fi/",
+"on": "2026-12-30"
+},
+"milinna-savonlinna": {
+"gift": true,
+"src": "https://www.milinnasavonlinna.fi/",
+"on": "2026-12-30"
+},
+"beauty-mafia-co-savonlinna": {
+"pay": [
+"Edenred"
+],
+"gift": true,
+"src": "https://www.beautymafiacosln.fi",
+"on": "2026-12-30"
+},
+"lagom-beauty-savonlinna": {
+"gift": true,
+"src": "https://www.lagombeauty.fi/",
+"on": "2026-12-30"
+},
+"huoltamo-savonlinna": {
+"hours": [
+"08:00-20:00",
+"08:00-20:00",
+"08:00-20:00",
+"08:00-20:00",
+"08:00-20:00",
+"08:00-20:00",
+"08:00-20:00"
+],
+"parking": "near",
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"src": "https://huoltamosavonlinna.fi/",
+"on": "2026-12-30"
+},
+"hyvinvointi-ja-hius-hehku-savonlinna": {
+"gift": true,
+"src": "https://www.hyvinvointijahiushehku.com/",
+"on": "2026-12-30"
+},
+"parturi-kampaamo-sigrid-savonlinna": {
+"hours": [
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+null,
+null
+],
+"parking": "free",
+"src": "https://parturikampaamosigrid.fi/",
+"on": "2026-12-30"
+},
+"hiusassa-savonlinna": {
+"hours": [
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-15:00",
+null
+],
+"walkIn": true,
+"stepFree": true,
+"src": "https://suursavokampaamot.fi/hiusassa/",
+"on": "2026-12-30"
+},
+"m-room-kauppakatu-kajaani": {
+"noCash": true,
+"gift": true,
+"src": "https://mroom.com/fi/parturit/kajaani-kauppakatu/",
+"on": "2026-12-30"
+},
+"tukkapuoti-kajaani": {
+"hours": [
+"08:00-17:00",
+"08:00-17:00",
+"08:00-17:00",
+"08:00-17:00",
+"08:00-17:00",
+null,
+null
+],
+"src": "https://www.tukkapuoti.fi/",
+"on": "2026-12-30"
+},
+"kauneusvoimala-kajaani": {
+"gift": true,
+"src": "https://kauneusvoimala.com/",
+"on": "2026-12-30"
+},
+"mk-clinic-kajaani": {
+"hours": [
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+null,
+null
+],
+"gift": true,
+"src": "https://mkclinic.fi/",
+"on": "2026-12-30"
+},
+"aki-luukkonen-koulutettu-hieroja-kajaani": {
+"pay": [
+"ePassi",
+"MobilePay"
+],
+"src": "http://www.akiluukkonen.fi/",
+"on": "2026-12-30"
+},
+"hoitola-tenkkapoo-kajaani": {
+"gift": true,
+"src": "https://tenkkapoo.fi/",
+"on": "2026-12-30"
+},
+"eve-spa-kajaani": {
+"gift": true,
+"src": "https://evespa.fi/",
+"on": "2026-12-30"
+},
+"parturi-kampaamo-pia-kyllonen-kajaani": {
+"hours": [
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+null,
+null
+],
+"parking": "near",
+"src": "https://piakyllonen.fi/",
+"on": "2026-12-30"
+},
+"kauneuskeskus-hymy-in-iisalmi": {
+"gift": true,
+"src": "https://www.hymyin.fi/",
+"on": "2026-12-30"
+},
+"parturi-kampaamo-peili-iisalmi": {
+"hours": [
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-13:00",
+null
+],
+"src": "https://www.parturikampaamopeili.fi/",
+"on": "2026-12-30"
+},
+"hiuk-set-iisalmi": {
+"hours": [
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-15:00",
+null
+],
+"src": "https://www.hiuk-set.fi/",
+"on": "2026-12-30"
+},
+"hyvanolon-helmi-iisalmi": {
+"gift": true,
+"src": "https://hyvanolonhelmi.fi/",
+"on": "2026-12-30"
+},
+"amalia-beauty-iisalmi": {
+"gift": true,
+"src": "https://www.amaliabeauty.fi/",
+"on": "2026-12-30"
+},
+"anzelikan-kauneushuone-iisalmi": {
+"gift": true,
+"src": "https://www.anzelikankauneushuone.com/",
+"on": "2026-12-30"
+},
+"beauty-parlour-iisalmi": {
+"gift": true,
+"src": "https://www.beautyparlour.fi/",
+"on": "2026-12-30"
+},
+"rela-hierojat-iisalmi": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"noCash": true,
+"gift": true,
+"src": "https://www.relahierojat.fi/vastaanotot/hieronta-iisalmi/",
+"on": "2026-12-30"
+},
+"fysikaalinen-hoitolaitos-karvonen-iisalmi": {
+"gift": true,
+"src": "https://fhlkarvonen.com/",
+"on": "2026-12-30"
+},
+"iisalmen-fysiopiste-iisalmi": {
+"gift": true,
+"src": "https://www.iisalmenfysiopiste.fi/",
+"on": "2026-12-30"
+},
+"fysihalo-iisalmi": {
+"gift": true,
+"src": "https://www.fysihalo.fi/",
+"on": "2026-12-30"
+},
+"parturi-kampaamo-piakonttori-iisalmi": {
+"gift": true,
+"src": "https://www.piakonttori.fi/",
+"on": "2026-12-30"
+},
+"hairlekiini-citymarket-iisalmi": {
+"noCash": true,
+"gift": true,
+"langs": [
+"en",
+"fi",
+"ru"
+],
+"src": "https://www.hairlekiini.fi/parturi-kampaamot/iisalmi/",
+"on": "2026-12-30"
+},
+"rimmaamo-prisma-iisalmi": {
+"walkIn": true,
+"noCash": true,
+"src": "https://rimmaamo.fi/",
+"on": "2026-12-30"
+},
+"kauneushoitola-valkea-kemi": {
+"hours": [
+null,
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+null,
+null
+],
+"parking": "free",
+"stepFree": true,
+"gift": true,
+"src": "https://www.kauneushoitolavalkea.fi/",
+"on": "2026-12-30"
+},
+"kauneusstudio-beautyq-kemi": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-16:00",
+null,
+null
+],
+"pay": [
+"ePassi"
+],
+"gift": true,
+"src": "https://beautyq.fi/",
+"on": "2026-12-30"
+},
+"rela-hierojat-kemi": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"noCash": true,
+"gift": true,
+"src": "https://www.relahierojat.fi/hieronta/kemi/hieronta-kemi/",
+"on": "2026-12-30"
+},
+"lihashuolto-kuukasjarvi-kemi": {
+"hours": [
+"08:00-20:00",
+"08:00-20:00",
+"08:00-20:00",
+"08:00-20:00",
+"08:00-20:00",
+null,
+null
+],
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "https://www.lihashuoltokuukasjarvi.com/",
+"on": "2026-12-30"
+},
+"merja-hernetkoski-hieronta-kemi": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred",
+"MobilePay"
+],
+"src": "https://www.lihashuolto.com/",
+"on": "2026-12-30"
+},
+"beauty-by-tiia-r-kemi": {
+"gift": true,
+"src": "https://www.beautybytiiar.fi/",
+"on": "2026-12-30"
+},
+"kauneus-kolibri-kemi": {
+"gift": true,
+"src": "https://www.kauneuskolibri.fi/",
+"on": "2026-12-30"
+},
+"kauneusstudio-maria-tornio": {
+"gift": true,
+"src": "https://www.kauneusstudiomaria.com/",
+"on": "2026-12-30"
+},
+"kauneusholvi-tornio": {
+"gift": true,
+"src": "https://www.kauneusholvi.com/",
+"on": "2026-12-30"
+},
+"tornion-kuntoutus-tornio": {
+"gift": true,
+"src": "https://www.tornionkuntoutus.fi/",
+"on": "2026-12-30"
+},
+"hieroja-kimmo-pitkanen-tornio": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "https://www.hierojakp.fi/",
+"on": "2026-12-30"
+},
+"parturimo-aria-tornio": {
+"hours": [
+null,
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-14:00",
+null
+],
+"src": "https://www.parturimo-aria.fi/",
+"on": "2026-12-30"
+},
+"parturi-kampaamo-la-belle-tornio": {
+"hours": [
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+null,
+null
+],
+"src": "https://www.labelle.fi/",
+"on": "2026-12-30"
+},
+"gaia-beauty-kamppi": {
+"gift": true,
+"src": "https://gaiabeauty.fi/kauneushoitolat/kamppi/",
+"on": "2026-12-30"
+},
+"blue-lagoon-beauty-kamppi": {
+"gift": true,
+"src": "https://bluelagoon.fi/",
+"on": "2026-12-30"
+},
+"kauneuskeskus-kristalli-kamppi": {
+"gift": true,
+"src": "https://www.kauneuskeskuskristalli.fi/",
+"on": "2026-12-30"
+},
+"blushington-kamppi": {
+"gift": true,
+"src": "https://www.blushington.fi/",
+"on": "2026-12-30"
+},
+"bio-sculpture-helsinki-kamppi": {
+"gift": true,
+"src": "https://www.biosalonki.fi/",
+"on": "2026-12-30"
+},
+"inspire-nail-studio-kamppi": {
+"gift": true,
+"src": "https://www.inspiremanicure.fi/",
+"on": "2026-12-30"
+},
+"california-nails-hakaniemi": {
+"hours": [
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"10:00-17:00",
+"x"
+],
+"parking": "near",
+"src": "https://www.californianails.fi/",
+"on": "2026-12-30"
+},
+"gaia-beauty-kallio-hakaniemi": {
+"gift": true,
+"src": "https://gaiabeauty.fi/kauneushoitolat/kallio/",
+"on": "2026-12-30"
+},
+"mila-beauty-hakaniemi": {
+"hours": [
+"10:00-21:00",
+"10:00-21:00",
+"10:00-21:00",
+"10:00-21:00",
+"10:00-21:00",
+"10:00-21:00",
+"x"
+],
+"gift": true,
+"src": "https://www.milabeauty.fi/",
+"on": "2026-12-30"
+},
+"lia-beauty-hakaniemi": {
+"gift": true,
+"src": "https://liabeauty.fi/fi/",
+"on": "2026-12-30"
+},
+"kauneushuone-sondag-hakaniemi": {
+"gift": true,
+"src": "https://sondag.fi/",
+"on": "2026-12-30"
+},
+"kosmetologi-lea-hakaniemi": {
+"gift": true,
+"src": "https://kosmetologilea.fi/",
+"on": "2026-12-30"
+},
+"wanille-hair-sornainen": {
+"hours": [
+"09:00-20:00",
+"09:00-20:00",
+"09:00-20:00",
+"09:00-20:00",
+"09:00-20:00",
+null,
+null
+],
+"gift": true,
+"src": "https://www.wanillehair.com/",
+"on": "2026-12-30"
+},
+"janinas-beauty-spa-sornainen": {
+"gift": true,
+"src": "https://www.janinas.fi/",
+"on": "2026-12-30"
+},
+"dalyas-aesthetic-sornainen": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+null,
+null
+],
+"src": "https://www.dalyasaesthetic.fi/",
+"on": "2026-12-30"
+},
+"peony-beauty-sornainen": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"12:00-18:00"
+],
+"gift": true,
+"src": "https://peony.fi/",
+"on": "2026-12-30"
+},
+"fixingpoint-kamppi": {
+"hours": [
+"11:30-19:30",
+"10:30-18:30",
+"11:30-19:30",
+"10:30-18:30",
+"11:30-19:30",
+null,
+null
+],
+"gift": true,
+"src": "https://www.hierojakamppi.fi",
+"on": "2026-12-30"
+},
+"kamppi-day-spa-kamppi": {
+"pay": [
+"ePassi"
+],
+"gift": true,
+"src": "https://kamppidayspa.fi",
+"on": "2026-12-30"
+},
+"hilla-helsinki-kamppi": {
+"pay": [
+"ePassi"
+],
+"gift": true,
+"src": "https://hillahelsinki.fi",
+"on": "2026-12-30"
+},
+"huh-kamppi": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred",
+"MobilePay"
+],
+"gift": true,
+"src": "https://huh.fi",
+"on": "2026-12-30"
+},
+"helsinki-wellness-center-kamppi": {
+"pay": [
+"ePassi",
+"Smartum"
+],
+"gift": true,
+"src": "https://helsinkiwellnesscenter.fi",
+"on": "2026-12-30"
+},
+"sabai-wellness-spa-kamppi": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "https://sabaiwellness.fi",
+"on": "2026-12-30"
+},
+"he-fysio-kamppi": {
+"pay": [
+"ePassi",
+"Edenred",
+"MobilePay"
+],
+"gift": true,
+"src": "https://hefysio.fi",
+"on": "2026-12-30"
+},
+"studio-siltasaari-hakaniemi": {
+"hours": [
+"08:00-20:00",
+"08:00-20:00",
+"08:00-20:00",
+"08:00-20:00",
+"08:00-20:00",
+"09:00-17:00",
+null
+],
+"gift": true,
+"src": "https://www.studiosiltasaari.com",
+"on": "2026-12-30"
+},
+"hierontapax-hakaniemi": {
+"parking": "near",
+"pay": [
+"ePassi",
+"MobilePay"
+],
+"gift": true,
+"src": "https://hierontapax.fi",
+"on": "2026-12-30"
+},
+"he-fysio-kallio-hakaniemi": {
+"pay": [
+"ePassi",
+"Edenred",
+"MobilePay"
+],
+"gift": true,
+"src": "https://hefysio.fi",
+"on": "2026-12-30"
+},
+"huh-kurvi-sornainen": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred",
+"MobilePay"
+],
+"gift": true,
+"src": "https://huh.fi",
+"on": "2026-12-30"
+},
+"kallio-body-mind-sornainen": {
+"pay": [
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "https://kalliobodymind.fi",
+"on": "2026-12-30"
+},
+"flexus-hieronta-sornainen": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"noCash": true,
+"gift": true,
+"src": "https://www.flexus.fi",
+"on": "2026-12-30"
+},
+"rela-hierojat-sornainen": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"noCash": true,
+"gift": true,
+"src": "https://www.relahierojat.fi",
+"on": "2026-12-30"
+},
+"sky-beauty-siltasaari-hakaniemi": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+null,
+null
+],
+"src": "https://skybeauty.fi/",
+"on": "2026-12-30"
+},
+"kallion-aloha-sornainen": {
+"gift": true,
+"src": "https://www.kallionaloha.fi/",
+"on": "2026-12-30"
+},
+"q-hair-malminrinne-kamppi": {
+"gift": true,
+"src": "https://qhair.fi",
+"on": "2026-12-30"
+},
+"a-studio-kamppi": {
+"gift": true,
+"src": "https://a-studiokampaamo.fi/",
+"on": "2026-12-30"
+},
+"hairstyle-kamppi": {
+"walkIn": true,
+"langs": [
+"en",
+"fi"
+],
+"src": "https://www.hairstyle-kamppi.fi/",
+"on": "2026-12-30"
+},
+"kram-helsinki-kamppi": {
+"parking": "near",
+"src": "https://kramhelsinki.fi",
+"on": "2026-12-30"
+},
+"kamp32-kamppi": {
+"gift": true,
+"src": "https://kamp32.fi/",
+"on": "2026-12-30"
+},
+"hiusduetto-hakaniemi": {
+"noCash": true,
+"gift": true,
+"src": "https://www.hiusduetto.fi/",
+"on": "2026-12-30"
+},
+"hius-helsinki-hakaniemi": {
+"parking": "free",
+"src": "https://www.hiuspistehelsinki.fi/",
+"on": "2026-12-30"
+},
+"kurvi-hair-premiere-sornainen": {
+"gift": true,
+"src": "https://www.kurvihairpremiere.fi/",
+"on": "2026-12-30"
+},
+"groom-classic-kamppi": {
+"pay": [
+"MobilePay"
+],
+"noCash": true,
+"gift": true,
+"src": "https://groom.fi/en/barbershops/barber-kamppi-classic/",
+"on": "2026-12-30"
+},
+"groom-rock-kamppi": {
+"pay": [
+"MobilePay"
+],
+"noCash": true,
+"gift": true,
+"src": "https://groom.fi/en/barbershops/barber-kamppi-rock/",
+"on": "2026-12-30"
+},
+"groom-garage-kamppi": {
+"pay": [
+"MobilePay"
+],
+"noCash": true,
+"gift": true,
+"src": "https://groom.fi/en/barbershops/groom-garage/",
+"on": "2026-12-30"
+},
+"dick-johnson-barber-shop-kamppi": {
+"gift": true,
+"src": "https://dickjohnson.fi/pages/barbershop",
+"on": "2026-12-30"
+},
+"groom-hideout-hakaniemi": {
+"pay": [
+"MobilePay"
+],
+"noCash": true,
+"gift": true,
+"src": "https://groom.fi/en/barbershops/groom-hideout/",
+"on": "2026-12-30"
+},
+"helsinki-barber-hakaniemi": {
+"hours": [
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"10:00-18:00",
+"x"
+],
+"parking": "near",
+"walkIn": true,
+"src": "https://www.helsinkibarber.fi/",
+"on": "2026-12-30"
+},
+"barbers-and-beer-kallio-hakaniemi": {
+"gift": true,
+"src": "https://www.barbersandbeer.fi/en/kallio/",
+"on": "2026-12-30"
+},
+"groom-rysa-sornainen": {
+"pay": [
+"MobilePay"
+],
+"noCash": true,
+"gift": true,
+"src": "https://groom.fi/en/barbershops/barber-kalasatama/",
+"on": "2026-12-30"
+},
+"studio-kaunis-kamppi": {
+"gift": true,
+"src": "https://www.studiokaunis.fi/",
+"on": "2026-12-30"
+},
+"mohair-helsinki-kamppi": {
+"gift": true,
+"src": "https://www.mohairhelsinki.fi/",
+"on": "2026-12-30"
+},
+"salon-beauty-by-eeva-kamppi": {
+"gift": true,
+"src": "https://www.salonbeautybyeeva.fi/",
+"on": "2026-12-30"
+},
+"studio-marilyn-kamppi": {
+"pay": [
+"MobilePay"
+],
+"src": "https://marilyn.fi/",
+"on": "2026-12-30"
+},
+"salon-beauty-by-eeva-hakaniemi": {
+"gift": true,
+"src": "https://www.salonbeautybyeeva.fi/",
+"on": "2026-12-30"
+},
+"dollface-beauty-studio-kallio": {
+"gift": true,
+"src": "https://dollfacebeauty.fi/",
+"on": "2026-12-30"
+},
+"gaia-beauty-toolo": {
+"gift": true,
+"src": "https://gaiabeauty.fi/kauneushoitolat/toolo/",
+"on": "2026-12-30"
+},
+"r-skincare-rm-beauty-room-toolo": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred",
+"MobilePay"
+],
+"gift": true,
+"src": "https://www.rskincare.fi/",
+"on": "2026-12-30"
+},
+"diva-beauty-toolo": {
+"hours": [
+"09:00-20:00",
+"09:00-20:00",
+"09:00-20:00",
+"09:00-20:00",
+"09:00-20:00",
+"10:00-18:00",
+null
+],
+"gift": true,
+"src": "https://divabeauty.fi/",
+"on": "2026-12-30"
+},
+"tm-beauty-nails-toolo": {
+"hours": [
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"10:00-18:00",
+null
+],
+"gift": true,
+"src": "https://www.tmbeauty.fi/",
+"on": "2026-12-30"
+},
+"litaa-beauty-toolo": {
+"gift": true,
+"src": "https://www.litaabeauty.fi/",
+"on": "2026-12-30"
+},
+"glory-for-you-pasila": {
+"pay": [
+"MobilePay"
+],
+"gift": true,
+"src": "https://www.gloryforyou.fi/",
+"on": "2026-12-30"
+},
+"world-nails-itakeskus": {
+"gift": true,
+"src": "https://www.worldnails.fi/",
+"on": "2026-12-30"
+},
+"rela-hierojat-alppila-kallio": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"noCash": true,
+"gift": true,
+"src": "https://www.relahierojat.fi/hieronta/helsinki/hieronta-alppila-helsinki/",
+"on": "2026-12-30"
+},
+"rela-hierojat-vallila-kallio": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"noCash": true,
+"gift": true,
+"src": "https://www.relahierojat.fi/hieronta/helsinki/hieronta-vallila-helsinki/",
+"on": "2026-12-30"
+},
+"stadin-hierontapiste-kallio": {
+"gift": true,
+"src": "https://www.stadinhieronta.fi/",
+"on": "2026-12-30"
+},
+"huh-toolo-toolo": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "https://huh.fi/toimipisteet/toolo/",
+"on": "2026-12-30"
+},
+"eho-hieronta-toolo": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "https://eho.fi/",
+"on": "2026-12-30"
+},
+"rela-hierojat-toolo": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"noCash": true,
+"gift": true,
+"src": "https://www.relahierojat.fi/hieronta/helsinki/hieronta-toolo-helsinki/",
+"on": "2026-12-30"
+},
+"we-massage-toolo": {
+"gift": true,
+"src": "https://www.wemassage.fi/",
+"on": "2026-12-30"
+},
+"noj-massage-toolo": {
+"gift": true,
+"src": "https://www.nojmassage.fi/",
+"on": "2026-12-30"
+},
+"flexus-urheiluhieronta-toolo": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"src": "https://www.flexus.fi/en/hierontat%C3%B6%C3%B6l%C3%B6",
+"on": "2026-12-30"
+},
+"huh-itis-itakeskus": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "https://huh.fi/toimipisteet/itis/",
+"on": "2026-12-30"
+},
+"wellness-massage-studio-nr-itakeskus": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "https://massagestudio.fi/",
+"on": "2026-12-30"
+},
+"hierontapiste-ilkka-hypponen-itakeskus": {
+"pay": [
+"ePassi"
+],
+"gift": true,
+"src": "https://www.hierontapisteilkka.fi/",
+"on": "2026-12-30"
+},
+"unwind-massage-therapy-itakeskus": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "https://www.psyyketerapia.fi/",
+"on": "2026-12-30"
+},
+"rela-hierojat-itakeskus": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"noCash": true,
+"gift": true,
+"src": "https://www.relahierojat.fi/vastaanotot/hieronta-helsinki-itakeskus/",
+"on": "2026-12-30"
+},
+"hierontastudio-balanssi-itakeskus": {
+"hours": [
+"12:00-18:00",
+"12:00-18:00",
+"12:00-18:00",
+"11:00-17:00",
+"10:00-16:00",
+null,
+null
+],
+"parking": "free",
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"noCash": true,
+"gift": true,
+"src": "https://hierontastudiobalanssi.com/",
+"on": "2026-12-30"
+},
+"zen-hierontapalvelu-pasila": {
+"parking": "near",
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "https://www.zenhierontapalvelu.fi/",
+"on": "2026-12-30"
+},
+"hierontapiste-sininen-kuula-pasila": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "https://sininenkuula.fi/",
+"on": "2026-12-30"
+},
+"hierontaote-pasila": {
+"noCash": true,
+"src": "https://hierontaote.fi/hieronta/pasila/",
+"on": "2026-12-30"
+},
+"miamoore-kallio": {
+"gift": true,
+"src": "https://www.miamoore.fi/",
+"on": "2026-12-30"
+},
+"lumos-helsinki-kallio": {
+"gift": true,
+"src": "https://www.lumoshelsinki.fi/",
+"on": "2026-12-30"
+},
+"eila-hellgren-toolo": {
+"gift": true,
+"src": "https://www.eilahellgren.fi/",
+"on": "2026-12-30"
+},
+"kauneushoitola-arja-oikarinen-toolo": {
+"hours": [
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+null,
+null
+],
+"gift": true,
+"src": "https://kauneushoitolaarjaoikarinen.fi/",
+"on": "2026-12-30"
+},
+"ihonhoito-salmi-toolo": {
+"gift": true,
+"src": "https://ihonhoitosalmi.fi/",
+"on": "2026-12-30"
+},
+"oloa-beauty-spa-toolo": {
+"gift": true,
+"src": "https://oloabeauty.fi/",
+"on": "2026-12-30"
+},
+"nuud-helsinki-toolo": {
+"gift": true,
+"src": "https://www.nuudhelsinki.fi/",
+"on": "2026-12-30"
+},
+"siskonpeti-toolo": {
+"walkIn": true,
+"pay": [
+"ePassi",
+"Edenred",
+"MobilePay"
+],
+"gift": true,
+"langs": [
+"en"
+],
+"src": "https://www.siskokullat.com/",
+"on": "2026-12-30"
+},
+"eila-hellgren-itis-itakeskus": {
+"gift": true,
+"src": "https://www.eilahellgren.fi/",
+"on": "2026-12-30"
+},
+"kauneushoitola-pinkki-itakeskus": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+null
+],
+"gift": true,
+"src": "https://kauneushoitolapinkki.fi/",
+"on": "2026-12-30"
+},
+"pasilan-hiuspiste-kauneushoitola-pasila": {
+"walkIn": true,
+"gift": true,
+"src": "https://www.pasilanhiuspiste.fi/",
+"on": "2026-12-30"
+},
+"salon-doris-pasila": {
+"walkIn": true,
+"gift": true,
+"langs": [
+"en"
+],
+"src": "https://www.salondoris.fi/",
+"on": "2026-12-30"
+},
+"kauneushoitola-saimaa-pasila": {
+"gift": true,
+"src": "https://kauneussaimaa.fi/",
+"on": "2026-12-30"
+},
+"klitsu-kallio": {
+"hours": [
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+null,
+null
+],
+"walkIn": true,
+"src": "https://klitsu.fi/",
+"on": "2026-12-30"
+},
+"skandi-kallio": {
+"gift": true,
+"src": "https://www.skandihair.com/",
+"on": "2026-12-30"
+},
+"brahen-salonki-kallio": {
+"parking": "near",
+"src": "https://brahensalonki.fi/",
+"on": "2026-12-30"
+},
+"hiushuone-huvikumpu-toolo": {
+"hours": [
+"08:00-20:00",
+"08:00-20:00",
+"08:00-20:00",
+"08:00-20:00",
+"08:00-20:00",
+"08:00-20:00",
+"08:00-20:00"
+],
+"gift": true,
+"src": "https://www.hiushuonehuvikumpu.fi/",
+"on": "2026-12-30"
+},
+"drom-toolo": {
+"gift": true,
+"src": "https://www.dromhelsinki.fi/",
+"on": "2026-12-30"
+},
+"parturi-kampaamo-clou-toolo": {
+"gift": true,
+"src": "https://parturikampaamoclou.com/",
+"on": "2026-12-30"
+},
+"salon-klipsi-itakeskus": {
+"gift": true,
+"src": "https://salonklipsi.fi/salon/helsinki-itakeskus-emotion/",
+"on": "2026-12-30"
+},
+"salon-east-itakeskus": {
+"gift": true,
+"src": "https://www.saloneasthair.fi/",
+"on": "2026-12-30"
+},
+"unique-kampaamot-itakeskus": {
+"walkIn": true,
+"src": "https://uniquekampaamot.fi/",
+"on": "2026-12-30"
+},
+"groom-retro-toolo": {
+"pay": [
+"MobilePay"
+],
+"noCash": true,
+"gift": true,
+"src": "https://groom.fi/parturiliikkeet/parturi-etu-toolo/",
+"on": "2026-12-30"
+},
+"cutters-itis-itakeskus": {
+"pay": [
+"MobilePay"
+],
+"gift": true,
+"src": "https://www.cutters.fi/fi/salonki/itis",
+"on": "2026-12-30"
+},
+"groom-bole-pasila": {
+"pay": [
+"MobilePay"
+],
+"noCash": true,
+"gift": true,
+"src": "https://groom.fi/parturiliikkeet/parturi-pasila/",
+"on": "2026-12-30"
+},
+"cutters-tripla-pasila": {
+"pay": [
+"MobilePay"
+],
+"gift": true,
+"src": "https://www.cutters.fi/fi/salonki/mall-of-tripla",
+"on": "2026-12-30"
+},
+"salon-camu-alppila-kallio": {
+"gift": true,
+"src": "https://www.saloncamu.fi/",
+"on": "2026-12-30"
+},
+"hius-ja-meikkistudio-flash-toolo": {
+"gift": true,
+"src": "https://www.hairflash.com/",
+"on": "2026-12-30"
+},
+"beauty-studio-fokus-toolo": {
+"gift": true,
+"src": "https://www.beautystudiofokus.fi/",
+"on": "2026-12-30"
+},
+"delooks-helsinki": {
+"hours": [
+"08:00-20:00",
+"08:00-20:00",
+"08:00-20:00",
+"08:00-20:00",
+"08:00-20:00",
+"10:00-15:00",
+null
+],
+"gift": true,
+"src": "http://www.delooks.fi/",
+"on": "2026-12-30"
+},
+"chiva-thai-spa-helsinki": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "http://www.chivathaispa.fi",
+"on": "2026-12-30"
+},
+"lemans-shaves-trims-helsinki": {
+"hours": [
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"10:00-18:00",
+"x"
+],
+"walkIn": true,
+"gift": true,
+"src": "http://lemans.fi",
+"on": "2026-12-30"
+},
+"muovaamo-helsinki": {
+"parking": "near",
+"src": "https://www.muovaamo.fi/",
+"on": "2026-12-30"
+},
+"kampaamo-3nd-helsinki": {
+"gift": true,
+"src": "http://kampaamo3nd.com/",
+"on": "2026-12-30"
+},
+"vuorenpuna-helsinki": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred",
+"MobilePay"
+],
+"gift": true,
+"src": "http://www.vuorenpuna.com/",
+"on": "2026-12-30"
+},
+"marijella-helsinki": {
+"gift": true,
+"src": "http://www.marijella.fi/",
+"on": "2026-12-30"
+},
+"aroha-helsinki": {
+"gift": true,
+"src": "http://www.arohahelsinki.fi/",
+"on": "2026-12-30"
+},
+"lumo-helsinki": {
+"gift": true,
+"src": "http://www.lumohelsinki.fi/",
+"on": "2026-12-30"
+},
+"kajo-kauneushuone-helsinki": {
+"noCash": true,
+"gift": true,
+"src": "https://www.kajokauneushuone.fi/",
+"on": "2026-12-30"
+},
+"heads-helsinki": {
+"hours": [
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-15:00",
+"x"
+],
+"src": "http://www.parturikampaamoheads.fi/",
+"on": "2026-12-30"
+},
+"pieni-kauneuspuoti-helsinki": {
+"gift": true,
+"src": "http://www.pienikauneuspuoti.fi/",
+"on": "2026-12-30"
+},
+"dolce-vita-kampaamo-helsinki": {
+"gift": true,
+"src": "http://www.dolcevita.fi/",
+"on": "2026-12-30"
+},
+"hiusfashion-hertsin-keidas-helsinki": {
+"gift": true,
+"src": "https://hiusfashion.fi/hertsinkeidas",
+"on": "2026-12-30"
+},
+"lauttasaaren-kauneuskeskus-helsinki": {
+"gift": true,
+"src": "http://www.lauttasaarenkauneuskeskus.com",
+"on": "2026-12-30"
+},
+"blanco-hair-beauty-helsinki": {
+"hours": [
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-15:00",
+null
+],
+"pay": [
+"ePassi",
+"Edenred"
+],
+"src": "http://www.kampaamoblanco.com/",
+"on": "2026-12-30"
+},
+"peili-hiussali-oy-helsinki": {
+"gift": true,
+"src": "http://www.peili.com/",
+"on": "2026-12-30"
+},
+"mandarin-spa-helsinki": {
+"gift": true,
+"src": "https://www.mandarinspa.fi/",
+"on": "2026-12-30"
+},
+"kampaamo-olohuone-helsinki": {
+"langs": [
+"en",
+"fi"
+],
+"src": "http://www.olohuone.biz/",
+"on": "2026-12-30"
+},
+"m-room-helsinki": {
+"noCash": true,
+"gift": true,
+"src": "https://mroom.com/fi/parturit/helsinki-hertsi",
+"on": "2026-12-30"
+},
+"adalia-salon-helsinki": {
+"gift": true,
+"src": "http://www.adalia-salon.fi/",
+"on": "2026-12-30"
+},
+"kauneussalonki-sea-you-helsinki": {
+"gift": true,
+"src": "http://www.seayou.fi/",
+"on": "2026-12-30"
+},
+"hiusboxi-helsinki": {
+"hours": [
+null,
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"09:00-15:00",
+null
+],
+"gift": true,
+"src": "http://www.hiusboxi.fi/",
+"on": "2026-12-30"
+},
+"parturikampaamo-savy-helsinki": {
+"parking": "free",
+"noCash": true,
+"src": "http://www.savy.fi/",
+"on": "2026-12-30"
+},
+"qtime-hair-design-helsinki": {
+"gift": true,
+"src": "https://www.qtime.fi/",
+"on": "2026-12-30"
+},
+"hiushuone-n-o-1-helsinki": {
+"parking": "near",
+"src": "http://www.hiushuone1.com/",
+"on": "2026-12-30"
+},
+"butik-helsinki": {
+"hours": [
+"09:00-20:00",
+"09:00-20:00",
+"09:00-20:00",
+"09:00-20:00",
+"09:00-20:00",
+"09:00-17:00",
+null
+],
+"src": "http://www.butikhelsinki.fi/",
+"on": "2026-12-30"
+},
+"parturi-kampaamo-lady-gentleman-helsinki": {
+"gift": true,
+"src": "http://www.ladygentleman.fi/",
+"on": "2026-12-30"
+},
+"mroom-finland-helsinki": {
+"noCash": true,
+"gift": true,
+"src": "https://mroom.com/fi/parturit/helsinki-ruoholahti",
+"on": "2026-12-30"
+},
+"hiuskulma-helsinki": {
+"hours": [
+"09:00-20:00",
+"09:00-20:00",
+"09:00-20:00",
+"09:00-20:00",
+"09:00-20:00",
+"09:00-15:00",
+null
+],
+"src": "http://www.hiuskulma.fi/",
+"on": "2026-12-30"
+},
+"lebua-spa-helsinki": {
+"gift": true,
+"src": "http://www.lebuaspa.com/",
+"on": "2026-12-30"
+},
+"ekasalongit-helsinki": {
+"hours": [
+"09:00-20:00",
+"09:00-20:00",
+"09:00-20:00",
+"09:00-20:00",
+"09:00-20:00",
+"09:00-17:00",
+"x"
+],
+"src": "http://www.ekasalongit.fi",
+"on": "2026-12-30"
+},
+"dream-welcome-kampaamo-helsinki": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-14:00",
+"x"
+],
+"src": "https://dreamwelcome.fi/",
+"on": "2026-12-30"
+},
+"hiusateljee-oy-turunen-helsinki": {
+"hours": [
+"08:00-18:00",
+"08:00-18:00",
+"08:00-18:00",
+"08:00-18:00",
+"08:00-18:00",
+"08:00-16:00",
+null
+],
+"gift": true,
+"src": "http://www.hiusateljee.fi/",
+"on": "2026-12-30"
+},
+"terveys-ja-kauneus-kauneuskeskus-helsinki": {
+"hours": [
+"09:00-20:00",
+"09:00-20:00",
+"09:00-20:00",
+"09:00-20:00",
+"09:00-20:00",
+"09:00-15:00",
+null
+],
+"src": "http://www.terveys-kauneus.fi",
+"on": "2026-12-30"
+},
+"hiusextra-heinila-oy-helsinki": {
+"walkIn": true,
+"pay": [
+"MobilePay"
+],
+"src": "http://www.hiusextra.fi",
+"on": "2026-12-30"
+},
+"matilda-ekokampaamo-helsinki": {
+"gift": true,
+"src": "https://www.matildaekokampaamo.fi/",
+"on": "2026-12-30"
+},
+"locks-helsinki": {
+"gift": true,
+"src": "http://www.locks.fi/",
+"on": "2026-12-30"
+},
+"onnentunne-kauneushoitola-ja-verkkokauppa-helsinki": {
+"gift": true,
+"src": "http://www.onnentunne.fi/",
+"on": "2026-12-30"
+},
+"hiusstudio-sonja-helsinki": {
+"hours": [
+"12:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"x",
+"x"
+],
+"src": "http://hiusstudiosonja.fi/",
+"on": "2026-12-30"
+},
+"wellness-studio-yade-helsinki": {
+"gift": true,
+"src": "http://www.studioyade.fi/",
+"on": "2026-12-30"
+},
+"wario-physics-oy-helsinki": {
+"stepFree": true,
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "http://wario.fi/",
+"on": "2026-12-30"
+},
+"groom-parturit-helsinki": {
+"pay": [
+"MobilePay"
+],
+"noCash": true,
+"gift": true,
+"src": "https://groom.fi/parturiliikkeet/parturi-vallila/",
+"on": "2026-12-30"
+},
+"studio-be-u-helsinki": {
+"gift": true,
+"src": "https://www.studiobeu.fi/",
+"on": "2026-12-30"
+},
+"the-q-hair-lounge-helsinki": {
+"gift": true,
+"src": "https://qhair.fi/salongit/the-q-hair-lounge/",
+"on": "2026-12-30"
+},
+"suomen-urheiluhierontakeskus-helsinki": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "https://www.suomenurheiluhierontakeskus.fi/",
+"on": "2026-12-30"
+},
+"no-1-health-beauty-clinic-helsinki": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "http://www.healthbeauty.fi/",
+"on": "2026-12-30"
+},
+"simona-s-helsinki": {
+"gift": true,
+"src": "https://simonas.fi/pages/kaikki-tuotteet",
+"on": "2026-12-30"
+},
+"kauneusplus-helsinki": {
+"hours": [
+"11:00-18:00",
+"11:00-18:00",
+"11:00-18:00",
+"11:00-18:00",
+"11:00-18:00",
+null,
+null
+],
+"gift": true,
+"src": "https://kauneusplus.fi/",
+"on": "2026-12-30"
+},
+"kg-salonki-helsinki": {
+"gift": true,
+"src": "http://www.kgsalonki.fi/",
+"on": "2026-12-30"
+},
+"suolahuone-viikki-helsinki": {
+"gift": true,
+"src": "https://flowbody.fi/",
+"on": "2026-12-30"
+},
+"ws-salon-helsinki": {
+"gift": true,
+"src": "http://www.wssalon.fi/",
+"on": "2026-12-30"
+},
+"ekosalonki-marja-helsinki": {
+"gift": true,
+"src": "http://www.ekosalonkimarja.fi/",
+"on": "2026-12-30"
+},
+"step-in-salongit-helsinki": {
+"hours": [
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-17:00",
+"x"
+],
+"src": "https://stepinsalongit.fi/",
+"on": "2026-12-30"
+},
+"reiko-skin-boutique-helsinki": {
+"noCash": true,
+"gift": true,
+"src": "https://www.reiko.fi/",
+"on": "2026-12-30"
+},
+"funny-style-parturi-kampaamo-helsinki": {
+"gift": true,
+"src": "http://www.funnystyle.fi/",
+"on": "2026-12-30"
+},
+"studio-joann-helsinki": {
+"parking": "near",
+"src": "http://studiojoann.com/",
+"on": "2026-12-30"
+},
+"kauneuspiste-prava-helsinki": {
+"parking": "free",
+"gift": true,
+"src": "http://www.prava.fi/",
+"on": "2026-12-30"
+},
+"chanel-hair-jatkasaari-helsinki": {
+"hours": [
+"10:00-21:00",
+"10:00-21:00",
+"10:00-21:00",
+"10:00-21:00",
+"10:00-21:00",
+"10:00-18:00",
+"12:00-18:00"
+],
+"langs": [
+"en",
+"fi"
+],
+"src": "http://www.chanelhair.fi/",
+"on": "2026-12-30"
+},
+"barbers-beer-company-helsinki": {
+"gift": true,
+"src": "https://www.barbersandbeer.fi",
+"on": "2026-12-30"
+},
+"hykke-helsinki": {
+"gift": true,
+"src": "http://www.kampaamohykke.fi/",
+"on": "2026-12-30"
+},
+"revive-barber-helsinki": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-14:00",
+null
+],
+"src": "http://www.revivebarber.fi/",
+"on": "2026-12-30"
+},
+"onda-beauty-helsinki": {
+"hours": [
+"08:00-18:00",
+"08:00-18:00",
+"08:00-18:00",
+"08:00-18:00",
+"08:00-18:00",
+"09:00-19:00",
+null
+],
+"gift": true,
+"src": "http://www.ondahelsinki.fi/",
+"on": "2026-12-30"
+},
+"ihoklinikka-oiva-helsinki": {
+"walkIn": true,
+"src": "http://www.ihoklinikkaoiva.fi/",
+"on": "2026-12-30"
+},
+"hyvanolon-hoitohuone-helsinki": {
+"gift": true,
+"src": "https://hyvanolonhoitohuone.fi/",
+"on": "2026-12-30"
+},
+"studio-vms-helsinki": {
+"gift": true,
+"src": "http://www.studiovms.com/",
+"on": "2026-12-30"
+},
+"starabia-helsinki": {
+"hours": [
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"10:00-16:00",
+"x"
+],
+"src": "http://www.starabia.fi/",
+"on": "2026-12-30"
+},
+"taika-massage-helsinki": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "https://www.taikamassage.fi/",
+"on": "2026-12-30"
+},
+"don-max-massage-helsinki": {
+"gift": true,
+"src": "http://www.donmax.fi/",
+"on": "2026-12-30"
+},
+"hair-design-helsinki": {
+"gift": true,
+"src": "http://hairdesignhelsinki.fi/",
+"on": "2026-12-30"
+},
+"hierontapuoti-pienet-sydamet-helsinki": {
+"gift": true,
+"src": "http://www.pienetsydamet.com/",
+"on": "2026-12-30"
+},
+"my-bohemy-helsinki": {
+"gift": true,
+"src": "http://www.mybohemy.fi/",
+"on": "2026-12-30"
+},
+"studio-diamond-nails-helsinki": {
+"hours": [
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+"10:00-18:00",
+"x"
+],
+"walkIn": true,
+"src": "http://www.studiodiamondnail.com/",
+"on": "2026-12-30"
+},
+"lux-salon-helsinki": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-17:00",
+null
+],
+"gift": true,
+"src": "http://www.luxsalon.fi/",
+"on": "2026-12-30"
+},
+"hierontamylly-helsinki": {
+"pay": [
+"ePassi",
+"Edenred",
+"MobilePay"
+],
+"src": "http://www.hierontamylly.net/",
+"on": "2026-12-30"
+},
+"pinkki-paplari-helsinki": {
+"gift": true,
+"src": "http://www.pinkkipaplari.fi/",
+"on": "2026-12-30"
+},
+"shortcut-lauttasaari-helsinki": {
+"gift": true,
+"src": "https://www.shortcut.fi/etusivu/lauttasaari",
+"on": "2026-12-30"
+},
+"hiukset-ja-vyohyketerapia-helsinki": {
+"parking": "free",
+"gift": true,
+"src": "http://www.paastavarpaisiinvirpi.fi/",
+"on": "2026-12-30"
+},
+"hieronta-sos-helsinki": {
+"hours": [
+"10:00-16:00",
+"10:00-16:00",
+"10:00-16:00",
+"10:00-16:00",
+"10:00-16:00",
+null,
+null
+],
+"pay": [
+"ePassi"
+],
+"gift": true,
+"src": "http://www.hierontasos.fi/",
+"on": "2026-12-30"
+},
+"local-cuts-hki-helsinki": {
+"gift": true,
+"src": "http://localcuts.fi/",
+"on": "2026-12-30"
+},
+"inna-in-style-helsinki": {
+"langs": [
+"en",
+"fi",
+"ru"
+],
+"src": "http://www.innastyle.fi/",
+"on": "2026-12-30"
+},
+"parturi-kampaamo-adea-helsinki": {
+"gift": true,
+"src": "http://www.parturikampaamoadea.fi/",
+"on": "2026-12-30"
+},
+"lolanthe-beauty-clinic-helsinki": {
+"gift": true,
+"src": "http://www.lolanthebeautyclinic.fi/",
+"on": "2026-12-30"
+},
+"zara-star-beauty-clinic-helsinki": {
+"hours": [
+"11:00-18:00",
+"11:00-18:00",
+"11:00-18:00",
+"11:00-18:00",
+"11:00-18:00",
+"11:00-15:00",
+null
+],
+"langs": [
+"en",
+"fi"
+],
+"src": "http://www.zarasbclinic.fi/",
+"on": "2026-12-30"
+},
+"black-and-white-helsinki": {
+"hours": [
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"x",
+"x",
+null
+],
+"src": "http://www.coiffeurblackandwhite.net/",
+"on": "2026-12-30"
+},
+"aina-beauty-studio-helsinki": {
+"hours": [
+"08:00-20:00",
+"08:00-20:00",
+"08:00-20:00",
+"08:00-20:00",
+"08:00-20:00",
+"09:00-17:00",
+null
+],
+"src": "https://www.ainabeautystudio.fi/",
+"on": "2026-12-30"
+},
+"tukkatalo-parturi-kampaamo-ja-kauneus-helsinki": {
+"hours": [
+"08:00-18:00",
+"08:00-18:00",
+"08:00-18:00",
+"08:00-18:00",
+"08:00-18:00",
+"09:00-16:00",
+null
+],
+"src": "http://www.tukkatalo.fi/",
+"on": "2026-12-30"
+},
+"justu-helsinki": {
+"gift": true,
+"src": "http://www.justu.fi/",
+"on": "2026-12-30"
+},
+"happy-oskar-helsinki": {
+"hours": [
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"10:00-18:00",
+null
+],
+"src": "http://Parturihappyoskar.fi/",
+"on": "2026-12-30"
+},
+"house-of-flores-oy-helsinki": {
+"gift": true,
+"src": "https://www.houseflores.fi/ajanvaraus",
+"on": "2026-12-30"
+},
+"blackout-helsinki": {
+"hours": [
+"09:00-20:00",
+"09:00-20:00",
+"09:00-20:00",
+"09:00-20:00",
+"09:00-20:00",
+"x",
+"x"
+],
+"gift": true,
+"src": "https://blackouthair.fi/",
+"on": "2026-12-30"
+},
+"freesi-fiilis-helsinki": {
+"gift": true,
+"src": "http://www.freesifiilis.fi/",
+"on": "2026-12-30"
+},
+"hierontapiste-ihana-kalasatama-helsinki": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "http://www.hierontapisteihana.fi/",
+"on": "2026-12-30"
+},
+"hierontasalonki-bliss-helsinki": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"11:00-16:00",
+null
+],
+"src": "http://www.hierontabliss.fi",
+"on": "2026-12-30"
+},
+"ekohius-ekokampaamo-helsinki": {
+"gift": true,
+"src": "http://www.ekohius.com/",
+"on": "2026-12-30"
+},
+"kuntoutus-karppinen-helsinki": {
+"parking": "free",
+"gift": true,
+"src": "https://kuntoutus-karppinen.net/",
+"on": "2026-12-30"
+},
+"body-voice-hieronta-ja-hyvinvointistudio-helsinki": {
+"pay": [
+"ePassi",
+"Edenred",
+"MobilePay"
+],
+"gift": true,
+"src": "http://www.bodyandvoice.fi/",
+"on": "2026-12-30"
+},
+"sansa-spa-skatta-helsinki": {
+"gift": true,
+"src": "http://www.sansaspa.fi/",
+"on": "2026-12-30"
+},
+"funiho-helsinki": {
+"gift": true,
+"src": "http://www.funiho.fi/",
+"on": "2026-12-30"
+},
+"beyond-massage-helsinki": {
+"gift": true,
+"src": "https://www.beyondmassage.fi/",
+"on": "2026-12-30"
+},
+"yourtime-helsinki": {
+"parking": "free",
+"gift": true,
+"src": "https://www.yourtime.fi/",
+"on": "2026-12-30"
+},
+"shortcut-telakkaranta-helsinki": {
+"gift": true,
+"src": "https://www.shortcut.fi/etusivu/telakkaranta",
+"on": "2026-12-30"
+},
+"hiuspalvelut-kontula-myllypuro-helsinki": {
+"parking": "near",
+"src": "http://hiuspalvelut.fi/",
+"on": "2026-12-30"
+},
+"hierojakaisa-helsinki": {
+"noCash": true,
+"src": "http://www.hierojakaisa.fi/",
+"on": "2026-12-30"
+},
+"promassage-osteopathy-helsinki": {
+"hours": [
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+null,
+null
+],
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "http://www.promassage.fi/",
+"on": "2026-12-30"
+},
+"acacia-wellness-spa-helsinki": {
+"hours": [
+"12:00-20:00",
+"12:00-20:00",
+"12:00-20:00",
+"12:00-20:00",
+"12:00-20:00",
+"12:00-20:00",
+"12:00-20:00"
+],
+"noCash": true,
+"gift": true,
+"src": "http://www.acaciawellnessspa.com/",
+"on": "2026-12-30"
+},
+"brothers-parturi-iso-roba-helsinki": {
+"gift": true,
+"langs": [
+"en",
+"fi"
+],
+"src": "https://brothersparturi.fi/",
+"on": "2026-12-30"
+},
+"expression-coiffure-helsinki": {
+"hours": [
+"08:00-18:00",
+"08:00-18:00",
+"08:00-18:00",
+"08:00-18:00",
+"08:00-18:00",
+"09:00-17:00",
+null
+],
+"gift": true,
+"src": "http://www.expressioncoiffure.fi/",
+"on": "2026-12-30"
+},
+"laajasalong-helsinki": {
+"hours": [
+"08:00-20:00",
+"08:00-20:00",
+"08:00-20:00",
+"08:00-20:00",
+"08:00-16:00",
+"09:00-14:00",
+null
+],
+"parking": "free",
+"src": "http://www.laajasalong.fi/",
+"on": "2026-12-30"
+},
+"sparituals-hierontapalvelut-helsinki": {
+"gift": true,
+"src": "http://www.harmonyrituals.fi/",
+"on": "2026-12-30"
+},
+"hierontamutka-helsinki": {
+"gift": true,
+"src": "https://hierontamutka.fi/",
+"on": "2026-12-30"
+},
+"rosiere-helsinki": {
+"gift": true,
+"src": "https://www.rosiere.fi/",
+"on": "2026-12-30"
+},
+"meridian-care-helsinki": {
+"hours": [
+"12:00-20:00",
+"09:30-19:00",
+"12:00-20:00",
+"09:30-19:00",
+"12:00-20:00",
+"x",
+"x"
+],
+"parking": "near",
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred",
+"MobilePay"
+],
+"gift": true,
+"src": "https://meridiancare.fi/",
+"on": "2026-12-30"
+},
+"moderni-terveys-helsinki": {
+"parking": "near",
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "http://www.moderniterveys.fi/",
+"on": "2026-12-30"
+},
+"time-4-cutz-helsinki": {
+"hours": [
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"x",
+"10:00-19:00"
+],
+"src": "http://time4cutz.fi/",
+"on": "2026-12-30"
+},
+"jalava-klinikka-helsinki": {
+"gift": true,
+"src": "https://www.jalavaklinikka.fi/post/kirea-lonkankoukistaja",
+"on": "2026-12-30"
+},
+"sk-osteopatia-hieronta-helsinki": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"src": "http://www.skosteopatia.fi/",
+"on": "2026-12-30"
+},
+"olet-hyva-helsinki": {
+"pay": [
+"Edenred"
+],
+"src": "http://www.olethyva.com/",
+"on": "2026-12-30"
+},
+"pienihiuspiste-helsinki": {
+"hours": [
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00"
+],
+"src": "http://www.pienihiuspiste.fi/",
+"on": "2026-12-30"
+},
+"atmos-atelier-helsinki": {
+"gift": true,
+"src": "http://www.atmoshelsinki.fi/",
+"on": "2026-12-30"
+},
+"ortopedinen-osteopaatti-henriikka-piiroinen-helsinki": {
+"gift": true,
+"src": "https://www.henriikkapiiroinen.com/",
+"on": "2026-12-30"
+},
+"la-chica-tapiola": {
+"gift": true,
+"src": "https://lachica.fi/la-chica-tapiola-ainoa/",
+"on": "2026-12-30"
+},
+"la-chica-iso-omena-matinkyla": {
+"gift": true,
+"src": "https://lachica.fi/iso-omena/",
+"on": "2026-12-30"
+},
+"new-life-beauty-tapiola": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+null,
+null
+],
+"gift": true,
+"src": "https://newlifebeauty.fi/",
+"on": "2026-12-30"
+},
+"ridals-beauty-tapiola": {
+"gift": true,
+"src": "https://www.ridalsbeauty.fi/",
+"on": "2026-12-30"
+},
+"gaia-beauty-iso-omena-matinkyla": {
+"gift": true,
+"src": "https://gaiabeauty.fi/kauneushoitolat/espoo/",
+"on": "2026-12-30"
+},
+"ihollesi-leppavaara": {
+"gift": true,
+"src": "https://ihollesi.com/",
+"on": "2026-12-30"
+},
+"fenix-kauneus-matinkyla": {
+"hours": [
+"08:00-17:00",
+"08:00-17:00",
+"08:00-17:00",
+"08:00-17:00",
+"08:00-15:00",
+null,
+null
+],
+"gift": true,
+"src": "https://fenixkauneus.fi/",
+"on": "2026-12-30"
+},
+"adam-eve-sello-leppavaara": {
+"gift": true,
+"src": "https://www.eve.fi/",
+"on": "2026-12-30"
+},
+"kauneuskeskus-saterinportti-leppavaara": {
+"gift": true,
+"src": "https://kauneuskeskussaterinportti.fi/",
+"on": "2026-12-30"
+},
+"astara-leppavaara": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "https://www.astara.fi/",
+"on": "2026-12-30"
+},
+"daisy-nails-tapiola": {
+"hours": [
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"10:00-16:00",
+null
+],
+"src": "https://www.daisynails.fi/",
+"on": "2026-12-30"
+},
+"shortcut-classic-tapiola": {
+"gift": true,
+"src": "https://www.shortcut.fi/kynsistudio-espoo-tapiola",
+"on": "2026-12-30"
+},
+"hieronta-jous-tax-tapiola": {
+"pay": [
+"ePassi"
+],
+"src": "https://www.joustax.fi/",
+"on": "2026-12-30"
+},
+"hieroja-jouni-hamalainen-tapiola": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"src": "https://www.hierontahamalainen.fi/",
+"on": "2026-12-30"
+},
+"eho-tapiola": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "https://www.eho.fi/hieronta-espoo",
+"on": "2026-12-30"
+},
+"suomen-urheiluhierontakeskus-leppavaara": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "https://www.suomenurheiluhierontakeskus.fi/fi/toimipiste/espoo-leppavaara/",
+"on": "2026-12-30"
+},
+"hieronta-jouko-kokkonen-leppavaara": {
+"parking": "free",
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred",
+"MobilePay"
+],
+"gift": true,
+"src": "https://www.hieronta-kokkonen.fi/",
+"on": "2026-12-30"
+},
+"all-senses-leppavaara": {
+"gift": true,
+"src": "http://www.allsenses.fi/",
+"on": "2026-12-30"
+},
+"wellnessroom-leppavaara": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred",
+"MobilePay"
+],
+"gift": true,
+"src": "https://wellnessroom.fi/",
+"on": "2026-12-30"
+},
+"sabai-wellness-spa-matinkyla": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "https://sabaiwellness.fi/",
+"on": "2026-12-30"
+},
+"aquaverde-matinkyla": {
+"parking": "free",
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "https://www.aquaverde.fi/",
+"on": "2026-12-30"
+},
+"hieronta-titta-karjalainen-matinkyla": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "https://www.hierontatittakarjalainen.com/",
+"on": "2026-12-30"
+},
+"house-of-wellness-matinkyla": {
+"parking": "near",
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "https://www.houseofwellness.fi/",
+"on": "2026-12-30"
+},
+"albergan-bella-rosette-leppavaara": {
+"gift": true,
+"src": "https://www.bellarosette.com/",
+"on": "2026-12-30"
+},
+"hoitohuone-lampi-tapiola": {
+"gift": true,
+"src": "https://hoitohuonelampi.fi/",
+"on": "2026-12-30"
+},
+"skinique-matinkyla": {
+"hours": [
+"09:00-20:00",
+"09:00-20:00",
+"09:00-20:00",
+"09:00-20:00",
+"09:00-20:00",
+"10:00-19:00",
+"10:00-19:00"
+],
+"pay": [
+"MobilePay"
+],
+"gift": true,
+"src": "https://skinique.fi/",
+"on": "2026-12-30"
+},
+"kauneus-ja-komeuspalvelut-kk-matinkyla": {
+"parking": "near",
+"gift": true,
+"src": "https://www.kauneuskauppa.com/",
+"on": "2026-12-30"
+},
+"shortcut-flow-tapiola": {
+"gift": true,
+"src": "https://www.shortcut.fi/etusivu/flow",
+"on": "2026-12-30"
+},
+"shortcut-stockmann-tapiola": {
+"gift": true,
+"src": "https://www.shortcut.fi/etusivu/stockmann",
+"on": "2026-12-30"
+},
+"salon-klipsi-sello-leppavaara": {
+"gift": true,
+"src": "https://salonklipsi.fi/salon/espoo-sello-emotion/",
+"on": "2026-12-30"
+},
+"salon-klipsi-iso-omena-matinkyla": {
+"gift": true,
+"src": "https://salonklipsi.fi/salon/espoo-iso-omena-emotion/",
+"on": "2026-12-30"
+},
+"salon-hot-hair-tapiola": {
+"hours": [
+"10:00-21:00",
+"10:00-21:00",
+"10:00-21:00",
+"10:00-21:00",
+"10:00-21:00",
+"10:00-19:00",
+"12:00-18:00"
+],
+"pay": [
+"MobilePay"
+],
+"gift": true,
+"langs": [
+"en",
+"fi",
+"ru"
+],
+"src": "https://salonhothair.fi/",
+"on": "2026-12-30"
+},
+"modeface-tapiola": {
+"hours": [
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-15:00",
+"x"
+],
+"src": "https://www.modeface.fi/",
+"on": "2026-12-30"
+},
+"salon-inkeri-harri-tapiola": {
+"hours": [
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-16:00",
+null
+],
+"src": "https://www.inkeriharri.fi/",
+"on": "2026-12-30"
+},
+"millan-hiusdesign-leppavaara": {
+"parking": "near",
+"src": "https://www.hiusdesign.fi/",
+"on": "2026-12-30"
+},
+"salon-janika-matinkyla": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+null,
+null
+],
+"src": "https://www.salonjanika.fi/",
+"on": "2026-12-30"
+},
+"blick-hair-design-matinkyla": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+null,
+null
+],
+"src": "https://blickhair.fi/",
+"on": "2026-12-30"
+},
+"heidin-hius-ja-kauneus-matinkyla": {
+"gift": true,
+"src": "https://www.heidinhiusjakauneus.fi/",
+"on": "2026-12-30"
+},
+"allure-zone-matinkyla": {
+"gift": true,
+"src": "https://www.allurezone.fi/",
+"on": "2026-12-30"
+},
+"cutters-ainoa-tapiola": {
+"pay": [
+"MobilePay"
+],
+"gift": true,
+"src": "https://www.cutters.fi/fi/salonki/ainoa",
+"on": "2026-12-30"
+},
+"cutters-sello-leppavaara": {
+"pay": [
+"MobilePay"
+],
+"gift": true,
+"src": "https://www.cutters.fi/fi/salonki/sello",
+"on": "2026-12-30"
+},
+"cutters-iso-omena-matinkyla": {
+"pay": [
+"MobilePay"
+],
+"gift": true,
+"src": "https://www.cutters.fi/fi/salonki/iso-omena",
+"on": "2026-12-30"
+},
+"imago-parturi-matinkyla": {
+"walkIn": true,
+"src": "https://www.imagoparturi.fi/",
+"on": "2026-12-30"
+},
+"anndeelia-beauty-center-tapiola": {
+"gift": true,
+"src": "https://www.anndeelia-beauty.fi/",
+"on": "2026-12-30"
+},
+"merelay-beauty-espoo": {
+"gift": true,
+"src": "https://www.merelaybeauty.fi/",
+"on": "2026-12-30"
+},
+"piiupop-espoo": {
+"parking": "near",
+"gift": true,
+"src": "http://www.piiupop.fi/",
+"on": "2026-12-30"
+},
+"hiusfashion-ompun-torppa-espoo": {
+"gift": true,
+"src": "http://hiusfashion.fi/ompuntorppa",
+"on": "2026-12-30"
+},
+"marin-hiuspiste-espoo": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"08:00-16:00",
+null,
+null
+],
+"parking": "free",
+"stepFree": true,
+"src": "http://www.marinhiuspiste.fi/",
+"on": "2026-12-30"
+},
+"groom-parturit-espoo": {
+"pay": [
+"MobilePay"
+],
+"noCash": true,
+"gift": true,
+"src": "https://www.groom.fi/parturi/espoo-espoonlahti-fokka/",
+"on": "2026-12-30"
+},
+"suomen-urheiluhierontakeskus-espoo": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "https://www.suomenurheiluhierontakeskus.fi/fi",
+"on": "2026-12-30"
+},
+"kauneus-ja-hiushoitola-anumari-espoo": {
+"gift": true,
+"src": "http://kauneusanumari.fi/verkkokauppa",
+"on": "2026-12-30"
+},
+"jetset-salongit-oy-espoo": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+null,
+null
+],
+"src": "http://www.jetsetsalongit.com/",
+"on": "2026-12-30"
+},
+"pieni-kulmasalonki-espoo": {
+"gift": true,
+"src": "https://kulmasalonki.fi/",
+"on": "2026-12-30"
+},
+"hierontaespoo-info-espoo": {
+"pay": [
+"Edenred"
+],
+"gift": true,
+"src": "http://www.cranion.fi/",
+"on": "2026-12-30"
+},
+"hairbreak-espoo": {
+"gift": true,
+"src": "http://www.hairbreak.fi/",
+"on": "2026-12-30"
+},
+"gleam-hair-beauty-espoo": {
+"hours": [
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+null,
+null
+],
+"gift": true,
+"src": "http://www.gleam.fi/",
+"on": "2026-12-30"
+},
+"kauneuspiste-joanna-espoo": {
+"gift": true,
+"src": "https://www.kauneuspistejoanna.fi/",
+"on": "2026-12-30"
+},
+"toporiina-haukilahti-espoo": {
+"hours": [
+"09:00-17:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"08:00-14:00",
+null
+],
+"gift": true,
+"src": "http://www.toporiina.fi",
+"on": "2026-12-30"
+},
+"bob-blade-espoo": {
+"walkIn": true,
+"src": "http://hairbnb.fi/",
+"on": "2026-12-30"
+},
+"eden-salonki-espoo": {
+"parking": "near",
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "https://edensalonki.fi/",
+"on": "2026-12-30"
+},
+"aura-beauty-salon-spa-espoo": {
+"hours": [
+"09:30-21:00",
+"09:30-21:00",
+"09:30-21:00",
+"09:30-21:00",
+"09:30-21:00",
+"10:00-17:00",
+"10:00-17:00"
+],
+"parking": "free",
+"gift": true,
+"src": "http://aurabeautyfi.com/",
+"on": "2026-12-30"
+},
+"casa-carola-espoo": {
+"gift": true,
+"src": "http://casacarola.wordpress.com/",
+"on": "2026-12-30"
+},
+"kehonhuoltopuoti-espoo": {
+"parking": "free",
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"src": "http://www.kehonhuoltopuoti.fi/",
+"on": "2026-12-30"
+},
+"sason-beauty-espoo": {
+"parking": "near",
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "https://www.sasonbeauty.fi/",
+"on": "2026-12-30"
+},
+"la-chica-myyrmanni-myyrmaki": {
+"gift": true,
+"src": "https://lachica.fi/myyrmanni/",
+"on": "2026-12-30"
+},
+"hair-design-5-tikkurila": {
+"hours": [
+"09:00-21:00",
+"09:00-21:00",
+"09:00-21:00",
+"09:00-21:00",
+"09:00-21:00",
+"09:00-18:00",
+"12:00-18:00"
+],
+"src": "https://www.hd5.fi/",
+"on": "2026-12-30"
+},
+"spa-lotus-tikkurila": {
+"gift": true,
+"src": "https://www.spalotus.fi/",
+"on": "2026-12-30"
+},
+"kauneushoitola-place-tikkurila": {
+"gift": true,
+"src": "https://www.kauneushoitolaplace.fi/",
+"on": "2026-12-30"
+},
+"la-coco-myyrmaki": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+null,
+null
+],
+"pay": [
+"ePassi",
+"MobilePay"
+],
+"src": "https://www.lacoco.fi/",
+"on": "2026-12-30"
+},
+"kauneushoitola-adelin-myyrmaki": {
+"hours": [
+"09:00-20:00",
+"09:00-20:00",
+"09:00-20:00",
+"09:00-20:00",
+"09:00-20:00",
+"09:00-16:00",
+null
+],
+"gift": true,
+"src": "https://www.adelin.fi/",
+"on": "2026-12-30"
+},
+"caro-kauneus-tikkurila": {
+"gift": true,
+"src": "https://carokauneus.fi/",
+"on": "2026-12-30"
+},
+"lia-beauty-tikkurila": {
+"gift": true,
+"src": "https://www.liabeautytikkurila.fi/",
+"on": "2026-12-30"
+},
+"glowe-kauneushoitola-tikkurila": {
+"hours": [
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+"10:00-18:00",
+"x"
+],
+"src": "https://www.glowekauneushoitola.com/",
+"on": "2026-12-30"
+},
+"hierontaote-tikkurila": {
+"noCash": true,
+"langs": [
+"en",
+"fi",
+"ru"
+],
+"src": "https://hierontaote.fi/en/massage/tikkurila/",
+"on": "2026-12-30"
+},
+"rela-hierojat-tikkurila": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"noCash": true,
+"gift": true,
+"src": "https://www.relahierojat.fi/hieronta/vantaa/hieronta-vantaa-tikkurila/",
+"on": "2026-12-30"
+},
+"hierontaote-myyrmaki": {
+"noCash": true,
+"langs": [
+"en",
+"fi"
+],
+"src": "https://hierontaote.fi/en/massage/myyrmaki/",
+"on": "2026-12-30"
+},
+"rela-hierojat-myyrmaki": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"noCash": true,
+"gift": true,
+"src": "https://www.relahierojat.fi/hieronta/vantaa/hieronta-vantaa-myyrmaki/",
+"on": "2026-12-30"
+},
+"urheiluhieroja-tony-koskinen-tikkurila": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "https://hieronta-tk.fi/",
+"on": "2026-12-30"
+},
+"flexus-hieronta-myyrmaki": {
+"noCash": true,
+"gift": true,
+"src": "https://www.flexus.fi/hieronta-myyrm%C3%A4ki",
+"on": "2026-12-30"
+},
+"koulutettu-hieroja-sari-skogster-tikkurila": {
+"parking": "near",
+"gift": true,
+"src": "https://hierojasariskogster.fi/",
+"on": "2026-12-30"
+},
+"kauneushoitola-flow-tikkurila": {
+"gift": true,
+"src": "https://www.kauneushoitolaflow.fi/",
+"on": "2026-12-30"
+},
+"corallia-tikkurila": {
+"gift": true,
+"src": "https://www.corallia.fi/",
+"on": "2026-12-30"
+},
+"bombon-tikkurila-2": {
+"gift": true,
+"src": "https://bombon.fi/",
+"on": "2026-12-30"
+},
+"daylux-spa-clinic-tikkurila": {
+"hours": [
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"10:00-15:00",
+null
+],
+"gift": true,
+"src": "https://daylux.fi/",
+"on": "2026-12-30"
+},
+"donna-beauty-tikkurila": {
+"gift": true,
+"src": "https://donnabeautyak.com/",
+"on": "2026-12-30"
+},
+"beautyshaman-tikkurila": {
+"pay": [
+"ePassi"
+],
+"gift": true,
+"src": "https://beautyshaman.fi/",
+"on": "2026-12-30"
+},
+"beautyshaman-myyrmaki": {
+"pay": [
+"ePassi"
+],
+"gift": true,
+"src": "https://beautyshaman.fi/",
+"on": "2026-12-30"
+},
+"sarapia-myyrmaki": {
+"gift": true,
+"src": "https://sarapia.fi/",
+"on": "2026-12-30"
+},
+"kauneusstudio-hymy-myyrmaki": {
+"gift": true,
+"src": "https://www.kauneusstudiohymy.fi/",
+"on": "2026-12-30"
+},
+"carusell-tikkurila": {
+"hours": [
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-15:00",
+"x"
+],
+"src": "https://carusell.fi/",
+"on": "2026-12-30"
+},
+"hiusstudio-3-myyrmaki": {
+"hours": [
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-17:00",
+"x",
+"x"
+],
+"parking": "free",
+"pay": [
+"MobilePay"
+],
+"gift": true,
+"src": "https://www.hiusstudio3.fi/",
+"on": "2026-12-30"
+},
+"tikkurilan-tukkakulma-tikkurila": {
+"hours": [
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-17:00",
+null,
+null
+],
+"src": "https://www.tikkurilantukkakulma.fi/",
+"on": "2026-12-30"
+},
+"parturi-kampaamo-josefina-tikkurila": {
+"hours": [
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-15:00",
+"x"
+],
+"src": "https://salonjosefina.fi/",
+"on": "2026-12-30"
+},
+"tt-salonki-myyrmaki": {
+"walkIn": true,
+"src": "https://www.tt-salonki.fi/",
+"on": "2026-12-30"
+},
+"your-style-tikkurila": {
+"hours": [
+null,
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+null
+],
+"walkIn": true,
+"src": "https://www.urstyle.fi/",
+"on": "2026-12-30"
+},
+"studio-west-myyrmaki": {
+"hours": [
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"09:00-17:30",
+"09:00-13:00",
+null
+],
+"src": "https://studiowest.fi/",
+"on": "2026-12-30"
+},
+"katin-kauneuskulma-vantaa": {
+"hours": [
+"12:00-18:00",
+"12:00-18:00",
+"12:00-18:00",
+"12:00-18:00",
+"12:00-18:00",
+null,
+null
+],
+"gift": true,
+"src": "https://katin.fi/#onlinebookings  AJANVARAUS",
+"on": "2026-12-30"
+},
+"flamingo-hair-spa-vantaa": {
+"noCash": true,
+"src": "http://www.flamingohairspa.fi/",
+"on": "2026-12-30"
+},
+"m-room-vantaa": {
+"noCash": true,
+"gift": true,
+"src": "https://mroom.com/fi/parturit/vantaa-flamingo",
+"on": "2026-12-30"
+},
+"kampaamo-parturi-pahkina-hius-vantaa": {
+"parking": "free",
+"src": "http://www.pahkinahius.fi/",
+"on": "2026-12-30"
+},
+"consult-lady-oy-vantaa": {
+"gift": true,
+"src": "http://www.consultlady.fi/",
+"on": "2026-12-30"
+},
+"studio-kivimaki-vantaa": {
+"hours": [
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+null,
+null
+],
+"gift": true,
+"src": "http://www.studiokivimaki.fi/",
+"on": "2026-12-30"
+},
+"kauneusloiste-vantaa": {
+"hours": [
+"10:00-16:00",
+"10:00-16:00",
+"10:00-16:00",
+"10:00-16:00",
+"10:00-16:00",
+null,
+null
+],
+"gift": true,
+"src": "http://www.kauneusloiste.fi/",
+"on": "2026-12-30"
+},
+"sky-nail-beauty-vantaa": {
+"gift": true,
+"src": "https://www.skynailbeauty.fi/",
+"on": "2026-12-30"
+},
+"hiuspiste-vantaa": {
+"gift": true,
+"src": "http://www.hiuspiste.pro/",
+"on": "2026-12-30"
+},
+"studiotaso-vantaa": {
+"parking": "free",
+"gift": true,
+"src": "https://www.studiotaso.fi/",
+"on": "2026-12-30"
+},
+"hius-kauneus-studio-helmi-vantaa": {
+"gift": true,
+"src": "http://www.studiohelmi.fi/",
+"on": "2026-12-30"
+},
+"hoitola-jalokivi-vantaa": {
+"gift": true,
+"langs": [
+"en",
+"fi"
+],
+"src": "http://www.hoitolajalokivi.com/",
+"on": "2026-12-30"
+},
+"sunletti-vantaa": {
+"gift": true,
+"src": "http://www.sunletti.fi/",
+"on": "2026-12-30"
+},
+"harmonia-spa-vantaa": {
+"gift": true,
+"src": "http://www.harmoniaspa.fi/",
+"on": "2026-12-30"
+},
+"a-beauty-vantaa": {
+"gift": true,
+"src": "http://www.a-beauty.fi/",
+"on": "2026-12-30"
+},
+"ammara-wellness-vantaa": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"src": "https://ammara-group-oy.webnode.fi/",
+"on": "2026-12-30"
+},
+"revitaly-medical-skincare-vantaa": {
+"parking": "free",
+"gift": true,
+"src": "http://www.revitaly.fi/",
+"on": "2026-12-30"
+},
+"marjan-hieronta-ja-rentoutushoidot-vantaa": {
+"pay": [
+"Smartum",
+"MobilePay"
+],
+"gift": true,
+"src": "http://www.marjahoitaa.fi/",
+"on": "2026-12-30"
+},
+"hierontatassu-vantaa": {
+"hours": [
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+null,
+null
+],
+"pay": [
+"MobilePay"
+],
+"gift": true,
+"src": "http://www.heidinkadenjalki.fi/hierontatassu",
+"on": "2026-12-30"
+},
+"kehonhuolto-major-vantaa": {
+"gift": true,
+"src": "http://www.kehonhuoltomajor.fi/",
+"on": "2026-12-30"
+},
+"ilash-tampere-keskusta": {
+"hours": [
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+"12:00-20:00",
+"12:00-20:00"
+],
+"pay": [
+"MobilePay"
+],
+"src": "https://ilash.fi/",
+"on": "2026-12-30"
+},
+"kahdeksas-aisti-tampere-keskusta": {
+"parking": "near",
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred",
+"MobilePay"
+],
+"gift": true,
+"src": "https://www.8aisti.com/",
+"on": "2026-12-30"
+},
+"hile-tampere-keskusta": {
+"walkIn": true,
+"gift": true,
+"src": "https://hiletampere.fi/",
+"on": "2026-12-30"
+},
+"changling-tampere-keskusta": {
+"gift": true,
+"src": "https://www.changling.fi/",
+"on": "2026-12-30"
+},
+"7-taivas-tampere-keskusta": {
+"gift": true,
+"src": "https://www.7-taivas.com/",
+"on": "2026-12-30"
+},
+"beauty-kaleva-kaleva": {
+"gift": true,
+"src": "https://www.beautykaleva.fi/",
+"on": "2026-12-30"
+},
+"studio-sara-kaleva": {
+"hours": [
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+"10:00-16:00",
+null
+],
+"gift": true,
+"src": "https://studiosara.fi/",
+"on": "2026-12-30"
+},
+"ihon-pieni-hoitola-kaleva": {
+"parking": "free",
+"gift": true,
+"src": "https://ihonpieni.fi/",
+"on": "2026-12-30"
+},
+"blue-lagoon-kaleva": {
+"gift": true,
+"src": "https://bluelagoon.fi/liikkeet/tampere/blue-lagoon-tampere-kaleva/",
+"on": "2026-12-30"
+},
+"jadeia-lielahti": {
+"parking": "free",
+"gift": true,
+"src": "https://jadeia.fi/",
+"on": "2026-12-30"
+},
+"velvet-beauty-lounge-tampere-keskusta": {
+"gift": true,
+"src": "https://www.velvetbeautylounge.fi/",
+"on": "2026-12-30"
+},
+"margaret-beauty-care-tampere-keskusta": {
+"hours": [
+"09:00-22:00",
+"09:00-22:00",
+"09:00-22:00",
+"09:00-22:00",
+"09:00-22:00",
+"09:00-22:00",
+"12:30-19:30"
+],
+"pay": [
+"ePassi"
+],
+"noCash": true,
+"gift": true,
+"src": "https://margaretbeautycare.fi/",
+"on": "2026-12-30"
+},
+"beauty-bakery-tampere-keskusta": {
+"gift": true,
+"src": "https://www.beautybakery.fi/",
+"on": "2026-12-30"
+},
+"lumottu-kauneus-tampere-keskusta": {
+"pay": [
+"MobilePay"
+],
+"gift": true,
+"src": "https://www.lumottukauneus.fi/",
+"on": "2026-12-30"
+},
+"hiusvinkki-lielahti": {
+"pay": [
+"ePassi",
+"Smartum"
+],
+"src": "https://www.hiusvinkki.fi/",
+"on": "2026-12-30"
+},
+"moverest-kaleva": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "https://www.moverest.fi/toimipisteet/moverest-kaleva",
+"on": "2026-12-30"
+},
+"moverest-tampere-keskusta": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "https://www.moverest.fi/toimipisteet/moverest-keskusta",
+"on": "2026-12-30"
+},
+"e-staili-tampere-keskusta": {
+"gift": true,
+"src": "https://www.estaili.com/",
+"on": "2026-12-30"
+},
+"hoitola-japlin-tampere-keskusta": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"11:00-19:00",
+"10:00-17:00",
+null,
+null
+],
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "https://www.japlin.fi/",
+"on": "2026-12-30"
+},
+"fysioavain-lielahti": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred",
+"MobilePay"
+],
+"gift": true,
+"src": "https://fysioavain.fi/",
+"on": "2026-12-30"
+},
+"room-relax-tampere-keskusta": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "https://www.roomrelax.fi/",
+"on": "2026-12-30"
+},
+"fokus-hyvinvointiin-tampere-keskusta": {
+"pay": [
+"ePassi",
+"Edenred",
+"MobilePay"
+],
+"gift": true,
+"src": "https://www.fokushyvinvointiin.fi/",
+"on": "2026-12-30"
+},
+"fokus-hyvinvointiin-lielahti": {
+"pay": [
+"ePassi",
+"Edenred",
+"MobilePay"
+],
+"gift": true,
+"src": "https://www.fokushyvinvointiin.fi/",
+"on": "2026-12-30"
+},
+"rela-hierojat-tampere-keskusta": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"noCash": true,
+"gift": true,
+"langs": [
+"en",
+"fi"
+],
+"src": "https://www.relahierojat.fi/hieronta/tampere/hieronta-tampere-tullintori-2-krs/",
+"on": "2026-12-30"
+},
+"rela-hierojat-kaleva": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"noCash": true,
+"gift": true,
+"src": "https://www.relahierojat.fi/hieronta/tampere/hieronta-tampere-kaleva/",
+"on": "2026-12-30"
+},
+"nordic-spa-unicco-tampere-keskusta": {
+"parking": "near",
+"walkIn": true,
+"gift": true,
+"src": "https://www.nordicspaunicco.fi/",
+"on": "2026-12-30"
+},
+"hehkunlahde-tampere-keskusta": {
+"parking": "near",
+"gift": true,
+"src": "https://www.hehkunlahde.fi/",
+"on": "2026-12-30"
+},
+"tampereen-kauneushoitola-tampere-keskusta": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-15:00",
+null
+],
+"gift": true,
+"src": "https://www.tampereenkauneushoitola.fi/",
+"on": "2026-12-30"
+},
+"aurinkolintu-tampere-keskusta": {
+"gift": true,
+"src": "https://aurinkolintu.com/",
+"on": "2026-12-30"
+},
+"kauneushuone-omenankukka-kaleva": {
+"parking": "free",
+"gift": true,
+"src": "https://kauneushuoneomenankukka.fi/",
+"on": "2026-12-30"
+},
+"bella-donna-kaleva": {
+"hours": [
+"x",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-13:00",
+null
+],
+"gift": true,
+"src": "https://kauneushoitolabelladonna.com/",
+"on": "2026-12-30"
+},
+"tahtitorni-lielahti": {
+"pay": [
+"ePassi",
+"Smartum"
+],
+"src": "https://www.kauneushoitola-tahtitorni.com/",
+"on": "2026-12-30"
+},
+"esce-hair-look-tampere-keskusta": {
+"hours": [
+"x",
+"08:00-18:00",
+"08:00-18:00",
+"08:00-18:00",
+"08:00-18:00",
+"08:00-15:00",
+"x"
+],
+"src": "https://esce.fi/",
+"on": "2026-12-30"
+},
+"koreus-tampere-keskusta": {
+"gift": true,
+"src": "https://koreus.fi/",
+"on": "2026-12-30"
+},
+"hiusstudio-kristiina-kaleva": {
+"hours": [
+"08:00-16:00",
+"12:00-19:00",
+"12:00-19:00",
+"09:00-17:00",
+"08:00-16:00",
+"x",
+null
+],
+"walkIn": true,
+"src": "https://www.hiusstudiokristiina.fi/",
+"on": "2026-12-30"
+},
+"tukkasampo-kaleva": {
+"hours": [
+null,
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+null,
+null
+],
+"src": "https://www.tukkasampo.fi/",
+"on": "2026-12-30"
+},
+"prisma-kaleva-parturi-kampaamo": {
+"gift": true,
+"src": "https://prismaparturikampaamo.fi/",
+"on": "2026-12-30"
+},
+"prisma-lielahti-parturi-kampaamo": {
+"gift": true,
+"src": "https://prismaparturikampaamo.fi/",
+"on": "2026-12-30"
+},
+"parturi-kampaamo-diva-lielahti": {
+"gift": true,
+"src": "https://www.parturikampaamodiva.fi/",
+"on": "2026-12-30"
+},
+"hiusaga-niemenranta-lielahti": {
+"gift": true,
+"src": "https://hiusaga.fi/",
+"on": "2026-12-30"
+},
+"groom-moro-tampere-keskusta": {
+"pay": [
+"MobilePay"
+],
+"noCash": true,
+"gift": true,
+"src": "https://groom.fi/en/barbershops/barber-tampere/",
+"on": "2026-12-30"
+},
+"groom-tulli-tampere-keskusta": {
+"pay": [
+"MobilePay"
+],
+"noCash": true,
+"gift": true,
+"src": "https://groom.fi/en/barbershops/barber-shop-tampere/",
+"on": "2026-12-30"
+},
+"m-room-hallituskatu-tampere-keskusta": {
+"noCash": true,
+"src": "https://mroom.com/fi/en/shops/tampere/hallituskatu/",
+"on": "2026-12-30"
+},
+"m-room-sammonkatu-kaleva": {
+"noCash": true,
+"src": "https://mroom.com/fi/en/shops/tampere/sammonkatu/",
+"on": "2026-12-30"
+},
+"hiusmesta-sammonkatu-kaleva": {
+"parking": "near",
+"walkIn": true,
+"src": "https://www.hiusmesta-sammonkatu.fi/",
+"on": "2026-12-30"
+},
+"m-room-lielahti": {
+"noCash": true,
+"src": "https://mroom.com/fi/en/shops/tampere/lielahti/",
+"on": "2026-12-30"
+},
+"bronde-tampere-keskusta": {
+"gift": true,
+"src": "https://www.bronde.fi/",
+"on": "2026-12-30"
+},
+"studio-minola-kaleva": {
+"parking": "near",
+"src": "https://studiominola.fi/",
+"on": "2026-12-30"
+},
+"provo-beauty-lounge-tampere": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"09:00-15:00",
+null
+],
+"src": "http://www.provo.fi/",
+"on": "2026-12-30"
+},
+"turkish-barber-eren-irmak-tampere": {
+"hours": [
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-17:00",
+null
+],
+"src": "http://www.turkishbarber.fi/",
+"on": "2026-12-30"
+},
+"today-spa-kauneushoitola-tampere": {
+"parking": "near",
+"stepFree": true,
+"gift": true,
+"src": "http://www.todayspa.fi/",
+"on": "2026-12-30"
+},
+"hius-kauneusstudio-lumopiste-tampere": {
+"parking": "free",
+"src": "https://www.lumopiste.fi/",
+"on": "2026-12-30"
+},
+"kosmetologipalvelu-hehkumo-tampere": {
+"gift": true,
+"src": "http://www.hehkumo.com/",
+"on": "2026-12-30"
+},
+"jone-s-miesten-parturi-tampere": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-16:00",
+null
+],
+"walkIn": true,
+"gift": true,
+"src": "http://www.jonesbarber.fi/",
+"on": "2026-12-30"
+},
+"m-room-tampere": {
+"noCash": true,
+"gift": true,
+"src": "https://mroom.com/fi/parturit/tampere-hervanta/",
+"on": "2026-12-30"
+},
+"hairlekiini-tampere": {
+"noCash": true,
+"gift": true,
+"langs": [
+"ru"
+],
+"src": "http://www.hairlekiini.fi/parturi-kampaamot/tampere",
+"on": "2026-12-30"
+},
+"hiustalo-tampere": {
+"gift": true,
+"src": "http://www.hiustalo.fi",
+"on": "2026-12-30"
+},
+"hyvinvointistudio-divino-tampere": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "http://www.studiodivino.fi/",
+"on": "2026-12-30"
+},
+"brothers-parturi-hervanta-tampere": {
+"gift": true,
+"langs": [
+"en",
+"fi"
+],
+"src": "https://brothersparturi.fi/",
+"on": "2026-12-30"
+},
+"the-blade-hair-hair-beauty-lounge-tampere": {
+"gift": true,
+"src": "http://www.thebladehair.com/",
+"on": "2026-12-30"
+},
+"timeless-barbershop-tampere": {
+"hours": [
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-17:00",
+null
+],
+"src": "http://www.timelessbarbershop.fi/",
+"on": "2026-12-30"
+},
+"estradi-tampere": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+null,
+null
+],
+"gift": true,
+"src": "http://www.estradi.net/",
+"on": "2026-12-30"
+},
+"hyvanolon-hoitola-kajo-tampere": {
+"walkIn": true,
+"pay": [
+"ePassi"
+],
+"gift": true,
+"src": "http://www.hoitolakajo.fi/",
+"on": "2026-12-30"
+},
+"h-m-headmakers-tampere": {
+"gift": true,
+"src": "http://www.headmakers.fi/",
+"on": "2026-12-30"
+},
+"studio-hue-tampere": {
+"parking": "free",
+"src": "http://www.studiohue.fi/",
+"on": "2026-12-30"
+},
+"ekoparturi-kampaamo-koivu-tampere": {
+"gift": true,
+"src": "https://www.ekoparturikampaamokoivu.com/",
+"on": "2026-12-30"
+},
+"kauneuskeskus-afrodit-tampere": {
+"gift": true,
+"src": "https://kauneusafrodit.fi/",
+"on": "2026-12-30"
+},
+"oki-s-hairstyle-tampere": {
+"hours": [
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-17:00",
+"11:00-17:00"
+],
+"walkIn": true,
+"src": "http://Www.okishairstyle.fi/",
+"on": "2026-12-30"
+},
+"the-spotlight-tampere": {
+"gift": true,
+"src": "http://www.thespotlight.fi/",
+"on": "2026-12-30"
+},
+"metsan-hehku-tampere": {
+"gift": true,
+"src": "http://www.metsanhehku.fi/",
+"on": "2026-12-30"
+},
+"ekokampaamo-lahde-tampere": {
+"gift": true,
+"src": "http://www.ekokampaamolahde.com/",
+"on": "2026-12-30"
+},
+"ihonhoitokeskus-untuva-tampere": {
+"gift": true,
+"src": "https://www.ihonhoitokeskusuntuva.fi/",
+"on": "2026-12-30"
+},
+"kauneuslaakso-tampere": {
+"parking": "free",
+"src": "https://www.kauneuslaakso.fi/",
+"on": "2026-12-30"
+},
+"zeni-tampere": {
+"hours": [
+"x",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"09:00-14:00",
+"x"
+],
+"gift": true,
+"src": "http://www.zeni.fi/",
+"on": "2026-12-30"
+},
+"roce-tampere": {
+"gift": true,
+"src": "http://www.salonroce.com/",
+"on": "2026-12-30"
+},
+"day-spa-studio-feel-it-tampere": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "http://www.studiofeelit.fi/",
+"on": "2026-12-30"
+},
+"ihonhoitoklinikka-kariniemi-tampere": {
+"gift": true,
+"src": "http://www.klinikkakariniemi.fi/",
+"on": "2026-12-30"
+},
+"style-gravity-tampere": {
+"pay": [
+"Smartum",
+"Edenred"
+],
+"src": "http://www.stylegravity.fi/",
+"on": "2026-12-30"
+},
+"studio-kermas-tampere": {
+"gift": true,
+"src": "https://www.saritamattila.com/varaa",
+"on": "2026-12-30"
+},
+"beaute-ala-inkeri-tampere": {
+"gift": true,
+"src": "http://www.beauteinkeri.fi/",
+"on": "2026-12-30"
+},
+"circle-of-excellence-tampere": {
+"parking": "near",
+"gift": true,
+"src": "http://www.circleofexcellence.rocks/varaa-aika",
+"on": "2026-12-30"
+},
+"nicestyle-tampere": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-20:00",
+"10:00-18:00",
+"10:00-20:00",
+"11:00-18:00",
+null
+],
+"parking": "free",
+"gift": true,
+"src": "http://www.nicestyle.fi",
+"on": "2026-12-30"
+},
+"hyvinvointipalvelut-nox-tampere": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "http://www.hyvinvointinox.com/",
+"on": "2026-12-30"
+},
+"kauneus-ja-hyvinvointikeskus-tampere": {
+"gift": true,
+"src": "https://www.kauneusjahyvinvointikeskustampere.fi/",
+"on": "2026-12-30"
+},
+"lumova-tampere": {
+"hours": [
+"10:00-14:00",
+"09:00-14:00",
+"09:00-14:00",
+"09:00-14:00",
+"10:00-14:00",
+null,
+null
+],
+"gift": true,
+"src": "http://www.lumova.fi/",
+"on": "2026-12-30"
+},
+"studio-alessi-tampere": {
+"hours": [
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+null,
+null
+],
+"src": "http://www.studioalessi.fi/",
+"on": "2026-12-30"
+},
+"beautiful-you-tampere": {
+"gift": true,
+"src": "http://www.beautifulyou.fi/",
+"on": "2026-12-30"
+},
+"kung-tampere": {
+"gift": true,
+"src": "http://www.salonkung.fi/",
+"on": "2026-12-30"
+},
+"david-parturi-tampere": {
+"hours": [
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"10:00-16:00",
+"x"
+],
+"walkIn": true,
+"src": "http://davidparturi.fi/",
+"on": "2026-12-30"
+},
+"letityskampaamo-etnosalon-tampere": {
+"hours": [
+"11:00-19:00",
+"11:00-19:00",
+"11:00-19:00",
+"11:00-19:00",
+"11:00-19:00",
+null,
+null
+],
+"gift": true,
+"src": "https://www.etnosaari.fi/site/etnosalon/",
+"on": "2026-12-30"
+},
+"parturikeskus-s-e-tampere": {
+"hours": [
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+null,
+null
+],
+"src": "http://www.parturikeskus.fi/",
+"on": "2026-12-30"
+},
+"refleksologi-ja-liikuntapalvelu-kuperkeikka-tampere": {
+"gift": true,
+"src": "http://www.kuper-keikka.fi/",
+"on": "2026-12-30"
+},
+"zig-zag-tampere": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"09:00-14:00",
+null
+],
+"src": "http://zigzag.fi/",
+"on": "2026-12-30"
+},
+"broparturi-tampere": {
+"walkIn": true,
+"src": "https://broparturi.fi/",
+"on": "2026-12-30"
+},
+"pirkanmaan-urheiluhierontacenter-tampere": {
+"pay": [
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "https://www.puhc.fi/",
+"on": "2026-12-30"
+},
+"dick-johnson-tampere": {
+"gift": true,
+"src": "https://dickjohnson.fi/pages/barbershop",
+"on": "2026-12-30"
+},
+"hyvinvointipalvelut-velnessi-tampere": {
+"gift": true,
+"src": "http://www.hyvinvointipalvelutvelnessi.fi/",
+"on": "2026-12-30"
+},
+"body-mind-aistikas-tampere": {
+"gift": true,
+"src": "http://www.aistikaskauneus.fi/",
+"on": "2026-12-30"
+},
+"tantawan-thaimaalainen-hieronta-tampere": {
+"hours": [
+"09:30-21:00",
+"09:30-21:00",
+"09:30-21:00",
+"09:30-21:00",
+"09:30-21:00",
+"10:00-18:00",
+"10:00-18:00"
+],
+"src": "http://www.tantawanhieronta.fi/",
+"on": "2026-12-30"
+},
+"hyvinvointihoitola-kolibrin-kosketus-tampere": {
+"pay": [
+"ePassi",
+"Smartum"
+],
+"gift": true,
+"src": "http://www.kolibrinkosketus.fi/",
+"on": "2026-12-30"
+},
+"hierontapiste-tampere": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"noCash": true,
+"gift": true,
+"src": "http://www.hieroja-tampere.fi/",
+"on": "2026-12-30"
+},
+"barturi-tampere": {
+"walkIn": true,
+"src": "http://www.barturi.fi/",
+"on": "2026-12-30"
+},
+"jatkamo-tampere": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "http://www.jatkamo.fi/",
+"on": "2026-12-30"
+},
+"mr-and-mrs-beautybar-tampere": {
+"parking": "free",
+"gift": true,
+"src": "http://www.beautybars.fi/",
+"on": "2026-12-30"
+},
+"lacasadebarber-tampere": {
+"hours": [
+"12:00-20:00",
+"12:00-20:00",
+"12:00-20:00",
+"12:00-20:00",
+"12:00-20:00",
+"11:00-18:00",
+"12:00-16:00"
+],
+"src": "http://www.lacasadebarber.fi/",
+"on": "2026-12-30"
+},
+"wellbe-werstas-hieronta-tampere": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"07:30-14:00",
+"07:30-14:00",
+null,
+null
+],
+"pay": [
+"Smartum",
+"Edenred",
+"MobilePay"
+],
+"gift": true,
+"src": "http://www.wellbe.fi/",
+"on": "2026-12-30"
+},
+"atelje-kung-tampere": {
+"gift": true,
+"src": "http://ateljekung.fi/",
+"on": "2026-12-30"
+},
+"hieroja-tara-tampere": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"noCash": true,
+"gift": true,
+"src": "https://www.taralautiainen.fi/hieroja-tara/",
+"on": "2026-12-30"
+},
+"hair-by-jutta-tampere": {
+"gift": true,
+"src": "http://Hiusaga.fi/",
+"on": "2026-12-30"
+},
+"hier-oja-tampere": {
+"gift": true,
+"src": "https://www.hier-oja.fi/",
+"on": "2026-12-30"
+},
+"hierontapro-tampere": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "http://www.hierontapro.fi/",
+"on": "2026-12-30"
+},
+"hoitola-woman-turku-keskusta": {
+"hours": [
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-19:00",
+"09:00-15:00",
+null
+],
+"gift": true,
+"src": "https://www.hoitolawoman.fi/",
+"on": "2026-12-30"
+},
+"aurea-beauty-salon-turku-keskusta": {
+"gift": true,
+"src": "https://www.aureabeautysalon.fi/",
+"on": "2026-12-30"
+},
+"iflow-turku-keskusta": {
+"gift": true,
+"src": "https://www.iflowkauneus.fi/",
+"on": "2026-12-30"
+},
+"mandarine-kupittaa": {
+"gift": true,
+"src": "https://www.mandarine.fi/",
+"on": "2026-12-30"
+},
+"butik-kynsistudio-turku-keskusta": {
+"gift": true,
+"src": "https://www.butikturku.fi/kynsistudio",
+"on": "2026-12-30"
+},
+"tp-art-nails-turku-keskusta": {
+"gift": true,
+"src": "https://www.tpartnails.fi/",
+"on": "2026-12-30"
+},
+"million-dollar-babes-turku-keskusta": {
+"gift": true,
+"src": "https://www.milliondollarbabes.fi/",
+"on": "2026-12-30"
+},
+"salon-ihana-turku-keskusta": {
+"gift": true,
+"src": "https://ihanakauneushoitola.fi/",
+"on": "2026-12-30"
+},
+"studio-olo-turku-keskusta": {
+"gift": true,
+"src": "https://www.studioolo.fi/",
+"on": "2026-12-30"
+},
+"rela-hierojat-turku-keskusta": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"noCash": true,
+"gift": true,
+"langs": [
+"en",
+"fi"
+],
+"src": "https://www.relahierojat.fi/hieronta/turku/hieronta-turku-eerikinkatu/",
+"on": "2026-12-30"
+},
+"spatti-turku-keskusta": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "https://spattiturku.fi/",
+"on": "2026-12-30"
+},
+"full-body-turku-keskusta": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+null,
+null
+],
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "https://www.fullbody.fi/",
+"on": "2026-12-30"
+},
+"modern-movement-clinic-turku-keskusta": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "https://mmclinic.fi/",
+"on": "2026-12-30"
+},
+"virea-portsa-turku-keskusta": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "https://virea.fi/toimipisteet/portsa",
+"on": "2026-12-30"
+},
+"virea-linja-autoasema-turku-keskusta": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "https://virea.fi/toimipisteet/linja-autoasema",
+"on": "2026-12-30"
+},
+"johannan-klinikka-turku-keskusta": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "https://johannanklinikka.fi/",
+"on": "2026-12-30"
+},
+"turun-fysiokulma-kupittaa": {
+"parking": "free",
+"pay": [
+"ePassi",
+"Smartum"
+],
+"gift": true,
+"src": "https://www.turunfysiokulma.fi/",
+"on": "2026-12-30"
+},
+"linnan-salonki-turku-keskusta": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-14:00",
+null
+],
+"parking": "near",
+"gift": true,
+"src": "https://linnansalonki.fi/",
+"on": "2026-12-30"
+},
+"hoitola-lilium-turku-keskusta": {
+"walkIn": true,
+"gift": true,
+"src": "https://hoitolalilium.fi/",
+"on": "2026-12-30"
+},
+"kauneushuone-sirpa-jyrkkanen-turku-keskusta": {
+"gift": true,
+"src": "https://kosmetologiturku.fi/",
+"on": "2026-12-30"
+},
+"parturi-kampaamo-pop-in-turku-keskusta": {
+"noCash": true,
+"src": "https://www.popin.fi/",
+"on": "2026-12-30"
+},
+"kauniit-ja-ruskeat-turku-keskusta": {
+"hours": [
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-15:00",
+null
+],
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "https://kauniitjaruskeat.fi/",
+"on": "2026-12-30"
+},
+"avantgarde-hair-fashion-turku-keskusta": {
+"gift": true,
+"src": "https://www.avantgarde.fi/",
+"on": "2026-12-30"
+},
+"oona-hoo-turku-keskusta": {
+"gift": true,
+"src": "https://www.oonahoo.fi/",
+"on": "2026-12-30"
+},
+"groom-aura-turku-keskusta": {
+"pay": [
+"MobilePay"
+],
+"noCash": true,
+"gift": true,
+"src": "https://groom.fi/en/barbershops/barber-turku/",
+"on": "2026-12-30"
+},
+"bandido-parturi-turku-keskusta": {
+"hours": [
+"x",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"x"
+],
+"walkIn": true,
+"src": "https://bandidoparturi.fi/",
+"on": "2026-12-30"
+},
+"ydin-turku-turku-keskusta": {
+"gift": true,
+"src": "https://www.ydinturku.fi/",
+"on": "2026-12-30"
+},
+"tukkapaja-turku-turku-keskusta": {
+"gift": true,
+"src": "https://www.sarintukkapaja.fi/",
+"on": "2026-12-30"
+},
+"kampaamo-turku-turku-keskusta": {
+"hours": [
+null,
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+null,
+null
+],
+"gift": true,
+"src": "https://www.kampaamoturku.fi/",
+"on": "2026-12-30"
+},
+"salon-balance-turku-keskusta": {
+"gift": true,
+"src": "https://www.salonbalance.fi/",
+"on": "2026-12-30"
+},
+"kampaamo-rita-turku": {
+"hours": [
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-14:00",
+null
+],
+"gift": true,
+"src": "http://www.kampaamorita.fi/",
+"on": "2026-12-30"
+},
+"venecia-parturi-turku": {
+"walkIn": true,
+"src": "https://veneciaparturi.fi/",
+"on": "2026-12-30"
+},
+"parta-ja-palmikko-turku": {
+"hours": [
+null,
+"09:00-16:00",
+"09:00-16:00",
+"09:00-16:00",
+"09:00-16:00",
+null,
+null
+],
+"gift": true,
+"src": "https://www.partajapalmikko.fi/",
+"on": "2026-12-30"
+},
+"arte-turku": {
+"gift": true,
+"src": "http://www.artefashion.fi/",
+"on": "2026-12-30"
+},
+"m-room-turku": {
+"noCash": true,
+"gift": true,
+"src": "https://mroom.com/fi/parturit/turku-hameenkatu",
+"on": "2026-12-30"
+},
+"hairlekiini-turku": {
+"noCash": true,
+"gift": true,
+"src": "http://www.hairlekiini.fi/parturi-kampaamot/turku",
+"on": "2026-12-30"
+},
+"wellcut-parturi-turku": {
+"walkIn": true,
+"src": "https://www.wellcutparturi.fi/",
+"on": "2026-12-30"
+},
+"parturi-kampaamo-hiusportti-turku": {
+"parking": "free",
+"stepFree": true,
+"src": "http://www.hiusportti.fi",
+"on": "2026-12-30"
+},
+"salonki-sisustus-akkuna-turku": {
+"hours": [
+null,
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+"10:00-17:00",
+null,
+null
+],
+"src": "http://www.sisustusakkuna.fi/",
+"on": "2026-12-30"
+},
+"ekokampaamo-ekomama-turku": {
+"gift": true,
+"src": "http://www.ekomama.fi/",
+"on": "2026-12-30"
+},
+"rock-n-style-turku": {
+"hours": [
+"11:00-18:00",
+"11:00-18:00",
+"11:00-18:00",
+"11:00-18:00",
+"11:00-18:00",
+null,
+null
+],
+"gift": true,
+"src": "http://www.rocknstyle.fi/",
+"on": "2026-12-30"
+},
+"studio-hemmat-turku": {
+"hours": [
+"11:00-19:00",
+"11:00-19:00",
+"11:00-19:00",
+"11:00-19:00",
+"11:00-19:00",
+"12:00-17:00",
+null
+],
+"parking": "free",
+"gift": true,
+"langs": [
+"en",
+"fi"
+],
+"src": "https://studiohemmat.fi/ajanvaraus/",
+"on": "2026-12-30"
+},
+"bruk-hair-design-turku": {
+"gift": true,
+"src": "http://www.brukhair.fi/",
+"on": "2026-12-30"
+},
+"lempi-kauneushuone-turku": {
+"gift": true,
+"src": "http://www.lempikauneushuone.com/",
+"on": "2026-12-30"
+},
+"baasi-turku": {
+"gift": true,
+"src": "http://www.baasi.fi/",
+"on": "2026-12-30"
+},
+"huoltamo-a-oksanen-turku": {
+"gift": true,
+"src": "http://www.alisanhuoltamo.fi/",
+"on": "2026-12-30"
+},
+"hiusfirma-turku": {
+"gift": true,
+"src": "http://www.hiusfirma.fi/",
+"on": "2026-12-30"
+},
+"hoitola-kaunotar-kulkuri-turku": {
+"gift": true,
+"src": "http://www.hoitolakaunotarjakulkuri.fi/",
+"on": "2026-12-30"
+},
+"shania-kauneushoitola-turku": {
+"gift": true,
+"src": "http://www.shania.fi/",
+"on": "2026-12-30"
+},
+"kauneuspiste-catrin-turku": {
+"gift": true,
+"src": "http://www.catrin.fi/",
+"on": "2026-12-30"
+},
+"angkor-day-spa-turku": {
+"parking": "near",
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "http://www.kauneushoitoladayspa.fi",
+"on": "2026-12-30"
+},
+"hoitola-jaanaika-turku": {
+"pay": [
+"MobilePay"
+],
+"src": "http://www.jaanaika.com/",
+"on": "2026-12-30"
+},
+"es-harmonie-turku": {
+"pay": [
+"ePassi"
+],
+"gift": true,
+"src": "https://kauneuspisteesh.webnode.fi/",
+"on": "2026-12-30"
+},
+"zaxo-parturi-kampaamo-turku": {
+"hours": [
+"10:00-19:00",
+"10:00-19:00",
+"x",
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"x"
+],
+"src": "https://zaxo.fi/",
+"on": "2026-12-30"
+},
+"kehonhuolto-karelia-turku": {
+"gift": true,
+"src": "http://www.kehonhuoltokarelia.fi/",
+"on": "2026-12-30"
+},
+"hiusstudio-fixie-oy-turku": {
+"parking": "near",
+"langs": [
+"en"
+],
+"src": "http://www.hiusstudiofixie.fi/",
+"on": "2026-12-30"
+},
+"parturi-stailaamo-turku": {
+"gift": true,
+"src": "http://www.parturistailaamo.fi/",
+"on": "2026-12-30"
+},
+"hierontastudio-jan-erik-turku": {
+"gift": true,
+"src": "http://www.hierontastudiojan-erik.fi/",
+"on": "2026-12-30"
+},
+"musculus-maaritus-turku": {
+"parking": "near",
+"pay": [
+"ePassi",
+"Edenred",
+"MobilePay"
+],
+"gift": true,
+"src": "https://www.musculusmaaritus.fi/ajanvaraus/",
+"on": "2026-12-30"
+},
+"hius-ja-kauneushuone-mariina-turku": {
+"gift": true,
+"src": "http://www.kauneushuonemariina.com/",
+"on": "2026-12-30"
+},
+"vieno-brows-beauty-turku": {
+"pay": [
+"MobilePay"
+],
+"gift": true,
+"src": "http://vienoturku.fi/",
+"on": "2026-12-30"
+},
+"saga-wellness-turku": {
+"gift": true,
+"src": "http://www.sagawellness.fi/",
+"on": "2026-12-30"
+},
+"fanny-p-turku": {
+"parking": "free",
+"src": "http://www.fannyp.fi/",
+"on": "2026-12-30"
+},
+"eenafit-turku": {
+"parking": "free",
+"src": "http://www.eena.fi/",
+"on": "2026-12-30"
+},
+"bellahelena-oulu-keskusta": {
+"parking": "free",
+"gift": true,
+"src": "https://bellahelena.fi/",
+"on": "2026-12-30"
+},
+"uusi-kirsikka-oulu-keskusta": {
+"gift": true,
+"src": "https://www.uusikirsikka.fi/",
+"on": "2026-12-30"
+},
+"feelingit-oulu-keskusta": {
+"gift": true,
+"src": "https://feelingit.fi/",
+"on": "2026-12-30"
+},
+"kauneussalonki-oulu-keskusta": {
+"hours": [
+"10:00-18:00",
+"10:00-20:00",
+"10:00-20:00",
+"10:00-20:00",
+"10:00-18:00",
+"10:00-15:00",
+null
+],
+"gift": true,
+"src": "https://kauneussalonkioulu.fi/",
+"on": "2026-12-30"
+},
+"beauty-atelje-oulu-keskusta": {
+"gift": true,
+"src": "https://www.beautyatelje.fi/",
+"on": "2026-12-30"
+},
+"blue-lagoon-oulu-keskusta": {
+"gift": true,
+"src": "https://bluelagoon.fi/liikkeet/oulu/",
+"on": "2026-12-30"
+},
+"kidea-haukipudas": {
+"hours": [
+"16:00-18:00",
+"16:00-18:00",
+"16:00-18:00",
+"16:00-18:00",
+"14:00-16:00",
+"12:00-14:00",
+null
+],
+"gift": true,
+"src": "https://kauneushoitolakidea.fi/",
+"on": "2026-12-30"
+},
+"oulun-torni-oulu-keskusta": {
+"walkIn": true,
+"pay": [
+"ePassi"
+],
+"gift": true,
+"src": "https://ouluntorni.fi/",
+"on": "2026-12-30"
+},
+"beauty-spot-oulu-keskusta": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+null,
+null
+],
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "https://www.beautyspot.fi/",
+"on": "2026-12-30"
+},
+"studio-uleaborg-oulu-keskusta": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+null,
+null
+],
+"gift": true,
+"src": "https://studiouleaborg.fi/",
+"on": "2026-12-30"
+},
+"kauneushoitola-eloisa-haukipudas": {
+"gift": true,
+"src": "https://kauneushoitolaeloisa.fi/",
+"on": "2026-12-30"
+},
+"rela-hierojat-oulu-keskusta": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"noCash": true,
+"gift": true,
+"src": "https://www.relahierojat.fi/hieronta/oulu/hieronta-oulu-rotuaari/",
+"on": "2026-12-30"
+},
+"salon-sara-oulu-keskusta": {
+"hours": [
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-18:00",
+"09:00-15:00",
+null
+],
+"gift": true,
+"src": "https://www.salonsara.net/",
+"on": "2026-12-30"
+},
+"hyvinvointi-visio-oulu-keskusta": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "https://hyvinvointivisio.fi/",
+"on": "2026-12-30"
+},
+"kivut-on-oulu-keskusta": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"noCash": true,
+"gift": true,
+"src": "https://kivut-on.fi/",
+"on": "2026-12-30"
+},
+"easymove-kirkkotie-haukipudas": {
+"pay": [
+"Edenred"
+],
+"gift": true,
+"src": "https://easymove.fi/kuntoutus/kuntoutuspalvelut-haukipudas",
+"on": "2026-12-30"
+},
+"easymove-jokelantie-haukipudas": {
+"pay": [
+"Edenred"
+],
+"gift": true,
+"src": "https://easymove.fi/kuntoutus/kuntoutuspalvelut-haukipudas",
+"on": "2026-12-30"
+},
+"hyvinvointi-avaava-haukipudas": {
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "https://hyvinvointiavaava.fi/",
+"on": "2026-12-30"
+},
+"kauneushoitola-phuong-oulu-keskusta": {
+"gift": true,
+"src": "https://www.kauneushoitolaphuong.fi/",
+"on": "2026-12-30"
+},
+"ihanainen-oulu-keskusta": {
+"hours": [
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"10:00-19:00",
+"10:00-16:00",
+null
+],
+"gift": true,
+"src": "https://www.kauneushoitolaihanainen.com/",
+"on": "2026-12-30"
+},
+"salon-laser-oulu-keskusta": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-14:00",
+null
+],
+"walkIn": true,
+"gift": true,
+"src": "https://www.salonlaser.fi/",
+"on": "2026-12-30"
+},
+"goalas-oulu-keskusta": {
+"gift": true,
+"src": "https://goalas.fi/",
+"on": "2026-12-30"
+},
+"city-barbershop-oulu-keskusta": {
+"hours": [
+"09:00-18:30",
+"09:00-18:30",
+"09:00-18:30",
+"09:00-18:30",
+"09:00-18:30",
+"10:00-17:00",
+null
+],
+"walkIn": true,
+"src": "https://citybarbershop.fi/",
+"on": "2026-12-30"
+},
+"nova-barbershop-oulu-keskusta": {
+"hours": [
+"09:00-20:00",
+"09:00-20:00",
+"09:00-20:00",
+"09:00-20:00",
+"09:00-20:00",
+"09:00-18:00",
+"10:00-18:00"
+],
+"walkIn": true,
+"src": "https://novabarbershopoulu.fi/",
+"on": "2026-12-30"
+},
+"aleksanteri-barbershop-oulu-keskusta": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"x"
+],
+"walkIn": true,
+"src": "https://www.aleksanteribarbershop.com/",
+"on": "2026-12-30"
+},
+"oulun-parturi-oulu-keskusta": {
+"hours": [
+"09:00-21:00",
+"09:00-21:00",
+"09:00-21:00",
+"09:00-21:00",
+"09:00-21:00",
+"09:00-19:30",
+"11:00-18:00"
+],
+"walkIn": true,
+"src": "https://www.oulun-parturi.fi/",
+"on": "2026-12-30"
+},
+"joro-jukka-oulu-keskusta": {
+"parking": "near",
+"gift": true,
+"src": "https://www.joro-jukka.fi/",
+"on": "2026-12-30"
+},
+"hiusstudio-syke-oulu": {
+"gift": true,
+"src": "http://www.hiusstudiosyke.fi/",
+"on": "2026-12-30"
+},
+"vihrea-huone-oulu": {
+"gift": true,
+"src": "https://www.vihreahuone.fi/",
+"on": "2026-12-30"
+},
+"hiusstudio-eleven-oy-oulu": {
+"hours": [
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+null,
+null
+],
+"src": "http://www.hiusstudioeleven.fi/",
+"on": "2026-12-30"
+},
+"hius-ja-hyvinvointistudio-salve-oulu": {
+"hours": [
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+null,
+null
+],
+"pay": [
+"ePassi",
+"Smartum",
+"Edenred"
+],
+"src": "https://www.hiusstudiosalve.fi/",
+"on": "2026-12-30"
+},
+"unique-kauneus-oulu": {
+"hours": [
+"08:30-17:00",
+"08:30-17:00",
+"08:30-17:00",
+"08:30-17:00",
+"08:30-17:00",
+null,
+null
+],
+"parking": "free",
+"gift": true,
+"src": "http://www.uniquekauneus.fi/",
+"on": "2026-12-30"
+},
+"citysalonki-oulu": {
+"gift": true,
+"src": "http://www.citysalonki.com/",
+"on": "2026-12-30"
+},
+"merikosken-parturi-kampaamo-oulu": {
+"hours": [
+"08:00-20:00",
+"08:00-20:00",
+"08:00-20:00",
+"08:00-20:00",
+"08:00-16:00",
+null,
+null
+],
+"src": "http://www.merikoskenparturikampaamo.fi/",
+"on": "2026-12-30"
+},
+"hair-fancy-parturi-kampaamo-oulu": {
+"hours": [
+"x",
+"09:00-17:30",
+"09:00-17:30",
+"09:00-17:30",
+"09:00-17:30",
+"x",
+"x"
+],
+"src": "http://www.hairfancy.fi/",
+"on": "2026-12-30"
+},
+"hakamaa-oulu": {
+"gift": true,
+"src": "http://www.hakamaa1924.fi/",
+"on": "2026-12-30"
+},
+"hair-by-jatta-oulunsalo-oulu": {
+"parking": "free",
+"gift": true,
+"src": "https://hairbyjatta.com/",
+"on": "2026-12-30"
+},
+"ls-style-oulu": {
+"hours": [
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+"09:00-17:00",
+null,
+null
+],
+"gift": true,
+"src": "http://www.ls-style.fi/",
+"on": "2026-12-30"
+},
+"kauneus-ja-hyvinvointipalvelut-vanilliini-oulu": {
+"gift": true,
+"src": "http://www.vanilliini.fi/",
+"on": "2026-12-30"
+},
+"kauneudella-oulu": {
+"gift": true,
+"src": "http://www.kauneudella.fi/",
+"on": "2026-12-30"
+},
+"hierontahuone-oulu": {
+"pay": [
+"ePassi",
+"Edenred"
+],
+"gift": true,
+"src": "http://hierontahuoneoulu.fi/",
+"on": "2026-12-30"
+},
+"hyvinvointipalvelu-pihlajankukka-oulu": {
+"gift": true,
+"src": "https://www.hoitolapihlajankukka.fi/",
+"on": "2026-12-30"
+},
+"hierontapalvelut-kirkas-oulu": {
+"hours": [
+"08:30-16:00",
+"08:30-16:00",
+"08:30-16:00",
+"08:30-16:00",
+"08:30-16:00",
+null,
+null
+],
+"src": "https://www.hierontapalvelutkirkasplus.com/",
+"on": "2026-12-30"
+},
+"ilolla-kauneus-ja-hyvinvointi-oulu": {
+"noCash": true,
+"gift": true,
+"src": "http://Ilolla.fi/",
+"on": "2026-12-30"
+},
+"parturi-torni-parturi-oulu": {
+"walkIn": true,
+"pay": [
+"ePassi"
+],
+"gift": true,
+"src": "http://www.torniparturi.fi",
+"on": "2026-12-30"
+},
+"hair-by-minako-oulu": {
+"hours": [
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+"10:00-18:00",
+null,
+null
+],
+"gift": true,
+"src": "http://minako.fi/",
+"on": "2026-12-30"
+},
+"kauneus-ja-hyvinvointipalvelut-stylemaker-oulu": {
+"gift": true,
+"src": "http://www.stylemaker.fi/",
+"on": "2026-12-30"
+},
+"ammattihieroja-lantto-oulu": {
+"parking": "free",
+"pay": [
+"Smartum",
+"Edenred"
+],
+"gift": true,
+"src": "https://www.ammattihierojalantto.fi/etusivu",
+"on": "2026-12-30"
+}
+}

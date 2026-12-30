@@ -39,7 +39,7 @@ async function listingEventOk(event: string) {
   // A store with imported goods in Vietnam: "out:import-<id>".
   const imported = /^(?:out|gmaps|tel|video):(import-[a-z0-9-]{2,100})$/.exec(event);
   if (imported && (await isImportId(imported[1], "import-"))) return true;
-  const m = /^(out|claim|book|map|gmaps|profile|newtab|zalo|wa|fb|fbshow|tt|ig|tab|closed|view|tel):([a-z0-9-]{2,80})$/.exec(event);
+  const m = /^(out|claim|book|map|gmaps|profile|newtab|zalo|wa|fb|fbshow|tt|ig|tab|closed|view|tel|msg|remind):([a-z0-9-]{2,80})$/.exec(event);
   if (!m) return false;
   if (m[1] === "map" && DIRECTORY_PAGES.has(m[2])) return true; // a directory page's map
   if (m[1] === "map" && m[2].startsWith("home-") && m[2].slice(5) in MARKETS) return true; // the home page map

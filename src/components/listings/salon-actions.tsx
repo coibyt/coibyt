@@ -14,7 +14,7 @@ const BUTTON =
 const OFF = "border-white/25 bg-white/5 text-white hover:bg-white/15";
 const ON = "border-[#e8d3a6]/70 bg-[#e8d3a6]/15 text-[#e8d3a6]";
 
-export function SalonActions({ id, name, address, path, lang }: { id: string; name: string; address: string; path: string; lang: string }) {
+export function SalonActions({ id, name, address, path, lang, prices }: { id: string; name: string; address: string; path: string; lang: string; prices: Record<string, number> }) {
   const t = savedStrings(lang);
   const liked = useLikedSalons().includes(id);
   const saved = useSavedSalons().some((x) => x.id === id);
@@ -85,7 +85,7 @@ export function SalonActions({ id, name, address, path, lang }: { id: string; na
           {copied ? <Check className="h-[18px] w-[18px]" aria-hidden /> : <Share2 className="h-[18px] w-[18px]" aria-hidden />}
           <span aria-live="polite">{copied ? t.copied : t.share}</span>
         </button>
-        <button type="button" onClick={() => setSaved({ id, name, address, path }, !saved)} aria-pressed={saved} className={`${BUTTON} ${saved ? ON : OFF}`}>
+        <button type="button" onClick={() => setSaved({ id, name, address, path, prices }, !saved)} aria-pressed={saved} className={`${BUTTON} ${saved ? ON : OFF}`}>
           <Bookmark className={`h-[18px] w-[18px] ${saved ? "fill-current" : ""}`} aria-hidden />
           {saved ? t.saved : t.save}
         </button>

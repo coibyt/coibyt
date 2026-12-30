@@ -25,6 +25,7 @@ import { listingIntro } from "@/lib/listings/intro";
 import { relatedGuides } from "@/lib/listings/guides";
 import { cityPrices, priceLinkLabel, pricePath } from "@/lib/listings/prices";
 import {
+  countryOf,
   fullPrices,
   FROM_LABEL,
   LISTING_STRINGS,
@@ -236,8 +237,8 @@ const FB_NONE = new Set<string>(facebookEmbeds.none);
 function OtherSalonCard({ l, m, service, lang, rating, claimed }: { l: Listing; m: Market; service: string; lang: Lang; rating?: Rating; claimed: boolean }) {
   const t = LISTING_STRINGS[lang];
   const profile = `${lang === "vi" ? "" : `/${lang}`}${profilePath(m, l.id)}`;
-  // Price lists in Japan are long: the card has the first lines, the salon's page has them all.
-  const prices = l.prices.filter((x) => x.service === service).slice(0, m.currency === "JPY" ? 5 : undefined);
+  // Price lists in Japan and Finland are long: the card has the first lines, the salon's page has them all.
+  const prices = l.prices.filter((x) => x.service === service).slice(0, m.currency === "JPY" || countryOf(m) === "FI" ? 5 : undefined);
   const platform = l.bookingPlatform ? PLATFORM_NAME[l.bookingPlatform] : null;
   return (
     <li className="rounded-2xl border border-ink-100 bg-white p-5 shadow-sm">

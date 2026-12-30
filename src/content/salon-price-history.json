@@ -1,0 +1,429 @@
+{
+"studio-nordic-sense-jyvaskyla": [
+{
+"service": "hieronta",
+"label": "Kuumakivihieronta 60 min",
+"was": 70,
+"now": 75,
+"on": "2026-12-30"
+}
+],
+"scandinavian-beauty-rovaniemi": [
+{
+"service": "meikkaus",
+"label": "Päivämeikki",
+"was": 49,
+"now": 53,
+"on": "2026-12-30"
+}
+],
+"kampaamo-iloa-joensuu": [
+{
+"service": "kampaamo",
+"label": "Mallinmuutosleikkaus",
+"was": 75,
+"now": 80,
+"on": "2026-12-30"
+},
+{
+"service": "kampaamo",
+"label": "Kampaamoleikkaus",
+"was": 65,
+"now": 68,
+"on": "2026-12-30"
+},
+{
+"service": "parturi",
+"label": "Parturileikkaus / mallinmuutosleikkaus",
+"was": 45,
+"now": 47,
+"on": "2026-12-30"
+},
+{
+"service": "parturi",
+"label": "Parturileikkaus",
+"was": 35,
+"now": 37,
+"on": "2026-12-30"
+}
+],
+"janinas-beauty-kouvola": [
+{
+"service": "kasvohoidot",
+"label": "Peruskasvohoito",
+"was": 67,
+"now": 80,
+"on": "2026-12-30"
+},
+{
+"service": "kasvohoidot",
+"label": "Kasvohoito mekaanisella ihonpuhdistuksella",
+"was": 79,
+"now": 90,
+"on": "2026-12-30"
+},
+{
+"service": "ripsienpidennykset",
+"label": "Klassiset ripsienpidennykset",
+"was": 105,
+"now": 107,
+"on": "2026-12-30"
+},
+{
+"service": "ripsienpidennykset",
+"label": "Volyymiripsienpidennykset",
+"was": 125,
+"now": 127,
+"on": "2026-12-30"
+},
+{
+"service": "geelikynnet",
+"label": "Kestolakkaus uudet",
+"was": 57,
+"now": 60,
+"on": "2026-12-30"
+},
+{
+"service": "geelikynnet",
+"label": "Luonnonkynnen geelaus uudet",
+"was": 65,
+"now": 69,
+"on": "2026-12-30"
+},
+{
+"service": "hieronta",
+"label": "Klassinen hieronta 30 min",
+"was": 45,
+"now": 47,
+"on": "2026-12-30"
+},
+{
+"service": "hieronta",
+"label": "Klassinen hieronta 45 min",
+"was": 55,
+"now": 57,
+"on": "2026-12-30"
+}
+],
+"natalia-piispa-salo": [
+{
+"service": "meikkaus",
+"label": "Juhlameikki",
+"was": 65,
+"now": 70,
+"on": "2026-12-30"
+},
+{
+"service": "meikkaus",
+"label": "Morsiusmeikki, sis. koemeikin",
+"was": 110,
+"now": 115,
+"on": "2026-12-30"
+}
+],
+"parturi-kampaamo-mobin-mikkeli": [
+{
+"service": "kampaamo",
+"label": "Hiustenleikkaus",
+"was": 45,
+"now": 35,
+"on": "2026-12-30"
+}
+],
+"saletti-kerava": [
+{
+"service": "kampaamo",
+"label": "Muotoon leikkaus",
+"was": 39,
+"now": 41,
+"on": "2026-12-30"
+},
+{
+"service": "kampaamo",
+"label": "Mallinmuutosleikkaus",
+"was": 49,
+"now": 51,
+"on": "2026-12-30"
+},
+{
+"service": "parturi",
+"label": "Parturointi",
+"was": 34,
+"now": 36,
+"on": "2026-12-30"
+},
+{
+"service": "parturi",
+"label": "Koneleikkaus",
+"was": 18,
+"now": 20,
+"on": "2026-12-30"
+},
+{
+"service": "meikkaus",
+"label": "Arkimeikki",
+"was": 42,
+"now": 45,
+"on": "2026-12-30"
+},
+{
+"service": "meikkaus",
+"label": "Juhla-/iltameikki",
+"was": 52,
+"now": 55,
+"on": "2026-12-30"
+}
+],
+"kampaamo-pilke-tuusula": [
+{
+"service": "kampaamo",
+"label": "Kampaamoleikkaus",
+"was": 60,
+"now": 65,
+"on": "2026-12-30"
+},
+{
+"service": "parturi",
+"label": "Parturileikkaus",
+"was": 49,
+"now": 52,
+"on": "2026-12-30"
+},
+{
+"service": "parturi",
+"label": "Koneella ajo",
+"was": 29,
+"now": 32,
+"on": "2026-12-30"
+}
+],
+"kampaamo-love-nurmijarvi": [
+{
+"service": "kampaamo",
+"label": "Kampaamo, mallin ylläpitoleikkaus",
+"was": 49,
+"now": 50,
+"on": "2026-12-30"
+},
+{
+"service": "parturi",
+"label": "Parturileikkaus",
+"was": 36,
+"now": 40,
+"on": "2026-12-30"
+}
+],
+"rajamaen-hiuskeidas-nurmijarvi": [
+{
+"service": "meikkaus",
+"label": "Näyttävämpi ehostus",
+"was": 60,
+"now": 65,
+"on": "2026-12-30"
+}
+],
+"kauneusstudio-jewels-ylojarvi": [
+{
+"service": "parturi",
+"label": "Parturileikkaus",
+"was": 32,
+"now": 35,
+"on": "2026-12-30"
+},
+{
+"service": "meikkaus",
+"label": "Päivämeikki",
+"was": 60,
+"now": 65,
+"on": "2026-12-30"
+},
+{
+"service": "meikkaus",
+"label": "Juhlameikki",
+"was": 80,
+"now": 90,
+"on": "2026-12-30"
+}
+],
+"adamantas-raisio": [
+{
+"service": "kasvohoidot",
+"label": "Kosteuttava kasvohoito + parafiinihaude käsille",
+"was": 79,
+"now": 89,
+"on": "2026-12-30"
+}
+],
+"he-fysio-kamppi": [
+{
+"service": "hieronta",
+"label": "Hieronta 45 min",
+"was": 52,
+"now": 51,
+"on": "2026-12-30"
+},
+{
+"service": "hieronta",
+"label": "Hieronta 60 min",
+"was": 64,
+"now": 63,
+"on": "2026-12-30"
+},
+{
+"service": "hieronta",
+"label": "Hieronta 90 min",
+"was": 88,
+"now": 87,
+"on": "2026-12-30"
+}
+],
+"he-fysio-kallio-hakaniemi": [
+{
+"service": "hieronta",
+"label": "Hieronta 45 min",
+"was": 52,
+"now": 51,
+"on": "2026-12-30"
+},
+{
+"service": "hieronta",
+"label": "Hieronta 60 min",
+"was": 64,
+"now": 63,
+"on": "2026-12-30"
+},
+{
+"service": "hieronta",
+"label": "Hieronta 90 min",
+"was": 88,
+"now": 87,
+"on": "2026-12-30"
+}
+],
+"hiuskulma-helsinki": [
+{
+"service": "kampaamo",
+"label": "Hiusten leikkaus (lyhyt hius)",
+"was": 37,
+"now": 39,
+"on": "2026-12-30"
+}
+],
+"blackout-helsinki": [
+{
+"service": "kampaamo",
+"label": "Mallinmuutos tai ylikasvanut malli",
+"was": 117,
+"now": 123,
+"on": "2026-12-30"
+}
+],
+"parturi-kampaamo-anne-mira-leppavaara": [
+{
+"service": "kampaamo",
+"label": "Kampaamoleikkaus",
+"was": 40,
+"now": 42,
+"on": "2026-12-30"
+},
+{
+"service": "kampaamo",
+"label": "Väri ja leikkaus (lyhyet)",
+"was": 130,
+"now": 135,
+"on": "2026-12-30"
+},
+{
+"service": "kampaamo",
+"label": "Raidat ja leikkaus lyhyet hiukset",
+"was": 135,
+"now": 140,
+"on": "2026-12-30"
+},
+{
+"service": "parturi",
+"label": "Parturileikkaus",
+"was": 33,
+"now": 35,
+"on": "2026-12-30"
+},
+{
+"service": "parturi",
+"label": "Koneajo",
+"was": 20,
+"now": 21,
+"on": "2026-12-30"
+}
+],
+"corallia-tikkurila": [
+{
+"service": "kasvohoidot",
+"label": "Kasvohoito Täydellinen",
+"was": 95,
+"now": 99,
+"on": "2026-12-30"
+},
+{
+"service": "kasvohoidot",
+"label": "Virkistyshoito kasvoille",
+"was": 75,
+"now": 79,
+"on": "2026-12-30"
+}
+],
+"kauneus-ja-hyvinvointikeskus-tampere": [
+{
+"service": "kasvohoidot",
+"label": "Kasvohoito 60min",
+"was": 65,
+"now": 70,
+"on": "2026-12-30"
+},
+{
+"service": "kasvohoidot",
+"label": "Gua sha- kasvohoito 60min",
+"was": 65,
+"now": 70,
+"on": "2026-12-30"
+}
+],
+"lumova-tampere": [
+{
+"service": "kasvohoidot",
+"label": "Nuoren ihon kasvohoito •",
+"was": 47,
+"now": 49,
+"on": "2026-12-30"
+},
+{
+"service": "kasvohoidot",
+"label": "Puhdistava kasvohoito •",
+"was": 47,
+"now": 49,
+"on": "2026-12-30"
+},
+{
+"service": "kasvohoidot",
+"label": "Kosteuttava kasvohoito •",
+"was": 47,
+"now": 49,
+"on": "2026-12-30"
+}
+],
+"p-m-corner-turku": [
+{
+"service": "kampaamo",
+"label": "Kampaamoleikkaus 60min",
+"was": 55,
+"now": 57,
+"on": "2026-12-30"
+},
+{
+"service": "kampaamo",
+"label": "Mallinmuutos leikkaus 75min",
+"was": 70,
+"now": 67,
+"on": "2026-12-30"
+}
+]
+}

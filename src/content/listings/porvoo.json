@@ -74,6 +74,83 @@
         "label": "Parturileikkaus",
         "amount": 45,
         "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Pitkien hiusten tasausleikkaus",
+        "amount": 45,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 72,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri ja leikkaus(extra lyhyt)",
+        "amount": 115,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri ja leikkaus (lyhyet)",
+        "amount": 139,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri ja leikkaus (puolipitkä)",
+        "amount": 152,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri ja leikkaus (pitkät)",
+        "amount": 163,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parran muotoilu",
+        "amount": 19,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parta",
+        "amount": 30,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parran ja viiksien muotoilu",
+        "amount": 42,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "parturi",
+        "label": "Tukka ja Parta",
+        "amount": 67,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "parturi",
+        "label": "Koneajo",
+        "amount": 10,
+        "from": false,
+        "extra": true
       }
     ],
     "priceSourceUrl": "https://www.hiusstudiomansku.fi/palvelut",
@@ -82,7 +159,7 @@
       "https://www.hiusstudiomansku.fi/palvelut",
       "https://www.instagram.com/hiusstudio.mansku/"
     ],
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-30",
     "facebook": "https://www.facebook.com/hiusstudiomansku",
     "lat": 60.391156,
     "lng": 25.664837,
@@ -342,6 +419,97 @@
         "label": "Kevyt pohja oman kynnet geelilla ja geelilakkaus päälle",
         "amount": 43,
         "from": false
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsien värjäys",
+        "amount": 20,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsien ja kulmien värjäys sekä kulmien muotoilu",
+        "amount": 28,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsihuolto volyymipidennyksille",
+        "amount": 73,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsien kestotaivutus",
+        "amount": 48,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsihuolto klassisille pidennyksille",
+        "amount": 58,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "ripsienpidennykset",
+        "label": "Ripsien kestotaivutus ja värjäys",
+        "amount": 48,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet poisto",
+        "amount": 33,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet: Uudet",
+        "amount": 68,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Vahvistus: Huolto Geelilakkaus",
+        "amount": 48,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Uudet Vahvistus geelilakkaus",
+        "amount": 43,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Rakennekynnet: Huolto",
+        "amount": 58,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelilakkaus poisto",
+        "amount": 30,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Perusmanikyyri",
+        "amount": 33,
+        "from": false,
+        "extra": true
       }
     ],
     "priceSourceUrl": "https://happynailsporvoo.fi/",
@@ -456,6 +624,118 @@
         "label": "Häämeikki (sis. koemeikin)",
         "amount": 195,
         "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Hoito tai syväpuhdistus työn yhteydessä",
+        "amount": 35,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Täydellinen ihonpuhdistus",
+        "amount": 92,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Perusihonpuhdistus",
+        "amount": 73,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ultra ihonpuhdistus",
+        "amount": 73,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Timanttikuorinta",
+        "amount": 69,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kosteuttava kasvohoito",
+        "amount": 78,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Retinol-kuorinta",
+        "amount": 74,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 10,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiusten syväpuhdistus",
+        "amount": 70,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Juhlakampaus",
+        "amount": 105,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hääkampaus",
+        "amount": 150,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Pesu ja föönaus",
+        "amount": 50,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kiharakampaus",
+        "amount": 70,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "parturi",
+        "label": "Pääliosa + parturileikkaus",
+        "amount": 125,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Päivämeikki",
+        "amount": 75,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "meikkaus",
+        "label": "Häämeikki",
+        "amount": 195,
+        "from": false,
+        "extra": true
       }
     ],
     "priceSourceUrl": "https://www.chtporvoo.fi/hinnasto/",
@@ -483,12 +763,108 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358 40 809 9616",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Kampaamoleikkaus",
+        "amount": 39.5,
+        "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaus lyhyet hiukset",
+        "amount": 28,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaus keskipitkät hiukset",
+        "amount": 48.5,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaus pitkät hiukset",
+        "amount": 55.5,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Morsiuskampaus",
+        "amount": 155.5,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyviväri ja raidat ja leikkaus",
+        "amount": 105.5,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyviväripaketti (max. 3 cm)",
+        "amount": 114.5,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Moniväri tai raidat (lyhyet)",
+        "amount": 112.5,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus 30min",
+        "amount": 35,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Parturileikkaus 45min",
+        "amount": 40,
+        "from": false
+      },
+      {
+        "service": "parturi",
+        "label": "Koneajo",
+        "amount": 20,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "parturi",
+        "label": "Miesten hiuksen väri",
+        "amount": 53,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parta",
+        "amount": 24,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parta ja viikset",
+        "amount": 28,
+        "from": false,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://maiste.org/palvelut",
     "sourceUrls": [
       "https://www.maiste.fi"
     ],
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-30",
     "lat": 60.391429,
     "lng": 25.670723,
     "embed": false
@@ -524,6 +900,48 @@
         "label": "Parturileikkaus",
         "amount": 34,
         "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Pesu ja leikkaus",
+        "amount": 51,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiuspohjan tehohoito leikkauksen yhteydessä",
+        "amount": 20,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiuspohjan turvehoito",
+        "amount": 50,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Tyviväri",
+        "amount": 109,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Perusvärjäys",
+        "amount": 109,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Väri ja raidat",
+        "amount": 120,
+        "from": false,
+        "extra": true
       }
     ],
     "priceSourceUrl": "https://www.salongrandstyle.fi/palvelut-ja-hinnasto",
@@ -707,6 +1125,69 @@
         "label": "Häämeikki (sis. koemeikki)",
         "amount": 130,
         "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Unna Nordic Vartalohieronta 60min",
+        "amount": 73,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Unna Nordic Vartalohieronta 75min",
+        "amount": 87,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Unna Nordic Vartalohieronta 45min",
+        "amount": 55,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Unna Nordic Kasvohoito 60min",
+        "amount": 85,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Unna Nordic Kasvohoito 75min",
+        "amount": 100,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Unna Nordic Kasvohoito 90min",
+        "amount": 120,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Glykolihappohoito 45min",
+        "amount": 95,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Maitohappohoito 45min",
+        "amount": 95,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Brow Lift Kulmien laminointi",
+        "amount": 60,
+        "from": false,
+        "extra": true
       }
     ],
     "priceSourceUrl": "https://www.hoitohuonebellis.fi/palvelut-hinnasto/",
@@ -768,15 +1249,71 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+35819610229",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Glossing ja leikkaus S-XL",
+        "amount": 87,
+        "from": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Värjäys ja leikkaus S-XL",
+        "amount": 130,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Monivärjäys ja leikkaus S-XL",
+        "amount": 150,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Raidoitus, sävy, suojaplex ja leikkaus",
+        "amount": 165,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Permanentti ja leikkaus",
+        "amount": 125,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Sävy permanentin yhteydessä",
+        "amount": 30,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiusten/hiuspohjan erikoishoidot",
+        "amount": 50,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiusten pesu- ja kuivaus",
+        "amount": 25,
+        "from": true,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.jazzup.fi/hiukset/",
     "sourceUrls": [
       "https://www.jazzup.fi/",
       "https://www.jazzup.fi/yhteystiedot/",
       "https://www.jazzup.fi/palvelut/",
       "https://www.instagram.com/jazzup_porvoo/"
     ],
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-30",
     "lat": 60.394657,
     "lng": 25.666147,
     "facebook": "https://www.facebook.com/104520589704209",
@@ -794,13 +1331,56 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "+358405227522",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Parturihinta",
+        "amount": 50,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "parturi",
+        "label": "Otsis/koneajo",
+        "amount": 20,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "parturi",
+        "label": "Tyviraidat",
+        "amount": 205,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "parturi",
+        "label": "Pesu ja föönaus",
+        "amount": 50,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "parturi",
+        "label": "Bile/kiharakampaus",
+        "amount": 70,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "parturi",
+        "label": "Juhlakampaus",
+        "amount": 100,
+        "from": false,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://hiusstudiopiste.fi/",
     "sourceUrls": [
       "https://hiusstudiopiste.fi/",
       "https://www.instagram.com/hiusstudiopiste/"
     ],
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-30",
     "lat": 60.38773,
     "lng": 25.656546,
     "facebook": "https://www.facebook.com/1162272103877151",
@@ -824,6 +1404,13 @@
         "label": "KAMPAAMOLEIKKAUS 60MIN",
         "amount": 52,
         "from": false
+      },
+      {
+        "service": "kampaamo",
+        "label": "Parturileikkaus",
+        "amount": 35,
+        "from": false,
+        "extra": true
       }
     ],
     "priceSourceUrl": "https://www.ekofia.fi/hinnasto/",
@@ -833,7 +1420,7 @@
       "https://www.ekofia.fi/hinnasto/",
       "https://www.instagram.com/ekofiablom/"
     ],
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-30",
     "lat": 60.408577,
     "lng": 25.667103,
     "facebook": "https://www.facebook.com/111274660676107",
@@ -869,6 +1456,41 @@
         "label": "Yonka optimizer erikoiskasvohoito",
         "amount": 135,
         "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Mikroneulaus",
+        "amount": 160,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Ultraäänipuhdistus",
+        "amount": 99,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Massada individual kasvohoito",
+        "amount": 139,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Pikakasvohoito",
+        "amount": 55,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Yin your Skin guasha kasvohoito",
+        "amount": 159,
+        "from": false,
+        "extra": true
       }
     ],
     "priceSourceUrl": "https://porvoonsoma.fi/palvelut/",
@@ -878,7 +1500,7 @@
       "https://porvoonsoma.fi/palvelut/",
       "https://www.instagram.com/porvoonsoma53/"
     ],
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-30",
     "lat": 60.393967,
     "lng": 25.658998,
     "facebook": "https://www.facebook.com/366064843940221",
@@ -944,13 +1566,70 @@
     "bookingUrl": "https://booksalon.fi/atelje-olo",
     "bookingPlatform": "booksalon",
     "phone": "+358400575454",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "kampaamo",
+        "label": "Parturi",
+        "amount": 55,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Koneleikkaus",
+        "amount": 35,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Otsahiusten leikkaus",
+        "amount": 25,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Sävy permanentin yhteydessä",
+        "amount": 47,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Kampaus",
+        "amount": 55,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hoito + föönaus",
+        "amount": 94,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiuspohjan erikoishoito leikkauksen yhteydessä",
+        "amount": 45,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kampaamo",
+        "label": "Hiuspohjan erikoishoito ja föönaus",
+        "amount": 75,
+        "from": false,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://www.ateljeolo.fi/",
     "sourceUrls": [
       "https://www.ateljeolo.fi/",
       "https://www.instagram.com/ateljeolo/"
     ],
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-30",
     "lat": 60.390579,
     "lng": 25.653227,
     "facebook": "https://www.facebook.com/297682503684086",
@@ -1118,6 +1797,48 @@
         "label": "Klassinen hieronta 60 min",
         "amount": 63,
         "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 45 min",
+        "amount": 58,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 75 min",
+        "amount": 75,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 90 min",
+        "amount": 86,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 105 min",
+        "amount": 97,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Klassinen hieronta 120 min",
+        "amount": 113,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Vyöhyketerapeuttinen raskaushieronta 90 min",
+        "amount": 86,
+        "from": false,
+        "extra": true
       }
     ],
     "priceSourceUrl": "https://www.ecoele.fi/hinnasto/",
@@ -1127,7 +1848,7 @@
       "https://www.ecoele.fi/hinnasto/",
       "https://www.instagram.com/ecoeleporvoo/"
     ],
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-30",
     "lat": 60.394005,
     "lng": 25.662344,
     "facebook": "https://www.facebook.com/814487772038901",
@@ -1175,13 +1896,27 @@
         "label": "Puolivartalohieronta 60 min",
         "amount": 60,
         "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Kokovartalohieronta 90 min",
+        "amount": 85,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Kokovartalohieronta 120 min",
+        "amount": 110,
+        "from": false,
+        "extra": true
       }
     ],
     "priceSourceUrl": "https://ausratuomala.fi/",
     "sourceUrls": [
       "https://ausratuomala.fi/"
     ],
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-30",
     "lat": 60.394043,
     "lng": 25.666197,
     "facebook": "https://www.facebook.com/2190134227888686",
@@ -1342,6 +2077,55 @@
         "label": "Täydellinen kasvohoito",
         "amount": 79,
         "from": false
+      },
+      {
+        "service": "geelikynnet",
+        "label": "Geelipoisto + pikamanikyyri",
+        "amount": 45,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "✍️ Kulmat shadow-tekniikalla",
+        "amount": 260,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "✍️ Kulmat 3D-karvatekniikalla",
+        "amount": 260,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "🍊 New Even – Hedelmähappohoito (75 min)",
+        "amount": 99,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "💉 Mikroneulaus",
+        "amount": 99,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kulmien laminointi",
+        "amount": 65,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Kulmien siistiminen",
+        "amount": 15,
+        "from": false,
+        "extra": true
       }
     ],
     "priceSourceUrl": "https://www.artestetica.fi/hinnoittelu/",
@@ -1349,7 +2133,7 @@
       "https://www.artestetica.fi/",
       "https://www.artestetica.fi/kasvohoidot-ja-puhdistukset2/"
     ],
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-30",
     "lat": 60.406784,
     "lng": 25.675966,
     "facebook": "https://www.facebook.com/415478091857184",
@@ -1443,6 +2227,41 @@
         "label": "Urheiluhieronta (60 min)",
         "amount": 70,
         "from": false
+      },
+      {
+        "service": "hieronta",
+        "label": "Purentalihashieronta 60min",
+        "amount": 70,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Päähieronta 60min",
+        "amount": 75,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "hieronta",
+        "label": "LYMFAHIERONTA 60min",
+        "amount": 65,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Päähieronta (30min)",
+        "amount": 35,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "hieronta",
+        "label": "Päähieronta (20min)",
+        "amount": 25,
+        "from": false,
+        "extra": true
       }
     ],
     "priceSourceUrl": "https://www.aistijataito.fi/palvelut",
@@ -1451,7 +2270,7 @@
       "https://www.aistijataito.fi/yhteystiedot",
       "https://www.aistijataito.fi/palvelut"
     ],
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-30",
     "lat": 60.389309,
     "lng": 25.656784,
     "facebook": "https://www.facebook.com/751736884700124",

@@ -11,13 +11,28 @@
     "bookingUrl": null,
     "bookingPlatform": null,
     "phone": "050 5522310",
-    "prices": [],
-    "priceSourceUrl": null,
+    "prices": [
+      {
+        "service": "parturi",
+        "label": "Hiusten leikkaukset",
+        "amount": 15,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "parturi",
+        "label": "Amerikkalainen parran ajo +kasvohoito",
+        "amount": 20,
+        "from": false,
+        "extra": true
+      }
+    ],
+    "priceSourceUrl": "https://kenanparturinokia.fi/",
     "sourceUrls": [
       "https://kenanparturinokia.fi/",
       "https://www.instagram.com/kenanparturinokia/"
     ],
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-30",
     "facebook": "https://www.facebook.com/kenanparturinokia",
     "lat": 61.478075,
     "lng": 23.512045,

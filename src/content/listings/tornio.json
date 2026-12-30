@@ -215,6 +215,41 @@
         "label": "Häämeikki sis. koemeikin",
         "amount": 130,
         "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Hemmotteleva kasvohoito",
+        "amount": 70,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Nuorisoihonpuhdistus",
+        "amount": 70,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Timanttihionta kasvohoito",
+        "amount": 90,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Passion rose kasvohoito",
+        "amount": 87,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "KASVOILLE ensimmäinen hoito",
+        "amount": 125,
+        "from": false,
+        "extra": true
       }
     ],
     "priceSourceUrl": "http://www.kauneushoitolamyday.com/wordpress/hinnasto",
@@ -259,6 +294,41 @@
         "label": "Hydrafacial™ SIGNATURE LIGHT –kasvohoito",
         "amount": 115,
         "from": false
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Hydrafacial™ Kaula & dekolteehoito",
+        "amount": 89,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Mary Cohr CatioVital Youth - Täydellinen kasvohoito",
+        "amount": 125,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Mary Cohr CatioVital LIGHT - kevyt kasvohoito",
+        "amount": 85,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "Mary Cohr Erikoiskasvohoito Sopimuksen mukaan",
+        "amount": 110,
+        "from": true,
+        "extra": true
+      },
+      {
+        "service": "kasvohoidot",
+        "label": "IS Clinical - Fire & Ice kasvohoito",
+        "amount": 89,
+        "from": false,
+        "extra": true
       }
     ],
     "priceSourceUrl": "https://www.kauneusholvi.com/palvelut",
@@ -267,7 +337,7 @@
       "https://www.kauneusholvi.com/palvelut",
       "https://www.instagram.com/kauneusholvi/"
     ],
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-30",
     "facebook": "https://www.facebook.com/kauneusholvi",
     "lat": 65.845508,
     "lng": 24.146686,
@@ -685,13 +755,48 @@
         "label": "Parran muotoilu",
         "amount": 20,
         "from": true
+      },
+      {
+        "service": "parturi",
+        "label": "Lasten hiustenleikkaus alle 10v",
+        "amount": 22,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "parturi",
+        "label": "Mallinmuutosleikkaus",
+        "amount": 34,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parranajo koneella",
+        "amount": 15,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parranajo veitsellä",
+        "amount": 40,
+        "from": false,
+        "extra": true
+      },
+      {
+        "service": "parturi",
+        "label": "Parran värjäys",
+        "amount": 30,
+        "from": false,
+        "extra": true
       }
     ],
     "priceSourceUrl": "https://parturikonehuone.fi/",
     "sourceUrls": [
       "https://parturikonehuone.fi/"
     ],
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-30",
     "lat": 65.843038,
     "lng": 24.143435,
     "embed": false,

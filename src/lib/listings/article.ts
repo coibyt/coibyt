@@ -8,6 +8,7 @@ import { thaiSalonArticle } from "./article-th";
 import {
   PLATFORM_NAME,
   countryOf,
+  fullPrices,
   fmtDate,
   fmtMoney,
   ownWebsite,
@@ -91,11 +92,11 @@ function context(m: Market, l: Listing, lang: Lang, facts: ArticleFacts): Ctx {
     : [];
   const priceLines = l.services
     .map((sv) => {
-      const own = l.prices.filter((p) => p.service === sv).map((p) => p.amount);
+      const own = fullPrices(l, sv).map((p) => p.amount);
       return own.length ? { service: serviceName(m, sv, lang), from: fmtMoney(Math.min(...own), m.currency, lang), count: own.length } : null;
     })
     .filter((x): x is { service: string; from: string; count: number } => !!x);
-  const refPrices = l.prices.length
+  const refPrices = fullPrices(l).length
     ? []
     : l.services
         .map((sv) => ({ service: serviceName(m, sv, lang), range: referencePrice(m, sv, lang) }))
