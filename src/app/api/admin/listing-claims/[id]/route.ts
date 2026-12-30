@@ -4,7 +4,8 @@ import { z } from "zod";
 import { prisma } from "@/lib/prisma";
 import { requireAdmin } from "@/lib/require-admin";
 import { anyListing } from "@/lib/claims/listing";
-import { mailApplicant } from "@/lib/claims/mail";
+import { mailApplicant, mailApproved } from "@/lib/claims/mail";
+import { linkApproved } from "@/lib/claims/salon";
 import { refreshListing } from "@/lib/claims/server";
 
 const schema = z.discriminatedUnion("action", [
@@ -54,7 +55,16 @@ export async function PATCH(req: Request, { params }: { params: Promise<{ id: st
   if (!count) return fail("STATUS", 409);
   if (body.action !== "ask" && body.action !== "reject") refreshListing(claim.listingId);
 
-  const kind = ({ approve: "approved", reject: "rejected", ask: "asked", revoke: "revoked", unlink: null } as const)[body.action];
+  if (body.action === "approve") {
+    // The page is theirs even if opening the salon fails: they can still link one from their own link.
+    const linked = await linkApproved(claim.id).catch((err) => {
+      console.error("[claims] opening the salon failed", err);
+      return null;
+    });
+    return NextResponse.json({ ok: true, mailed: await mailApproved(claim, claim.listingId, linked), linked: !!linked });
+  }
+
+  const kind = ({ reject: "rejected", ask: "asked", revoke: "revoked", unlink: null } as const)[body.action];
   let mailed = true;
   if (kind)
     await mailApplicant(kind, claim, anyListing(claim.listingId)?.l.name ?? claim.listingId, "message" in body ? body.message : null).catch((err) => {

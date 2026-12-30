@@ -8,10 +8,11 @@ import { claimCode } from "@/lib/claims/code";
 import { anyListing, sameDomain } from "@/lib/claims/listing";
 import { mailAdmins, mailApplicant } from "@/lib/claims/mail";
 import { refreshListing } from "@/lib/claims/server";
+import { linkApproved, needsPassword, openAccount } from "@/lib/claims/salon";
 import { ensureClaims } from "@/lib/claims/setup";
 
 const schema = z.discriminatedUnion("action", [
-  z.object({ action: z.literal("confirm") }),
+  z.object({ action: z.literal("confirm"), password: z.string().min(8).max(72).optional() }),
   z.object({ action: z.literal("answer"), text: z.string().trim().min(1).max(2000) }),
   z.object({ action: z.literal("link"), businessId: z.string().max(100) }),
   z.object({ action: z.literal("unlink") }),
@@ -25,13 +26,20 @@ export async function POST(req: Request, { params }: { params: Promise<{ token: 
   const parsed = schema.safeParse(await req.json().catch(() => null));
   if (!parsed.success) return fail("INVALID", 400);
   if (!(await ensureClaims())) return fail("FAILED", 503);
-  const claim = await prisma.listingClaim.findUnique({ where: { token: (await params).token }, select: { id: true, status: true, listingId: true, name: true, email: true, phone: true, note: true } });
+  const claim = await prisma.listingClaim.findUnique({ where: { token: (await params).token }, select: { id: true, status: true, listingId: true, name: true, email: true, phone: true, note: true, locale: true } });
   if (!claim) return fail("NOT_FOUND", 404);
   const hit = anyListing(claim.listingId);
   const salon = hit?.l.name ?? claim.listingId;
   const body = parsed.data;
 
   if (body.action === "confirm") {
+    // The account comes first: the admin only gets requests that have one to give the page to.
+    if ((claim.status === "NEW" || claim.status === "APPROVED") && (await needsPassword(claim.email))) {
+      if (!body.password) return fail("PASSWORD", 400);
+      await openAccount(claim, body.password);
+      // Approved before accounts came with the request.
+      if (claim.status === "APPROVED") await linkApproved(claim.id).catch((err) => console.error("[claims] opening the salon failed", err));
+    }
     const { count } = await prisma.listingClaim.updateMany({ where: { id: claim.id, status: "NEW" }, data: { status: "PENDING", confirmedAt: new Date() } });
     if (count) {
       await mailAdmins(

@@ -9,7 +9,7 @@ type Text = Omit<ClaimStrings["form"], "emailHint" | "sentText">;
 const input = "mt-1 w-full rounded-2xl border border-ink-200 bg-white px-4 py-3 text-base text-ink-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#b08a3e]";
 
 /** "Nhận trang này": who the applicant is and how to reach them. `sentText` holds "{email}". */
-export function ClaimForm({ listingId, locale, t, emailHint, sentText }: { listingId: string; locale: string; t: Text; emailHint: string; sentText: string }) {
+export function ClaimForm({ listingId, locale, t, emailHint, sentText, email }: { listingId: string; locale: string; t: Text; emailHint: string; sentText: string; /** Of the signed-in visitor. */ email: string }) {
   const [proof, setProof] = useState<{ blob: Blob; label: string } | null>(null);
   const [busy, setBusy] = useState(false);
   const [sent, setSent] = useState<string | null>(null);
@@ -68,7 +68,7 @@ export function ClaimForm({ listingId, locale, t, emailHint, sentText }: { listi
       </label>
       <label className="mt-4 block text-sm font-semibold text-ink-900">
         {t.email}
-        <input name="email" type="email" required maxLength={180} autoComplete="email" aria-describedby="claim-email-hint" className={input} />
+        <input name="email" type="email" defaultValue={email} required maxLength={180} autoComplete="email" aria-describedby="claim-email-hint" className={input} />
       </label>
       <p id="claim-email-hint" className="mt-1 break-words text-sm text-ink-500">
         {emailHint}

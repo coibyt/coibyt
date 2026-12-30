@@ -13,6 +13,8 @@ const S = {
   fr: { title: "Leurs vidéos sur YouTube", play: "Lire la vidéo", note: "La vidéo est chargée depuis YouTube quand vous la lancez ; YouTube peut utiliser des cookies.", all: "Ouvrir la chaîne YouTube" },
   de: { title: "Videos auf YouTube", play: "Video abspielen", note: "Das Video wird erst beim Abspielen von YouTube geladen; YouTube kann Cookies verwenden.", all: "YouTube-Kanal öffnen" },
   cs: { title: "Videa na YouTube", play: "Přehrát video", note: "Video se načte z YouTube až po spuštění; YouTube může používat cookies.", all: "Otevřít kanál YouTube" },
+  th: { title: "วิดีโอของร้านบน YouTube", play: "เล่นวิดีโอ", note: "วิดีโอจะโหลดจาก YouTube เมื่อคุณกดเล่น YouTube อาจใช้คุกกี้", all: "เปิดช่อง YouTube" },
+  ja: { title: "サロンのYouTube動画", play: "動画を再生", note: "再生ボタンを押すとYouTubeから動画が読み込まれます。YouTubeはCookieを使用する場合があります。", all: "YouTubeチャンネルを開く" },
 } as const;
 
 /** A group of the place's own videos. Nothing comes from YouTube before the visitor has agreed to cookies or pressed play. */

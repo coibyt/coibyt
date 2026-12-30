@@ -1,6 +1,7 @@
 import { prisma } from "@/lib/prisma";
 import { sendMail, businessReadyEmail } from "@/lib/mailer";
 import { geocodeAddress } from "@/lib/geocode";
+import { linkWaitingClaim } from "@/lib/claims/late-link";
 import { importLiteSalon } from "@/lib/loyalty-lite";
 
 const COUNTRY_NAMES: Record<string, string> = {
@@ -24,6 +25,9 @@ export async function approveBusiness(businessId: string) {
 
   // Tried Loyalty Lite with this email: its stamp card and customers move in.
   await importLiteSalon(business.owner.email, businessId).catch((err) => console.error("[approve] importLiteSalon", err));
+
+  // Its page in the salon directory was already given to this owner: booking shows there too.
+  await linkWaitingClaim(business).catch((err) => console.error("[approve] linkWaitingClaim", err));
 
   // Best-effort — a missing/unresolvable address just means the business
   // won't show up on the map yet, it doesn't block approval either way.

@@ -19,7 +19,7 @@ const NAMES: Record<string, string> = {
 };
 export const sourceName = (source: string) => NAMES[source] ?? source;
 
-export const VIA_NAMES: Record<string, string> = {
+export const VIA_NAMES: Record<string, string> = { claim: "Nhận trang tiệm trong danh bạ",
   quick: "Form nhanh ở trang chủ salon",
   form: "Form đăng ký đầy đủ",
   signed_in: "Có tài khoản trước, rồi mở salon",

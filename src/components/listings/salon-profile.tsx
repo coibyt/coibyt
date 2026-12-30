@@ -21,6 +21,8 @@ import salonPhotos from "@/content/salon-photos.json";
 import { ogImage } from "@/lib/og-image";
 import { TrackLink } from "@/components/listings/track-link";
 import { ChatButton } from "@/components/listings/chat-button";
+import { ChannelVideos } from "@/components/listings/channel-videos";
+import { salonVideos } from "@/lib/listings/salon-videos";
 import { SalonPages, type SalonPage } from "@/components/listings/salon-pages";
 import { ReportClosed } from "@/components/listings/report-closed";
 import { SalonReviews } from "@/components/listings/salon-reviews";
@@ -172,6 +174,7 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
   const photo = (salonPhotos as Record<string, string>)[l.id];
 
   // The salon's own pages, shown in tabs. A website already shown above for booking isn't repeated.
+  const videos = salonVideos(l.id);
   const site = ownWebsite(l);
   const pages: SalonPage[] = [
     ...(l.facebook && !FB_NONE.has(l.id) && !l.facebookCompact
@@ -290,6 +293,8 @@ export async function SalonProfile({ marketId, params }: { marketId: MarketId; p
             <p className="mt-2 text-sm text-ink-600">{l.facebook && !ownWebsite(l) ? (l.phone ? PHONE_OR_FACEBOOK : FACEBOOK_ONLY)[lang] : ownWebsite(l) ? SEE_WEBSITE[lang] : t.noOnline}</p>
           )}
         </section>}
+
+        {videos && <ChannelVideos id={l.id} lang={lang} from={videos} />}
 
         {pages.length > 0 && <SalonPages id={l.id} name={l.name} pages={pages} lang={lang} />}
 

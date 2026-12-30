@@ -4,12 +4,14 @@ import { CheckCircle2 } from "lucide-react";
 import { auth } from "@/auth";
 import { Link } from "@/i18n/navigation";
 import { prisma } from "@/lib/prisma";
-import { AnswerClaim, ConfirmClaim, LinkSalon, UnlinkSalon } from "@/components/claims/claim-actions";
+import { AnswerClaim, ConfirmClaim, CreateAccount, LinkSalon, UnlinkSalon } from "@/components/claims/claim-actions";
 import { claimCode, claimPath, statusPath } from "@/lib/claims/code";
 import { anyListing } from "@/lib/claims/listing";
 import { missingFor, salonForClaim } from "@/lib/claims/public";
+import { needsPassword } from "@/lib/claims/salon";
 import { ensureClaims } from "@/lib/claims/setup";
 import { CLAIM } from "@/lib/claims/strings";
+import { WELCOME } from "@/lib/claims/welcome";
 import { langOf, profilePath } from "@/lib/listings";
 
 type Params = Promise<{ locale: string; token: string }>;
@@ -29,14 +31,16 @@ export default async function ClaimStatusPage({ params }: { params: Params }) {
   if (!(await ensureClaims())) throw new Error("The claims table can't be read");
   const claim = await prisma.listingClaim.findUnique({
     where: { token },
-    select: { id: true, status: true, listingId: true, question: true, reason: true, businessId: true },
+    select: { id: true, status: true, listingId: true, question: true, reason: true, businessId: true, email: true },
   });
   const hit = claim && anyListing(claim.listingId);
   if (!claim || !hit) notFound();
   const lang = langOf(locale);
   const t = CLAIM[lang].status;
+  const a = WELCOME[lang].account;
+  const newAccount = (claim.status === "NEW" || (claim.status === "APPROVED" && !claim.businessId)) && (await needsPassword(claim.email));
   const head = {
-    NEW: [t.confirmTitle, t.confirmText],
+    NEW: newAccount ? [a.title, a.text] : [t.confirmTitle, a.have],
     PENDING: [t.pendingTitle, t.pendingText],
     ASKED: [t.askedTitle, null],
     APPROVED: [t.approvedTitle, t.approvedText],
@@ -63,7 +67,8 @@ export default async function ClaimStatusPage({ params }: { params: Params }) {
           </h1>
           {quoted && <p className="mt-3 whitespace-pre-line break-words rounded-2xl border border-[#e8d3a6] bg-[#fdfaf2] p-4 text-ink-800">{quoted}</p>}
           {head[1] && <p className="mt-2 leading-relaxed text-ink-600">{head[1]}</p>}
-          {claim.status === "NEW" && <ConfirmClaim token={token} label={t.confirm} failed={t.failed} />}
+          {claim.status === "NEW" && newAccount && <CreateAccount token={token} email={claim.email} t={a} failed={t.failed} />}
+          {claim.status === "NEW" && !newAccount && <ConfirmClaim token={token} label={t.confirm} failed={t.failed} />}
           {claim.status === "ASKED" && <AnswerClaim token={token} label={t.reply} button={t.sendReply} failed={t.failed} />}
           {claim.status === "REJECTED" && (
             <Link href={claimPath(claim.listingId)} className={`${SECOND} mt-5`}>
@@ -76,7 +81,13 @@ export default async function ClaimStatusPage({ params }: { params: Params }) {
             </Link>
           )}
         </section>
-        {claim.status === "APPROVED" && <Linking token={token} businessId={claim.businessId} locale={locale} />}
+        {claim.status === "APPROVED" && newAccount && (
+          <section className="rounded-3xl border border-[#e8d3a6] bg-white p-5 shadow-sm sm:p-8">
+            <h2 className="text-xl font-extrabold text-ink-900">{a.missing}</h2>
+            <CreateAccount token={token} email={claim.email} t={{ ...a, create: CLAIM[lang].link.open }} failed={t.failed} />
+          </section>
+        )}
+        {claim.status === "APPROVED" && !newAccount && <Linking token={token} businessId={claim.businessId} locale={locale} />}
         <Link href={profilePath(hit.m, claim.listingId)} className="inline-flex min-h-[44px] items-center text-sm font-semibold text-primary-700 hover:underline">
           {t.view} →
         </Link>

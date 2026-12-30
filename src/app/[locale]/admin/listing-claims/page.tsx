@@ -14,11 +14,11 @@ export const dynamic = "force-dynamic";
 const ROLE: Record<string, string> = { OWNER: "Chủ tiệm", MANAGER: "Quản lý", AGENT: "Người được ủy quyền" };
 const METHOD: Record<string, string> = { EMAIL: "email trùng website", PHONE: "gọi số của tiệm", PAPER: "giấy tờ" };
 const STATUS: Record<string, string> = { PENDING: "Chờ duyệt", ASKED: "Đang chờ trả lời", APPROVED: "Đã duyệt", REJECTED: "Đã từ chối", REVOKED: "Đã gỡ quyền" };
-const MISSING = { address: "địa chỉ", hours: "giờ mở cửa", services: "dịch vụ có giá" };
+const MISSING = { address: "địa chỉ", hours: "giờ mở cửa", services: "dịch vụ có giá", staff: "nhân viên làm dịch vụ" };
 const select = {
   id: true, listingId: true, name: true, role: true, email: true, phone: true, note: true, proofType: true, status: true, confirmedAt: true,
   question: true, answer: true, method: true, reason: true, decidedAt: true, createdAt: true,
-  business: { select: { name: true, slug: true, addressLine: true, city: true, phone: true, status: true, _count: { select: { hours: true } }, services: { where: { active: true }, select: { priceCents: true } } } },
+  business: { select: { name: true, slug: true, addressLine: true, city: true, phone: true, status: true, _count: { select: { hours: true } }, services: { where: { active: true }, select: { priceCents: true, _count: { select: { staff: { where: { staff: { active: true } } } } } } } } },
 } as const;
 
 /** Admin: who asks for a directory salon's page, and who has one. */
@@ -33,6 +33,9 @@ export default async function AdminListingClaimsPage() {
     prisma.listingClaim.count({ where: { status: "NEW" } }),
   ]);
   const owners = await prisma.listingClaim.findMany({ where: { approvedFor: { in: open.map((c) => c.listingId) } }, select: { listingId: true, name: true } });
+  const accounts = new Set(
+    (await prisma.user.findMany({ where: { email: { in: [...open, ...approved].map((c) => c.email) }, isGuest: false }, select: { email: true } })).map((u) => u.email.toLowerCase()),
+  );
   const date = new Intl.DateTimeFormat("vi-VN", { dateStyle: "short", timeStyle: "short", timeZone: "Europe/Helsinki" });
   const tel = (p: string) => `tel:${p.replace(/[^\d+]/g, "")}`;
 
@@ -72,6 +75,8 @@ export default async function AdminListingClaimsPage() {
                   <a href={`mailto:${c.email}`} className="underline">{c.email}</a>
                   <span className={`block font-semibold ${same ? "text-teal-700" : "text-[#8a6a2a]"}`}>{same ? "Trùng tên miền website của tiệm" : domain ? `Khác tên miền website của tiệm (${domain})` : "Tiệm không có website riêng để so"}</span>
                 </dd>
+                <dt className="text-ink-500">Tài khoản</dt>
+                <dd>{accounts.has(c.email) ? "Đã có" : "Chưa có"}</dd>
                 <dt className="text-ink-500">Số người xin đưa</dt>
                 <dd className="break-words">{c.phone}</dd>
                 <dt className="text-ink-500">Số công khai của tiệm</dt>
@@ -94,7 +99,7 @@ export default async function AdminListingClaimsPage() {
                           <span className="block text-ink-500">{[c.business.addressLine, c.business.city, c.business.phone].filter(Boolean).join(" · ")}</span>
                           <span className="block">{c.business.status !== "APPROVED" ? "Chưa hiện: gian hàng đang tạm ngưng" : missing.length ? `Chưa hiện, còn thiếu: ${missing.map((m) => MISSING[m]).join(", ")}` : "Đang hiện trên trang tiệm"}</span>
                         </>
-                      ) : "Chưa gắn"}
+                      ) : "Chưa gắn: họ chưa có tài khoản, hoặc đang có tiệm khác và cần tự chọn"}
                     </dd>
                   </>
                 )}
@@ -112,7 +117,7 @@ export default async function AdminListingClaimsPage() {
   return (
     <div>
       <h1 className="text-2xl font-bold text-ink-900">Nhận trang tiệm</h1>
-      <p className="mt-1 text-sm text-ink-500">Người của tiệm xin quản lý trang trong danh bạ. Bạn duyệt xong thì họ gắn được gian hàng VaraaAi vào trang. Trang tiệm đổi chậm nhất sau một giờ.</p>
+      <p className="mt-1 text-sm text-ink-500">Người của tiệm xin quản lý trang trong danh bạ. Khi bạn duyệt, họ nhận email báo và email hướng dẫn, gian hàng VaraaAi được mở và gắn vào trang tự động. Phần đặt lịch hiện khi họ đã điền giờ mở cửa, dịch vụ có giá và nhân viên, chậm nhất sau một giờ.</p>
       {unconfirmed > 0 && <p className="mt-2 text-sm text-ink-500">Có {unconfirmed} đơn chưa xác nhận email. Các đơn đó tự xóa sau 7 ngày.</p>}
       <h2 className="mt-6 text-lg font-bold text-ink-900">Chờ duyệt</h2>
       {list(open, "Không có đơn nào chờ duyệt.")}

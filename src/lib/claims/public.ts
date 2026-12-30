@@ -17,19 +17,21 @@ const SALON = {
   _count: { select: { hours: true } },
   services: {
     where: { active: true },
-    select: { id: true, name: true, durationMin: true, priceCents: true, currency: true },
+    select: { id: true, name: true, durationMin: true, priceCents: true, currency: true, _count: { select: { staff: { where: { staff: { active: true } } } } } },
     orderBy: [{ sortOrder: "asc" as const }, { createdAt: "asc" as const }],
   },
 };
 
-export type Missing = "address" | "hours" | "services";
+export type Missing = "address" | "hours" | "services" | "staff";
 
 /** What a salon still needs before it replaces the directory's own booking part. */
-export function missingFor(b: { addressLine: string | null; _count: { hours: number }; services: { priceCents: number }[] }): Missing[] {
+export function missingFor(b: { addressLine: string | null; _count: { hours: number }; services: { priceCents: number; _count: { staff: number } }[] }): Missing[] {
   return [
     ...(b.addressLine?.trim() ? [] : ["address" as const]),
     ...(b._count.hours > 0 ? [] : ["hours" as const]),
     ...(b.services.some((s) => s.priceCents > 0) ? [] : ["services" as const]),
+    // Free times are the times of the staff who do the service: without one, nothing can be booked.
+    ...(b.services.some((s) => s._count.staff > 0) ? [] : ["staff" as const]),
   ];
 }
 

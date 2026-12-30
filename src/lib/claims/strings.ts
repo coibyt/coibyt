@@ -63,7 +63,7 @@ export interface ClaimStrings {
     linkedTo: (name: string) => string;
     ready: string;
     notReady: string;
-    missing: { address: string; hours: string; services: string };
+    missing: { address: string; hours: string; services: string; staff: string };
     dashboard: string;
     unlink: string;
     taken: string;
@@ -74,7 +74,6 @@ export interface ClaimStrings {
     book: string;
     services: string;
     all: string;
-    minutes: (n: number) => string;
     dispute: string;
   };
   mail: { confirm: Mail; asked: Mail; approved: Mail; rejected: Mail; revoked: Mail; conflict: Mail };
@@ -86,7 +85,7 @@ export const CLAIM: Record<Lang, ClaimStrings> = {
     form: {
       title: "Nhận trang của tiệm",
       intro: "Dành cho chủ tiệm và người quản lý. Miễn phí.",
-      steps: ["Gửi thông tin và xác nhận email", "VaraaAi kiểm tra bạn đúng là người của tiệm", "Gắn gian hàng của bạn để nhận lịch hẹn trên trang này"],
+      steps: ["Gửi thông tin, xác nhận email và tạo tài khoản", "VaraaAi kiểm tra bạn đúng là người của tiệm", "Phần đặt lịch của bạn tự hiện trên trang này khi có giờ mở cửa, dịch vụ và nhân viên"],
       taken: "Trang này đã có chủ tiệm xác nhận. Nếu bạn mới là chủ tiệm, hãy gửi thông tin, chúng tôi sẽ kiểm tra lại.",
       name: "Họ và tên",
       role: "Bạn là",
@@ -142,7 +141,7 @@ export const CLAIM: Record<Lang, ClaimStrings> = {
       linkedTo: (n) => `Đã gắn: ${n}`,
       ready: "Gian hàng đã đủ thông tin. Trang tiệm sẽ đổi trong vòng một giờ.",
       notReady: "Gian hàng sẽ hiện trên trang tiệm khi bạn điền thêm:",
-      missing: { address: "Địa chỉ", hours: "Giờ mở cửa", services: "Ít nhất một dịch vụ có giá" },
+      missing: { address: "Địa chỉ", hours: "Giờ mở cửa", services: "Ít nhất một dịch vụ có giá", staff: "Nhân viên làm dịch vụ đó (bạn làm một mình thì thêm chính bạn)" },
       dashboard: "Mở trang quản lý gian hàng",
       unlink: "Bỏ gắn",
       taken: "Gian hàng này đã gắn vào trang của một tiệm khác.",
@@ -153,7 +152,6 @@ export const CLAIM: Record<Lang, ClaimStrings> = {
       book: "Đặt lịch",
       services: "Dịch vụ và giá",
       all: "Xem tất cả dịch vụ",
-      minutes: (n) => `${n} phút`,
       dispute: "Bạn mới là chủ tiệm này? Hãy báo cho chúng tôi",
     },
     mail: {
@@ -169,7 +167,7 @@ export const CLAIM: Record<Lang, ClaimStrings> = {
     form: {
       title: "Claim your salon's page",
       intro: "For salon owners and managers. Free of charge.",
-      steps: ["Send your details and confirm your email", "VaraaAi checks that you belong to the salon", "Link your VaraaAi salon and take bookings on this page"],
+      steps: ["Send your details, confirm your email and create an account", "VaraaAi checks that you belong to the salon", "Your booking shows on this page once you add opening hours, services and staff"],
       taken: "This page already has a confirmed owner. If you are the real owner, send your details and we'll check again.",
       name: "Full name",
       role: "You are",
@@ -225,7 +223,7 @@ export const CLAIM: Record<Lang, ClaimStrings> = {
       linkedTo: (n) => `Linked: ${n}`,
       ready: "Your salon has everything it needs. The page will change within an hour.",
       notReady: "Your salon will show on the page once you've added:",
-      missing: { address: "Address", hours: "Opening hours", services: "At least one service with a price" },
+      missing: { address: "Address", hours: "Opening hours", services: "At least one service with a price", staff: "Someone who does the service (add yourself if you work alone)" },
       dashboard: "Open your salon dashboard",
       unlink: "Unlink",
       taken: "This VaraaAi salon is already linked to another salon's page.",
@@ -236,7 +234,6 @@ export const CLAIM: Record<Lang, ClaimStrings> = {
       book: "Book now",
       services: "Services and prices",
       all: "See all services",
-      minutes: (n) => `${n} min`,
       dispute: "Are you the real owner? Let us know",
     },
     mail: {
@@ -252,7 +249,7 @@ export const CLAIM: Record<Lang, ClaimStrings> = {
     form: {
       title: "Ota salonkisi sivu haltuun",
       intro: "Salongin omistajille ja esihenkilöille. Maksuton.",
-      steps: ["Lähetä tietosi ja vahvista sähköpostisi", "VaraaAi tarkistaa, että kuulut salonkiin", "Liitä VaraaAi-salonkisi ja ota varauksia vastaan tällä sivulla"],
+      steps: ["Lähetä tietosi, vahvista sähköpostisi ja luo tili", "VaraaAi tarkistaa, että kuulut salonkiin", "Ajanvarauksesi näkyy tällä sivulla, kun lisäät aukioloajat, palvelut ja työntekijät"],
       taken: "Tällä sivulla on jo vahvistettu omistaja. Jos olet salongin oikea omistaja, lähetä tietosi, niin tarkistamme asian uudelleen.",
       name: "Koko nimi",
       role: "Olet",
@@ -308,7 +305,7 @@ export const CLAIM: Record<Lang, ClaimStrings> = {
       linkedTo: (n) => `Liitetty: ${n}`,
       ready: "Salongissasi on kaikki tarvittava. Sivu muuttuu tunnin kuluessa.",
       notReady: "Salonkisi näkyy sivulla, kun olet lisännyt:",
-      missing: { address: "Osoite", hours: "Aukioloajat", services: "Vähintään yksi hinnoiteltu palvelu" },
+      missing: { address: "Osoite", hours: "Aukioloajat", services: "Vähintään yksi hinnoiteltu palvelu", staff: "Palvelun tekijä (lisää itsesi, jos työskentelet yksin)" },
       dashboard: "Avaa salongin hallinta",
       unlink: "Poista liitos",
       taken: "Tämä VaraaAi-salonki on jo liitetty toisen salongin sivuun.",
@@ -319,7 +316,6 @@ export const CLAIM: Record<Lang, ClaimStrings> = {
       book: "Varaa aika",
       services: "Palvelut ja hinnat",
       all: "Katso kaikki palvelut",
-      minutes: (n) => `${n} min`,
       dispute: "Oletko salongin oikea omistaja? Ilmoita meille",
     },
     mail: {
@@ -335,7 +331,7 @@ export const CLAIM: Record<Lang, ClaimStrings> = {
     form: {
       title: "Seite Ihres Salons übernehmen",
       intro: "Für Inhaber und Salonleitungen. Kostenlos.",
-      steps: ["Angaben senden und E-Mail bestätigen", "VaraaAi prüft, ob Sie zum Salon gehören", "VaraaAi-Salon verknüpfen und Buchungen auf dieser Seite annehmen"],
+      steps: ["Angaben senden, E-Mail bestätigen und Konto erstellen", "VaraaAi prüft, ob Sie zum Salon gehören", "Ihre Buchung erscheint auf dieser Seite, sobald Öffnungszeiten, Leistungen und Mitarbeiter eingetragen sind"],
       taken: "Diese Seite hat bereits einen bestätigten Inhaber. Wenn der Salon Ihnen gehört, senden Sie uns Ihre Angaben. Wir prüfen es dann erneut.",
       name: "Vor- und Nachname",
       role: "Sie sind",
@@ -391,7 +387,7 @@ export const CLAIM: Record<Lang, ClaimStrings> = {
       linkedTo: (n) => `Verknüpft: ${n}`,
       ready: "Ihr Salon ist vollständig. Die Seite ändert sich innerhalb einer Stunde.",
       notReady: "Ihr Salon erscheint auf der Seite, sobald Sie Folgendes ergänzt haben:",
-      missing: { address: "Adresse", hours: "Öffnungszeiten", services: "Mindestens eine Leistung mit Preis" },
+      missing: { address: "Adresse", hours: "Öffnungszeiten", services: "Mindestens eine Leistung mit Preis", staff: "Wer die Leistung anbietet (arbeiten Sie allein, tragen Sie sich selbst ein)" },
       dashboard: "Salonverwaltung öffnen",
       unlink: "Verknüpfung aufheben",
       taken: "Dieser VaraaAi-Salon ist schon mit der Seite eines anderen Salons verknüpft.",
@@ -402,7 +398,6 @@ export const CLAIM: Record<Lang, ClaimStrings> = {
       book: "Termin buchen",
       services: "Leistungen und Preise",
       all: "Alle Leistungen ansehen",
-      minutes: (n) => `${n} Min.`,
       dispute: "Gehört der Salon Ihnen? Sagen Sie uns Bescheid",
     },
     mail: {
@@ -418,7 +413,7 @@ export const CLAIM: Record<Lang, ClaimStrings> = {
     form: {
       title: "Przejmij stronę swojego salonu",
       intro: "Dla właścicieli i menedżerów salonów. Bezpłatnie.",
-      steps: ["Wyślij dane i potwierdź adres e-mail", "VaraaAi sprawdzi, czy reprezentujesz salon", "Połącz swój salon w VaraaAi i przyjmuj rezerwacje na tej stronie"],
+      steps: ["Wyślij dane, potwierdź e-mail i utwórz konto", "VaraaAi sprawdzi, czy reprezentujesz salon", "Rezerwacja pojawi się na tej stronie, gdy dodasz godziny otwarcia, usługi i pracowników"],
       taken: "Ta strona ma już potwierdzonego właściciela. Jeśli salon należy do Ciebie, wyślij dane, a sprawdzimy to ponownie.",
       name: "Imię i nazwisko",
       role: "Twoja rola",
@@ -474,7 +469,7 @@ export const CLAIM: Record<Lang, ClaimStrings> = {
       linkedTo: (n) => `Połączono: ${n}`,
       ready: "Salon ma wszystkie potrzebne dane. Strona zmieni się w ciągu godziny.",
       notReady: "Salon pojawi się na stronie, gdy dodasz:",
-      missing: { address: "Adres", hours: "Godziny otwarcia", services: "Co najmniej jedną usługę z ceną" },
+      missing: { address: "Adres", hours: "Godziny otwarcia", services: "Co najmniej jedną usługę z ceną", staff: "Osoba wykonująca usługę (jeśli pracujesz solo, dodaj siebie)" },
       dashboard: "Otwórz panel salonu",
       unlink: "Odłącz",
       taken: "Ten salon w VaraaAi jest już połączony ze stroną innego salonu.",
@@ -485,7 +480,6 @@ export const CLAIM: Record<Lang, ClaimStrings> = {
       book: "Zarezerwuj",
       services: "Usługi i ceny",
       all: "Zobacz wszystkie usługi",
-      minutes: (n) => `${n} min`,
       dispute: "Salon należy do Ciebie? Daj nam znać",
     },
     mail: {
@@ -501,7 +495,7 @@ export const CLAIM: Record<Lang, ClaimStrings> = {
     form: {
       title: "Převzít stránku svého salonu",
       intro: "Pro majitele a vedoucí salonů. Zdarma.",
-      steps: ["Pošlete údaje a potvrďte e-mail", "VaraaAi ověří, že k salonu patříte", "Propojte svůj salon na VaraaAi a přijímejte rezervace na této stránce"],
+      steps: ["Pošlete údaje, potvrďte e-mail a vytvořte si účet", "VaraaAi ověří, že k salonu patříte", "Rezervace se na této stránce zobrazí, až doplníte otevírací dobu, služby a zaměstnance"],
       taken: "Tato stránka už má potvrzeného majitele. Pokud salon patří vám, pošlete nám údaje a znovu to prověříme.",
       name: "Jméno a příjmení",
       role: "Vaše role",
@@ -557,7 +551,7 @@ export const CLAIM: Record<Lang, ClaimStrings> = {
       linkedTo: (n) => `Propojeno: ${n}`,
       ready: "Salon má vše potřebné. Stránka se změní do hodiny.",
       notReady: "Salon se na stránce zobrazí, až doplníte:",
-      missing: { address: "Adresa", hours: "Otevírací doba", services: "Alespoň jedna služba s cenou" },
+      missing: { address: "Adresa", hours: "Otevírací doba", services: "Alespoň jedna služba s cenou", staff: "Kdo službu dělá (pracujete-li sami, přidejte sebe)" },
       dashboard: "Otevřít správu salonu",
       unlink: "Zrušit propojení",
       taken: "Tento salon na VaraaAi už je propojen se stránkou jiného salonu.",
@@ -568,7 +562,6 @@ export const CLAIM: Record<Lang, ClaimStrings> = {
       book: "Objednat se",
       services: "Služby a ceny",
       all: "Zobrazit všechny služby",
-      minutes: (n) => `${n} min`,
       dispute: "Patří salon vám? Dejte nám vědět",
     },
     mail: {
@@ -584,7 +577,7 @@ export const CLAIM: Record<Lang, ClaimStrings> = {
     form: {
       title: "รับหน้าร้านของคุณไปดูแล",
       intro: "สำหรับเจ้าของและผู้จัดการร้าน ฟรี",
-      steps: ["ส่งข้อมูลและยืนยันอีเมล", "VaraaAi ตรวจสอบว่าคุณเป็นตัวแทนของร้าน", "เชื่อมร้านของคุณบน VaraaAi แล้วรับจองในหน้านี้"],
+      steps: ["ส่งข้อมูล ยืนยันอีเมล และสร้างบัญชี", "VaraaAi ตรวจสอบว่าคุณเป็นตัวแทนของร้าน", "ระบบจองจะแสดงในหน้านี้เมื่อคุณเพิ่มเวลาเปิดทำการ บริการ และพนักงาน"],
       taken: "หน้านี้มีเจ้าของที่ยืนยันแล้ว หากร้านนี้เป็นของคุณ กรุณาส่งข้อมูลมา เราจะตรวจสอบอีกครั้ง",
       name: "ชื่อและนามสกุล",
       role: "คุณเป็นใครในร้าน",
@@ -640,7 +633,7 @@ export const CLAIM: Record<Lang, ClaimStrings> = {
       linkedTo: (n) => `เชื่อมกับ ${n} แล้ว`,
       ready: "ร้านมีข้อมูลครบแล้ว หน้านี้จะเปลี่ยนภายในหนึ่งชั่วโมง",
       notReady: "ร้านจะแสดงในหน้านี้เมื่อคุณเพิ่มข้อมูลต่อไปนี้:",
-      missing: { address: "ที่อยู่", hours: "เวลาเปิดทำการ", services: "บริการที่มีราคาอย่างน้อยหนึ่งรายการ" },
+      missing: { address: "ที่อยู่", hours: "เวลาเปิดทำการ", services: "บริการที่มีราคาอย่างน้อยหนึ่งรายการ", staff: "ผู้ให้บริการนั้น (หากทำงานคนเดียว ให้เพิ่มตัวเอง)" },
       dashboard: "เปิดหน้าจัดการร้าน",
       unlink: "ยกเลิกการเชื่อม",
       taken: "ร้านนี้บน VaraaAi เชื่อมกับหน้าของร้านอื่นแล้ว",
@@ -651,7 +644,6 @@ export const CLAIM: Record<Lang, ClaimStrings> = {
       book: "จองคิว",
       services: "บริการและราคา",
       all: "ดูบริการทั้งหมด",
-      minutes: (n) => `${n} นาที`,
       dispute: "ร้านนี้เป็นของคุณใช่ไหม แจ้งเรา",
     },
     mail: {
@@ -667,7 +659,7 @@ export const CLAIM: Record<Lang, ClaimStrings> = {
     form: {
       title: "サロンのページを管理する",
       intro: "サロンのオーナーと店長の方向けです。無料でご利用いただけます。",
-      steps: ["情報を送信し、メールアドレスを確認する", "サロンの代表者であることをVaraaAiが確認する", "VaraaAiのサロンと連携し、このページで予約を受ける"],
+      steps: ["情報を送信し、メールを確認してアカウントを作成する", "サロンの代表者であることをVaraaAiが確認する", "営業時間、メニュー、スタッフを追加すると、このページに予約機能が表示される"],
       taken: "このページには確認済みのオーナーがいます。あなたのサロンである場合は情報をお送りください。改めて確認します。",
       name: "お名前",
       role: "サロンでの役割",
@@ -723,7 +715,7 @@ export const CLAIM: Record<Lang, ClaimStrings> = {
       linkedTo: (n) => `${n}と連携しました`,
       ready: "サロンの情報がそろいました。1時間以内にこのページに反映されます。",
       notReady: "次の情報を追加すると、サロンがこのページに表示されます:",
-      missing: { address: "住所", hours: "営業時間", services: "料金を設定したメニュー(1つ以上)" },
+      missing: { address: "住所", hours: "営業時間", services: "料金を設定したメニュー(1つ以上)", staff: "担当スタッフ(お一人の場合はご自身を追加)" },
       dashboard: "サロンの管理画面を開く",
       unlink: "連携を解除",
       taken: "このVaraaAiのサロンは、すでに別のサロンのページと連携しています。",
@@ -734,7 +726,6 @@ export const CLAIM: Record<Lang, ClaimStrings> = {
       book: "予約する",
       services: "メニューと料金",
       all: "すべてのメニューを見る",
-      minutes: (n) => `${n}分`,
       dispute: "あなたのサロンですか?お知らせください。",
     },
     mail: {

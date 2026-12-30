@@ -20,7 +20,7 @@ const SITES: [RegExp, string][] = [
 
 /** Saves a new salon owner's source and starts their how-to emails. Called for
  * the first salon only; must never break the sign-up. */
-export async function recordOwnerStart(userId: string, via: "quick" | "form" | "signed_in", raw: unknown) {
+export async function recordOwnerStart(userId: string, via: "quick" | "form" | "signed_in" | "claim", raw: unknown) {
   try {
     if (!(await ensureOwnerStart())) return;
     const t = touchSchema.parse(raw ?? {});

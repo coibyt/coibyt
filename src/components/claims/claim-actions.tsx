@@ -1,7 +1,10 @@
 "use client";
 
 import { useState } from "react";
+import { signIn } from "next-auth/react";
 import { useRouter } from "next/navigation";
+import { PasswordInput } from "@/components/password-input";
+import type { WelcomeStrings } from "@/lib/claims/welcome";
 
 const MAIN = "inline-flex min-h-[48px] items-center justify-center rounded-full bg-primary-600 px-6 font-bold text-white hover:bg-primary-700 disabled:opacity-60";
 
@@ -15,8 +18,12 @@ function useAct(token: string, failed: string, taken?: string) {
     const res = await fetch(`/api/listing-claims/${token}`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }).catch(() => null);
     const code = res?.ok ? null : ((await res?.json().catch(() => null)) as { error?: string } | null)?.error;
     setBusy(false);
-    if (!res?.ok) return setError(code === "TAKEN" && taken ? taken : failed);
+    if (!res?.ok) {
+      setError(code === "TAKEN" && taken ? taken : failed);
+      return false;
+    }
     router.refresh();
+    return true;
   }
   return { busy, act, message: error && <p role="alert" className="mt-3 text-sm font-semibold text-red-700">{error}</p> };
 }
@@ -30,6 +37,37 @@ export function ConfirmClaim({ token, label, failed }: { token: string; label: s
       </button>
       {message}
     </>
+  );
+}
+
+/** Confirms the address and makes the account in one go. */
+export function CreateAccount({ token, email, t, failed }: { token: string; email: string; t: WelcomeStrings["account"]; failed: string }) {
+  const { busy, act, message } = useAct(token, failed);
+  const [password, setPassword] = useState("");
+  return (
+    <form
+      className="mt-5"
+      onSubmit={async (e) => {
+        e.preventDefault();
+        if (!(await act({ action: "confirm", password }))) return;
+        await signIn("credentials", { email, password, redirect: false }).catch(() => null);
+        window.location.reload();
+      }}
+    >
+      <label className="block text-sm font-semibold text-ink-900">
+        Email
+        <input type="email" name="email" value={email} readOnly autoComplete="username" className="mt-1 w-full rounded-2xl border border-ink-200 bg-mist-50 px-4 py-3 text-base text-ink-600" />
+      </label>
+      <label className="mt-4 block text-sm font-semibold text-ink-900">
+        {t.password}
+        <PasswordInput name="password" required minLength={8} maxLength={72} autoComplete="new-password" value={password} onChange={(e) => setPassword(e.target.value)} wrapperClassName="mt-1" className="w-full rounded-2xl border border-ink-200 bg-white px-4 py-3 text-base text-ink-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#b08a3e]" />
+      </label>
+      <p className="mt-1 text-sm text-ink-500">{t.hint}</p>
+      <button type="submit" disabled={busy} className={`${MAIN} mt-4 w-full`}>
+        {t.create}
+      </button>
+      {message}
+    </form>
   );
 }
 
