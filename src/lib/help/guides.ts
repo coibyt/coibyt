@@ -57,13 +57,13 @@ export const GUIDES: Guide[] = [
     group: "start",
     icon: "store",
     title: t("Đăng ký và kích hoạt salon", "Register and activate your salon"),
-    why: t("Salon được kích hoạt ngay sau khi xác minh email — không phải chờ duyệt.", "Your salon goes live as soon as you verify your email — no waiting for a review."),
+    why: t("Salon hoạt động ngay khi đăng ký xong, không phải chờ duyệt.", "Your salon is live as soon as you sign up, with no waiting for a review."),
     href: "/business/apply",
     steps: [
       t("Vào trang đăng ký salon và điền tên salon, giới thiệu ngắn, danh mục dịch vụ.", "Open the salon registration page and enter your salon name, a short intro and categories."),
       t("Chọn quốc gia (quyết định múi giờ của lịch), nhập địa chỉ, thành phố và số điện thoại.", "Choose the country (it sets your calendar's time zone), then the address, city and phone."),
       t("Bấm \"Gửi đăng ký\".", "Press \"Submit\"."),
-      t("Mở email VaraaAi gửi cho bạn và bấm \"Xác minh email\" — salon được kích hoạt ngay.", "Open the email from VaraaAi and press \"Verify email\" — your salon is live straight away."),
+      t("Vào trang quản trị được ngay. Sau đó mở email VaraaAi gửi và bấm \"Xác minh email\".", "The dashboard opens right away. Then open the email from VaraaAi and press \"Verify email\"."),
     ],
     tips: [t("Chưa thấy email? Kiểm tra thư mục Spam hoặc Quảng cáo.", "No email? Check your Spam or Promotions folder.")],
     screen: {

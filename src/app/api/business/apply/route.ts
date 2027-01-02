@@ -30,7 +30,7 @@ export async function POST(req: Request) {
 
   if (session?.user) {
     // An owner whose salon is already live may add further branches; one
-    // still waiting for approval/verification can't pile up more applications.
+    // whose salon was rejected or suspended can't apply again.
     const existing = await prisma.business.findMany({
       where: { ownerId: session.user.id },
       select: { status: true },
@@ -87,6 +87,9 @@ export async function POST(req: Request) {
     // request, so the business application also doubles as sign-up. That
     // account becomes both the business owner and (once email-verified) an
     // ordinary customer account.
+    if (!rateLimit(`quick-apply:${await clientIp()}`, 10, 60 * 60_000)) {
+      return NextResponse.json({ error: "RATE_LIMIT" }, { status: 429 });
+    }
     const parsed = businessApplicationWithAccountSchema.safeParse(body);
     if (!parsed.success) {
       return NextResponse.json({ error: parsed.error.flatten() }, { status: 400 });
@@ -172,20 +175,18 @@ export async function POST(req: Request) {
   if (first) await recordOwnerStart(ownerId, session?.user ? "signed_in" : body?.quick === true ? "quick" : "form", body?.touch);
   await checkAndAwardReferralBonus(business.id);
 
-  // A verified email (already true for Google sign-ins, which the adapter
-  // marks verified on OAuth link) skips the manual-review step entirely —
-  // an unverified one (always the case for a brand-new guest signup) gets a
-  // link that does the same the moment it's clicked.
-  if (ownerEmailVerified) {
-    await approveBusiness(business.id);
-  } else {
+  // Every salon opens at once, with no review and before the email is
+  // verified (owner's decision, 2027-01-02). Until it is, the dashboard shows
+  // a red reminder where a mistyped address can be corrected.
+  await approveBusiness(business.id);
+  if (!ownerEmailVerified) {
     const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? new URL(req.url).origin;
     await sendVerificationEmail({
       email: ownerEmail,
       name: ownerName,
       locale: ownerLocale,
       siteUrl,
-    });
+    }).catch((err) => console.error("[apply] verification email failed", err));
   }
 
   // Land the owner on the branch they just created.

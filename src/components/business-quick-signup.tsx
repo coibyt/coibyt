@@ -137,7 +137,7 @@ function QuickSignupForm({ locale, t, autoFocus = false, initialName = "" }: { l
     track("success");
     trackAdsConversion("businessSignup");
     await signIn("credentials", { email, password, redirect: false });
-    router.push("/business/apply");
+    router.push("/business/start?new=1");
     router.refresh();
   }
 

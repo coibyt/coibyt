@@ -220,11 +220,9 @@ export async function requireSectionBusinessId(
   return access.permissions[section] ? access.business.id : null;
 }
 
-/** For actions that should stay blocked until the business is actually
- * live — e.g. posting services — not just ownership. A business reaches
- * APPROVED either via admin review or automatically once its owner
- * verifies their email (see /api/auth/verify-email), so this is really
- * "has the owner verified their email (or been approved) yet". */
+/** For actions that should stay blocked unless the business is live — e.g.
+ * posting services — not just ownership. Salons go live at sign-up, so this
+ * keeps out rejected and suspended ones. */
 export async function requireApprovedOwnedBusinessId(): Promise<
   { businessId: string } | { error: "FORBIDDEN" | "NOT_APPROVED" }
 > {

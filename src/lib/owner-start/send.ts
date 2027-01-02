@@ -41,6 +41,8 @@ export async function sendOwnerStartEmails(now: Date, max = 40) {
     where: {
       stoppedAt: null,
       OR: [{ lastSentAt: null }, { lastSentAt: { lt: new Date(now.getTime() - 12 * HOUR) } }],
+      // An address never verified may be mistyped or a stranger's: five emails, then none until it is.
+      AND: [{ OR: [{ emailsSent: { lt: 5 } }, { user: { emailVerified: { not: null } } }] }],
       user: { marketingOptOut: false, isGuest: false, businesses: { some: { status: "APPROVED", isDemo: false } } },
     },
     orderBy: { createdAt: "asc" },

@@ -106,9 +106,9 @@ export function BusinessApplyForm({
         redirect: false,
       });
     }
-    // Already signed in with a verified email: the salon is live, straight to
-    // the how-to videos. Everyone else sees "check your email" (with them).
-    const live = isAuthenticated ? await res.json().catch(() => null) : null;
+    // The salon is live: a first one goes to the welcome page (dashboard
+    // button and how-to videos), a further branch back to the dashboard.
+    const live = await res.json().catch(() => null);
     setLoading(false);
     router.push(live?.first ? "/business/start?new=1" : "/business/apply");
     router.refresh();

@@ -13,6 +13,7 @@ import { redirect } from "@/i18n/navigation";
 import { getTranslations } from "next-intl/server";
 import { DashboardSidebar } from "@/components/dashboard-sidebar";
 import { PendingBanner } from "@/components/pending-banner";
+import { openWaitingSalons } from "@/lib/approve-business";
 import { DashboardBody } from "@/components/dashboard-body";
 import { DashboardShell } from "@/components/dashboard-shell";
 import { DashboardSupportWidget } from "@/components/dashboard-support-widget";
@@ -72,7 +73,9 @@ export default async function BusinessDashboardLayout({
       <BranchSwitcher branches={branches} activeId={business.id} locale={locale} color={branchColor} />
     ) : null;
 
-  if (business.status !== "APPROVED") {
+  // Signed up before salons opened by themselves: it opens now.
+  const opened = business.status === "PENDING" && (await openWaitingSalons(business.ownerId)) > 0;
+  if (business.status !== "APPROVED" && !opened) {
     const user = session?.user
       ? await prisma.user.findUnique({
           where: { id: session.user.id },

@@ -15,7 +15,7 @@ Hai nhóm người dùng: CHỦ SALON (quản lý tiệm) và KHÁCH HÀNG (tìm
 
 ## BẮT ĐẦU CHO CHỦ SALON
 - Trang giới thiệu cho chủ salon: /business
-- Đăng ký salon: /business/apply — điền tên, giới thiệu, danh mục, địa chỉ, quốc gia (quốc gia quyết định múi giờ), thành phố, điện thoại. Sau khi xác minh email, salon được kích hoạt ngay, không cần chờ duyệt.
+- Đăng ký salon: /business/apply — điền tên, giới thiệu, danh mục, địa chỉ, quốc gia (quốc gia quyết định múi giờ), thành phố, điện thoại. Đăng ký xong là salon hoạt động và vào trang quản trị được ngay, không cần chờ duyệt. Email vẫn nên xác minh: trang quản trị có dòng nhắc màu đỏ với nút gửi lại email hoặc đổi email nếu gõ nhầm.
 - Hướng dẫn từng bước cho người mới: /help/getting-started
 - Thêm chi nhánh (salon thứ hai trở lên, cùng một tài khoản): /business/apply?branch=1 — sau đó đổi qua lại giữa các chi nhánh bằng ô "Chi nhánh" trên đầu trang quản trị. Thêm chi nhánh cần gói Pro (tiệm đăng ký trước 17.12.2026 thêm như cũ).
 - Thứ tự nên làm: 1) Cài đặt thông tin + logo/ảnh bìa 2) Dịch vụ 3) Nhân viên 4) Giờ mở cửa 5) Chia sẻ link đặt lịch.

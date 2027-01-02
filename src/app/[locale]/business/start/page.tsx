@@ -3,7 +3,9 @@ import { ArrowRight, BookOpen, CheckCircle2, Mail } from "lucide-react";
 import { auth } from "@/auth";
 import { Link } from "@/i18n/navigation";
 import { LessonCards } from "@/components/owner-start/lesson-cards";
+import { EmailVerifyBanner } from "@/components/email-verify-banner";
 import { PendingBanner } from "@/components/pending-banner";
+import { openWaitingSalons } from "@/lib/approve-business";
 import { START_DAYS, startLessons, startWeeks } from "@/lib/owner-start/lessons";
 import { getsDailyVideos } from "@/lib/owner-start/setup";
 import { startStrings } from "@/lib/owner-start/strings";
@@ -23,10 +25,11 @@ export default async function OwnerStartPage({ params, searchParams }: { params:
   const isNew = (await searchParams).new === "1";
   const S = startStrings(locale);
   const session = await auth();
+  if (session?.user) await openWaitingSalons(session.user.id);
   const [salon, user, daily] = session?.user
     ? await Promise.all([
         prisma.business.findFirst({ where: { ownerId: session.user.id }, orderBy: { createdAt: "asc" }, select: { status: true } }),
-        prisma.user.findUnique({ where: { id: session.user.id }, select: { emailVerified: true } }),
+        prisma.user.findUnique({ where: { id: session.user.id }, select: { email: true, emailVerified: true } }),
         getsDailyVideos(session.user.id),
       ])
     : [null, null, false];
@@ -43,7 +46,7 @@ export default async function OwnerStartPage({ params, searchParams }: { params:
               <CheckCircle2 className="mt-0.5 h-6 w-6 shrink-0 text-[#e8d3a6]" />
               <span>
                 <span className="block font-bold">{S.done}</span>
-                <span className="mt-0.5 block text-sm leading-relaxed text-white/80">{waiting ? S.doneVerify : S.doneReady}</span>
+                <span className="mt-0.5 block text-sm leading-relaxed text-white/80">{waiting ? null : S.doneReady}</span>
               </span>
             </p>
           ) : (
@@ -61,6 +64,7 @@ export default async function OwnerStartPage({ params, searchParams }: { params:
       </header>
 
       <div className="container max-w-5xl">
+        {salon?.status === "APPROVED" && user && !user.emailVerified && <EmailVerifyBanner locale={locale} email={user.email} className="mt-8" />}
         {waiting && (
           <div className="mt-8">
             <PendingBanner status={salon!.status} emailVerified={!!user?.emailVerified} />

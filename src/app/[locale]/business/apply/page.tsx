@@ -9,9 +9,7 @@ import { OwnerContactRow } from "@/components/owner-contact";
 import { PendingBanner } from "@/components/pending-banner";
 import { PlatformAffiliateCookieSetter } from "@/components/platform-affiliate-cookie-setter";
 import { ProLock } from "@/components/pro-lock";
-import { SignedUpVideos } from "@/components/owner-start/signed-up-panel";
-import { getsDailyVideos } from "@/lib/owner-start/setup";
-import { startStrings } from "@/lib/owner-start/strings";
+import { openWaitingSalons } from "@/lib/approve-business";
 import { canAddBranch } from "@/lib/website-plan";
 import { businessMetadata } from "@/lib/business-og";
 import { categoryName } from "@/lib/category-names";
@@ -34,6 +32,8 @@ export default async function BusinessApplyPage({
   const t = await getTranslations("business");
 
   if (session?.user) {
+    // Signed up before salons opened by themselves: they open now.
+    await openWaitingSalons(session.user.id);
     const [ownedBusinesses, user] = await Promise.all([
       prisma.business.findMany({ where: { ownerId: session.user.id }, orderBy: { createdAt: "asc" } }),
       prisma.user.findUnique({ where: { id: session.user.id }, select: { emailVerified: true } }),
@@ -42,9 +42,7 @@ export default async function BusinessApplyPage({
     if (unapproved) {
       return (
         <div className="container max-w-lg py-16">
-          {unapproved.status === "PENDING" && <h1 className="mb-5 text-center text-2xl font-bold text-ink-900">{startStrings(locale).done}</h1>}
           <PendingBanner status={unapproved.status} emailVerified={!!user?.emailVerified} />
-          {unapproved.status === "PENDING" && <SignedUpVideos locale={locale} daily={await getsDailyVideos(session.user.id)} />}
         </div>
       );
     }

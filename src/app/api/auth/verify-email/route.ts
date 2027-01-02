@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
-import { approveBusiness } from "@/lib/approve-business";
+import { linkEmailData, openWaitingSalons } from "@/lib/approve-business";
 
 export async function GET(req: Request) {
   const url = new URL(req.url);
@@ -46,12 +46,15 @@ export async function GET(req: Request) {
     // Already consumed by a concurrent request — fine, the update above is idempotent.
   });
 
-  const pendingBusinesses = await prisma.business.findMany({
-    where: { ownerId: user.id, status: "PENDING" },
-    select: { id: true },
-  });
-  for (const business of pendingBusinesses) {
-    await approveBusiness(business.id);
+  await openWaitingSalons(user.id);
+  // The salon was already open: what belongs to this address moves in now.
+  if (!isEmailChange) {
+    const salons = await prisma.business.findMany({
+      where: { ownerId: user.id, status: "APPROVED", isDemo: false },
+      orderBy: { createdAt: "asc" },
+      select: { id: true },
+    });
+    for (const salon of salons) await linkEmailData(salon.id);
   }
 
   return NextResponse.redirect(

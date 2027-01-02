@@ -144,7 +144,7 @@ const vi: BusinessLandingStrings = {
   ],
   stepsTitle: "Bắt đầu chỉ với 3 bước",
   steps: [
-    { title: "Đăng ký miễn phí", body: "Điền thông tin salon và xác minh email — salon được kích hoạt ngay, không chờ duyệt." },
+    { title: "Đăng ký miễn phí", body: "Điền thông tin salon là vào trang quản trị ngay, không chờ duyệt." },
     { title: "Thêm dịch vụ & nhân viên", body: "Nhập dịch vụ, giá, thời lượng và đội ngũ của bạn — có hướng dẫn từng bước." },
     { title: "Chia sẻ & nhận lịch", body: "Dán link đặt lịch lên Facebook, Instagram, Google và bắt đầu nhận khách." },
   ],
@@ -169,7 +169,7 @@ const vi: BusinessLandingStrings = {
   faqTitle: "Câu hỏi thường gặp",
   faq: [
     { q: "VaraaAi có thật sự miễn phí không?", a: "Có. Đăng ký, nhận đặt lịch, quản lý nhân viên, nhắc lịch, thẻ tích điểm, thẻ quà tặng, website riêng… đều miễn phí, không cần thẻ tín dụng và không giới hạn lượt đặt." },
-    { q: "Tôi cần chuẩn bị gì để bắt đầu?", a: "Chỉ cần tên salon, địa chỉ, số điện thoại và email. Sau khi xác minh email, salon được kích hoạt ngay; bạn thêm dịch vụ và nhân viên trong vài phút." },
+    { q: "Tôi cần chuẩn bị gì để bắt đầu?", a: "Chỉ cần tên salon, địa chỉ, số điện thoại và email. Đăng ký xong, salon hoạt động ngay; bạn thêm dịch vụ và nhân viên trong vài phút." },
     { q: "Khách hàng có phải tải ứng dụng không?", a: "Không. Khách đặt lịch ngay trên trình duyệt, không cần tài khoản. Nếu muốn, khách có thể cài VaraaAi lên màn hình điện thoại như một ứng dụng." },
     { q: "Tôi có thể dùng bằng ngôn ngữ nào?", a: "VaraaAi có 35 ngôn ngữ. Email gửi khách tự dùng ngôn ngữ của nước nơi salon hoạt động, và bạn có thể chọn ngôn ngữ mặc định cho khách." },
     { q: "Tôi có nhiều chi nhánh thì sao?", a: "Bạn quản lý mọi chi nhánh trong cùng một tài khoản, chuyển qua lại chỉ bằng một chạm, và có một trang đặt lịch chung cho cả chuỗi." },
@@ -270,7 +270,7 @@ const en: BusinessLandingStrings = {
   ],
   stepsTitle: "Get started in 3 steps",
   steps: [
-    { title: "Sign up free", body: "Enter your salon details and verify your email — your salon goes live instantly." },
+    { title: "Sign up free", body: "Enter your salon details and your dashboard opens at once, with no review." },
     { title: "Add services & staff", body: "Add your services, prices, durations and team, with a step-by-step guide." },
     { title: "Share & get booked", body: "Put your booking link on Facebook, Instagram and Google and start taking bookings." },
   ],
@@ -295,7 +295,7 @@ const en: BusinessLandingStrings = {
   faqTitle: "Frequently asked questions",
   faq: [
     { q: "Is VaraaAi really free?", a: "Yes. Signing up, taking bookings, staff, reminders, loyalty cards, gift cards, your own website… all free, with no credit card and no booking limits." },
-    { q: "What do I need to get started?", a: "Just your salon's name, address, phone and email. Once you verify your email the salon is live; adding services and staff takes minutes." },
+    { q: "What do I need to get started?", a: "Just your salon's name, address, phone and email. The salon is live as soon as you sign up; adding services and staff takes minutes." },
     { q: "Do customers need to download an app?", a: "No. Customers book in the browser, without an account. If they like, they can add VaraaAi to their home screen like an app." },
     { q: "Which languages can I use?", a: "VaraaAi has 35 languages. Customer emails use the language of your salon's country, and you can choose the default language for customers." },
     { q: "What if I have several branches?", a: "Manage every branch under one account, switch with one tap, and share one booking page for the whole chain." },
@@ -396,7 +396,7 @@ const fi: BusinessLandingStrings = {
   ],
   stepsTitle: "Aloita kolmessa vaiheessa",
   steps: [
-    { title: "Rekisteröidy ilmaiseksi", body: "Täytä salongin tiedot ja vahvista sähköposti — salonki on heti käytössä." },
+    { title: "Rekisteröidy ilmaiseksi", body: "Täytä salongin tiedot, niin hallintapaneeli avautuu heti ilman tarkistusta." },
     { title: "Lisää palvelut & tiimi", body: "Lisää palvelut, hinnat, kestot ja tiimisi vaiheittaisen ohjeen avulla." },
     { title: "Jaa ja ota vastaan varauksia", body: "Lisää varauslinkki Facebookiin, Instagramiin ja Googleen ja aloita." },
   ],
@@ -421,7 +421,7 @@ const fi: BusinessLandingStrings = {
   faqTitle: "Usein kysyttyä",
   faq: [
     { q: "Onko VaraaAi todella ilmainen?", a: "On. Rekisteröityminen, varaukset, työntekijät, muistutukset, kanta-asiakaskortit, lahjakortit ja omat kotisivut ovat ilmaisia — ei luottokorttia, ei varausrajoja." },
-    { q: "Mitä tarvitsen aloittamiseen?", a: "Vain salongin nimen, osoitteen, puhelinnumeron ja sähköpostin. Kun vahvistat sähköpostin, salonki on käytössä; palvelut ja työntekijät lisäät minuuteissa." },
+    { q: "Mitä tarvitsen aloittamiseen?", a: "Vain salongin nimen, osoitteen, puhelinnumeron ja sähköpostin. Salonki on käytössä heti rekisteröitymisen jälkeen; palvelut ja työntekijät lisäät minuuteissa." },
     { q: "Pitääkö asiakkaiden ladata sovellus?", a: "Ei. Asiakkaat varaavat selaimessa ilman tiliä. Halutessaan he voivat lisätä VaraaAin kotinäytölle kuin sovelluksen." },
     { q: "Millä kielillä palvelua voi käyttää?", a: "VaraaAissa on 35 kieltä. Asiakassähköpostit käyttävät salongin maan kieltä, ja voit valita asiakkaiden oletuskielen." },
     { q: "Entä jos minulla on useita toimipisteitä?", a: "Hallitse kaikkia toimipisteitä samalla tilillä, vaihda yhdellä napautuksella ja jaa koko ketjulle yhteinen varaussivu." },
