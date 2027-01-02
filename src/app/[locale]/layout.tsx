@@ -23,6 +23,7 @@ import { publicWheel, wheelRunning } from "@/lib/wheel/config";
 import { getWheel } from "@/lib/wheel/server";
 import { CookieConsent } from "@/components/cookie-consent";
 import { CONSENT_BOOT_SCRIPT } from "@/lib/consent";
+import { DOM_GUARD_SCRIPT } from "@/lib/dom-guard";
 
 const GOOGLE_TAG_ID = "GT-PL3VR4KX";
 const META_PIXEL_ID = "7997185890363074";
@@ -79,6 +80,7 @@ export default async function LocaleLayout({
   return (
     <html lang={locale} dir={RTL_LOCALES.has(locale) ? "rtl" : "ltr"} className={sans.variable}>
       <head>
+        <script dangerouslySetInnerHTML={{ __html: DOM_GUARD_SCRIPT }} />
         {/* Cookie consent first (Consent Mode v2): visitors in Europe start with
             ad and analytics storage denied until they choose in <CookieConsent>. */}
         <script dangerouslySetInnerHTML={{ __html: CONSENT_BOOT_SCRIPT }} />
